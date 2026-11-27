@@ -22,3 +22,5 @@ $z.Dispose()
 # Images modifiées par nous (crédit sur l'écran « Attention ») : livrables/images_mod/romfs
 $img = "$proj\livrables\images_mod\romfs"
 if (Test-Path $img) { Get-ChildItem $img -Recurse -File | ForEach-Object { $rel = $_.FullName.Substring($img.Length + 1); $t = Join-Path "$mods\romfs" $rel; $b = Join-Path "$bk\romfs" $rel; if ((Test-Path $t) -and -not (Test-Path $b)) { New-Item -ItemType Directory -Force (Split-Path $b) | Out-Null; Copy-Item $t $b }; Copy-Item $_.FullName $t -Force; "image installée : $rel" } }
+# Sans ça, le jeu lit le japonais de ses archives pour les fichiers que la liste de l'équipe ne libère pas
+python -X utf8 "$proj\travail\cpk_liste.py" "$mods\romfs" --corriger

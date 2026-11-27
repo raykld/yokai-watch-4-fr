@@ -45,3 +45,9 @@ Les chemins de certains scripts pointent vers l'installation de l'auteur : à ad
 - Patch Fr de base : **Yo-net Watch** / **Comy-mfc**.
 - Traduction complète : **@ray.kld**.
 - Yo-kai Watch est une marque de LEVEL-5. Projet de fans non officiel, sans but commercial.
+
+## Note technique importante
+
+Le jeu ne lit un fichier modifié que si `data/cpk_list.cfg.bin` le marque comme « hors archive ».
+La liste du patch de l'équipe ne libère que ses propres fichiers : `travail/cpk_liste.py --corriger` libère aussi
+les nôtres (sinon les chapitres 5 à 11 restent en japonais en jeu). Les zips de la Release v1.1 sont corrigés.
