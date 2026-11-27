@@ -1,0 +1,79 @@
+# Menus — aide (lignes laissées en anglais par l'équipe) : sumo et Blasters
+# ドンヨリーヌ = Dismarelda (nom anglais de l'équipe, conservé) ; ブリー隊長 = Coach Antonic ; ホノボーノ = Jojojoyeux
+# ばくそくコーチ = Vito ; ジミー = Marcognito ; でんじん親方 = Émettor ; 鬼玉 = Orboss ; 鬼ガシャ = Bingo-kai Oni
+
+@!help_list_text
+534 Pour échanger tes PS contre des prix, va au [CR2]« Échange d'objets »[C]\nà côté de l'accueil et adresse-toi à [CG2]Dismarelda[C].
+550 Les lutteurs combattent sur une zone plus petite\nque d'habitude : [CR2]sur le ring[C].
+551 Et dans un combat de sumo, il ne suffit pas\nde faire tomber les PV de l'adversaire à zéro.
+552 C'est seulement en le [CR2]sortant du ring[C] que tu le bats.\nAprès tout, ce sont des « Tournois Sumo » !!
+553 Et si tu sors du ring tous les membres adverses,\ntu gagnes le combat ! Tu obtiens une [CR2]« étoile blanche »[C].
+554 Bien sûr, si tous tes membres sont sortis du ring,\ntu perds le combat et tu obtiens une [CR2]« étoile noire »[C].
+555 Et aux Tournois Sumo, si tu es sorti du ring,\ntu [CR2]ne peux pas revenir[C] ! Ne baisse jamais ta garde !!
+556 Expulse-le hors du ring !!
+557 Au sumo, tout se joue sur ta façon de sortir l'adversaire du ring.\nLe premier point essentiel, c'est le [CR2]« recul »[C].
+558 Quand on reçoit une attaque sur le ring, on recule d'un coup,\net on peut parfois être [CR2]sorti du ring[C] !
+559 Mais même avec un recul, si l'adversaire a encore beaucoup de PV,\nil [CR2]résiste au bord du ring[C] !
+560 Et si tu attaques souvent l'adversaire pendant un combat de sumo,\nil peut finir [CR2]« étourdi »[C].
+561 Si tu [CR2]attaques encore[C] un adversaire étourdi,\ntu l'[CR2]expulses[C] d'un coup, et il sort plus facilement !
+562 L'étourdissement survient facilement avec un [CR2]élément faible[C].\nEt si tu fais [CR2]tomber ses PV à zéro[C], il survient à coup sûr !
+563 Même à zéro PV, si tu ne frappes pas l'adversaire étourdi,\nil récupère au bout d'un moment… ! Ne rate pas ta chance !
+564 Attaquer avec le « recul » et viser l'« expulsion »… !\nVoilà comment on combat au sumo… !!
+565 Vérifie la situation avec la jauge DoSKOI !
+566 Pendant un combat de sumo, la [CR2]« jauge DoSKOI »[C]\nest toujours affichée en haut de l'écran.
+567 La jauge DoSKOI montre la situation du combat de sumo.\nTu vois [CR2]d'un coup d'œil qui a l'avantage[C] !
+568 La jauge DoSKOI change sans cesse selon le nombre\nde lutteurs restés sur le ring et leurs PV. Surveille-la bien !
+569 Les Blasters Baladeurs, rien qu'avec tes Yo-kai !
+570 Depuis la Porte des Blasters des Enfers, on se balade d'un monde à l'autre\npour partir en mission… ce sont les [CR2]Blasters Baladeurs[C] !!
+571 Les Blasters, ce sont des missions spéciales pour les Yo-kai !\nTu pars avec une [CR2]équipe de 4 Yo-kai maximum[C].
+572 Autrement dit, tu [CR2]ne peux pas partir avec les Watcheurs[C] humains !\nEux auront un « autre rôle » pendant les missions !
+573 Et chez les Blasters, vous êtes tous des débutants !\nVotre force habituelle en combat ne compte pas ici !!
+574 Chez les Blasters, la force, c'est le [CR2]« niveau Blasters »[C] !\nTous les Yo-kai repartent du niveau Blasters 1 !!
+575 Depuis le fond des Enfers, les Blasters Baladeurs partent en mission !!\nAllez, vous autres ! GO ! Blasters !!
+577 Pour [CR2]partir en mission[C], viens me parler,\nà moi, le [CG2]Coach Antonic[C], à la base des Blasters aux Enfers !
+578 Choisis une mission dans la liste, puis [CR2]« En mission !! »[C] !\nTu peux aussi juste appuyer sur <CMD_BUSTERS_READY> ! Facile, non ?
+579 Sur l'écran d'attente, tu peux aussi [CR2]changer les membres[C], etc.\nMême après avoir choisi une mission, pas de panique !
+580 Mais pendant l'attente, tu [CR2]ne peux pas présenter de Yo-kai ni créer d'équipement\navec l'application des âmes[C] ! Il faudra patienter !
+581 En revenant de mission, tu retournes à cet écran d'attente.\nAppuie sur <CMD_FUNC4> pour choisir la [CR2]prochaine mission[C] !
+582 Et plus tu termines de missions,\nplus ton [CR2]« rang Blasters »[C] augmente !
+583 En faisant grimper ton rang Blasters,\ntu pourras choisir de plus en plus de missions !!
+584 Tant que ton rang est bas, il [CR2]n'augmente qu'en terminant\nles missions principales[C] ! Termine-les une par une !
+586 Pour [CR2]former l'équipe[C] qui part en mission,\nc'est moi, [CG2]Jojojoyeux[C], qu'il te faut, bono !
+587 Tu peux choisir [CR2]jusqu'à 4 Yo-kai[C] pour la mission, bono.\nAttention, [CR2]les Watcheurs ne peuvent pas en faire partie[C], bono !
+588 Et chez les Blasters, les techniques des Yo-kai\n[CR2]peuvent avoir un effet différent[C], alors regarde bien, bono.
+589 Ici, en plus de former l'équipe,\ntu peux changer l'[CR2]équipement des membres[C], bono.
+590 Les armes et protections des Yo-kai\npeuvent être [CR2]les mêmes qu'en combat normal[C], bono !
+591 Choisis bien ton équipe et son équipement,\net lance-toi dans la mission avec une équipe parfaite, bono !
+592 Monte ton niveau Blasters avec des Orboss !
+593 Si tu veux monter ton [CR2]niveau Blasters[C] pour faire progresser tes Yo-kai,\nmoi, le [CG2]coach Vito[C], je vais les entraîner !
+594 Mais pour monter le niveau Blasters à l'entraînement,\nil te faut des [CR2]Orboss, qu'on obtient en mission[C] !
+595 Choisis un Yo-kai et appuie sur <CMD_ENTER> pour utiliser des Orboss et [CR2]gagner de l'expérience[C] !\nBien sûr, avec assez d'expérience, il monte de niveau !!
+596 Si tu maintiens <CMD_ENTER>, tu peux [CR2]monter plusieurs niveaux d'un coup[C] !\nTu arriveras à suivre mon entraînement intensif ?!
+597 Achète toutes sortes d'objets avec des Orboss !
+598 Ma discrète boutique, la [CR2]« Boutique de Marcognito »[C], tenue par [CG2]Marcognito[C],\nest discrètement venue s'installer dans cette base des Enfers…
+599 Dans cette boutique, tu peux [CR2]utiliser des Orboss[C]\npour acheter toutes sortes d'objets.
+600 Je vends aussi des armes bizarres\nfabriquées ou dénichées par Émettor…
+601 L'équipement vendu peut sans doute être encore amélioré\navec la [CR2]« personnalisation »[C] de la boutique des âmes.
+602 Et si tu m'apportes des objets appelés [CG2]Œufs oni[C],\nje te les rachète et je les [CR2]échange contre des Orboss[C]…
+604 Dans cette base des Enfers, tu peux tourner le [CR2]« Bingo-kai Oni »[C],\nqui donne des Yo-kai et des objets spéciaux !
+605 On dirait qu'il avait été abandonné ici avant qu'on construise la base.\nJe l'ai vite réparé ! Gwahaha !!
+606 Pour tourner le Bingo-kai Oni, il ne faut pas des pièces normales,\nmais des [CG2]Pièces oni[C] spéciales !
+607 Par contre, le Bingo-kai Oni [CR2]peut être tourné plusieurs fois par jour[C] !\nRassemble des Pièces oni et tourne-le à volonté !
+609 Avec la [CR2]fonction de communication[C], tu peux faire\nles Blasters avec jusqu'à 4 amis. C'est le [CR2]multijoueur[C].
+610 Après avoir parlé au coach, choisis [CR2]« Partir avec des joueurs éloignés »[C]\npour jouer avec des gens qui sont loin.
+611 Si tu veux devenir ami avec quelqu'un après avoir joué ensemble,\n[CR2]enregistre-le comme ami depuis la console[C].
+612 [CR2]« Partir avec des joueurs proches »[C] te permet de jouer\nen local avec n'importe qui à proximité.
+613 Hein… tu n'arrives pas à réunir assez de membres… ?\nBah, dans ce cas, des [CR2]Yo-kai compagnons[C] t'accompagnent.
+614 À 2 joueurs, chacun a [CR2]un compagnon[C].\nÀ 3, c'est [CR2]le compagnon du chef[C] qui vous accompagne.
+615 Le Yo-kai compagnon est choisi automatiquement :\nc'est le [CR2]2e membre de ton équipe Blasters[C]. Retiens-le bien.
+616 Pour recruter des membres en multijoueur,\nchoisis d'abord la [CR2]mission que tu veux faire ensemble[C].
+617 Quand tu recrutes avec « Partir avec des joueurs éloignés »,\nles [CR2]conditions de recrutement[C] permettent de limiter aux amis ou de choisir le rang.
+618 Si tu veux rejoindre le recrutement de quelqu'un d'autre,\nparticipe à un recrutement de la [CR2]« liste de recrutement »[C].
+619 Appuie sur <CMD_FUNC4> pour choisir des [CR2]critères de recherche[C],\net trouve les missions et les rangs que tu veux.
+620 Sur les écrans de conditions et de critères de recherche,\nappuie sur <CMD_BUSTERS_COND_ENTER> pour chercher tout de suite. C'est pratique !
+621 Et tu [CR2]ne peux plus rejoindre[C] une équipe déjà partie en mission,\nalors choisis vite, d'accord ?
+622 Si vous êtes amis, ce sera plus facile\nde rejouer ensemble même après vous être séparés.
+624 Pour réussir les missions ensemble,\nla communication, c'est important, non ?
+625 Avant le départ ou pendant la mission, appuie sur <CMD_FUNC2>\npour faire passer plein de messages avec le [CR2]« Chat »[C].
+626 Mais tu ne peux dire que des [CR2]phrases prédéfinies[C].\nSi on vous laissait libres, vous diriez des bêtises, non ?
+627 Et pendant que tu chattes en mission,\ntu [CR2]ne peux pas combattre[C], alors ne te laisse pas distraire.

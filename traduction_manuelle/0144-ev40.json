@@ -1,0 +1,1586 @@
+[
+  {
+    "source": "[頑張/がんば]りすぎて[困/こま]った[性格/せいかく]に…？\nこれも　[妖怪/ようかい]のしわざかな。",
+    "french": "Quelqu'un qui en fait tellement qu'il en devient pénible… ?\nEncore un coup d'un Yo-kai, sans doute.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_2810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これ[以上/いじょう]　[問題/もんだい]が[起/お]きないよう\nはやく　[解決/かいけつ]しないとね。",
+    "french": "Il faut régler ça vite,\navant que d'autres problèmes surviennent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_2810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっぱれ！\n[御仁/ごじん]は　まことの[強者/つわもの]にござるな！",
+    "french": "Bravo !\nVous êtes un véritable guerrier, noble ami !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "びっくりした…！\nなんでいきなり　おそってくるかな。",
+    "french": "Tu m'as fait peur… !\nPourquoi tu m'attaques comme ça d'un coup ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "びっくりした…！\nなんでいきなり　おそってくるんだよ。",
+    "french": "Tu m'as fait peur… !\nPourquoi tu m'attaques comme ça d'un coup, toi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんでって…\nただの　あいさつにござるよ。",
+    "french": "Pourquoi… ?\nMais c'était une simple salutation.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "それがしほどの　[武士/ぶし]になると\nあいさつ[代/が]わりに　[刀/かたな]を[交/まじ]えるものでござる。",
+    "french": "Pour un samouraï de mon rang,\ncroiser le fer tient lieu de bonjour.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]の[人間/にんげん]にやったら　「[落/お]ち[武者/むしゃ]の[妖怪/ようかい]だ！」と\n[逃/に]げ[出/だ]すばかりでござったがな！",
+    "french": "Les autres humains s'enfuyaient tous en criant :\n« Un Yo-kai de samouraï déchu ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そんなことしてるから\nあんなうわさが[立/た]つんだよ…。",
+    "french": "C'est à force de faire ça\nque cette rumeur a circulé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そんなことしてるから\nあんなうわさが[立/た]つんじゃない…。",
+    "french": "C'est à force de faire ça\nque cette rumeur a circulé, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そんなことしてるから\nあんなうわさが[立/た]つんだよ！",
+    "french": "C'est à force de faire ça\nque cette rumeur a circulé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そうそう…　それがしの[時代/じだい]から\nおみやげを[持/も]ってきているでござる。",
+    "french": "Ah, au fait… J'ai apporté\nun souvenir de mon époque.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[旅/たび]で[出会/であ]った[者/もの]に　おすそわけ　しようと[思/おも]ってな…。\nおひとつ　どうでござるか？",
+    "french": "Je comptais le partager avec ceux que je croise en voyage…\nEn voulez-vous un ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　[大事/だいじ]に[使/つか]うよ！",
+    "french": "Merci ! J'en prendrai soin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[大事/だいじ]に[使/つか]うよ。",
+    "french": "Merci. J'en prendrai soin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "やったぜ！　[大事/だいじ]に[使/つか]うよ！",
+    "french": "Génial ! J'en prendrai soin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　[喜/よろこ]んでくれて　[何/なに]よりでござる！",
+    "french": "Hm ! Votre joie\nme comble de bonheur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "さて　この[地/ち]も[十分/じゅうぶん]に[楽/たの]しめたことだし\nそれがし　まもなく[次/つぎ]の[場所/ばしょ]へ[旅立/たびだ]つでござる。",
+    "french": "Bien. J'ai pleinement profité de ces lieux,\naussi vais-je bientôt partir vers ma prochaine étape.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うーむ　[次/つぎ]はどんな[場所/ばしょ]が\nいいでござるかな～…。",
+    "french": "Hmmm… Quel endroit\nconviendrait pour la suite… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][奥山/おくやま]の　[神/かみ]が[宿/やど]りし　かえる[像/ぞう]…。[C]",
+    "french": "[CR2]La grenouille de pierre où loge le dieu des montagnes…[C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]めた！　[次/つぎ]の[目的地/もくてきち]はここでござる！\nでは　これにて[御免/ごめん]！",
+    "french": "C'est décidé ! Voici ma prochaine destination !\nSur ce, je prends congé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]っちゃった…。",
+    "french": "Il est parti…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]っちまった…。",
+    "french": "Il s'est barré…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]かけたら　また[声/こえ]をかけてあげようかな…。",
+    "french": "Si je le croise,\nj'irai encore lui parler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]かけたら　また[声/こえ]をかけてやるか…。",
+    "french": "Si je le croise,\nj'irai encore lui causer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あっぱれ！　それがしの[刀/かたな]を[二度/にど]も[防/ふせ]ぐとは！\n[御仁/ごじん]が[相手/あいて]だと　あいさつのやりがいがあるでござる！",
+    "french": "Bravo ! Parer deux fois ma lame !\nAvec vous, la salutation en vaut la peine !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]からは　[普通/ふつう]のあいさつで\nいいんじゃない…？",
+    "french": "La prochaine fois, un bonjour normal,\nça ne suffirait pas… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]からは　[普通/ふつう]のあいさつで\nいいんじゃないか…？",
+    "french": "La prochaine fois, un bonjour normal,\nça suffirait pas… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そういえば…　[妖怪/ようかい]ガシャの[近/ちか]くで\nこれを[拾/ひろ]ったのだが　おみやげに　いかがでござるか？",
+    "french": "À propos… J'ai ramassé ceci près du Bingo-kai.\nLe voulez-vous en souvenir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いいの！？　ありがとう！",
+    "french": "C'est vrai ?! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いいの？　どうもありがとう。",
+    "french": "C'est vrai ? Merci beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "やったぜ！　ありがとうな！",
+    "french": "Génial ! Merci, mon pote !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][白銀/はくぎん]に　[染/そ]まる[街/まち][並/な]み　[雪/ゆき]だるま…。[C]",
+    "french": "[CR2]Des rues teintées d'argent, un bonhomme de neige…[C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あっぱれ！　それがしを[三度/みたび]も[打/う]ち[負/ま]かすとは…！\n[御仁/ごじん]には　[武士/ぶし]の[才能/さいのう]があるでござるな！",
+    "french": "Bravo ! Me vaincre trois fois… !\nVous avez l'étoffe d'un samouraï !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[武士/ぶし]の[才能/さいのう]は　[別/べつ]にうれしくない…。",
+    "french": "L'étoffe d'un samouraï,\nça ne me fait pas spécialement plaisir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さて　[毎度/まいど]おなじみの　おみやげタイムでござるが…。",
+    "french": "Et maintenant,\nl'habituel moment des souvenirs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今回/こんかい]は　ご[利益/りやく]のある[玉/たま]を　[手/て]に[入/い]れたでござる！\n[御仁/ごじん]も[記念/きねん]におひとつ　どうでござるか？",
+    "french": "Cette fois, j'ai trouvé un orbe porte-bonheur !\nEn voulez-vous un, en guise de souvenir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][満月/まんげつ]に　[穴/あな]を[開/あ]けしもの　[甘美/かんび]かな[C]",
+    "french": "[CR2]Celle qui troua la pleine lune, quelle douceur…[C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あっぱれ！　それがしの[完敗/かんぱい]にござる！",
+    "french": "Bravo ! Je m'avoue vaincu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとした　[記念/きねん][旅行/りょこう]のつもりが\nよもや　これほどの[猛者/もさ]に[出会/であ]えるとは…。",
+    "french": "Ce devait être un petit voyage commémoratif,\net me voici face à un tel champion…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いや　おおげさではなく\n[御仁/ごじん]には　まことに[感謝/かんしゃ]しているでござるよ。",
+    "french": "Non, je n'exagère point.\nJe vous suis sincèrement reconnaissant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[旅先/たびさき]で[声/こえ]をかけてくれたし　いきなりバトルという\n[無茶/むちゃ][振/ぶ]りにも　[応/こた]えてくださった。",
+    "french": "Vous m'avez abordé en voyage, et vous avez même\nrelevé mon défi absurde de combat surprise.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[無茶/むちゃ][振/ぶ]りっていう　[自覚/じかく]はあったんだ…。",
+    "french": "Donc il savait que c'était\nun défi absurde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "さて　これが[最後/さいご]の　おみやげタイムでござる！",
+    "french": "Et voici le dernier\nmoment des souvenirs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "わあ！　ブシニャン　いつもありがとう！",
+    "french": "Ouah ! Merci pour tout,\nShogunyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わあ…　ブシニャン　いつもありがとう。",
+    "french": "Oh… Merci pour tout,\nShogunyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "やったぜ！　ブシニャン　いつもありがとうな！",
+    "french": "Génial ! Merci pour tout,\nShogunyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…さて　それがしは\nそろそろ　[元/もと]の[時代/じだい]に[戻/もど]ろうと[思/おも]う。",
+    "french": "… Bien, je crois qu'il est temps\nde regagner mon époque.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[帰/かえ]るべき[場所/ばしょ]があっての　[旅/たび]でござるからな。\nたまには　[故郷/こきょう]に[戻/もど]らねば…。",
+    "french": "Un voyage n'a de sens que si l'on a un foyer\noù revenir. Il faut parfois rentrer chez soi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "また　いつでも[来/き]てね。\n[見/み]かけたら　[声/こえ]をかけるから！",
+    "french": "Reviens quand tu veux.\nSi je te vois, je viendrai te parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "また　いつでも[来/き]てね。\n[見/み]かけたら　[声/こえ]をかけるから。",
+    "french": "Reviens quand tu veux.\nSi je te vois, je viendrai te parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "また　いつでも[来/こ]いよ！\n[見/み]かけたら　[声/こえ]をかけるから！",
+    "french": "Reviens quand tu veux !\nSi je te vois, je viendrai te causer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "かたじけない！　では　これにて！",
+    "french": "Mille mercis ! Sur ce, adieu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "やはり　いつの[時代/じだい]も\n[川/かわ]のせせらぎは　よいものでござるな…。",
+    "french": "À toute époque,\nle murmure d'une rivière est un délice…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…むっ？",
+    "french": "… Hm ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よもや　そこの[御仁/ごじん]！　それがしが[見/み]えるでござるか？\nようやく[話/はな]せる[人間/にんげん]に[出会/であ]った　ありがたい！",
+    "french": "Ça alors, vous là ! Vous me voyez ?\nEnfin un humain avec qui parler, quelle chance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "それがし　ブシニャンと[申/もう]す[者/もの]！\n[時空/じくう]の[門/もん]を[通/とお]り　[過去/かこ]の[世/よ]から[参上/さんじょう]つかまつった！",
+    "french": "Je suis Shogunyan !\nJ'ai franchi la porte du temps pour venir du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]から[来/き]たんだ！？\nそれで　ここに[何/なに]をしにきたの？",
+    "french": "Tu viens du passé ?!\nEt qu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]から[来/き]たのか…！\nそれで　ここに[何/なに]をしにきたの？",
+    "french": "Tu viens du passé… !\nEt qu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]から[来/き]たのか！？\nそれで　ここに[何/なに]をしにきたんだ？",
+    "french": "Tu viens du passé ?!\nEt tu fais quoi, ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[武士道/ぶしどう]とは　[旅/たび]する[事/こと]と　[見/み]つけたり…。\nまだ[見/み]ぬ[土地/とち]を[歩/ある]くことは　それがしの[使命/しめい]にござる！",
+    "french": "La voie du samouraï, c'est le voyage !\nArpenter des terres inconnues est ma mission !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[時空/じくう]の[門/もん]が　[開/ひら]くという[好機/こうき]！\nよもや　それがしが　[逃/のが]すはずもない！",
+    "french": "La porte du temps qui s'ouvre, quelle occasion !\nJamais je ne l'aurais laissée passer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "つまり　せっかく[時代/じだい]を[超/こ]えられるようになったので\n『[記念/きねん]に[旅行/りょこう]に[来/き]た』のでござる！",
+    "french": "Bref, puisqu'on peut désormais traverser les époques,\nje suis venu « faire un voyage pour fêter ça » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[意外/いがい]に　わかりやすい[理由/りゆう]だった！",
+    "french": "C'est une raison étonnamment simple !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[意外/いがい]に　わかりやすい[理由/りゆう]だった…。",
+    "french": "C'est une raison étonnamment simple…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[意外/いがい]に　わかりやすい[理由/りゆう]だな！",
+    "french": "C'est une raison étonnamment simple !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ところで…。",
+    "french": "Au fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ここで[会/あ]ったのも　[何/なに]かの[縁/えん]にござる。\n[御仁/ごじん]　それがしと[一戦/いっせん]　どうでござるかな？",
+    "french": "Notre rencontre n'est pas un hasard, noble ami.\nQue diriez-vous d'un duel avec moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[一戦/いっせん]って…。\nいったい　[何/なに]をするつもり？",
+    "french": "Un duel… ?\nQu'est-ce que tu comptes faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[一戦/いっせん]って…\nいったい　[何/なに]をするつもり？",
+    "french": "Un duel…\nqu'est-ce que tu comptes faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[一戦/いっせん]って…\nいったい　[何/なに]をするつもりだ？",
+    "french": "Un duel…\nqu'est-ce que tu comptes faire, au juste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[武士/ぶし]といえば　コレにござるよ！",
+    "french": "Voyons, un samouraï,\nça se mesure avec ceci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "おお　いつぞやの　[御仁/ごじん]ではないか！？\n[再/ふたた]び　あいまみえようとは！",
+    "french": "Oh, ne seriez-vous pas mon noble ami de l'autre jour ?\nQuelle joie de vous recroiser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ブシニャン！？\nここに[旅行/りょこう]に[来/き]てたんだ！",
+    "french": "Shogunyan ?!\nTu es venu en voyage ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ブシニャン…\nここに[旅行/りょこう]に[来/き]てたんだ。",
+    "french": "Shogunyan…\nTu es venu en voyage ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ブシニャン！？\nここに[旅行/りょこう]に[来/き]てたのか！？",
+    "french": "Shogunyan ?!\nT'es venu en voyage ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　この[山/やま]は[空気/くうき]がきれいで\nまことに[気持/きも]ちよいでござるな！",
+    "french": "Oui ! L'air de cette montagne est pur,\nc'est fort agréable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[名物/めいぶつ]『[妖怪/ようかい]ガシャ』も　[見/み]てきたでござる。\nなんとも[神々/こうごう]しい　お[姿/すがた]にござった！",
+    "french": "J'ai aussi vu la curiosité locale, le « Bingo-kai ».\nQuelle allure majestueuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あれって[名物/めいぶつ]なんだ…。",
+    "french": "C'est une curiosité locale, ce truc… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それがしに　[声/こえ]をかけたということは\n「[抜/ぬ]いてよい」という[意味/いみ]と　[考/かんが]えてよいでござるな？",
+    "french": "Si vous m'adressez la parole, c'est que je peux\n« dégainer », n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]を？",
+    "french": "Dégainer quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[刀/かたな]を。",
+    "french": "Mon sabre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[刀/かたな]を！？　またバトルするの！？",
+    "french": "Ton sabre ?! On se bat encore ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[刀/かたな]を！？　またバトルすんのか！？",
+    "french": "Ton sabre ?! On se bat encore ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[問答無用/もんどうむよう]！\nあいさつ[代/が]わりに　[覚悟/かくご]するでござる！",
+    "french": "Pas de discussion !\nEn garde, en guise de salutation !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　それがし　あまり[雪/ゆき]を[見慣/みな]れぬゆえ\nとても　[楽/たの]しんでいるでござる！",
+    "french": "Oui ! Je vois rarement la neige,\nalors je m'amuse beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[少/すこ]し[古/ふる]い[感/かん]じの[町並/まちな]みも\n[風情/ふぜい]があって　[良/よ]いでござるな！",
+    "french": "Ces rues à l'ancienne\nont un charme fou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[古/ふる]い[感/かん]じが[良/い]いって　[自分/じぶん]は[武士/ぶし]の[妖怪/ようかい]なのに…。",
+    "french": "Il trouve l'ancien charmant,\nalors que c'est un Yo-kai samouraï…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[古/ふる]い[感/かん]じが[良/い]いって　[自分/じぶん]は[武士/ぶし]の[妖怪/ようかい]だろ…。",
+    "french": "Il trouve l'ancien charmant,\nalors que c'est un Yo-kai samouraï, lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ついに　[三度目/さんどめ]となったが\nいつものアレを　やっとくでござるか？",
+    "french": "Nous voici à la troisième fois.\nOn fait comme d'habitude ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　アレを　やらなきゃダメか…。",
+    "french": "Il faut vraiment\nqu'on fasse « ça »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　アレを　やらなきゃダメかな…。",
+    "french": "Il faut vraiment\nqu'on fasse « ça »… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "もちろんでござる！\nそれが[武士/ぶし]の[生/い]き[様/ざま]というもの！　[覚悟/かくご]！",
+    "french": "Bien sûr !\nC'est la vie d'un samouraï ! En garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　それがし　このあいだテレビで[見/み]た\n『ドーナツ』を[食/た]べに[来/き]たでござる！",
+    "french": "Oui ! Je suis venu goûter les « donuts »\nque j'ai vus l'autre jour à la télévision !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よもや　このような[食感/しょっかん]の[甘味/かんみ]があるとは…\nそれがし　[感動/かんどう]したでござる！",
+    "french": "Je n'aurais jamais cru qu'une douceur\npuisse avoir cette texture… J'en suis ému !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[武士/ぶし]もテレビを[見/み]るんだ…。",
+    "french": "Les samouraïs regardent la télé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[武士/ぶし]もテレビを[見/み]るのか…。",
+    "french": "Les samouraïs regardent la télé, alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[武士/ぶし]もテレビを[見/み]るのかよ…。",
+    "french": "Les samouraïs regardent la télé, sérieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "やろうか…！",
+    "french": "Allons-y… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　やろっか…。",
+    "french": "Bon, allons-y…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "やろうか…。",
+    "french": "Allons-y…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふっ！　[御仁/ごじん]も　[武士/ぶし]というものが\nわかってきたでござるね…　[覚悟/かくご]するでござる！",
+    "french": "Ha ha ha ! Vous commencez à comprendre\nl'esprit du samouraï… En garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4640.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]ち[武者/むしゃ]の[妖怪/ようかい]…\nどんな　[恐/おそ]ろしいやつが…！",
+    "french": "Un Yo-kai de samouraï déchu…\nIl doit être terrifiant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]を[引/ひ]き[締/し]めて\n[行/い]かなくっちゃ！",
+    "french": "Je dois rester\nsur mes gardes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川端/たつみかわばた]・[南/みなみ]の[河川敷/かせんじき]だね。\n[妖怪/ようかい]を[CR]サーチ[C]してみよう！",
+    "french": "Ce sont les berges sud d'Émerade.\nFaisons une [CR]recherche[C] de Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_4810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あのお[兄/にい]さん　なんか[苦/くる]しそうだよ！？",
+    "french": "Ce jeune homme\na l'air de souffrir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれって　やっぱり[妖怪/ようかい]のせいなのかな？\nとっても[苦/くる]しそうで　[心配/しんぱい]だね…。",
+    "french": "C'est encore un coup de Yo-kai ?\nIl a l'air de souffrir, ça m'inquiète…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれ？　<NAME_AKINORI_8>？",
+    "french": "Hein ? <NAME_AKINORI_8> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　まぶしい……！",
+    "french": "Ugh… C'est éblouissant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんの[美/うつく]しさが　まぶしすぎる…！！",
+    "french": "La beauté d'Iris est bien trop éblouissante… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うっ　うおおおおお！！",
+    "french": "Ou… ouaaaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっとー！\n<NAME_AKINORI_8>まで　たおれちゃったんですけど！？",
+    "french": "Hé… hé ! Voilà que <NAME_AKINORI_8>\ns'effondre aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くん！　[大丈夫/だいじょうぶ]？",
+    "french": "<NAME_AKINORI_8> ! Ça va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まさか　<NAME_AKINORI_8>まで\nとりつかれちゃったの…？",
+    "french": "Ne me dis pas que <NAME_AKINORI_8>\nest envoûté, lui aussi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔/ようま]レーダーに　[新/あたら]しい[反応/はんのう]が[出/で]たみたい。\n[CR2]さくらぎヒルズ[C]のほうね…　[行/い]ってみましょ！",
+    "french": "Le Détecteur Yo-kai capte un nouveau signal.\nDu côté de [CR2]la Corniche[C]… Allons voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うわっ！　あの[人/ひと]も　[座/すわ]りこんじゃってるよ！？\nしかも　なんかよくわかんないこと[叫/さけ]んでたし…！",
+    "french": "Ouah ! Cette personne aussi s'est effondrée !\nEt elle criait des trucs incompréhensibles… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんか　おかしいよ！\n[絶対/ぜったい]これ　[妖怪/ようかい]のせいだって！！",
+    "french": "Il y a un truc pas net !\nC'est forcément un Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あの[男/おとこ]の[人/ひと]から　[怪/あや]しい[気配/けはい]を[感/かん]じるね…。\n[妖怪/ようかい]ウォッチで　このあたりを[CR2]サーチ[C]してみよう！",
+    "french": "Je sens une présence suspecte autour de cet homme…\nFaisons une [CR2]recherche[C] avec la Yo-kai Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "もうっ　[何/なに]するのー！",
+    "french": "Hé, ça va pas, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "それは　こっちのセリフだよ！\n<NAME_AKINORI_8>を　[元/もと]に[戻/もど]してよ！",
+    "french": "C'est à moi de dire ça !\nRends-nous <NAME_AKINORI_8> comme avant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はあ…　アヤメさ～～～ん…\nあなたは　[十万年/じゅうまんねん]にひとりの[美少女/びしょうじょ]だぁ～！",
+    "french": "Haaa… Irriiiiis…\nTu es la beauté d'une génération sur cent mille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[知/し]らなーい！\nあたしはただ　ひとを[探/さが]してるだけなの！",
+    "french": "J'en sais rien, moi !\nJe cherche juste quelqu'un !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも　あなたの[影響/えいきょう]で　[最近/さいきん]いろんな[人/ひと]が\nおかしくなっちゃってるみたいなの。",
+    "french": "Mais à cause de toi,\nplein de gens se comportent bizarrement ces temps-ci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そんなこと[言/い]われても…\nあたし　あのひとに[会/あ]えるまでは　[帰/かえ]らないの…！",
+    "french": "Tu peux toujours dire ça…\nJe ne rentrerai pas tant que je ne l'aurai pas vu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　「あのひと」って\nあなた　だれかを[探/さが]しているの？",
+    "french": "Dis, « lui » ?\nTu cherches quelqu'un ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うん！\nあたし　[好/す]きなひとを[追/お]って　[人間界/にんげんかい]に[来/き]たの…！",
+    "french": "Oui !\nJe suis venue dans le monde humain pour suivre l'élu de mon cœur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]で　[出会/であ]ったひとでね\nと～っても　かっこいいの！",
+    "french": "Je l'ai rencontré dans le monde des Yo-kai,\net il est troooop beau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あのひとのことを　[考/かんが]えると…\nほわぁぁ　もうドキドキがおさまらないの～！！",
+    "french": "Quand je pense à lui…\nhaaa, mon cœur n'arrête plus de battre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[恋/こい]してるのね　キュンシー。",
+    "french": "Hi hi, tu es amoureuse,\nPâquerette.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　アヤメさんが[笑/わら]っているっ！\nあなたは[地上/ちじょう]に[舞/ま]い[降/お]りた[天使/てんし]…　いや[女神/めがみ]だ！！",
+    "french": "Ah, Iris sourit !\nTu es un ange descendu sur terre… non, une déesse !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うわっ　<NAME_AKINORI_8>が\nなんか　さらにひどくなったんですけど！",
+    "french": "Ouah, <NAME_AKINORI_8>\nest encore pire qu'avant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うーん　キュンシーの[感情/かんじょう]に\n[周/まわ]りのひとたちも　[影響/えいきょう]されちゃうのかしら…。",
+    "french": "Hmm, les gens autour d'elle sont peut-être\ninfluencés par les sentiments de Pâquerette…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "でも[最近/さいきん]　[妖魔界/ようまかい]で\nぱったり　[会/あ]えなくなっちゃって…",
+    "french": "Mais ces derniers temps,\nje ne le croise plus du tout dans le monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]で[見/み]かけたって　ともだちが[教/おし]えてくれて\nそれであたし　あのひとを[探/さが]しに[来/き]たの！",
+    "french": "Une amie m'a dit qu'elle l'avait vu dans le monde humain,\nalors je suis venue le chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "でも　[人間界/にんげんかい]なんてぜんぜん[知/し]らないし\n[迷子/まいご]になっちゃって…　[困/こま]ってたの。",
+    "french": "Mais je ne connais rien au monde humain,\nje me suis perdue… et je ne sais plus quoi faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　おねがい！\nあのひとを[探/さが]すのを　[手伝/てつだ]ってほしいの！",
+    "french": "Dis, s'il te plaît !\nAide-moi à le retrouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あのひとに[会/あ]って　この[想/おも]いを[伝/つた]えないと\nもう[自分/じぶん]じゃ　どうにもできないの～！",
+    "french": "Il faut que je le voie pour lui avouer mes sentiments,\nsinon je ne vais pas tenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ど　どうする…？",
+    "french": "Qu… qu'est-ce qu'on fait… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "このままじゃ　<NAME_AKINORI_8>も[使/つか]い[物/もの]にならないし\nキュンシーを　[手伝/てつだ]ってあげよっか？",
+    "french": "Sinon, <NAME_AKINORI_8> ne nous servira à rien…\nOn aide Pâquerette ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "わあ！　ありがとうなの！",
+    "french": "Ouah ! Merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　あのひとを[見/み]かけたっていう[場所/ばしょ]に\nあたしを　[連/つ]れていってほしいの！",
+    "french": "Euh… J'aimerais que vous m'emmeniez\naux endroits où on l'a aperçu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "まずは　このあたりにある[小学校/しょうがっこう]に[行/い]きたいの！",
+    "french": "D'abord, je veux aller\nà l'école primaire du coin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "それって　たぶんケースケの[通/かよ]ってる\n[CR2]さくら[元町第一小学校/もとまちだいいちしょうがっこう][C]のことね！",
+    "french": "Ce doit être [CR2]l'école primaire n° 1 de Granval du Passé[C],\ncelle où va Nolan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　さがしに[行/い]ってみましょ！",
+    "french": "Allez ! Allons le chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6300.cfg.bin",
+        25
+      ]
+    ]
+  }
+]

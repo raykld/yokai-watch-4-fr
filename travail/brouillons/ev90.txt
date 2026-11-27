@@ -1,0 +1,206 @@
+# Scènes ev90 — séquence de démo (Alizée, Thomas, Bruno) et conseils de combat
+# ナツメ = Alizée ; トウマ = Thomas ; アキノリ = Bruno ; マナミ = Maud ; 人体模型 = mannequin anatomique (Morgan'ique)
+# 妖怪ウォッチエルダ = Yo-kai Watch Ancestrale ; 鬼の手 = Bras oni ; めだまん坊 = Globulœil
+
+@ev90_0100
+0 Hi hi, à partir de demain,\nce sont enfin les vacances d'été tant attendues !
+1 Qu'est-ce que je fais en premier ?\nRien que d'y penser, c'est trop bien ♪
+2 Hm ? Un message de Bruno… ?\nQu'est-ce qu'il veut ?
+3 Aaah, j'avais oublié !\nL'enquête sur les « affaires étranges » !!
+@ev90_0200
+0 Dis, Alizée.\nPour l'enquête d'aujourd'hui…
+1 Pardon ! Je viens juste de m'en souvenir !\nEt on se retrouve où, déjà… ?
+2 Quoi, t'as oublié ?\nOn se retrouve au [CR]Parc Oval[C] !
+3 Moi, j'arriverai un peu en retard,\nalors rejoins d'abord Thomas !
+@ev90_0300
+0 Alizée, tu peux venir vite ?\nIl y a une urgence !
+1 On n'a pas beaucoup de temps.\nViens le plus vite possible !
+2 Hé ! Qu'est-ce qui se pas…\n… et il a déjà raccroché !
+3 Alizée ! Le parc où vous devez aller,\nvérifiez-le sur la [CR]mini-carte[C] !
+@ev90_0400
+0 Thomas ! Qu'est-ce qui se passe ?!\nUne urgence… ?!
+1 Je voudrais que tu m'aides à protéger\ncette petite… Maud.
+2 Quelqu'un n'arrête pas de me fixer.\nQuand je joue dehors comme à la maison, tout le temps…
+3 Ma Yo-kai Watch a fortement\nréagi en présence de Maud…
+4 Donc c'est un coup de Yo-kai !\nOui ! C'est peut-être bien une urgence… !!
+5 Cette présence… !\nIl est encore tout près, on dirait.
+6 Alizée, trouve l'endroit où se cache le Yo-kai\navec ton Détecteur Yo-kai !
+7 D'accord, je vais essayer !!
+8 Trouvé… ! Il est là !!
+9 Bien, laisse-moi faire maintenant !\nOccupe-toi de Maud.
+@ev90_0500
+0 Je sais que tu es là !\nAllez, sors de là !
+1 Qu… C'est un mannequin anatomique !!\nPourquoi Maud… ?!
+2 Kya, on me voit tout entier !\nT… toi… je ne te pardonnerai pas !!
+@ev90_0600
+0 Bravo, Thomas !\nOn peut souffler !!
+1 Oui, c'est grâce à tout le monde.\nEn tout cas, heureusement que tout va bien.
+2 Ah !\nIl s'est enfui ?!
+3 Ce Yo-kai… !\nDis, attends un peu !!
+4 Maud aussi ?! Où tu vas ?!
+5 Elle connaissait peut-être\nle Yo-kai de tout à l'heure… ?
+6 Peut-être… Mais pour l'instant,\nil faut suivre Maud !
+@ev90_0700
+0 Le Yo-kai de tout à l'heure est parti\nvers [CR]l'école primaire de Granval[C].
+1 J'ai un mauvais pressentiment.\nThomas, dépêchons-nous !
+@ev90_0800
+0 Ah, je l'ai trouvé !
+1 Attends, Alizée !\nQuelque chose cloche… !
+@ev90_1050
+0 C'est… la forme Crépuscule ?!\nQuelle taille… !!
+1 Quelle énergie Yo-kai incroyable…\nMais pour l'instant, il faut se battre !
+@ev90_1100
+0 Bravo, Thomas !\nL'affaire est réglée !!
+1 Quoi, c'est déjà résolu ?!\nEt mon heure de gloire, alors ?
+@ev90_1200
+0 Mau… Maud… pardon.\nÀ cause de moi, tu as eu peur…
+1 Non, c'est plutôt moi…\nJ'avais oublié quelque chose de très important.
+2 Hein… ?
+3 Tu es le mannequin anatomique\nde la salle de sciences… c'est ça ?
+4 Après l'école, quand j'étais toute seule et triste,\ntu restais près de moi et tu m'écoutais sans rien dire…
+5 Je… je m'en suis souvenue.
+6 Que tu es un « ami » très précieux…
+7 Ouin… Maud…\nMerci…
+8 Hein ? La Yo-kai Watch Ancestrale…
+9 réagit à quelque chose… ?!
+@ev90_2000
+0 Tu es…
+1 Se pourrait-il…
+
+@ev90_3100
+0 Il s'est passé quelque chose au parc ?\nIl faut vite rejoindre Thomas !
+@ev90_3200
+0 Je n'ai rien à faire par ici pour l'instant…\nIl faut examiner cette énergie Yo-kai suspecte !
+@ev90_3300
+0 Thomaaas ! Le signal suspect\nn'est pas par là !
+@ev90_3400
+0 Il y a un signal d'énergie Yo-kai tout près !\nFais attention en cherchant, Thomas !
+@ev90_3500
+0 Pas le temps de faire un détour…\nSuivons Maud !
+@ev90_3600
+0 Un fort signal d'énergie Yo-kai vient de l'école… !\nThomas, allons voir !!
+
+@ev90_5000
+0 Grr… ?\nQuelque chose… est tombé… ?
+1 Hmm ?! On dirait que quand on l'attaque,\n[CR]ses organes tombent[C] !
+@ev90_5100
+0 Un poumon est tombé ! Visons\nl'autre aussi !!
+@ev90_5110
+0 Ouah ! Un [CR]poumon[C] est tombé ?!\nC'est grand, quand même…
+@ev90_5130
+0 C'est un [CR]poumon[C] qui est tombé… !\nIl est aussi bleu que ça… ?
+@ev90_5200
+0 Le foie est tombé ! Mais lui,\nil n'a toujours pas l'air de tomber… !
+@ev90_5210
+0 Le [CR]foie[C] est tombé ! L'adversaire\na encore de l'énergie, on dirait… !
+@ev90_5230
+0 Le [CR]foie[C] est tombé !!\nÇa va lui faire une crise de foie… ha !
+@ev90_5300
+0 Ça, c'est le diaphragme… c'est ça ?\nJe n'en suis pas trop sûr…
+1 Il a même ce genre d'organe…\nC'est bien un mannequin anatomique… !
+@ev90_5310
+0 Un truc bizarre est tombé !\nAh, le [CR]diaphragme[C]… ?!
+1 Il paraît que c'est lui qui se contracte\nquand on a le hoquet.
+@ev90_5330
+0 Qu'est-ce qui vient de tomber ?!\nHm… On appelle ça le [CR]diaphragme[C] !
+@ev90_5400
+0 Bien, l'estomac est parti !\nC'est bien parti !!
+@ev90_5410
+0 Ah, l'[CR]estomac[C] est tombé !\nIl a bien la forme que j'imaginais !
+@ev90_5430
+0 Oh là !\nL'[CR]estomac[C] est tombé !
+1 Il n'y a pas un trésor dedans ?\nUn trésor d'acidité ! Ha ha ha !
+@ev90_5500
+0 Ça, c'est le gros intestin… Même sur un mannequin,\nça me met un peu mal à l'aise…
+@ev90_5510
+0 Le [CR]gros intestin[C] est tombé… ?!\nOuah, qu'il est loooong !
+@ev90_5530
+0 Le [CR]gros intestin[C] est tombé !\nHm ! Il est tout tortillé !!
+@ev90_5600
+0 L'intestin grêle est tombé !\nContinuons comme ça !!
+@ev90_5610
+0 L'[CR]intestin grêle[C], c'est fait !!\nOn y est, continuons comme ça !!
+@ev90_5630
+0 Vous avez vu, Alizée ?\nOn a récupéré l'[CR]intestin grêle[C] !!
+@ev90_5700
+0 Je le vois !\nC'est son point faible… !!
+1 Bien… J'ai ma cible !\nJe vais [CR]l'attirer[C] vers moi !
+@ev90_5710
+0 Ça, c'est son [CR]cœur[C]… ?!\nC'est forcément son point faible, non ?!
+1 Dis, dis, ce [CR]cœur[C],\non ne peut pas l'[CR]aspirer[C] ?!
+@ev90_5720
+0 Thomas ! On a réussi !\nLe point faible de l'ennemi est à découvert !
+1 Ce [CR]cœur[C], on pourrait\npeut-être l'[CR]aspirer[C] ?
+@ev90_5730
+0 Bravo, Thomas !\nLe point faible de l'ennemi est à découvert !!
+1 Allez, son [CR]cœur[C]…\non pourrait l'[CR]aspirer[C], non ?!
+@ev90_5800
+0 Mon [CR]cœur[C]… !!\nVous, ne le touchez surtout pas !
+1 Mon [CR]cœur[C], surtout…\nsurtout, ne l'[CR]attaquez[C] pas !!
+@ev90_6000
+0 Oh ! Des larmes qui coulent de ses yeux ?!\nSon œil… ne sort pas un peu ?
+1 Cet [CR]œil[C], on pourrait\npeut-être l'[CR]aspirer[C]… ?
+@ev90_6100
+0 Mais… c'est incroyable !\nUn [CR]Globulœil[C] plein d'énergie vient de naître !
+1 [CR]C'est forcément son point faible[C] !!\nPoursuivons-le et battons-le !
+
+@ev90_7000
+1 [CR]Maintenez[C] [$btn_r04_s03] vers l'ennemi\npour aspirer ses PM !
+@ev90_7100
+0 Thomas ! C'est le moment\ndu [CR]Conversprit avec Fudo-Myou[C] !
+1 [CR]Appuyez en même temps sur [$btn_r03_s03] et [$btn_r01_s03][C]\npour libérer ce pouvoir, yo !
+@ev90_7200
+1 Appuyez encore en même temps sur [$btn_r03_s03] et [$btn_r01_s03]\npour déclencher l'[CR]« Égruge foudroyant »[C] !
+@ev90_7300
+0 Le « Bras oni » est là !!\nVos [CR]attaques[C] [$btn_r03_s03] sont renforcées !
+@ev90_7400
+0 Les attaques ennemies font mal, yo !\nAvec [$btn_r02_s03], faites une roulade pour [CR]esquiver[C] !
+@ev90_7500
+0 En tout cas,\nbattez tous les ennemis !
+@ev90_7600
+0 Allez ! Combattons\naux côtés des Yo-kai !
+1 Avec [$btn_r03_s03], utilisez le [CR]Poing magique[C] !\nAttaquez à fond, yo !
+@ev90_7610
+0 Avec [$btn_r06_s03], déclenchez une [CR]« technique »[C] !\nC'est une attaque puissante !
+1 Chaque pression sur [$btn_r05_s03]\n[CR]change[C] de « technique » !
+@ev90_7620
+1 Il est conseillé de changer\nen s'éloignant un peu de l'ennemi !
+@ev90_7700
+0 Pour bien viser un ennemi,\nutilisez le [CR]« ciblage »[C] avec [$btn_l06_s03] !
+1 En maintenant [$btn_l06_s03], appuyez sur [$btn_r01_s03]\npour lancer une [CR]épingle de ciblage[C] !
+2 Vos Yo-kai alliés concentreront\nleurs attaques sur une seule cible !
+
+@ev90_8000
+0 Un adversaire coriace…\nIl faut rester concentré !
+@ev90_8010
+0 Quel ennemi coriace…\nFais attention, Thomas !
+@ev90_8020
+0 Attention, Thomas, yo !\nÉvitez les attaques ennemies !
+@ev90_8030
+0 Ça va, Thomas ?!\nL'ennemi est costaud… !
+@ev90_8100
+0 Mes amis sont en danger… !\nJe viens vous aider ! Tenez bon !
+@ev90_8110
+0 Ça va, tout le monde ?!\nThomas, soigne-les !
+@ev90_8120
+0 Vos amis sont en danger, yo !\nSoignez-les !
+@ev90_8130
+0 Nos amis sont en danger !\nThomas, je compte sur toi pour les soigner !
+@ev90_8200
+0 C'est le moment !\nJe vais placer mon Amultime !!
+@ev90_8210
+0 L'Amultime est prêt !\nVas-y à fond !!
+@ev90_8230
+0 Bien, maintenant !!\nPlace ton Amultime !!
+@ev90_8300
+0 Tout le monde, éloignez-vous de lui !\nIl prépare quelque chose !
+@ev90_8310
+0 Éloignez-vous de l'ennemi !!\nUne attaque terrible arrive !!
+@ev90_8320
+0 Esquivez !!\nUne attaque dangereuse arrive !
+@ev90_8330
+0 Mauvais, esquivez !!\nSon attaque arrive !!
+@ev90_9999
+0 Test 2
+1 Test de texte long test de texte long
+2 Test Thomas

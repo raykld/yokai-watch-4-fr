@@ -1,0 +1,141 @@
+# Scènes ev91 — séquence d'introduction (démo avec Nathan) et combat final de démo
+# ケータ = Nathan ; ひも爺 = Granpapéti ; おおもり山 = Mont Sylvestre ; ご神木 = arbre sacré ; ミツマタノヅチ = Triptyk
+# ミンナヘンゲ = Métamorphose générale ; 友情アツメール = Récolte-Amitié ; 摩天・空亡 = Mavrilyos céleste ; ヒカリオロチ = Luminoct
+
+@ev91_0200
+0 Nathan, Nathan !\nIl fait un temps magnifique ! Sortons !
+1 Ohhh, il fait trop chaud dehors, j'ai pas envie…
+2 Nyan… Moi aussi, je veux rester\nà paresser dans la chambre fraîche, nyan…
+3 Ce sont les vacances d'été, voyons ! Hein !\nAllez, en route, yo !
+@ev91_0300
+0 Ouah ! Il y a un truc !\nC'est… un chien, non ? Il brille, non ?
+1 Qu… c'est quoi, ce truc, nyan !\nVa-t'en, nyan !!
+2 Cette allure… ce serait un fantôme ?!\nSuivons-le !
+@ev91_0400
+0 J'ai faim ! Pourtant, j'ai mangé cent onigiri !\nJ'ai tellement faim que je vais devenir fou !!
+1 Ouah ! Ce gars est bizarre !\nMais cette sensation, ça faisait longtemps… se pourrait-il… !
+2 Oui, c'est évidemment ça !\nNathan ! C'est sans aucun doute un coup de Yo-kai !
+3 Ce chien… serait venu\nnous prévenir pour ce jeune homme ?
+4 Oui, c'est possible ! Allez, Nathan !\nFaites une recherche avec la Yo-kai Watch !
+5 La recherche, c'est avec [$btn_l06_s00] !\n[CR2]Maintenez[C] [$btn_l06_s00] et regardez autour de vous !
+@ev91_0500
+0 J'ai faiiim ! J'ai le ventre vide…
+1 C'était bien Granpapéti !\nIl envoûtait ce jeune homme !
+2 Nathan ! Donnons-lui une petite leçon\net chassons-le !
+@ev91_0600
+0 J'ai faim…
+1 Pfiou, affaire réglée, yo !\nCe jeune homme va redevenir normal !
+2 Ce chien est encore parti quelque part, nyan.
+3 Il veut peut-être qu'on le suive.
+4 Quel petit chien mystérieux.\nEn tout cas, suivons-le !
+@ev91_0700
+0 Hé, hé, Nathan !\nCe petit chien est là-bas… !
+1 Nyan… C'est par là que ça l'intrigue, nyan ?
+2 Du côté du Mont Sylvestre…\nBon, allons voir !
+@ev91_0800
+0 Il veut qu'on mette de l'argent dans le tronc des offrandes ?\nMais j'ai pas d'argent sur moi…
+1 Quel chien embêtant, nyan.\nAu fait, il est où, Whisper, nyan ?
+2 Au secoooours !!!
+3 Hein ! Whisper… ?!
+@ev91_1000
+0 Ah, il est parti vers l'arbre sacré…\nIl y a encore quelque chose, peut-être ?
+1 Je ne veux plus me faire manger, moi !!
+@ev91_1100
+0 Oh… ? Il y a quelque chose.
+1 Une porte… peut-être ?\nÇa fait une sensation étrange…
+@ev91_2000
+0 Ouaaah !\nIl n'y a pas un seul brin d'herbe !
+1 Ce serait…\nle fameux « désert » ?
+2 Frangin…\nici, c'est la cour d'une école primaire.
+3 J… je le savais, moi aussi !\nC'était juste pour tester Komajiro… !
+4 C'est bien mon frangin !
+@ev91_3000
+0 Ce n'est pas par là\nque le petit chien nous appelle !
+@ev91_5000
+0 Hein ?! Mon vélo !\nC'est vrai, je l'avais laissé là…
+1 N'oubliez pas un objet aussi important !\nEn tout cas, ce sera plus facile de se déplacer !
+2 Tu peux maintenant rouler à vélo !\nAppuie sur [$btn_l03_s00] pour monter dessus.
+@ev91_6100
+2 Contre un adversaire qui fuit très vite,\nles [CR]attaques à distance[C] sont recommandées !
+@ev91_6200
+0 Cet œil est dangereux, yo !\nConcentrons nos attaques sur l'œil !
+1 Vous pouvez changer de cible\navec [$btn_l04_s00][$btn_l01_s00] !
+@ev91_6300
+0 Bravo, Nathan !\nGros dégâts à Triptyk !
+@ev91_6500
+1 [CR]Maintenez[C] [$btn_r06_s00] vers l'ennemi\npour aspirer ses PM !
+@ev91_6600
+0 Nathan ! C'est le moment\nde l'[CR]Amultime « Métamorphose générale »[C] !
+1 Appuyez [CR]en même temps[C] sur [$btn_r03_s00] et [$btn_r01_s00]\npour libérer le pouvoir de la Watch, yo !
+@ev91_6700
+0 Les attaques ennemies font mal, yo !\nAvec [$btn_r02_s00], vous pouvez [CR]esquiver[C] vite !
+@ev91_6800
+0 Tout le monde en [CR]Éveil[C], yo !!\nAttaque générale à pleine puissance !
+@ev91_6900
+0 Allez ! Le combat commence, yo !\n[CR]Attaquez[C] avec [$btn_r04_s00] ou [$btn_r03_s00] !
+1 Appuyez sur [$btn_l02_s00][$btn_l03_s00] pour [CR]changer[C]\net combattre avec d'autres Yo-kai !
+@ev91_7000
+0 Chaque pression sur [$btn_r05_s00] [CR]change[C]\nla « technique » de [$btn_r03_s00] !
+@ev91_7100
+0 Il y a sûrement des amis\nqui jouent dehors !
+1 Promenons-nous un peu partout\npour les chercher ♪
+@ev91_7200
+0 Ce chien lumineux, qu'est-ce que c'est…
+1 Ce n'est pas un chien ordinaire !\nSuivons-le pour en avoir le cœur net !
+@ev91_7300
+0 Waaah ! C'est quoi ce Yo-kai !\nIl fait peur !!
+1 Moi, il m'a avalé\nd'une seule bouchée !!
+2 Il t'a recraché parce que\nt'avais mauvais goût, nyan !
+@ev91_7400
+0 C'était moins une !!\nC'était quoi, ce truc ?!
+1 On aurait dit Triptyk,\nmais… c'était différent, non… ?
+2 On l'a battu, c'est ce qui compte, nyan !\nGrande victoire pour moi, nyan !
+@ev91_8000
+0 Aaah ! Nathan !!\nReprenez-vous !!
+@ev91_8100
+0 Attention, Nathan !!\nÉvitez bien les attaques ennemies !
+@ev91_8300
+0 Au secouuuurs !!!\nVous êtes changé en pierre !!
+1 [CR]Appuyez sur plein de boutons[C]\npour vous libérer plus vite de la pétrification !
+@ev91_8400
+0 Le boss faiblit !\nEncore un petit effort, yo !!
+@ev91_8500
+0 Ouais !!\nOn a gagné, tout le monde !!
+@ev91_8600
+0 Oh ! L'Amultime est prêt !\nFrappons un grand coup !
+@ev91_9900
+0 Hein… ! Le Bingo-kai de l'arbre sacré\nest en train de briller ?!
+1 Hmm… ! On dirait que…\nen réponse au péril du monde…
+2 l'arbre sacré veut nous prêter\nsa force, yo !
+3 Maintenant, avec l'[CR]Absorption magique[C] sur le Bingo,\non peut appeler des Yo-kai, yo !
+@ev91_9910
+0 Vous avez besoin de ma force ?\nHmpf ! Bon, d'accord !
+1 Ce monde enveloppé de ténèbres,\nje vais le faire briller de mille feux !
+2 Oh, vous avez besoin de ma force ?\nTant pis, je vous la prête.
+3 Allez ! Je vais vous gonfler à bloc !\nVictoriaaaaaan !
+4 Vous avez l'air en difficulté ?\nFranchement, quels enfants…
+5 Je vais vous donner un coup de main\net vous prêter renfort !
+6 De toute façon, je suis le mauvais tirage…\nMais moi aussi… Bon sang !
+@ev91_9920
+1 L'[CR]aura de Mavrilyos céleste[C]\na un peu faibli, yo !
+2 C'est pas fini ! Prends ça !\nIlluminatiooooon !
+@ev91_9930
+0 La [CR]Yo-kai Watch[C] brille énormément !\nSe pourrait-il que… !
+1 Il se pourrait bien, yo !\nCette impression que la force se rassemble…
+2 Les Yo-kai de tout le pays\nveulent aussi vous prêter leur force, on dirait !
+@ev91_9940
+0 L'[CR]Absorption magique[C]\na été incroyablement renforcée…
+1 et elle est devenue une nouvelle technique,\n[CR]Récolte-Amitié[C], yo !
+2 [CR]Maintenez[C] [$btn_r06_s00]\npour rassembler la force de l'amitié !
+@ev91_9950
+0 La lumière se rassemble de plus en plus… !\nC'est ça, la lumière de l'amitié ?!
+1 Force de l'amitié entièrement chargée !\nEnchaînons d'un coup !
+2 Maintenant, vous devriez pouvoir utiliser\nles [CR]Amultimes[C] [CR]autant de fois que vous voulez[C] !
+3 Incroyable… ! C'est ça, la force de l'amitié…\nJ'ai l'impression de pouvoir tout faire !
+4 Tout le monde nous prête sa force,\ncette bataille, on doit absolument la gagner !
+5 Oui, pour ce monde\net pour tous ceux qui croient en nous !
+6 Peu importe l'époque ou le lieu…\nNous sommes… amis !
+7 Devant nous, les Grands Détectives Yo-kai,\naucun ennemi ne tient !
+8 Oui ! Allez, tout le monde !\nBattons-le !!
+@ev91_9960
+0 Créatures fragiles…\nprosternez-vous devant ma puissance !

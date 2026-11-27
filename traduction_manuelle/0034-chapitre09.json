@@ -1,0 +1,662 @@
+[
+  {
+    "source": "あれは…！",
+    "french": "Ce sont… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]に[取/と]り[込/こ]まれた[魂/たましい]だ。\n[恐怖/きょうふ]や[恨/うら]みから[解放/かいほう]され　みな　[元/もと]の[体/からだ]へと[戻/もど]る…。",
+    "french": "Les âmes absorbées par Mavrilyos.\nLibérées de la peur et de la rancœur, elles retournent toutes dans leur corps…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ　なんと[礼/れい]を[言/い]うべきか。",
+    "french": "Détectives Yo-kai, comment vous remercier ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちは　[人間/にんげん]の[魂/たましい]だけでなく\n[我/わ]が[息子/むすこ]をも[闇/やみ]から[救/すく]ってくれた。",
+    "french": "Vous avez sauvé les âmes humaines,\nmais aussi mon fils des ténèbres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "『エンマ』を[救/すく]うために　やってきたという\nお[前/まえ]たちの[言葉/ことば]…　それはまことのモノであったな。",
+    "french": "Vous disiez être venus pour sauver « Enma »…\nC'était donc la vérité.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ああ　こいつらがいなければ　オレは[戻/もど]れなかった。\nそれと…",
+    "french": "Oui, sans eux, je ne serais pas revenu.\nEt aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[親父/おやじ]…　すまなかった。",
+    "french": "Père… je suis désolé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "アンタの[言/い]う『[真/しん]の[王/おう]』ってヤツがどういうモノか\nオレは　ようやくわかった[気/き]がするよ。",
+    "french": "Ce que tu appelles un « vrai roi »…\nj'ai enfin l'impression de comprendre ce que c'est.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]よ　[我/わ]が[息子/むすこ]よ…。",
+    "french": "Lux, mon fils…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…！！",
+    "french": "Daniel… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　ククリ[姫/ひめ]に[貸/か]してもらった[命/いのち]を\n[返/かえ]すときがきたみたいだな。",
+    "french": "On dirait que le moment est venu de rendre\nla vie que m'a prêtée la Princesse Clover.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]の[魂/たましい]は　[生/う]まれ[変/か]わりの[流/なが]れに[取/と]り[込/こ]まれ…\nまた　[新/あら]たな[生/せい]を[受/う]けることになる。",
+    "french": "Ton âme va rejoindre le cycle des renaissances…\net recevra une nouvelle vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　せっかく[戻/もど]ってきたのに！\nいっしょに　さくら[元町/もとまち]に[帰/かえ]ろうよ　イツキ！！",
+    "french": "Non… Tu viens à peine de revenir !\nRentre avec nous à Sakura Motomachi, Daniel !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]いな…　けど　[姉/ねえ]ちゃんが　あの[町/まち]に\nもどってきたんなら　オレはそれで[充分/じゅうぶん]だ。",
+    "french": "Désolé… Mais si ma sœur est revenue\ndans cette ville, ça me suffit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "でも　もうお[別/わか]れなんて…。",
+    "french": "Mais se dire adieu maintenant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[心配/しんぱい]すんなって！\nオレは　[絶対/ぜったい]に[生/う]まれ[変/か]わってやる！",
+    "french": "Ne t'inquiète pas !\nJe vais renaître, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "「エンマになって　[未来/みらい]を[救/すく]う」って\nお[前/まえ]らに　[約束/やくそく]したからな！",
+    "french": "Je vous ai promis\nde « devenir Enma et sauver l'avenir » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…　[離/はな]れてても\nオレたちはずっと　ともだちだよな？",
+    "french": "Daniel… Même loin l'un de l'autre,\non restera toujours amis, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ああ　オレたちは[永遠/えいえん]にともだちだ。",
+    "french": "Oui, on sera amis pour toujours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]で[待/ま]ってるぜ。\nじゃあな　[親友/しんゆう]…。",
+    "french": "Je t'attends dans le futur.\nSalut, mon meilleur ami…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "いっちゃった…。",
+    "french": "Il est parti…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ　あの[魂/たましい]は[今再/いまふたた]び\n[新/あら]たな[生/せい]を[受/う]けるため　[旅立/たびだ]っていった。",
+    "french": "Détectives Yo-kai, cette âme est partie\npour recevoir une nouvelle vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[生/う]まれ[変/か]わるまでに　どれだけ[年月/ねんげつ]がかかるかは\n[誰/だれ]にも[知/し]ることはできん。",
+    "french": "Nul ne peut savoir combien d'années\nil faudra avant qu'elle renaisse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "だが　あの[者/もの]はきっと\nお[前/まえ]たちの[約束/やくそく]を[果/は]たすために　[戻/もど]ってくるだろう。",
+    "french": "Mais il reviendra sûrement\npour tenir la promesse qu'il vous a faite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[大王様/だいおうさま]…。",
+    "french": "Votre Majesté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]よ…　[次/つぎ]に[生/う]まれるときこそ\n『[真/しん]の[王/おう]』に　なるのだぞ…。",
+    "french": "Lux… La prochaine fois que tu naîtras,\ndeviens un « vrai roi »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "イツキは[絶対/ぜったい]に　ここに[来/く]るよ…。",
+    "french": "Daniel viendra ici, c'est sûr…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]はきっと[戻/もど]ってくる　そうだろ…？",
+    "french": "Tu vas revenir, j'en suis sûr… pas vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よう…　ひさしぶりだな。",
+    "french": "Salut… Ça fait longtemps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ずいぶん[待/ま]たせちまったな　[親友/しんゆう]。",
+    "french": "Je t'ai fait drôlement attendre, mon meilleur ami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いや　お[前/まえ]にとっては[一瞬/いっしゅん]だったか。",
+    "french": "Non, pour toi, ça n'a duré qu'un instant, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…　なんだな…？",
+    "french": "Daniel… C'est bien toi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　[戻/もど]ってきたぜ！",
+    "french": "Oui… Je suis revenu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "すすすすすごいでうぃす～～！！\nエンマ[様/さま]　[大/だい]・[復/ふっ]・[活/かつ]です～～～！！",
+    "french": "C'est in-in-incroyable !!\nLe grand re-tour du seigneur Enma !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "でもでも　イツキだけど　エンマ[様/さま]で…\nな　なんか　[混乱/こんらん]するニャ～ン！！",
+    "french": "Mais, mais, c'est Daniel, et c'est le seigneur Enma…\nJe m'y perds, miaou !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "フッ　どっちでも　[好/す]きな[方/ほう]で[呼/よ]べばいいさ。",
+    "french": "Hé, appelez-moi comme vous voulez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　オレの[魂/たましい]を[救/すく]ってくれたこと\nオレは[忘/わす]れずに　ここまでやってきた…。",
+    "french": "Je n'ai jamais oublié que vous aviez sauvé mon âme,\net c'est ce qui m'a mené jusqu'ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうな　[妖怪探偵団/ようかいたんていだん]。",
+    "french": "Merci, détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]にすんなって！\nオレたち　ともだちだろ？",
+    "french": "T'inquiète pas pour ça !\nOn est amis, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]たちが　[正/ただ]しい[歴史/れきし]を[取/と]り[戻/もど]したことで\nオレは[無事/ぶじ]に　[復活/ふっかつ]できた。",
+    "french": "… Comme vous avez rétabli le vrai cours de l'histoire,\nj'ai pu revenir sain et sauf.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だが　すまない。　ヤツが[復活/ふっかつ]したという[事実/じじつ]は\nどんなに[手/て]を[尽/つ]くしても　[変/か]えられなかった。",
+    "french": "Mais je suis désolé. Le fait que lui soit revenu,\nje n'ai pas pu le changer, malgré tous mes efforts.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]は…　まだ[生/い]きている。",
+    "french": "Mavrilyos… est toujours en vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ヤツは　[閻魔武闘会/えんまぶとうかい]で[敗北/はいぼく]したあと\n『[世界/せかい]を[超/こ]える[力/ちから]』で　[他/ほか]の[世界/せかい]に[逃/に]げのびたのだ。",
+    "french": "Après sa défaite au tournoi d'Enma,\nil s'est enfui dans un autre monde grâce à son « pouvoir de traverser les mondes ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "せっかく[倒/たお]したのに　そんなのってアリなの！？",
+    "french": "On l'a battu, et il s'en sort comme ça ?!\nC'est pas juste !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "くそっ…　どう[考/かんが]えても　オレたちに\n[勝/か]ち[目/め]なんてないじゃないか！",
+    "french": "Bon sang… Quoi qu'on fasse,\non n'a aucune chance de gagner !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　なにを[弱気/よわき]になってるんだ？",
+    "french": "Hé, hé, pourquoi tu perds courage ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]はここに　[妖怪探偵団/ようかいたんていだん]がそろった。\nこれほど[困難/こんなん]に[強/つよ]いチームは　[他/ほか]にないと[思/おも]うがな。",
+    "french": "Les détectives Yo-kai sont tous réunis ici.\nJe ne crois pas qu'il existe une équipe plus solide face aux difficultés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "「[探偵団/たんていだん]に　[解決/かいけつ]できない[事件/じけん]はない！」…でしょ？\n[自信/じしん][持/も]とうよ　<NAME_AKINORI_8>[団長/だんちょう]っ。",
+    "french": "« Il n'y a pas d'affaire que les détectives ne puissent pas résoudre ! »… C'est ça, non ?\nAie confiance, chef <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そうだな…　まだ　あきらめるには[早/はや]い！\nオレたちの[力/ちから]　[空亡/そらなき]に[見/み]せつけてやらないとな！！",
+    "french": "C'est vrai… Il est trop tôt pour abandonner !\nOn va montrer notre force à Mavrilyos !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "エンマ　[今/いま]　[空亡/そらなき]はどこにいるの？\nオレたちも　いっしょに[戦/たたか]うよ！！",
+    "french": "Enma, où est Mavrilyos, maintenant ?\nOn va se battre avec toi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[空亡/そらなき]がいる[場所/ばしょ]…　それは…",
+    "french": "Oui. Là où se trouve Mavrilyos… c'est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　この[時代/じだい]の[妖魔界/ようまかい]だ！！",
+    "french": "Dans le monde des Yo-kai de cette époque !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "な　なんですと～～！！",
+    "french": "Qu… Quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[奴/やつ]は　[閻魔武闘会/えんまぶとうかい]で　[大量/たいりょう]の[魂/たましい]を[失/うしな]ったあと…\n[新/あら]たな[力/ちから]を[求/もと]めて　[再/ふたた]びこの[時代/じだい]に[戻/もど]ったのだ。",
+    "french": "Après avoir perdu énormément d'âmes au tournoi d'Enma…\nil est revenu à cette époque en quête d'un nouveau pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　ぬらりとカイラが[食/く]い[止/と]めているが…\n[急/いそ]がねば　[妖魔界/ようまかい]の[全/すべ]てが　ヤツに[支配/しはい]されるだろう。",
+    "french": "Zazel et Ananta le retiennent pour l'instant…\nmais si on ne se dépêche pas, tout le monde des Yo-kai tombera sous sa domination.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そんなこと　[絶対/ぜったい]にさせない…！",
+    "french": "Je ne le laisserai jamais faire… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "よし　オレたちの[手/て]で　[妖魔界/ようまかい]を[救/すく]おう！！",
+    "french": "Bon, sauvons le monde des Yo-kai de nos propres mains !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "みんな　ありがとう…！！",
+    "french": "Merci, tout le monde… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "イツキ！　いっしょに　[空亡/そらなき]を[倒/たお]そう！",
+    "french": "Daniel ! Battons Mavrilyos ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああ　よろしく[頼/たの]むぜ　[親友/しんゆう]！！",
+    "french": "Oui, je compte sur toi, mon meilleur ami !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        21
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1377 @@
+[
+  {
+    "source": "[私/わたし]の[目/め]が　[黒/くろ]いうちは\n<NAME_NATSUME_8>さんに　[手出/てだ]しをさせない！",
+    "french": "Tant que je serai là,\npersonne ne touchera à <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい…！",
+    "french": "Magnifique… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "その[強/つよ]さ！　そのムキムキ[具合/ぐあい]！\n[正義/せいぎ]の[心/こころ]と[全身/ぜんしん]タイツ！　キミの[力/ちから]は[本物/ほんもの]だ！",
+    "french": "Cette force ! Ces muscles !\nCe sens de la justice et cette combinaison intégrale ! Ta force est réelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーくん！　もしキミが[良/よ]ければ\n[我/わ]がヒーローチームに[入/はい]ってくれないか！",
+    "french": "Typ ! Si tu le veux bien,\ntu pourrais rejoindre mon équipe de héros ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…なっ！",
+    "french": "… Qu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なななっ！　なんですとぉぉぉーっ！！！",
+    "french": "Qu… Qu… Quoiiiiiii !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "キミの[力/ちから]があれば[百人力/ひゃくにんりき]だ！　[私/わたし]とともに\n[妖怪/ようかい]ヒーローとして　[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]ってほしい！",
+    "french": "Avec ta force, tu vaux cent hommes ! Je veux que tu protèges\nla paix du monde des Yo-kai avec moi, en tant que héros Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ヒーローにあこがれて\n[人型/ひとがた]スタイルで[努力/どりょく]すること３０[年/ねん]…！",
+    "french": "Trente ans d'efforts sous forme humaine,\nà rêver de devenir un héros… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まさか　こんな[形/かたち]で\n[妖怪/ようかい]ヒーローから　スカウトされるとは！？",
+    "french": "Et voilà qu'un héros Yo-kai\nme recrute de cette façon ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[私/わたし]には<NAME_NATSUME_8>さんを[守/まも]る[使命/しめい]が…\nいったい[私/わたし]は　どうすればいいのだぁーっ！？",
+    "french": "Mais j'ai pour mission de protéger <NAME_NATSUME_8>…\nQue dois-je faire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "いいじゃん　ヒーローチームに[入/はい]っちゃいなよ。\n[別/べつ]に　[私/わたし]は[困/こま]らないし。",
+    "french": "Vas-y, entre dans l'équipe de héros.\nÇa ne me dérange pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "サラッと　ひどい！",
+    "french": "C'est cruel, dit comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よし！　そうと[決/き]まれば\nさっそく[任務/にんむ]だぞ　ミッチーくん！",
+    "french": "Bien ! C'est décidé,\nvoici ta première mission, Typ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "さきほど　[CR2]たこつぼ[C][前/まえ]で　[CG2][妖怪/ようかい]ワルノリン[C]が\n[女性/じょせい]をおそっているという[連絡/れんらく]が[入/はい]った！",
+    "french": "On vient de signaler que [CG2]Deadcool[C] s'en prend\nà une dame devant la [CR2]rue des Octopus[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[話/はなし]　[進/すす]んでるし！",
+    "french": "Ça avance tout seul !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "おそらくバトルになるだろうが　これはミッチーくんの\nさらなる[力/ちから]を　[確/たし]かめる[目的/もくてき]もある！",
+    "french": "Il y aura sans doute un combat, mais c'est aussi\nl'occasion de vérifier la force de Typ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　[先/さき]に[現場/げんば]へ[向/む]かっている！\nキミたちも　[急/いそ]ぎ　[来/き]てくれたまえ！",
+    "french": "Je pars devant sur les lieux !\nVenez vite, vous aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]かけて　[悪/わる]かったね。\nまた　ワルノリンのやつに[絡/から]まれちまった。",
+    "french": "Désolée pour le dérangement.\nDeadcool est encore venu m'embêter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ　おもしろくねぇ！",
+    "french": "Pff, c'est pas drôle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　ナンパしただけで　すぐこれだ。\nシャリ[男/お]の[野郎/やろう]　[助/すけ]っ[人/と]なんか[用意/ようい]しやがって…",
+    "french": "J'ai juste voulu la draguer un peu, et voilà.\nCe Flèche a ramené du renfort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どっから[連/つ]れてきたんだ！\nこの　マッチョの[全身/ぜんしん]タイツは？",
+    "french": "Tu l'as trouvé où,\nce costaud en combinaison intégrale ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]も　マッチョの[全身/ぜんしん]タイツだろうが！",
+    "french": "T'es toi aussi un costaud en combinaison intégrale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　アンタ　やるじゃない！\n[新/あたら]しいヒーローなんだってね？",
+    "french": "Mais toi, tu es doué !\nIl paraît que tu es un nouveau héros ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　[期待/きたい]の[新/しん]メンバーだ！",
+    "french": "Oui ! Un nouveau membre prometteur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "だから　[私/わたし]は[新/しん]メンバーではなーい！",
+    "french": "Je vous dis que je ne suis pas un nouveau membre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ　おまえ　[新人/しんじん]ヒーローかよ。\nだったら[最初/さいしょ]っから　そう[言/い]えってんだ。",
+    "french": "Quoi, t'es un héros débutant ?\nFallait le dire dès le départ.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[仕方/しかた]がねぇ　ボクちゃんが\nヒーローの[技/わざ]ってもんを　[教/おし]えてやるか！",
+    "french": "Bon, tant pis, je vais t'apprendre\nles techniques d'un vrai héros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まずは　カワイ[子/こ]ちゃんを[見/み]つけて\n[声/こえ]をかける[方法/ほうほう]から…！",
+    "french": "D'abord, comment repérer une jolie fille\net l'aborder… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[大切/たいせつ]な[新人/しんじん]に　ちょっかいをかけるんじゃない！",
+    "french": "Ne t'approche pas de mon précieux débutant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "また　[勝手/かって]に[話/はなし]すすめてるし！",
+    "french": "Ça avance encore tout seul !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　ミッチー。",
+    "french": "Dis, Typ.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ホントに　このチームに[入/はい]ってみない？",
+    "french": "Tu ne voudrais vraiment pas entrer dans cette équipe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ミッチー　ここにきてから　ずっと[大活躍/だいかつやく]じゃない。\nきっと　この[場所/ばしょ]があなたには[合/あ]っているのよ。",
+    "french": "Depuis que tu es ici, Typ, tu es génial.\nCet endroit te convient sûrement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと[待/ま]ってください！\n[私/わたし]は　<NAME_NATSUME_8>さんの[騎士/ナイト]であって…！",
+    "french": "At… Attendez !\nJe suis le chevalier de <NAME_NATSUME_8>, et…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]なんかの[騎士/ナイト]を[続/つづ]けているより\nこのチームに[入/はい]った[方/ほう]が　ミッチーは[輝/かがや]ける！",
+    "french": "Plutôt que de rester mon chevalier,\ntu brilleras bien plus dans cette équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん…。",
+    "french": "<NAME_NATSUME_8>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[夢/ゆめ]だったんでしょ？\nがんばれ　ヒーロー！",
+    "french": "C'était ton rêve, non ?\nCourage, héros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は…。",
+    "french": "Je…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は…！！！",
+    "french": "Je… !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　<NAME_NATSUME_8>さんの\n[騎士/ナイト]でいたぁぁぁーい！！！",
+    "french": "Je veux rester le chevalier\nde <NAME_NATSUME_8> !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "えーっ！　[今/いま]の[展開/てんかい]で\nそうはならないでしょ！？",
+    "french": "Quoi ! Après tout ça,\nc'est ça que tu choisis ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "やだやだ！　<NAME_NATSUME_8>さんと[離/はな]れたくない！\n[一生/いっしょう]ついていくもぉぉぉーん！！！",
+    "french": "Non, non ! Je ne veux pas quitter <NAME_NATSUME_8> !\nJe la suivrai toute ma viiie !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうか…！\nそこまで[言/い]うなら　[仕方/しかた]がないな！",
+    "french": "J… Je vois… !\nSi tu y tiens tant, tant pis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "な　[仲/なか]がよくて[何/なに]よりさ！\n[邪魔/じゃま]して[悪/わる]かったねぇ！",
+    "french": "V… Vous vous entendez bien, c'est l'essentiel !\nDésolée de vous avoir dérangés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "（ちょっと　[引/ひ]いてる…）",
+    "french": "(Ils sont un peu refroidis…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さぁぁぁーっん！！！",
+    "french": "<NAME_NATSUME_8>aaaaa !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[名/な]はスカイシャリマン！\n[妖魔界/ようまかい]を[守/まも]る　[正義/せいぎ]の[妖怪/ようかい]ヒーローだ！",
+    "french": "Mon nom est Flèche d'Azur !\nLe héros Yo-kai de la justice qui protège le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キミたちの　[活躍/かつやく]のうわさ\n[妖魔界/ようまかい]まで　[届/とど]いているぞ！",
+    "french": "La rumeur de vos exploits\nest arrivée jusque dans le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[悪/あ]しき[者/もの]をくじくため　[時代/じだい]も[世界/せかい]も[超/こ]えて[戦/たたか]う\n[人間/にんげん]と[妖怪/ようかい]の　[混成/こんせい]チームだと！",
+    "french": "Une équipe mêlant humains et Yo-kai, qui traverse\nles époques et les mondes pour vaincre le mal !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オレたちって　そんなに[有名/ゆうめい]になってるんだ…。",
+    "french": "On est si connus que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わたしたちって　そんなに[有名/ゆうめい]になってるんだ…。",
+    "french": "On est si connus que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちって　そんなに[有名/ゆうめい]になってるんだ…。",
+    "french": "On est si connus que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たちって　そんなに[有名/ゆうめい]になってるんだ…。",
+    "french": "On est si connus que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オレたちって　そんなに[有名/ゆうめい]になってんのか…。",
+    "french": "On est si connus que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そんなキミたちに　[折/お]り[入/い]ってお[願/ねが]いがあるのだ！\nぜひ[聞/き]いてくれないか！",
+    "french": "J'ai une faveur à vous demander !\nVoulez-vous bien m'écouter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いいけど　お[願/ねが]いって？",
+    "french": "D'accord, mais quelle faveur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "キミたちのチームの[一員/いちいん]である『[彼/かれ]』と\nぜひ[一度/いちど]　バトルをしてみたいのだ。",
+    "french": "J'aimerais beaucoup affronter une fois\n« celui » qui fait partie de votre équipe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[弱/よわ]き[者/もの]のために[戦/たたか]う　[正義/せいぎ]のヒーロー！\n[CR2][全身/ぜんしん]タイツで　ムキムキマッチョの[彼/かれ][C]だ！",
+    "french": "Le héros de la justice qui se bat pour les faibles !\nCelui [CR2]en combinaison intégrale, tout en muscles[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うーむ　[名前/なまえ]はなんだっけな…。",
+    "french": "Hmm, comment il s'appelle, déjà…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]のことを　[言/い]ってるんだろう…？\nもしわかったら　また[話/はな]しかけてみよう。",
+    "french": "De qui il parle… ?\nSi je trouve, je reviendrai lui parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]のことを　[言/い]ってるんだろう…？\nもしわかったら　また[話/はな]しかけてみよう…。",
+    "french": "De qui il parle… ?\nSi je trouve, je reviendrai lui parler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]のことを　[言/い]ってるんだ？\nもしわかったら　また[話/はな]しかけてやるか…。",
+    "french": "De qui il parle ?\nSi je trouve, je reviendrai lui parler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうか　[引/ひ]き[止/と]めて　すまなかった。\nその[気/き]になったら　また[声/こえ]をかけてくれ。",
+    "french": "Je vois, désolé de vous avoir retenus.\nSi l'envie vous prend, revenez me voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "すまないが　[名前/なまえ]を[忘/わす]れてしまってな…。\nもし[知/し]っていたら　[教/おし]えてくれないか。<TALK_SEL1502>",
+    "french": "Désolé, j'ai oublié son nom…\nSi vous le connaissez, dites-le-moi.<TALK_SEL1502>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]ウィスパー[C]のこと？",
+    "french": "Ce ne serait pas [CG2]Whisper[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]ウィスパー[C]のことか？",
+    "french": "Ce ne serait pas [CG2]Whisper[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…ウィスパー？",
+    "french": "… Whisper ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そういう　[変/へん]な[執事/しつじ]のような[名前/なまえ]では\nなかったはずだが…。",
+    "french": "Ce n'était pas un nom bizarre\nde majordome comme ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "その[言/い]い[方/かた]\n[絶対/ぜったい]　ウィスパーのこと[知/し]ってるよね？",
+    "french": "À ta façon de dire ça,\ntu connais Whisper, c'est sûr, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "その[言/い]い[方/かた]\n[絶対/ぜったい]　ウィスパーのこと[知/し]ってるよね…？",
+    "french": "À ta façon de dire ça,\ntu connais Whisper, c'est sûr… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "その[言/い]い[方/かた]\n[絶対/ぜったい]　ウィスパーのこと[知/し]ってるじゃねぇか！",
+    "french": "À ta façon de dire ça,\ntu connais Whisper, c'est clair !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "すまないな…。\n[探/さが]しているのは　その[妖怪/ようかい]ではないようだ。",
+    "french": "Désolé…\nCe n'est pas ce Yo-kai que je cherche.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][全身/ぜんしん]タイツで　ムキムキマッチョの[彼/かれ][C]だ！\nもし[知/し]っていたら　[名前/なまえ]を[教/おし]えて[欲/ほ]しい！",
+    "french": "Celui [CR2]en combinaison intégrale, tout en muscles[C] !\nSi vous le connaissez, dites-moi son nom !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]ジバニャン[C]のこと？",
+    "french": "Ce ne serait pas [CG2]Jibanyan[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]ジバニャン[C]のことか？",
+    "french": "Ce ne serait pas [CG2]Jibanyan[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　ジバニャンのうわさも[聞/き]いているぞ！",
+    "french": "Hmm, j'ai aussi entendu parler de Jibanyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "チョコボー[欲/ほ]しさに　トラックに[突撃/とつげき]する\nしぶめの[声/こえ]の　ネコ[妖怪/ようかい]のことだろう？",
+    "french": "Le Yo-kai chat à la voix grave qui fonce\nsur les camions pour des barres de chocolat, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　[雑/ざつ]な[伝/つた]わり[方/かた]してるな…。",
+    "french": "La rumeur a l'air un peu approximative…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　[雑/ざつ]な[伝/つた]わり[方/かた]してる…。",
+    "french": "La rumeur a l'air un peu approximative…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　[雑/ざつ]な[伝/つた]わり[方/かた]してるな！",
+    "french": "La rumeur a l'air un peu approximative !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]ミッチー[C]のこと？",
+    "french": "Ce ne serait pas [CG2]Typ[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]ミッチー[C]のことか？",
+    "french": "Ce ne serait pas [CG2]Typ[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そう　その[名前/なまえ]だ！",
+    "french": "Oui, c'est ce nom-là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]が[呼/よ]んだか[知/し]らないが　[人/ひと]は[彼/かれ]をこう[呼/よ]んだ！\n[CG2][怪傑超人/かいけつちょうじん]ミッチー[C]と！",
+    "french": "Je ne sais pas qui l'a appelé ainsi, mais on le surnomme\n[CG2]l'Incroyable Typ[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そっちの[名前/なまえ]で　[広/ひろ]まってるんだ…。",
+    "french": "C'est sous ce nom-là qu'il est connu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "お[願/ねが]いというのは　[他/ほか]でもない。\nぜひ[一度/いちど]　[私/わたし]とバトルをして[欲/ほ]しい。",
+    "french": "Ma faveur, c'est justement ça.\nJ'aimerais t'affronter une fois en combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[怪傑超人/かいけつちょうじん]ミッチーと　その[仲間/なかま]たち…\nうわさのキミたちの[力/ちから]を　この[目/め]で[見/み]てみたいのだ！",
+    "french": "L'Incroyable Typ et ses compagnons…\nJe veux voir de mes propres yeux votre force légendaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "えーっ！　バトル！？\n[正義/せいぎ]の[妖怪/ようかい]ヒーローと[戦/たたか]うなんて　[大丈夫/だいじょうぶ]かな…。",
+    "french": "Quoi ! Un combat ?!\nAffronter un héros Yo-kai de la justice, ça va aller… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "えーっ！　バトル！？\n[正義/せいぎ]の[妖怪/ようかい]ヒーローと[戦/たたか]うなんて　[大丈夫/だいじょうぶ]か？",
+    "french": "Quoi ! Un combat ?!\nAffronter un héros Yo-kai de la justice, ça va aller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "なに　[心配/しんぱい]はいらない。\nスポーツみたいなものだと[思/おも]って　[気楽/きらく]にやってくれ。",
+    "french": "Ne t'en fais pas.\nConsidère ça comme du sport et détends-toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[準備/じゅんび]ができたら\n[私/わたし]に[声/こえ]をかけてほしい！　[頼/たの]んだぞ！",
+    "french": "Quand vous serez prêts,\nvenez me parler ! Je compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]<NAME_AKINORI_8>[C]のこと？",
+    "french": "Ce ne serait pas [CG2]<NAME_AKINORI_8>[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[CG2]<NAME_AKINORI_8>さん[C]のこと？",
+    "french": "Ce ne serait pas [CG2]<NAME_AKINORI_8>[C], par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　オレのことか！？",
+    "french": "Ce ne serait pas moi, par hasard ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　[冗談/じょうだん]はさておきだな。",
+    "french": "Hmm, trêve de plaisanteries.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "（[流/なが]された…）",
+    "french": "(Il m'a ignoré…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が　[探/さが]しているのは\n[CR2][全身/ぜんしん]タイツで　ムキムキマッチョの[彼/かれ][C]だ！",
+    "french": "Celui que je cherche, c'est\ncelui [CR2]en combinaison intégrale, tout en muscles[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "もし[知/し]っていたら　[名前/なまえ]を[教/おし]えて[欲/ほ]しい！",
+    "french": "Si vous le connaissez, dites-moi son nom !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5620.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "キミたち　[待/ま]ちかねたぞ！\n[私/わたし]とバトルをする　[準備/じゅんび]はできたか？<SEL0001/0/1>",
+    "french": "Je vous attendais !\nÊtes-vous prêts à m'affronter ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　[準備/じゅんび]できたよ！\n[本気/ほんき]で[行/い]くからね　スカイシャリマン！",
+    "french": "Oui, on est prêts !\nOn va y aller à fond, Flèche d'Azur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　[準備/じゅんび]できたよ。\n[本気/ほんき]で[行/い]くからね　スカイシャリマン！",
+    "french": "Oui, on est prêts.\nOn va y aller à fond, Flèche d'Azur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おう　[準備/じゅんび]できたぜ！\n[本気/ほんき]で[行/い]くからな　スカイシャリマン！",
+    "french": "Ouais, on est prêts !\nOn va y aller à fond, Flèche d'Azur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい　その[意気/いき]だ！\nでは　[私/わたし]も　[全力/ぜんりょく]で[行/い]かせてもらおう！",
+    "french": "Magnifique, c'est l'état d'esprit !\nAlors moi aussi, je vais me donner à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えーっと…\nもう[少/すこ]しだけ　[待/ま]ってもらっていい？",
+    "french": "Euh…\nTu peux attendre encore un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えーっと…\nもう[少/すこ]しだけ　[待/ま]ってもらっていいかな？",
+    "french": "Euh…\nTu pourrais attendre encore un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "えーっと…\nもう[少/すこ]しだけ　[待/ま]ってくれ！",
+    "french": "Euh…\nAttends encore un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うむ　しっかり[準備/じゅんび]をしてきてくれ。\n[万全/ばんぜん]の[状態/じょうたい]で　キミたちと[戦/たたか]いたいのだ！",
+    "french": "Oui, préparez-vous bien.\nJe veux vous affronter au meilleur de votre forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　おまえら？\nボクちゃん　[今/いま]　[超忙/ちょういそが]しいのよ！",
+    "french": "C'est qui, vous ?\nJe suis super occupé, là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が　[女性/じょせい]を[襲/おそ]っている[CG2][妖怪/ようかい]ワルノリン[C]だな！\n[CG2][怪傑超人/かいけつちょうじん]ミッチー[C]が　お[前/まえ]を[許/ゆる]さないぞ！",
+    "french": "C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame !\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あなたが　[女性/じょせい]を[襲/おそ]っている[CG2][妖怪/ようかい]ワルノリン[C]ね！\n[CG2][怪傑超人/かいけつちょうじん]ミッチー[C]が　あなたを[許/ゆる]さないんだから！",
+    "french": "C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame !\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が　[女性/じょせい]を[襲/おそ]っている[CG2][妖怪/ようかい]ワルノリン[C]だな。\n[CG2][怪傑超人/かいけつちょうじん]ミッチー[C]が　お[前/まえ]を[許/ゆる]さない…。",
+    "french": "C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame.\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が　[女性/じょせい]を[襲/おそ]っている[CG2][妖怪/ようかい]ワルノリン[C]だな！\n[CG2][怪傑超人/かいけつちょうじん]ミッチー[C]が　お[前/まえ]を[許/ゆる]さないぜ！",
+    "french": "C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame !\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うーん…。",
+    "french": "Hmm…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の　なんか　[違/ちが]う[気/き]がする…。\nもういっかい　やっていい？",
+    "french": "Ça ne sonnait pas bien…\nJe peux recommencer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[正義/せいぎ]の[味方/みかた]をやるつもりなら\nちゃんとセリフ　[決/き]めてから[来/こ]いよ…。",
+    "french": "Si tu veux jouer les justiciers,\nprépare ta réplique avant de venir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まぁいいや　ボクちゃんとバトルしたいんだろ？\nいつでも　[受/う]けてたつぜ。<SEL0001/0/1>",
+    "french": "Bon, tant pis. Tu veux te battre contre moi, c'est ça ?\nQuand tu veux, je relève le défi.<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えーっと…。\nそれじゃあ　お[願/ねが]いします！",
+    "french": "Euh…\nAlors, allons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えーっと…。\nそれじゃあ　お[願/ねが]いします。",
+    "french": "Euh…\nAlors, allons-y.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よーしっ　[言/い]ったな！？\n[久/ひさ]しぶりに　やりたい[放題/ほうだい]　[暴/あば]れてやるぜ！",
+    "french": "Bon, tu l'as dit, hein ?!\nÇa faisait longtemps, je vais me déchaîner comme je veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もう[少/すこ]しだけ　[準備/じゅんび]してから！",
+    "french": "Laisse-moi encore me préparer un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "もう[少/すこ]しだけ　[準備/じゅんび]してからね！",
+    "french": "Laisse-moi encore me préparer un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "もう[少/すこ]しだけ　[準備/じゅんび]してから…。",
+    "french": "Laisse-moi encore me préparer un peu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "もう[少/すこ]しだけ　[準備/じゅんび]してからな！",
+    "french": "Laisse-moi encore me préparer un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "わかった　わかった…。\n[待/ま]っててやるから　[好/す]きなだけ[準備/じゅんび]して[来/こ]い。",
+    "french": "D'accord, d'accord…\nJe t'attends, prépare-toi autant que tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "はぁ　ボクちゃんって\nホント　まじめなやつだなぁ…。",
+    "french": "Pfff, je suis vraiment\ntrop gentil, moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_5640.cfg.bin",
+        17
+      ]
+    ]
+  }
+]

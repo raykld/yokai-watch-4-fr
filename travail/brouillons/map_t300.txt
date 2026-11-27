@@ -1,0 +1,287 @@
+# Carte t300 (monde des Yo-kai) — dialogues de PNJ
+# 鬼闘技場 = Vélodrome Oni ; 閻魔武闘会 = tournoi d'Enma ; はらいっぱい横丁 = Allée Ventre-Plein ; ガシャランド = Bingo-Land
+# ワルノリン = Deadcool ; スカイシャリマン = Flèche d'Azur ; フユニャン = Hovernyan ; ゴメンダコ = Poulpardon
+# 異界のアーク = Sésame des Mondes ; ウスラ番外地 = Rue Naturelle ; 食いしん房 = Chez le Gourmand ; 妖麺 = Yo-Nouilles
+# 妖味庵 = Yo-Délices ; メラメラミート = Feulion Viandes ; ジミードラッグ = Pharmacie Discrète ; コンたん = Jeniflair ; タマモ = Scolo-pendre
+
+@map/t300_mob_npc_text
+0 C'est rare qu'un humain vienne ici !
+1 Ici, c'est le monde des Yo-kai !\nIl y a plein de choses qu'on ne trouve pas dans le monde humain !
+2 Tu sais ce que sont ces ombres noires partout ?\nEn fait, leur nature reste encore un mystère.
+3 Selon la rumeur, ce seraient des êtres presque devenus Yo-kai,\nou les dieux qui habitent cette terre.
+4 Hmm, le mystère s'épaissit…
+5 Ici, c'est l'une des plus grandes villes du monde des Yo-kai,\nl'endroit où se rassemblent les Yo-kai pleins de rêves et d'espoir !
+6 Jeniflair aussi est venue ici pour devenir une super idole\nqui fait chavirer le cœur de tout le monde !
+7 Ah ! Tu veux faire ma connaissance avant que je sois célèbre, hein ?!\nJe flaire ta manigance ★
+8 J'ai de plus en plus de fans,\nJeniflair va enfin devenir une idole de premier rang ★
+9 Mais non, je plaisante ! Jeniflair est l'idole de tout le monde,\nalors on restera toujours ensemble !
+10 Ne dites pas ça !\nVenez faire un tour en voiture avec moi !
+11 Comment tu conduis, avec ce corps-là…\nJ'ai peur, je ne monterai jamais !
+12 Qu'est-ce que je voulais dire, déjà…\nÇa ne m'inspire pas…
+13 Qu'est-ce qu'on veut me dire, au juste…\nÇa ne m'inspire pas…
+14 J'ai faim… Il n'y a que des restaurants\nalléchants, je ne sais plus où donner de la tête.
+15 Comment est-ce que vous êtes devenu aussi grand ?!
+16 Parce que j'ai travaillé sérieusement ?
+17 Flamme ! Flamme flamme ! Flamme !!\n(Tu es allé à la boutique de Feulion, à l'ouest de la ville ?)
+18 Flamme flamme ! Flaaamme ! Flamme !!\n(Leur viande est exceptionnelle ! Elle fond dans la bouche !)
+19 Attendre le bus, c'est agréable.\nÇa ressemble à l'excitation avant un voyage.
+20 … Bon, je vais chez le dentiste après,\nalors en vrai, j'ai le moral à zéro…
+21 Le bus n'arrive pas…\nÀ ce compte-là, ça aurait été plus rapide à pied.
+22 S'il n'arrive pas dans cinq minutes,\nj'appelle pour me plaindre.
+23 Plus loin se trouve le Vélodrome Oni,\nl'arène du tournoi d'Enma.
+24 Le tournoi n'a pas encore lieu,\nalors on ne peut pas entrer… Dommage…
+25 Le tournoi d'Enma va enfin avoir lieu.\nCe n'est pas le moment de rester enfermé chez moi… !
+26 Les places dans les gradins se sont vendues en un instant.\nMoi, je les ai remportées aux enchères à prix d'or !
+27 En vous voyant combattre au tournoi d'Enma,\nj'ai pris ma décision… !
+28 Je ne pourrai jamais me battre comme ça… !\nJe vais sagement rester enfermé chez moi… !
+29 Distribuuuh ?! Qu'est-ce que vous voulez, vous ?!
+30 Allez, allez ! Faites la queue comme il faut !\nAujourd'hui, c'est le jour du « lait à la fraise » que vous aimez !
+31 Allez, allez ! Faites la queue comme il faut !\nAujourd'hui, exceptionnellement, c'est le jour du « lait aux fruits » !
+32 Je ne t'ai jamais vu, moti.\nLe monde des Yo-kai te plaît, moti ?
+33 Il y a des trésors cachés un peu partout dans cette ville,\nalors explore-la de fond en comble, moti !
+34 Ici, les cerisiers sont toujours en fleurs,\nalors on peut admirer les fleurs à tout moment, moti !
+35 Les pétales tombés, ce sont ces ombres noires\nqui les ramassent, je ne sais pas pourquoi, moti.
+36 Malgré leur allure, elles aiment la propreté, moti.\nGrâce à elles, le monde des Yo-kai est toujours beau, moti !
+37 Bababam !\n(Ici, tout le monde vit librement, tel qu'il est.)
+38 Bababam, bababam !\n(Belle ville… mais il n'y a rien à révéler…)
+39 Fouuu ! On continue de briller !!
+40 Avec ça, je peux encore tenir le coup !\nOn continue avec entrain !
+41 Allez ! On continue de s'amuser ♪
+42 Eh bien, c'est la première fois que j'entre dans des sources chaudes,\nc'est drôlement classe !
+43 Mais le bain bouillant, c'était quand même trop chaud…\nJ'ai failli me déformer de partout…
+44 Eh bien, je suis devenu accro à ces sources chaudes !\nMaintenant, y effacer ma fatigue chaque jour, c'est ma routine.
+45 Le bain brûlant me cabosse de partout,\nmais c'est justement ça qui est agréable !
+46 C'était un bon bain, nari.\nLes sources bouillantes d'ici chassent la fatigue d'un coup, nari !
+47 Hyahyahyahyahya !!
+48 Le vélo, c'est trop bieeen !!
+49 Cette boutique est bien, mais celle que mon frère\ntient à l'est de la ville est aussi recommandée.
+50 Si tu veux de l'équipement, va là-bas !\nIls ont de bonnes choses ♪
+51 Victoriaaaan !!
+52 Quoi, quoi ! C'est tout ?!\nComme ça, vous resterez toujours des ombres pâles !
+53 Bougez jusqu'à vos limites ! Criez du fond du ventre !\nOn compte ! Watch, deux, trois, quatre !!
+54 Quoi, quoi ! Vous êtes encore trop pâles !\nMontrez-moi ce que vous avez vraiment !!
+55 Dernier sprint !\nOn compte ! Watch, deux, trois, quatre !!
+56 Dans le palais plus loin se trouve le grand roi\nqui gouverne ce monde des Yo-kai…
+57 Un Yo-kai comme moi n'a même pas le droit de le rencontrer…\nmais mon rêve, c'est de le servir un jour.
+58 Je vais devenir plus fort…\nSinon, je ne pourrai pas protéger ceux qui comptent.
+59 Hé, hé ! La jolie fille là-bas\nn'arrête pas de me regarder !
+60 On dirait qu'elle ne peut pas détacher les yeux\nde mon aura trop classe !
+61 Hé, hé ! Cette fille là-bas,\nelle va me regarder encore longtemps ?!
+62 C'est mon charisme qui lui fait ça…\nQuel séducteur je fais…
+63 Les ombres noires qui sont partout\nont l'air de t'intriguer…
+64 Elles ne nous parlent pas…\nmême si elles nous fixent parfois comme pour dire quelque chose…
+65 Hé… Les ténèbres, c'est vraiment bien…
+66 Un silence raffiné me fait reprendre conscience de mon existence\net me permet de méditer sur mes origines…
+67 Le voyou là-bas a sa braguette\ngrande ouverte depuis tout à l'heure…
+68 C'est la mode chez les mauvais garçons ?
+69 Le voyou là-bas n'arrête pas\nde me fixer avec un sourire bizarre…
+70 J'ai prévenu la police, au cas où.\nFais attention, toi aussi…
+71 La patronne du « bar d'Angélik »,\nelle est vraiment belle.
+72 Moi aussi, un jour, je veux lui ressembler.
+73 C'est la première fois que je viens dans le monde des Yo-kai,\nc'est vraiment un bel endroit.
+74 Ma vie de cigale a été courte… ou plutôt ma courte existence,\nmais j'ai pu me faire un beau souvenir pour finir !
+75 Vous êtes allé chez « Yo-Nouilles » ?\nLeurs ramen sont les meilleurs !
+76 C'est si riche que ça doit raccourcir la vie,\nmais ça vaut quand même le coup !
+77 Eh bien, je suis venu exprès d'une campagne lointaine,\net ça valait vraiment le déplacement.
+78 Vu le temps qu'il me reste, je n'ai pas le temps de rentrer,\nalors je vais faire de cette ville mon tombeau !
+79 Quand on est fatigué de faire du tourisme,\nrien de tel que de se reposer dans cette auberge !
+80 Soins à l'énergie Yo-kai, spa crânien au pouvoir Yo-kai…\nOn peut même faire une épilation intégrale gluante.
+81 Hm ? Moi ?\nJe ne suis pas employé, je passe juste par là.
+82 Nupe, nupe nupepe nuho !!\n(Dans ce monde des Yo-kai se rassemblent plein de Yo-kai gourmets.)
+83 (Le vieux qui vient baver devant moi\ndepuis tout à l'heure en fait partie…)
+84 Bientôt, dans cette arène,\naura lieu le tournoi d'Enma.
+85 Plein de Yo-kai sûrs de leur force y participent.\nSi tu as confiance en toi, inscris-toi… je plaisante.
+86 Ça y est, le tournoi d'Enma a commencé !\nQuels combats va-t-on voir ?
+87 Je t'ai vu combattre au tournoi d'Enma ♥\nTu étais trop classe !
+88 Merci de m'avoir donné des frissons\ncomme ça faisait longtemps ♥
+89 J'ai appris que tu as vaincu\nun méchant Yo-kai ?
+90 Bravo !\nEn récompense, je te fais un câlin ♥
+91 Quoi, un humain !!\nC'est le Vélodrome Oni, ici !!
+92 Le tournoi d'Enma n'a pas encore lieu !\nLes étrangers n'ont rien à faire ici !!
+93 Noiiir !! Le tournoi d'Enma commence !
+94 Pour t'inscrire, parle à l'accueil à l'intérieur.\nSi tu es prêt à affronter les plus forts du monde des Yo-kai !!
+95 Un humain qui gagne au tournoi d'Enma\net repousse même ce Yo-kai géant…
+96 Je m'incline ! Il existe donc des humains aussi forts que toi !
+97 Les soldats du palais me l'ont dit !\nTu as vaincu cet œil géant !
+98 Gwahahaha !! Magnifique !\nTu n'es vraiment pas n'importe qui !!
+
+@map/t300_npc_text
+0 Noiiir !!\nCeux qui n'ont rien à faire ici, dehors !!
+1 Peu de Yo-kai sont autorisés à entrer au palais d'Enma.\nSurtout, ne manquez pas de respect !
+2 Pour ceux qui visitent le monde des Yo-kai pour la première fois,\nje recommande [CR2]l'Allée Ventre-Plein[C].
+3 Descendez cet escalier jusqu'au sous-sol,\npuis suivez le chemin et vous y arriverez.
+4 Je suis ravi que vous ayez apprécié la visite\ndu monde des Yo-kai. C'est un honneur pour un guide.
+5 En groupe ! En solo !\nEntrez, entrez !
+6 Vous avez tous bien mangé !\nJe suis content que vous ayez eu l'air de vous régaler !
+7 Ensuite, tu veux aller à [CR2]Bingo-Land[C] ?\nAlors, c'est au nord d'ici !
+8 Cette rue est pleine de voitures\net de vélos qui foncent, fais attention !
+9 Tu as aimé visiter le monde des Yo-kai ?\nTant mieux.
+10 Cette ville est toujours là.\nQuand tu t'ennuieras, reviens t'amuser !
+11 L'onigiri bombe géante est délicieux, moti.\nJ'en mangerais sans jamais m'en lasser, moti.
+12 Je ne mentais pas, moti.\nJ'avais faim, alors j'ai oublié, c'est tout, moti.
+13 Toi aussi, tu es arrivé sur les lieux !
+14 Regarde ! Là-bas, c'est [CG2]Deadcool[C],\nle Yo-kai qui s'en prend aux femmes.
+15 C'est votre premier travail !\nArrêtez Deadcool !
+16 Franchement, ce qui vient de se passer m'a surpris…\nmais le talent de Typ est bien réel.
+17 Si vous voulez rejoindre notre équipe,\nfaites-moi signe quand vous voulez.
+18 Deadcool veut encore\nme chercher des ennuis.
+19 Vraiment, il n'apprend jamais…
+20 Toi, tu es le nouveau\nqu'a engagé Flèche d'Azur ?
+21 Celui qui est devant moi, c'est le fameux [CG2]Deadcool[C].\nLe chasser, c'est ton premier travail.
+22 Courage !
+23 Deadcool et moi,\non a une relation à la vie à la mort.
+24 Parfois alliés, parfois ennemis…\nC'est comme ça entre nous.
+25 Il est fiable dans les moments décisifs,\nmais le reste du temps, il est bien trop dragueur…
+26 Avec un talent pareil,\nrejoindre l'équipe de Monsieur Riz, c'est du gâchis.
+27 Tu n'as qu'à me suivre sans rien dire.\nIl y a plein de trucs marrants, tu sais ?
+28 Mais au fait, cet amas d'énergie Yo-kai,\nc'était quoi ?
+29 Si tu le découvres, dis-le-moi.
+30 Tu es allé chez Yo-Nouilles ?
+31 L'employé de cette boutique…\nil me fait chavirer le cœur ♥
+33 Hi hi, bienvenue ♥\nProfite bien du monde des Yo-kai !
+36 Ah… oh, bienvenue…\nQu'est-ce qu'il y a, à me dévisager comme ça…
+37 Je ressemble à quelqu'un que tu connais ?!\nC'est… c'est juste une ressemblance, hi hi !!
+38 Hovernyan nous a convoqués :\n« J'ai à vous parler, toute l'équipe des Blasters, au rapport ! »
+39 J'ai rejoint les Blasters pour passer le temps,\nmais franchement, c'est trop pénible !
+40 Un Yo-kai recherché ?\nÇa me regarde pas ! Faites ce que vous voulez !
+41 Hovernyan veut encore distribuer des prospectus,\nalors que les Blasters sont devenus populaires.
+42 Aaah, franchement !\nC'est trop pénible !
+43 Moi, malgré les apparences,\nje fais partie des Blasters.
+44 Même si je n'ai jamais brillé.\nPardon…
+45 Pour aller dans le monde parallèle, il faut trouver une porte à Sésame\nquelque part dans cette ville et utiliser le [CG2]Sésame des Mondes[C].
+46 Il n'y a pas forcément qu'une seule porte à Sésame\navec un Yo-kai recherché, alors cherchez bien !
+47 Poulpardon ne vient pas avec nous ?
+48 Poulpardon ne vient pas avec nous ?
+49 C… c'est que… !
+50 Moi, vaincre un Yo-kai recherché, c'est impossible…\nPardon…
+51 Les Blasters ont de plus en plus de membres,\non est de plus en plus occupés.
+52 Moi aussi, au lieu de m'excuser tout le temps,\nje vais faire plus d'efforts et briller !
+53 Je me suis un peu emballé.\nPardon !
+54 Le resquilleur a dit\n« Je vais prendre un bain ».
+55 Il est peut-être aux bains.\nDésolé de vous faire chercher !
+56 Si tu repars encore sans payer,\nje t'envoûte aussitôt !!
+57 Qu'il soit parti sans payer, c'est embêtant,\nmais que tu t'excuses, toi, ça sert à rien…
+58 Vous êtes bien serviables, vous…\nBah, faites ce que vous voulez jusqu'à ce que ce poulpe soit satisfait.
+59 Hiii, pardon, pardon !\nJe le referai plus !!
+60 Pfiou, j'ai bien mangé.
+61 … Le sukiyaki, de temps en temps, c'est bien.\nBon travail, Yoros.
+62 Ah, merci beaucoup.
+63 La prochaine fois, prenons des sushis.\nLes tempuras croustillantes sorties du bain d'huile… sont aussi recommandées.
+64 Oh ? Tu as l'air pressé,\nqu'est-ce qui se passe ?
+65 Kyubi ! Ce ne serait pas\nScolo-pendre déguisée… ?
+66 Kyubi… ! Ce serait\nScolo-pendre déguisée… ?
+67 Kyubi ! Ce ne serait pas\nScolo-pendre déguisée, quand même ?
+68 Moi, Scolo-pendre déguisée… ?
+69 … Si c'était le cas,\ntu devrais m'affronter ?!
+70 Non… C'est vraiment Scolo-pendre… ?!
+71 Non… C'est vraiment Scolo-pendre… ?!
+72 … Ha ha ! Qui sait ?!
+73 Fais une recherche avec ta Watch,\ntu sauras si je suis un imposteur, non ?
+74 … Hmm, j'ai l'impression qu'il se moque de moi…
+75 … J'ai l'impression qu'il se moque de moi…
+76 Ça ne ressemble pas trop à Scolo-pendre…\nCherchons ailleurs.
+77 Ça ne ressemble pas trop à Scolo-pendre…\nCherchons ailleurs.
+78 Ça ne ressemble pas à Scolo-pendre…\nCherchons ailleurs.
+79 Ça ne ressemble pas trop à Scolo-pendre…\nOn cherche ailleurs.
+80 Allez, allez, fais une recherche avec ta Watch.\nTu sauras si je suis le vrai ou un imposteur, non ?
+81 Ohh ★ Pourquoi cette tête effrayante ?
+82 Toi… tu ne serais pas Scolo-pendre déguisée…
+83 Hmm ? Scolo-pendre déguisée en Jeniflair ?
+84 Ding ding !\nBonne réponse !
+85 Quoi ! Tu es vraiment déguisée ?!\nEt tu l'avoues aussi facilement ?!
+86 ……!! Elle l'avoue aussi facilement… ?!
+87 Quoi ! T'es vraiment déguisée ?!\nEt tu l'avoues aussi facilement ?!
+88 Maintenant que tu connais la vraie nature de Jeniflair,\nje ne peux peut-être pas te laisser en vie… ★
+89 Ne me dis pas… que tu veux te battre ici… ?!
+90 Ne me dis pas… que tu veux te battre ici… ?!
+91 Mais non, je plaisante ★
+92 Hein… ! C'était une blague ?!
+93 Jeniflair est une idole,\nalors quand on lui demande quelque chose, elle a envie de répondre !
+94 Alors ? Le service de Jeniflair !\nC'était trop génial, non ?!
+95 Euh, plutôt nul…\nEt puis, on n'avait rien demandé !
+96 Euh, plutôt nul…\nEt puis, on n'avait rien demandé…
+97 Plutôt nul, ouais…\nEt puis, on n'avait rien demandé !
+98 Hmm… Scolo-pendre n'est pas ici, peut-être.\nCherchons ailleurs.
+99 … Scolo-pendre n'est pas ici, peut-être.\nCherchons ailleurs.
+100 Hmm… On dirait que Scolo-pendre n'est pas ici.\nOn cherche ailleurs.
+101 Au fait, c'est qui, Scolo-pendre ?
+102 Si on la confond avec Jeniflair,\nc'est peut-être une idole aussi ?!
+103 Si tu veux aller dans le « lieu spécial »\noù seuls les Yo-kai élus peuvent entrer…
+104 va au fond de la ruelle à l'est du monde des Yo-kai,\nla [CR2]Rue Naturelle[C], nours !
+106 Toi, toi ! Nos regards se sont croisés, nours !\nÉcoute mon savoir, nours !
+107 …… Hein ? Pourquoi tu fais cette tête dégoûtée, nours ?\nC'est ce bâton de savoir qui t'intrigue, nours ?
+108 Hé ! Pourquoi tu détournes le regard, nours ?\nCe n'est pas mauvais pour la santé ! N'aie pas peur, nours !
+109 Accès interdit plus loin !\nMême si tu essaies, c'est impossiiible !
+110 Démophage s'est fait battre…\nGarder la porte tout seul, c'est impossiiible !!
+111 Bienvenue !!\nIci, c'est « Chez le Gourmand », cuisine japonaise !<SEL5001/0/1>
+112 Voilà, c'est servi !
+113 Autre chose ?<SEL5001/0/1>
+114 Merci bien !\nRevenez nous voir !
+115 YO ! Mec ?!\nBienvenue chez « Yo-Nouilles », des trois frères Marmitor !!
+116 Je suis l'aîné, Marmitor tonkotsu !\nPour les tonkotsu, faites-moi confiance !<SEL5001/0/1>
+117 Voilà, c'est servi !\nSavoure bien !
+118 Riche jusqu'au bout, té !\nAutre chose ?!<SEL5001/0/1>
+119 Merci beaucoup !\nTu reviendras, hein !
+120 Bienvenue !\nRegardez donc !<SEL5000/0/2>
+121 Merci ! Voilà !
+122 Autre chose ?<SEL5000/0/2>
+123 Merci !\nRevenez nous voir !
+124 Ah, bonjour… Bienvenue à la Pharmacie Discrète.<SEL5001/0/1>
+126 Vous désirez autre chose ?<SEL5001/0/1>
+127 Merci beaucoup…\nRevenez nous voir.
+128 Bababa !\n(Bienvenue au salon de thé « Yo-Délices » !)<SEL5001/0/1>
+129 Bababa ♪\n(Merci ! Tiens, prends ça.)
+130 Bababa !\n(Tu veux acheter autre chose ?)<SEL5001/0/1>
+131 Bababa ♪\n(Merci, reviens nous voir !)
+132 Flamme, flamme flamme !\n(Bienvenue chez Feulion Viandes !)<SEL5001/0/1>
+133 Flamme flamme flaaamme !\n(Merci ! Allez, prends ça !)
+134 Flamme flamme flamme !\n(Autre chose ?)<SEL5001/0/1>
+135 Flaaamme flamme flamme !\n(Reviens nous voir !)
+136 Bienvenue.\nIci, on vend de l'équipement et d'autres trucs.<SEL5001/0/1>
+137 Merci ! Voilà !
+138 Tu veux acheter autre chose ?<SEL5001/0/1>
+139 Merci, mon chou, reviens nous voir.
+140 En revenant de ma pause, un inconnu\ntenait la boutique à ma place…
+141 Bah, tant pis. Bon, on reprend…\nTu veux acheter de l'équipement ?<SEL5001/0/1>
+142 Je suis le cadet, Marmitor miso !\nPour le miso, faites-moi confiance !<SEL5001/0/1>
+143 Voilà, c'est servi !\nMon bol de fierté !
+144 Mange-les avant qu'elles ramollissent !\nAutre chose ?!<SEL5001/0/1>
+145 Je suis le benjamin, Marmitor soja !\nPour la sauce soja, faites-moi confiance !<SEL5001/0/1>
+146 Voilà, c'est servi !\nAllez, mange !
+147 Le secret du goût ? Ça coule de source !\nAutre chose ?!<SEL5001/0/1>
+148 Yeah ! Tu brilles, toi !
+149 À quelqu'un d'aussi brillant que toi, j'offre ça !
+150 … Hein ? Tu as déjà plein\nde « pièces 5 étoiles » !
+151 Si tu en veux encore,\nrange ton inventaire et reviens me parler !
+152 Oh, vous avez la pêche !\nC'est très bien !
+153 Pour quelqu'un comme vous, que diriez-vous de ceci ?
+154 Oh, vous avez la pêche !\nC'est très bien !
+155 … Oh ? Vous avez déjà plein\nde « remèdes puissants ».
+156 Si vous en voulez encore,\nrangez votre inventaire et revenez me parler !
+157 Hi hi, tu es incroyable !\nÇa a dû être dur, non ?
+158 Alors, je te donne une récompense !\nQuand on est fatigué, rien ne vaut le sucre !
+159 … Oh ? Tu as déjà plein\nde « parfaits à la fraise » !
+160 Si tu en veux encore,\nrange ton inventaire et reviens me parler !
+161 La porte de l'arène est solidement fermée…
+164 J'ai ramassé un truc, mais ça ne m'inspire pas.\nJe te le donne.
+165 Hmm, ça ne m'inspire pas…\nOn se bat ?
+166 Pour les personnes qui me trouvent,\nnous offrons un cadeau souvenir.
+167 Ça fait longtemps, c'est Kappa.\nLaissez-moi me battre pour gagner mon salaire de concombres !
+168 Oh ! Je suis repéré.\nAlors, prends ça.
+169 Se cacher, c'est pas mon truc.\nMesurons-nous !
+170 Si tu m'as trouvé,\nc'est le destin… Prends ça.
+171 T'as l'air d'avoir du cran.\nLaisse-moi te combattre pour m'entraîner !
+174 Tu as percé à jour mon mode furtif !\nPour quelqu'un d'aussi doué, voici ceci !
+175 Mode furtif désactivé… !\nAlors, place au mode combat !!
+
+@map/t300ark_npc_text
+0 Ouais, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]deux[C] !
+1 Ouais, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]deux[C] !
+2 Bien, on a vaincu un Yo-kai recherché.\nIl en reste [CR2]deux[C] !
+3 Ouais, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]deux[C] !
+4 Ouais, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]un[C] !
+5 Ouais, on a vaincu un Yo-kai recherché !\nPlus qu'[CR2]un[C] !
+6 Ouais, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]un[C] !
+7 Bien, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]un[C] !
+8 Ouais, on a vaincu un Yo-kai recherché !\nIl en reste [CR2]un[C] !
+9 Voilà tous les Yo-kai recherchés, je crois.\nRetournons dans le monde des Yo-kai !

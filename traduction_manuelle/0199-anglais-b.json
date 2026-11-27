@@ -1,0 +1,1646 @@
+[
+  {
+    "source": "いくつにします？",
+    "french": "Combien en voulez-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        40
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ごめんなさい　[売/う]り[切/き]れちゃいました！",
+    "french": "Désolée, c'est épuisé !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        41
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どれも　おいしいですよっ。",
+    "french": "Tout est délicieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        45
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はいっ　いくつにします？",
+    "french": "Oui, combien en voulez-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        46
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あら…　それ　[売/う]り[切/き]れなんです。",
+    "french": "Oh… il n'y en a plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        47
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[売/う]り[切/き]れだよそりゃ…。",
+    "french": "C'est épuisé, ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        52
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつ[必要/ひつよう]だい？",
+    "french": "Il t'en faut combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        57
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あぁ　[売/う]り[切/き]れだねぇ…。",
+    "french": "Ah, c'est épuisé…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        58
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]　[足/た]りないなぁ。",
+    "french": "Il te manque de l'argent.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        59
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ほいっ　[何人前/なんにんまえ]かなぁ？",
+    "french": "Voilà, combien de portions ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        75
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[悪/わる]いね　[品/しな][切/ぎ]れだぁ。",
+    "french": "Désolé, rupture de stock.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        76
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]がちょっと[足/た]りないねぇ。",
+    "french": "Il te manque un peu d'argent.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        77
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ほい　おまちどう！",
+    "french": "Voilà, c'est prêt !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        79
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつにしますか？",
+    "french": "Combien en voulez-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        82
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "すみません　[売/う]り[切/き]れです！",
+    "french": "Désolé, c'est épuisé !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        84
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]　ちょっと[足/た]りないですね…。",
+    "french": "Il vous manque un peu d'argent…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        85
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おうっ　[何人前/なんにんまえ]だ？",
+    "french": "Alors, combien de portions ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        143
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[悪/わる]いな…　[品/しな][切/ぎ]れなんだ！",
+    "french": "Désolé… rupture de stock !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        144
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "へい！　お[待/ま]ちどぉ！",
+    "french": "Voilà ! C'est servi !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        147
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "へい　なにがいいかな？",
+    "french": "Alors, qu'est-ce qui te ferait plaisir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        148
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつ　[要/い]るんだい？",
+    "french": "Il t'en faut combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        149
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[今/いま]ぁ　ソレねぇなぁ…。",
+    "french": "Là, j'en ai plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        150
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いやいやいや…　お[代/だい]が[足/た]んねぇよ！",
+    "french": "Non, non, non… il manque des sous !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        151
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[毎度/まいど]ありぃ！！",
+    "french": "Merci bien !!",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        153
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつにするっすか？",
+    "french": "Combien t'en veux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        156
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[今/いま]　[売/う]り[切/き]れっす…。",
+    "french": "C'est épuisé, là…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        158
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "う～ん　お[金/かね][足/た]んないっすね…。",
+    "french": "Hmm, il te manque de l'argent…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        159
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "なんかそれ　[持/も]ち[過/す]ぎじゃないっすか？",
+    "french": "T'en as pas un peu trop sur toi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        160
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あっ　ジミーに　[売/う]り[切/き]れです…。",
+    "french": "Ah, discrètement, c'est épuisé…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        165
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ババァ～！\n（[好/す]きなの　[選/えら]びな！）",
+    "french": "Babaaa !\n(Choisis ce qui te plaît !)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        169
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バァ…　バァバァ～～ン…。\n（[悪/わる]いね　[切/き]らしちまって…）",
+    "french": "Ba… babababam…\n(Désolée, j'en ai plus…)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        171
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ババァ～♪\n（はい　ありがとうねぇ！）",
+    "french": "Babaaa ♪\n(Voilà, merci bien !)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        174
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "メラァ…　メラメラ…。\n（[悪/わる]いな…　[売/う]り[切/き]れだ…）",
+    "french": "Flamme… flamme flamme…\n(Désolé… c'est épuisé…)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        177
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "メラ…？\n（お[金/かね]　[足/た]りないぞ…？）",
+    "french": "Flamme… ?\n(Il te manque de l'argent… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        178
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "メラメラ～ッ！\n（ありがとな！）",
+    "french": "Flamme flammeee !\n(Merci !)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        180
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[今/いま]　[売/う]り[切/き]れだよ？　[残念/ざんねん]だね！",
+    "french": "C'est épuisé, là ! Dommage !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        183
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "マネェ～～がないよ！　[出直/でなお]しなっ！",
+    "french": "Pas de money ! Reviens plus tard !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        184
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あら…？　また[用意/ようい]するわね♪",
+    "french": "Oh… ? J'en préparerai d'autres ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        189
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ちょっとお[金/かね]が[足/た]りないわね…。",
+    "french": "Il te manque un peu d'argent…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        190
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はいっ　ゆっくり[見/み]てなの～！",
+    "french": "Oui, regarde tranquillement-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        193
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]　[足/た]りてないの…。",
+    "french": "Il te manque de l'argent-nou…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        196
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いっぱい[持/も]ちすぎなの！　[売/う]らないの！",
+    "french": "T'en as trop sur toi-nou ! Je ne vends pas-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        197
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おいくつボーノ？",
+    "french": "Combien, bono ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        208
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[品/しな][切/ぎ]れボーノ…　ごめんボーノ…。",
+    "french": "Rupture de stock, bono… Pardon, bono…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        209
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]が[足/た]りないみたいボーノ。",
+    "french": "Il te manque de l'argent, bono.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        210
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それ[以上/いじょう]は　[持/も]てないボーノ。",
+    "french": "Tu ne peux pas en porter plus, bono.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        211
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あら　[品切/しなぎ]れだわね…。",
+    "french": "Oh, rupture de stock…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        221
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ポイントが[足/た]りないみたい。",
+    "french": "Il te manque des points, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        222
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]が[足/た]りないみたいなの～。",
+    "french": "Il te manque de l'argent-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        227
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつ　いるかねえ？",
+    "french": "Il t'en faut combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        231
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ごめんね　[売/う]り[切/き]れだよ….",
+    "french": "Désolée, c'est épuisé…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        232
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あらぁ…　お[金/かね]が[足/た]りないみたいねえ。",
+    "french": "Oh là là… il te manque de l'argent.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        233
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はい　ありがとねえ。",
+    "french": "Voilà, merci bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        235
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おいおい…\n[銭/ぜに]が[足/た]りてねぇみたいだぜ！",
+    "french": "Hé, hé…\nIl te manque des sous !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        236
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あん？\nそれ[以上/いじょう]は　[持/も]てねぇよ！",
+    "french": "Hein ?\nTu peux pas en porter plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        237
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつ　いるのだ？",
+    "french": "Combien en veux-tu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        240
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "すまぬが…\nそれは　[今/いま]　[売/う]り[切/き]れだな。",
+    "french": "Désolé…\nc'est épuisé pour l'instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        241
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ううむ…\nお[代/だい]が[足/た]りないようだぞ。",
+    "french": "Hmm…\nil te manque de l'argent.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        242
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ほう…　いい[買/か]い[物/もの]をしたな。",
+    "french": "Oh… Un bon achat.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        244
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いいブツ　そろってるよ～。",
+    "french": "J'ai de la bonne marchandise.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        245
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "で　いくつほしいのよ？",
+    "french": "Alors, t'en veux combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        247
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あ～　ちょっと[切/き]らしてるねぇ～。",
+    "french": "Ah, j'en ai plus pour l'instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        249
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おいおいおい！\n[金/かね]が[足/た]りないって！",
+    "french": "Hé, hé, hé !\nIl te manque de l'argent !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        250
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "べべ…　いくついる？",
+    "french": "Sp… combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        255
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "べふぅ…　いま　[売/う]り[切/き]れ…。",
+    "french": "Splouf… épuisé, là…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        256
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "べべ…　お[金/かね]たりない…。",
+    "french": "Sp… pas assez d'argent…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        257
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CG2]ハイパーな[変身/へんしん][C]に[成功/せいこう]！",
+    "french": "[CG2]Hyper-transformation[C] réussie !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        15
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[牛/ぎゅう]タン　５[個/こ]",
+    "french": "5 morceaux de langue de bœuf",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        179
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんの\n[世界/せかい]の[商店街/しょうてんがい]に[行/い]こう！",
+    "french": "Allons au quartier commerçant\ndu monde de <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        246
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さくらニュータウン[小学校/しょうがっこう]",
+    "french": "École élémentaire des Hauts de Granval",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        247
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼族/おにぞく]",
+    "french": "Clan des oni",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        249
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミカド[族/ぞく]",
+    "french": "Clan Mikado",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        250
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "イザナ[族/ぞく]",
+    "french": "Clan Izana",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        251
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[至高/しこう]のウニ[丼/どん]",
+    "french": "Bol d'oursins suprême",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        252
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大海老天/おおえびてん]うどん",
+    "french": "Udon aux grosses crevettes en tempura",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        254
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "やるやる～！",
+    "french": "Ouais, ouais~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        260
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ちょっと[準備/じゅんび]させて！",
+    "french": "Laissez-moi me préparer !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        261
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あとで[聞/き]こうかな…",
+    "french": "Je demanderai plus tard…",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        271
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CR2]『[影歴史/かげれきし]』[C]って\nいったい[何/なに]…？",
+    "french": "C'est quoi, au juste,\n[CR2]« l'Histoire de l'Ombre »[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        273
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『[影歴史/かげれきし]』って\nいったい[何/なに]…？",
+    "french": "C'est quoi, au juste,\n« l'Histoire de l'Ombre » ?",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        274
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『ノックバック』について",
+    "french": "À propos du « recul »",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        277
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『ふらふら[状態/じょうたい]』について",
+    "french": "À propos de l'état « étourdi »",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        278
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『のこった！』について",
+    "french": "À propos du « Tiens bon ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        279
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "うんちくは[結構/けっこう]です",
+    "french": "Pas besoin de savoir",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        280
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『[伝説/でんせつ]の[大横綱/だいよこづな]』について",
+    "french": "À propos du « grand champion légendaire »",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        281
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "2　12[文字/もじ]x2[行/ぎょう]まで",
+    "french": "2 Jusqu'à 12 caractères x2 lignes",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        284
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "2　12[文字/もじ]x2[行/ぎょう]まで！",
+    "french": "2 Jusqu'à 12 caractères x2 lignes !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        288
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "2　12[文字/もじ]x2[行/ぎょう]まで。",
+    "french": "2 Jusqu'à 12 caractères x2 lignes.",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        291
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<CHARA_NICKNAME>のＳＰは　すでにまんたんです！",
+    "french": "Les PS de <CHARA_NICKNAME> sont déjà au max. !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        307
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[少年/しょうねん]は　ピカピカのラブレターを\n[手/て]わたした！",
+    "french": "Le garçon a remis\nune lettre d'amour toute neuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        335
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖力/ようりょく]を[引/ひ]き[出/だ]す[薬/くすり]\n[CG2][妖/よう][薬/やく]フージラレン[C]を　[手/て]わたした！",
+    "french": "Tu as remis le remède qui libère l'énergie Yo-kai,\nle [CG2]Yo-lixir Fujiraren[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        340
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]の[大好物/だいこうぶつ]\n[CG2][特上/とくじょう]しもふり[特選/とくせん]すき[焼/や]き[C]を　[手/て]わたした！",
+    "french": "Tu as remis le plat préféré du grand roi Enma,\nla [CG2]fondue sukiyaki de bœuf persillé de premier choix[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        341
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]がよく[身/み]に[着/つ]けている\n[CG2][閻魔大王/えんまだいおう]の[勝負/しょうぶ]ふんどし[C]を　[手/て]わたした！",
+    "french": "Tu as remis ce que le grand roi Enma porte souvent,\nle [CG2]pagne de combat du grand roi Enma[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        342
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "キュンシーに\n[CG2]３[種類/しゅるい]の[薬草/やくそう][C]を　[手/て]わたした！",
+    "french": "Tu as remis à Pâquerette\nles [CG2]trois herbes médicinales[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        345
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[$gaiji_bt05_s000]を[押/お]しながらの[CR]ショートカット[C]が[使/つか]えるようになった！\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000]：[CG]ウォッチャー[交代/こうたい][C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000]：[CG]そうび・わざ[変更/へんこう][C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000]：[CG]おとも[妖怪/ようかい]の[変更/へんこう][C]",
+    "french": "Tu peux maintenant utiliser les [CR]raccourcis[C] en maintenant [$gaiji_bt05_s000] !\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000] : [CG]changer de Watcheur[C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000] : [CG]changer équipement et techniques[C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000] : [CG]changer de Yo-kai compagnon[C]",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        353
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CG]<CHARA_NAME>[C]は\nいまは　[交代/こうたい]できません！",
+    "french": "[CG]<CHARA_NAME>[C]\nne peut pas être remplacé pour l'instant !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        389
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]は\nこれ[以上/いじょう][持/も]ちきれないため　[入手/にゅうしゅ]できませんでした。",
+    "french": "Impossible d'obtenir [CG2]<ITEM_NAME>[C] :\ntu ne peux plus en porter.",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        438
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[宝剣殿/ほうけんでん]　[入口/いりぐち]",
+    "french": "Pavillon de l'épée – Entrée",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        732
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<CHARA_NAME>は　[新/あら]たなひっさつわざ\n[CR2]『<SKILL_NAME>』[C]を　[使/つか]えるようになった！",
+    "french": "<CHARA_NAME> peut maintenant utiliser son nouvel Amultime\n[CR2]« <SKILL_NAME> »[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1013
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[天/あま]の[富士/ふじ]",
+    "french": "Le Fuji céleste",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1067
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "デバッグテスト",
+    "french": "Test de débogage",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1268
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[霊剣林/れいけんりん]",
+    "french": "Forêt des épées spirituelles",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1280
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[龍見北通/たつみきたどお]り",
+    "french": "Rue nord d'Émerade",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1303
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ひかげ[通/どお]り",
+    "french": "Rue de l'Ombre",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1308
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "まなび[通/どお]り",
+    "french": "Rue du Savoir",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1309
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "かすみ[河川敷緑地/かせんじきりょくち]",
+    "french": "Espace vert des berges de Kasumi",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1315
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[霧立通/きりたちどお]り",
+    "french": "Rue Kiritachi",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1316
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さくら[稲荷神社/いなりじんじゃ]",
+    "french": "Sanctuaire Inari de Sakura",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1317
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "かわばた[通/どお]り",
+    "french": "Rue Kawabata",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1320
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "たつみ[河川敷公園/かせんじきこうえん]",
+    "french": "Parc des berges de Tatsumi",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1321
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おあげ[通/どお]り",
+    "french": "Rue du Tofu frit",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1322
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さくら[中学通/ちゅうがくどお]り",
+    "french": "Rue du collège de Sakura",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1323
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[湯/ゆ]けむり[通/どお]り",
+    "french": "Rue des Vapeurs",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1339
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[元町稲荷神社/もとまちいなりじんじゃ]",
+    "french": "Sanctuaire Inari de Motomachi",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1360
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "よろず[通/どお]り",
+    "french": "Rue du Bazar",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1362
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[屋敷通/やしきどお]り",
+    "french": "Rue des Manoirs",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1365
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クマの[家/いえ]",
+    "french": "Maison de Balaise",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1390
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さくらニュータウン（[手形/てがた]が[必要/ひつよう]）",
+    "french": "Hauts de Granval (Âmulette requise)",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1406
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖魔界/ようまかい]（[過去/かこ]）（[手形/てがた]が[必要/ひつよう]）",
+    "french": "Monde des Yo-kai (passé) (Âmulette requise)",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1407
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[土俵上/どひょうじょう]の[熱/あつ]い[戦/たたか]い　[相撲/すもう]バトル！",
+    "french": "Combat brûlant sur le dohyo : le combat de sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        549
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バスターズの[編成/へんせい]と[妖怪/ようかい]のそうび",
+    "french": "Composition des Blasters et équipement des Yo-kai",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        585
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼/おに]ガシャコインで　[鬼/おに]ガシャをまわせ！",
+    "french": "Fais tourner le Bingo-kai Oni avec des pièces oni !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        603
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "みんなで　ぷらぷらバスターズ！",
+    "french": "Tous ensemble, Blasters PuraPura !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        608
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]たちをやっつけて　[鬼玉/おにだま]ゲット！",
+    "french": "Bats des Yo-kai et gagne des Orboss !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        639
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ヘルプ：[敵/てき]の[妖怪/ようかい]と[鬼玉/おにだま]",
+    "french": "Aide : Yo-kai ennemis et Orboss",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        645
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ヘルプ：とりつき",
+    "french": "Aide : envoûtement",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        656
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]が[昇天/しょうてん]する[前/まえ]に　[助/たす]けよう！",
+    "french": "Sauve tes alliés avant qu'ils montent au ciel !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        657
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ヘルプ：[昇天/しょうてん]と[復活/ふっかつ]",
+    "french": "Aide : montée au ciel et résurrection",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        663
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[昇天/しょうてん]しても　ぷらぷら[犬/けん]で[鬼玉/おにだま][拾/ひろ]い！",
+    "french": "Même monté au ciel, ramasse des Orboss en Chien baladeur !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        664
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ビッグボスミッションで[真剣勝負/しんけんしょうぶ]！",
+    "french": "Duel sérieux dans les missions Big Boss !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        670
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナヘンゲ【[攻/アタック]】",
+    "french": "Méta. générale (ATQ)",
+    "review": "manual",
+    "locations": [
+      [
+        "skill_tree_text.cfg.bin",
+        355
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナヘンゲ【[癒/ヒール]】",
+    "french": "Méta. générale (SOIN)",
+    "review": "manual",
+    "locations": [
+      [
+        "skill_tree_text.cfg.bin",
+        372
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナゲンキ",
+    "french": "Super-forme générale",
+    "review": "manual",
+    "locations": [
+      [
+        "skill_tree_text.cfg.bin",
+        393
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "フルマラソン[踏破/とうは]！",
+    "french": "Marathon complet !",
+    "review": "manual",
+    "locations": [
+      [
+        "trophy_text.cfg.bin",
+        271
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ビートキャンプ",
+    "french": "Camp d'entraînement",
+    "review": "manual",
+    "locations": [
+      [
+        "trophy_text.cfg.bin",
+        355
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プールの[下/した]のミッチーマーク",
+    "french": "Marque de Typ sous la piscine",
+    "review": "manual",
+    "locations": [
+      [
+        "mitchy_mark_text.cfg.bin",
+        134
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "【テスト】[過去妖魔界/かこようまかい]マップ",
+    "french": "(Test) Carte du monde des Yo-kai (passé)",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mission_text.cfg.bin",
+        4
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

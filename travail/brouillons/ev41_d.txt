@@ -1,0 +1,89 @@
+# Scènes ev41 — l'épreuve de courage à l'école (six variantes de héros)
+
+@ev41_2610
+0 Euh… excusez-moi.\nQu'est-ce que vous faites ici ?
+1 Euh, excusez-moi.\nIl s'est passé quelque chose ici ?
+2 Dis, tu as une minute ?\nTu n'as rien remarqué de bizarre ici ?
+3 Euh, tu as une minute ?\nIl ne s'est rien passé d'étrange ici ?
+4 Dis, je voudrais te demander un truc.\nIl s'est passé un truc bizarre ici ?
+5 Euh, excusez-moi !\nIl ne s'est rien passé d'inhabituel ici ?
+6 Hm ? Toi aussi, t'as entendu la fameuse rumeur\net t'es venu tester ton courage ?
+7 Tu sais, le truc dont tout le monde parle sur les Enquêtes…\nles [CR2]questions sinistres du mannequin anatomique[C] !
+8 Moi, je suis venu avec des amis faire une épreuve de courage\net vérifier la rumeur au passage.
+9 Mais rien du tout n'est apparu,\net il est tard, alors je pensais rentrer.
+10 Hein ?\nMais tes amis ne sont pas encore à l'école… ?
+11 Et vos amis, alors ?\nIls ne sont pas restés à l'école… ?
+12 Hein ? Mais… et tes amis ?\nIls sont restés à l'école, non ?
+13 Mais si tes amis sont à l'école… ?
+14 D'accord… Mais… et tes amis ?\nIls sont encore à l'école, non ?
+15 Hein… Et vos amis\nrestés à l'école, alors… ?
+16 Au cas où on ne trouverait rien,\non avait fixé une heure pour arrêter et revenir.
+17 … Et c'est l'heure du rendez-vous,\nmais à part moi, personne n'est venu.
+18 Je les ai appelés plein de fois,\nmais ils sont tellement absorbés qu'ils ne répondent pas.
+19 Je pourrais aller les chercher, mais ils se sont peut-être déplacés…\nSi on se rate, ce serait la galère, non ?
+20 … Mais je ne vais pas rester planté là non plus.\nTu crois que je ferais mieux d'aller les chercher ?
+21 Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours…)
+22 Dans ce cas, nous allons les chercher à votre place.\n(Avec cette affaire étrange, c'est dangereux…)
+23 Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours…)
+24 Alors nous irons les chercher à ta place.\n(Avec cette affaire étrange, c'est dangereux…)
+25 Je vais les chercher à ta place ?\nIl paraît que c'est dangereux par ici ces temps-ci.
+26 Alors je vais les chercher à votre place !\n(S'ils se retrouvaient mêlés à l'affaire étrange, ce serait grave…)
+27 Hein, sérieux ?\nDésolé, ça m'aide vachement !
+28 Il y a [CR2]trois[C] amis\nrestés à l'école en tout.
+29 Le premier, c'est un garçon du club de baseball. Il est allé voir\nla [CR2]cour de l'école[C], je crois. S'il n'a pas bougé…
+30 La deuxième, c'est une fille qui adore les animaux,\nalors elle est peut-être [CR2]là où il y a des animaux[C]…
+31 La troisième… désolé, je n'en ai [CR2]aucune idée[C].\nC'est une fille super imprévisible.
+32 A… ah bon…\nD'accord, je vais les chercher !
+33 A… ah bon…\nD'accord, merci beaucoup.
+34 Ah… d'accord.\nAlors on va chercher ces trois-là.
+35 Ah… d'accord…\nCompris, merci.
+36 Donc on ne sait presque pas où sont les deux filles.\nPas de souci ! On les trouvera et on les ramènera !
+37 Eu… euh…\nEn tout cas, je vais trouver ces trois-là !
+38 Merci ! Je compte sur toi !
+
+@ev41_2620
+0 Hm ? Tu me veux quelque chose ?\nLà, je fais une épreuve de courage.
+1 … Hein, c'est déjà l'heure du rendez-vous ?\nZut, j'avais complètement oublié !
+2 On est venus pour l'épreuve de courage, mais rien n'est apparu,\nalors je faisais le tour du terrain…
+3 Et sans m'en rendre compte, par habitude,\nje me suis retrouvé sur le monticule.
+4 Comment dire… Quand je suis ici…\nj'ai l'impression qu'on met ma force mentale à l'épreuve.
+5 Le poids d'un lancer qui porte les espoirs de toute l'équipe…\nC'est ça, la responsabilité du lanceur.
+6 Bon, je suis remplaçant, cela dit.
+7 …… Mais c'est pas le moment\nde raconter tout ça !
+8 Merci pour le message !\nJe vais rentrer, moi aussi.
+
+@ev41_2630
+0 Kya ! Qui est là ?!
+1 … Pfiou, ouf.\nJ'ai cru que c'était un fantôme.
+2 Quand je regarde les petits lapins tout mignons,\nle temps passe à toute vitesse.
+3 … Oh ! Mais oui, je suis venue pour l'épreuve de courage !\nEt l'heure du rendez-vous est passée !
+4 Hein ? Vous êtes venus\nme chercher pour me le dire ?
+5 Merci ! J'y vais tout de suite !
+
+@ev41_2640
+0 Hein… ?\nCette sensation… se pourrait-il…
+1 Euh… l'amour… non, pardon,\nton [CR2]cœur[C]… donne-le-moi…
+2 Non… Mon cœur…\non me l'a volé…
+3 Mais si c'est une fille qui me l'a volé,\nce n'est peut-être pas si mal… Hi hi…
+4 Non…\nMe voler mon cœur…
+5 …… *rougit*\nÇa me fait un peu chavirer…
+
+@ev41_2650
+1 …… Les garçons, non merci.
+
+@ev41_2810
+0 Quoiii ?!\nDans le futur, les mannequins anatomiques bougent ?
+1 Mais non, c'est un coup de Yo-kai.
+2 Un mannequin anatomique qui bouge.\nNon, quand même pas…
+
+@ev41_2820
+0 Ils sont trois en tout.\nAllez, on va les trouver !
+1 Avec l'affaire étrange en cours,\non ne peut pas les laisser comme ça.
+
+@ev41_2830
+0 Le bâtiment des clubs près des courts de tennis,\nc'est bien ici ?
+1 Il me semble que oui !\nFaisons tout de suite une [CR]recherche[C].
+
+@ev41_2840
+0 J'ai l'impression qu'il est par ici !\nCherchons dans les environs.
+1 Oui ! Le cœur, c'est important.\nIl faut vite le lui rendre.

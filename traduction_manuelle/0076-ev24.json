@@ -1,0 +1,1157 @@
+[
+  {
+    "source": "[酒呑/さかみ]くん　どうしたの？\nなんだか　コワイ[顔/かお]してるけど…。",
+    "french": "Sakami, qu'est-ce qu'il y a ?\nTu fais une tête effrayante…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[何/なん]だよ　ハルヤ！\n[困/こま]ったことがあったら　オレたちに[言/い]えよな！",
+    "french": "Qu'est-ce qu'il y a, Antony ?\nSi t'as un problème, dis-le-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]は　いつもいつも…\nオレの[名/な]を[呼/よ]ぶなど　なれなれしいぞ！",
+    "french": "Toi, toujours à…\nM'appeler par mon prénom, quelle familiarité !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん　[何/なに]かあったの？",
+    "french": "Sakami, il s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…[実/じつ]は　[空亡/そらなき]が[消/き]えたにもかかわらず\nこのあたりで　[空亡/そらなき]ウイルスに[似/に]た[気配/けはい]を[感/かん]じてな。",
+    "french": "… En fait, bien que Mavrilyos ait disparu,\nje sens dans les parages une présence semblable au virus Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[同/おな]じような[気配/けはい]を[感/かん]じているの…。\nだけど　[空亡/そらなき]はたしかにいなくなったはず…！",
+    "french": "Moi aussi, je sens une présence de ce genre…\nPourtant, Mavrilyos a bien disparu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]はまだ　そこまで[大/おお]きな[脅威/きょうい]ではありません。\n[感/かん]じている[気配/けはい]も　ほんの[小/ちい]さなもの…。",
+    "french": "Pour l'instant, ce n'est pas une menace si grande.\nLa présence que je sens est minuscule…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[放/ほう]っておけば\nまた　[姫/ひめ]に[危害/きがい]が[及/およ]ぶとも[限/かぎ]りません。",
+    "french": "Mais si on la laisse, elle pourrait\nde nouveau mettre la princesse en danger.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いろいろと[探/さぐ]ってみたのだが…\nオレは　[妖聖剣/ようせいけん]が[関/かか]わっているとみている。",
+    "french": "J'ai mené mon enquête…\net je pense que les épées sacrées sont en cause.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]が……。\n[僕/ぼく]たちも　[詳/くわ]しく[聞/き]かせてもらったほうがよさそうだ。",
+    "french": "Les épées sacrées……\nIl vaut mieux que tu nous racontes en détail.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "いいだろう。　だが　それを[話/はな]すには\nまず　お[前/まえ]のアシュラ[豪炎丸/ごうえんまる]を[見/み]せてみろ。",
+    "french": "Soit. Mais pour ça,\nmontre-moi d'abord ta Lame flamboyante.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あっ　うん。　わかった。",
+    "french": "Ah, oui. D'accord.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　これって…\n[空亡/そらなき]ウイルスじゃないのか！？",
+    "french": "Hé, mais… ce n'est pas\nle virus Mavrilyos ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん　どういうことなの？",
+    "french": "Sakami, qu'est-ce que ça veut dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "かなり[昔/むかし]のことですが　アシュラ[豪炎丸/ごうえんまる]は\n[祀/まつ]られていた[場所/ばしょ]から　[長/なが]く[失/うしな]われていたのです。",
+    "french": "C'était il y a très longtemps, mais la Lame flamboyante\na longtemps disparu de l'endroit où elle était vénérée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そして　その[間/かん]\nアシュラ[豪炎丸/ごうえんまる]は　[空亡/そらなき]の[手/て]に[渡/わた]っていたと…。",
+    "french": "Et pendant ce temps,\nla Lame flamboyante serait passée entre les mains de Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "アシュラ[豪炎丸/ごうえんまる]が？\n[空亡/そらなき]は　[自分/じぶん]で[妖聖剣/ようせいけん]を[集/あつ]めようとしていたのか！？",
+    "french": "La Lame flamboyante ?\nMavrilyos cherchait à réunir lui-même les épées sacrées ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "わからんが　[洞潔/どうけつ]が[見/み]つけたときには\n[空亡/そらなき]の[妖気/ようき]に[満/み]ちた　[呪/のろ]われし[剣/けん]となっていた。",
+    "french": "Je ne sais pas, mais quand Yoros l'a trouvée,\nc'était une épée maudite, pleine de l'énergie de Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族/おにぞく]の[力/ちから]を[用/もち]いて　[浄化/じょうか]したはずだったが…\nその[妖気/ようき]がまだ[残/のこ]っていたか　もしくは…。",
+    "french": "Je pensais l'avoir purifiée grâce au pouvoir du clan des onis…\nmais cette énergie était peut-être encore là, ou alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[阿修羅/あしゅら]…　[召喚/しょうかん]できるのかな。\n[本人/ほんにん]に[聞/き]いてみれば　[何/なに]かわかるかもしれない。",
+    "french": "Azura… Est-ce que je peux l'invoquer ?\nSi on lui demande directement, on saura peut-être quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[憑依/ひょうい]！　[剣武魔神/けんぶまじん]・[阿修羅/あしゅら]！\n[我/われ]に[力/ちから]を！",
+    "french": "Convesprit ! Azura, dieu guerrier !\nPrête-moi ta force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "よう　[話/はなし]は[聞/き]かせてもらったぜ。\n[鬼族/おにぞく]のあんちゃんの[言/い]ってる[通/とお]りだ。",
+    "french": "Salut, j'ai tout entendu.\nC'est comme le dit le gars du clan des onis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "このアシュラ[豪炎丸/ごうえんまる]は　[空亡/そらなき]が[持/も]っていた。\nほんの[一時期/いちじき]だけどな。",
+    "french": "Cette Lame flamboyante, Mavrilyos l'avait.\nPendant un temps seulement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[阿修羅/あしゅら]…！　[大丈夫/だいじょうぶ]なの？",
+    "french": "Azura… ! Ça va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "おうよ！　この[程度/ていど]の[妖気/ようき]なら[抑/おさ]えられるさ。\nだが　これ[以上/いじょう][強/つよ]くなったら…　わかんねぇな。",
+    "french": "Ouais ! Une énergie de ce niveau, je peux la contenir.\nMais si elle devient plus forte… je ne sais pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　[私/わたし]たちに[何/なに]か[方法/ほうほう]はないの？",
+    "french": "Non… On ne peut rien faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]い[炎/ほのお]…　う～ん…\nあれだな　[炎/ほのお]には[水/みず]とか！",
+    "french": "Des flammes noires… hmm…\nVoilà, contre le feu, de l'eau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "いやいやいや…　[単純/たんじゅん]すぎるでしょ！",
+    "french": "Non non non… C'est trop simple, quand même !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "おう　[水/みず]か！　そういえば[妖魔界/ようまかい]に[伝/つた]わる\n[CG2][聖/せい]なる[幻水/げんすい][C]なら　[可能性/かのうせい]はあるぜ！",
+    "french": "Oh, de l'eau ! D'ailleurs, l'[CG2]eau sacrée des illusions[C]\ntransmise dans le monde des Yo-kai, ça pourrait marcher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　そうなの！？\nそれって　どこにあるの？",
+    "french": "Hein, c'est vrai ?!\nEt elle est où ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[玄武/げんぶ]のコレクション　[CG2][封印/ふういん]されし[幻水/げんすい]の[神器/じんぎ][C]に\n[入/はい]ってるのが　その[水/みず]のはずだ。",
+    "french": "Ce doit être l'eau contenue dans la collection de Genbu,\nla [CG2]relique scellée de l'eau des illusions[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "でも　[玄武/げんぶ]のヤツ\nコレクションに[触/さわ]ると[怒/おこ]るんだよな～。",
+    "french": "Mais Genbu se fâche\nquand on touche à sa collection.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ま！　[緊急事態/きんきゅうじたい]だ！\n[勝手/かって]に[借/か]りてっても　[大丈夫/だいじょうぶ]だろ！",
+    "french": "Bah ! C'est une urgence !\nOn peut bien l'emprunter sans demander !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "だが　[玄武/げんぶ]のヤツ　コレクションは\nどこかに　[大事/だいじ]にしまってたからな。",
+    "french": "Mais Genbu a rangé sa collection\nquelque part, bien précieusement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]　[野暮用/やぼよう]でちょろっと[拝借/はいしゃく]したんだが\nさて…　どこに[置/お]いてあったかねぇ。",
+    "french": "Je l'avais empruntée vite fait une fois, pour un petit truc…\nVoyons… Où était-elle rangée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "たしか…　[宝剣殿/ほうけんでん]のどこかの…\n[CR2][二匹/にひき]の[蛇/へび]を[越/こ]えた　[玄武/げんぶ]の[大岩/おおいわ]のあたり[C]だったはず…。",
+    "french": "Il me semble… quelque part dans le pavillon de l'épée…\n[CR2]vers le grand rocher de Genbu, après les deux serpents[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "んじゃ　そゆことで！\n[頼/たの]んだぜ　おまえさんたち！",
+    "french": "Bon, voilà !\nOn compte sur vous, les jeunes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族/おにぞく]の[力/ちから]でも　[完全/かんぜん]には[浄化/じょうか]できなかった。\n[行/い]ってみるしかないでしょう…。",
+    "french": "Même le pouvoir du clan des onis n'a pas suffi à la purifier complètement.\nIl ne reste plus qu'à y aller…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "うん。　[CG2][幻水/げんすい]の[神器/じんぎ][C]を[探/さが]しに\n[CR2][宝剣殿/ほうけんでん][C]へ[行/い]ってみましょう！",
+    "french": "Oui. Allons chercher la [CG2]relique de l'eau des illusions[C]\nau [CR2]pavillon de l'épée[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]いんだけど…　[少/すこ]し[待/ま]っててもらえるかな？",
+    "french": "Désolé… mais tu peux attendre un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]が[関/かか]わっているなら　[僕/ぼく]たちも[準備/じゅんび]しておきたい。\nいろいろ[整/ととの]ったら　また[話/はなし]を[聞/き]きに[来/く]るよ。",
+    "french": "Si Mavrilyos est en cause, on veut aussi se préparer.\nQuand on sera prêts, on reviendra te voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "ああ。　だが[急/いそ]げよ。\n[姫/ひめ]に[何/なに]かあってからでは[遅/おそ]いからな。",
+    "french": "Oui. Mais dépêchez-vous.\nS'il arrivait quelque chose à la princesse, il serait trop tard.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5100.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "なーんか　お[宝/たから]っぽいの[見/み]つけたけどさ…\nもしかして　これが[幻水/げんすい]の[神器/じんぎ]？",
+    "french": "J'ai trouvé un truc qui ressemble à un trésor…\nC'est ça, la relique de l'eau des illusions ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これ　どう[見/み]ても　ただの[水鉄砲/みずでっぽう]だよね！？\nぜんぜん[神器/じんぎ]とかじゃないよね！？",
+    "french": "C'est clairement juste un pistolet à eau !\nÇa n'a rien d'une relique, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]にお[宝/たから]らしいものはないし　これみたいだな…。\nホントに　こんなんで[空亡/そらなき]ウイルスが[消/き]えるのか～？",
+    "french": "Il n'y a pas d'autre trésor, ça doit être ça…\nÇa va vraiment effacer le virus Mavrilyos ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[物/もの]は[試/ため]しよ！　やってみましょ！",
+    "french": "Il faut essayer ! Allons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やった…！　これで[無事/ぶじ]に[浄化/じょうか]が…",
+    "french": "Ouais… ! Comme ça, la purification…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なにっ！？",
+    "french": "Quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そんな…\nアシュラ[豪炎丸/ごうえんまる]から　[洞潔先生/どうけつせんせい]が！？",
+    "french": "Non…\nLe professeur Yoros sort de la Lame flamboyante ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]…　なのか？",
+    "french": "Yoros… c'est toi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]ごときにダマされるなど…　なんたる[不覚/ふかく]…。",
+    "french": "Me laisser tromper par une vulgaire Inamygal… Quelle négligence…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[主/あるじ]を…　[守/まも]らねば…。",
+    "french": "Je dois… protéger mon maître…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なんだったんだ…　[今/いま]の。\nたしかに　[洞潔/どうけつ]だったよな！？",
+    "french": "C'était quoi… ça ?\nC'était bien Yoros, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フン　ただの[幻/まぼろし]だろう…。\nアシュラ[豪炎丸/ごうえんまる]も[浄化/じょうか]されたし　もうここに[用/よう]はない。",
+    "french": "Hmph, ce n'était qu'une illusion…\nLa Lame flamboyante est purifiée, nous n'avons plus rien à faire ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]って！　[本当/ほんとう]に[洞潔先生/どうけつせんせい]かもしれないよ？",
+    "french": "Attends ! C'était peut-être vraiment le professeur Yoros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん　お[願/ねが]い。\nトビラの[先/さき]…　[確/たし]かめてみようよ。",
+    "french": "Sakami, s'il te plaît.\nAllons voir ce qu'il y a derrière la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "しかし…　[何/なに]が[起/お]こるかわかりません。\nあなたに　もしものことがあったら…。",
+    "french": "Mais… on ne sait pas ce qui peut arriver.\nS'il vous arrivait quoi que ce soit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "それでも…　[行/い]きたいとおっしゃるのですね。",
+    "french": "Vous voulez quand même… y aller.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…わかりました。　そのかわり[条件/じょうけん]があります。\nトビラの[先/さき]では　[私/わたし]の[後/あと]についてきてください。",
+    "french": "… Bien. Mais à une condition.\nDerrière la porte, restez derrière moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うん。　ありがとう　[酒呑/さかみ]くん。",
+    "french": "Oui. Merci, Sakami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]だ！　ゲンブ[ＧＵＮ/ガン]を[使/つか]うんだ！",
+    "french": "Maintenant ! Utilise le Pistolet Genbu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぐっ　ぐわあああああああっ！！",
+    "french": "Ngh… Gwaaaaaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[元/もと]に…　[戻/もど]ったのか…？",
+    "french": "Il est… redevenu normal… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]って！　[洞潔先生/どうけつせんせい]！！",
+    "french": "Attendez ! Professeur Yoros !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]っちゃったね…。",
+    "french": "Il est parti…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "でも　[空亡/そらなき]ウイルスは[浄化/じょうか]されたはず…！\n[追/お]いかけましょう！",
+    "french": "Mais le virus Mavrilyos devrait être purifié… !\nSuivons-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…お[待/ま]ちください　[姫/ひめ]。",
+    "french": "… Attendez, princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ここから[先/さき]は　[私/わたし]ひとりで[行/い]かせてください。",
+    "french": "À partir d'ici, laissez-moi y aller seul.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "えっ　で　でも…！",
+    "french": "Hein, m… mais… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[確/たし]かめたいのです。\nあれが…　[本当/ほんとう]に[洞潔/どうけつ]なのか。",
+    "french": "Je veux vérifier.\nSi c'est vraiment Yoros…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それとも…　[洞潔/どうけつ]を[手/て]にかけたオレに\n[空亡/そらなき]ウイルスが[見/み]せている　まやかしなのかを。",
+    "french": "ou une illusion que le virus Mavrilyos me montre,\nà moi qui ai tué Yoros.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった。\nでも[気/き]をつけて　いってきてね。",
+    "french": "Oui, d'accord.\nMais fais attention.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]。",
+    "french": "Seigneur Sodartha.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…[洞潔/どうけつ]なのか？",
+    "french": "… Yoros, c'est toi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はい。",
+    "french": "Oui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フフ…\n[今/いま]となっては　ここも[懐/なつ]かしい[場所/ばしょ]ですね。",
+    "french": "Hé hé…\nCet endroit est devenu plein de souvenirs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…そうだな。",
+    "french": "… C'est vrai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "「[妖聖剣/ようせいけん]を[集/あつ]め　[姫/ひめ]を[覚醒/かくせい]させる」",
+    "french": "« Réunir les épées sacrées et éveiller la princesse. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そのために　[人間界/にんげんかい]にやってきたのも\nずいぶん　[昔/むかし]のことのようですね。",
+    "french": "Être venus dans le monde des humains pour ça…\non dirait que c'était il y a bien longtemps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ああ。　いつわりの[伝承/でんしょう]だったがな。",
+    "french": "Oui. Ce n'était qu'une fausse légende.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]を[集/あつ]めて　[復活/ふっかつ]したのは[空亡/そらなき]だった。\nとんだ　[皮肉/ひにく]だな。",
+    "french": "Celui qui est ressuscité en réunissant les épées sacrées, c'était Mavrilyos.\nQuelle ironie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "だが　[結果/けっか]として[姫/ひめ]も[覚醒/かくせい]し\n[空亡/そらなき]は[討/う]たれ　[空/そら]に[消/き]えていった。",
+    "french": "Mais au final, la princesse s'est éveillée,\net Mavrilyos a été vaincu, il a disparu dans le ciel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "これから　どうするおつもりですか？",
+    "french": "Que comptez-vous faire maintenant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうだなぁ。　また[新/あたら]しい[力/ちから]をさがしてみるか。\n[鬼族/おにぞく]の[復興/ふっこう]と[妖魔界/ようまかい]の[支配/しはい]は　[必/かなら]ず[果/は]たしてみせる。",
+    "french": "Voyons. Je vais peut-être chercher un nouveau pouvoir.\nLa renaissance du clan des onis et le règne sur le monde des Yo-kai, je les accomplirai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ええ。　[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]…　[頼/たの]みましたよ。",
+    "french": "Oui. Le vœu le plus cher de notre clan… je compte sur vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]はどうするんだ？",
+    "french": "Et toi, que vas-tu faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[主/あるじ]に　すべてを[託/たく]したのです。\nもうこれ[以上/いじょう]　[心残/こころのこ]りなどありません。",
+    "french": "J'ai tout confié à mon maître.\nJe n'ai plus aucun regret.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]にとりついた　[空亡/そらなき]ウイルスもなくなり\nあとはここで　[静/しず]かに[待/ま]つのみです。",
+    "french": "Le virus Mavrilyos qui me possédait a disparu,\nil ne me reste plus qu'à attendre ici en silence.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]は　[有能/ゆうのう]な[手駒/てごま]だったからなぁ。",
+    "french": "… Tu étais un pion bien utile.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らの[悲願達成/ひがんたっせい]のためには…\nお[前/まえ]の[力/ちから]が　[必要/ひつよう]だ。",
+    "french": "Pour accomplir notre vœu le plus cher…\nj'ai besoin de ta force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[戻/もど]ってこい　[洞潔/どうけつ]…。",
+    "french": "Reviens, Yoros…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[帰/かえ]ってきたぞ！",
+    "french": "Oh, il est revenu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔先生/どうけつせんせい]は…？",
+    "french": "Et le professeur Yoros… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[遅/おそ]いぞ　[洞潔/どうけつ]。",
+    "french": "Tu es en retard, Yoros.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ただいま…　[戻/もど]りました。\n[我/わ]が[主/あるじ]よ。",
+    "french": "Je suis… de retour.\nMon maître.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…[洞潔先生/どうけつせんせい]っ！！",
+    "french": "… Professeur Yoros !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あのとき…　[私/わたし]をかばったせいで…\nごめんなさい…。",
+    "french": "Ce jour-là… parce que vous m'avez protégée…\npardon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]がご[無事/ぶじ]なら　それでよいのです。\n[私/わたし]の[使命/しめい]を[果/は]たしたまで。",
+    "french": "Si la princesse va bien, cela me suffit.\nJe n'ai fait qu'accomplir ma mission.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[主/あるじ]とともに\n[今後/こんご]は　あなたを[見守/みまも]りましょう。",
+    "french": "Désormais, avec mon maître,\nje veillerai moi aussi sur vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]って[呼/よ]ぶのはやめてほしいけど…\nこれからもよろしくね　[洞潔先生/どうけつせんせい]！",
+    "french": "J'aimerais que vous arrêtiez de m'appeler princesse, mais…\nencore merci pour tout, professeur Yoros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ああ　お[前/まえ]たちの[先生/せんせい]としてもな。",
+    "french": "Oui, en tant que votre professeur aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "しかし…\n[私/わたし]がいない[間/あいだ]に　いろいろあったようだが…",
+    "french": "Mais…\nil s'en est passé, des choses, pendant mon absence…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　[夏休/なつやす]みの[宿題/しゅくだい]は[終/お]わってるのか？",
+    "french": "Vous avez fini vos devoirs de vacances ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "オレの[分/ぶん]はまかせたぞ　[洞潔/どうけつ]。",
+    "french": "Je te confie les miens, Yoros.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そのために　お[前/まえ]を[呼/よ]び[戻/もど]したんだからな。",
+    "french": "C'est pour ça que je t'ai fait revenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_5500.cfg.bin",
+        13
+      ]
+    ]
+  }
+]

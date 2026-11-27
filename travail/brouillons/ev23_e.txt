@@ -1,0 +1,119 @@
+# Scènes ev23 — vélo de <SHIN>, épreuve du rang A
+# よろず屋 = bazar ; 妖緑茶 = Thé de l'âme ; ヨロズマート = Tout pour Tous ; 香住台 = Sentier d'Encens
+
+@ev23_2610
+0 <NAME_SHIN_8888> !\nJe me suis dit que tu en aurais besoin, alors je l'ai apporté !
+1 Ah, mon vélo !\nMerci, Colette !
+2 Mais il y a un petit problème…
+3 Un problème… ? Lequel ?
+4 En fait, comme il n'a pas servi depuis longtemps,\nla chaîne a rouillé et il ne roule plus…
+5 Ah… C'est vrai que je l'ai\nlaissé dehors tout ce temps…
+6 J'aimerais bien enlever la rouille…\n<NAME_SHIN_8888>, tu veux bien m'aider ?
+7 Bien sûr ! C'est mon vélo, après tout !
+8 Tu l'as déjà préparé, ça suffit largement,\nsi tu le répares en plus, je vais avoir des remords !
+9 …… ! Oui !\nFaisons tout pour qu'il roule de nouveau, tous les deux !
+10 … Bon, c'est ce que j'ai dit, mais la rouille d'un vélo,\ncomment on l'enlève ?
+11 Hmm, on pourrait d'abord aller au [CR2]bazar[C] ?\nIls vendent peut-être un dérouillant !
+12 Ah, bonne idée !\nJe vais jeter un œil au [CR2]bazar[C] !
+13 Désolé, Colette !\nJ'ai autre chose à faire en ce moment…
+14 Ah bon… Dommage…
+15 Je termine vite et je reviens !\nTu peux m'attendre un peu ?
+16 Oui, d'accord ! Ne t'en fais pas pour moi,\nfais ce que tu as à faire, <NAME_SHIN_8888> !
+17 En attendant,\nje prendrai bien soin de ce vélo !
+
+@ev23_2620
+0 Bienvenue. Tu cherches quelque chose ?
+1 Excusez-moi, vous vendez\ndu dérouillant pour vélo ?
+2 Ah, du dérouillant pour vélo…\nDésolé, mais je n'en ai pas dans ce magasin…
+3 Ah bon…\nHmm, qu'est-ce que je fais…
+4 Ah bon…\nHmm, qu'est-ce qu'on fait…
+5 Ah bon…\nHmm, je fais comment…
+6 Dans le coin, aucun magasin ne doit en vendre…
+7 Le plus simple, ce serait peut-être de le fabriquer soi-même !\n… Je plaisante.
+8 Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?
+9 Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?
+10 Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?
+11 Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?
+12 Colette s'y connaît sûrement,\ndemandons-lui si elle sait quelque chose.
+13 Colette s'y connaît sûrement,\non va lui demander si elle sait quelque chose.
+14 Colette s'y connaît sûrement,\ndemandons-lui si elle sait quelque chose.
+15 H… Hein ? Tu m'as pris au sérieux… ?
+16 Merci beaucoup !\nOn va se débrouiller !
+17 Merci beaucoup.\nOn va se débrouiller.
+18 Merci beaucoup !\nOn va se débrouiller !
+19 O… Oh… ! Je ne sais pas trop ce qui se passe,\nmais bon courage !
+
+@ev23_2630
+0 Ah ! Alors ?
+1 Dommage, mais le bazar\nne vend pas de dérouillant…
+2 Ah bon…\nHmm, qu'est-ce qu'on fait…
+3 Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…
+4 Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…
+5 Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…
+6 Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…
+7 Même si on ne peut pas en fabriquer, on pourrait le remplacer par autre chose…\nIl n'y a pas un moyen ?
+8 Quoi, on ne peut pas fabriquer ou remplacer\nça aussi facilement…
+9 Ah, attends ! On pourrait peut-être !
+10 Hein, c'est vrai ?!\nComment on fait ?!
+11 Hein, c'est vrai ?\nComment on fait ?
+12 Hein, c'est vrai ?!\nComment on fait ?!
+13 Je viens de m'en souvenir : il existe\nune astuce transmise dans la famille Arihoshi…
+14 Quand [CR2]trois sortes de Yo-kai gluants[C] unissent leurs forces,\nils peuvent enlever n'importe quelle saleté !
+15 Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…
+16 Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…
+17 Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…
+18 Avec ce pouvoir, on pourrait peut-être\naussi enlever la rouille du vélo !
+19 Quoi… Ça va vraiment marcher… ?\nLa saleté et la rouille, ce n'est pas pareil, si…
+20 Ça va vraiment marcher… ?\nLa saleté et la rouille, ce n'est pas pareil, il me semble…
+21 Est-ce que ça va marcher…\nLa saleté et la rouille, ce n'est pas pareil…
+22 Allez, allez. Il faut essayer !\nOn tente le coup !
+23 Bon, d'accord… En tout cas,\nil faut amener ces Yo-kai, c'est ça ?
+24 Bon, d'accord… En tout cas,\nil faut amener ces Yo-kai, c'est ça ?
+25 Oui ! Quand tu seras devenu ami\navec [CR2]trois sortes de Yo-kai gluants[C], dis-le-moi !
+
+@ev23_2640
+0 Tu as trouvé [CR2]trois sortes de Yo-kai gluants[C] ?<SEL0001/0/1>
+1 C'est vrai ?! Génial ♪
+2 Alors, tu me les montres tout de suite ?
+3 Hein… Parmi les Yo-kai qui t'accompagnent,\nil n'y a pas ceux qu'on cherche.
+4 Ce sont [CR2]trois sortes de Yo-kai gluants[C] !\nQuand tu seras devenu ami avec eux, dis-le-moi !
+5 Ah, tu ne les as pas encore trouvés ?\nPardon, pardon !
+
+@ev23_2810
+0 Le [CR]bazar[C] doit forcément\nvendre du dérouillant !
+
+@ev23_2820
+0 Mais est-ce qu'on peut vraiment\nfabriquer soi-même un dérouillant…
+1 Allons d'abord expliquer\nla situation à Colette.
+
+@ev23_4100
+0 Ah, quand même,\ncette fois, c'était facile !
+1 Ça s'est terminé super vite.\nOn peut vraiment faire notre rapport comme ça… ?
+2 Ça va ! On est devenus\nvraiment forts, maintenant !
+3 Franchement, toujours aussi vantard…
+4 Mais on va enfin passer au rang A,\nalors je comprends que <NAME_AKINORI_8> soit content.
+5 C'est vrai.\nQuand on a créé les détectives, on était au rang E.
+6 Mais c'est génial !\nTu peux être encore plus content, je trouve.
+7 Je me réjouirai une fois au rang A.\nBon, allons faire notre rapport à Mamie !
+
+@ev23_4200
+0 Mamie !\nOn a bien vaincu le Yo-kai !
+1 Oh, vraiment !\nBien joué, les enfants !
+2 Hé hé hé !\nC'était les doigts dans le nez !
+3 <NAME_SHIN_8888> aussi s'est habitué à la Yo-kai Watch,\net il se bat de mieux en mieux.
+4 C'est grâce à vous tous.\nJe n'ai peur d'aucun Yo-kai !
+5 Oui, oui !\nOn est peut-être un peu trop forts ?
+6 Hi hi, <NAME_KETA_8888>.\nC'est grâce à tes amis Yo-kai, non ?
+7 Bon, Mamie !\nL'épreuve est réussie, alors l'amélioration pour passer au rang…
+8 …… Ah, euh, comment dire.\nJ'ai complètement oublié.
+9 Je n'ai justement plus rien à boire !\nTu pourrais m'acheter quelque chose au distributeur du parc ?
+10 Ça peut attendre la fin du passage de rang !\nAméliore vite notre Yo-kai Watch !
+11 J'ai trop hâte de porter\nla Yo-kai Watch améliorée !
+12 Enfin, <NAME_KETA_8888> !\nNe dis pas ça, allons lui acheter quelque chose.
+13 C'est vrai ! C'est près de la maison !
+14 Quoiii ?!\nIl a changé d'avis super vite !!
+15 Bon, on va acheter à boire.\nMamie, qu'est-ce que vous voulez ?
+16 Va acheter une bouteille de [CG2]Thé de l'âme[C]\nau [CR2]distributeur près du parc du Sentier d'Encens[C].
+17 Hein, même l'endroit est imposé ?\nC'est pareil partout, non…
+18 Le Tout pour Tous du Sentier d'Encens est un peu loin,\nla boisson aurait le temps de tiédir, non ?
+19 Alors, je compte sur toi.

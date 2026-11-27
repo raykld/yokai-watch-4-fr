@@ -1,0 +1,300 @@
+# Carte t104 (maison de Mamie, Émerade) — dialogues de PNJ, chasseur de trésors
+# おばば = Mamie ; 妖緑茶 = Thé de l'âme ; 雨女 = Sabruine ; メラメライオン = Feulion ; 亡霊番長 = Légendarme
+# 妖薬シャッキリン = Yo-lixir de raison ; モノマネキン = Humainequin ; 幻水の神器 = relique de l'eau des illusions
+# ハルヤ = Antony ; 不動明王ボーイ = Fudo-Myou Jr ; ジーたん = Junyor ; チョコボー = barre chocolatée ; ロボニャン = Robonyan
+
+@map/t104_npc_text
+0 J'ai un mauvais pressentiment, mais…\nj'achète un [CG2]Thé de l'âme[C] ?<SEL0001/0/1>
+1 J'ai un mauvais pressentiment, mais…\nje vais acheter un [CG2]Thé de l'âme[C] ?<SEL0001/0/1>
+2 J'ai un mauvais pressentiment, mais…\nje vais essayer d'acheter un [CG2]Thé de l'âme[C].<SEL0001/0/1>
+3 J'ai un mauvais pressentiment, mais…\nbon, j'achète un [CG2]Thé de l'âme[C]…<SEL0001/0/1>
+4 D'avoir parlé avec toi, <NAME_KETA_8888>,\nje suis un peu rassurée… merci.
+5 Avec papa, ça va sûrement bien se passer.\nJe compte sur toi, <NAME_KETA_8888> !
+6 Merci de m'avoir écouté.\nBonne nuit, <NAME_KETA_8888>.
+7 Pour Iris, on revient sains et saufs, c'est sûr !\nJe compte sur toi, <NAME_KETA_8888> !
+8 C'est nous qui allons sauver tout le monde…\n<NAME_KETA_8888>, faisons de notre mieux.
+9 Vous rassemblez bien des Yo-kai, vous autres ?\nC'est important pour renforcer la Watch !
+10 Ho ho… Tu n'arrives pas à dormir, on dirait.\nVa donc discuter un moment avec les autres.
+11 Ta nervosité s'est un peu calmée, on dirait.\nTu vas dormir pour être en forme demain ?<SEL0001/0/1>
+12 Bien, bien, bonne nuit.\nJe vais prier pour que tu fasses de beaux rêves…
+13 Je vois. Bah, fais comme tu veux.
+14 Allez ! File à l'école primaire\net va battre le « mystérieux Yo-kai M » !
+15 C'est pour renforcer la Watch !\nJe compte sur ce Robonyan !
+16 Eh bien, merci.\nFranchement, je ne pensais pas que le renforcement serait aussi facile.
+17 Je pourrai même m'en servir pour bricoler mes machines tous les jours.\nHé hé hé… Vive Robonyan !
+18 Eh bien, je me sens toute légère !\nGrâce au massage des épaules et des pieds !
+19 … Quoi, ne fais pas cette tête dépitée !\nJe t'ai bien fait monter de rang, non ?
+20 Bon, je te répète\nles Yo-kai que tu dois aller battre ?
+21 D'abord, [CG2]Sabruine[C], dans [CR2]la ruelle près de Tout pour Tous[C] !\nElle n'apparaît [CR2]que quand il pleut[C].
+23 Ensuite, au nord d'Émerade…\n[CG2]Feulion[C], près du [CR2]Miam Burger[C] !
+24 Et enfin, [CG2]Légendarme[C],\n[CR2]derrière le gymnase du collège n° 2 de Granval[C] !!
+25 Quand tu en auras battu trois, reviens.\nJe t'attends !
+26 Écoute bien : le [CG2]Thé de l'âme[C], tu l'achètes\nau [CR2]distributeur près du parc du Sentier d'Encens[C].
+27 Je veux un Thé de l'âme bien glacé,\nalors va vite me l'acheter !
+28 Désolée de t'avoir un peu piégé.\nJe savais que vous en étiez capables !
+29 Brr, qu'il fait froid…\nMoi, envoûtée par un Yo-kai… J'ai baissé ma garde…
+30 [CR2]Cinq[C] [CG2]Yo-lixirs de raison[C] ! Voilà ce qui marche !\nEt en vitesse, s'il te plaît !
+31 Allez, allez ! Le temps n'attend pas !\nMets [CG2]Humainequin[C] dans ton [CR2]équipe principale[C] !
+32 Prépare-toi en 43 secondes !
+33 Tu dors encore ou quoi ?!\nMets [CG2]Humainequin[C] dans ton [CR2]équipe principale[C] !
+34 Prépare-toi en 41 secondes !
+35 Arrête tes bêtises !\nMets [CG2]Humainequin[C] dans ton [CR2]équipe principale[C] !
+36 S'entraîner la nuit, c'est quand même dangereux.\nTant pis, on reprendra quand il fera jour !
+37 Le guide de l'épreuve de purification ne répond\nqu'à celui qui doit la surmonter…
+38 Désolée, mais je ne peux pas te guider.\nLaisse-moi parler à <NAME_AKINORI_8>.
+39 « La bête mythique la plus pure »… Toi,\ntu sauras sûrement libérer son pouvoir.
+40 Courage, <NAME_AKINORI_8>…
+41 L'épreuve du pouvoir de purification… Avec votre force,\nvous la surmonterez sûrement.
+45 Quand tu auras réuni les ingrédients, reviens me voir.
+46 Comment va la réplique ?\nJ'espère que ce remède fera effet.
+47 La [CG2]relique de l'eau des illusions[C] se trouve au [CR2]pavillon de l'épée[C].\nC'est dangereux, princesse, attendez ici…
+48 Encore… Tu t'inquiètes trop, je te dis.\nMoi aussi, je viens avec tout le monde !!
+49 La [CG2]relique de l'eau des illusions[C] est au [CR2]pavillon de l'épée[C].\nSi vous traînez, je vous laisse.
+50 Sire Antony… Vous y allez ?\nAlors je vous accompagne.
+51 Mais ce sanctuaire est plutôt imposant.\nDifficile de croire que ce petit cochon est né ici…
+52 Comment ça ?!\nC'est un sanctuaire ancien et respectable, chez moi !
+53 Princesse, vous rentrez ?\nSi sire Antony y va, je vous accompagne.
+54 Franchement ! Même vous, monsieur, pas besoin de venir !\nUne visite à domicile comme ça, maman va avoir peur !
+55 Le « soleil noir », qu'est-ce que ça peut être…\nAllons vite demander à Mamie !
+56 À ta tête, tu as compris quelque chose !\nTant mieux !
+57 Moi aussi, je vais chercher\ns'il y a d'autres indices !
+58 La « princesse » que cherchait Sakami,\nc'était quoi, au final…
+59 Comme je m'appelle « Iris Hime »,\nil a peut-être fait une confusion… ?
+60 Ah… Sakami…\nEuh… bon… bonjour… ?
+61 Quoi ?\n… Ah, la fille qui était Inamygal.
+62 Hé ! Comment tu parles à Iris !\nEt puis, tu lui as causé des ennuis, alors excuse-toi !
+63 Ugh… Si c'est un ordre de la princesse… soit.\nHmpf, désolé, humaine.
+64 Ah, non, non…\nJe ne lui en veux plus, ça va… !
+65 (<NAME_NATSUME_8>… elle est forte…)
+66 Je n'aurais jamais cru que <NAME_NATSUME_8>\nétait la réincarnation de la « princesse » des Yo-kai… !
+67 Moi, je ne peux que vous encourager…\nmais faites de votre mieux, tout le monde… !
+68 L'« allié de taille » qu'a appelé Mamie…\nje suis sûre que vous allez être surpris ♪
+69 Avec Fudo-Myou Jr en plus,\nça devient encore plus animé ♪
+70 Vous allez au tournoi des Yo-kai maintenant, c'est ça ?\nBon courage avec Fudo-Myou Jr !
+71 Le « pouvoir de purification »…\nVous aviez donc un tel pouvoir en vous.
+72 Ce sera sûrement une épreuve terriblement difficile,\nmais revenez quand vous voulez vous reposer !
+73 <NAME_AKINORI_8>…\nProtège bien les détectives, hein.
+74 Je prie avec Mamie\npour que vous reveniez tous sains et saufs.
+75 Je crois que le chef des détectives Yo-kai\nest quelqu'un de très fort ♪
+76 Encore une enquête sur une affaire étrange aujourd'hui ?\nBon courage, tout le monde ♪
+77 Moi, j'aide Mamie ici !\nIl faut que j'en apprenne plus sur les Yo-kai !
+78 Mamie m'apprend des choses avec gentillesse,\nj'ai envie de rester tout le temps dans cette maison ♪
+79 Les Enquêtes, il y a vraiment des affaires étranges de toutes sortes,\nça fait peur, mais ça intrigue un peu, non ?
+80 Pfff, si seulement je pouvais me battre comme vous…\nJe fais du karaté depuis toute petite, tu sais ?
+81 Hé hé… Dis, écoute, écoute !\nAu quartier commerçant, des gens parlaient des détectives !
+82 Vous êtes devenus des célébrités en ville !\nÇa me rend contente, moi aussi ♪
+83 J'aimerais que plus de gens sachent\nque c'est grâce à vous que le monde a été sauvé, mais…
+84 Mais que seules Mamie et moi le sachions,\nc'est un peu spécial, et ça me plaît ♪
+85 Vous allez participer au tournoi de sumo des Yo-kai, c'est ça ?\nC'est Mamie qui me l'a dit !
+86 Hmm, ça me fait envie, je veux y aller aussi !\nOn verra peut-être des projections d'épaule ♪
+87 Tout le monde ! J'ai appris !\nIl paraît qu'il y a des « Blasters », maintenant ?
+88 Génial ! On dirait des héros de la justice !\nAllez, les détectives Yo-kai ! ♪
+89 <NAME_FUMI_8888> !\nO… on rentre ensemble ?
+90 Oui, rentrons ensemble jusqu'à mi-chemin ♪\nPapa et maman vont bientôt s'inquiéter.
+91 J'ai un petit creux, moi !\nDaniel et les autres ont déjà dîné, tu crois ?
+92 Sire <NAME_SHIN_8888>… !\nJ'ai envie d'onigiri !!
+93 Mon père semble apprécier cette ville.\nIl compte la visiter un moment.
+94 Ne t'inquiète pas, je ne vous gênerai pas.\nVos problèmes, c'est à vous de les résoudre.
+95 Vous vous êtes donné bien du mal\npour me retrouver.
+96 Détectives Yo-kai, c'est ça…\nJ'attends beaucoup de vos exploits à l'avenir !
+97 Manbooo ♪
+98 L'éclat de cet œil…\nJe ne vais pas me laisser battre, glop !
+99 Ah ! Vous êtes venus aussi !
+100 Vous cherchiez le monsieur à l'œil géant, non ?\nN'ayez pas peur d'aller lui parler !
+101 C'est trop fort, le Mégapachi Clean Z !\nMoi aussi, un jour, je veux en avoir un !
+102 On te l'avait dit, non ?\nQue si on le trouvait, on te le dirait !
+103 Oui, nous, tenir promesse !
+104 Promesse, youpi.
+105 Moral au top ! Youpi !
+106 Protéger le monde des Yo-kai… Les humains sont bizarres.\nMais nous, on est contents ! Youpi !
+107 Haa, le blanc de son œil tout tremblotant…\nJ'en rêve ♪
+108 Il paraît que le dieu de l'eau préfère les fruits aux sushis, maintenant.\nEn tant que fan des Dragons, je m'en souviendrai !
+109 Hé hé hé, des barres chocolatées,\nj'en mangerais autant que je veux !!
+110 Mais qu'est-ce qu'il fabrique, <NAME_TOUMA_888> ?\nIl devrait déjà être là…
+111 <NAME_TOUMA_888>… Montrons-leur\nnotre force !
+112 Désolé, j'ai pas trop envie de jouer, là.\nJe dois me battre contre eux !
+113 Désolé, j'ai pas trop envie de jouer, là.\nJe veux me concentrer sur mon duel avec <NAME_TOUMA_888> !
+114 <NAME_TOUMA_888>, avec toi,\nje suis sûr qu'on peut y arriver !
+115 On va éclater ce Mavrilyos !
+116 Ce Mavrilyos, on va\nl'éclater nous-mêmes !
+117 Il traîne, ce <NAME_TOUMA_888>.
+118 Me faire attendre, moi…\nHé ! Va me chercher <NAME_TOUMA_888> !
+119 Hé, oh ! Tu vas te battre contre moi,\nalors pourquoi tu m'as mis dans ton [CR2]équipe principale[C] ?
+120 Ah oui… Il faut retirer [CG2]Fudo-Myou Jr[C]\nde l'[CR2]équipe principale[C].
+121 Ce pouvoir, il faut que <NAME_TOUMA_888>\napprenne vite à le maîtriser !
+122 Hm ? Une astuce ?\nC'est facile !
+123 Tu te mets en garde, tchak ! Tu frappes, boum !\nEt après, vrrr !
+124 C'est nous qui allons abattre Mavrilyos.\nJe compte sur toi, <NAME_KETA_8888> !
+125 Fudo-Myou Jr aimer barres chocolatées !\nJunyor en donner beaucoup ! Ouais !
+126 <NAME_FUMI_8888> avoir fait plein d'efforts !\nDemain aussi, ça marchera ! Ouais !!
+127 Ce gamin a retrouvé la force\nde l'ancien Fudo-Myou…
+128 J'ai hâte de croiser à nouveau le fer avec lui sous sa forme de dieu guerrier.
+129 Celui qui relève notre épreuve, c'est <NAME_TOUMA_888> Tsukinami…\nNous ne pouvons pas te guider.
+130 Nous, les dieux guerriers, sommes avec vous.\nManiez à votre guise le pouvoir des épées sacrées.
+131 C'est donc ici que Fudo-Myou\nvous a protégés de Yoros…
+132 Fudo-Myou, le plus fort des dieux guerriers…\nL'heure de son réveil est enfin venue.
+133 Le combat décisif approche…\nJ'en finirai avec mon passé commun avec Mavrilyos, c'est certain.
+134 Avec notre force, on va faire sortir\nle vrai potentiel du petit bébé !
+135 Hé hé, le taquiner en l'appelant « petit bébé »,\nça va bientôt être fini !
+136 On est allés si loin, on va forcément gagner !\nNous aussi, on va se battre à fond.
+137 Nous, les dieux guerriers, combattre ensemble…\nÇa fait combien de milliers d'années ?
+138 L'ardeur de Fudo-Myou me parvient de plein fouet.\nÇa va être un combat incroyable.
+139 Notre force et la vôtre…\nBalançons tout sur Mavrilyos !
+140 Il n'est pas par ici\nnon plus, on dirait…
+141 Ah oui… Il serait aussi venu [CR2]il y a très longtemps[C]\ndans [CR2]une école primaire du monde humain[C] !
+142 Il serait passé par une porte spéciale qui traverse le temps !\nIl est peut-être revenu !
+143 Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nAlors, c'est peut-être mon école !?
+144 Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait peut-être mon école !
+145 Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait peut-être l'école de <NAME_KETA_8888> !
+146 Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait peut-être l'école de <NAME_KETA_8888> ?
+147 Venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait l'école de <NAME_KETA_8888> ?!
+148 Venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nC'est peut-être l'école de <NAME_KETA_8888> !
+149 Tu connais la porte spéciale ?\nTraverser le temps, il est trop fort !
+150 Dis ! Regarde, regarde !\nC'est sûrement lui qui l'a fait tomber !
+151 Parler avec tout le monde, ça va sûrement te calmer, nyan.\nIls sont dans le coin, va les voir, nyan ♪
+152 Les nuits sans sommeil font aussi partie de la vie…\nUn jour, cette journée deviendra un souvenir.
+153 Je suis venu encourager le frangin, croâ.\nEt <NAME_KETA_8888>, je l'encourage aussi au passage, croâ !
+154 Un combat de folie nous attend…\n<NAME_KETA_8888>, fais de ton mieux.
+155 Merci d'avoir dit que vous aideriez le monde des Yo-kai !\nC'est un endroit précieux pour nous…
+156 Pour protéger la princesse, je ferai tout…\nToi, montre-toi au moins digne d'être son père.
+157 Quel que soit le danger qui menace,\nje sauverai <NAME_NATSUME_8>, c'est promis !
+158 Une nuit calme,\nparfaite pour se perdre dans ses pensées, yo…
+159 Ouaaaah ! Je brûle d'ardeur !\nJe protégerai sire <NAME_SHIN_8888> !!
+160 Les guides du « pouvoir de purification » vous imposeront\nà chacun une épreuve différente…
+161 Allez chacun dans le monde où vous avez grandi.\nVotre guide vous y attend.
+162 Vous avez bien éveillé le pouvoir de purification.\nVos efforts jusqu'ici vous sauveront sûrement.
+163 Hé, tu as l'air nerveux…\nNe t'inquiète pas, je te garantis que tu es fort.
+164 Le voilà, mon vélo !\nHé hé, ce sera plus facile de se déplacer !
+165 C'est le vélo de <NAME_AKINORI_8> ?\nIl est plutôt classe !
+166 C'est le vélo de <NAME_AKINORI_8> ?\nIl a l'air sportif, il est classe !
+167 C'est le vélo de <NAME_AKINORI_8> ?\nIl disait qu'il le prêtait à Mamie…
+168 C'est le vélo de <NAME_AKINORI_8> ?\nLes vélos du futur, c'est trop classe !
+169 C'est vrai qu'il marchait pendant toute l'enquête…\nIl a peut-être oublié son vélo !
+170 Il ne le lui prête sûrement pas tout le temps, mais…\n<NAME_AKINORI_8> a l'air d'avoir oublié son vélo !
+171 Il ne le lui prête sûrement pas tout le temps, mais…\nil a peut-être oublié son vélo.
+172 Laisser un vélo aussi classe à l'abandon…\n<NAME_AKINORI_8>, quel gâchis !!
+173 Il est cadenassé, alors demandons\nà <NAME_AKINORI_8> de l'ouvrir.
+174 Il est cadenassé, alors il faut\nque <NAME_AKINORI_8> l'ouvre lui-même.
+175 Il est cadenassé, alors je vais demander\nà <NAME_AKINORI_8> de l'ouvrir !
+176 Tu as remis à Mamie\nl'objet qu'elle avait demandé !
+177 Tu as remis à Mamie\nle [CG2]Thé de l'âme[C] acheté !
+178 Mamie t'a rendu\nle [CG2]Thé de l'âme[C] !
+179 Ça devrait guérir son froid.\nAllons voir comment va [CR2]Mamie[C]…
+180 Ça devrait guérir son froid.\nAllons voir comment va [CR2]Mamie[C]…
+181 Haa… Qu'est-ce qu'elle peut bien faire en ce moment…
+182 Si je lui avais donné la lettre, je la verrais peut-être encore…
+183 Oups, ça va pas, ça !\nDésolé, mon client !
+188 Haa…
+189 Ici… il y a la collection\nque j'ai réunie, ma collection précieuse…
+190 Je pense la vendre maintenant…
+191 Hein, vous allez la vendre ?\nAprès l'avoir rassemblée ? Pourquoi ?
+192 Hein, vous la vendez… ?\nAprès l'avoir rassemblée ? Pourquoi ?
+193 En fait, ma famille m'a dit :\n« Ces vieilleries nous encombrent, va les vendre »…
+199 Hm ?!\nHey ! Si c'est pas vous !
+200 Les kids qui m'ont sauvé\ndu monstre spider !
+201 Thank you very much pour l'autre fois !\nC'était very very dangerous !
+202 Celui-là… la prochaine fois que je le vois,\nj'en fais la garniture d'une meat pie !
+203 Oh ! C'est vrai, j'ai oublié de me présenter !\nMe, je suis treasure hunter, je cherche les trésors du monde entier !
+204 Now, je fais des recherches dans le coin,\nje suis very busy !
+205 J'ai tellement de boulot que je louerais même la patte d'un cat !\nHA HA HA !
+206 … Ah, j'y pense !\nVous voulez faire de la chasse au trésor, you ?
+207 Si n'importe qui peut le faire ?\nHa ! Don't worry !
+208 Eh oui, exactement.
+209 Ceux qui cherchent l'aventure,\neverybody, ce sont des treasure hunters !
+210 Les débutants sont toujours welcome !\nVous pouvez dormir sur vos deux oreilles !
+211 … OK, faisons comme ça.
+212 Je vous donne des données de photos de trésors !\nVous chercherez les trésors grâce aux photos !
+213 Et bien sûr,\nles trésors seront à vous !
+214 Quand j'aurai de nouvelles photos,\nje vous les donnerai !
+215 Alors, je compte sur vous, brother !\nLet's treasure !
+216 Hey, brother !\nLa chasse au trésor avance bien ?
+217 Voyons voir…\nVous avez trouvé <TREASURE_DISCOVER_COUNT> trésors… !
+218 Dans ce monde, des trésors qui attendent qu'on vienne les chercher\nsont encore en train de sleeping !
+219 Ha, ça sent le trésor !\nÇa sent fort, de partout dans le monde !
+220 Allez ! Cherchez avec entrain !\nLet's treasure !
+221 C'est bien parti !\nMais ce n'est pas encore assez.
+222 Dis, tu ne te dis pas,\nparfois…
+223 que tu es peut-être en train de faire un mauvais rêve… ?
+224 On a beau courir après l'aventure, on n'en voit jamais le bout.\nOn se sent comme un chien errant.
+225 Voilà, c'est exactement ça,\nla treasure hunt !
+226 You, tu as enfin\nrévélé ton talent !
+227 Quels kids incroyables ! Unbelievable !\nVraiment… c'est une blague qui ne fait pas rire !
+228 Vous êtes tout près d'avoir trouvé\ntous les trésors de ce monde !
+229 Au bout de ce way qu'on appelle l'aventure,\nun trésor vous attend…
+230 Je t'attendais… my sweet treasure…\nJ'attendais ce jour… !
+231 Vous n'allez peut-être pas y croire…\nmais oui, c'est encore arrivé… !
+232 Mais don't worry !\nIl reste sûrement des photos de trésors inconnues quelque part !
+233 Et un trésor vraiment big, en plus !
+234 Me, je vais aller le chercher !\nAttendez avec impatience que je le trouve !
+235 Ça m'excite !\nLet's treasure !
+236 Hey, brother !
+237 J'ai une bonne et une mauvaise nouvelle…\nTu veux laquelle d'abord ?
+238 … OK, d'abord la bonne nouvelle.
+239 J'ai trouvé une nouvelle photo !
+240 Je l'ai envoyée sur l'appli,\nalors check it out !!
+241 Et la mauvaise nouvelle…
+242 C'est que l'aventure à poursuivre a encore augmenté !!
+243 Ha !\nComplètement crazy !
+244 Let's treasure !
+245 Hey, brother !\nComment ça va ?
+246 What ?! Par manque d'aventure,\ntu es devenu sumo wrestler ?!
+247 Complètement crazy !
+248 On dirait que vous cherchez\nune new romance !
+249 … OK, alors moi aussi,\nje vais vous donner encore plus d'aventure !
+250 Oui ! Une nouvelle photo de trésor !
+251 Celle-ci est very hard, pas comme les autres…\nmais vous saurez sûrement la trouver !
+252 Allez ! À la poursuite de nouvelles aventures,\nlet's treasure !
+253 Hey, brother !\nTu t'amuses bien au sumo wrestling ?
+254 What ?! Vous êtes allés jusqu'au rang de yokozuna\net maintenant, vous faites des missions dangerous ?!
+255 Vraiment, quels kids incroyables…\nToujours à courir après l'aventure !
+256 … OK, pour vous,\nune surprise exceptionnelle !
+257 Eh oui, exactement !\nJ'ai trouvé une nouvelle photo !
+258 Il paraît que c'est un trésor special\ncaché dans un endroit very hot !
+259 Allez ! À la recherche d'un nouveau trésor,\nlet's treasure !
+260 Oh… Des missions de Blasters…\ndu sumo wrestling…
+261 Je vois…\nJ'ai compris que vous faites des trucs exciting !
+262 Vraiment, quels kids incroyables…\nComplètement crazy !
+263 OK !\nPour vous, un cadeau exceptionnel !
+264 Eh oui, exactement !\nJ'ai encore trouvé une nouvelle photo !
+265 Toutes les photos sont very hard,\nmais vous saurez sûrement les trouver !
+266 Allez ! À la poursuite de nouveaux trésors !\nLet's treasure !
+267 What ?! Vous êtes dans une équipe appelée « Blasters »\net vous faites des missions dangerous ?!
+268 À vous entendre,\nc'est super exciting !
+269 … OK, alors moi,\nje vous offre ceci !
+270 Allez ! À la poursuite de nouvelles aventures,\nlet's treasure !
+271 Vraiment, quels kids incroyables…\nTrouver autant de trésors…
+272 Je ne m'étais pas trompé !\nVous avez vraiment du talent !
+273 Oh !\nUn nouveau trésor ?
+274 Malheureusement, je n'en ai pas sous la main.\nMais il reste sûrement plein de photos de trésors inconnues !
+275 Me, je pars maintenant\nchercher ces photos de trésors !
+276 Attendez avec impatience le jour\noù je trouverai un trésor exceptionnel !
+277 Great !\nMy sweet treasure !
+278 Mais à partir d'ici, c'est very hard.\nMême pour moi, ce seront des trésors difficiles à dénicher…
+279 Je ne sais pas quels défis arriveront.\nMais vous saurez sûrement les trouver !
+280 Même si c'est dur, c'est excitant !\nC'est ça, les trésors !
+281 Allez ! Aujourd'hui encore, avec entrain,\nlet's treasure !
+282 Vous êtes vraiment\ncrazy !
+283 Vaincre le monstre spider pour me sauver…\nTrouver autant de trésors…
+284 Ce sont des choses que je ne pourrais jamais faire.\nMais vous, vous les avez accomplies !
+285 Je l'admets !\nVous êtes number one !
+286 Et le dernier trésor est tout proche…\nLe way de l'aventure arrive bientôt au but !
+287 Allez, dernier sprint !\nLet's treasure !
+288 Unbelievable… !\nComplètement crazy !
+289 Trouver autant de trésors !\nVraiment, c'est une blague qui ne fait pas rire.
+290 Vous êtes allés jusque-là !\nC'est vraiment great !
+291 Ah…\nUne nouvelle photo de trésor ?
+292 Malheureusement, je n'en ai plus…\nMais don't worry !
+293 Le monde est vaste !\nIl reste sûrement plein de trésors inconnus !
+294 Me, je pars chercher\nces photos de trésors inconnues !
+295 Mon objectif : un trésor légendaire !\nAttendez-moi en tendant bien le cou !
+296 Hey, brother !\nT'as une fresh face, dis donc !
+297 What ?! Tu en as collectionné 50 ?!\nComplètement crazy !
+298 … C'est pas vrai ? Unbelievable… !\nNe me dis pas… que c'est vrai… !
+299 Ah… euh… comment dire… very cute…\nMême moi, j'ai du mal à trouver ceux-là…
+300 Congratulations !\nVous avez enfin réussi !
+301 Des missions dangerous, du sumo wrestling…\net en plus, vous avez trouvé tous ces trésors.
+302 C'est vous\nles vrais treasure hunters !
+303 Mais n'oubliez pas.\nLe way de l'aventure continue encore !
+304 Même si vous en avez collectionné 50,\nl'aventure cachée dans le monde est infinity !!
+305 La chercher, c'est aussi ça, l'aventure !
+306 Allez, cherchons encore plus d'aventure !\nLet's treasure !

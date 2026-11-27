@@ -1,0 +1,1135 @@
+[
+  {
+    "source": "お[前/まえ]たち！　よく[集/あつ]まってくれた！\nさっそくだが　バスターズの[活動/かつどう]を[発表/はっぴょう]する！",
+    "french": "Vous voilà ! Merci d'être venus !\nSans plus attendre, voici l'activité des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は…　[街/まち]でチラシ[配/くば]りだ！\nみんなに[宣伝/せんでん]して　バスターズの[仲間/なかま]を[増/ふ]やそう！",
+    "french": "Aujourd'hui… distribution de tracts en ville !\nFaisons notre pub pour recruter de nouveaux Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はぁ！？　[３日/みっか][連続/れんぞく]でそれかよ！\nめんどくせーし！　やってらんねーし！",
+    "french": "Quoi ?! Trois jours d'affilée ?!\nC'est trop la flemme ! J'en ai marre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[知/し]らない[妖怪/ようかい]に　[話/はな]しかけるのは[苦手/にがて]です。\nごめんなさい…。",
+    "french": "J'ai du mal à parler à des Yo-kai que je ne connais pas.\nPardon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あんまり　[盛/も]りあがってないね。",
+    "french": "Ça n'a pas l'air de les enthousiasmer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "やる[気/き]があるのは　フユニャンだけって[感/かん]じだな。",
+    "french": "Il n'y a que Hovernyan qui soit motivé, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ふぉっふぉっふぉっ…\n[苦戦/くせん]しとるようじゃのう。",
+    "french": "Ho ho ho…\nTu sembles en difficulté.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "その[声/こえ]は　まさか！？",
+    "french": "Cette voix… ce n'est pas… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あっ　おじいちゃんのネコが[出/で]てきた。",
+    "french": "Ah, le chat grand-père est sorti.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "おい！　お[前/まえ]　[失礼/しつれい]だぞ！",
+    "french": "Hé ! Tu es impoli !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[最強妖怪/さいきょうようかい]！\n[妖怪/ようかい]の[中/なか]の[妖怪/ようかい]　[師匠/ししょう]の[中/なか]の[師匠/ししょう]！",
+    "french": "Le Yo-kai légendaire le plus puissant !\nLe Yo-kai des Yo-kai, le maître des maîtres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "マスターニャーダ[様/さま]に[向/む]かって\nなんという　[口/くち]の[利/き]き[方/かた]を！",
+    "french": "Parler ainsi\nau grand Maître Nyada !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そんなに　えらい[妖怪/ようかい]だったんだ！？",
+    "french": "C'était un Yo-kai si important ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]にしとらんよ。\nワシっち　[見/み]かけによらず　[気/き]さくじゃから。",
+    "french": "Ça ne me dérange pas.\nJe suis plus accessible que j'en ai l'air.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "おそれいります　マスター！！！",
+    "french": "Je suis confus, Maître !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "さて　フユニャンよ。\n[本題/ほんだい]に[入/はい]ろう。",
+    "french": "Bien, Hovernyan.\nVenons-en au fait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "バスターズに[人気/にんき]が[出/で]ないのは\nお[主/ぬし]に　リーダーとして[足/た]りないものがあるからじゃ。",
+    "french": "Si les Blasters ne sont pas populaires, c'est parce qu'il te manque\nquelque chose en tant que chef.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "オレに[足/た]りないもの！？\nいったい　それはなんなのですか！？",
+    "french": "Il me manque quelque chose ?!\nMais quoi donc ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "それはズバリ　かっこよさじゃ！",
+    "french": "C'est simple : la classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "かっこよさ？",
+    "french": "La classe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "リーダーの[務/つと]めは　[妖怪/ようかい]たちをひとつにまとめること。\nそれには　[強/つよ]さや[優/やさ]しさだけでは[足/た]りぬ。",
+    "french": "Le rôle d'un chef est d'unir les Yo-kai.\nPour cela, la force et la gentillesse ne suffisent pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]もがうらやむ　かっこよさが[必要/ひつよう]なのじゃ。",
+    "french": "Il faut une classe qui fasse envie à tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "しかし　かっこよさというのものは\nいったい　どうすれば[身/み]につくのか…。",
+    "french": "Mais la classe…\ncomment l'acquiert-on ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[案/あん]ずるな…　[今日/きょう]は　そんなお[主/ぬし]に\nぴったりの[試練/しれん]を[持/も]ってきてやったぞ。",
+    "french": "Ne t'en fais pas… Aujourd'hui, je t'apporte\nune épreuve parfaite pour toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "お[主/ぬし]　[CR2][指名手配妖怪/しめいてはいようかい][C]のことを[知/し]っておるか？",
+    "french": "Connais-tu les [CR2]Yo-kai recherchés[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[指名手配妖怪/しめいてはいようかい]？",
+    "french": "Les Yo-kai recherchés ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[恐/おそ]ろしい[罪/つみ]を[犯/おか]し　[追/お]われる[身/み]となった\n[悪/あ]しき[妖怪/ようかい]たちのことじゃ。",
+    "french": "Des Yo-kai maléfiques qui ont commis de terribles crimes\net qui sont poursuivis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "やつらは[今/いま]　[CG2][異界/いかい]のアーク[C]を[使/つか]い\nこの[街/まち]の[裏/うら]の[世界/せかい]に　[隠/かく]れているとの[情報/じょうほう]が[入/はい]った。",
+    "french": "J'ai appris qu'ils utilisaient le [CG2]Sésame de l'autre monde[C]\npour se cacher dans l'envers de cette ville.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そんな[恐/おそ]ろしい[妖怪/ようかい]が　この[街/まち]に！？\nいったい　やつらはどんな[罪/つみ]を[犯/おか]したんです！？",
+    "french": "Des Yo-kai aussi terribles dans cette ville ?!\nQuels crimes ont-ils commis ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "『[目覚/めざ]まし[時計/どけい]を　１０[分/ぷん]おくらせた[罪/つみ]』の\n[CG2]フゥミン[C]！",
+    "french": "[CG2]Insomnelle[C], pour le crime\nd'« avoir retardé un réveil de dix minutes » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "『エレベーターの[中/なか]でオナラをした[罪/つみ]』の\n[CG2]じんめんけん[C]！",
+    "french": "[CG2]Corniot[C], pour le crime\nd'« avoir pété dans un ascenseur » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "『コーラのボトルに　めんつゆを[注/そそ]いだ[罪/つみ]』の\n[CG2]モノマネキン[C]じゃ！",
+    "french": "Et [CG2]Humainequin[C], pour le crime\nd'« avoir versé de la sauce soja dans une bouteille de cola » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "なんと　[恐/おそ]ろしい！",
+    "french": "Quelle horreur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[全部/ぜんぶ]　くだらないなぁ…。",
+    "french": "C'est n'importe quoi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "やつらをすべて[倒/たお]して　かっこいいところを[見/み]せれば\nバスターズの[人気/にんき]は　うなぎのぼり[間違/まちが]いなしじゃぞ！",
+    "french": "Si tu les bats tous et que tu te montres classe,\nla popularité des Blasters va s'envoler, c'est certain !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "フユニャンよ！　『シャドウタイム』の[世界/せかい]に[逃/に]げた\nすべての[指名手配妖怪/しめいてはいようかい]を　つかまえるのだ！",
+    "french": "Hovernyan ! Attrape tous les Yo-kai recherchés\nqui se sont enfuis dans le monde de la « Noirc'heure » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "すべての[指名手配妖怪/しめいてはいようかい]を　[倒/たお]すことはできた。",
+    "french": "J'ai pu vaincre tous les Yo-kai recherchés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[本当/ほんとう]にこんなことで\nバスターズの[人気/にんき]は[出/で]るのだろうか…。",
+    "french": "Mais est-ce que ça va vraiment\nrendre les Blasters populaires…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…って　もう[効果/こうか][出/で]てるーっ！！！",
+    "french": "… Ça marche déjà !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あの　[指名手配妖怪/しめいてはいようかい]を[倒/たお]すなんて\nお[前/まえ]ら　やるじゃねぇか！",
+    "french": "Vous avez vaincu les Yo-kai recherchés ?\nVous êtes forts, vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[感動/かんどう]したっす！\nオレたちもチームに[入/い]れて[欲/ほ]しいっす！",
+    "french": "Je suis ému !\nJe veux entrer dans votre équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "キャ～ッ！　ステキ～！\nコンたんも バスターズ[協会/きょうかい]に[入/い]れて～！",
+    "french": "Kyaaa ! Trop classe !\nJeniflair veut aussi entrer chez les Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[効果/こうか]てきめんじゃない！",
+    "french": "Ça marche du tonnerre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うん　これでバスターズは[安心/あんしん]だね。",
+    "french": "Oui, l'avenir des Blasters est assuré.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "これも[全部/ぜんぶ]　お[前/まえ]たちが\n[手伝/てつだ]ってくれたおかげだ！　[本当/ほんとう]にありがとう！",
+    "french": "Tout ça, c'est grâce à votre aide !\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[礼/れい]と[言/い]っては[何/なん]だが…\n[次/つぎ]はオレに　お[前/まえ]たちの[手伝/てつだ]いをさせて[欲/ほ]しい！",
+    "french": "Pour vous remercier…\nla prochaine fois, laissez-moi vous aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "え！　いいの！？",
+    "french": "Hein ! C'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もちろんだ！　バスターズは　みんなの[味方/みかた]！\n[困/こま]った[時/とき]は　いつでも[呼/よ]んでくれ！",
+    "french": "Bien sûr ! Les Blasters sont les alliés de tous !\nEn cas de besoin, appelez-moi quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[改/あらた]めて　よろしくね！　フユニャン！",
+    "french": "Encore une fois, merci, Hovernyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "みんな　[集/あつ]まってくれて　ありがとう！",
+    "french": "Merci à tous d'être venus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "オレたちバスターズは　いつでも[仲間/なかま]を[歓迎/かんげい]している！\n[今日/きょう]からみんなも　チームの[一員/いちいん]だ！",
+    "french": "Nous, les Blasters, accueillons toujours de nouveaux membres !\nÀ partir d'aujourd'hui, vous faites partie de l'équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "よしっ　[新/あたら]しい[仲間/なかま]も[増/ふ]えたことだし\nさっそく　[新/あたら]しい[任務/にんむ]に[取/と]りかかろう。",
+    "french": "Bien, maintenant qu'on a de nouveaux membres,\nattaquons-nous tout de suite à une nouvelle mission.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "まずは…　[街/まち]でチラシ[配/くば]りだ！",
+    "french": "D'abord… distribution de tracts en ville !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　お[前/まえ]たちか。\nよく[来/き]てくれたな！",
+    "french": "Ah, c'est vous.\nMerci d'être venus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは　フユニャン！\n[妖怪/ようかい]を[集/あつ]めてるみたいだけど　なにか[始/はじ]めるの？",
+    "french": "Bonjour, Hovernyan !\nTu rassembles des Yo-kai, tu prépares quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは　フユニャン。\n[妖怪/ようかい]を[集/あつ]めてるみたいだけど　なにか[始/はじ]めるの？",
+    "french": "Bonjour, Hovernyan.\nTu rassembles des Yo-kai, tu prépares quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よぉ　フユニャンじゃん。\n[妖怪/ようかい]を[集/あつ]めてるみたいだけど　なにか[始/はじ]めるのか？",
+    "french": "Salut, Hovernyan.\nTu rassembles des Yo-kai, tu prépares quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "これから　バスターズの[集会/しゅうかい]を[始/はじ]めるんだ。\n[今日/きょう]の[活動/かつどう]を　みんなに[発表/はっぴょう]するためにな！",
+    "french": "Je vais commencer une réunion des Blasters.\nPour annoncer à tout le monde l'activité du jour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "バスターズの[活動/かつどう]って\nいったい　どんなことをするの？",
+    "french": "Les activités des Blasters,\nc'est quoi, au juste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "バスターズの[活動/かつどう]って\nいったい　どんなことするんだ？",
+    "french": "Les activités des Blasters,\nc'est quoi, au juste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そうか　お[前/まえ]たちも[気/き]になるわけだな！\nよかったら　[見/み]ていくか？",
+    "french": "Je vois, ça vous intrigue aussi !\nVous voulez regarder ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よし！　そうと[決/き]まれば　さっそく[始/はじ]めよう！",
+    "french": "Bien ! C'est décidé, on commence tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そうか　それは[残念/ざんねん]だ…。",
+    "french": "Ah bon, dommage…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]になったら　いつでも[声/こえ]をかけてくれ。\nオレはいつでも　この[街/まち]にいるからな！",
+    "french": "Si ça vous intéresse, venez me voir quand vous voulez.\nJe suis toujours dans cette ville !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が『[目覚/めざ]まし[時計/どけい]を１０[分/ぷん]おくらせた[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]フゥミン[C]だな！？",
+    "french": "Tu es [CG2]Insomnelle[C], recherchée pour le crime\nd'« avoir retardé un réveil de dix minutes » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あなたが『[目覚/めざ]まし[時計/どけい]を１０[分/ぷん]おくらせた[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]フゥミン[C]ね！？",
+    "french": "Tu es [CG2]Insomnelle[C], recherchée pour le crime\nd'« avoir retardé un réveil de dix minutes » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が『[目覚/めざ]まし[時計/どけい]を１０[分/ぷん]おくらせた[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]フゥミン[C]か…。",
+    "french": "Tu es [CG2]Insomnelle[C], recherchée pour le crime\nd'« avoir retardé un réveil de dix minutes »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうよ！　[街/まち][中/じゅう]の[目覚/めざ]まし[時計/どけい]の[時間/じかん]を\nひとつ[残/のこ]らず　ずらしてやったわ！",
+    "french": "Exactement ! J'ai décalé tous les réveils\nde la ville, sans exception !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "この[街/まち]の[妖怪/ようかい][全員/ぜんいん]　１０[分/ふん]くらいの\nプチ[遅刻/ちこく]をすればいいのよ！",
+    "french": "Tous les Yo-kai de cette ville\nn'ont qu'à être un peu en retard, de dix minutes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なんて　[地味/じみ]な[嫌/いや]がらせを！\nこれは　[放/ほう]っておけないぞ！",
+    "french": "Quel sabotage mesquin !\nOn ne peut pas laisser passer ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なんて　[地味/じみ]な[嫌/いや]がらせを！\nこれは　[放/ほう]っておけない！",
+    "french": "Quel sabotage mesquin !\nOn ne peut pas laisser passer ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんて　[地味/じみ]な[嫌/いや]がらせを…。\nこれは　[放/ほう]っておけないぞ！",
+    "french": "Quel sabotage mesquin…\nOn ne peut pas laisser passer ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なんて　[地味/じみ]な[嫌/いや]がらせを！\nこれは　[放/ほう]っておけないぜ！",
+    "french": "Quel sabotage mesquin !\nOn ne peut pas laisser passer ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が『エレベーターの[中/なか]でオナラをした[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]じんめん[犬/けん][C]だな！？",
+    "french": "Tu es [CG2]Corniot[C], recherché pour le crime\nd'« avoir pété dans un ascenseur » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あなたが『エレベーターの[中/なか]でオナラをした[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]じんめん[犬/けん][C]ね！？",
+    "french": "Tu es [CG2]Corniot[C], recherché pour le crime\nd'« avoir pété dans un ascenseur » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が『エレベーターの[中/なか]でオナラをした[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]じんめん[犬/けん][C]か…。",
+    "french": "Tu es [CG2]Corniot[C], recherché pour le crime\nd'« avoir pété dans un ascenseur »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "チックショーッ！　[仕方/しかた]がないでしょう！\nがまんできなかったんだから！",
+    "french": "Bon sang ! Je n'y peux rien !\nJe n'ai pas pu me retenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だいたい　エレベーターの[中/なか]でオナラしたくらいで\n[指名/しめい][手配/てはい]にするなんて　ひどい！",
+    "french": "Et puis, être recherché juste\npour avoir pété dans un ascenseur, c'est cruel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]われてみれば…。\nでも　みんなの[迷惑/めいわく]になってるかもしれないだろ！",
+    "french": "C'est vrai que… Mais tu as peut-être\ndérangé tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]われてみれば…。\nでも　みんなの[迷惑/めいわく]になってるかもしれないよ！",
+    "french": "C'est vrai que… Mais tu as peut-être\ndérangé tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そんな　おおげさな…。",
+    "french": "Tu exagères…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あまりの[臭/くさ]さに　[一緒/いっしょ]に[乗/の]っていた[妖怪全員/ようかいぜんいん]\n[救急車/きゅうきゅうしゃ]で　[運/はこ]ばれたくらいですよ。",
+    "french": "L'odeur était si forte que tous les Yo-kai qui étaient avec moi\nont été emmenés en ambulance.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]どころか　[大事件/だいじけん]になってるよね！？\nもう[許/ゆる]さない　バトルで[追/お]い[払/はら]ってやる！",
+    "french": "C'est plus qu'un dérangement, c'est une catastrophe !\nJe ne te pardonne pas, je vais te chasser en combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]どころか　[大事件/だいじけん]になってるよね…。\nもう[許/ゆる]さない　バトルで[追/お]い[払/はら]ってやる！",
+    "french": "C'est plus qu'un dérangement, c'est une catastrophe…\nJe ne te pardonne pas, je vais te chasser en combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]どころか　[大事件/だいじけん]になってるじゃないか！？\nもう[許/ゆる]さない　バトルで[追/お]い[払/はら]ってやる！",
+    "french": "C'est plus qu'un dérangement, c'est une catastrophe !\nJe ne te pardonne pas, je vais te chasser en combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が『コーラのボトルに　めんつゆを[注/そそ]いだ[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]モノマネキン[C]だな！？",
+    "french": "Tu es [CG2]Humainequin[C], recherché pour le crime\nd'« avoir versé de la sauce soja dans une bouteille de cola » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あなたが『コーラのボトルに　めんつゆを[注/そそ]いだ[罪/つみ]』で\n[指名/しめい][手配/てはい]されている　[CG2]モノマネキン[C]ね！？",
+    "french": "Tu es [CG2]Humainequin[C], recherché pour le crime\nd'« avoir versé de la sauce soja dans une bouteille de cola » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まねまねキンキーン！",
+    "french": "Imite-imite, mannequiiin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そんなに　[怒/おこ]らないでよ～！\nコーラも　めんつゆも　[色/いろ]は[大体/だいたい][同/おな]じじゃん！",
+    "french": "Ne te fâche pas comme ça !\nLe cola et la sauce soja ont à peu près la même couleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[味/あじ]は[全然/ぜんぜん]　[違/ちが]うよね！？\nこれは　[野放/のばな]しにできないぞ！",
+    "french": "Mais pas du tout le même goût !\nOn ne peut pas te laisser en liberté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[味/あじ]は[全然/ぜんぜん]　[違/ちが]うよね！？\nこれは　[野放/のばな]しにできない…！",
+    "french": "Mais pas du tout le même goût !\nOn ne peut pas te laisser en liberté… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[味/あじ]は[全然/ぜんぜん]　[違/ちが]うよね…。\nこれは　[野放/のばな]しにできないぞ！",
+    "french": "Mais pas du tout le même goût…\nOn ne peut pas te laisser en liberté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]に　[指名手配妖怪/しめいてはいようかい]が\n[隠/かく]れているはずだ。",
+    "french": "Les Yo-kai recherchés\ndoivent se cacher plus loin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここからは　オレも[同行/どうこう]する。\n[慎重/しんちょう]に[進/すす]もう！",
+    "french": "À partir d'ici, je vous accompagne.\nAvançons prudemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[任務達成/にんむたっせい]だ！\n[元/もと]の[世界/せかい]に[帰還/きかん]しよう！",
+    "french": "Mission accomplie !\nRetournons dans notre monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やった　[指名/しめい][手配/てはい][妖怪/ようかい]を[倒/たお]したぞ！\n[残/のこ]り[CR]１[匹/ぴき][C]だ！",
+    "french": "Ouais, on a vaincu un Yo-kai recherché !\nPlus qu'[CR]un[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やった　[指名/しめい][手配/てはい][妖怪/ようかい]を[倒/たお]した！\n[残/のこ]り[CR]１[匹/ひき][C]だね！",
+    "french": "Ouais, on a vaincu un Yo-kai recherché !\nPlus qu'[CR]un[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よし　[指名/しめい][手配/てはい][妖怪/ようかい]を[倒/たお]したぞ！\n[残/のこ]り[CR]１[匹/ひき][C]だ！",
+    "french": "Bien, on a vaincu un Yo-kai recherché !\nPlus qu'[CR]un[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃ　[指名/しめい][手配/てはい][妖怪/ようかい]を[倒/たお]したぜ！\n[残/のこ]り[CR]１[匹/ひき][C]だ！",
+    "french": "Ouais, on a vaincu un Yo-kai recherché !\nPlus qu'[CR]un[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6830.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やった　[指名/しめい][手配/てはい][妖怪/ようかい]を[倒/たお]したぞ！\n[残/のこ]り[CR]１[匹/ひき][C]だ！",
+    "french": "Ouais, on a vaincu un Yo-kai recherché !\nPlus qu'[CR]un[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6830.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "これで　[指名/しめい][手配/てはい][妖怪/ようかい]は[全部/ぜんぶ]かな。\nいちど　ハリーのところに[戻/もど]ってみよう！",
+    "french": "Ça doit être tous les Yo-kai recherchés.\nRetournons voir Harrisson !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これで　[指名/しめい][手配/てはい][妖怪/ようかい]は[全部/ぜんぶ]かな。\nいちど　ハリーのところに[戻/もど]ってみよう。",
+    "french": "Ça doit être tous les Yo-kai recherchés.\nRetournons voir Harrisson.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これで　[指名/しめい][手配/てはい][妖怪/ようかい]は[全部/ぜんぶ]かな。\nいちど　ハリーのところに[戻/もど]ってみるか！",
+    "french": "Ça doit être tous les Yo-kai recherchés.\nOn retourne voir Harrisson !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_6840.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

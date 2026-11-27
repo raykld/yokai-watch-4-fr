@@ -1,0 +1,72 @@
+# Scènes ev25 — les Tournois Sumo Yo-kai
+# 妖怪大相撲 = Tournois Sumo Yo-kai ; 妖獄国技館 = stade des Tournois Sumo ; どすこいパワー = puissance DoSKOI ; チョッキー = Cratroce (tic « pince »)
+# 白星 = étoile blanche (victoire) ; 黒星 = étoile noire (défaite)
+
+@ev25_2100
+0 Salut, les détectives Yo-kai ! Vous allez bien ?\nJustement, j'avais un service à vous demander.
+1 On m'a dit que tu voulais parler de cette affaire…\nHé… tu comptes vraiment impliquer les porteurs de Watch ?
+2 Oui… pour ce projet de renaissance du monde des Yo-kai,\nl'aide des porteurs de Watch est indispensable.
+3 Le projet de renaissance du monde des Yo-kai… ?!
+4 C'est un plan pour reconstruire les villes du monde des Yo-kai\ndétruites pendant l'affaire Mavrilyos.
+5 Qu'est-ce qu'on doit faire ?\nDéblayer les gravats… ?
+6 Non, vous, j'aimerais que vous participiez\nà ces combats où des Yo-kai déchaînés s'affrontent…
+7 aux [CR2]« Tournois Sumo Yo-kai »[C] !
+8 Les Tournois…
+9 Sumo ?
+10 … J'aimerais bien qu'on m'explique, à moi aussi…\nEn quoi est-ce que ça aide le monde des Yo-kai ?
+11 Ne me dites pas, roi Ananta… !\nVous ne comprenez pas… ?!
+12 Alors que vous êtes le grand roi… ?!
+13 Quoi… ?
+14 Le lieu où se déroulent les Tournois Sumo Yo-kai,\nle [CR2]« stade des Tournois Sumo »[C]…
+15 est aussi un lieu de rituel pour absorber\nla fameuse [CR2]« puissance DoSKOI »[C].
+16 En rassemblant de nouveau la « puissance DoSKOI »,\non veut redonner de la force au monde des Yo-kai lui-même !
+17 Et le sumo est un événement très populaire.\nOn peut s'attendre à du monde, et à récolter des fonds.
+18 Ah, c'est vrai que le sumo, c'est génial !\nQuand ça passait à la télé en ville, tout le monde s'enflammait !
+19 Alors, détectives Yo-kai ?\nVous acceptez ?
+20 Bien sûr qu'on va aider !\nC'est une demande de Daniel !
+21 Hé, attendez un peu…\nEnma, et toi aussi, Zazel.
+22 Cette « puissance DoSKOI »\ndont vous parlez depuis tout à l'heure, c'est quoi… ?
+23 Ne me dites pas, roi Ananta… !\nVous ne connaissez pas la « puissance DoSKOI »… ?!
+24 Comment… ?!
+25 La force de vie née d'une [CR2]Do[C]se de courage tenace, d'une [CR2]S[C]plendeur éclatante,\net d'un [CR2]KO[C] qui explose au moment décisif, pour une [CR2]I[C]mmense énergie…
+26 En abrégé, la [CR2]« puissance DoSKOI »[C].
+27 C'est une énergie puissante cachée en chaque Yo-kai.\nEt c'est dans les « Tournois Sumo Yo-kai » qu'on la libère le mieux.
+28 J… Je vois…
+29 Notre plan, c'est d'utiliser l'énergie de tous, rassemblée par le sumo,\npour reconstruire le monde des Yo-kai.
+30 Euh~, et nous, qu'est-ce qu'on doit faire ?\nLe sumo, on n'en a jamais fait.
+31 Pour le sumo,\nt'es doué, toi, <NAME_AKINORI_8>, non ?
+32 Ouais ! J'ai une solide ossature, moi~ !\n… Hé ! Qui tu traites de lutteur de sumo ?!
+33 Le pagne, c'est un peu gênant…\nPour donner un coup de main, je peux peut-être.
+34 Non… vous, j'aimerais que vous montiez sur le ring.
+35 Alors c'est bien le pagne… ?!
+36 Non, vos habits habituels suffiront.
+37 Hmm… En apprenant que les porteurs de Watch participent aux Tournois Sumo,\nplus de Yo-kai voudront y participer pour tester leur force.
+38 Oui, et puis… vous qui combattez avec les Yo-kai,\nc'est vous qui libérez le mieux la puissance DoSKOI.
+39 Hé hé, ça me gêne un peu~ !
+40 Seulement… c'est la première fois qu'il y a des lutteurs humains.\nVous devrez passer une épreuve pour participer aux Tournois Sumo.
+41 Quoiii ?! Il y a une épreuve ?!
+42 Il faut prouver que vous pouvez affronter pour de vrai\nles Yo-kai coriaces qui participent aux Tournois Sumo.
+43 L'épreuve, d'abord, c'est de trouver la porte\nqui mène au [CR2]« stade des Tournois Sumo »[C].
+44 La porte qui mène au stade des Tournois Sumo est cachée dans le [CR2]monde des humains[C],\ndans un [CR2]endroit où l'on peut bien se dépenser[C].
+45 Au stade des Tournois Sumo, on vous expliquera\nen détail ce que sont les Tournois Sumo Yo-kai.
+46 … Voilà ce qu'il en est.\nOn compte sur vous, les détectives Yo-kai !
+47 Je vois… Vous n'êtes pas d'humeur à faire du sumo…
+48 (On met ça sur le compte de l'humeur…)
+49 Quand vous serez d'humeur à faire du sumo, revenez me parler.\nOn a besoin de votre force !
+
+@ev25_2200
+0 Clac clac clac !!!\nJe ne vous laisserai pas aller au stade des Tournois Sumo, pince !
+1 Hein, pourquoi… ?!\nOn veut participer aux Tournois Sumo Yo-kai…
+2 Hein, pourquoi… ?!\nOn veut participer aux Tournois Sumo Yo-kai…
+3 Hein, pourquoi… ?!\nOn veut participer aux Tournois Sumo Yo-kai !
+4 Hein, pourquoi… ?\nOn veut participer aux Tournois Sumo Yo-kai…
+5 Hein, pourquoi ça… ?!\nOn veut participer aux Tournois Sumo Yo-kai !
+6 Si vous voulez passer,\nbattez-moi et décrochez une « étoile blanche », pince !
+7 L'« étoile blanche », c'est la victoire ! L'« étoile noire », la défaite !\nUn lutteur sait au moins ça, pince !
+8 Ceux qui participent aux Tournois Sumo Yo-kai sans être prêts,\nje les sors du ring avec mes grosses pinces, pince !
+9 D'accord ! J'accepte le défi !
+10 Oui ! Je vais gagner, tu vas voir !
+11 D'accord ! J'accepte le défi !
+12 Ce combat… je l'accepte.
+13 Ouais ! Je vais gagner !
+14 Tu n'as pas peur de mes pinces, pas mal, pince.\nPrépare-toi bien pour ne rien regretter, pince !

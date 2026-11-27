@@ -1,0 +1,365 @@
+[
+  {
+    "source": "[王/おう]である[私/わたし]と　その[側近/そっきん]をも[打/う]ち[倒/たお]すとは…\nさすがは　[妖怪探偵団/ようかいたんていだん]か…。",
+    "french": "Vaincre le roi que je suis, et même ses fidèles…\nVous êtes bien les détectives Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]を[討/う]ちとった　その[力/ちから]…\nやはり[本物/ほんもの]ということだな。",
+    "french": "La force qui a terrassé Mavrilyos…\nelle est donc bien réelle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "とはいえ　[大王/だいおう]の[身/み]でありながら\nお[前/まえ]たちに[負/ま]けてしまうとは…",
+    "french": "Pourtant, être battu par vous,\nmoi qui suis le grand roi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やはり[私/わたし]は　[真/しん]の[王/おう]には　ほど[遠/とお]いのだろうな…。",
+    "french": "Je suis sans doute encore loin d'être un vrai roi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[王/おう]よ。\nその[戦/たたか]いぶり　[見/み]せてもらったぞ。",
+    "french": "Roi du futur.\nJ'ai assisté à ta façon de combattre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あらゆる[世界/せかい]の[妖怪/ようかい]たちと[剣/けん]を[交/まじ]え\n[従者/じゅうしゃ]とともに[戦/たたか]う　その[姿/すがた]…",
+    "french": "Croiser le fer avec des Yo-kai de tous les mondes,\ncombattre aux côtés de tes serviteurs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]に　[見事/みごと]であったぞ…！",
+    "french": "C'était vraiment remarquable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[先々代/せんせんだい]の…　[閻魔大王/えんまだいおう]…。",
+    "french": "Le roi Enma… d'il y a deux générations…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "たとえ　どんなに[強大/きょうだい]な[力/ちから]をもっていたとしても\nだれも[従/したが]わぬ[孤独/こどく]な[存在/そんざい]では　[真/しん]の[王/おう]とは[言/い]えぬ。",
+    "french": "Même avec une puissance immense,\nun être solitaire que personne ne suit n'est pas un vrai roi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[王/おう]とは…\n[皆/みな]の[力/ちから]を　[自/みずか]らの[力/ちから]とできる[者/もの]だ。",
+    "french": "Un vrai roi…\nc'est celui qui fait de la force de tous sa propre force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[皆/みな]の…　[力/ちから]を…。",
+    "french": "La force… de tous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]よ。　ここにいる[妖怪/ようかい]たちを。",
+    "french": "Regarde. Regarde les Yo-kai qui sont ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おぬしが[開催/かいさい]した[武闘会/ぶとうかい]のため　[時代/じだい]を[超/こ]えて\nこれほどまでに　[強/つよ]き[者/もの]たちが[集/つど]ったのだ。",
+    "french": "Pour le tournoi que tu as organisé, à travers les époques,\ntant de combattants puissants se sont rassemblés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[王/おう]よ。\nおぬしは　[我/われ]らミカドの[一族/いちぞく]ではないようだが…",
+    "french": "Roi du futur.\nTu ne sembles pas être de notre lignée des Mikado, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[息子/むすこ]　[紫炎/しえん]…　いや\n[次/つぎ]のエンマが[認/みと]めた　[立派/りっぱ]な『[大王/だいおう]』には[違/ちが]いない。",
+    "french": "tu es sans aucun doute un digne « grand roi », reconnu par mon fils Lux…\nnon, par le prochain Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そしてこの[武闘会/ぶとうかい]も　[真/しん]の[王/おう]により[開催/かいさい]された\nまぎれもない『[閻魔武闘会/えんまぶとうかい]』である！",
+    "french": "Et ce tournoi, organisé par un vrai roi,\nest sans conteste un véritable « tournoi d'Enma » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[先々代/せんせんだい]が　カイラ[様/さま]をお[認/みと]めになった。",
+    "french": "L'ancien roi a reconnu le roi Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]が　[真/しん]の[王/おう]となられた！",
+    "french": "Le roi Ananta est devenu un vrai roi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]…　[私/わたし]を[王/おう]として[認/みと]めるのか。",
+    "french": "Roi Enma… vous me reconnaissez comme roi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ここに[異/い]を[唱/とな]える[者/もの]がおるか？",
+    "french": "Quelqu'un ici a-t-il une objection ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ならば　[妖魔界/ようまかい]の[王/おう]として\nこの[世界/せかい]を[守/まも]っていこう…。",
+    "french": "Alors, en tant que roi du monde des Yo-kai,\nje protégerai ce monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そして…　ここに[宣言/せんげん]しよう！",
+    "french": "Et… je le déclare ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[蛇王/じゃおう]カイラが[命/めい]じる！\n[次回/じかい]の『[閻魔武闘会/えんまぶとうかい]』も　[大/おお]いに[楽/たの]しむがよい！",
+    "french": "Moi, le roi serpent Ananta, l'ordonne !\nAmusez-vous bien aussi au prochain « tournoi d'Enma » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あ…　またやるんだね…。",
+    "french": "Ah… vous allez en refaire un…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "フ…　[当然/とうぜん]だ。\nだが　[私/わたし]は[王/おう]として　まだまだ[学/まな]ぶべきことが[多/おお]い。",
+    "french": "Hmph… Évidemment.\nMais en tant que roi, j'ai encore beaucoup à apprendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちに　[私/わたし]のアークを[渡/わた]そう。\n[王/おう]として　[皆/みな]と[共/とも]に[歩/あゆ]みたいのだ。",
+    "french": "Je vous confie mon Sésame.\nEn tant que roi, je veux avancer avec tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[力/ちから]が[必要/ひつよう]なときは　いつでも[呼/よ]ぶといい。\nこれからも　よろしく[頼/たの]むぞ！",
+    "french": "Quand vous aurez besoin de mon pouvoir, appelez-moi quand vous voulez.\nJe compte sur vous, à l'avenir aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9900.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ゆくぞ！　[風神/ふうじん]　[雷神/らいじん]！\n『[蛇王軍/じゃおうぐん]』の[力/ちから]を[示/しめ]すのだ！",
+    "french": "Allons-y ! Ventonile, Élecrick !\nMontrons la force de l'« Armée du roi serpent » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9910.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[相分/あいわ]かった！\nカイラ[様/さま]を　[今/いま]こそ[真/しん]の[王/おう]に！",
+    "french": "Entendu !\nFaisons enfin du roi Ananta un vrai roi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9910.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[合点承知/がってんしょうち]！\n[我/われ]らの[力/ちから]はカイラ[様/さま]のために！",
+    "french": "Compris !\nNotre force est au service du roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9910.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "く…　やはり[私/わたし]は…\nここまでの[男/おとこ]なのか…。",
+    "french": "Ngh… Je ne suis donc…\npas plus fort que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9920.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[口惜/くや]しいのう…。\n[我/われ]らの[力/ちから]では　[及/およ]ばぬか…。",
+    "french": "Quel dépit…\nNotre force ne suffit pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9920.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]…\n[申/もう]し[訳/わけ]ありませぬ…。",
+    "french": "Roi Ananta…\nNous sommes désolés…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9920.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

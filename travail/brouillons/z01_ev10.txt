@@ -1,0 +1,182 @@
+# z01 (textes de test des développeurs, traduits littéralement) et ev10_2410 (paroles de la chanson : remplacées par une mention, non traduites)
+
+@map/z01_debug_mob_npc_text
+0 Test de dialogue de PNJ (chap. 1, jour, beau) 10010~0
+1 Test de dialogue de PNJ (chap. 1, jour, pluie) 10010
+2 Test de dialogue de PNJ (chap. 1, nuit, beau) 10010~10020
+3 Test de dialogue de PNJ (chap. 1, nuit, pluie) 10010~20010
+4 Test de dialogue de PNJ (chap. 1, jour, pluie) 10020
+5 Test de dialogue de PNJ (chap. 1, jour, pluie) 10030
+6 Test de dialogue de PNJ (chap. 1, nuit, beau) 10030~20020
+7 Test de dialogue de PNJ (chap. 2, jour, pluie) 20010
+8 Test de dialogue de PNJ (chap. 2, nuit, pluie) 20010~30010
+9 Test de dialogue de PNJ (chap. 2, jour, pluie) 20020
+10 Test de dialogue de PNJ (chap. 2, nuit, beau) 20020~30010
+11 Test de dialogue de PNJ (chap. 2, jour, pluie) 20030
+12 Test de dialogue de PNJ (chap. 3, jour, pluie) 30010~0
+13 Test de dialogue de PNJ (chap. 3, nuit, beau) 30010~0
+14 Test de dialogue de PNJ (chap. 3, nuit, pluie) 30010~0
+
+@map/z01_debug_npc_text
+0 Passer en mode vérification de carte ?<SEL0001/0/1>
+1 Début du mode vérification de carte.
+2 Passer en mode vérification de combat ?<SEL0001/0/1>
+3 Début du mode vérification de combat.
+4 Passer en mode vérification de la carte du monde ?<SEL0001/0/1>
+5 Début du mode vérification de la carte du monde.
+6 Lancer un combat aléatoire ?<SEL0001/0/1>
+7 Début du combat aléatoire.
+8 Au plaisir.
+11 Test de l'écran de rapport de quête, yo !
+12 Rapport de quête terminé, yo !
+13 PNJ qui n'apparaît qu'en journée.
+14 PNJ qui n'apparaît que par beau temps (ou nuageux).
+15 Commencer à la phase 010010 ?<SEL0001/0/1>
+16 Commencer à la phase 020010 ?<SEL0001/0/1>
+17 Commencer à la phase 030010 ?<SEL0001/0/1>
+18 Commencer à la phase 040010 ?<SEL0001/0/1>
+19 Commencer à la phase 050010 ?<SEL0001/0/1>
+20 Début à la phase indiquée.
+21 Test des choix de dialogue. Le dialogue change selon les conditions. Utilise les choix de quête pour le test.<SEL0201/0/3>
+22 Choix 1-1
+23 Choix 1-2
+24 Choix 1-3
+25 Choix 2-1
+26 Choix 2-2
+27 Choix 2-3
+28 Choix 3-1
+29 Choix 3-2
+30 Choix 3-3
+31 Choix 4-1
+32 Lancer le tutoriel en temps réel ?<SEL0001/0/1>
+33 Lancer le tutoriel en fenêtre ?<SEL0001/0/1>
+34 Lancer le tutoriel combiné ?<SEL0001/0/1>
+35 Lancement du tutoriel.
+36 (Texte propre au test de boutique) Bienvenue !\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+37 (Texte propre au test de boutique) Vous voulez autre chose ?\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+38 (Texte propre au test de boutique) Merci bien !\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+39 (Texte propre au test d'auberge) Bienvenue.\nLa nuit coûte <PRICE> G, cela vous convient ?
+40 (Texte propre au test d'auberge) Vous voulez autre chose ?\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+41 (Texte propre au test d'auberge) Au plaisir de vous revoir.\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+42 (Texte propre au test d'auberge) Vous n'avez pas assez d'argent.\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+43 (Texte propre au test d'auberge) Reposez-vous bien.\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+44 (Texte propre au test d'auberge) Vos PV sont au maximum, vous dormez quand même ?\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.
+45 (Provisoire) Bienvenue !\nQuel plat préparons-nous, nyan ?
+46 (Provisoire) Autre chose, nyan ?
+47 (Provisoire) Au plaisir de vous revoir, nyan.
+48 (Provisoire) C'est la faute des Yo-kai, nyan.\nC'est la faute des Yo-kai, nyan. Test de deuxième ligne, nyan.
+49 Test de balise CMD_ENTER <CMD_ENTER|0> <CMD_ENTER|1> <CMD_ENTER|2> <CMD_ENTER|3>\nTest de balise CMD_SUPECIAL_SKILL <CMD_SUPECIAL_SKILL>
+50 (Provisoire) Test : le combat commence quand on parle
+51 (Provisoire) Test : après le combat, le dialogue change
+52 (Dialogue de test) Merci de m'avoir appelé.\nAlors… quelle musique préférez-vous ?<SEL0013/0/2>
+53 Ouverture du menu musique.
+54 (Dialogue de test, explication) Texte d'explication du menu musique
+55 Reviens nous voir
+56 Test d'objet demandé. Tu as apporté l'herbe ?<SEL0001/0/1>
+57 Test d'objet demandé. Apporte-moi une herbe. Je compte sur toi.
+58 Demande réussie, merci
+59 Demande échouée. Je compte sur toi pour l'herbe.
+60 Test d'objet demandé. Tu as apporté l'herbe de soin ?<SEL0001/0/1>
+61 Test d'objet demandé. Apporte-moi une herbe de soin. Je compte sur toi.
+62 Demande échouée. Je compte sur toi pour l'herbe de soin.
+63 Test de qualité demandée. Tu peux m'apporter un équipement un peu usé ?<SEL0001/0/1>
+64 Test d'objet demandé. Un équipement usé. Je compte sur toi.
+65 Demande échouée. Apporte-moi un équipement usé.
+66 Test d'équipement demandé. Un marteau pour taper fort, tu peux me l'apporter ?<SEL0001/0/1>
+67 Test d'objet demandé. Un marteau pour taper fort. Je compte sur toi.
+68 Demande échouée. Apporte-moi un marteau pour taper fort.
+69 Test de compétence demandée. Je cherche un équipement qui donne un peu d'endurance. Tu me montres ?<SEL0001/0/1>
+70 Test d'objet demandé. Un équipement qui donne un peu d'endurance. Je compte sur toi.
+71 Demande échouée. Un équipement qui donne de l'endurance. Je compte sur toi.
+72 (À partir d'ici, le personnage contrôlé parle.)
+73 Test de dialogue du personnage contrôlé ① Je suis un garçon
+74 Test de dialogue du personnage contrôlé ① Je suis une fille
+75 Test de dialogue du personnage contrôlé ② Je suis Nathan
+76 Test de dialogue du personnage contrôlé ② Je suis Fumi
+77 Test de dialogue du personnage contrôlé ② Je suis Alizée
+78 Test de dialogue du personnage contrôlé ② Je suis Thomas
+79 Test de dialogue du personnage contrôlé ② Je suis Bruno
+80 Test de dialogue du personnage contrôlé ② Je suis Shin
+81 Test de dialogue du personnage contrôlé ③ Je ne suis pas Shin
+82 Test de dialogue du personnage contrôlé ③ Je ne suis pas Shin (garçon)
+83 Test de dialogue du personnage contrôlé ③ Je ne suis pas Shin (fille)
+84 Test de dialogue du personnage contrôlé ③ C'est moi, Shin
+85 Test de dialogue du personnage contrôlé ④ Une personne autre que Shin
+86 Test de dialogue du personnage contrôlé ④ Rien d'autre que ça
+87 (Réservation d'événement message) C'est un test de commande, nyan.\nC'est aussi un test d'embranchement par déclencheur, nyan.<SEL0001/0/1>
+88 Tu as choisi « oui », nyan. Bon garçon, nyan.
+89 Tu as choisi « non », nyan. Je déprime, nyan.
+90 Test de choix ! C'est un test !\nC'est important, alors je l'ai dit deux fois !<SEL0001/0/1>
+91 Merci d'avoir choisi « oui » !
+92 Merci d'avoir choisi « non » !
+93 Test de choix de dialogue\nQue vas-tu choisir ?<TALK_SEL9998/0/1>
+94 Merci d'avoir choisi 1 (gauche) !
+95 Merci d'avoir choisi 2 (droite) !
+96 Merci d'avoir choisi 3 (haut) !
+97 Merci d'avoir choisi 4 (bas) !
+98 Test de choix de dialogue (3 choix)\nQue vas-tu choisir ?<TALK_SEL9997>
+99 Test de choix de dialogue (2 choix)\nQue vas-tu choisir ?<TALK_SEL9996>
+100 Test à 4 choix ! C'est un test !\nC'est important, alors je l'ai dit deux fois !<SEL9999/0/3>
+101 Choisir le choix 1, bien joué !
+102 Choisir le choix 2, génial !
+103 Tu as choisi le choix 3 !
+104 Choisir le choix 4… vraiment…
+105 Test de fenêtre de confirmation\nAvec l'icône d'avertissement !
+106 Bienvenue ! Voici le test de boutique !<SEL5000/0/2>
+107 Voilà, tenez !\nMerci beaucoup !
+108 Autre chose ?<SEL5000/0/2>
+110 Bienvenue ! Vous voulez échanger des objets ?<SEL0001/0/1>
+111 Hi hi… Tu me plais, toi ! Je t'aime bien.\nJe veux bien te suivre, tu sais ?<SEL0001/0/1>
+112 Merci beaucoup… !
+113 Hmm…
+114 Test de lancement du PC des quêtes Enquêtes
+115 Test du chasseur de trésors
+116 Les trésors que tu as trouvés jusqu'ici…\n<TREASURE_DISCOVER_COUNT>, alors !
+117 Hey, brother.\nJ'ai trouvé une nouvelle photo !
+118 Test de lancement de l'application des âmes
+119 Fin de l'application des âmes
+120 Que veux-tu changer ?<SEL5500/0/3>
+121 Promenade avec le toutou~
+122 Texte quand un Whisper de même type que l'interlocuteur accompagne<SEL6001/0/2>
+123 Texte quand un autre que Whisper accompagne<SEL6002/0/3>
+124 Texte quand un Whisper de type différent accompagne<SEL6003/0/3>
+125 Texte quand un autre Yo-kai accompagne
+126 Texte quand personne n'accompagne
+127 Texte quand le Whisper interlocuteur accompagne
+128 Test de fenêtre de changement de personnage
+129 Message système d'événement
+130 Message système d'événement, effet sonore générique
+131 Message système d'événement, effet sonore désigné
+132 Fenêtre de confirmation d'événement
+133 Fenêtre de confirmation d'événement (sans fond noir)
+134 Test de lancement des Tournois Sumo !<SEL5600/0/3>
+135 Test de la dame des Yo-krasses.\nTu en as nettoyé [CG2]<NUM_YOUKAI_POLLUTION_CLEAN>[C] fois
+136 Qui tu traites de vieille ?!\nTu en as nettoyé [CG2]<NUM_NEXT_YOUKAI_POLLUTION_REWARD_PAID>[C] fois, je te donne un bonbon ?
+137 Quand tu en auras nettoyé [CG2]<NUM_NEXT_YOUKAI_POLLUTION_REWARD_PAID>[C] fois, reviens\net je te donnerai un bonbon !
+138 J'ai plus de bonbons !
+139 … C'est ce que je pensais, mais tu ne peux plus porter de [CG2]<YOUKAI_POLLUTION_REWARD_NEXT_ITEM>[C]\nVa ranger tes affaires
+140 Test : exactement [CG2]10[C] nettoyages
+141 Test : [CG2]10[C] nettoyages ou plus
+142 Test : [CG2]10[C] nettoyages ou moins
+143 Test de lancement du menu Blasters !
+144 Test de lancement du menu entraîneur Blasters !
+145 Test de lancement du menu résultats Blasters !
+146 Test de lancement du menu composition Blasters !
+147 Test de déblocage du niveau max ! Niv. 120 débloqué !
+
+@ev10_2410
+0 ♪ (chanson du générique) ♪
+1 ♪ (chanson du générique) ♪
+2 ♪ (chanson du générique) ♪
+3 ♪ (chanson du générique) ♪
+4 ♪ (chanson du générique) ♪
+5 ♪ (chanson du générique) ♪
+6 ♪ (chanson du générique) ♪
+7 ♪ (chanson du générique) ♪
+8 ♪ (chanson du générique) ♪
+9 ♪ (chanson du générique) ♪
+10 ♪ (chanson du générique) ♪
+11 ♪ (chanson du générique) ♪
+12 ♪ (chanson du générique) ♪
+13 ♪ (chanson du générique) ♪
+14 ♪ (chanson du générique) ♪

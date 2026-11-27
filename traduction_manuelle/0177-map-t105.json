@@ -1,0 +1,2059 @@
+[
+  {
+    "source": "[今日/きょう]は　[部活/ぶかつ]で[学校/がっこう]に[来/き]たんだ。\n[夏休/なつやす]みに　[学校/がっこう]って　ちょっと[変/へん]な[気分/きぶん]だよな。",
+    "french": "Je suis venu au collège pour le club.\nLe collège pendant les vacances, ça fait bizarre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[夏休/なつやす]みだけど　[今日/きょう]も[部活/ぶかつ]だったんだ。\nまあ　[好/す]きでやってる[事/こと]だから　いいんだけどね。",
+    "french": "C'est les vacances, mais j'avais club aujourd'hui encore.\nBon, c'est parce que j'aime ça, alors ça va.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[部活/ぶかつ]も[終/お]わったし　[今日/きょう]はどうしようかな？\nどこかに　[遊/あそ]びに[行/い]くのも　[捨/す]てがたいね。",
+    "french": "Le club est fini, je fais quoi aujourd'hui ?\nAller m'amuser quelque part, c'est tentant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "はぁ…　[夏休/なつやす]みに[補習/ほしゅう]とか　マジかんべんだし…。\nこんなことなら　[勉強/べんきょう]しときゃあよかったよ。",
+    "french": "Pff… Des cours de rattrapage pendant les vacances, sérieux…\nSi j'avais su, j'aurais révisé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]も[今日/きょう]とて　[補習/ほしゅう]！　[補習/ほしゅう]！　[補習/ほしゅう]！\nチクショー！　はやく　[遊/あそ]びにいきたいぜ～！",
+    "french": "Encore et toujours le rattrapage ! Rattrapage ! Rattrapage !\nBon sang ! Je veux aller m'amuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "よし　[補習/ほしゅう]　オワリ！\n[遅/おく]れたぶん　[思/おも]いっきり　[遊/あそ]んでやるぜ！",
+    "french": "Ça y est, rattrapage terminé !\nJe vais rattraper le temps perdu en m'amusant à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ぼくは　[学校/がっこう]では　[生徒会/せいとかい]の[書記/しょき]をしてるんだ。\nなんだかんだで　やりがいは[感/かん]じるよ。",
+    "french": "Au collège, je suis secrétaire du conseil des élèves.\nAu final, c'est assez gratifiant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は　[生徒会/せいとかい]の[打/う]ち[合/あ]わせに[出/で]るんだ。\n[秋/あき]の[行事/ぎょうじ]の[準備/じゅんび]は　いまから[進/すす]めないとね。",
+    "french": "Aujourd'hui, j'ai une réunion du conseil des élèves.\nIl faut préparer dès maintenant les événements d'automne.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[春/はる]も[夏/なつ]も　[秋/あき]も[冬/ふゆ]も　[生徒会/せいとかい]は　[大忙/おおいそが]しさ。\n[書記/しょき]として　ぼくも[頑張/がんば]らないと。",
+    "french": "Printemps, été, automne, hiver, le conseil des élèves est débordé.\nEn tant que secrétaire, je dois faire de mon mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[先生/せんせい]　すいません…。\n[相談/そうだん]したいことがあるんですが　いいでしょうか？",
+    "french": "Madame, excusez-moi…\nJe pourrais vous demander conseil ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[先生/せんせい]　じつは　[好/す]きな[子/こ]がいて…。\n[告白/こくはく]したいけど　どうしていいか　[分/わ]からなくて…。",
+    "french": "Madame, en fait, j'aime une fille…\nJe voudrais lui avouer, mais je ne sais pas comment…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ラブレターですね…！\nありがとうございます！　オレ　やってみます！！！",
+    "french": "Une lettre d'amour…!\nMerci beaucoup ! Je vais essayer !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほっ　[健康/けんこう]のためには　[運動/うんどう]じゃよ。\n[少/すこ]し[暑/あつ]いが　こうして[歩/ある]くのが[大切/たいせつ]なんじゃ。",
+    "french": "Ho ho ho, pour la santé, rien ne vaut l'exercice.\nIl fait un peu chaud, mais marcher comme ça, c'est essentiel.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほっ　[夜/よる]はすずしいのう。\n[歩/ある]くと　なんだか　いい[気分/きぶん]だわい。",
+    "french": "Ho ho ho, qu'il fait frais la nuit.\nMarcher, ça fait du bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[日々/ひび]の[運動/うんどう]が　[健康/けんこう]の[秘訣/ひけつ]なんじゃ。\nこうして[毎日/まいにち][歩/ある]くのが　わしの[日課/にっか]なんじゃよ。",
+    "french": "L'exercice quotidien, c'est le secret de la santé.\nMarcher ainsi tous les jours, c'est ma routine.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[運動/うんどう]をかねて　[夜/よる]の[見回/みまわ]りをしておるんじゃ。\n[君/きみ]たちも　はやくお[家/うち]に　かえりなさい。",
+    "french": "Je fais une ronde de nuit, en guise d'exercice.\nVous aussi, rentrez vite chez vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　やっぱり[散歩/さんぽ]はいいのう。\nせっかくだし　[近/ちか]くでそばでも[食/く]っていこうかの。",
+    "french": "Hmm, rien ne vaut une promenade.\nTant qu'à faire, je vais manger des soba dans le coin.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "こらこら　[子/こ]どもがこんな[時間/じかん]に　[出歩/である]いちゃいかん。\n[親御/おやご]さんも[心配/しんぱい]するだろうから　はやく[帰/かえ]りなさい。",
+    "french": "Allons, allons, les enfants ne traînent pas dehors à cette heure.\nVos parents vont s'inquiéter, rentrez vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[家/いえ]から[学校/がっこう]までが　[遠/とお]いのよね～。\nこんど　[自転車/じてんしゃ]でも　[買/か]ってもらおうかしら？",
+    "french": "C'est loin, de chez moi au collège.\nJe vais peut-être me faire offrir un vélo.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[家/いえ]から[学校/がっこう]までが　[遠/とお]いのよね～。\n[雨/あめ]だと　[靴/くつ]がビショビショになっちゃうのよ…。",
+    "french": "C'est loin, de chez moi au collège.\nQuand il pleut, mes chaussures sont trempées…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ママに　[自転車/じてんしゃ]ほしいって[言/い]ったらダメだって…。\nはあ…　けっきょく　[徒歩通学/とほつうがく]かあ…。",
+    "french": "J'ai demandé un vélo à maman, mais c'est non…\nPfff… Je vais continuer à pied…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[歩/ある]くのは　[嫌/きら]いじゃないけど…。\nやっぱ[学校/がっこう]が[遠/とお]いと　[正直/しょうじき]ダルいわね…。",
+    "french": "Je n'ai rien contre la marche…\nmais quand le collège est loin, franchement, c'est pénible.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "おしゃべりしてると　[夢中/むちゅう]になっちゃうの。\nついつい　[時間/じかん]を[忘/わす]れて　[没頭/ぼっとう]しちゃうわ。",
+    "french": "Quand on bavarde, on ne voit pas le temps passer.\nOn oublie l'heure, on est complètement absorbées.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あら　もうこんな[時間/じかん]ね…。\nう～ん　ついつい[話/はな]し[込/こ]んじゃうのよね。",
+    "french": "Oh, il est déjà si tard…\nHmm, on se laisse toujours emporter par la conversation.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あなたは　[気/き]の[置/お]けない　ともだちはいるかしら？\n[遠慮/えんりょ]なく　ものを[言/い]いあえる　そんな[相手/あいて]のことよ。",
+    "french": "As-tu des amis avec qui tu es complètement à l'aise ?\nDes gens à qui tu peux tout dire sans retenue.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あら　もうこんな[時間/じかん]だわ。\nアナタたちも　[夜道/よみち]には[気/き]をつけてね。",
+    "french": "Oh, il est déjà si tard.\nVous aussi, faites attention dans les rues la nuit.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[仲良/なかよ]くなって　ケンカして　また[仲直/なかなお]りして…。\nそうやって[人/ひと]は　[絆/きずな]を[深/ふか]めていくんじゃないかしら？",
+    "french": "On devient proches, on se dispute, on se réconcilie…\nC'est ainsi qu'on renforce ses liens, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[暗/くら]いから　アナタたちも　[気/き]をつけてね。\nともだちと　[離/はな]れちゃ　ダメよ？",
+    "french": "Il fait sombre, faites attention, vous aussi.\nNe vous éloignez pas de vos amis, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "おしゃべりって　[楽/たの]しいわよね。\n[仲/なか]のいいともだちと[一緒/いっしょ]なら　なおさらよ。",
+    "french": "Bavarder, c'est agréable.\nSurtout avec de bons amis.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "あらやだ　もうこんな[時間/じかん]ね。\nしかたないわ　[今日/きょう]はもう[帰/かえ]りましょうか。",
+    "french": "Oh là là, il est déjà si tard.\nTant pis, rentrons pour aujourd'hui.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[仲/なか]が[良/よ]くても　たまにケンカをすることもあるわ。\nでも　[仲/なか]がいいからこそ　ちゃんと[言/い]いあえるのよね。",
+    "french": "Même entre amis, on se dispute parfois.\nMais c'est justement parce qu'on est proches qu'on peut se parler franchement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "もう[夜/よる]ね…。\nアナタたち　[明/あか]るい[道/みち]を[通/とお]って　[帰/かえ]りなさいね。",
+    "french": "Il fait déjà nuit…\nRentrez en passant par des rues éclairées.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "アナタたち　[大切/たいせつ]な[人/ひと]には　ちゃんと[話/はな]しかけてる？\n[忙/いそが]しいと[忘/わす]れがちだけど　それは　とても[大切/たいせつ]な[事/こと]よ？",
+    "french": "Vous parlez bien aux gens qui comptent pour vous ?\nOn l'oublie quand on est occupé, mais c'est très important.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "もう　こんな[時間/じかん]ね…。\n[私/わたし]たちも　そろそろ[帰/かえ]ろうかしらね。",
+    "french": "Il est déjà si tard…\nNous aussi, on va bientôt rentrer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ポッチャリ[系/けい]～♪　ポッチャリ[系/けい]～♪\nぼくは　ステキなポッチャリ[系/けい]～♪　ん？　[何/なに]か[用/よう]？",
+    "french": "Tout en rondeurs ♪ Tout en rondeurs ♪\nJe suis tout en rondeurs ♪ Hm ? Tu veux quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ぼくは　[学校/がっこう]で　ポッチャリ[系/けい]キャラで[通/とお]ってるんだ。\nデブじゃなくて　ポッチャリ[系/けい]だよ。　[注意/ちゅうい]してね！",
+    "french": "Au collège, je suis connu comme le gars tout en rondeurs.\nPas gros, hein, tout en rondeurs. Fais attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "むふふ～　[実/じつ]は[昨日/きのう]　[告白/こくはく]されちゃったんだ♪\nやっぱり　ポッチャリ[系/けい]はモテるんだよ！　うん！",
+    "french": "Hé hé, en fait, hier, on m'a fait une déclaration ♪\nLes gars tout en rondeurs ont la cote ! Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "なんつーかさ　[川/かわ]っていいよな…。\nなんか　こう　[見/み]てて[飽/あ]きないんだよ…。",
+    "french": "Comment dire… Les rivières, c'est bien…\nOn ne se lasse pas de les regarder…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]の[川/かわ]も　なんていうか　いいよな…。\nなんかこう　おもむきが　あるっているかさ…。",
+    "french": "La rivière un jour de pluie, c'est bien aussi…\nÇa a un certain charme, voilà…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[川/かわ]を[見/み]てるとさ　ふと　[飛/と]び[込/こ]んでみたくなるんだ。\nなあ　おれ　[飛/と]び[込/こ]んでみても　いいかな？",
+    "french": "Quand je regarde la rivière, j'ai parfois envie de plonger.\nDis, je peux plonger ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[川/かわ]を[見/み]てるとさ　ふと　[飛/と]び[込/こ]んでみたくなるんだ。\nでも　[雨/あめ]の[日/ひ]はやめとくかな　おぼれそうだし…。",
+    "french": "Quand je regarde la rivière, j'ai parfois envie de plonger.\nMais pas les jours de pluie, je risquerais de me noyer…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[川/かわ]かあ…　[見/み]てると　うっとりするんだよなぁ…。\nなあ　オレって[変/へん]かな？",
+    "french": "La rivière… Quand je la regarde, je suis sous le charme…\nDis, je suis bizarre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]の[川/かわ]ってさ　[見/み]てて[飽/あ]きないんだよな…。\nこう　[晴/は]れてるときにはない　おもむきがあるんだ。",
+    "french": "La rivière un jour de pluie, on ne s'en lasse pas…\nElle a un charme qu'elle n'a pas quand il fait beau.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "ああん？　なんだよ　オレに[用/よう]かよ？\n[何/なん]でもないなら　どいてくれよ。",
+    "french": "Hein ? Quoi, tu me veux quelque chose ?\nSi c'est rien, pousse-toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "あ～あ　[昨日/きのう]　[妹/いもうと]とケンカしちまってよ…。\nきぶん　[悪/わる]いぜ　まったく…。",
+    "french": "Pff, je me suis disputé avec ma petite sœur hier…\nJ'suis de mauvaise humeur, franchement…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "おい　[雨/あめ]の[日/ひ]は　あんまり　[川/かわ]に[近/ちか]づくなよ？\n[落/お]ちたら　ホントにあぶねぇからな。",
+    "french": "Hé, les jours de pluie, approche-toi pas trop de la rivière.\nSi tu tombes, c'est vraiment dangereux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "ふう…　[妹/いもうと]とケンカしてたけど　[仲直/なかなお]りできたんだわ。\nなんつーか　まあ　[安心/あんしん]したさ…。",
+    "french": "Pfiou… On s'est réconciliés, ma sœur et moi.\nComment dire… je suis soulagé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[会社/かいしゃ]を[抜/ぬ]け[出/だ]して　ちょっと[休憩中/きゅうけいちゅう]さ。\nまあ　たまには　こういう[息抜/いきぬ]きも　いいよね。",
+    "french": "J'ai filé du bureau pour faire une petite pause.\nBah, ça fait du bien de souffler de temps en temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "おや　[雨/あめ]がふってきたようだ…。\nしかたない　[観念/かんねん]して　[会社/かいしゃ]にもどるかなぁ～。",
+    "french": "Oh, il se met à pleuvoir…\nTant pis, je me résigne à retourner au bureau.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "やれやれ　もう[夜/よる]か…。\n[一服/いっぷく]してると　[時間/じかん]が[経/た]つのが　[早/はや]いなあ。",
+    "french": "Ma parole, il fait déjà nuit…\nQuand on fait une pause, le temps file.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]に　[雨/あめ]か…。\nまあ　たまには　ボンヤリするのも　[悪/わる]くないかな。",
+    "french": "De la pluie la nuit…\nBah, rêvasser de temps en temps, ce n'est pas si mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "ふぁ～…　こうして　ボンヤリしてると\nなんだか　ねむくなって　くるなあ…。",
+    "french": "Waah… À rêvasser comme ça,\nça me donne sommeil…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "おっと　[雨/あめ]か…。\nちょっと　どこかのお[店/みせ]に　[避難/ひなん]するかな。",
+    "french": "Oh, de la pluie…\nJe vais me réfugier dans une boutique.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "おっと　もう[夜/よる]か…。\n[夏/なつ]の[夜/よる]って　なぜか　[不思議/ふしぎ]と　ワクワクするよね。",
+    "french": "Oh, il fait déjà nuit…\nLes nuits d'été, c'est étrange, ça donne des frissons d'excitation.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]か…。\n[適当/てきとう]なところで　[帰/かえ]るかな。",
+    "french": "De la pluie…\nJe rentrerai quand ça m'arrangera.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "[時々/ときどき]こうして[休憩/きゅうけい]したいから　[外回/そとまわ]りをやってるんだ。\n[大丈夫/だいじょうぶ]だよ　こうみえて　[営業成績/えいぎょうせいせき]はいいんだ。",
+    "french": "Je fais du démarchage pour pouvoir faire des pauses comme ça.\nT'inquiète, j'ai de bons chiffres de vente, malgré les apparences.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "おっと[雨/あめ]か…。\nじゃあ　お[宅/たく]を[回/まわ]って　[営業/えいぎょう]の[仕事/しごと]をしようかな。",
+    "french": "Oh, de la pluie…\nAlors je vais faire du porte-à-porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "さってと　[今日/きょう]も[働/はたら]いたし　[帰/かえ]るかな。\nうん！　いっぱい[働/はたら]いたってことに　しとこう！",
+    "french": "Bon, j'ai bien travaillé aujourd'hui, je rentre.\nOui ! Disons que j'ai beaucoup travaillé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "おっと　[雨/あめ]だ…。\n[今日/きょう]はひさしぶりに　[一杯/いっぱい]のんでかえろうかな？",
+    "french": "Oh, de la pluie…\nAujourd'hui, je vais boire un verre avant de rentrer, ça fait longtemps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "ふぅ～　[暑/あつ]いんで　ちょっとここで[休憩/きゅうけい]～。\n[不法/ふほう][侵入/しんにゅう]じゃないぞ？　オレ　[学校/がっこう]の[関係者/かんけいしゃ]だから！",
+    "french": "Pfiou, il fait chaud, je fais une pause ici.\nCe n'est pas une intrusion, hein ? Je fais partie du collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "しまった　[雨/あめ]か…。\n[濡/ぬ]れたくは　ねぇんだよな～。",
+    "french": "Zut, de la pluie…\nJ'ai pas envie d'être trempé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "オレは　この[学校/がっこう]の[ＯＢ/オービー]なんだ。\n[今日/きょう]も　[後輩/こうはい]の[部活/ぶかつ]の[手伝/てつだ]いに[来/き]たのさ。",
+    "french": "Je suis un ancien élève de ce collège.\nAujourd'hui encore, je viens aider le club de mes cadets.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "オレは　この[学校/がっこう]の[ＯＢ/オービー]なんだ。\n[今日/きょう]も　[後輩/こうはい]の[部活/ぶかつ]の[手伝/てつだ]いに[来/き]たのさ。　[雨/あめ]だけど。",
+    "french": "Je suis un ancien élève de ce collège.\nAujourd'hui encore, je viens aider le club de mes cadets. Malgré la pluie.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "オレは　この[学校/がっこう]の[ＯＢ/オービー]なんだわ。\n[部活/ぶかつ]の[臨時/りんじ]コーチってのも　まあ　[悪/わる]くはないかな。",
+    "french": "Je suis un ancien élève de ce collège.\nEntraîneur temporaire du club, c'est pas si mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "オレは　この[学校/がっこう]の[ＯＢ/オービー]なんだわ。\n[今日/きょう]も[部活/ぶかつ]の[臨時/りんじ]コーチさ。　やりがいはあるかな。",
+    "french": "Je suis un ancien élève de ce collège.\nAujourd'hui encore, entraîneur temporaire. C'est gratifiant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "あら　どうしたの？\nいいわ　[先生/せんせい]でよければ[相談/そうだん]にのるわ。",
+    "french": "Oh, qu'y a-t-il ?\nD'accord, si tu veux, je t'écoute.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…　[恋/こい]の[悩/なや]みね。\nう～ん　そうねぇ…　こういう[時/とき]は…。",
+    "french": "Je vois… Un chagrin d'amour.\nHmm, voyons… Dans ces cas-là…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "[告白/こくはく]したいなら　ラブレターとか　どうかしら？\n[定番/ていばん]だけど　もらった[側/がわ]は　やっぱり[嬉/うれ]しいものよ？",
+    "french": "Si tu veux te déclarer, pourquoi pas une lettre d'amour ?\nC'est classique, mais ça fait toujours plaisir à recevoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは　[天野/あまの]さん。\n[私/わたし]は　[今日/きょう]は[部活/ぶかつ]の[集/あつ]まりだったの。",
+    "french": "Bonjour, Adams.\nMoi, j'avais une réunion de club aujourd'hui.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは　[月浪/つきなみ]くん。\nあなたって　[何/なに]か[部活/ぶかつ][入/はい]ってたっけ？",
+    "french": "Bonjour, Tsukinami.\nTu fais partie d'un club, toi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは。　[学校/がっこう]の[見学/けんがく]かしら？",
+    "french": "Bonjour. Tu visites le collège ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "（か…　かわいい！）",
+    "french": "(Qu… qu'elle est mignonne !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "（か…　かわいい…）",
+    "french": "(Qu… qu'elle est mignonne…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_mob_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[物/もの]さがしてる[人/ひと]　[見/み]つかった～？",
+    "french": "Vous avez trouvé la personne qui cherchait son objet perdu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あ　ちゃんと[届/とど]けられたんだ！\nよかった　よかった～。",
+    "french": "Ah, tu as pu le rapporter !\nTant mieux, tant mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれ　[月浪/つきなみ]くんだ～。　[学校/がっこう]になにか[用事/ようじ]～？",
+    "french": "Tiens, Tsukinami. Tu as quelque chose à faire au collège ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あれ　<NAME_NATSUME_8>だ～。\n[私/わたし]たちの[部/ぶ]は　[今日/きょう]は[部活/ぶかつ]お[休/やす]みだよ～！",
+    "french": "Tiens, <NAME_NATSUME_8>.\nNotre club fait relâche aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[学校/がっこう]に[寄/よ]ってみただけ！\n[部活/ぶかつ]がないと　あんまり[学校/がっこう]に[来/く]ることもなくて[寂/さみ]しいね。",
+    "french": "Je passais juste au collège !\nSans club, on n'y vient pas beaucoup, c'est un peu triste.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うん　そろそろ　カラダがなまりそうだよ～。\n[次/つぎ]の[部活/ぶかつ]の[日/ひ]が[楽/たの]しみ～！",
+    "french": "Oui, je commence à me rouiller.\nJ'ai hâte au prochain jour de club !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]もよく　[落/お]とし[物/もの]するんだよね～。",
+    "french": "Moi aussi, je perds souvent des choses.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[天野/あまの]さん。\nオレは　[学校/がっこう]にちょっと[用事/ようじ]があってね。",
+    "french": "Ah, Adams.\nJ'ai juste un truc à faire au collège.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[月浪/つきなみ]くんか。\nオレは　[学校/がっこう]にちょっと[用事/ようじ]があってね。",
+    "french": "Ah, Tsukinami.\nJ'ai juste un truc à faire au collège.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…ん？　オレに[何/なに]か[用/よう]か？\n[今/いま]　いそがしいんだ。",
+    "french": "… Hm ? Tu me veux quelque chose ?\nJe suis occupé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ハッ…！！\nうしろにいらっしゃるのは…　[姫/ひめ]ではッ！！",
+    "french": "Ah… !!\nCelle qui se tient derrière vous… serait-ce la princesse !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]たち　あまり[姫/ひめ]を[連/つ]れまわさないでくれたまえ。\nこの[方/かた]は　いずれ[世界/せかい]に[君臨/くんりん]するのだから…！",
+    "french": "Vous autres, ne traînez pas trop la princesse partout.\nCette personne régnera un jour sur le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "（[酒呑/さかみ]くん…　[何/なに][言/い]ってるんだろう…。）<no_lip_sync>",
+    "french": "(Sakami… Qu'est-ce qu'il raconte…)<no_lip_sync>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "（この[人/ひと]…　[何/なに][言/い]ってるんだろう…。）<no_lip_sync>",
+    "french": "(Ce garçon… Qu'est-ce qu'il raconte…)<no_lip_sync>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]が[戻/もど]ってきたはいいのですが…\n[宿題/しゅくだい]　[宿題/しゅくだい]　とうるさくて…。",
+    "french": "Yoros est revenu, c'est bien, mais…\nil n'arrête pas de me répéter « tes devoirs, tes devoirs »…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]が[戻/もど]ってきたはいいが…\n[宿題/しゅくだい]　[宿題/しゅくだい]　とうるさくてな…。",
+    "french": "Yoros est revenu, c'est bien, mais…\nil n'arrête pas de me répéter « tes devoirs, tes devoirs »…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]から　[私/わたし]の[教育係/きょういくがかり]だったせいか\n[何/なに]かと　[口/くち]うるさくて[困/こま]ったものです。",
+    "french": "Il a toujours été mon précepteur,\nalors il me sermonne sur tout, c'est pénible.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]から　オレの[教育係/きょういくがかり]だったせいか\n[何/なに]かと　[口/くち]うるさくて[困/こま]ったものだ。",
+    "french": "Il a toujours été mon précepteur,\nalors il me sermonne sur tout, c'est pénible.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[洞潔/どうけつ]はかつて[私/わたし]の[父/ちち]の[部下/ぶか]だったのです。\nまったく…　[洞潔/どうけつ]を[連/つ]れてきた[父/ちち]をうらみますよ。",
+    "french": "Ah, Yoros était autrefois le subordonné de mon père.\nFranchement… j'en veux à mon père de l'avoir amené.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[天野/あまの]か。\n[夏休/なつやす]みも[学校/がっこう]に[来/く]るなんて　[感心/かんしん]だな。",
+    "french": "Ah, Adams.\nVenir au collège pendant les vacances, c'est admirable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[月浪/つきなみ]か。\n[夏休/なつやす]みも[学校/がっこう]に[来/く]るなんて　[感心/かんしん]だな。",
+    "french": "Ah, Tsukinami.\nVenir au collège pendant les vacances, c'est admirable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ああ　こんにちは。\n[君/きみ]は…　[他校/たこう]の[生徒/せいと]かな？",
+    "french": "Ah, bonjour.\nTu es… élève d'un autre établissement ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ああ　オレになにか[用/よう]か？\n[宿題/しゅくだい]の[質問/しつもん]は[受/う]けつけるが　[答/こた]えは[教/おし]えないぞ。",
+    "french": "Ah, tu me veux quelque chose ?\nJe réponds aux questions sur les devoirs, mais je ne donne pas les réponses.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "（ヒソヒソ…\nいくら[姫/ひめ]とて　[宿題/しゅくだい]は[手伝/てつだ]いませんぞ。）",
+    "french": "(Chuchote…\nMême pour la princesse, je ne fais pas les devoirs.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[島之内先生/しまのうちせんせい]！　[宿題/しゅくだい]でわからないことがあって…\nちょっと　[質問/しつもん]してもいいですか？",
+    "french": "Monsieur Shimanouchi ! Il y a un truc que je ne comprends pas dans les devoirs…\nJe peux vous poser une question ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[先生/せんせい]ってば　[急/きゅう]に[部活/ぶかつ][休/やす]むんですもん。\n[部員/ぶいん]みんなで　[心配/しんぱい]してたんですよー！",
+    "french": "Vous avez arrêté le club du jour au lendemain, monsieur.\nTout le club s'inquiétait !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[先生/せんせい]が　[部活/ぶかつ]でれるようになってよかった～！\nずっとお[休/やす]みで　[超/ちょう]つまんなかったも～ん。",
+    "french": "Je suis trop contente que vous puissiez revenir au club !\nSans vous, c'était trop nul.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[無事/ぶじ]に[会場/かいじょう]についたばい！\nありがと～！",
+    "french": "Je suis bien arrivé à la salle, té !\nMerci !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　[中/なか]に[入/はい]らん[方/ほう]がよかごたる…\n『[Ｈ－１/ヘビワン]グランプリ』って[雰囲気/ふんいき]じゃなかばい。",
+    "french": "Vaudrait mieux pas entrer maintenant…\nÇa n'a pas l'air d'être l'ambiance du « Grand Prix H-1 », té.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[今/いま]は　[中/なか]に[入/はい]らん[方/ほう]がよかごたる…。\nどうしてもって[言/い]うなら　[止/と]めんけど…！",
+    "french": "Vaudrait mieux pas entrer pour l'instant…\nMais si tu y tiens vraiment, je t'empêcherai pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ジャー[坊/ぼう]を[案内/あんない]してくれたそうだな。\n[感謝/かんしゃ]する。",
+    "french": "Il paraît que tu as guidé Serpentin.\nMerci.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "オイラも　[準備/じゅんび]してから　[参/まい]りやす！\n[先/さき]に　はじめていてくだせえ！",
+    "french": "Moi aussi, je vous rejoins quand je suis prêt !\nCommencez sans moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][過去/かこ]のさくら[元町/もとまち][C]にいって\nここと[似/に]たような　[CR2][稲荷神社/いなりじんじゃ][C]を[訪/たず]ねてくれないか？",
+    "french": "Pourriez-vous aller à [CR2]Granval du Passé[C]\net vous rendre dans un [CR2]sanctuaire Inari[C] semblable à celui-ci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　この[神社/じんじゃ]に[宿/やど]りし\nキツネの[妖怪/ようかい]　コンたん…。",
+    "french": "Je suis Jeniflair, le Yo-kai renard\nqui habite ce sanctuaire…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]の[子/こ]よ…。\n[悩/なや]みがあるなら　ここに[打/う]ち[明/あ]けなさい。",
+    "french": "Enfant des hommes…\nSi tu as un souci, confie-le-moi ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "こ　コンたん…？\nどうしたの　その[話/はな]し[方/かた]？",
+    "french": "Je… Jeniflair… ?\nQu'est-ce qui t'arrive, cette façon de parler ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "こ　コンたん…？\nどうしちゃったの　その[話/はな]し[方/かた]？",
+    "french": "Je… Jeniflair… ?\nQu'est-ce qui t'arrive, cette façon de parler ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "こ　コンたん…？\nどうしたんだ　その[話/はな]し[方/かた]？",
+    "french": "Je… Jeniflair… ?\nC'est quoi, cette façon de parler ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[大/おお]きな[声/こえ]では　[言/い]えないけど…\nこういう[感/かん]じでやれって　[言/い]われて…。",
+    "french": "Je ne peux pas le dire trop fort…\nmais on m'a dit de faire comme ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "ばっちり　[特訓/とっくん]されている…！",
+    "french": "Elle a été parfaitement entraînée… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　お[仕事中/しごとちゅう]に　[気安/きやす]く[話/はな]しかけないで！\nせっかく[作/つく]ったキャラが　[壊/こわ]れるから！",
+    "french": "En tout cas, ne me parle pas comme ça pendant le travail !\nTu vas casser le personnage que je me suis construit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "が　がんばってね　コンたん！",
+    "french": "B… bon courage, Jeniflair !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "が　がんばれよ　コンたん！",
+    "french": "B… bon courage, Jeniflair !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "ホラ　[早/はや]く[見/み]にいこうぜ！",
+    "french": "Allez, on va vite voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[美少女/びしょうじょ]なら　ここにいるでしょ？\n…って　[何/なに]よぉ　コンたんの[話/はなし]じゃないのぉ？？",
+    "french": "Hein, une jolie fille ? Il y en a une juste ici, non ?\n… Quoi, tu ne parles pas de Jeniflair ??",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "コンたん[以外/いがい]の[美少女/びしょうじょ]なんて\nこのへんには　[来/き]てないんだけどっ！",
+    "french": "À part Jeniflair, aucune autre jolie fille\nn'est venue dans le coin !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[美少女/びしょうじょ]を[見/み]てないかって？\nうーん　ピンとこんなぁ～。",
+    "french": "Hein, si j'ai vu une jolie fille ?\nHmm, ça ne me dit riiien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "カワイイ[女/おんな]の[子/こ]を[見/み]たかって？\nううん　このへんでは[見/み]てないよ。",
+    "french": "Si j'ai vu une jolie fille ?\nNon, pas par ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "ボク　[役/やく]に[立/た]たなくて　ゴメンよ…。\nもうちょっと　[奥/おく]のほうを[調/しら]べたらどうかな…？",
+    "french": "Désolé de ne servir à rien…\nPourquoi ne pas chercher un peu plus loin… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[美少女/びしょうじょ]に[会/あ]わなかったか　ですって？\nええ　さっきここを[通/とお]っていきましたよ。　[美少女/びしょうじょ]。",
+    "french": "Si j'ai croisé une jolie fille ?\nOui, elle est passée par ici tout à l'heure. Une jolie fille.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "でも　[私/わたし]のほうを[見/み]て　イヤそうな[顔/かお]をしてました！\nチクショーー！！",
+    "french": "Mais elle m'a regardé avec une tête dégoûtée !\nBon sang !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "おともだちが　いなくなってしまったんですか？\nああ…　[眠/ねむ]っていて　[気付/きづ]きませんでした…。",
+    "french": "Votre amie a disparu ?\nAh… Je dormais, je n'ai rien remarqué…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[学校/がっこう]を　[見/み]てまわったらどうでしょう？\nそれとも　どこかへワープしますか？<SEL0001/0/1>",
+    "french": "Pourquoi ne pas faire le tour du collège ?\nOu préférez-vous vous téléporter quelque part ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "わかりました　では[気/き]をとりなおして…",
+    "french": "D'accord, alors reprenons…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！\n[鏡/かがみ]の[世界/せかい]に[連/つ]れて[行/い]って[差/さ]し[上/あ]げます。",
+    "french": "Slurp !\nJe vous emmène dans le monde du miroir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "はい　おともだちさがし　がんばってください。\n[私/わたし]も　この[辺/あた]りをよく[見/み]ておきますので。",
+    "french": "Bonne chance pour retrouver votre amie.\nJe vais aussi bien surveiller les environs.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "[神聖/しんせい]なる　[破邪/はじゃ]の[力/ちから]の[試練/しれん]…　その[真/ま]っ[最中/さいちゅう]である。\n<NAME_AKINORI_8>[以外/いがい]の[者/もの]に　[用/よう]はない…。",
+    "french": "L'épreuve sacrée du pouvoir de purification… est en cours.\nJe n'ai affaire qu'à <NAME_AKINORI_8>…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "[破邪/はじゃ]の[試練/しれん]…　[真/しん]に[乗/の]り[越/こ]えるべきは\n[己/おのれ]の[限界/げんかい]　なのかもしれぬな…。",
+    "french": "L'épreuve de purification… Ce qu'il faut vraiment surmonter,\nce sont peut-être ses propres limites…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "あなたたち　[女/おんな]の[子/こ]をさがしてるの…？\nそこの[校門/こうもん]から[入/はい]ってきた[子/こ]なら　[見/み]たけど…",
+    "french": "Vous cherchez une fille… ?\nJ'en ai vu une entrer par ce portail…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "でも　まだ　[帰/かえ]ってないみたい…。\n[私/わたし]　ここにいるから…　よく[見/み]ておくね…。",
+    "french": "Mais elle n'est pas encore ressortie, on dirait…\nJe reste ici… je surveillerai bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "このトビラをくぐれば　[妖獄国技館/ようごくこくぎかん]チョキ！\n[大相撲/おおずもう]　がんばるチョキ～！",
+    "french": "En passant cette porte, on arrive au stade des Tournois Sumo, chok !\nBonne chance pour le sumo, chok !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "なにやってるチョキ～！\nトビラを[通/とお]りたいなら　オイラと[戦/たたか]うチョキ！",
+    "french": "Qu'est-ce que tu fais, chok !\nSi tu veux passer la porte, affronte-moi, chok !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "あいつら　[本当/ほんとう]　どこにいんだろうなぁ…。\nまだ[電話/でんわ]にでないし…。",
+    "french": "Où est-ce qu'ils sont passés, ceux-là…\nIls ne décrochent toujours pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "メッセージ[送/おく]っても　まったく[返信/へんしん]なくってさ。\nホント　なんのための[連絡手段/れんらくしゅだん]なんだか…。",
+    "french": "J'envoie des messages, aucune réponse.\nÀ quoi ça sert d'avoir de quoi se joindre, franchement…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "みんなを　[見/み]つけてくれてありがとうな！",
+    "french": "Merci d'avoir retrouvé tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "「『[電話/でんわ]にでんわ』ってか？」っつって　フザけたら\nめちゃくちゃ[怒/おこ]られちまったぜ。",
+    "french": "J'ai fait le malin en disant « Le téléphone, c'est pas sonnant ? »,\net je me suis fait copieusement engueuler.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "まあ　[連絡/れんらく]しなかったオレも[悪/わる]いけどさ\n[何/なに]も[起/お]きてないんだし　ちょっと[心配/しんぱい]しすぎだよな？",
+    "french": "Bon, c'est aussi ma faute de pas avoir prévenu,\nmais il ne s'est rien passé, ils s'inquiètent un peu trop, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "なーんも[現/あらわ]れなかったな。\nやっぱり　ただのウワサ[話/はなし]か。",
+    "french": "Rien du tout n'est apparu.\nC'était juste une rumeur, finalement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "あはは～…　[思/おも]ったとおり\nすっごく[怒/おこ]られちゃったよ。",
+    "french": "Ha ha… Comme prévu,\nje me suis fait drôlement gronder.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "…[私/わたし]が　[肝試/きもだめ]しそっちのけで\nウサちゃんを[見/み]てたことは　ナイショにしてね？",
+    "french": "… Le fait que j'aie regardé les lapins au lieu\nde faire l'épreuve de courage, c'est un secret, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]の[中学校/ちゅうがっこう]も　いい[雰囲気/ふんいき]だよね。\nまたウサちゃん[見/み]に[来/こ]ようかな？",
+    "french": "Le collège la nuit, ça a une chouette ambiance.\nJe reviendrai voir les lapins ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "ここで　[願/ねが]いごとをしたら\n[悩/なや]みだった　カサカサお[肌/はだ]が[治/なお]ったの！",
+    "french": "J'ai fait un vœu ici, et ma peau sèche,\nqui me désespérait, a guéri !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "[今時/いまどき]の[神社/じんじゃ]って　[美容/びよう]にも[効/き]くんだね！\nきっちり[神社/じんじゃ]のお[手入/てい]れをして　[恩返/おんがえ]しをしないと！",
+    "french": "Les sanctuaires d'aujourd'hui marchent aussi pour la beauté !\nIl faut bien entretenir le sanctuaire pour le remercier !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]　この[神社/じんじゃ]のうわさ　[知/し]ってる？",
+    "french": "Toi, tu connais la rumeur sur ce sanctuaire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "なんでも　ここで[願/ねが]いごとをすると\n[頭/あたま]の[中/なか]で　[女/おんな]の[声/こえ]が[聞/き]こえてくるんだって。",
+    "french": "Il paraît que si on fait un vœu ici,\non entend une voix de femme dans sa tête.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "すきとおった　きれいな[声/こえ]で\n「[悩/なや]みがあるなら　ここに[打/う]ち[明/あ]けなさい」ってさ…。",
+    "french": "Une belle voix claire qui dit :\n« Si tu as un souci, confie-le-moi ici »…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "きっと　すごいきれいな　キツネの[妖怪/ようかい]が…\nオレもあってみたいな～！",
+    "french": "Ce doit être un Yo-kai renard magnifique…\nMoi aussi, je veux le rencontrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "この[神社/じんじゃ]　[少/すこ]し[前/まえ]は[静/しず]かな[場所/ばしょ]だったのに…。\n[最近/さいきん]　[急/きゅう]に[人/ひと]が[増/ふ]え[始/はじ]めたんだ。",
+    "french": "Ce sanctuaire était calme il y a peu…\nMais d'un coup, il y a plein de monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "ここで[悩/なや]みを[打/う]ち[明/あ]けると\n[必/かなら]ず[解決/かいけつ]するって　うわさが[広/ひろ]まったせいでね。",
+    "french": "Parce que la rumeur dit que si on confie ses soucis ici,\nils sont toujours résolus.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい！\nお[持/も]ち[帰/かえ]り　やってるよ！<SEL5001/0/1>",
+    "french": "Bienvenue !\nOn fait aussi à emporter !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "ほい　おまちどう！",
+    "french": "Voilà, c'est prêt !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "ゆっくり[選/えら]びな！\nうちのダシは　うまいぞ～。<SEL5001/0/1>",
+    "french": "Prends ton temps pour choisir !\nNotre bouillon est délicieux !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "また[来/き]てよ！\n[寄/よ]ってくれて　あんがとな！",
+    "french": "Reviens nous voir !\nMerci d'être passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "[２人/ふたり]は[見/み]つかったけど\nだいぶ　[時間/じかん]がたっちゃったな…。",
+    "french": "On a trouvé les deux,\nmais il s'est passé pas mal de temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "[２人/ふたり]は[見/み]つかったけれど\nだいぶ　[時間/じかん]がたっちゃった…。",
+    "french": "On a trouvé les deux,\nmais il s'est passé pas mal de temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "[２人/ふたり]は[見/み]つかったけど\nだいぶ　[時間/じかん]がたっちゃった…。",
+    "french": "On a trouvé les deux,\nmais il s'est passé pas mal de temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "[２人/ふたり]は[見/み]つかったけど\nだいぶ　[時間/じかん]がたっちゃったなぁ…。",
+    "french": "On a trouvé les deux,\nmais il s'est passé pas mal de temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　[集合時間/しゅうごうじかん]のことを[思/おも]い[出/だ]して\n[戻/もど]ってるのかも。",
+    "french": "Elle s'est peut-être souvenue de l'heure du rendez-vous\net elle est revenue.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　[集合時間/しゅうごうじかん]のことを[思/おも]い[出/だ]して\n[戻/もど]ってるのかもしれない…。",
+    "french": "Elle s'est peut-être souvenue de l'heure du rendez-vous\net elle est revenue…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "[一度/いちど]　[正門/せいもん]に[戻/もど]ってみよう。",
+    "french": "Retournons à l'entrée principale.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた！\nこれが　あの[人体模型/じんたいもけい]のハートだね！",
+    "french": "Trouvé !\nC'est le cœur du mannequin anatomique !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた！\nこれが　あの[人体模型/じんたいもけい]のハートね。",
+    "french": "Trouvé !\nC'est le cœur du mannequin anatomique.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた！\nこれがジンタの[心臓/しんぞう]ね！",
+    "french": "Trouvé !\nC'est le cœur de Morgan'ique !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた。\nこれがジンタの[心臓/しんぞう]だね。",
+    "french": "Trouvé.\nC'est le cœur de Morgan'ique.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた！\nこれがジンタのハートだな！",
+    "french": "Trouvé !\nC'est le cœur de Morgan'ique !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた！\nこれが　あの[人体模型/じんたいもけい]のハートだな！",
+    "french": "Trouvé !\nC'est le cœur du mannequin anatomique !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "[早/はや]く　[返/かえ]してあげよう…。",
+    "french": "Vite, rendons-le-lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "ジンタに\n[CG2]プラスチックハート[C]を　[返/かえ]してあげますか？<SEL0001/0/1>",
+    "french": "Rendre le [CG2]cœur en plastique[C]\nà Morgan'ique ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "[封剣/ふうけん]のトビラを[開/ひら]いて　[宝剣殿/ほうけんでん]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "Ouvrir la porte de l'épée scellée\net aller au pavillon de l'épée ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄/ようごく]のトビラを[開/ひら]いて　[妖獄国技館/ようごくこくぎかん]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "Ouvrir la porte infernale\net aller au stade des Tournois Sumo ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　[見/み]つけられチャリ！\nでは　コレをあげますね！",
+    "french": "Ah ! Tu m'as trouvé !\nAlors, je te donne ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "わっ！　[急/きゅう]になんですか！？\n[驚/おどろ]かされたので　[仕返/しかえ]しですっ！",
+    "french": "Waah ! Qu'est-ce qui vous prend ?!\nVous m'avez fait peur, alors je me venge !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つかった…！！\nコレ…　やる…！！",
+    "french": "Trouvé… !!\nÇa… prends… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "ギコ…　ギコ…！！\nお[前/まえ]…　[邪魔/じゃま]するな…！！",
+    "french": "Grince… grince… !!\nToi… ne me dérange pas… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "イェ～イ！　コンブさんです！\nさあ　これを[受/う]けとって[下/くだ]さい！",
+    "french": "Yeah ! C'est Wakapoeira !\nAllez, prends ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "イェ～イ！　コンブさんです！\nボクと　ダンスしましょうよ！",
+    "french": "Yeah ! C'est Wakapoeira !\nViens danser avec moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "まねまねキンキーン！\nいいもの[拾/ひろ]ったんだ　あげるよ！",
+    "french": "Je t'ai eu !\nJ'ai ramassé un truc sympa, je te le donne !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "いっけねー！　バレちゃった！\nこうなったら　バトルだー！",
+    "french": "Zut ! Je suis repéré !\nPuisque c'est comme ça, combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "メラメラァ～！　よく[見/み]つけたな！\nこいつをやるぜ！！",
+    "french": "Flamme ! Bien joué de m'avoir trouvé !\nPrends ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "よっ！　オレと　バトルしようぜ！\nメラメラだ～～っ！！",
+    "french": "Hé ! Battons-nous !\nFlamme flamme !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "メ～ラァ～！！",
+    "french": "Flaaamme !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "メッラァァァ！！！",
+    "french": "Flaaaaamme !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "ビクトリアーン！\nさあ　これを[受/う]けとるんだ！",
+    "french": "Victoriaaan !\nAllez, prends ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "[発見/はっけん]しただけで　[満足/まんぞく]するんじゃないぞ！\nさあ　バトルで[鍛/きた]えるんだ！",
+    "french": "Ne te contente pas de m'avoir trouvé !\nAllez, entraîne-toi en combattant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t105_npc_text.cfg.bin",
+        125
+      ]
+    ]
+  }
+]

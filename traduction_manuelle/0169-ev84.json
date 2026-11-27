@@ -1,0 +1,1960 @@
+[
+  {
+    "source": "ミッションスタート！\nまずは[目/め]の[前/まえ]の[敵/てき]を[倒/たお]せ！",
+    "french": "Début de la mission !\nD'abord, battez les ennemis devant vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0010.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[分/わ]かったか！\nさあ[行/い]け！　ビクトリアーーン！",
+    "french": "Compris ?\nAllez, en avant ! Victoriaaaaan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0020.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]の[敵/てき]が[現/あらわ]れたぞ！\nガンガン[倒/たお]していけ！",
+    "french": "D'autres ennemis sont apparus !\nÉliminez-les à la chaîne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0030.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "その[調子/ちょうし]だ！\n[次/つぎ]の[敵/てき]も[倒/たお]すんだ！",
+    "french": "C'est bien, continuez !\nBattez aussi les suivants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0040.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[踏/ふ]ん[張/ば]りどころだ！\n[気合/きあ]いで[倒/たお]せー！！",
+    "french": "C'est le moment de tenir bon !\nÀ la force de la volonté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][学校/がっこう][C]にデカいヤツが\n[現/あらわ]れたようだぞ！",
+    "french": "Un gros ennemi est apparu\nà [CR2]l'école[C], on dirait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0060.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よし！　[悪/わる]さをする[妖怪/ようかい]は\nすべて[倒/たお]せたようだ！",
+    "french": "Bien ! Tous les Yo-kai qui faisaient des bêtises\nont été vaincus, on dirait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0070.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これで　もくてき[達成/たっせい]！\n[拠点/きょてん]に[戻/もど]るぞ！",
+    "french": "Objectif atteint !\nRetour à la base !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0070.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！\n[何/なに]やってるんだ！！",
+    "french": "Hé, oh !\nQu'est-ce que vous fichez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0080.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんな　[基本/きほん]のミッションで\nやられてんじゃないぞ！",
+    "french": "Se faire battre dans une mission\naussi basique, c'est pas permis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0080.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]ら　[最初/さいしょ]から\nやり[直/なお]しだー！！",
+    "french": "Vous autres,\non recommence depuis le début !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0080.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あっ！\nあそこに[魂/こん]サルがいますよ！",
+    "french": "Ah !\nIl y a un Tâmarin là-bas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0090.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ついに　このときが[来/き]たか…！\nお[前/まえ]ら！　[準備/じゅんび]はできてるよな？",
+    "french": "Le moment est enfin venu… !\nVous autres ! Vous êtes prêts ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]は　ブタの[中/なか]でも[最高級/さいこうきゅう]の\nブランド[黒/くろ]ブタ[野郎/やろう]…。",
+    "french": "L'ennemi, c'est le plus luxueux des cochons :\nle cochon noir de grande marque…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ヤツに[勝/か]てば　ブタどもとの\n[長/なが]かった[戦/たたか]いはおしまいだ！",
+    "french": "Si on le bat, notre longue guerre\ncontre les cochons sera terminée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]らの[力/ちから]を[存分/ぞんぶん]に[見/み]せてやれ！\n[ＧＯ/ゴー]　バスターズ！！",
+    "french": "Montrez-leur toute votre puissance !\nGO, les Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おのぼりっ！\n[待/ま]っておったぞ　バスターズ！",
+    "french": "Quelle chaleur !\nJe vous attendais, les Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[地/ち]を　お[前/まえ]らの\n[墓場/はかば]にしてやるわい！",
+    "french": "Je vais faire de ces lieux\nvotre tombeau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0110.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[寺/てら]の[近/ちか]くで[言/い]われたら\nシャレにならないでうぃすー！！",
+    "french": "Dit près d'un temple,\nc'est pas drôle du tout, yo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0110.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふんっ　[言/い]ってくれるな…。\nお[前/まえ]ら　ヤツに[後悔/こうかい]させてやれ！",
+    "french": "Hmpf, il en a, du culot…\nVous autres, faites-le-lui regretter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0110.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ワシをここまで[追/お]い[詰/つ]めるか…！\nならば　[奥/おく]の[手/て]じゃあ～！！",
+    "french": "Me pousser à bout comme ça… !\nAlors, place à mon arme secrète !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0120.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "え～！　[奥/おく]の[手/て]ってとんずら！？\n[絶対/ぜったい]　[逃/に]がしませんよ～！",
+    "french": "Quoi ! L'arme secrète, c'est de prendre la fuite ?!\nOn ne vous laissera pas filer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0120.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[到着/とうちゃく]じゃ！　ぐっふっふ…！\nヤツらに[目/め]にモノ[見/み]せてくれる！",
+    "french": "Arrivé ! Gnark gnark… !\nJe vais leur en faire voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0130.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり[CR][銭湯/せんとう][C]じゃないか！\nそれしかないのか　ブタども！",
+    "french": "Évidemment, les [CR]bains publics[C] !\nVous ne connaissez que ça, les cochons !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0130.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "しかし…　なぜこうも\nブタは[CR][銭湯/せんとう][C]を[目指/めざ]すんだ…？",
+    "french": "Mais… pourquoi les cochons\nfoncent-ils toujours vers les [CR]bains publics[C]… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0135.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　ブタを[惹/ひ]きつける[何/なに]かが\nあるんでしょうか…？",
+    "french": "Hmm, il y a peut-être quelque chose\nqui attire les cochons… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0135.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[考/かんが]えても[始/はじ]まらん！\n[突撃/とつげき]して　[黒/くろ]ブタをブッ[倒/たお]すぞ！",
+    "french": "Inutile de se casser la tête !\nOn charge et on écrase le cochon noir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0135.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "このワシが[一族/いちぞく]の[最後/さいご]の[砦/とりで]…！\nお[前/まえ]たちには　[決/けっ]して[負/ま]けんぞ！",
+    "french": "Je suis le dernier rempart de mon clan… !\nJe ne perdrai jamais contre vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0140.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]げながら[言/い]うことか！\n[待/ま]ちやがれ　[黒/くろ]ブタ[野郎/やろう]ー！",
+    "french": "C'est en fuyant que tu dis ça ?!\nReviens ici, sale cochon noir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0140.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おのぼりっ！　[我/わ]が[漆黒/しっこく]の[奥義/おうぎ]\nとくと[味/あじ]わえ　バスターズども！",
+    "french": "Quelle chaleur ! Goûtez donc à mon art secret\nd'un noir d'ébène, Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これまでのヤツらとは\n[比較/ひかく]にならん[妖気/ようき]だな…！",
+    "french": "Une énergie Yo-kai sans commune mesure\navec les précédents… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]ら！　ブタどもとの[決戦/けっせん]だ！\nすべての[力/ちから]を[出/だ]し[尽/つ]くせー！",
+    "french": "Vous autres ! C'est le combat décisif contre les cochons !\nDonnez absolument tout !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0150.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おのぼり！　まだやられねぇぞ！\n[骨/ほね]まで[燃/も]やしてやる～！！",
+    "french": "Quelle chaleur ! Je ne suis pas encore vaincu !\nJe vais vous brûler jusqu'aux os !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0170.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あせるな！　[落/お]ち[着/つ]いて[対処/たいしょ]だ！\n[勝利/しょうり]への[道/みち]は[見/み]えているぞ！",
+    "french": "Pas de précipitation ! Gardez votre calme !\nLa route de la victoire est en vue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0170.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちくしょー！　[打倒/だとう]バスターズ…\nワシらの[悲願/ひがん]…が…。",
+    "french": "Bon sang ! Abattre les Blasters…\nnotre rêve le plus cher…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0180.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[長/なが]かったブタどもとの[戦/たたか]いも\nこれで[幕引/まくひ]きだ！　よくやった！",
+    "french": "Notre longue guerre contre les cochons\nprend fin ici ! Beau travail !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0180.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いっつも　お[風呂/ふろ]でのバトルだし\nあんたたちも　のぼせちゃった？",
+    "french": "Les combats sont toujours dans un bain,\nvous aussi, vous avez pris un coup de chaud ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0180.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そういうときは　キンキンに\n[冷/ひ]えた[牛乳/ぎゅうにゅう]だな！　うまいぞ！",
+    "french": "Dans ces cas-là, rien de tel\nqu'un lait bien glacé ! C'est délicieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0180.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あんまり[飲/の]み[過/す]ぎないでねー。\nま　おつかれ～。",
+    "french": "N'en buvez pas trop, hein.\nBon, bravo.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0180.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "くっ　ブランド[黒/くろ]ブタの[名/な]は\n[伊達/だて]じゃないということか…！",
+    "french": "Ugh, le nom de cochon noir de grande marque\nn'est pas usurpé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0190.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[対策/たいさく]は…[風呂/ふろ]にでも\n[入/はい]りながら[考/かんが]えるか…。",
+    "french": "La stratégie… on y réfléchira\nen prenant un bain…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0190.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "バスターズ[基地/きち]に　[神々/かみがみ]から\n[試練/しれん]の[招待状/しょうたいじょう]が[送/おく]られてきたぞ！",
+    "french": "La base des Blasters a reçu une invitation\nà une épreuve envoyée par les dieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "つまり　[神/かみ]さま[直々/じきじき]の[試練/しれん]が\nこの[先/さき]に　[待/ま]ってるってことだ！",
+    "french": "Autrement dit, une épreuve imposée\npar les dieux eux-mêmes nous attend !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フン…！　[上等/じょうとう]じゃないか！\nお[前/まえ]ら　[神々/かみがみ]をビビらせてやれ！",
+    "french": "Hmpf… ! Ça me va très bien !\nVous autres, faites trembler les dieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お！　マグロ[野郎/やろう]がいるぞ！\nとりついて　[泳/およ]ぎまくるんだ！",
+    "french": "Oh ! Il y a un gars thon !\nEnvoûtez-le et nagez à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0210.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ん？　マグロックもありますね。\nドーンと[壊/こわ]してやりましょう！",
+    "french": "Hm ? Il y a aussi des Thonrocs.\nDétruisons-les d'un grand coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0210.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ニャハハハ！　[待/ま]つがいい！\n[試練/しれん]をかけて　[我/われ]らと[力比/ちからくら]べだ！",
+    "french": "Nya ha ha ha ! Halte-là !\nMesurez-vous à nous pour passer l'épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0220.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[神々/かみがみ]と[戦/たたか]うに　ふさわしいか\n[確/たし]かめさせてもらうぜぇ！",
+    "french": "On va voir si vous êtes dignes\nd'affronter les dieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0220.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ゴッドサイド[妖怪/ようかい]の[真骨頂/しんこっちょう]\n[魅/み]せてあげましょう…！",
+    "french": "Admirez toute l'essence\ndes Yo-kai à forme Divine… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0220.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "タダでは[会/あ]えんわけか…。\nお[前/まえ]ら　[何/なに]としても[突破/とっぱ]するぞ！",
+    "french": "On ne les rencontre pas gratuitement, hein…\nVous autres, il faut passer coûte que coûte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0220.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やるではないか！　さすが[試練/しれん]に\n[招待/しょうたい]されただけはあるニャン！",
+    "french": "Pas mal ! Vous méritez bien\nvotre invitation à l'épreuve, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0230.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　てめぇらの[力/ちから]\n[認/みと]めねぇわけにはいかねぇな！",
+    "french": "Ouais, impossible de ne pas\nreconnaître votre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0230.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ですが　[神/かみ]はさらに[上/うえ]の[存在/そんざい]…。\n[今以上/いまいじょう]に　[力/ちから]を[尽/つ]くすのです！",
+    "french": "Mais les dieux sont encore au-dessus…\nDonnez encore plus de vous-mêmes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0230.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ずいぶん　じらすのね。\n[神/かみ]さまって。",
+    "french": "Ils se font drôlement désirer,\nces dieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0230.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい！　よくぞ[私/わたし]が\n[差/さ]し[向/む]けた[軍/ぐん]を　[倒/たお]したな。",
+    "french": "Magnifique ! Vous avez vaincu\nl'armée que j'ai envoyée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0240.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここまで　たどり[着/つ]いたこと\nほめてやろう。",
+    "french": "Je vous félicite\nd'être arrivés jusqu'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0240.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんて[神々/こうごう]しいんだ！\nお[前/まえ]ら　ビビってんじゃないぞ！",
+    "french": "Quelle allure divine !\nVous autres, pas de trouille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0240.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんか　エラそうすぎじゃない？\nやっちゃえー！",
+    "french": "Il se la pète pas un peu trop ?\nÉclatez-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0240.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[実/じつ]に[愉快/ゆかい]だ！\nこれで[終/しま]いにするには[惜/お]しいな。",
+    "french": "Hé hé, quel plaisir !\nCe serait dommage d'en rester là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0250.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "では　[場所/ばしょ]を[変/か]えて\nもう[一勝負/ひとしょうぶ]というのは　どうだ？",
+    "french": "Alors, que diriez-vous de changer\nd'endroit pour une autre manche ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0250.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ほぉ　おもしろいじゃないか！\n[神話/しんわ]の[世界/せかい]に　いざ[突撃/とつげき]だ！",
+    "french": "Oh, intéressant !\nEn avant, vers le monde des mythes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0250.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いよいよ　[神々/かみがみ]との[決戦/けっせん]…って\nお[風呂/ふろ]ーーーーっ！？",
+    "french": "Enfin le combat décisif contre les dieux…\nDans un baaaaain ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0260.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やはりマグマ[風呂/ぶろ]でなくてはな。\nこの[熱/あつ]さがたまらなくてのう…。",
+    "french": "Rien ne vaut un bain de magma.\nCette chaleur est irrésistible…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0260.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]も[人間/にんげん]も　[関係/かんけい]ない！\n[皆/みな]で[楽/たの]しく[騒/さわ]ごうではないか！",
+    "french": "Yo-kai ou humains, peu importe !\nAmusons-nous tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0260.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えぇーーっ！！　[決戦/けっせん]の[雰囲気/ふんいき]\n[台無/だいな]しでうぃすーー！！",
+    "french": "Quoiii !! L'ambiance du combat décisif\nest complètement fichue, yo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0260.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふん　[優雅/ゆうが]に[入/はい]れると[思/おも]うなよ！\nお[前/まえ]ら！　[目/め]にモノ[見/み]せてやれ！",
+    "french": "Hmpf, ne croyez pas que vous allez\nvous prélasser ! Vous autres, montrez-leur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0260.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いでよ！　[神々/かみがみ]のしもべたちよ！\nさあ　[神々/かみがみ]の[湯/ゆ]を[楽/たの]しむのだ！",
+    "french": "Venez ! Serviteurs des dieux !\nProfitez du bain des dieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0265.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "む！？　ゴッドサイド[妖怪/ようかい]か！\nにぎやかになってきたな…！",
+    "french": "Hm ?! Des Yo-kai à forme Divine !\nÇa s'anime… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0265.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]！\nよもや　これほどの[力/ちから]とは…！",
+    "french": "Magnifique !\nJe n'aurais jamais cru à une telle force… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0270.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふっ　[久々/ひさびさ]に[本気/ほんき]を[出/だ]したぞ。\nおぬしら　やるではないか！",
+    "french": "Hé, ça faisait longtemps que je ne m'étais pas donné à fond.\nVous êtes doués, vous autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0270.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ビクトリアーン！！\nよくやったぞ！　[大勝利/だいしょうり]だ！",
+    "french": "Victoriaaaaan !!\nBeau travail ! Grande victoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0270.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[神/かみ]をも[恐/おそ]れぬバスターズか！\nこれ[以上/いじょう]ない[自信/じしん]に[繋/つな]がったな！",
+    "french": "Les Blasters qui ne craignent même pas les dieux !\nDe quoi vous donner une confiance inébranlable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0270.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "へー　[神様/かみさま]の[試練/しれん]も\nこえちゃったんだ…なかなかね。",
+    "french": "Tiens, vous avez même passé\nl'épreuve des dieux… Pas mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0270.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！　[神/かみ]さま[相手/あいて]に\nビビったんじゃないか？",
+    "french": "Hé, oh ! Vous avez eu la trouille\nface aux dieux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0280.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[相手/あいて]が[誰/だれ]であろうと\nバスターズの[意地/いじ]を[見/み]せろ！",
+    "french": "Peu importe l'adversaire,\nmontrez la fierté des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0280.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]からの[挑戦状/ちょうせんじょう]だと！？\n[受/う]けて[立/た]とうじゃないか…！",
+    "french": "Un défi lancé par les dieux guerriers ?!\nRelevons-le… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よーし　せっかくの[機会/きかい]だ！\nお[前/まえ]らの[実力/じつりょく]を[見/み]せつけてやれ！",
+    "french": "Bien, c'est une belle occasion !\nMontrez-leur ce que vous valez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[臆/おく]せず[挑/いど]むか…　おもしろい。\nまずは[我/われ]が[相手/あいて]だ！　[行/ゆ]くぞ！",
+    "french": "Vous défiez sans crainte… Intéressant.\nJe serai votre premier adversaire ! En garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[素晴/すば]らしい[戦/たたか]いだった。\nその[気高/けだか]さ　[忘/わす]れぬようにな！",
+    "french": "C'était un magnifique combat.\nN'oubliez pas cette noblesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0310.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いいぞ　お[前/まえ]ら！\n[飛/と]ぶ[鳥/とり]を[落/お]とす[勢/いきお]いじゃないか！",
+    "french": "Parfait, vous autres !\nVous êtes sur une lancée irrésistible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0310.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[腕/うで]に[覚/おぼ]えありか！　それでこそ\n[戦/たたか]いがいがあるというもの！！",
+    "french": "Vous avez confiance en votre force !\nC'est ce qui rend le combat intéressant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0315.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ　かかってこい！！\n[我/わ]が[斬撃/ざんげき]に[耐/た]えられるのならな！",
+    "french": "Allez, venez !!\nSi vous supportez ma lame !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0315.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]！！\n[汝/なんじ]らの[覚悟/かくご]　しかと[受/う]け[止/と]めた！",
+    "french": "Magnifique !!\nJ'ai bien reçu votre détermination !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0320.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[玄武/げんぶ]を[倒/たお]したぞ！\n[亀/かめ]の[甲/こう]よりなんとやらだ！",
+    "french": "Vous avez vaincu Genbu !\nL'expérience paie, comme on dit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0320.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おっ　やっと[来/き]たか～！\nこっちはいつでも[準備/じゅんび][ＯＫ/オーケー]だぜ！",
+    "french": "Oh, vous voilà enfin !\nMoi, je suis prêt quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0325.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヤツの[素早/すばや]い[動/うご]きに[注意/ちゅうい]しろ！\n[白虎/びゃっこ]の[名/な]は[伊達/だて]じゃないぞ！",
+    "french": "Attention à ses mouvements rapides !\nLe nom de Byakko n'est pas usurpé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0325.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はっはっは！　おら[来/こ]いよ！\nこっちは[準備万端/じゅんびばんたん]だぜぇ！",
+    "french": "Ha ha ha ! Allez, venez !\nMoi, je suis fin prêt !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0328.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんて[血/ち]の[気/け]の[多/おお]いヤツだ！\nやられすぎないよう[注意/ちゅうい]しろよ！",
+    "french": "Quel tempérament bouillant !\nNe vous faites pas trop malmener !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0328.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "へーやるなぁ！　[甘/あま]く[見/み]てたか！\nでも…　まだまだ[遅/おそ]いぜ？",
+    "french": "Hé, pas mal ! Je vous ai sous-estimés !\nMais… vous êtes encore trop lents !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0330.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "また[今度/こんど]　[相手/あいて]してやるよ！\n[次/つぎ]は　[負/ま]けないぜ？",
+    "french": "Je vous affronterai une autre fois !\nLa prochaine, je ne perdrai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0330.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[残/のこ]すは[不動明王/ふどうみょうおう]ひとりだ！\n[決戦/けっせん]の[地/ち]は…　[釜/かま]ゆで[地獄/じごく]だ！！",
+    "french": "Il ne reste plus que Fudo-Myou !\nLe lieu du combat décisif… c'est Fou'r-naiz !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0335.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いいじゃねぇか　お[前/まえ]ら！\nまた[剣/けん]を[交/まじ]えたいねぇ！",
+    "french": "Pas mal du tout, vous autres !\nJ'aimerais recroiser le fer avec vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0340.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[修羅/しゅら]の[如/ごと]き[強/つよ]さだったが\nなんとか[勝/か]てたな！　いいぞ！",
+    "french": "Il avait une force démoniaque,\nmais on a réussi à gagner ! Bravo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0340.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よくここまで　たどり[着/つ]いた。\n[戦/たたか]いに[身/み]を[投/とう]じる[者/もの]たちよ。",
+    "french": "Vous êtes bien arrivés jusqu'ici,\nvous qui vous jetez dans la bataille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0355.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[最大/さいだい]にして[究極/きゅうきょく]の[試練/しれん]を[超/こ]え\n[真/しん]なる[覇者/はしゃ]となるのだ！",
+    "french": "Surmontez ma plus grande, mon ultime épreuve,\net devenez de vrais champions !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0355.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なっ　なんだあの[神々/こうごう]しい[姿/すがた]は！\n[力/ちから]が[吹/ふ]きあがっているようだ…！",
+    "french": "Qu… quelle est cette allure divine !\nSa puissance déborde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0355.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "だが　お[前/まえ]らならやれるはずだ！\n[自分/じぶん]たちの[力/ちから]を[信/しん]じろー！！",
+    "french": "Mais vous, vous pouvez y arriver !\nCroyez en votre force !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0355.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]…！\nならば　これはどうだ。",
+    "french": "Magnifique… !\nAlors, que dites-vous de ceci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0360.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[究極/きゅうきょく]の[試練/しれん]…\nお[前/まえ]たちに[超/こ]えられるか。",
+    "french": "Mon épreuve ultime…\npourrez-vous la surmonter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0360.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なにーー！？\n[剣武魔神/けんぶまじん]が[全員集合/ぜんいんしゅうごう]だと！！",
+    "french": "Quoiii ?!\nTous les dieux guerriers réunis ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0360.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[究極/きゅうきょく]の[試練/しれん]とは[言/い]ったもんだな。\nお[前/まえ]ら　[死力/しりょく]を[尽/つ]くすんだ！！",
+    "french": "C'est bien une épreuve ultime.\nVous autres, donnez tout ce qui vous reste !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0360.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うぉおお！　すごいぞ　お[前/まえ]ら！\nもはや　[伝説級/レジェンドきゅう]の[快挙/かいきょ]だ！！",
+    "french": "Ouaaah ! Vous êtes incroyables, vous autres !\nC'est un exploit légendaire !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0370.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[参/まい]ったな！　オレ[様/さま]の[超/ちょう]ウルトラ\nスーパー[最強試練/さいきょうしれん]だったのによ！",
+    "french": "Ça alors ! C'était mon épreuve\nsuper ultra méga ultime, pourtant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0370.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "え！　この[試練/しれん]\nあんたが[考/かんが]えたの？",
+    "french": "Quoi ! C'est toi qui as\ninventé cette épreuve ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0370.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うぃす～…　どうりで\n[無茶苦茶/むちゃくちゃ]なハズですよ～",
+    "french": "Yo… Pas étonnant que ce soit\naussi n'importe quoi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0370.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも[面白/おもしろ]かったろ！？\nまた　いつでも[来/き]いよな！",
+    "french": "Mais c'était marrant, non ?!\nRevenez quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0370.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[大変/たいへん]だ！　かつて[魔王/まおう]と[呼/よ]ばれた\n[紫炎/しえん]の[目撃情報/もくげきじょうほう]があったそうだ！",
+    "french": "Alerte ! On aurait aperçu Lux,\nqu'on appelait autrefois le roi démon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[倒/たお]されたはずの[者/もの]がいる…。\nなんとも[不気味/ぶきみ]な[話/はなし]だ。",
+    "french": "Quelqu'un qui devrait avoir été vaincu est là…\nQuelle histoire sinistre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ひぃ～！　もしやオバケ…！\nなぜ　そんなことが…？",
+    "french": "Hiii ! Ce serait un fantôme… !\nComment c'est possible… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "わからんが　[同時/どうじ]に[暴/あば]れまわる\n[妖怪/ようかい]たちも[出現/しゅつげん]したようだ！",
+    "french": "Je ne sais pas, mais des Yo-kai déchaînés\nsont apparus en même temps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "その[紫炎/しえん]とやらの[影響/えいきょう]かもな…。\nお[前/まえ]ら　[警戒度/けいかいど][ＭＡＸ/マックス]でいくぞ！",
+    "french": "C'est peut-être l'influence de ce Lux…\nVous autres, vigilance MAXIMALE !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]が[現/あらわ]れましたけど\nやっぱり[様子/ようす]が[変/へん]ですよ…？",
+    "french": "Des ennemis sont apparus,\nmais ils sont vraiment bizarres… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0410.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[狂暴化/きょうぼうか]しているのか？\nこれも[魔王/まおう]の[力/ちから]というわけか！",
+    "french": "Ils sont devenus enragés ?\nC'est le pouvoir du roi démon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0410.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　なんであの\nミツマタ[変人/へんじん]がいるのよ！",
+    "french": "Hé ! Pourquoi il y a\nce tordu de Triptyk ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0420.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[想/おも]い[人/びと]への[執着/しゅうちゃく]が\n[怨念化/おんねんか]したのかもしれんな…。",
+    "french": "Son obsession pour l'élue de son cœur\ns'est peut-être changée en rancune…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0420.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いろんな[意味/いみ]でアブないヤツだ！\n[思/おも]いっきり　[叩/たた]きのめしてやれ！",
+    "french": "C'est un type dangereux à plein d'égards !\nMettez-lui une bonne raclée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0420.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[負/ま]けぬ…！\n[私/わたし]は…　[決/けっ]して[負/ま]けぬ…！！",
+    "french": "Je ne perdrai pas… !\nJe ne… perdrai jamais… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0430.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぎゃーー！　[出/で]たーーー！！\nほんとにあの[紫炎/しえん]でうぃすーー！",
+    "french": "Aaargh ! Le voilààà !!\nC'est vraiment Lux, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0430.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]に[囚/とら]われた[怨念/おんねん]か[何/なに]かか…？\nお[前/まえ]ら　[引導/いんどう]を[渡/わた]してやれー！",
+    "french": "Une rancune prisonnière de l'Enfer… ?\nVous autres, envoyez-le au repos éternel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0430.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[魔王/まおう]の[名/な]にふさわしい\n[強敵/きょうてき]だったな…！",
+    "french": "Un adversaire redoutable,\ndigne du titre de roi démon… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0440.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　[所詮/しょせん]は[怨念/おんねん]でしょ？\n[本物/ほんもの]の[強/つよ]さは[手/て]に[入/はい]らないわ。",
+    "french": "Mais ce n'est qu'une rancune, non ?\nOn ne gagne pas la vraie force comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0440.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[負/ふ]の[感情/かんじょう]が[暴走/ぼうそう]した[末路/まつろ]か…。\n[悲/かな]しい[奴/やつ]だったのかもしれんな。",
+    "french": "Le destin d'émotions négatives déchaînées…\nC'était peut-être un être triste.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0440.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[無念/むねん]だが　これまでか…\nお[前/まえ]ら　[帰還/きかん]しろ！",
+    "french": "Dommage, mais c'est fini…\nVous autres, repliez-vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0450.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　しっかりしなさいよ",
+    "french": "Allons, reprends-toi",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0450.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]も[熱/あつ]～いお[風呂/ふろ]に\n[入/はい]ろうかのう",
+    "french": "Aujourd'hui encore, je vais prendre\nun bon bain brûlant",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0460.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "グツグツなお[風呂/ふろ]に　\n[入/はい]りたいの～",
+    "french": "Je veux un bain\nqui bout à gros bouillons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0460.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[聞/き]け！　[特別/とくべつ]に[別/べつ]の[世界/せかい]から\n[最強/さいきょう]のバスターズを[呼/よ]んだぞ！",
+    "french": "Écoutez ! J'ai fait venir spécialement\nles meilleurs Blasters d'un autre monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[数々/かずかず]のミッションをこなした\n[言/い]わば　お[前/まえ]らの[先輩/せんぱい]だ！",
+    "french": "Ils ont accompli de nombreuses missions.\nCe sont pour ainsi dire vos aînés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレっちたち　[先輩/せんぱい]ニャン？\nなんか　テレるニャ～ン…。",
+    "french": "On est vos aînés, nyan ?\nÇa me gêne un peu, nyaaan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[自分自身/じぶんじしん]との[戦/たたか]いってとこだな！\n[胸/むね]を[借/か]りるつもりで[行/い]ってこい！",
+    "french": "C'est un combat contre vous-mêmes !\nAllez-y comme si vous leur demandiez une leçon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ビクトリアーン！\nいい[調子/ちょうし]だぞ　お[前/まえ]ら！",
+    "french": "Victoriaaaaan !\nVous êtes en forme, vous autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0510.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ～！\n[勝負/しょうぶ]はこれからズラ～！",
+    "french": "C'est pas fini !\nLe combat ne fait que commencer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0510.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[決着/けっちゃく]は　[CR][小学校/しょうがっこう]の[校庭/こうてい][C]で\nつけるダニ～！！",
+    "french": "On réglera ça dans\n[CR]la cour de l'école primaire[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0510.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[秘密/ひみつ]の[特訓/とっくん]で　[身/み]につけた[力/ちから]…\n[今/いま]こそ[見/み]せてやるニャン！！",
+    "french": "La force acquise en m'entraînant en secret…\nJe vais vous la montrer maintenant, nyan !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0510.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ハハッ！　どうだ！　オレたちも\nビッグボスになったぞーー！！",
+    "french": "Ha ha ! Alors ?! Nous aussi,\non est devenus des Big Boss !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0520.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でかーーーっ！\nちょっと　デカすぎません！？",
+    "french": "Géaaaant !\nC'est pas un peu trop grand, là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0520.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわっ！　デカすぎ…。\n[急/きゅう]に　どうなってるのよ？",
+    "french": "Ouah ! Beaucoup trop grand…\nQu'est-ce qui se passe, d'un coup ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0520.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オレのデカニャンとしての\n[力/ちから]を[使/つか]ったのさ！　[燃/も]えるだろ？",
+    "french": "J'ai utilisé mon pouvoir de Mégnyan !\nÇa fait vibrer, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0520.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やられたニャンー！\nみんな　[強/つよ]いニャンね！",
+    "french": "On a perdu, nyan !\nVous êtes tous forts, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0530.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ミーももっと[強/つよ]くなりたいダニ！\n[帰/かえ]ったらイナホに[相談/そうだん]ダニ！",
+    "french": "Moi aussi, je veux devenir plus fort !\nEn rentrant, j'en parle à Ariane !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0530.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ビッグになっても[勝/か]てないなんて\nすごいズラ～！",
+    "french": "Perdre même en étant géants,\nc'est trop fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0530.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ま　[大/おお]きいだけじゃ\nダメってことね。",
+    "french": "Bref, être grand,\nça ne suffit pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0530.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ともかく！　また[成長/せいちょう]したな！\nお[前/まえ]らは[最高/さいこう]のバスターズだ！！",
+    "french": "En tout cas ! Vous avez encore progressé !\nVous êtes les meilleurs Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0530.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "どうした　どうした！？\nお[前/まえ]らの[実力/じつりょく]はこんなもんか！",
+    "french": "Alors, alors ?!\nC'est tout ce que vous valez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0540.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[壁/かべ]を[超/こ]えずして\n[真/しん]のバスターズにはなれんぞ！",
+    "french": "Sans franchir ce mur,\nvous ne serez jamais de vrais Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0540.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[団々坂/だんだんざか]でパトロールだ！\nおっ！　あれは[馬/うま]ニンゲン！",
+    "french": "Allez, patrouille au Coteau Fleuri !\nOh ! C'est un homme-cheval !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウマいこと　とりついて\n[戦場/せんじょう]を[駆/か]け[抜/ぬ]けるんだ！",
+    "french": "Envoûtez-le avec adresse\net traversez le champ de bataille au galop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]け[行/い]け～♪\n[勝/か]ったらニンジンのごほうびよ！",
+    "french": "Allez, allez ♪\nSi vous gagnez, carottes en récompense !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[新手/あらて]の[登場/とうじょう]か！　[馬/うま]ニンゲンに\nとりついて　ぶっとばしてやれ！",
+    "french": "Un nouvel adversaire ! Envoûtez l'homme-cheval\net envoyez-les valser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヒヒーンでうぃすーーー！！\nやってやりましょう！",
+    "french": "Hiiiii, yo !!\nAllons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[颯爽/さっそう]と[走/はし]る[馬/うま]ニンゲン…。\n[思/おも]わず　ホレボレしちまったぜ！",
+    "french": "L'homme-cheval qui galope fièrement…\nJ'en suis resté admiratif !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ま　ちょっとキモいけど。\nじゃあ　おつかれー。",
+    "french": "Bon, c'est un peu dégoûtant.\nBravo, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[団々坂/だんだんざか]の[風/かぜ]には\nなりきれなかったか…",
+    "french": "Vous n'avez pas réussi à devenir\nle vent du Coteau Fleuri…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[何回/なんかい]も[失敗/しっぱい]するようなら\nやり[方/かた][変/か]えてみれば？",
+    "french": "Si vous échouez plusieurs fois,\npourquoi ne pas changer de méthode ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_0630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ミッションスタートだ！\nおっ　さっそく[敵/てき]がいるな！",
+    "french": "Début de la mission !\nOh, il y a déjà des ennemis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…ということだ！\nさあ[行/い]け！　ビクトリアーーン！",
+    "french": "… Voilà !\nAllez, en avant ! Victoriaaaaan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]の[敵/てき]が[現/あらわ]れたようだな！\nガンガン[倒/たお]していけ！",
+    "french": "D'autres ennemis sont apparus, on dirait !\nÉliminez-les à la chaîne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1120.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "その[調子/ちょうし]で　[敵/てき]の[増援/ぞうえん]も\n[倒/たお]すんだ！　[油断/ゆだん]するなよ！",
+    "french": "Continuez et battez aussi\nles renforts ennemis ! Restez vigilants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1130.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここが　ふんばりどころだ！\n[気合/きあ]いで[倒/たお]せー！！",
+    "french": "C'est le moment de tenir bon !\nÀ la force de la volonté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1140.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "むっ！　[CR][小学校/しょうがっこう]の[校庭/こうてい][C]に\nデカいヤツが　[現/あらわ]れたようだぞ！",
+    "french": "Hm ! Un gros ennemi est apparu\ndans [CR]la cour de l'école primaire[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これで　もくてきは[達成/たっせい]だな！\n[地獄基地/じごくきち]に[戻/もど]るぞ！",
+    "french": "Et voilà, objectif atteint !\nRetour à la base de l'Enfer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1160.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おや　[魂/こん]サルがいますよ！\nとりついちゃいましょう！",
+    "french": "Oh, il y a un Tâmarin !\nEnvoûtons-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1180.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "きっと　ウッキウキなことが\n[起/お]こりますよ～♪",
+    "french": "Il va sûrement se passer\nquelque chose de chouette ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_1180.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さあ[行/い]け！　[暴走/ぼうそう]した[妖怪/ようかい]たちを\nガツンと　こらしめるんだ！",
+    "french": "Allez ! Donnez une bonne leçon\naux Yo-kai déchaînés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヤツらは　[信号機/しんごうき]の[近/ちか]くに\nいるみたいだぞ！",
+    "french": "Apparemment, ils sont\nprès des feux de signalisation !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いってらっしゃ～い。\nさっさと[終/お]わらせてよね。",
+    "french": "Bonne route.\nBouclez ça vite, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]も　[信号無視/しんごうむし]する[悪/わる]い[子/こ]か！\nこらしめてやるべ！",
+    "french": "Toi aussi, t'es un vilain qui grille les feux !\nJe vais te donner une leçon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こいつらが　[暴走/ぼうそう]した[妖怪/ようかい]だな！\nアブないヤツめ！　[退治/たいじ]だ！",
+    "french": "Ce sont eux, les Yo-kai déchaînés !\nIls sont dangereux ! Éliminons-les !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2110.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "クソッ！　[何/なに]が　なまはげたちを\nあんなに[駆/か]り[立/た]てるんだ！？",
+    "french": "Zut ! Qu'est-ce qui pousse\nles Fouétar à ce point ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2120.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だが[危険/きけん]なことに[変/か]わりはない！\n[残/のこ]りのヤツらも　やっつけろ！",
+    "french": "Mais ça reste dangereux !\nÉliminez aussi les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2120.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ビクトリアーーン！\nこれで[全員退治/ぜんいんたいじ]だな！",
+    "french": "Victoriaaaaan !\nOn les a tous éliminés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2130.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まって…！　なんかおっきい\n[妖気/ようき]の[反応/はんのう]があるんだけど…！",
+    "french": "Attendez… ! Il y a un signal\nd'énergie Yo-kai énorme… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2130.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これは…　[赤鬼/あかおに]か！？　マズい！\n[暴/あば]れる[前/まえ]に　[止/と]めるんだ！",
+    "french": "C'est… Gargaros ?! Mauvais !\nArrêtez-le avant qu'il se déchaîne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2130.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が[信号無視/しんごうむし]したヤツか！\nあかーーーん！！",
+    "french": "C'est toi qui as grillé le feu !\nC'est pas bieeeen !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2140.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はぁ？　してるわけないでしょ。\nいいから　やっちゃって！",
+    "french": "Hein ? Bien sûr que non.\nBref, éclatez-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2140.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よくやった！　これで\nうるさい[暴/あば]れ[者/もの]たちは[全滅/ぜんめつ]だ！",
+    "french": "Bien joué ! Tous ces fauteurs\nde troubles bruyants sont éliminés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だが　[信号/しんごう]は[守/まも]らないとダメだ！\nもちろん　わかってるよな？",
+    "french": "Mais il faut respecter les feux !\nVous le savez bien, évidemment ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！　こんなところで\nへばってんじゃないぞ！",
+    "french": "Hé, oh ! Ne vous écroulez pas\ndans un endroit pareil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev84_2160.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

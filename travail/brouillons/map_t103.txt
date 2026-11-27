@@ -1,0 +1,186 @@
+# Carte t103 (Quartier d'Excellence) — dialogues de PNJ, Pri★Con
+# 新元町商店街 = Quartier d'Excellence ; ペンギン堂 = Pingouin & Co ; モグモグバーガー = Miam Burger
+# エンジェルリング = Ange beignet ; ヒメアヤ = Hime-Iris ; 姫乃アヤメ = Iris Hime ; 洞潔 = Yoros ; 霊剣林 = forêt des épées spirituelles
+
+@map/t103_mob_npc_text
+0 Je ne sais pas par quoi commencer !\nIl y a plein de desserts qu'on ne trouve qu'ici.
+1 En tant que fan de desserts, j'ai tout goûté,\nmais au final, je reviens toujours aux glaces de la supérette…
+2 Le Quartier d'Excellence, c'est « la terre sainte des fans de desserts ».\n… Enfin, c'est nous qui l'appelons comme ça.
+3 Sans avoir goûté le [CG2]sundae spécial[C] de Pingouin & Co,\non ne peut pas se dire fan de desserts.
+4 Aller aux cours du soir même en vacances, c'est dur…\nMais il faut s'accrocher pour se démarquer !
+5 J'ai eu de bons résultats à l'examen des cours du soir.\nSi je continue comme ça, je suis sûr d'être reçu.
+6 Quand on est fatigué de réviser, rien ne vaut le sucré.\nLe quartier commerçant regorge de tentations, je ne sais pas quoi choisir.
+7 Les révisions pour l'examen, c'est important,\nmais je voudrais papoter comme ça pour toujours…
+8 Il y a de plus en plus de pâtisseries dans ce quartier !\nRien que l'odeur sucrée me rend heureux.
+9 Les jours de pluie, quelle galère.\nIl y a moins de clients que d'habitude.
+10 Le quartier commerçant la nuit a du charme…\nmais tu ferais mieux de rentrer chez toi, non ?
+11 L'autre jour, il y a eu le « Concours Princesse »,\nla prochaine fois, ce sera le « Concours Prince » !
+12 Par une nuit aussi chaude,\nj'ai envie d'une glace bien froide !
+13 Les donuts d'ici, on devient vite accro.\nJ'en mange tous les jours, mon poids m'inquiète…
+14 Les jeux de grue, si on réussit à attraper le lot,\nça revient moins cher qu'en magasin, non… ?
+15 Je suis fou des [CG2]Anges beignets[C] de cette boutique.\nDu coup, j'ai pris du poids…
+16 La journée, ce sont les petits qui jouent aux jeux de grue.\nLes adultes, eux, tentent leur chance la nuit.
+17 Il paraît qu'un nouveau jeu de tir est arrivé.\nJ'aimerais le finir pendant les vacances.
+18 J'ai enfin fini le nouveau jeu de tir.\nÀ la rentrée, je vais m'en vanter devant tout le monde.
+19 On fait la course à celui\nqui fait le meilleur score !
+20 J'arrive pas à faire un record au jeu…\nJe finis toujours de justesse.
+21 J'ai plein d'argent de poche,\nalors je joue autant que je veux à la salle d'arcade !
+22 Il me reste plus du tout d'argent de poche ce mois-ci !\nJe peux juste regarder ?
+23 Le Quartier d'Excellence, c'est mon jardin !\nJ'ai goûté tous les desserts réputés d'ici !
+24 Le Quartier d'Excellence, c'est mon jardin !\nJ'ai goûté tous les plats réputés d'ici !
+25 Évidemment, même le [CG2]châteaubriand[C] de « yummy's » !\nAprès tout, mon papa est riche !
+26 Je veux choisir à l'intérieur de la boutique.\nTu vois, il fait chaud dehors…
+27 Le menu du midi n'est pas cher,\nmais le menu de saison a l'air délicieux aussi.
+28 Lequel je prends ?\nJe n'arrive pas à me décider.
+29 Maman n'a pas l'air d'avoir choisi.\nJe veux vite rentrer à l'intérieur.
+30 Pff, je sens que je ne vais jamais l'attraper…\nMais je veux trop cette peluche.
+31 Pourquoi cette peluche est réservée au jeu de grue !\nS'ils la vendaient normalement, je l'achèterais !
+32 Je vais peut-être appeler un employé.\nIl paraît qu'ils la placent mieux pour qu'on l'attrape.
+33 Combien j'ai dépensé dans les jeux de grue\ncet été, moi ?
+34 Si je vise ce coin-là, je l'aurai à coup sûr !\nSi mes calculs sont justes… !
+35 J'ai beau réessayer, j'échoue à chaque fois.\nPourtant, mes calculs sont parfaits !
+36 Lancer la boule à fond au bowling\nou chanter à fond au karaoké… J'hésite.
+37 Bowling le jour, karaoké le soir.\nS'amuser à fond au frais… quel plan génial.
+38 Le quartier commerçant brille toujours, c'est agréable.\nMamie se sent toute guillerette.
+39 J'adore le quartier commerçant la nuit.\nQuand je viens ici, je n'ai plus du tout sommeil.
+40 Les [CG2]onigiri burger[C] de Tout pour Tous, juste là…\nj'en mange même avant de dormir…
+41 Il y a encore eu plein de clients aujourd'hui !\nPendant les vacances, c'est vraiment gratifiant !
+42 Un Concours Princesse, hein.\nIls font des trucs marrants, dis donc.
+43 J'ai… décidé !!\nJe soutiens Iris Hime !
+44 Qu'elle dise que notre ville est jolie,\nça m'a fait trop plaisir !
+45 Je venais juste faire des courses dans le quartier…\nmais ce Pri★Con m'intrigue.
+46 Iris Hime vient d'emménager, paraît-il,\nalors je vote pour elle pour lui souhaiter la bienvenue !
+47 Elle a dit de belles choses pour se présenter,\nj'espère qu'elle gagnera et qu'elle sera contente… !
+48 Une amie participe, alors je suis venue l'encourager.\nJ'espère vraiment qu'elle va gagner !
+49 Avec mon vote, je mènerai\nmon amie à la victoire.
+50 Ça va bientôt commencer ?\nJe suis tout excitée !
+51 Monter sur cette scène,\nça a l'air trop chouette !
+52 Ma grande sœur participe !\nMoi aussi, je voulais participer !
+53 Moi aussi, je voulais participer !\nEn rentrant, je vais demander à maman !
+54 Tiens, il y a ce genre d'événement !\nÇa donne envie de mettre l'ambiance !
+55 Je n'en reviens pas que ma senpai participe… !\nBien sûr, je vote pour elle !
+56 Un Concours Princesse !\nTant qu'à faire, je vais voter.
+57 Ça alors, une collègue participait… !\nJe n'en savais rien ! Bravo à elle… !
+58 Ma copine est inscrite.\nTout ça pour les billets pour une île tropicale !
+59 Hé hé… Ma copine est trop mignonne !\nSi elle gagne, je la demande en mariage là-bas… !
+60 Ma fille participe à cet événement…\nJe suis venu l'encourager en cachette… !
+61 Elles étaient toutes bien… mais ma fille est la meilleure !\nQuel dommage de ne pouvoir voter qu'une fois… !
+62 J'adore tout ce qui est mignon… !\nLe Concours Princesse… j'ai trop hâte !
+63 Ahhh… C'était si brillant, c'était génial… !\nPour moi, elles sont toutes des princesses… !
+64 La personne que j'aime est inscrite…\nTout le monde va voir à quel point elle est formidable… !
+65 La personne que j'aime a un sourire magnifique… !\nJe vote pour toi… la vendeuse de donuts… !
+66 Le Concours Princesse… ça ne me concerne pas.\nÀ part les personnages d'anime, rien ne m'intéresse.
+67 Bon, mais… je vais regarder un tout petit peu…\nC'est pas que ça m'intrigue, hein… !
+68 À part les personnages d'anime, rien ne m'intéressait…\nmais les vraies filles, c'est pas mal non plus… !!
+69 J'ai bien fait de venir au Concours Princesse… !\nMais ma préférée reste un personnage d'anime… !
+
+@map/t103_npc_text
+0 Au fait, Miam Burger,\nce n'est pas une boutique du quartier commerçant…
+1 Ils prévoient peut-être de s'installer dans le quartier ?\n… Je me fais peut-être des idées.
+2 On dirait que ça a changé les idées à tout le monde.\nJe suis content qu'on ait passé une si bonne journée.
+3 Le Quartier d'Excellence…\nMais il n'y a personne d'autre que M. Yoros.
+4 De la scène, je voyais vos visages,\nça m'a un peu rassurée.
+5 <NAME_KETA_8888> et <NAME_AKINORI_8>\navaient l'air complètement gagas…
+6 C'était un peu gênant, mais finalement assez amusant.\n… Ça ne veut pas dire que je remercie Typ.
+7 Pour te remercier d'avoir voté, je te donne un truc sympa !\nMerci, <NAME_KETA_8888>.
+8 Merci, <NAME_NATSUME_8> !
+9 Bon, le Pri★Con est terminé,\non s'amuse encore un peu ♪
+10 Ah, c'était trop bien !\nMerci de m'avoir encouragée, <NAME_KETA_8888>.
+11 C'est la scène du Pri★Con…\nOn est revenus dans le passé en passant la Porte… ?
+12 Je voudrais voter encore plus pour Hime-Iris !\nArgh, pourquoi une seule voix par personne !
+13 Mes sentiments ne tiennent pas dans un seul vote !\nJ'en mettrais bien cent !!
+14 Ha ha, toi aussi, tu as choisi Iris !\nT'as l'œil, <NAME_KETA_8888> !!
+15 Hé hé, en gage d'amitié, je te donne un truc sympa !!
+16 Merci, <NAME_AKINORI_8> !
+17 Le Pri★Con est fini,\non s'amuse encore un peu par ici !
+18 Hime-Iris est devenue princesse, comme prévu.\n<NAME_KETA_8888>, même sans ton vote… !
+19 Me dire ça d'un air aussi sérieux…
+20 Cette fois, c'est le quartier commerçant ?!\nMais ce n'est pas le quartier habituel, on dirait.
+21 Ouf, j'étais trop stressée !\nJe crois que mon cœur bat encore un peu vite.
+22 Mais j'étais contente d'entendre vos encouragements.\nMerci à toi aussi, <NAME_KETA_8888> !
+23 <NAME_KETA_8888>, tu as voté pour moi.\nMerci, ça me fait vraiment plaisir !
+24 <NAME_KETA_8888>, je partage avec toi les donuts\nqu'on m'a offerts pour ma participation ♪
+25 Merci, <NAME_FUMI_8888> !
+26 Il y a encore plein de boutiques où on n'est pas allés,\nviens, on va s'amuser ensemble !
+27 C'était chouette, le Pri★Con !\n<NAME_KETA_8888>, tu as voté pour qui ?
+28 Hé hé… Euh… qui, déjà ?\n(Je n'ai pas voté pour <NAME_FUMI_8888>…)
+29 Hi hi, elles étaient toutes mignonnes !\nTu me le diras en secret plus tard.
+30 Le Concours Princesse va bientôt commencer.\nLe jour mémorable où une princesse descend sur le quartier.
+31 Mademoiselle Adams, vous venez aussi voir le Pri★Con ?\nHé hé, j'ai hâte…
+32 Tsukinami, c'est ça ?\nJe ne savais pas que le Pri★Con t'intéressait.
+33 Hé hé, la princesse du quartier est désignée…
+34 Ah, on se recroise.\nTu viens aussi voir le Concours Princesse ?
+35 Sakami vient d'emménager dans le coin.\nJe lui fais visiter la ville de temps en temps.
+36 Tiens, Tsukinami.\nTu viens aussi voir le Concours Princesse ?
+37 … Mais je ne pensais pas qu'il s'intéresserait\nau Concours Princesse.
+38 … C'était un concours intéressant.\nTu votes pour Adams et les autres ?
+39 Le Yo-kai à l'œil géant\navait l'air de chercher quelque chose.
+40 Nous, on surveille ici !\nSi on le trouve, cette fois, on viendra te prévenir.
+41 Le Concours Princesse…
+42 Dans un tel spectacle… la princesse, vraiment… ?
+43 Une réduction au Miam Burger…
+44 Non… Ce genre de manifestation ne m'intéresse pas…
+45 Inscriptions au Concours Princesse Sakura du Quartier d'Excellence !\nLes participations de dernière minute sont les bienvenues !
+46 Oh, tu es la petite de tout à l'heure !\nHi hi, tu participes avec ton amie ?
+47 Oh, tu participes avec la petite de tout à l'heure ?\nC'est super, ce sera un très beau souvenir !
+48 Tu viens inscrire la petite de tout à l'heure ?\nUne recommandation passionnée d'un fan, alors !
+49 Alors, tu participes\navec <NAME_NATSUME_8>, c'est bien ça ?<SEL0001/0/1>
+50 Alors, tu participes\navec <NAME_FUMI_8888>, c'est bien ça ?<SEL0001/0/1>
+51 Voyons… <NAME_FUMI_8888> et <NAME_NATSUME_8>\nparticipent ensemble, c'est ça ?<SEL0001/0/1>
+52 Hi hi, merci de participer.\nÇa va bientôt commencer, file vite sur scène !
+53 Voilà, merci !\nAllez, l'événement va bientôt commencer !
+54 Encourage bien\n<NAME_FUMI_8888>, hein ♪
+55 Oh, c'est dommage !\nSi tu changes d'avis, reviens me voir !
+56 Oh, tu réfléchis encore ?\nÇa va bientôt commencer, tu ferais mieux de te dépêcher !
+57 Toutes les candidates princesses étaient magnifiques !\nAlors, tu as décidé pour qui tu votes ?<SEL0001/0/1>
+58 Oh, tu n'as pas encore choisi ?\nDépêche-toi, ou le vote sera fini ♪
+59 Hi hi, alors écris bien\nle nom de ta princesse ♪<TALK_SEL1002>
+60 Hi hi, merci d'avoir voté !\nJ'ai hâte de connaître les résultats !
+61 Hi hi, elles étaient toutes si brillantes !\nMême moi, ça m'a redonné la pêche !
+62 Très populaire au Quartier d'Excellence aussi !\nMiam Burger, venez nombreux !
+63 Hi hi, vote pour moi si ça te dit ♪
+64 Pff, je n'arrive pas à croire que je n'ai pas gagné !\nLe gérant va être déçu…
+65 Tu as peut-être voté pour moi ?\nMerci ! Pour te remercier, je te donne notre produit phare ♪
+66 Hein, vraiment ?\nMerci beaucoup !
+67 Le Pri★Con est terminé…\nJe vais encore m'amuser un peu par ici ?
+68 Bah, c'était pour essayer,\net ce genre d'expérience, c'est pas mal.
+69 Le premier prix : des billets pour une île tropicale !\nParticipez nombreuses au Concours Princesse !!
+70 Les résultats du vote ne sont pas encore connus…\nBon, je compte sur toi.
+71 Tu as apprécié le Concours Princesse ?\nLe Quartier d'Excellence t'attend toujours !
+72 Avoir une copine aussi angélique…\nje suis l'homme le plus heureux du monde… haa…
+73 Ugh, mon cœur s'emballe, j'ai mal……
+74 Ça me fait plaisir que tu me complimentes,\nmais d'habitude, tu ne dis jamais ça…
+75 Il a l'air de souffrir…\nIl a mangé un truc bizarre ou quoi……
+76 Allez, relève-toi.\nViens sous le parapluie, tu vas être trempé.
+77 Franchement, tu te mets à souffrir d'un coup et tu dis des trucs bizarres,\ntu m'as fait peur !
+78 Quoi, j'ai dit quoi, moi ?!\nJ'ai eu comme un énorme coup de cœur…
+79 Le seigneur Senju, c'est un dieu, finalement… !\nC'est peut-être même un dieu maudit… !
+80 Vouloir devenir un Y-Tubeur célèbre,\nc'est très bien, mais…
+81 avec des vidéos pareilles, ça me paraît difficile.\nCela dit, qu'ils disparaissent, c'est triste.
+82 Disparaître juste pour avoir crié\n« Je veux devenir célèbre ! », c'est pas drôle.
+83 Je l'ai juste entendu dire,\nalors c'est pas sûr que ce soit vrai !
+84 Bienvenue chez « yummy's » !\nC'est pour emporter ?<SEL5001/0/1>
+85 Voici votre\ncommande ♪
+86 Autre chose ?<SEL5001/0/1>
+87 Au plaisir de vous revoir !
+88 Bienvenue !\nIci Pingouin & Co, le glacier à l'italienne dont on parle !<SEL5001/0/1>
+89 Merci beaucoup ♪\nMangez-la avant qu'elle fonde !
+90 Vous désirez autre chose ?<SEL5001/0/1>
+91 Merci beaucoup ♪
+92 Bienvenue chez « Ms. Donut »,\nspécialiste du donut !<SEL5001/0/1>
+94 Vous désirez autre chose ?<SEL5001/0/1>
+95 Revenez nous voir !
+96 Bienvenue.\nBienvenue à « ITEM LAND ».<SEL5001/0/1>
+98 Prends ton temps.\nLes articles ne vont pas s'enfuir.<SEL5001/0/1>
+99 Au plaisir.
+100 Bienvenue !\nPour les médicaments, faites confiance à Drug Fine !<SEL5001/0/1>
+101 Merci bien !\nUn bon achat !
+102 Tu n'as rien oublié ?<SEL5001/0/1>
+103 Reviens nous voir !
+104 Ouvrir la porte de l'épée scellée\net aller à la forêt des épées spirituelles ?<SEL0001/0/1>
+107 Tu crois qu'en me trouvant, tu vas pouvoir te battre ?\nJe flaire ta manigance ! Tiens, c'est pour toi !
+108 Tu crois qu'en me trouvant, tu vas avoir un cadeau ?\nJe flaire ta manigance ! C'était un combat !
+109 Slurp ! Vous m'avez trouvé.\nAlors, voici pour vous.
+110 Slurp ! Bonjour !\nAffrontons-nous !
+115 Oh, tu m'as trouvée.\nEuh… ça te dirait ?
+116 Hi hi, bien joué de m'avoir trouvée.\nDis, battons-nous !

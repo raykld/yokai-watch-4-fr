@@ -1,0 +1,117 @@
+# Carte t100i001 (palais d'Enma du futur, règne d'Ananta)
+# カイラ = Ananta ; フウ = Démoni ; ライ = Onirick ; 風神 = Ventonile ; 雷神 = Élecrick ; 土蜘蛛 = Arachnus ; 大ガマ = Crapop
+# 霊剣林 = forêt des épées spirituelles ; 闇エンマ武闘会 = tournoi d'Enma ténébreux ; どすこいパワー = puissance DoSKOI
+# 妖獄国技館 = stade des Tournois Sumo ; 真魔 = démon suprême ; フクロウ = Owl ; キュンシー = Pâquerette (tic : なの = -nou)
+
+@map/t100i001_mob_npc_text
+0 Oh ! C'est vous !\nDame Ananta est plus loin !
+1 Dame Ananta se trouve plus loin !\nSurtout, ne manquez pas de respect !
+2 Ça a pris du temps, mais le palais est comme avant !
+3 Il reste encore beaucoup à faire,\nmais en unissant nos forces, rien ne nous fait peur !
+4 Même nous, on peut aider dame Ananta !\nS'il y a quoi que ce soit à faire, je le ferai !
+5 Même l'avis de Yo-kai comme nous,\ndame Ananta l'écoute.
+6 Hi hi, c'était inimaginable\nchez la dame Ananta d'il y a peu.
+7 Les sourires se multiplient dans tout le monde des Yo-kai, c'est la preuve\nque dame Ananta pense vraiment à nous.
+8 Si ce n'est pas le Yo-kai Watcheur de l'autre fois !
+9 Gwahaha ! Bienvenue !\nFais comme chez toi !!
+10 L'autre jour, j'ai voulu faire du tofu frit\npour l'offrir à dame Ananta…
+11 Mais il était si délicieux…\nque je l'ai mangé tout entier.
+12 Une bouchée, et le moral au beau fixe.\nCe goût m'a mis à frire, si j'ose dire.
+13 Bah, impossible de résister à l'envie.\nJe vais le refaire depuis le début.
+14 Comment le monde des Yo-kai va-t-il changer…\nAvancer en réfléchissant avec tout le monde, ce n'est pas mal…
+15 Toi… ! Tu es le Yo-kai Watcheur qui a vaincu Mavrilyos !
+16 Merci infiniment… ! Normalement,\nc'est à nous de protéger ce palais…
+17 Tous les Yo-kai du monde des Yo-kai te remercient !\nLaisse-moi te dire merci du fond du cœur ! Merci !
+18 Je m'entraîne depuis longtemps avec pour but\nde devenir un homme au service du grand roi.
+19 Et j'ai enfin réalisé mon rêve… !\nMême moi, j'ai pu devenir soldat de la garde du palais.
+20 Mon prochain but : bâtir une paix éternelle dans le monde des Yo-kai,\npas à pas.
+
+@map/t100i001_npc_text
+0 L'épreuve pour faire passer la Watch au rang S\nse déroule dans la [CR2]forêt des épées spirituelles[C].
+1 Reviens me voir ici.\nVous serez toujours les bienvenus.
+2 Désolée de vous déranger.\nJe vous confie Démoni et Onirick.
+3 Malgré les apparences, leur vraie forme est Ventonile et Élecrick.\nNormalement, il n'y aurait pas de quoi s'inquiéter…
+4 Ils ont pu retrouver leur forme de Ventonile et d'Élecrick.\nMes subordonnés vous ont causé du souci.
+5 Le vrai pouvoir de Ventonile et d'Élecrick est considérable.\nCe sont des partenaires d'entraînement idéaux.
+6 Avez-vous remis les lettres ?
+7 L'une est adressée à [CG2]Arachnus et Crapop d'il y a trente ans[C],\net l'autre au [CG2]grand roi Enma du passé[C].
+8 Je compte sur vous, détectives Yo-kai !
+9 Enma a quelque chose à demander aux détectives Yo-kai.\nJe n'en connais pas encore les détails…
+10 C'est pour cette « puissance DoSKOI ».\nJe compte sur vous.
+11 Les détectives Yo-kai, je vous attendais.
+12 Hé hé… Vous venez relever un nouveau défi contre nous ?\nIl s'appelle le [CR2]tournoi d'Enma ténébreux[C] !!
+13 Alors, dites-le à Enma, qui est là.\nPas de retenue, donnez tout ce que vous avez !
+14 Hé hé… Vous êtes impressionnants.\nD'où vient donc cette force ?
+15 Moi aussi… je dois devenir plus forte.
+16 Bienvenue, détectives Yo-kai.\nJ'entends parler de vos exploits.
+17 Dame Ananta vous attend !
+18 C'était un beau combat !\nDame Ananta a l'air contente aussi !
+19 Je vous confie la livraison !\nNous sommes occupés pour un moment !
+20 Oh, les détectives, bienvenue.\nVous venez voir dame Ananta ?
+21 Bienvenue, vous !\nSire Enma et les autres ont à vous parler.
+22 Moi aussi, j'adore le sumo !\nJ'en fais parfois avec Élecrick !
+23 Ouiiin… Dame Ananta…\nQue vous est-il arrivé ?!
+24 Ugh… Désolé, mais\nje vous confie dame Ananta, détectives !
+25 Merci, les détectives !\nDame Ananta est redevenue elle-même !
+26 Tout le palais est soulagé.\nAujourd'hui, pour fêter ça, il paraît qu'il y a un festin !
+27 Dame Ananta et sire Enma\nqui fusionnent pour prendre cette apparence !
+28 Elle est très forte et majestueuse,\nmais moi, je préfère la dame Ananta habituelle !
+29 Vous voulez voir dame Ananta ?\nPas d'impolitesse !
+30 La Watch va enfin\npasser au rang S !
+31 Pas mal !\nVous êtes bien les Maîtres légendaires de la Yo-kai Watch !
+32 Je vous confie la course !\nNous aussi, il faut qu'on se prépare !
+33 Bienvenue, détectives.\nQu'est-ce qui vous amène aujourd'hui ?
+34 Le plan de sire Enma et des autres… !\nCe serait cette puissance ?
+35 Moi aussi, j'adore le sumo !\nMais dame Ananta ne veut pas souvent en faire avec moi…
+36 Détectives, dame Ananta est redevenue normale !\nElle n'a plus l'air de souffrir !
+37 Mais tout ça, c'est parce que dame Ananta\nest sortie toute seule…
+38 C'est décidé ! Désormais,\nVentonile et Élecrick accompagneront toujours dame Ananta !
+39 Les clans de dame Ananta et de sire Enma\nse sont souvent affrontés autrefois.
+40 Mais depuis que dame Ananta règne sur le monde des Yo-kai,\nles conflits entre clans diminuent.
+41 Si dame Ananta et sire Enma ont pu fusionner,\nc'est peut-être la preuve qu'ils vont vers la réconciliation !
+42 Dame Ananta est forte, intelligente,\net admirable !
+43 La porte du stade des Tournois Sumo est dans le monde humain.\nCherche un endroit où on peut se dépenser à fond !
+44 Oh, vous !\nVous retentez le [CR2]tournoi d'Enma ténébreux[C] ?
+45 Mais vous avez l'air bien fatigués.\nLe combat, ce sera pour [CR2]demain[C] !
+46 Même le [CR2]tournoi d'Enma ténébreux[C], vous l'avez remporté…\nVous êtes vraiment les plus forts des Watcheurs.
+47 Ananta et moi, en tant que rois du monde des Yo-kai,\nne pouvons pas nous laisser distancer !
+48 Nous menons un certain projet…\nNous sommes venus vous en parler.
+49 Le précédent grand roi Enma\naimait aussi le sumo, il allait souvent le voir.
+50 Franchement, sire Enma et dame Ananta…\nOrganiser encore un tournoi alors qu'ils sont si occupés…
+51 À quoi pensent-ils donc,\neux qui sont rois…
+52 Hm… Watcheur ou non,\nqu'un enfant humain ait une telle puissance…
+53 Sire Enma et dame Ananta…\nNe traite jamais à la légère le pouvoir des deux rois.
+54 Ah ! Vous êtes… celle de l'autre fois… !\n<NAME_FUMI_8888>… !
+55 Vous m'avez protégé et sauvé quand j'étais devenu démon suprême…\nMerci infiniment.
+56 Non, je n'ai rien fait du tout !\nC'est vous qui avez fait des efforts…
+57 C'est votre volonté d'expier vos fautes\nqui est bien parvenue jusqu'à dame Ananta !
+58 Hé hé… Comme promis, elle me fait trimer,\nmais dame Ananta est vraiment très bonne avec moi.
+59 Désormais, je vais servir le monde des Yo-kai\navec ce dont je suis capable.
+60 Oui, faites de votre mieux\navec dame Ananta !
+61 Ah, <NAME_FUMI_8888>… !\nBienvenue au palais d'Enma.
+62 Ah ! J'y pense…\nLes autres détectives Yo-kai vont bien ?
+63 Vous êtes… des détectives Yo-kai… !\nÇa fait bien longtemps qu'on ne s'est pas vus.
+64 Oh… Pourquoi un humain dans un endroit pareil… ?\nAh ! On m'a parlé de vous, vous êtes des détectives Yo-kai !
+65 Après que je suis devenu un démon suprême,\ndame Ananta m'a accepté comme ceci.
+66 Pour lui rendre ce bienfait, en tant que messager de dame Ananta,\nje me dévoue aujourd'hui au monde des Yo-kai.
+67 Oh, les détectives.\nBienvenue au palais d'Enma.
+68 Au fait… euh…\n<NAME_FUMI_8888> va bien ?
+69 Ah, au fait,\nque je m'entraîne en cachette, c'est un secret pour dame Ananta.
+70 Je m'entraîne toujours [CR2]au fond de la forêt des épées spirituelles[C],\nalors à bientôt.
+73 Quoi !!\nVous voulez… filer dame Ananta ?!
+74 Non, mais…\ncomme ça, on découvrira peut-être quelque chose… !
+75 Merci d'avoir filé dame Ananta.\nJe n'aurais jamais cru qu'il lui était arrivé une chose pareille…
+76 Si jamais il arrive encore\nquelque chose à dame Ananta…
+77 cette fois, pour qu'elle puisse compter sur moi,\nje vais devenir encore plus fort… !
+78 Maître Owl… je ne veux pas qu'il se blesse-nou…
+79 Mais je veux encourager ses efforts d'entraînement-nou.\nJe vais préparer plein, plein de remèdes-nou… !
+80 Ah, les détectives !\nÉcoutez-moi-nou !
+81 Hé hé, vous savez… !\nJe suis devenue chargée de livrer les remèdes au palais-nou !
+82 C'est maître Owl qui me l'a recommandé-nou… !\nJe vais faire plein de remèdes, de toutes mes forces-nou !
+83 Je peux aussi vous en donner\nun petit peu, à vous les détectives-nou !
+84 Si vous en voulez, venez me voir-nou !
+85 Bienvenue !\nDes douceurs-remèdes faites maison, servez-vous-nou !<SEL5001/0/1>
+86 Merci-nou !
+87 Alors ?\nVous regardez encore les remèdes-nou ?<SEL5001/0/1>
+88 Je vais préparer avec soin,\nalors revenez-nou !
+89 Tu as confié à Ananta\nles [CG2]Yo-kai Watch[C] de tout le monde !

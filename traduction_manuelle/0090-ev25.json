@@ -1,0 +1,640 @@
+[
+  {
+    "source": "ま～も～な～く～\n[妖怪大相撲/ようかいおおずもう]・[夏場所/なつばしょ]　[開幕/かいまく]でありま～す！！",
+    "french": "Le tournoi d'été des Tournois Sumo Yo-kai~\nva bientôt commenceeer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]からの～　ごあいさつがあります～\n[出場/しゅつじょう]される[方/かた]は～　おいそぎくださ～い！",
+    "french": "Le seigneur Enma~ va prononcer son discours~\nLes participants~ sont priés de se dépêcheeer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おや？　あなた　[人間/にんげん]の[子/こ]どもじゃないですか。\nこんなところに[迷/まよ]いこんで…。",
+    "french": "Oh ? Mais tu es un enfant humain.\nTu t'es perdu jusqu'ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…ああ　[妖怪探偵団/ようかいたんていだん]の[方/かた]ですか！\nこれは[失礼/しつれい]いたしました。",
+    "french": "… Ah, vous êtes les détectives Yo-kai !\nToutes mes excuses.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[話/はなし]は　うかがっております。\n[出場/しゅつじょう]の[受付/うけつけ]は　こちらで　うけたまわりますよ。",
+    "french": "On m'a parlé de vous.\nC'est ici que se font les inscriptions.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[出場/しゅつじょう]するよ！\n[相撲/すもう]は[初心者/しょしんしゃ]だけど…　よろしく！",
+    "french": "Bien sûr qu'on participe !\nJe débute au sumo, mais… merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[出場/しゅつじょう]します！\nはじめての[相撲/すもう]…　[楽/たの]しみ！",
+    "french": "Bien sûr qu'on participe !\nMon premier sumo… j'ai hâte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[出場/しゅつじょう]するわ！\n[相撲/すもう]ははじめてだけど…　よろしくね！",
+    "french": "Bien sûr qu'on participe !\nC'est mon premier sumo, mais… merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[出場/しゅつじょう]するよ。\n[相撲/すもう]でも　[僕/ぼく]が[力/ちから]になれるならね。",
+    "french": "Bien sûr qu'on participe.\nSi je peux aider, même au sumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[出場/しゅつじょう]するぜ！\nへへっ…　[大相撲/おおずもう]　ワクワクしてきたぜ！",
+    "french": "Bien sûr qu'on participe !\nHé hé… les Tournois Sumo, ça m'excite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[出場/しゅつじょう]するよ！\n[妖怪/ようかい]の[国技館/こくぎかん]で[相撲/すもう]できるなんて　[感動/かんどう]…！",
+    "french": "Bien sûr qu'on participe !\nFaire du sumo dans le stade des Yo-kai, c'est trop émouvant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[承知/しょうち]いたしました！　ではでは…\n[妖怪探偵団/ようかいたんていだん]　[出場/しゅつじょう]の[登録/とうろく]いたしました～！",
+    "french": "Entendu ! Bien, bien…\nles détectives Yo-kai sont inscrits~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "えッ！？",
+    "french": "Hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…ああ　すみません。\nまさか　[出場/しゅつじょう]を[辞退/じたい]されるとは[思/おも]わず…。",
+    "french": "… Ah, pardon.\nJe ne pensais pas que vous renonceriez à participer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "（おかしいなぁ…　エンマ[様/さま]から\n[妖怪探偵団/ようかいたんていだん]も　[出場/しゅつじょう]するって[聞/き]いたけど…？）",
+    "french": "(Bizarre… Le seigneur Enma m'avait dit\nque les détectives Yo-kai participaient aussi… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "どうでしょう\n[解説/かいせつ]のぬらりさん。",
+    "french": "Qu'en pensez-vous,\nZazel, notre commentateur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]は　この[時/とき]のために\n[体/からだ]を　しあげてきているので…。",
+    "french": "Le seigneur Enma s'est préparé physiquement\nspécialement pour ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "つまり…　[本気/ほんき]ですよ。\nエンマ[様/さま]は。",
+    "french": "Autrement dit… il ne plaisante pas.\nLe seigneur Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_3810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あっ　[妖怪探偵団/ようかいたんていだん]のみなさま！\n[相撲/すもう]の[受付/うけつけ]でございますね！",
+    "french": "Ah, les détectives Yo-kai !\nVous venez vous inscrire au sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はい！\n[伝説/でんせつ]の[大横綱/だいよこづな]…　[雷電龍/らいでんりゅう]に[挑戦/ちょうせん]します…！",
+    "french": "Oui !\nNous défions le légendaire grand yokozuna… Bossumo… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おお　ついに…！！\nそう[言/い]ってくれるときを　[待/ま]っていました！",
+    "french": "Oh, enfin… !!\nJ'attendais que vous disiez ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]が[出場/しゅつじょう]してくれて　[大/おお]いに[助/たす]かった。\nあの[大横綱/だいよこづな]が　また[表舞台/おもてぶたい]に[姿/すがた]を[見/み]せたのだからな…。",
+    "french": "La participation des détectives Yo-kai nous a beaucoup aidés.\nLe grand yokozuna est revenu sur le devant de la scène…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そういえば…　[雷電龍/らいでんりゅう]って[何者/なにもの]なの？\n[最強/さいきょう]の[力士/りきし]って　[言/い]われてたけど…。",
+    "french": "Au fait… qui est Bossumo, au juste ?\nOn l'a appelé le lutteur le plus fort, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ああ　くわしく[話/はな]していなかったな。\nオレのほうから[教/おし]えよう。",
+    "french": "Ah, je ne vous l'avais pas raconté en détail.\nJe vais vous l'expliquer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[大横綱/だいよこづな]・[雷電龍/らいでんりゅう]は…\n[大昔/おおむかし]から[妖怪大相撲界/ようかいおおずもうかい]に[君臨/くんりん]する　[伝説/でんせつ]の[力士/りきし]だ。",
+    "french": "Le grand yokozuna Bossumo…\nest un lutteur légendaire qui règne sur les Tournois Sumo Yo-kai depuis la nuit des temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ヤツの[張/は]り[手/て]は　[雷撃/らいげき]のように[力強/ちからづよ]く…\n[豪快/ごうかい]な[投/な]げは　どんな[巨体/きょたい]をも[土俵/どひょう]から[投/な]げ[飛/と]ばす。",
+    "french": "Ses gifles sont aussi puissantes que la foudre…\net ses projections spectaculaires sortent du ring même les plus gros colosses.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "つねに[白星/しろぼし]で　[圧倒的/あっとうてき]な[強/つよ]さをほこる[雷電龍/らいでんりゅう]。\nヤツが[出/で]る[取組/とりくみ]は　いつも[満員御礼/まんいんおんれい]だった。",
+    "french": "Toujours victorieux, Bossumo avait une force écrasante.\nSes combats faisaient toujours salle comble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そんなに　すごい[力士/りきし]だったのか…！",
+    "french": "C'était un lutteur aussi impressionnant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "でも…　そんなに[強/つよ]くて[人気/にんき]だったのに\nどうして　いなくなったの…？",
+    "french": "Mais… s'il était si fort et si populaire,\npourquoi a-t-il disparu… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それはな…\nヤツと[渡/わた]りあえる[相手/あいて]がいなかったからだ。",
+    "french": "C'est que…\npersonne n'était à sa hauteur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "どうせ[負/ま]けるからって　[手/て]を[抜/ぬ]く[力士/りきし]が[増/ふ]えた。\nしまいにゃ[土俵入/どひょうい]りの[前/まえ]に　[逃/に]げだす[力士/りきし]がでる[始末/しまつ]！",
+    "french": "De plus en plus de lutteurs ne se donnaient plus à fond, puisqu'ils allaient perdre.\nÀ la fin, il y en a même qui s'enfuyaient avant d'entrer sur le ring !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]は　フヌケた[大相撲/おおずもう]に[嫌気/いやけ]がさして\n[表舞台/おもてぶたい]に　[姿/すがた]を[見/み]せなくなってしまったんだ…。",
+    "french": "Bossumo en a eu assez de ces Tournois Sumo sans cran,\net il a cessé de se montrer sur le devant de la scène…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そりゃ　まともな[戦/たたか]いにならなかったら\nやる[気/き]なくなっちゃうわよね…。",
+    "french": "Évidemment, si les combats ne sont plus sérieux,\non perd sa motivation…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]の[相撲/すもう]が　[見/み]れなくなり\n[妖魔界中/ようまかいじゅう]の[妖怪/ようかい]たちが　[深/ふか]く[悲/かな]しんだ…。",
+    "french": "Ne plus pouvoir voir Bossumo faire du sumo\na profondément attristé les Yo-kai de tout le monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だがヤツは　[引退/いんたい]するために　ファンの…\nいや　オレたちの[前/まえ]から[去/さ]ったわけじゃない。",
+    "french": "Mais il n'a pas quitté ses fans… non,\nil ne nous a pas quittés pour prendre sa retraite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[互角/ごかく]に[戦/たたか]える[力士/りきし]が　[現/あらわ]れる[日/ひ]のために\n[相撲/すもう]の[武者修行/むしゃしゅぎょう]を　[続/つづ]けていたのだ。",
+    "french": "En attendant le jour où un lutteur à sa hauteur apparaîtrait,\nil a continué à parfaire son sumo en voyageant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "そして　いよいよこの[日/ひ]が[訪/おとず]れた…！",
+    "french": "Et ce jour est enfin arrivé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "その[力士/りきし]が　オレたちってわけか！",
+    "french": "Et ce lutteur, c'est nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そうなんです～！　ですから…\nこの[取組/とりくみ]を　だれもが[注目/ちゅうもく]しています！",
+    "french": "Exactement~ ! C'est pourquoi…\ntout le monde a les yeux rivés sur ce combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たちへの[期待/きたい]も　それだけ[大/おお]きいんだね。",
+    "french": "Les attentes envers nous sont donc énormes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "うわ～　もしボロ[負/ま]けだったら\nみんなガッカリしちゃうよね…！",
+    "french": "Ouah~, si on se fait écraser,\ntout le monde va être déçu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[勝/か]ちあがってきたんですから\n[雷電龍/らいでんりゅう]とも　いい[勝負/しょうぶ]ができますよ！",
+    "french": "Vous êtes arrivés jusqu'ici,\nvous pourrez faire un beau combat contre Bossumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[土俵/どひょう]にあがる[覚悟/かくご]が　できていましたら\n[会場/かいじょう]も　[準備/じゅんび]させていただきますよ！",
+    "french": "Si vous êtes prêts à monter sur le ring,\nnous préparerons le stade !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[気合/きあ]いバッチリ！",
+    "french": "Oui ! On est à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ふっ　いい[返事/へんじ]だ！\n[雷電龍/らいでんりゅう]に[挑/いど]むなら　それくらい[強気/つよき]でないとな。",
+    "french": "Hmph, bonne réponse !\nPour défier Bossumo, il faut avoir ce cran-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[弱気/よわき]なヤツが[相手/あいて]なら　[雷電龍/らいでんりゅう]はまたあきれて\n[妖怪大相撲界/ようかいおおずもうかい]から　[姿/すがた]を[消/け]すかもしれない…。",
+    "french": "Contre un adversaire timide, Bossumo serait de nouveau déçu\net pourrait disparaître des Tournois Sumo Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちなら　[雷電龍/らいでんりゅう]を[本気/ほんき]にさせられる。\nだから…　[最後/さいご]まで[投/な]げんなよ！",
+    "french": "Vous, vous pouvez pousser Bossumo à se battre pour de vrai.\nAlors… n'abandonnez pas jusqu'au bout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[分/わ]かってるよ　イツキ！\n[雷電龍/らいでんりゅう]がどんなに[強/つよ]くても　あきらめない！",
+    "french": "Je sais, Daniel !\nAussi fort que soit Bossumo, on n'abandonnera pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[応援/おうえん]している！",
+    "french": "Oui, je vous encourage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "こちらで[受付/うけつけ]できますので\n[準備/じゅんび]ができましたら　お[声/こえ]がけください～！",
+    "french": "Vous pouvez vous inscrire ici,\nalors parlez-moi quand vous serez prêts~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ごめん！\nまだもうちょっと[待/ま]って！",
+    "french": "Ah, pardon !\nAttendez encore un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "どうしたの　<NAME_KETA_8888>くん…？\nもしかして　[怖/こわ]がってる…？",
+    "french": "Qu'est-ce qu'il y a, <NAME_KETA_8888>… ?\nTu aurais peur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ギクッ！！\nそそそ　そんなことないよ！？",
+    "french": "Gloups !!\nN-n-non, pas du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "いや～　びびっちゃいますよね。\n[相手/あいて]は　あの[雷電龍/らいでんりゅう]ですもんね…。",
+    "french": "Ah~, ça fait peur, hein.\nL'adversaire, c'est quand même Bossumo…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]ができたら\nまた[声/こえ]をかけてください！",
+    "french": "Quand vous serez prêts,\nrevenez me parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4100.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "ただ[今/いま]より～！\n[大横綱/だいよこづな]・[雷電龍/らいでんりゅう]の　[土俵入/どひょうい]りであります！！",
+    "french": "Et maintenant~ !\nEntrée sur le ring du grand yokozuna Bossumo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よくぞ[来/き]た…\n[未曾有/みぞう]の[大横綱/だいよこづな]たァ　オレのこと。",
+    "french": "Bienvenue…\nLe grand yokozuna sans précédent, c'est moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いざ　[一本勝負/いっぽんしょうぶ]！\nこの[雷電龍/らいでんりゅう]が　[押/お]し[出/だ]してくれる！！",
+    "french": "Un combat en une manche !\nMoi, Bossumo, je vais te sortir du ring !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4400.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

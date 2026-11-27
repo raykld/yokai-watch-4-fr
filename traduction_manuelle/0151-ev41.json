@@ -1,0 +1,915 @@
+[
+  {
+    "source": "きみたち　むこうの[方/ほう]　[行/い]かないほうがいいよ…\nウワサのカエル[怪人/かいじん]が　マジで[出/で]てさ…。",
+    "french": "Vous feriez mieux de ne pas aller par là…\nL'homme-grenouille dont on parle existe vraiment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "わたしなんて　[池/いけ]の[中/なか]に\nひきずりこまれそうになったんだよ…！？",
+    "french": "Moi, il a failli m'entraîner\ndans l'étang, tu sais ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　よく[逃/に]げられたな！？",
+    "french": "Quoi ?! Et tu as réussi à t'enfuir ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[腕/うで]つかまれたんだけど　カエル[怪人/かいじん]の[手/て]が\nヌルッとしてたから　スポっと[抜/ぬ]けたんだ…。",
+    "french": "Il m'a attrapé le bras, mais sa main\nétait toute gluante, alors j'ai glissé, plop…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ヌルッと　スポッとか…。",
+    "french": "Toute gluante, et plop…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "（それは　ちょっと[楽/たの]しそうかも…）",
+    "french": "(Ça pourrait être un peu marrant…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いや～　でもカエル[怪人/かいじん]って[名前/なまえ]が\nいかにもガッツ[仮面/かめん]に[出/で]てきそうな[悪役/あくやく]だな～。",
+    "french": "Bah, quand même, « homme-grenouille », ça sonne comme\nun méchant tout droit sorti de Masque Courage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ガッツ[仮面/かめん]？",
+    "french": "Masque Courage ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それってめっちゃ[昔/むかし]のやつじゃん。\nおじいちゃんに[聞/き]いたことあるよ。",
+    "french": "C'est super vieux, ce truc.\nMon grand-père m'en a parlé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "きみってば　[小学生/しょうがくせい]なのに\nシブい[趣味/しゅみ]してるんだね…。",
+    "french": "T'es en primaire, mais t'as\ndes goûts de vieux, dis donc…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まっ　まぁまぁ　カエル[怪人/かいじん]は\nオレたち[妖怪探偵団/ようかいたんていだん]に[任/まか]せておいてよ！",
+    "french": "B… bon, bon, l'homme-grenouille,\nlaissez-le aux détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]？\nウワサの[人/ひと]たちが　マジでいるなんて…！",
+    "french": "Les détectives Yo-kai ?\nCes gens dont on parle existent vraiment…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なんか　カエル[怪人/かいじん]と[似/に]たような[扱/あつか]いだぁ…。",
+    "french": "On est traités un peu comme\nl'homme-grenouille, on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "カエル[怪人/かいじん]　マジでヌルっとしてたから\n[妖怪探偵団/ようかいたんていだん]といっても　[気/き]をつけなよね。",
+    "french": "L'homme-grenouille était vraiment gluant,\nalors même si vous êtes détectives Yo-kai, faites gaffe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…よーし　ほんとに[出/で]るのは[分/わ]かった。\nさっそく[探/さが]すぞ　カエル[怪人/かいじん]！",
+    "french": "… Bon, on sait qu'il existe vraiment.\nAllez, on le cherche, cet homme-grenouille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "でも　こんなキレイな[公園/こうえん]に\n[怪人/かいじん]なんて　いるもんなのか？",
+    "french": "Mais un homme-grenouille,\ndans un parc aussi joli ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "どこかに[潜/ひそ]んでいるのかもしれないな。\nこういう[時/とき]は　[CR2]サーチ[C]してみよう！",
+    "french": "Il se cache peut-être quelque part.\nDans ces cas-là, faisons une [CR2]recherche[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "モォォ……ンゲエェェ……！",
+    "french": "Tourneeee… bouléééé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　コマじろうだよな！？\n[一体/いったい]どうしちゃったんだよー！",
+    "french": "C'est bien Komajiro, hein ?!\nMais qu'est-ce qui t'arrive ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カエル[怪人/かいじん]って　お[前/まえ]のともだちだったのか！？",
+    "french": "L'homme-grenouille,\nc'est ton ami ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オラ　オマエ　クウ！！",
+    "french": "Moi, toi, manger !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…ぶっそうなこと[言/い]う\nともだちだな！？",
+    "french": "… Il dit des trucs flippants,\nton ami ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　コマじろうは\nこんなこと[言/い]うヤツじゃないんだよ！",
+    "french": "Non, non, Komajiro n'est pas\ndu genre à dire ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "モンゲーーーーロ！！",
+    "french": "Tourneboulâââââ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もんゲーロッ！？\nオラ　[今/いま]までなにを…！？",
+    "french": "Tourneboulâ ?!\nQu'est-ce que j'ai fait jusqu'à maintenant… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こら　コマじろう。\nこんな[騒/さわ]ぎを[起/お]こすなんて　[兄/あに]として　はずかしいぞ。",
+    "french": "Allons, Komajiro.\nSemer une pagaille pareille… En tant que grand frère, j'ai honte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]つぁん！",
+    "french": "Frangin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ええっ…\nカエル[怪人/かいじん]のお[兄/にい]さんって…　[犬/いぬ]なの？",
+    "french": "Hein… Le grand frère\nde l'homme-grenouille… c'est un chien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[世界/せかい]…　すごいな…！",
+    "french": "Le monde du futur…\nc'est fou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いや　[未来/みらい]とかは[関係/かんけい]ないかな。\nこのふたりだけが[特別/とくべつ]っていうか…！",
+    "french": "Non, le futur n'a rien à voir là-dedans.\nCes deux-là sont juste spéciaux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うすらぬらに[書/か]き[込/こ]まれるような[妖怪/ようかい]は[三流/さんりゅう]…\n[普段/ふだん]から　そう[言/い]い[聞/き]かせておったろうに。",
+    "french": "Un Yo-kai dont on parle dans les Enquêtes est un Yo-kai de troisième ordre…\nJe te le répète pourtant tous les jours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そんなこと[言/い]ってたんだ…。",
+    "french": "Il lui disait ça, alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "オラ…　『[黒/くろ]い[太陽/たいよう]』を[見/み]た[時/とき]に\n[頭/あたま]の[中/なか]が　もやーってなって　それから…。",
+    "french": "Moi… quand j'ai vu le « soleil noir »,\nj'ai eu la tête dans le brouillard, et après…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]がついたら　[人間/にんげん]をおどろかすのが\n[楽/たの]しくなってたんだゲロ～！？",
+    "french": "Quand je m'en suis rendu compte, j'adorais\nfaire peur aux humains, croâ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "でも　[今/いま]はもうそんなことないゲロ！\n[頭/あたま]すっきりゲロ！　[許/ゆる]してほしいゲーロ！",
+    "french": "Mais maintenant, c'est fini, croâ !\nJ'ai la tête claire, croâ ! Pardonnez-moi, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]い[訳/わけ]をするんじゃない！",
+    "french": "Pas d'excuses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "えーん！　[三流/さんりゅう]の[妖怪/ようかい]はいやゲロ～！",
+    "french": "Ouiiin ! Je veux pas être un Yo-kai\nde troisième ordre, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "すまんのう　オレの[弟/おとうと]が[迷惑/めいわく]をかけた。\nどう[落/お]とし[前/まえ]をつけたものか…。",
+    "french": "Désolé, mon petit frère vous a causé du tort.\nComment pourrais-je réparer ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[前/まえ]！？　いいよそんなの！\nもう[落/お]ち[着/つ]いたみたいなんだし。",
+    "french": "Réparer ?! Pas besoin !\nIl a l'air calmé maintenant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そうだよ！　カエル[怪人/かいじん]…　いや\nコマじろうは[改心/かいしん]したんだから！",
+    "french": "Oui ! L'homme-grenouille… euh,\nKomajiro s'est repenti !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "もう[悪/わる]いことしないって\nオレたちと　[約束/やくそく]できるよな？",
+    "french": "Tu peux nous promettre\nde ne plus faire de bêtises ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ…！",
+    "french": "Croâ… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん[犬/いぬ]だって　お[前/まえ]のことを[思/おも]って\n[叱/しか]ってくれたんだから。",
+    "french": "Ton frangin le chien t'a grondé\nparce qu'il tient à toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "…オレ　なんか\n[母/かあ]ちゃんのこと　[思/おも]い[出/だ]しちまった。",
+    "french": "… Ça m'a fait penser\nà ma mère.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "はやくウォッチ[使/つか]いとして　[強/つよ]くなって\n[母/かあ]ちゃんの[魂/たましい]を　[取/と]り[戻/もど]さなくちゃな！",
+    "french": "Il faut que je devienne vite un Yo-kai Watcheur puissant\npour récupérer l'âme de ma mère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "コマじろう　みんなに\n[言/い]うべきことがあるんじゃないか？",
+    "french": "Komajiro, tu n'as pas\nquelque chose à dire à tout le monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]かけて　ごめんなさいゲロ！\nオラも　みんなの[力/ちから]になりたいゲロ！",
+    "french": "Pardon pour les ennuis, croâ !\nMoi aussi, je veux vous aider, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あはは！　コマじろう　これからよろしくな！",
+    "french": "Ha ha ! Komajiro,\nbienvenue dans l'équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "…それにしても　[黒/くろ]い[太陽/たいよう]って\n[一体/いったい]なんなんだ…？",
+    "french": "… Mais au fait, ce soleil noir,\nqu'est-ce que c'est… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1300.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "カエル[怪人/かいじん]だって！\nおっかないヤツがいるんだな。",
+    "french": "Un homme-grenouille !\nIl y a des drôles de types flippants.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カエルって　もしかして\nひょろ[長/なが]い[方/ほう]のコマじろう…？",
+    "french": "Une grenouille… Ce serait\nle Komajiro tout en longueur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[正義感/せいぎかん]が[強/つよ]いアイツが\n[事件/じけん]なんておこすかなぁ。",
+    "french": "Avec son sens de la justice,\nil causerait des problèmes, lui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[公園内/こうえんない]を[CR]サーチ[C]して\nカエル[怪人/かいじん]を[見/み]つけよう。",
+    "french": "Fais une [CR]recherche[C] dans le parc\npour trouver l'homme-grenouille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけて[成敗/せいばい]するでござる！",
+    "french": "Trouvons-le et punissons-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_1820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イタズラするなんて　ヒドくない！？\nホント　[信/しん]じられない！",
+    "french": "Faire une blague pareille, c'est pas horrible ?!\nJe n'en reviens pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イタズラって　なんのことだよ？",
+    "french": "Une blague ?\nDe quoi tu parles ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すっとぼけちゃって　いい[度胸/どきょう]してるじゃない！",
+    "french": "Tu fais l'innocent ?\nT'as du culot !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "テニスコートの[近/ちか]くの[部室棟/ぶしつとう]で\n[変/へん]な[質問/しつもん]してきたでしょ！？",
+    "french": "Tu m'as posé une question bizarre\ndans le bâtiment des clubs près des courts de tennis, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]「あなたは　どの[内臓/ないぞう]が[好/す]きですか」[C]　…って！",
+    "french": "[CR2]« Quel organe préfères-tu ? »[C]… Voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "え？　おれ　ずっとここで[待/ま]ってたけど…。",
+    "french": "Hein ? Moi, j'attendais ici depuis le début…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ウ　ウソでしょ？\nそんなこと[言/い]ったって　ダマされないんだから…。",
+    "french": "T… tu mens ?\nTu ne m'auras pas avec ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なあ　これ　ヤバいんじゃね…？",
+    "french": "Dis, c'est pas un peu craignos, là… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "も　もう[帰/かえ]ろう！？\nあたし　[怖/こわ]くなってきた…！",
+    "french": "On… on rentre ?!\nJ'ai peur, maintenant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そっ　そうだな…。",
+    "french": "O… ouais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "キミたち　[見/み]つけてくれてありがとな！\nおれらは　[先/さき]に[帰/かえ]ってるよ！",
+    "french": "Merci de nous avoir trouvés, vous !\nNous, on rentre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと[待/ま]ちなさいよ！\n[置/お]いていかないでってば～！",
+    "french": "Hé… hé, attends-moi !\nNe me laisse pas toute seule !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…さっきの[女/おんな]の[子/こ]が[言/い]ってたこと\nうすらぬらに[書/か]いてあった[話/はなし]と　[同/おな]じだよね。",
+    "french": "… Ce que disait cette fille,\nc'est la même histoire que dans les Enquêtes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[間違/まちが]いなさそうだぜ。",
+    "french": "Ouais, pas de doute.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[場所/ばしょ]は　[CR2]テニスコート[近/ちか]くの[部室棟/ぶしつとう][C]って[言/い]ってたな。\n[CR2][夜/よる]のうち[C]に　[調/しら]べないと！",
+    "french": "Elle a dit [CR2]le bâtiment des clubs près des courts de tennis[C].\nIl faut enquêter [CR2]pendant la nuit[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　その[妖怪/ようかい]ってさ\n<NAME_AKINORI_8>たちが[知/し]ってる[妖怪/ようかい]なの？",
+    "french": "Dis, ce Yo-kai,\nc'est un Yo-kai que <NAME_AKINORI_8> et les autres connaissent ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[心当/こころあ]たりってだけだから\nそうとは　まだ[決/き]まってないけど…。",
+    "french": "J'ai juste une petite idée,\nrien n'est encore sûr…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら…　<NAME_NATSUME_8>か\n<NAME_FUMI_8888>ちゃんの[出番/でばん]かもしれない。",
+    "french": "Peut-être que ce sera au tour\nde <NAME_NATSUME_8> ou de <NAME_FUMI_8888> d'agir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！　わたしと　<NAME_NATSUME_8>さんの？",
+    "french": "Hein ! De moi et\nde <NAME_NATSUME_8> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あっ　なるほど！",
+    "french": "Ah, je vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[書/か]き[込/こ]みには[女/おんな]の[子/こ]ばっかりだったし\n[CR2][女/おんな]の[子/こ]だけをねらってる[C][可能性/かのうせい]があるってことか。",
+    "french": "Il n'y avait que des filles dans les messages,\nalors il pourrait [CR2]ne viser que les filles[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうなんだ。\nちょっと　[怖/こわ]いな…。",
+    "french": "A… ah bon ?\nÇa fait un peu peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "だ…　[大丈夫/だいじょうぶ]だよ　<NAME_FUMI_8888>ちゃん！\n[絶対/ぜったい]　オレたちが[守/まも]るから！",
+    "french": "Ç… ça va aller, <NAME_FUMI_8888> !\nOn te protégera, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん…。\nうん　ありがとう！",
+    "french": "<NAME_KETA_8888>…\nOui, merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "（お[父/とう]さんと　お[母/かあ]さん…\nちょっと　いいカンジじゃん！）",
+    "french": "(Papa et maman…\nça a l'air de bien coller entre eux !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん　どうしたの？\nなんか　すっごくニコニコしてるけど…。",
+    "french": "<NAME_NATSUME_8>, qu'est-ce qu'il y a ?\nTu as un de ces sourires…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ううん　[別/べつ]になんでもないよ！\n<NAME_KETA_8888>くん　[頼/たの]もしいなーって！",
+    "french": "Non, rien du tout !\nJe me disais juste que <NAME_KETA_8888> était rassurant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうかな！？　えへへ…。",
+    "french": "T… tu crois ?! Hé hé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "うん　それじゃ　みんなで[行/い]こう！\nテニスコートの[近/ちか]くの[部室棟/ぶしつとう]に！",
+    "french": "Oui, bon, allons-y tous ensemble !\nAu bâtiment des clubs près des courts de tennis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2100.cfg.bin",
+        29
+      ]
+    ]
+  }
+]

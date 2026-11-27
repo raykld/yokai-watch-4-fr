@@ -1,0 +1,1850 @@
+[
+  {
+    "source": "[戦闘/せんとう]アイテム　[戦闘/せんとう]アイテムっと\nこれ　[送/おく]っときゃいいかな！！",
+    "french": "Objets de combat, objets de combat…\nJe leur envoie ça, ça devrait aller !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんかこれ　[役/やく]に[立/た]ちそう！\nみんなに　[使/つか]ってもらお～！！",
+    "french": "Ça, ça a l'air utile !\nJe vais le faire utiliser à tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アイテム　[届/とど]いたみたいですね！\nご[活用/かつよう]くださ～いっ！！",
+    "french": "On dirait que les objets sont arrivés !\nUtilisez-les bien !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ホイ　お[届/とど]け[完了/かんりょう]っと！\n[支払/しはら]いは[ＵＳＡ/うさ]ピョンに[任/まか]せた！",
+    "french": "Hop, livraison terminée !\nLe paiement, je le laisse à Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どろ～ん[君/くん]　[配達/はいたつ]ありがと～！\n[帰/かえ]りも　[安全運転/あんぜんうんてん]でよろしくぅ！",
+    "french": "Merci pour la livraison, Doron !\nConduis prudemment au retour aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_0800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アイテム[着/つ]きましたね！\nたぶんイイ[物/もの]…だと[思/おも]いますっ！",
+    "french": "Les objets sont arrivés !\nCe sont sûrement de bons objets… je crois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_0900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "グッフッフ…　お[届/とど]け[完了/かんりょう]っ！\nみんなの[喜/よろこ]ぶ[顔/かお]　[目/め]に[浮/う]かぶ～♪",
+    "french": "Gnark gnark… Livraison terminée !\nJ'imagine déjà leurs visages ravis ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_1000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まずはガンガン[攻撃/こうげき]して\n[妖怪/ようかい]を[CR]ふっとばす[C]のです！！",
+    "french": "D'abord, attaquez à fond\npour [CR]envoyer valser[C] le Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[相手/あいて]が[CR]こんすい[C]しました！\n[C][魂/こん]スイトール[C]のチャンスです！！",
+    "french": "L'adversaire est [CR]K.-O.[C] !\nC'est le moment de l'[C]Aspiration d'âme[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "サッと[近/ちか]づいて\n<CMD_ACT>を[押/お]しましょう！",
+    "french": "Approchez-vous vite\net appuyez sur <CMD_ACT> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<CMD_VACUUM>を[CR][長押/ながお]し[C]して\n[CR][魂/こん][C]を[引/ひ]っこ[抜/ぬ]きましょう！",
+    "french": "[CR]Maintenez[C] <CMD_VACUUM>\npour arracher son [CR]âme[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ハァ　ノドがかわいちゃった…\nおいでなさい　[CR]イケメンたち[C]！！",
+    "french": "Haa, j'ai soif…\nVenez à moi, [CR]mes beaux garçons[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えええっ！　[CR][女郎蜘蛛/じょろうぐも]のエサ[C]って\nこのイケメンたちなんですか！？",
+    "french": "Quoiii ! La [CR]nourriture d'Inamygal[C],\nce sont ces beaux garçons ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だけど…ゲンブ[法典斧/ほうてんふ]なんか\n[CR]こいつらには　[届/とど]かない[C]わよ！！",
+    "french": "Dommage… Ta Hache abîmale\n[CR]ne les atteindra pas[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[美/うつく]しい[男/おとこ]たちよ…\n[精/せい]も[魂/こん]も[吸/す]いつくしてあげるッ！",
+    "french": "Allez, mes beaux hommes…\nJe vais aspirer toute votre énergie et votre âme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イケメンたちが　[大/だい]ピ～ンチッ！\nこのままじゃ[死/し]んでしまいます！",
+    "french": "Les beaux garçons sont en grand danger !\nÀ ce rythme, ils vont mourir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こっちも[CR][吸/す]い[込/こ]みで[対抗/たいこう][C]です！\nいつもの『アレ』を[使/つか]いましょ！",
+    "french": "Ripostons nous aussi [CR]par aspiration[C] !\nUtilisons notre « truc » habituel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "サンキュウ☆\nユーたちは　[命/いのち]の[恩人/おんじん]デース！",
+    "french": "Merci ☆\nVous m'avez sauvé la vie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ありがとちゃ～ん！\nマジ[助/たす]かっちゃったんだけど！？",
+    "french": "Merci, mes chous !\nVous m'avez trop sauvé la mise !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フゥ～ッ！\n[助/たす]かったぜ　キミたち！！",
+    "french": "Pfiou !\nVous m'avez sauvé, les jeunes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ブラーボー！\nディモールト　[苦/くる]しかったデス！",
+    "french": "Bravo !\nJ'ai terriblement souffert !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[助/たす]かったよ…！\n[自由/じゆう]って　[素晴/すば]らしいねっ☆",
+    "french": "Vous m'avez sauvé… !\nLa liberté, c'est merveilleux ☆",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でたーッ！　イケメンパンチッ！\nこれには[女郎蜘蛛/じょろうぐも]もクラクラだ！",
+    "french": "Le voilà ! Le coup de poing du beau gosse !\nMême Inamygal en a le tournis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ささっ　[今/いま]がチャンスです！\nイケメンに[続/つづ]きましょう！！",
+    "french": "Vite, c'est le moment !\nSuivons les beaux garçons !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　[美味/おい]しかったわぁ…。\n１００[歳/さい]　[若返/わかがえ]った[気分/きぶん]♥",
+    "french": "Aaah, c'était délicieux…\nJe me sens rajeunie de cent ans ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さぁて…　それじゃ　お[前/まえ]たちを\nブチ[殺/ころ]してやろうかねえっ！！",
+    "french": "Et maintenant… vous autres,\nje vais vous massacrer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんと～～～～っ！！\nイケメンたちが　グールグルッ！",
+    "french": "Incroyaaaable !!\nLes beaux garçons sont tout ficelés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[危/あぶ]ないですから\n[気/き]を[付/つ]けてくださ～いっ！！",
+    "french": "C'est dangereux,\nfaites bien attentiooon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_3950.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "むむっ！　なんだかすごい\n[攻撃/こうげき]が　[来/き]そうですよっ！！",
+    "french": "Hmm ! On dirait qu'une attaque\nterrible se prépare !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヤバッ！　フクロウさんのお[腹/なか]…\nブラックホールだったんですか！",
+    "french": "Aïe ! Le ventre d'Owl…\nc'était un trou noir ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "グフフ…\nいいこと[思/おも]いついちゃった！",
+    "french": "Gnark gnark…\nJ'ai eu une super idée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4110.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][吸/す]わせたらオモシロそう[C]なモノ\nいっぱい[送/おく]っときま～すっ！！",
+    "french": "Je vais vous envoyer plein de trucs\n[CR]qu'il serait marrant de lui faire aspirer[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4110.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界原産/ようまかいげんさん]　[CR][激辛/げきから]ヨウガラシ[C]！\nフクロウさん[吸/す]って[吸/す]って～ッ！",
+    "french": "Originaire du monde des Yo-kai : le [CR]piment extra-fort[C] !\nAspire, Owl, aspire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][激辛/げきから]ヨウガラシ[C][吸/す]ったぁ！！\n[食/た]べればたちまち[熱/あつ]くなるッ！！",
+    "french": "Il a aspiré le [CR]piment extra-fort[C] !!\nQuand on en mange, on prend feu d'un coup !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4250.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[充電満/じゅうでんまん]タンの[CR][妖/よう][電/でん]ストーン[C]！\nこいつを[吸/す]ったらどうなる～！？",
+    "french": "Une [CR]pierre Yo-électrique[C] chargée à bloc !\nQu'est-ce qui se passe s'il l'aspire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[CR][妖電/ようでん]ストーン[C][吸/す]った！\n…[電池/でんち]って[食/た]べたらヤバいよね？",
+    "french": "Oh, il a aspiré la [CR]pierre Yo-électrique[C] !\n… Manger une pile, c'est grave, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4310.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えーと　なになに？　[CR][妖魔/ようま][爆弾/ばくだん]は\n[食/た]べると　[体/からだ]の[中/なか]で[増/ふ]えます[C]…？",
+    "french": "Euh, voyons voir ? [CR]La bombe Yo-kai se multiplie\ndans le corps quand on la mange[C]… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ヤバくないですか　ソレ！\n[吸/す]い[込/こ]んだらどうなるんです！？",
+    "french": "Hein, c'est pas dangereux, ça ?!\nQu'est-ce qui se passe s'il l'aspire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖魔爆弾/ようまばくだん][C]　[吸/す]っちゃったぁ！！\n[食/た]べたら[増/ふ]えるって…どゆこと？",
+    "french": "Il a aspiré la [CR]bombe Yo-kai[C] !!\nElle se multiplie quand on la mange… ça veut dire quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4410.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖魔石鹸/ようませっけん][C]が[届/とど]きました～！\nすっごいヌルヌルらしいです！",
+    "french": "Le [CR]savon Yo-kai[C] est arrivé !\nIl paraît qu'il glisse énormément !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖魔石鹸/ようませっけん][C]　[吸/す]っちゃった！！\nま…　まずそ～～っ！！",
+    "french": "Il a aspiré le [CR]savon Yo-kai[C] !!\nÇa… ça doit être dégoûtaaant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4550.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖魔/ようま]ケーキ[C]は[体調/たいちょう]がスッキリする\n[超/ちょう]・[健康食品/けんこうしょくひん]らしいですよ～！",
+    "french": "Le [CR]gâteau Yo-kai[C], c'est un super aliment santé\nqui remet en forme, paraît-il !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "スッキリして[元/もと]のフクロウさんに\n[戻/もど]ってくれたりしますかね～！？",
+    "french": "Une fois requinqué, Owl va peut-être\nredevenir comme avant !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖魔/ようま]ケーキ[C]が[吸/す]い[込/こ]まれたっ！！\nフクロウさん　レッツヘルシー！",
+    "french": "Il a aspiré le [CR]gâteau Yo-kai[C] !!\nOwl, place à la santé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "んっ！？　フクロウさん\n[口/くち]から　なんか[出/で]てません…？",
+    "french": "Hein ?! Owl…\nil n'a pas un truc qui lui sort de la bouche… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もしかして[妖魔/ようま]ケーキの[効果/こうか]で\n[CR][悪/わる]いモノが[出/で]てきた[C]んですかね！",
+    "french": "C'est peut-être l'effet du gâteau Yo-kai,\nqui [CR]fait sortir ce qui est mauvais[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさんの　[健康/けんこう]のため\nアレを[CR][取/と]り[出/だ]しちゃいましょう[C]！",
+    "french": "Pour la santé d'Owl,\n[CR]extrayons ce truc[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うっひゃあ～～～っ！！\nなんかスッゴイの[出/で]てきました！",
+    "french": "Waaaaaah !!\nUn truc énorme est sorti !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4750.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "げ…[CR][激/げき]ヤバな[怨念/おんねん]の[固/かた]まり[C]です！\nコレは[体/からだ]に[悪/わる]いに[決/き]まってます！",
+    "french": "C'est… [CR]un amas de rancune ultra-dangereux[C] !\nÇa ne peut être que mauvais pour lui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4750.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "せっかく[出/だ]した[CR][悪/わる]いモノ[C]…\nここで[壊/こわ]しちゃいましょう！！",
+    "french": "On a réussi à faire sortir [CR]le mal[C]…\nDétruisons-le ici même !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4750.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おっしゃあ！\n[CR][怨念/おんねん]の[固/かた]まり[C]　[破壊成功/はかいせいこう]っ！！",
+    "french": "Ouais !\n[CR]Amas de rancune[C] détruit !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フクロウも[苦/くる]しんでますけど\nこれも　[彼/かれ]を[助/たす]けるためです！！",
+    "french": "Owl souffre aussi,\nmais c'est pour le sauver !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね　フクロウさんっ！\nはやく　よくなって…！！",
+    "french": "Pardon, Owl !\nRemets-toi vite… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_4800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]！　その[程度/ていど]の[連中/れんちゅう]に\nなにをてこずっている！！",
+    "french": "Yoros ! Pourquoi as-tu tant de mal\navec des adversaires aussi faibles !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よくも　[我/わ]が[主/あるじ]を…！\n[酒呑童子様/しゅてんどうじさま]　[加勢/かせい]いたします！！",
+    "french": "Comment osez-vous, mon maître… !\nSire Sodartha, je viens vous prêter main-forte !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うわ～っ！　ヤバいってアレ！\nメチャクチャ[CR][殺気/さっき][C][出/で]てんじゃん！",
+    "french": "Waaah ! C'est chaud, ça !\nIl dégage une [CR]aura meurtrière[C] de malade !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん[助/たす]けたときといっしょ！\n[CR]ウォッチの[力/ちから]　[使/つか]え！[C]　だぜ！！",
+    "french": "Comme quand on a sauvé Junyor !\n[CR]Utilise le pouvoir de la Watch ![C] Vas-y !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃあ！\n[殺気/さっき]　[吸/す]い[取/と]っちゃったぜ！！",
+    "french": "Ouais !\nOn a aspiré son aura meurtrière !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "きりん　クタクタ！\n[CR][今/いま]がチャンス[C]！　だぜ！！",
+    "french": "Kyryn est épuisé !\n[CR]C'est le moment[C] ! Vas-y !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "きりんの[殺気/さっき]　ヤバイ！　だぜ！\nでも　[CR]ウォッチの[力/ちから]　[使/つか]える[C]！",
+    "french": "L'aura meurtrière de Kyryn, c'est grave !\nMais on peut [CR]utiliser le pouvoir de la Watch[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチの[力/ちから]か…\nよーし　[次/つぎ]はなんとかするぞ！",
+    "french": "Le pouvoir de la Watch…\nBon, la prochaine fois, je vais m'en occuper !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわっ！\n[朱雀/すざく]も[CR][殺気/さっき][C]が[出/で]てるし！！",
+    "french": "Ouah !\nSuzaku dégage aussi une [CR]aura meurtrière[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…てことは　[CR]アレ[C]が[使/つか]えるな！\nよーし　[頼/たの]むぜ[妖怪/ようかい]ウォッチ！！",
+    "french": "… Alors on peut utiliser [CR]ça[C] !\nAllez, je compte sur toi, Yo-kai Watch !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うおっしゃあああ！！\n[CR][殺気/さっき]スイトール[C][成功/せいこう]っ！！",
+    "french": "Ouaaaaais !!\n[CR]Aspiration d'aura meurtrière[C] réussie !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[朱雀/すざく]もフラフラだウリ！\n[今/いま]のうちに　[総攻撃/そうこうげき]ウリ～！！",
+    "french": "Suzaku chancelle aussi !\nAttaque générale tant qu'on peut !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわあっ！　[今/いま]のなに！？\n[鳥/とり]が[出/で]てきたんだけど…！？",
+    "french": "Ouah ! C'était quoi, ça ?!\nUn oiseau est apparu… !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれは　[剣武魔神/けんぶまじん]・[朱雀/すざく]の\n[CR][幻獣/げんじゅう]としての[姿/すがた][C]ウリ！！",
+    "french": "C'est la [CR]forme de bête mythique[C]\ndu dieu guerrier Suzaku !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そんなワザまで[使/つか]えるのか…！\n[手/て]ごわい[相手/あいて]だぜ　[朱雀/すざく]！！",
+    "french": "Il sait même faire ça… !\nUn adversaire coriace, ce Suzaku !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おい　[山姥/やまんば]のヤツを[見/み]ろ！！\n[包丁/ほうちょう]が[抜/ぬ]けなくて　あせってる！",
+    "french": "Hé, regardez Babouchka !!\nElle n'arrive pas à retirer son couteau, elle panique !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すごい[CR][殺気/さっき][C]が[出/で]てるよ！！\nあれ　どうにかできないかな！？",
+    "french": "Elle dégage une [CR]aura meurtrière[C] énorme !!\nOn ne pourrait pas en profiter ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと～～[大丈夫/だいじょうぶ]でしたか！？\nあの[CR][噛/か]みつき[攻撃/こうげき][C]ヤバすぎです！",
+    "french": "Hé, ça vaaa ?!\nCette [CR]attaque de morsure[C] est trop dangereuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[玄武/げんぶ]の[方/ほう]に[連/つ]れて[行/い]かれないよう\n[動/うご]きをよく[見/み]て　[逃/に]げて～ッ！！",
+    "french": "Pour ne pas vous faire entraîner vers Genbu,\nobservez bien ses mouvements et fuyeeez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[手/て]ぬるいぞ　[小僧/こぞう]ども！！\nその[程度/ていど]でワシに[勝/か]つつもりか！",
+    "french": "Trop mollassons, les gamins !!\nVous comptez me battre avec ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あぶな～いでうぃす～！\n[玄武/げんぶ]の[動/うご]きに[気/き]を[付/つ]けてっ！！",
+    "french": "Attentioooon, yo !\nFaites gaffe aux mouvements de Genbu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_5950.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ハハハハハ！\nどうしたどうしたっ！！",
+    "french": "Ha ha ha ha ha !\nAlors, alors, qu'est-ce qui se passe ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "グッ…　[一度/いちど]くらっただけで！\nあの[攻撃/こうげき]　[注意/ちゅうい]しないと…！！",
+    "french": "Ugh… Juste un coup, et voilà !\nIl faut se méfier de cette attaque… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "アーーーーッハッハッ！！\nあんたたちの[魂/たましい]はウマいねぇ！",
+    "french": "Ha ha ha ha ha !!\nVos âmes sont délicieuses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あのお[方/かた]にささげる[前/まえ]に\nアタシが[食/く]い[尽/つ]くしちまうよぉ！",
+    "french": "Avant de les offrir à mon maître,\nje vais toutes les dévorer moi-même !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれっ！！\n[白虎/びゃっこ]　[消/き]えませんでした！？",
+    "french": "Hein !!\nByakko a disparu, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ハハッ！　オレの[速/はや]さに\nついてこれるか！？",
+    "french": "Ha ha ! Vous arrivez\nà suivre ma vitesse ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "くっ…　アイツ　あの[攻撃/こうげき]で\nお[前/まえ]らの[CR][力/ちから]を[吸/す]っちまう[C]のか！！",
+    "french": "Ugh… Avec cette attaque,\nil [CR]vous aspire votre force[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヤツの[動/うご]きに　[注意/ちゅうい]してくれ！！",
+    "french": "Faites attention à ses mouvements !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フハハハハ！　[貴様/きさま]らの[力/ちから]\n[利用/りよう]させてもらったぞ！",
+    "french": "Ha ha ha ! J'ai bien profité\nde votre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6350.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アイツ…[攻撃/こうげき]を[強化/きょうか]しただと！？\nあの[CR][吸収/きゅうしゅう][攻撃/こうげき][C]…やっかいだな！",
+    "french": "Il a renforcé ses attaques, celui-là ?!\nCette [CR]attaque d'absorption[C]… quelle plaie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6350.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ミツマタノヅチ　[大/だい][号泣/ごうきゅう]っ！！\n[目玉/めだま]が[落/お]っこちそうですよっ！！",
+    "french": "Triptyk pleure toutes les larmes de son corps !!\nSes yeux vont presque tomber !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]よっ！　あの[目玉/めだま]を\n[CR][妖怪/ようかい]ウォッチで[引/ひ]っこ[抜/ぬ]いて[C]！！",
+    "french": "Maintenant ! Arrachez cet œil\n[CR]avec la Yo-kai Watch[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]のウォッチにはその[力/ちから]がある！\nさあ　やってみて！！",
+    "french": "Ta Watch en a le pouvoir !\nAllez, essaie !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "な…なんということでしょう！\n[元気/げんき]な[CR]めだまん[坊/ぼう][C]の[誕生/たんじょう]ですっ！",
+    "french": "Mais… c'est incroyable !\nUn [CR]Globulœil[C] plein d'énergie vient de naître !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]がしたらまた[体/からだ]に[戻/もど]っちゃう！\n[急/いそ]いで[倒/たお]しましょうっ！",
+    "french": "S'il s'échappe, il va retourner dans son corps !\nVite, battons-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すばしっこく[逃/に]げ[回/まわ]る[相手/あいて]には\n[CR][遠距離攻撃/えんきょりこうげき][C]がオススメよ！！",
+    "french": "Contre un adversaire qui fuit très vite,\nles [CR]attaques à distance[C] sont recommandées !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やりましたね！！\nミツマタノヅチに[大/だい]ダメージっ！",
+    "french": "On a réussi !!\nGros dégâts à Triptyk !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　アイツを\nおとなしくさせなくっちゃね！",
+    "french": "En tout cas, il faut\nle calmer, celui-là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アイツは　[CR][目玉/めだま]が[弱点/じゃくてん][C]よ！\n<CMD_TARGET_L><CMD_TARGET_R>で　ターゲットにして！",
+    "french": "Son [CR]point faible, c'est son œil[C] !\nCible-le avec <CMD_TARGET_L><CMD_TARGET_R> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ピ～～～～ンチッ！！！\n[石/いし]になっちゃいましたよぉ！！",
+    "french": "Au secouuuuurs !!!\nVous êtes changés en pierre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR]いろんなボタンを[押/お]しまくれば[C]\n[石化/せきか]が[解/と]けやすくなりますっ！",
+    "french": "[CR]Appuyez sur plein de boutons[C]\npour vous libérer plus vite de la pétrification !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ヤバそうな[攻撃/こうげき]が[来/き]ますよ！\n[回避/かいひ]してくださ～～い！！",
+    "french": "Une attaque dangereuse arrive !\nÉvitez-laaaa !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_6900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ミツマタノヅチ　[弱/よわ]ってます！！\nあと[一息/ひといき]でうぃっす～！！",
+    "french": "Triptyk faiblit !!\nEncore un petit effort, yo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウガーッ！\nオレノ[内臓/ないぞう]…　[落/お]トスナァ！！",
+    "french": "Grrraah !\nMes organes… Ne les faites pas tomber !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ムムッ！？　[攻撃/こうげき]すると\n[CR][内臓/ないぞう]がポロリ[C]するようですっ！！",
+    "french": "Hmm ?! On dirait que quand on l'attaque,\n[CR]ses organes tombent[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま][落/お]ちたのは　[CR][肺/はい][C]ですねっ！\nズバリ　[高品質/こうひんしつ]な[肺/はい]です！",
+    "french": "Là, il vient de perdre un [CR]poumon[C] !\nUn poumon de premier choix, ma parole !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[肺/はい]だけに…ハイクオリティ…\nうひゃひゃひゃひゃ！！",
+    "french": "Un poumon pareil…\nc'est à couper le souffle ! Hi hi hi hi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[立派/りっぱ]な[CR][肝臓/かんぞう][C]が[落/お]ちましたね\n[私/　わたくし]　カンゾウしましたっ！",
+    "french": "Un beau [CR]foie[C] est tombé.\nJ'en ai le foie tout retourné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][横隔膜/おうかくまく][C]がポロリでうぃす！\nなんともレアな[内臓/ないぞう]ですね！",
+    "french": "Le [CR]diaphragme[C] est tombé, yo !\nC'est un organe bien rare !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[焼/や]き[肉/にく]で[言/い]う『ハラミ』の\n[部位/ぶい]にございまっす！！",
+    "french": "Au barbecue, c'est le morceau\nqu'on appelle « la hampe » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イ～ッ！　[CR][胃/い][C]が[落/お]ちました！\nこれは　いい[胃/い]ですね！！",
+    "french": "Iiih ! L'[CR]estomac[C] est tombé !\nQuel bel estomac !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イ～ヒッヒッヒヒ！！\n[胃/い]～ッヒッヒヒ！！",
+    "french": "Ça m'estomaque ! Hi hi hi hi !!\nÇa m'estomaaaque !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][大腸/だいちょう][C]なんか[落/お]としちゃって\nだいちょうぶ　ですかぁ？",
+    "french": "Perdre son [CR]gros intestin[C],\nc'est pas un gros souci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なーんちゃって！\nなーんちゃって！！",
+    "french": "Je plaisante !\nJe plaisaaante !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][小腸/しょうちょう][C]とって　[絶好調/ぜっこうちょう]！\nチョーいい[感/かん]じですっ！！",
+    "french": "L'[CR]intestin grêle[C] est tombé !\nC'est grêle-ment génial !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "とうとう[残/のこ]る[内臓/ないぞう]は[心臓/しんぞう]のみっ！\nすごい[妖気/ようき]の[反応/はんのう]ですっ！！",
+    "french": "Il ne reste plus que le cœur !\nQuel puissant signal d'énergie Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウガーーーッ！\n[心臓/しんぞう]ダケハ　[落/お]トスモノカッ！！",
+    "french": "Grrraaaah !\nMon cœur, je ne le laisserai pas tomber !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "きっと　あれが[弱点/じゃくてん]のはず！\nどうにかして[CR][落/お]としましょう[C]！！",
+    "french": "Ce doit être son point faible !\nTrouvons un moyen [CR]de le faire tomber[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ノオ～～～～ッ！！\nオレノ　[CR][心臓/しんぞう][C]ガッ！！",
+    "french": "Noooooooon !!\nMon [CR]cœur[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[絶対/ぜったい]ニ　[CR][攻撃/こうげき][C]スルナ！！\nウオオ　ヤメテクレェ！！",
+    "french": "Surtout, ne [CR]l'attaquez[C] pas !!\nOuaaah, arrêtez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_7900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>[君/くん]！　[今/いま]こそ\n[CR][憑依/ひょうい]・[不動明王/ふどうみょうおう][C]です！",
+    "french": "<NAME_TOUMA_888> ! C'est le moment\ndu [CR]Conversprit avec Fudo-Myou[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR]<CMD_SUPECIAL_SKILL>[同時/どうじ][押/お]し[C]で\n[力/ちから]を[解/と]き[放/はな]つのでうぃす！",
+    "french": "[CR]Appuyez en même temps sur <CMD_SUPECIAL_SKILL>[C]\npour libérer ce pouvoir, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "で　[出/で]たあああっ！！\n[不動明王/ふどうみょうおう]　[出/で]ましたああ！",
+    "french": "Le… le voilààà !!\nFudo-Myou est apparu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もう[一度/いちど]<CMD_SUPECIAL_SKILL>[同時/どうじ][押/お]しで\n[CR]『[雷鳴鉄槌斬/らいめいてっついぎ]り』[C][発動/はつどう]です！",
+    "french": "Appuyez encore en même temps sur <CMD_SUPECIAL_SKILL>\npour déclencher l'[CR]« Égruge foudroyant »[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "タイミングよくボタンを\n[押/お]すと　テンションアップ！",
+    "french": "Appuyez au bon moment\npour faire monter la tension !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]こそ[必殺技/ひっさつわざ]を[出/だ]す[時/とき]です！\nやってしまいましょう！！",
+    "french": "C'est le moment d'utiliser l'attaque spéciale !\nAllez-y à fond !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なっ…　なぜ\nヤツの[妖気/ようき]がここに！？",
+    "french": "Qu… Comment se fait-il\nque son énergie soit ici ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　[何/なに]を[驚/おどろ]いている？\n[死人/しにん]にでも[会/あ]ったか　[空亡/そらなき]！？",
+    "french": "Hé… Qu'est-ce qui t'étonne ?\nTu as vu un mort, Mavrilyos ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[声/こえ]…\nもしかしてカイラ[様/さま]！？",
+    "french": "Cette voix…\nNe serait-ce pas dame Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カイラに[宿/やど]る　イザナの[魂/たましい]を…\nこの[CR][妖水晶/ようすいしょう][C]に[注/そそ]ぎ[込/こ]んだ！！",
+    "french": "L'âme d'Izana qui habitait Ananta…\nje l'ai versée dans ce [CR]cristal démoniaque[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[蛇王/じゃおう]カイラが[命/めい]じる！！\n[CR][我/わ]が[魂/たましい]を[取/と]り[込/こ]み[C]　[空亡/そらなき]を[討/う]て！",
+    "french": "Moi, Ananta, j'ordonne !!\n[CR]Absorbez mon âme[C] et abattez Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[迷/まよ]うことはない！\n[我/わ]が[魂/たましい]…　[CR][空亡/そらなき]に[向/む]かって[撃/う]て！[C]",
+    "french": "Allez, n'hésitez pas !\nMon âme… [CR]tirez-la sur Mavrilyos ![C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ギャーッ！！\nカイラ[様/さま]が[壊/こわ]れちゃいました！",
+    "french": "Aaargh !!\nDame Ananta s'est brisée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の[私/わたし]は[空亡/そらなき]を[倒/たお]すための[光/ひかり]！\n[気/き]づかいは[無用/むよう]！！",
+    "french": "Je ne suis plus que la lumière qui abattra Mavrilyos !\nInutile de vous en soucier !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "チイッ　まだ[現/あらわ]れるか！！\n[何度/なんど][来/こ]ようと　[壊/こわ]すまでだ！！",
+    "french": "Tch, il en réapparaît encore !!\nPeu importe combien il en vient, je les briserai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ならばこちらは\n[何度/なんど]でも　[作/つく]り[直/なお]す！！",
+    "french": "Dans ce cas, nous,\nnous en recréerons autant qu'il le faudra !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]！　[我/われ]らの[絆/きずな]の[力/ちから]\nとくと　[受/う]けるがいい！！",
+    "french": "Mavrilyos ! Goûte donc\nà la force de nos liens !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こしゃくな…\nだが　[私/わたし]は[負/ま]けん！！",
+    "french": "Insolents…\nmais je ne perdrai pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[結界/けっかい]が[破/やぶ]れた！！\nたたみかけるぞ　お[前/まえ]たち！！",
+    "french": "La barrière est brisée !!\nEnchaînons, vous autres !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]よ…　お[前/まえ]はひとつ\n[見込/みこ]み[違/ちが]いをしているぜ…！",
+    "french": "Mavrilyos… tu as fait\nune erreur de calcul… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くらえ！　コレが[答/こた]えだッ！！",
+    "french": "Prends ça ! Voilà ma réponse !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "な…　なぜだッ…！！\nなぜ　[我/わ]が[CR][結界/けっかい][C]が[破/やぶ]れる！？",
+    "french": "Co… comment… !!\nComment ma [CR]barrière[C] peut-elle céder ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が[相手/あいて]にしているのは\nただの『[閻魔/えんま]』ではないからだ！",
+    "french": "Parce que tu n'as pas affaire\nà un simple « Enma » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]と[妖怪/ようかい]の[魂/たましい]をそなえた\n[新/あら]たな[妖魔界/ようまかい]の[王/おう]！！",
+    "french": "Je suis le nouveau roi du monde des Yo-kai,\nqui possède l'âme d'un humain et d'un Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8850.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CG][夜叉/やしゃ]エンマ[C]を　なめるなよ！！",
+    "french": "Ne sous-estime pas [CG]Enma Yaksha[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8850.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フハハ…　[前/まえ]と[同/おな]じ[戦/たたか]いが\n[通用/つうよう]すると[思/おも]うなよ…！！",
+    "french": "Ha ha… Ne crois pas que la même tactique\nque la dernière fois fonctionnera… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "クッ…　オレの[力/ちから]すら[防/ふせ]ぐか！\nこれでは　[攻撃/こうげき]が[通/とお]らん！！",
+    "french": "Ugh… Il bloque même mon pouvoir !\nNos attaques ne passent pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やはり　イザナの[力/ちから]なくして\nヤツの[討伐/とうばつ]は[不可能/ふかのう]か…！",
+    "french": "Comme je le craignais, sans le pouvoir d'Izana,\nimpossible de le vaincre… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_8900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[数多/あまた]の[妖怪/ようかい]を[封/ふう]じる　ガシャが…\nお[前/まえ]たちの[絆/きずな]に　[導/みちび]かれたのだ！",
+    "french": "Le Bingo-kai, qui scelle d'innombrables Yo-kai…\na été guidé par vos liens !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]よ　その[魔導鏡/まどうきょう]の[光/ひかり]で\n[CR]まだ[見/み]ぬ[友/とも]を　[導/みちび]くがよい[C]！！",
+    "french": "Détectives, avec la lumière de ce miroir magique,\n[CR]guidez les amis que vous n'avez pas encore rencontrés[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ワシらのともだちを[傷/きず]つけるとは\nいい[度胸/どきょう]じゃのうッ！！",
+    "french": "Vous avez osé blesser nos amis ?\nVous avez du culot !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "シャイニィィィングッ！！\nオレの[光/ひかり]の[前/まえ]に[砕/くだ]けちまいなッ！",
+    "french": "Shiniiiiing !!\nVolez en éclats devant ma lumière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[世界/せかい]を　[壊/こわ]すつもりなの？\nそんなの[絶対/ぜったい][許/ゆる]さないんだけど！",
+    "french": "Tu veux détruire ce monde ?\nCa, je ne le pardonnerai jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]ら～っ！　ビートを[燃/も]やせ！\n[魂/たましい]を　たぎらせるんだ～～っ！！",
+    "french": "Hé, vous autres ! Faites brûler le rythme !\nFaites bouillonner vos âmes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[皆/みな]の[者/もの]　まだまだこれからじゃ！\n[気持/きも]ちを　[強/つよ]く[持/も]て！！",
+    "french": "Tout le monde, ce n'est que le début !\nGardez le moral !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まだ[倒/たお]れてはならぬ…\nさあ　しっかりするのじゃ！！",
+    "french": "Vous ne devez pas tomber encore…\nAllons, tenez bon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "チクショー！　やってやりますよ\nやりゃあいいんでしょうが～っ！",
+    "french": "Bon sang ! Je vais le faire, d'accord ?\nC'est ça que vous voulez, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9910.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オレの[輝/かがや]きを[食/く]らいなッ！\n[閃光/せんこう]ドラゴンラァァァッシュ！",
+    "french": "Goûte à mon éclat !\nIlluminatiooooon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9920.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]のバリアが　[弱/よわ]まってます！\nさすが　ヒカリオロチっ！！",
+    "french": "La barrière de Mavrilyos faiblit !\nBravo, Luminoct !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9920.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さあ　まだまだ[行/い]くぜっ！\n[閃光/せんこう]ドラゴンラァァァァッシュ！",
+    "french": "Allez, on continue !\nIlluminatiooooooon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9920.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]は…　オレたちの\n[光/ひかり]だああああああああっ！！",
+    "french": "Les détectives… sont notre\nlumièèèèèèèère !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9920.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[何故/なぜ]だ…　[何故/なぜ]エンマがいる！？\n[貴様/きさま]は　[未来/みらい]に[閉/と]じ[込/こ]めたはず！",
+    "french": "Pourquoi… Pourquoi Enma est-il ici ?!\nJe t'avais enfermé dans le futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9930.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[時代/じだい]の『エンマ[大王/だいおう]』に\n[会/あ]うのは[初/はじ]めてか！？",
+    "french": "C'est la première fois que tu rencontres\nle « roi Enma » de cette époque ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9930.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[王/おう]　カイラよ！\n[王/おう]の[力/ちから]を　[魔導鏡使/まどうきょうつか]いに[注/そそ]ぐぞ！",
+    "french": "Ananta, roi du futur !\nVersons le pouvoir des rois dans le porteur du miroir magique !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9930.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]…　[今/いま]こそお[前/まえ]たちに\nイザナとミカド[王/おう]の[力/ちから]を[授/さず]ける！",
+    "french": "Détectives Yo-kai… Je vous confère maintenant\nles pouvoirs d'Izana et du roi Mikado !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9940.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][魔導鏡/まどうきょう]を[天/てん]にかかげ[C]…\n[全/すべ]ての[妖怪/ようかい]の[力/ちから]を[集/あつ]めるのだ！",
+    "french": "[CR]Levez le miroir magique vers le ciel[C]…\net rassemblez la force de tous les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9940.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それがお[前/まえ]たちに　たくされた…\n[CR][妖怪/ようかい]たちの　[友情/ゆうじょう]パワー[C]だ！！",
+    "french": "Voilà ce qui vous a été confié…\nla [CR]force de l'amitié des Yo-kai[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すごい…　[力/ちから]がみなぎってくる！\nこれが　[妖怪/ようかい]みんなの[力/ちから]…！！",
+    "french": "Incroyable… La force m'envahit !\nC'est la force de tous les Yo-kai… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9950.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さあ　もっと[力/ちから]を[集/あつ]めてくれ！\nオレたちの[全力/ぜんりょく]をぶつけるんだ！",
+    "french": "Allez, rassemblez encore plus de force !\nFrappons de toutes nos forces !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9950.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よくやった！　[友情/ゆうじょう]パワー\nチャージ[完了/かんりょう]だ！！",
+    "french": "Bien joué ! Force de l'amitié\nentièrement chargée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9950.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　お[前/まえ]たちにすべての[妖怪/ようかい]の\n[願/ねが]いが[届/とど]けられた…！",
+    "french": "Les vœux de tous les Yo-kai\nvous sont maintenant parvenus… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9950.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ…　お[前/まえ]たちの\nすべての[力/ちから]で　[空亡/そらなき]を[討/う]つのだ！",
+    "french": "Détectives Yo-kai… Abattez Mavrilyos\navec toute votre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9950.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[弱/よわ]き[者/もの]どもが　[寄/よ]り[集/あつ]まって\nこしゃくな[真似/まね]を…",
+    "french": "Des faibles qui s'unissent\npour me jouer de sales tours…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9960.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なにもかも　[終/お]わらせてやる！",
+    "french": "Je vais mettre fin à tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev81_9960.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

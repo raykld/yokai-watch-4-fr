@@ -1,0 +1,72 @@
+# Carte t102 — dialogues de PNJ
+# ブリザードウルフ = Loup du Blizzard ; バーニングドラゴン = Junyogre ; 妖気汚染 = Yo-krasse ; ケースケ = Nolan
+# ジンタ = Morgan'ique ; 鍋人間 = homme-marmite ; おばちゃん : parler familier (dialecte du Kansai)
+
+@map/t102_npc_text
+17 S'il avait été aussi mignon que Morgan'ique,\nça ne m'aurait pas dérangée du tout.
+18 Pendant les vacances, je m'occupe des volubilis.\nHi hi, ils sont bien fleuris, non ?
+19 Hein, grande sœur ?!\nQu'est-ce que tu fais ici ?
+20 Moi, j'aide un ami à chercher\nquelque chose d'important.
+21 Franchement, pourquoi il a perdu\nune carte aussi ultra-rare ?
+22 Ah, <NAME_TOUMA_888> !\nTu n'as pas vu la carte du Loup du Blizzard ?
+23 Mon ami dit qu'il l'a perdue ici,\nmais on ne la trouve nulle part.
+24 Si tu la trouves, va parler à mon ami !\nJe compte sur toi !
+25 Ouah !\nTu me ressembles trop, toi ?!
+26 Ah, tu t'appelles <NAME_KETA_8888>……\nMais c'est le même nom que papa !
+27 Quelle coïncidence…\nMoi, c'est Nolan, enchanté !
+28 Elle fait envie, la carte du Loup du Blizzard.\nMais si je l'avais, Junyogre m'attaquerait… ?
+29 … Ha ha.\nÇa fait trop peur, finalement, non merci.
+30 <NAME_TOUMA_888>, c'est vrai\nqu'on t'a donné le Loup du Blizzard ?!
+31 Quand tu te bats contre moi, interdit de l'utiliser !\nJe ne pourrai jamais gagner !!
+32 Cet été, c'est moi qui attraperai\nle plus gros scarabée rhinocéros !
+33 Hé hé, moi non plus, je ne perdrai pas !\nCette année, j'ai une arme secrète !
+34 Hein, une arme secrète, c'est quoi ?!\nUn filet à insectes ultra-high-tech ?!
+35 Surprise le jour de la chasse aux insectes !\nHé hé… C'est le truc que les scarabées adorent !
+36 Les yeux de thon sont très nourrissants et bons pour les yeux fatigués,\nmais peu de gens le savent…
+37 Ce Yo-kai à l'œil géant en connaît un rayon !\nJ'aimerais le revoir pour discuter tranquillement.
+38 Moi, je t'attends ici.
+39 Il y avait des empreintes…\nmais il n'est plus ici, on dirait.
+40 Ensuite, je veux aller au [CR2]sanctuaire[C] du coin !\nIl paraît qu'on l'a vu là-bas aussi !
+41 Hmm…\nOn l'aurait vu par ici…
+44 Je ne suis pas le seul\nà avoir été attaqué par le « dragon rouge ».
+45 S'il te plaît ! Bats Junyogre !\nSinon, je ne peux plus sortir [CR2]la nuit[C] !
+46 Quand je vais au lit seule le soir, j'y repense.\nIl m'a vraiment fait peur, cet [CR2]« homme-marmite »[C] !
+47 Et pourtant, ce soir-là, ma maman\na fait du curry dans une grosse marmite !
+48 Le curry de maman est trop bon, alors je l'ai mangé…\nmais je ne veux plus voir de marmite pendant un moment…
+49 Par ici, on a entendu une voix suspecte\nqui disait : « Bats-toi en duel… ! »
+50 C'est forcément un coup de Yo-kai !\nFaisons une [CR2]recherche[C] dans le coin !
+51 C'est peut-être un coup de Yo-kai !\nFaisons une [CR2]recherche[C] dans le coin !
+52 C'est forcément un coup de Yo-kai…\nFaisons une [CR2]recherche[C] dans le coin !
+53 C'est forcément un coup de Yo-kai !\nOn fait une [CR2]recherche[C] dans le coin ?
+54 Essaie cette clé pour voir\nsi elle ouvre la porte !
+55 Allez, vite, vite !
+56 Merci.\nD'avoir pu en parler, je me sens un peu mieux.
+61 Oh, ces enfants qui prennent des bonbons…\nOn les appelle les « fées », alors.
+62 Oui, c'est peut-être bien vrai.
+63 Hi hi, je me laisse emporter par la conversation…
+64 Oh, vous avez découvert qui sont les « fées » ?\nAlors je n'entendrai plus ces voix.
+65 C'est embêtant qu'ils prennent mes bonbons,\nmais s'ils viennent en acheter, ils sont toujours les bienvenus.
+93 Dis donc, toi, t'es un sacré travailleur.\nTata est épatée !
+94 Si seulement mon fils était aussi docile que toi\net m'écoutait un peu…
+95 Oh là ! Je me suis laissée aller à papoter.\nExcuse-moi.
+96 Tu as nettoyé de la [CR2]Yo-krasse[C]\nplus de [CG2]100[C] fois !
+97 Grâce à tout ce que tu as nettoyé,\nla ville est un peu plus propre, non ?
+98 Allez !\nÀ partir de maintenant, tata va donner tout ce qu'elle a !
+99 Je ne pourrai plus te donner des bonbons aussi souvent,\nmais je vais te donner un truc un peu mieux.
+100 Tu as nettoyé de la [CR2]Yo-krasse[C]\nplus de [CG2]150[C] fois !
+101 Toi ! T'en as nettoyé un paquet !\nTata en est toute retournée !
+102 Tu dois être bien sage à la maison aussi !\nÇa se voit sur ta figure !
+103 Moi aussi, quand j'étais jeune,\nma mère me félicitait souvent…
+104 Tu as nettoyé de la [CR2]Yo-krasse[C]\nplus de [CG2]200[C] fois !
+105 … Toi, t'es incroyable.\nT'en as nettoyé une quantité incroyable.
+106 Je ne pensais pas que tu irais aussi loin !\nTata est émue aux larmes, bonbons et tout !
+107 Ta tête si appliquée\nme fait penser à mon fils.
+108 Je sais pas pourquoi, mais il ne pense qu'à la chasse au trésor.\nL'aventure, c'est à la mode en ce moment ?
+109 Enfin, avoir quelque chose qui nous passionne,\nc'est une forme de bonheur, je trouve…
+110 Continue comme ça : dès que tu trouves de la [CR2]Yo-krasse[C],\nnettoie-la à tour de bras ! Je compte sur toi !
+111 J'ai trouvé [CG2]ses empreintes[C] !
+112 On dirait qu'il ne compte plus se cacher, nyan.\nLa prochaine fois, je me déchaîne pour de bon.
+113 Snif snif……\nCette école sent quelque chose.
+114 L'odeur de chaussons d'intérieur bien puants,\noubliés par leur propriétaire… !
+115 Euh… Le dernier, c'était la chambre 205.\nLa politesse, c'est essentiel, il faut bien faire !
+116 …… Ugh.\nJe stresse tellement que j'ai mal au ventre…

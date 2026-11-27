@@ -1,0 +1,799 @@
+[
+  {
+    "source": "いや～　<NAME_FUMI_8888>ちゃんのおかげで\nなんとかなったね～！",
+    "french": "Eh bien, grâce à <NAME_FUMI_8888>,\non a fini par s'en sortir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>　デレデレしてるニャン…。",
+    "french": "<NAME_KETA_8888> est complètement sous le charme, miaou…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フクロウの[件/けん]も　[無事/ぶじ]に[解決/かいけつ]したし…\nあのときの<NAME_FUMI_8888>ちゃん　[頼/たの]もしかったね。",
+    "french": "L'affaire Owl s'est bien terminée…\n<NAME_FUMI_8888> a vraiment assuré, ce jour-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "でも[惜/お]しいよなぁ～！\nあの[子/こ]　[夏休/なつやす]みの[旅行/りょこう]とかで　[来/こ]れないんだろ？",
+    "french": "Mais c'est dommage !\nElle ne peut pas venir à cause d'un voyage pendant les vacances, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いっしょに　[探偵団/たんていだん]やりたかったなぁ～…。",
+    "french": "J'aurais aimé qu'elle rejoigne les détectives…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん　あたらしい　なかま！\nスカウト！　だぜ！！",
+    "french": "Junyor recrute\nune nouvelle amie ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん！",
+    "french": "<NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "え…　え？",
+    "french": "Hein… Quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "えーーーーーーー！？\n<NAME_FUMI_8888>ちゃん！？",
+    "french": "Quoiiii ?!\n<NAME_FUMI_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　ええっ　え！　ど…　どうしてここに！？\nりょ…　[旅行/りょこう]はどうしたの！？",
+    "french": "Hein ?! Mais… Qu'est-ce que tu fais ici ?!\nEt… Et ton voyage ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "パパにお[願/ねが]いして　のばしてもらっちゃった！\nわたしも　[妖怪探偵団/ようかいたんていだん]に[入/い]れてほしくって！",
+    "french": "J'ai demandé à papa de le repousser !\nMoi aussi, je veux rejoindre les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチの[使/つか]い[手/て]として\nわたしにも　[手伝/てつだ]えることがあると[思/おも]うから…！",
+    "french": "Maintenant que je porte une Yo-kai Watch,\nje suis sûre que je peux vous aider… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "んん？？　つまりこれって…\n[私/わたし]は　[自分/じぶん]のお[父/とう]さんとお[母/かあ]さんと……？",
+    "french": "Hmm ? Alors ça veut dire…\nQue je vais faire équipe avec mon père et ma mère… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おおおっと！！\nそれ[以上/いじょう]はダメでうぃっす！！！",
+    "french": "Oh là là !\nPas un mot de plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "あぶない！　また[透明/とうめい]になっちゃう…！",
+    "french": "Attention ! Je vais encore devenir transparente… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "またウォッチ[使/つか]いが　[妖怪探偵団/ようかいたんていだん]に\n[入/はい]ってくれるなんてな！　[心強/こころづよ]いぜ！！",
+    "french": "Une porteuse de Watch de plus chez les détectives Yo-kai !\nC'est du renfort de choix !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうだね　[大歓迎/だいかんげい]だよ。",
+    "french": "Oui, tu es la bienvenue.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "うんうん！　[大/だい]・[大/だい]・[大/だい][歓迎/かんげい]！！\n<NAME_FUMI_8888>ちゃん！　ようこそ[妖怪探偵団/ようかいたんていだん]へ！！",
+    "french": "Oui, oui ! Mille fois bienvenue !\n<NAME_FUMI_8888>, bienvenue chez les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うん！　よろしくね！\n<NAME_KETA_8888>くん！　みんな！",
+    "french": "Merci ! Je suis contente d'être avec vous !\nAvec toi, <NAME_KETA_8888>, et avec tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "よろしくっ！！　ひゃっほーー！！",
+    "french": "Bienvenue ! Youhou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>　[浮/う]かれすぎだニャン！",
+    "french": "Tu t'emballes un peu trop, <NAME_KETA_8888>, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "やれやれですねぇ。",
+    "french": "Ah là là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "（お[父/とう]さんとお[母/かあ]さん　[仲良/なかい]いな～。\nちょっと　くすぐったい[気持/きも]ちだけど）",
+    "french": "(Papa et maman s'entendent si bien…\nÇa me fait tout drôle de les voir comme ça.)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あっ　そういえば…。",
+    "french": "Ah, au fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "どうしたの　<NAME_TOUMA_888>？",
+    "french": "Qu'est-ce qu'il y a, <NAME_TOUMA_888> ?",
+    "remplacer_equipe": true,
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        24
+      ],
+      [
+        "event/ev09_0600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "イナホちゃん　[ＵＳＡ/うさ]ピョンを[見/み]つけられたかな？\n[１人/ひとり]でさがすって[言/い]ってたけど…。",
+    "french": "Ariane a fini par retrouver Usapyon ?\nElle avait dit qu'elle le chercherait seule…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ああっ！\nそういえば　あれから[見/み]てないや…！",
+    "french": "Ah !\nC'est vrai qu'on ne l'a pas revue depuis… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ぜったい[助/たす]けるって[言/い]ってたもん。\n[大丈夫/だいじょうぶ]でしょ！",
+    "french": "Elle a promis qu'elle le sauverait.\nTout ira bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2700.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "もうお[昼/ひる]ダニ～…！\nだれも[助/たす]けに[来/こ]ないなんて　ひどいダニ～！！",
+    "french": "Il est déjà midi… !\nPersonne vient me sauver, c'est vraiment pas gentil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イナホォ～……。",
+    "french": "Ariane…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョン　[見/み]～っけ！",
+    "french": "Trouvé, Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "イ…　イナホ！？",
+    "french": "A… Ariane ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おっ…　[遅/おそ]すぎダニー！！！",
+    "french": "T'en as mis, du temps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いや～　ぜんぜん[見/み]つかんなくってさぁ…\nあははは。",
+    "french": "Eh oui… Je n'arrivais vraiment pas à te trouver…\nAh ah ah.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ダニ！！？\nけっこう　わかりやすい[場所/ばしょ]ダニよ！？",
+    "french": "Hein ?!\nJe suis pourtant pas bien caché !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "（ちょっとコンビニとか[寄/よ]ってたけど　だまっとこ…）",
+    "french": "(Je me suis aussi arrêtée à la supérette, mais mieux vaut ne rien dire…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ホントにさがしもの　へたくそダニね～！\nそんなんだから　[妖怪/ようかい]ウォッチもなくすダニ！",
+    "french": "T'es vraiment nulle pour retrouver les choses !\nPas étonnant que tu aies perdu ta Yo-kai Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "でも…　でも…",
+    "french": "Mais… Mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]てくれると　[思/おも]ってたダニ～！！",
+    "french": "Je savais que tu viendrais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうダニ！　イナホ！！",
+    "french": "Merci, Ariane !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2800.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[CR]さくら[第一小学校/だいいちしょうがっこう][C]へ[出発/しゅっぱつ]です！\n[ＵＳＡ/うさ]ピョンを[助/たす]けなきゃ～！",
+    "french": "Direction l'[CR]école élémentaire[C] !\nIl faut sauver Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ニャ～…　まったく\n[世話/せわ]がやけるニャン！",
+    "french": "Miaou… Vraiment,\nils nous en donnent, du travail !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR]おおもり[山/やま][C]にある\n[世界/せかい]のトビラに[行/い]くダニ！",
+    "french": "Allons à la porte des mondes,\nau [CR]Mont Sylvestre[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "グロかわいい[妖怪/ようかい]が\nたくさんいそうですな～！",
+    "french": "Il doit y avoir plein de Yo-kai\nhorriblement mignons là-bas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[妖怪/ようかい]たちのトラブル…\n[一体/いったい]　[何/なに]が[起/お]きてるんだろ。",
+    "french": "Ces troubles causés par les Yo-kai du futur…\nQu'est-ce qui peut bien se passer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "このあたりにいる[妖怪/ようかい]から\n[話/はなし]を[聞/き]くしかないですね～。",
+    "french": "Il va falloir interroger\nles Yo-kai des environs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イナホさんと[合流/ごうりゅう]しましょう！\n[CR]おおもり[山/やま][C]にいるはずです！",
+    "french": "Retrouvons Ariane !\nElle doit être au [CR]Mont Sylvestre[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　[本当/ほんとう]にイナホさんの\nニオイが[分/わ]かるの…？",
+    "french": "Dis, tu reconnais vraiment\nl'odeur d'Ariane… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ドーナツのニオイを\n[追/お]えば[大丈夫/だいじょうぶ]ダニ！",
+    "french": "Il suffit de suivre\nl'odeur des donuts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ってる[間/あいだ]に　ふたりで\nドーナツ[食/た]べてたんダニ！",
+    "french": "On en a mangé tous les deux\npendant qu'on vous attendait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "イナホのニオイは[近/ちか]いダニ！\nあっちダニ！！",
+    "french": "L'odeur d'Ariane est toute proche !\nPar là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7550.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっちって…　[中学校/ちゅうがっこう]？",
+    "french": "Par là… Au collège ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7550.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>の\n[世界/せかい]に[戻/もど]らないと…。",
+    "french": "Il faut retourner\ndans le monde de <NAME_KETA_8888>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さくら[元町公園/もとまちこうえん]の\nトビラに[急/いそ]ごう！",
+    "french": "Vite, rejoignons la porte\ndu parc de Sakura Motomachi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　イナホさんと\n[ＵＳＡ/うさ]ピョンが[心配/しんぱい]だね…。",
+    "french": "Je m'inquiète quand même\npour Ariane et Usapyon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん…　でも[私/わたし]たちは\n[妖怪/ようかい]の[集会/しゅうかい]に[行/い]ってみましょ！",
+    "french": "Oui… Mais de notre côté,\nallons voir cette assemblée des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪集会/ようかいしゅうかい]は　[CR2][真夜中/まよなか]の[河川敷/かせんじき][C]で\n[行/おこな]われるようですね～！",
+    "french": "L'assemblée des Yo-kai se tiendra\nsur les [CR2]berges à minuit[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あの[光/ひか]るワンちゃん…\nなんなんだろう？",
+    "french": "Ce petit chien lumineux…\nQu'est-ce que c'est ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おおもり[山/やま]まで[来/き]ちゃった。\nここに　[何/なに]かあるのかな？",
+    "french": "Me voilà au Mont Sylvestre.\nIl y a quelque chose ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[川/かわ]のほう　いく！\nみんな　たすける！　だぜ！",
+    "french": "Vers la rivière !\nOn va aider les autres ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "わたしに　[何/なに]ができるか\nまだ[分/わ]からないけれど…",
+    "french": "Je ne sais pas encore\nce que je peux faire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ジーたんがいっしょなら\n[大丈夫/だいじょうぶ]な[気/き]がする…！",
+    "french": "Mais avec Junyor,\nje me sens capable d'y arriver… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オロチ　キュウビ\nこころづよい　だぜ！",
+    "french": "Avec Octorgone et Kyubi,\non est plus forts ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フフフ　[頼/たよ]られるのは\n[悪/わる]い[気/き]はしないねぇ。",
+    "french": "Hé hé… Ce n'est pas désagréable\nde se sentir indispensable.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…[早/はや]く[行/い]くぞ。",
+    "french": "… Dépêchons-nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "はじまっちゃった…！\nみんなと[一緒/いっしょ]に[戦/たたか]うんだよね！",
+    "french": "Ça commence… !\nOn va se battre tous ensemble, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ハイッ！　ウォッチの[力/ちから]で\nみんなをサポートするんです！",
+    "french": "Oui ! Tu utiliseras les pouvoirs de ta Watch\npour soutenir les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[自分/じぶん]からガンガン\n[攻撃/こうげき]しても[ＯＫ/オッケー]ですよっ！",
+    "french": "Et bien sûr, tu peux aussi\nattaquer toi-même sans hésiter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8150.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "う…　うん！\nがんばってみるね！",
+    "french": "O… Oui !\nJe vais faire de mon mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8150.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "みなさん！　フクロウの[妖気/ようき]は\n[小学校/しょうがっこう]のほうから[感/かん]じますよ！",
+    "french": "Tout le monde ! Je sens l'aura d'Owl\ndu côté de l'école élémentaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あのお[兄/にい]さん…\nフクロウっていうんだね。",
+    "french": "Ce jeune homme…\nIl s'appelle donc Owl.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…フクロウさんのこと\nぜったいに[助/たす]けなきゃ…！",
+    "french": "… Il faut absolument\nque nous sauvions Owl… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_8200.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

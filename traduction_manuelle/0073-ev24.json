@@ -1,0 +1,739 @@
+[
+  {
+    "source": "ふぅ～　まったく…\n[CG2]ゆきおんな[C]が　とりついておったとは…。",
+    "french": "Ouf… Franchement…\nC'était [CG2]Angélik[C] qui me possédait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なにはともあれ　[助/たす]かったわい。　ありがとのう。",
+    "french": "En tout cas, vous m'avez sauvée. Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ほっ…　よかった～。",
+    "french": "Ouf… Tant mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ほっ…　よかった！",
+    "french": "Ouf… Tant mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふぅ…　よかったです。",
+    "french": "Ouf… Tant mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ほっ…　[一件落着/いっけんらくちゃく]だな。",
+    "french": "Ouf… Affaire réglée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それで　おばばさんに[聞/き]きたいことが…\n[妖術師/ようじゅつし]の[修行/しゅぎょう]って　なにをすればいいんですか？",
+    "french": "Et donc, Mamie, j'ai une question…\nL'entraînement d'un sorcier, ça consiste en quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それで　おばばに[聞/き]きたいことがあってさ！\nすっごく[強/つよ]くなれる[妖術師/ようじゅつし]の[修行/しゅぎょう]って　なんかない？",
+    "french": "Et donc, Mamie, j'ai une question !\nTu connais un entraînement de sorcier qui rend super fort ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なに？　[妖術師/ようじゅつし]の[修行/しゅぎょう]じゃと？\nどうしてまた　そんなことが[知/し]りたいんじゃ？",
+    "french": "Quoi ? L'entraînement d'un sorcier ?\nPourquoi veux-tu savoir ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　ともだちが[妖術師/ようじゅつし]として[強/つよ]くなるために\nいい[修行/しゅぎょう]がないか　[知/し]りたがってて…。",
+    "french": "En fait, une amie aimerait savoir s'il existe un bon entraînement\npour devenir plus forte en tant que sorcière…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　ともだちが[妖術師/ようじゅつし]として[強/つよ]くなるために\nいい[修行/しゅぎょう]がないか　[知/し]りたがっていて…。",
+    "french": "En fait, une amie aimerait savoir s'il existe un bon entraînement\npour devenir plus forte en tant que sorcière…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]はさ　ともだちが[妖術師/ようじゅつし]として[強/つよ]くなるために\nいい[修行/しゅぎょう]がないか　[探/さが]してるんだよ。",
+    "french": "En fait, une amie cherche un bon entraînement\npour devenir plus forte en tant que sorcière.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なるほどの。　そういうことなら\nこのおばばに　[任/まか]せんしゃい！",
+    "french": "Je vois. Si c'est ça,\nfaites confiance à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖術師/ようじゅつし]の[修行/しゅぎょう]じゃな？　それならアレが[一番/いちばん]じゃ！\n…アレじゃよ　アレ！",
+    "french": "L'entraînement d'un sorcier ? Alors le mieux, c'est ce truc-là !\n… Le truc, voyons, le truc !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "はて　アレとはなんだったかのう…。",
+    "french": "Hmm, c'était quoi, ce truc…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ええ！？　[忘/わす]れちゃったんですか！？",
+    "french": "Hein ?! Vous avez oublié ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "もしかして…　[忘/わす]れてしまったんですか…！？",
+    "french": "Ne me dites pas… que vous avez oublié… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ええー！？　[忘/わす]れちゃったのかー！？",
+    "french": "Quoiii ?! T'as oublié ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "も　[問題/もんだい]ないわい！\nこういう[時/とき]は　あのアイテムで[思/おも]い[出/だ]せるんじゃ！",
+    "french": "P… Pas de problème !\nDans ces cas-là, cet objet m'aidera à m'en souvenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][妖薬/ようやく]シャッキリン[C]！　それを[CR2]５[本/ほん][C][持/も]ってきてくれ！\n[飲/の]めば[一発/いっぱつ]で　[思/おも]い[出/だ]すはずじゃ！",
+    "french": "Le [CG2]Yo-lixir de raison[C] ! Rapportez-m'en [CR2]cinq[C] !\nSi j'en bois, je m'en souviendrai d'un coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "それは　すぐ[名前/なまえ]でてくるんですね…。",
+    "french": "Ça, vous vous souvenez vite du nom…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "それは　すぐ[名前/なまえ]でてくるのかよ…。",
+    "french": "Ça, tu te souviens vite du nom…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "わかりました…　[CG2][妖薬/ようやく]シャッキリン[C]ですね。",
+    "french": "D'accord… Le [CG2]Yo-lixir de raison[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "しっかりしてくれよ～。\n[CG2][妖薬/ようやく]シャッキリン[C]か…。",
+    "french": "Reprends-toi un peu !\nLe [CG2]Yo-lixir de raison[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "わ　わかりました…　[CG2][妖薬/ようやく]シャッキリン[C]ですね。",
+    "french": "D… D'accord… Le [CG2]Yo-lixir de raison[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　ちょっぱやで[頼/たの]むぞい！",
+    "french": "Hmm ! Et vite, s'il vous plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][妖薬/ようやく]シャッキリン[C]を[CR2]５[本/ほん][C]\nちゃんと　[持/も]ってきてくれたようじゃの！",
+    "french": "On dirait que vous m'avez bien rapporté\n[CR2]cinq[C] [CG2]Yo-lixirs de raison[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さっそく　ゆずってくれるかの？<SEL0001/0/1>",
+    "french": "Vous me les donnez tout de suite ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うむ！\nではありがたく　いただくぞい！",
+    "french": "Hmm !\nAlors je les prends avec gratitude !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "む　わしの[勘違/かんちが]いじゃったかの？\n[用意/ようい]ができたら　また[話/はな]しかけておくれ。",
+    "french": "Hm, je me suis trompée ?\nQuand vous serez prêts, revenez me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　[連/つ]れてくることができたみたいだねぇ…\nモノマネキンを！！",
+    "french": "On dirait que vous avez réussi à l'amener…\nHumainequin !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[準備/じゅんび]は[整/ととの]った！　さあ[行/い]くよ！\nわしをその[妖術師/ようじゅつし]の[子/こ]の[所/ところ]に[連/つ]れていきな！",
+    "french": "Tout est prêt ! Allez, on y va !\nEmmenez-moi voir cette petite sorcière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それにしてもタエって\nすげー[健気/けなげ]だなあ！",
+    "french": "Quand même, Colette\nest drôlement courageuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>と\n[肩/かた]を[並/なら]べたいなんてな！",
+    "french": "Vouloir être à la hauteur\nde <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あんなこと[思/おも]ってたなんて…\nオレ　[絶対/ぜったい]に[力/ちから]になるよ！",
+    "french": "Penser des choses pareilles…\nJe vais l'aider, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…まったく\nホントに　お[前/まえ]らは…",
+    "french": "… Franchement,\nvous deux, alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2810.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ほほえましいぜ！",
+    "french": "Vous êtes trop mignons !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2810.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[周/まわ]りを[CR]サーチ[C]すれば\n[妖怪/ようかい]が[見/み]つかるはずだ！",
+    "french": "Si on fait une [CR]recherche[C] autour,\non devrait trouver le Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2815.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばば！　[少/すこ]しだけ\n[待/ま]っててくれ！",
+    "french": "Mamie ! Attends-nous\nun petit peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2815.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まさか　[修行内容/しゅぎょうないよう]を\nド[忘/わす]れしてるとはな…。",
+    "french": "Elle a oublié\nle contenu de l'entraînement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…でも　タエのためだ！\nなんとか[思/おも]い[出/だ]してもらおう！",
+    "french": "… Mais c'est pour Colette !\nIl faut qu'elle s'en souvienne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "キュンキュンするぜ！",
+    "french": "Ça fait chavirer le cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2820.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もう！　[食/く]い[逃/に]げなんて　しちゃダメだからね！",
+    "french": "Enfin ! Il ne faut pas partir sans payer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いやぁ　[手持/ても]ちの[金/かね]じゃ[足/た]りなくてよぉ！\nつい…　な！",
+    "french": "Ben, je n'avais pas assez d'argent sur moi !\nAlors… voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[風呂屋/ふろや]さんに[行/い]くお[金/かね]は\nあったんですね…。",
+    "french": "Mais vous aviez de l'argent\npour aller aux bains publics…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[店/みせ]の[店員/てんいん]さんも[困/こま]ってたし…\nあなたの[代/か]わりに　[謝/あやま]ってる[子/こ]もいるんだからね！",
+    "french": "Le personnel du restaurant était embêté…\net quelqu'un s'est même excusé à ta place !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　ゴメンダコさん！\nどうしてここに？",
+    "french": "Tiens, Poulpardon !\nQu'est-ce que tu fais là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それが　そんなに[謝/あやま]られても[困/こま]るから\nもう[帰/かえ]っていいって[言/い]われちゃって…。",
+    "french": "Ils m'ont dit qu'à force de m'excuser, ça les embêtait,\net que je pouvais rentrer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "みんなに　[食/く]い[逃/に]げ[犯/はん]さがしをお[願/ねが]いしちゃってたの\n[申/もう]し[訳/わけ]なくって　[謝/あやま]りにきたんだぁ…。",
+    "french": "J'avais demandé à tout le monde de chercher le resquilleur,\nça me gênait, alors je suis venu m'excuser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "おっ　もしかしてコイツが\nオレの[代/か]わりに　[謝/あやま]ってたってヤツか？",
+    "french": "Oh, c'est lui, le type\nqui s'excusait à ma place ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　なんだかよく[分/わ]かんねーけど\nコイツのおかげで　[食/く]い[逃/に]げはチャラってことだな！",
+    "french": "Hé hé, je ne comprends pas trop,\nmais grâce à lui, ma resquille est effacée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そんなワケないでしょ！\nボク　[怒/おこ]ってるんだからね！！",
+    "french": "Sûrement pas !\nJe suis en colère, moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ちゃんと　お[店/みせ]の[人/ひと]に[謝/あやま]りなさ～い！！",
+    "french": "Va t'excuser comme il faut au restaurant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ウッ！！",
+    "french": "Ugh !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "お…　オレは　なんて\nどうしようもないヤツなんだ！",
+    "french": "J… Je suis\nvraiment un bon à rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "フムフム…　ゴメンダコさんは　とりついた[相手/あいて]に\nふか～い[罪/つみ]の[意識/いしき]を[抱/いだ]かせるそうですよ！！",
+    "french": "Hmm hmm… Il paraît que Poulpardon\ninspire un profond sentiment de culpabilité à ceux qu'il possède !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ！　それじゃ\n[牛鬼/ぎゅうき]さんも　ちゃんと[反省/はんせい]してくれるはず…！",
+    "french": "Ah bon ! Alors Mygalnotaure\nva sûrement regretter… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "よそ[様/さま]に[迷惑/めいわく]かけるような[生/い]き[方/かた]はやめろって\n[母/かあ]ちゃんも[言/い]ってたのによぉ…！",
+    "french": "Ma mère m'avait pourtant dit\nde ne pas causer d'ennuis aux autres… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[効/き]いてます　[効/き]いてますっ！\nコレ　かなり[反省/はんせい]してますよ！！",
+    "french": "Ça marche, ça marche !\nIl regrette vraiment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "もう　オレに[生/い]きていく[資格/しかく]なんてねえ！！",
+    "french": "Je ne mérite plus de vivre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[店/みせ]に[戻/もど]って　ビフテキにでもしてもらわねえと\n[申/もう]し[訳/わけ]なくって　[気/き]がすまねえよぉ～～！！",
+    "french": "Il faut que je retourne au restaurant pour qu'ils fassent de moi un bifteck,\nsinon je ne pourrai jamais me le pardonner !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！　ちょ　ちょっと！！\nそんなに[思/おも]いつめるほど　[反省/はんせい]しなくっても…！",
+    "french": "Quoi ! At… Attends !!\nPas besoin de regretter à ce point… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ちょっとやりすぎちゃった！\nヘヘッ　ごめーんねっ♪",
+    "french": "Ah, j'en ai fait un peu trop !\nHé hé, pardooon ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "この[方/かた]　[怒/おこ]らせたらかなり\nヤバいんじゃありません…？",
+    "french": "Ce monsieur, s'il se fâche,\nil est drôlement dangereux, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　ま　まあ\n[牛鬼/ぎゅうき]さんも　ちゃんと[反省/はんせい]したみたいだし…。",
+    "french": "Haha… B… Bon,\nMygalnotaure a bien regretté, on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "お…　おうっ。\n[食/く]い[逃/に]げは　マジで[悪/わる]かったぜ…。",
+    "french": "O… Ouais.\nPartir sans payer, c'était vraiment pas bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ちゃんと　[謝/あやま]りに[行/い]くから\nカンベンしてくれよなっ！！",
+    "french": "Je vais aller m'excuser comme il faut,\nalors pardonnez-moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3100.cfg.bin",
+        24
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1245 @@
+[
+  {
+    "source": "みなさま　[本日/ほんじつ]は　[妖魔界/ようまかい]へお[越/こ]しいただき\nまことにありがとうございます。",
+    "french": "Mesdames et messieurs, merci beaucoup\nd'être venus aujourd'hui dans le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あちらに[見/み]えますのは　[妖魔界/ようまかい][名物/めいぶつ]\n[CR2]お[食事処/しょくじどころ]たこつぼ[C]　でございます。",
+    "french": "Ce que vous voyez là-bas, c'est la spécialité du monde des Yo-kai,\nle [CR2]restaurant Octopus[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわーっ！　おおきいなぁ！",
+    "french": "Waouh ! C'est immense !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "すっげぇーっ！",
+    "french": "Trop fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もんげ～～～っ！！！",
+    "french": "Tourneboulaaant !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "コマじろう　[見/み]るズラ！\nとっても[大/おお]きい　タコさんがいるズラ！",
+    "french": "Komajiro, regarde !\nIl y a une énorme pieuvre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あんなにいっぱい　[食/た]べきれないズラ！\n[昔/むかし]の[妖怪/ようかい]は　[食/く]いしん[坊/ぼう]だったズラか！？",
+    "french": "On ne pourrait jamais manger tout ça !\nLes Yo-kai d'autrefois étaient si gourmands ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん！　あれは　ただの[看板/かんばん]ズラよ！\n[人間/にんげん]の[世界/せかい]にも　[大/おお]きなカニの[看板/かんばん]の[店/みせ]があるズラ！",
+    "french": "Frérot ! C'est juste une enseigne !\nDans le monde des humains aussi, il y a un restaurant avec un énorme crabe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～！　コマじろうは[物知/ものし]りズラね～！",
+    "french": "Oh ! T'en sais, des choses, Komajiro !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あなたたち　いきなりどうしたの？",
+    "french": "Qu'est-ce qui vous arrive d'un coup ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[観光/かんこう]って[言葉/ことば]が　[聞/き]こえてきて\nたまらず　[飛/と]び[出/だ]してきたズラ！",
+    "french": "J'ai entendu le mot « tourisme »,\net je n'ai pas pu m'empêcher d'accourir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[知/し]らない[街/まち]をブラブラさせたら\nオラたちの　[右/みぎ]に[出/で]るものはいないズラ！",
+    "french": "Pour se balader dans une ville inconnue,\npersonne ne nous arrive à la cheville !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そこ　[自慢/じまん]するところなんだ…。",
+    "french": "C'est vraiment de quoi se vanter…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　[元気/げんき]なお[客/きゃく]さんが[増/ふ]えて[何/なに]よりです。",
+    "french": "Haha… Je suis ravi d'avoir davantage de clients pleins d'entrain.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "せっかくですし　[他/ほか]の[場所/ばしょ]も[見/み]ていかれては？\n[妖魔界/ようまかい]には　[魅力的/みりょくてき]な[場所/ばしょ]がたくさんありますよ。",
+    "french": "Pendant que vous y êtes, pourquoi ne pas visiter d'autres endroits ?\nLe monde des Yo-kai regorge de lieux fascinants.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ぶっ[倒/たお]れるまで　メシを[食/く]らえ！\n[CR2]はらいっぱい[横丁/よこちょう][C]！",
+    "french": "Mangez jusqu'à tomber !\nLa [CR2]Ruelle Ventreplein[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]が[明/あ]けるまで[遊/あそ]びたおせ！\n[CR2]ガシャランド[C]！",
+    "french": "Amusez-vous jusqu'à l'aube !\n[CR2]Bingo-Land[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]のシンボルと[言/い]えばコレ！\n[CR2]ヨーデル[大門/だいもん][C]！",
+    "french": "Et le symbole du monde des Yo-kai :\nla [CR2]Grande porte Yotel[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "はわわ　すごいズラ～ッ！\n[行/い]ってみたいズラ～！",
+    "french": "Waouh, c'est incroyable !\nJe veux y aller !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "みんな！　オラと[一緒/いっしょ]に\n[妖魔界/ようまかい]をブラブラしようズラ～！",
+    "french": "Tout le monde ! Venez vous balader\ndans le monde des Yo-kai avec moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "いいね！　[賛成/さんせい]っ！",
+    "french": "Bonne idée ! Je suis partant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "よーしっ　みんなで[一緒/いっしょ]に\n[妖魔界/ようまかい]を[遊/あそ]びつくすぞーっ！！！",
+    "french": "C'est parti, profitons à fond\ndu monde des Yo-kai tous ensemble !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "もんげ～！！！",
+    "french": "Tourneboulaaant !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おいしそうな[食/た]べ[物/もの]が　いっぱいズラね～！\nどれを[頼/たの]むか　[悩/なや]むズラ～！",
+    "french": "Il y a plein de plats qui ont l'air bons !\nJe ne sais pas quoi choisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わたしは　キーマカレーにしたよ。",
+    "french": "Moi, j'ai pris un curry gourmand.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　[地獄/じごく]の[三郎/さぶろう]ラーメン！",
+    "french": "Moi, des ramen traditionnels !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]　シャケおにぎり　ひとつ。",
+    "french": "Moi… un riz au saumon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>さん　それだけでいいの？",
+    "french": "<NAME_TOUMA_888>, c'est tout ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うん　[僕/ぼく]　[小食/しょうしょく]だから…。",
+    "french": "Oui, je ne mange pas beaucoup…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>って　ほんと\n[昔/むかし]から　あんまり[食/た]べないわよね。",
+    "french": "<NAME_TOUMA_888>, depuis toujours,\ntu ne manges presque rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ダメダメ　[男/おとこ]の[子/こ]なんでしょ！\nえんりょせずに　もっとガツンと[食/た]べないと！",
+    "french": "Non, non, t'es un garçon, quand même !\nNe te gêne pas, mange un vrai repas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いや　でも[僕/ぼく]　[本当/ほんとう]に…。",
+    "french": "Non, mais je t'assure…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　<NAME_TOUMA_888>には\n[地獄/じごく]の[三郎/さぶろう]ラーメン　[大盛/おおも]りを[追加/ついか]で！",
+    "french": "Alors, ajoutez des ramen traditionnels\ngrande portion pour <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それと　<NAME_TOUMA_888>さんに\nデザートつけてあげて！",
+    "french": "Et un dessert\npour <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんまで！？",
+    "french": "Toi aussi, <NAME_FUMI_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そんなに　いっぱい[食/た]べるなんて\n<NAME_TOUMA_888>は　[食/く]いしん[坊/ぼう]ズラね～！",
+    "french": "Manger tout ça…\n<NAME_TOUMA_888> est un gourmand !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん！　これは[食/く]いしん[坊/ぼう]とは\nちょっと[違/ちが]うと[思/おも]うズラよ！",
+    "french": "Frérot ! Je crois que ce n'est pas tout à fait\nde la gourmandise, là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "はい　ご[注文/ちゅうもん]の[品/しな]ができたよ！\nめしあがれ～！",
+    "french": "Et voilà votre commande !\nBon appétit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "わぁ～！　ありがとうズラ～！",
+    "french": "Ouah ! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いただきま～す！！！",
+    "french": "Bon appétiiit !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "いいか！　[一番/いちばん]たくさん\n[大当/おおあ]たりを[出/だ]したやつが　[勝/か]ちだからな！",
+    "french": "Écoutez bien ! Celui qui sort\nle plus de gros lots a gagné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "のぞむところだ！",
+    "french": "Avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ガシャの[勝負/しょうぶ]には　[絶対/ぜったい]に[負/ま]けられない！！！",
+    "french": "Un duel de Gacha, pas question de perdre !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "みんな[楽/たの]しそうズラね！\nいったい　[何/なに]をしているズラ？",
+    "french": "Vous avez l'air de vous amuser !\nQu'est-ce que vous faites ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]が[一番/いちばん]　ガシャで[大当/おおあ]たりを[出/だ]せるか\n[勝負/しょうぶ]するらしいズラ！",
+    "french": "Il paraît qu'ils font un concours\npour voir qui sortira le plus de gros lots au Gacha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もんげ～～～！！！\n[楽/たの]しそうズラ！　オラもやりたいズラ！",
+    "french": "Tourneboulaaant !!!\nÇa a l'air trop bien ! Moi aussi, je veux jouer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よし！　コマさんも[勝負/しょうぶ]だ！\n[負/ま]けないぞ！",
+    "french": "Bon ! Komasan, tu joues aussi !\nJe ne perdrai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "どうだった…？",
+    "french": "Alors… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[大当/おおあ]たり　ひとつも[出/で]なかった…。",
+    "french": "Pas un seul gros lot…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "オレも…。",
+    "french": "Moi non plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[同/おな]じく…。",
+    "french": "Pareil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おめでとうございま～す！！！",
+    "french": "Félicitationnnns !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "お[客様/きゃくさま]　またまた[大当/おおあ]たり～！！！",
+    "french": "Encore un gros lot pour monsieur !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "もんげ～～～！！！",
+    "french": "Tourneboulaaant !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん　すごいズラ！\nぜんぶ　[大当/おおあ]たりズラ～ッ！",
+    "french": "Frérot, t'es incroyable !\nQue des gros lots !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そろそろ　やめよっか…。",
+    "french": "On arrête… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うん…。",
+    "french": "Oui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "これは　[妖魔界/ようまかい]の[観光名所/かんこうめいしょ]のひとつ\n[CR2]ヨーデル[大門/だいもん][C]！",
+    "french": "Voici l'un des sites touristiques du monde des Yo-kai :\nla [CR2]Grande porte Yotel[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]てくれ　この[巨大/きょだい]な[門/もん]を！\n[妖魔界/ようまかい]で　[最/もっと]も[大/おお]きいと[言/い]われている！",
+    "french": "Regardez cette porte gigantesque !\nOn dit que c'est la plus grande du monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そして　その[奥/おく]に[見/み]えるのは　[CR2][閻魔宮殿/えんまきゅうでん][C]だ！",
+    "french": "Et ce que vous voyez au fond, c'est le [CR2]palais d'Enma[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お～っ！　これまた\nとんでもなく　でっかいな～！",
+    "french": "Oh ! Elle est vraiment\nénorme, celle-là aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[遠/とお]くから[見/み]ても　[大/おお]きかったけど\n[近/ちか]くで[見/み]ると　[迫力/はくりょく]がすごい！",
+    "french": "Même de loin, elle était grande,\nmais de près, elle est impressionnante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "こんなに　[大/おお]きな[門/もん]が[必要/ひつよう]だなんて\nここを[通/とお]る[妖怪/ようかい]も　きっと[大/おお]きいズラね！",
+    "french": "Pour avoir besoin d'une porte aussi grande,\nles Yo-kai qui passent ici doivent être immenses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん！　いくらなんでも　それはないズラ！",
+    "french": "Frérot ! Quand même, sûrement pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　それにしても\n[今日/きょう]はたくさん[遊/あそ]んだな～。",
+    "french": "Hmm, on s'est quand même\nbien amusés aujourd'hui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "こんなに[遊/あそ]んだの　[久/ひさ]しぶりかも。",
+    "french": "Ça fait longtemps que je ne me suis pas autant amusé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "みんな！　[今日/きょう]は　オラたちと\n[一緒/いっしょ]に[遊/あそ]んでくれて　ありがとうズラ！",
+    "french": "Tout le monde ! Merci d'avoir joué\navec nous aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "とっても　[楽/たの]しかったズラ！　また[遊/あそ]ぼうズラ！",
+    "french": "C'était super amusant ! On rejoue bientôt !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうズラ！　またみんなと[遊/あそ]べるように\nオラのアークをあげるズラ～！",
+    "french": "C'est vrai ! Pour qu'on puisse rejouer avec vous,\nje vous donne mon Sésame !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　コマじろう！\nまたいっしょに[遊/あそ]ぼうね！",
+    "french": "Merci, Komajiro !\nOn rejoue bientôt ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ガシャ[対決/たいけつ]　[今度/こんど]は[負/ま]けないからな！",
+    "french": "La prochaine fois, au duel de Gacha, je ne perdrai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ばいばいズラ～！",
+    "french": "Salut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　こんにちは。",
+    "french": "Bonjour à tous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]　[観光/かんこう]の[方/かた]のために\n[妖魔界/ようまかい]のガイドを[務/つと]めております　[砂夫/すなお]と[申/もう]します。",
+    "french": "Je suis Felipaix, guide du monde des Yo-kai\npour les touristes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]のガイド？",
+    "french": "Guide du monde des Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さようでございますよ。",
+    "french": "Tout à fait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[魅力/みりょく]を　あますところなく\n[皆様/みなさま]にご[紹介/しょうかい]するのが　[私/わたくし]の[務/つと]めでございます。",
+    "french": "Présenter aux visiteurs tous les charmes\ndu monde des Yo-kai, voilà mon travail.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "よろしければ　[私/わたくし]に　[妖魔界/ようまかい]の\nご[案内/あんない]をさせていただけませんでしょうか？",
+    "french": "Si vous le souhaitez, puis-je vous faire\nvisiter le monde des Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[観光/かんこう]…。\nちょっと　[楽/たの]しそうかも！",
+    "french": "Visiter le monde des Yo-kai…\nÇa pourrait être amusant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[観光/かんこう]…。\nちょっと　[楽/たの]しそうかも…。",
+    "french": "Visiter le monde des Yo-kai…\nÇa pourrait être amusant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[観光/かんこう]…。\nなんだか　[楽/たの]しそうだな！",
+    "french": "Visiter le monde des Yo-kai…\nÇa a l'air amusant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ならば　お[任/まか]せください。\n[皆様/みなさま]にステキな[思/おも]い[出/で]を　ご[提供/ていきょう]いたしますよ！",
+    "french": "Alors, laissez-moi faire.\nJe vous offrirai de merveilleux souvenirs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うーん　ちょっと[今/いま]は\n[気分/きぶん]じゃないかな…。",
+    "french": "Hmm, je n'ai pas trop\nla tête à ça en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うーん　ちょっと[今/いま]は\n[気分/きぶん]じゃないな！",
+    "french": "Hmm, je n'ai pas trop\nla tête à ça en ce moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…　[気/き]が[変/か]わりましたら\nいつでも　お[声/こえ]をおかけください。",
+    "french": "Je vois… Si vous changez d'avis,\nn'hésitez pas à m'appeler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ごめんください！　[観光/かんこう]で[来/き]たんですけど\n[少/すこ]し[見学/けんがく]してもいいですか？",
+    "french": "Bonjour ! On est venus en touristes,\non peut visiter un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ごめんください。　[観光/かんこう]で[来/き]たんですけど\n[少/すこ]し[見学/けんがく]してもいいですか？",
+    "french": "Bonjour. On est venus en touristes,\non peut visiter un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい！　この[辺/あた]りじゃ[見/み]ない[顔/かお]だね！\nうちの[店/みせ]でよければ　[好/す]きなだけ[見/み]ていってよ！",
+    "french": "Bienvenue ! Je ne vous ai jamais vus dans le coin !\nSi mon restaurant vous plaît, regardez autant que vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[初/はじ]めてのお[客/きゃく]さんには\nごちそうだって　しちゃうからね！",
+    "french": "Pour les nouveaux clients,\nc'est même la maison qui offre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいの！？",
+    "french": "Hein, c'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいの？",
+    "french": "Hein, c'est vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいのか！？",
+    "french": "Hein, c'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もちろんだよ！　なにがいい？<SEL1503/0>",
+    "french": "Bien sûr ! Qu'est-ce qui vous ferait plaisir ?<SEL1503/0>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　ご[注文/ちゅうもん]いただきました～！\nすぐに[作/つく]るから　[待/ま]っててね！",
+    "french": "Une commande, une !\nJe prépare ça tout de suite, patientez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは！　[遊/あそ]びに[来/き]ました！",
+    "french": "Bonjour ! On vient s'amuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ガシャランドへ　ようこそ～っ！\n[人間/にんげん]のお[客/きゃく]さんなんて　めっずらしい～！",
+    "french": "Bienvenue à Bingo-Land !\nDes clients humains, c'est super rare !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よーしっ　これも[何/なに]かの[縁/えん]だ。\nガシャコインをサービスしちゃお～！",
+    "french": "Allez, c'est le destin :\nje vous offre des pièces de Gacha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "もっちろん！　さぁ\n[好/す]きなガシャコインを[選/えら]んじゃって～！<SEL1504/0>",
+    "french": "Bien sûr ! Allez,\nchoisissez la pièce de Gacha que vous voulez !<SEL1504/0>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ふふ～ん！\nなかなかシブい　チョイスだねぇ～！",
+    "french": "Hm hm !\nTrès bon choix !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "じゃ　めっぱい　[運試/うんだめ]ししてきてね～！\nグッドラ～ック！",
+    "french": "Alors, allez tenter votre chance à fond !\nBonne chaaance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "おぉ　もちろんだ！\n[好/す]きなだけ[見/み]ていくとよい！",
+    "french": "Oh, bien sûr !\nRegardez autant que vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんなら　ワシが[案内/あんない]してやるぞ！\nこう[見/み]えて　ワシは[CR2]ヨーデル[大門/だいもん][C]の[管理人/かんりにん]じゃ！",
+    "french": "Je peux même vous faire visiter !\nVoyez-vous, je suis le gardien de la [CR2]Grande porte Yotel[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やった！　お[願/ねが]いします！",
+    "french": "Super ! Avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "よろしくお[願/ねが]いします。",
+    "french": "Avec plaisir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[観光/かんこう]かぁ。\n[楽/たの]しみだなぁ～！",
+    "french": "Visiter le monde des Yo-kai…\nJ'ai hâte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たまには　みんなで\n[息抜/いきぬ]きしたって　いいよね！",
+    "french": "De temps en temps, ça fait du bien\nde souffler tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まずは　[CR]はらいっぱい[横丁/よこちょう][C]だ！\n[行/い]ってみよう！",
+    "french": "D'abord, la [CR]Ruelle Ventreplein[C] !\nAllons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あ～　おいしかった～！\nおなかいっぱい！",
+    "french": "Ah, c'était trop bon !\nJ'ai le ventre plein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]は　[CR]ガシャランド[C]かな。\n[腹/はら]ごなしに　[遊/あそ]びまくろう！",
+    "french": "Ensuite, [CR]Bingo-Land[C].\nOn va jouer pour digérer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[苦/くる]し…　うぷっ…\nもう[食/た]べられない…！",
+    "french": "J'en peux plus… Burp…\nJe ne peux plus rien avaler… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "すごいなコマさん…\nただものじゃない。",
+    "french": "Il est incroyable, Komasan…\nC'est pas n'importe qui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "それに[引/ひ]き[換/か]え\nオレたちって…。",
+    "french": "Et nous, à côté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "つ　[次/つぎ]は[CR]ヨーデル[大門/だいもん][C]だな！\n[気分/きぶん]を[変/か]えていこうぜ！",
+    "french": "E… Ensuite, la [CR]Grande porte Yotel[C] !\nOn change d'humeur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_6830.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

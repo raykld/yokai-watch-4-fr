@@ -1,0 +1,1465 @@
+[
+  {
+    "source": "ちわっち！　<NAME_KETA_8888>さん！\nここで[再会/さいかい]するとは　[奇遇/きぐう]ですな～！",
+    "french": "Salut-salut, <NAME_KETA_8888> !\nQuelle coïncidence de se retrouver ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イナホさん！　[ＵＳＡ/うさ]ピョン！\nなんで　こんなところに…？",
+    "french": "Ariane ! Usapyon !\nQu'est-ce que vous faites là… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ミーが　フクロウに[連/つ]れさられたとき\nこの[小屋/こや]のなかに　[捨/す]てられてたんダニ～。",
+    "french": "Quand Owl m'a enlevé,\nil m'a jeté dans cette cabane.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "それで　[ＵＳＡ/うさ]ピョンを[助/たす]けた[後/あと]も…\nここで　[作戦会議/さくせんかいぎ]をしていたのです！",
+    "french": "Alors, même après avoir sauvé Usapyon…\non a continué à tenir nos réunions de stratégie ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ニャ～ン？\nなんの[作戦/さくせん]ニャン？",
+    "french": "Miaou ?\nQuelle stratégie, miaou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あっ　やば！　[言/い]っちゃった！",
+    "french": "Ah, zut ! Ça m'a échappé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "イナホ～…　うっかりしすぎダニ。\nなんで　そこでバラしちゃうダニ…。",
+    "french": "Ariane… T'es trop étourdie.\nPourquoi tu dévoiles ça maintenant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ええ～い！　こうなったら[仕方/しかた]ないっ！\nみなさんにも　[協力/きょうりょく]してもらいましょう！",
+    "french": "Bon, tant pis ! Puisque c'est comme ça,\nvous allez nous aider, vous aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "われらが[不思議探偵社/ふしぎたんていしゃ]の…\n[CR2]『[新/しん]メンバー　スカウト[大作戦/だいさくせん]』[C]をっ！！",
+    "french": "Pour la… [CR2]« Grande opération de recrutement d'un nouveau membre »[C]\nde notre agence de détectives de l'étrange !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　[意外/いがい]とマトモな[内容/ないよう]かも…。\nでも　どうして[新/しん]メンバー？",
+    "french": "Tiens, c'est plutôt sérieux…\nMais pourquoi un nouveau membre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それはですね～！\n[妖怪探偵団/ようかいたんていだん]のみなさんの　[活躍/かつやく]ぶりを[見/み]て…",
+    "french": "Eh bien ! En voyant les exploits\ndes détectives Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おなじ[探偵/たんてい]として　[負/ま]けてられないっ！\n…と　[燃/も]えあがっちゃったワケでして！",
+    "french": "Je me suis dit qu'en tant que détective, je ne pouvais pas être en reste !\n… et je me suis enflammée, voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[不思議探偵社/ふしぎたんていしゃ]の　[戦力/せんりょく]を[強化/きょうか]するために\nメンバーを[増/ふ]やそうと[思/おも]ったのです！",
+    "french": "Pour renforcer l'agence de détectives de l'étrange,\nj'ai décidé d'augmenter le nombre de membres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]に　[入/はい]ったらどうニャン？",
+    "french": "Pourquoi tu n'entres pas chez les détectives Yo-kai, miaou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]に[入/はい]りたいのは　ヤマヤマなんですが…\nワタシも　[探偵事務所/たんていじむしょ]があるんですよね～！",
+    "french": "J'aimerais beaucoup entrer chez les détectives Yo-kai…\nmais j'ai déjà mon agence, vous voyez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それに…　ここはどっちかっていうと\nライバルってポジションのが　アツいじゃないっすか！",
+    "french": "Et puis… être rivaux,\nc'est bien plus palpitant, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なるほど～！\nどんなメンバーが[入/はい]るのか　[楽/たの]しみでうぃす！",
+    "french": "Je vois !\nJ'ai hâte de voir quel membre va vous rejoindre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "でも…　なかなか[決/き]まらなくってですね…！\nスカウトするの　[手伝/てつだ]ってくれません！？",
+    "french": "Mais… on n'arrive pas à se décider… !\nVous voulez bien nous aider à recruter ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[手伝/てつだ]うよ！\n[新/あたら]しいメンバー　[気/き]になるし…！",
+    "french": "Je vais vous aider !\nJe suis curieux de voir le nouveau membre… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ありがたやー！\nさすが　<NAME_KETA_8888>さん！",
+    "french": "Merci mille fois !\nT'es génial, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "でも…　[探偵/たんてい]のスカウトかぁ…。\nどうやって　さがしたらいいんだろ。",
+    "french": "Mais… recruter un détective…\nComment on cherche, au juste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そうニャン！\nヒキコウモリなら　[知/し]ってそうニャン！",
+    "french": "Ah, miaou ! Chauvekipeut\nsait peut-être, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんの[家/いえ]に　[住/す]みついてる\nあの　ヒキコウモリのことでうぃす～？",
+    "french": "Vous parlez du Chauvekipeut\nqui vit chez <NAME_KETA_8888> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ウィスパー　[聞/き]いてないニャン？\n[CR2]『[妖怪/ようかい]リクルート』[C]のことニャン。",
+    "french": "Whisper, tu n'es pas au courant, miaou ?\nC'est pour [CR2]« Yo-kai Recrutement »[C], miaou.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…そうでした！　ヒキコウモリはどうやら\n[妖怪/ようかい]リクルートの[運営/うんえい]にも　[手/て]を[出/だ]していて…",
+    "french": "… Mais oui ! Il semblerait que Chauvekipeut\nparticipe aussi à la gestion de Yo-kai Recrutement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "その[仕事/しごと]に[向/む]いてる[妖怪/ようかい]を　[紹介/しょうかい]するという\n[人材紹介/じんざいしょうかい]サービスも　やっているんです！",
+    "french": "et qu'il propose un service de placement\nqui présente des Yo-kai faits pour un métier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ふむふむ…　これは[有力/ゆうりょく]な[手/て]がかりですな！\n[探偵/たんてい]っぽい[妖怪/ようかい]を　[紹介/しょうかい]してくれそう！",
+    "french": "Hmm hmm… Voilà une piste sérieuse !\nIl pourra sûrement nous présenter un Yo-kai à l'âme de détective !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][人材/じんざい]を[紹介/しょうかい]する[相談会/そうだんかい][C]ってモノを\nいつも[CR2][夜/よる][C]に　やってるみたいですよ！",
+    "french": "Il organise des [CR2]séances de présentation de candidats[C],\napparemment toujours la [CR2]nuit[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "え～っと…　[開催/かいさい]されている[場所/ばしょ]は…\n[CR2]<NAME_KETA_8888>くん[家/ち]の　[裏庭/うらにわ][C]！",
+    "french": "Voyons… L'endroit où elles ont lieu…\n[CR2]le jardin derrière chez <NAME_KETA_8888>[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ！？\nオレん[家/ち]の[裏庭/うらにわ]で　そんなことしてたの！？",
+    "french": "Quoi ?!\nIl fait ça dans mon jardin ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "なんで　ライバルに[手伝/てつだ]ってもらうダニ…。",
+    "french": "Pourquoi demander de l'aide à un rival…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "そもそも　[新/しん]メンバーなんて[入/い]れても\nイナホと　うまくやっていけるダニ…？",
+    "french": "Et puis, même avec un nouveau membre,\nil s'entendra bien avec Ariane… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ダイジョーブ　ダイジョーブ！\nなんとかなるでしょ！",
+    "french": "T'inquiète, t'inquiète !\nÇa va bien se passer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ…　とりあえず\nヒキコウモリに　[相談/そうだん]してみるよ！",
+    "french": "Bon… Allons déjà\nen parler à Chauvekipeut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　<NAME_KETA_8888>さん！\nよろしくお[願/ねが]いしまーす！",
+    "french": "Oui, <NAME_KETA_8888> !\nOn compte sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][夜/よる][C]になったら [CR2]<NAME_KETA_8888>くん[家/ち]の\n[裏庭/うらにわ][C]に　[行/い]ってみるでうぃす！",
+    "french": "Quand il fera [CR2]nuit[C], allons dans le\n[CR2]jardin derrière chez <NAME_KETA_8888>[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ごめん　イナホさん…。\n[今/いま]はちょっと…。",
+    "french": "Désolé, Ariane…\nPas tout de suite…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "そりゃ　しかたないですな～！\n[手/て]があいてからでも　[大丈夫/だいじょうぶ]なので！",
+    "french": "Bon, tant pis !\nQuand tu seras disponible, ça ira aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "ビビッとくるメンバーが\nなかなか　[見/み]つからないんですよね～。",
+    "french": "On ne trouve pas de membre\nqui nous fasse vraiment tilt…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1100.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ニャ～ン？\nヒキコウモリ　いないニャン。",
+    "french": "Miaou ?\nChauvekipeut n'est pas là, miaou.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　[妖怪/ようかい]リクルートの[相談会/そうだんかい]って\n[夜/よる]に　この[場所/ばしょ]でやってるんだよね…？",
+    "french": "Hmm… Les séances de Yo-kai Recrutement\nont lieu ici la nuit, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あやしげな[妖気/ようき]は　[感/かん]じるでうぃす…！\nどこかに[隠/かく]れてるのかもしれませんよ！",
+    "french": "Je sens une énergie Yo-kai louche… !\nIl se cache peut-être quelque part !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうかも…！\nこのあたり　[CR2]サーチ[C]してみるよ！",
+    "french": "Peut-être… !\nJe vais faire une [CR2]recherche[C] dans le coin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ　トビラ…！？\nこの[中/なか]に　ヒキコウモリがいたりして！？",
+    "french": "Hein, une porte… ?!\nChauvekipeut serait là-dedans ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そんな[感/かん]じがしますねぇ！\nまさにヒキコウモリが　ひきこもってそうです！",
+    "french": "J'en ai bien l'impression !\nC'est tout à fait un endroit où Chauvekipeut s'enfermerait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カギ　かかってるみたいニャン。\nどうするニャン？",
+    "french": "Elle a l'air fermée à clé, miaou.\nOn fait quoi, miaou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これ…　[CG2][異界/いかい]のアーク[C]で\n[開/あ]けられたりしないかな…？",
+    "french": "Est-ce qu'on pourrait l'ouvrir\navec le [CG2]Sésame de l'autre monde[C]… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "まさかとは[思/おも]いますけど…\nとりあえず　やってみましょうよ！",
+    "french": "J'en doute un peu…\nmais essayons toujours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ヒキコウモリさん！　ちわっち！\nワタシも[気/き]になって　つい[来/き]ちゃいました！",
+    "french": "Chauvekipeut, salut-salut !\nJ'étais curieuse, alors je suis venue aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぜひとも！　[不思議探偵社/ふしぎたんていしゃ]にピッタリな\n[探偵/たんてい]っぽい[方/かた]を　[紹介/しょうかい]してくださいっ！",
+    "french": "S'il vous plaît ! Présentez-nous quelqu'un à l'âme de détective,\nparfait pour l'agence de détectives de l'étrange !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イナホさんたちも　いらしたんですね。\nえっと　[実/じつ]は…　[今/いま]ですね…。",
+    "french": "Ah, Ariane et les autres, vous êtes là aussi.\nEuh, en fait… en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　ピンとこんなぁ～…。",
+    "french": "Hmm… Ça ne m'épate pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あっ　もしかしてピントコーンが\n[新/しん]メンバー[候補/こうほ]ってこと…！？",
+    "french": "Ah, ce serait Épigerien,\nle candidat au poste de nouveau membre… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いえ…　こちらの[方/かた]は…\nまた[別/べつ]の　お[客/きゃく]さまなのですが…。",
+    "french": "Non… Ce monsieur…\nest un autre client…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いくら[希望/きぼう]にあった　[人材/じんざい]を[紹介/しょうかい]しても…\nピンとこないとの[理由/りゆう]で　つっぱねられまして…。",
+    "french": "J'ai beau lui présenter des candidats qui correspondent à sa demande…\nil les refuse tous parce qu'ils « ne l'épatent pas »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "かれこれ９９[回目/かいめ]…　これ[以上/いじょう]は[無理/むり]と[言/い]っても\nなかなか　ご[理解/りかい]いただけないようで…。",
+    "french": "Ça fait la 99e fois… J'ai beau lui dire que je ne peux pas faire plus,\nil ne veut rien comprendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…！\n[悪質/あくしつ]なクレーマーですな！？",
+    "french": "Je vois… !\nUn client pénible et malhonnête !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "え～？　ボクがクレーマー？\nピンとこんなぁ～…。",
+    "french": "Hein ? Moi, un client pénible ?\nÇa ne m'épate pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それより　[他/ほか]にいい[子/こ]いないの？\n[紹介/しょうかい]してよ～　はやくはやく～。",
+    "french": "Plutôt, t'as pas quelqu'un d'autre de bien ?\nPrésente-moi quelqu'un, vite, vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "クレーマーってヤツは[大体/だいたい]\n[自分/じぶん]がクレーマーだって　[自覚/じかく]ないダニ…！",
+    "french": "Les clients pénibles ne se rendent généralement\npas compte qu'ils sont pénibles…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[仕事/しごと]のジャマしちゃ　だめだよ！\nヒキコウモリが[困/こま]ってるし…！",
+    "french": "Il ne faut pas l'empêcher de travailler !\nChauvekipeut est embêté… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ジャマ？　ピンとこんなぁ～。\nだってボク　お[客/きゃく]さまだよ～？",
+    "french": "L'empêcher ? Ça ne m'épate pas.\nJe suis un client, moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "も～！　そこはピンときてくださいよ～！",
+    "french": "Enfin ! Là, il faudrait que ça t'épate !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そんなに[言/い]うなら…　バトルしようよ。\nボクが[負/ま]けたら　あきらめてあげる～。",
+    "french": "Puisque vous insistez… On n'a qu'à se battre.\nSi je perds, j'abandonne.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ　バトル…！？\n[強引/ごういん]だなぁ…！",
+    "french": "Quoi, un combat… ?!\nIl force un peu, là… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ここは　やっちゃいましょう！\n<NAME_KETA_8888>さんっ！",
+    "french": "Allons-y, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[巻/ま]きこんじゃって　すみません！\nなにとぞ　お[願/ねが]いします…！",
+    "french": "Désolée de t'avoir embarqué là-dedans !\nOn compte sur toi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ああ～　[負/ま]けちゃった…。\n[約束/やくそく]しちゃったし　あきらめるよ…。",
+    "french": "Ah, j'ai perdu…\nJ'ai promis, alors j'abandonne…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちなみに…　ピントコーンは\nどんな[人材/じんざい]を　さがしてたの？",
+    "french": "Au fait… Épigerien,\ntu cherchais quel genre de candidat ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "『ピザとヒザを[言/い]いまちがえない[人材/じんざい]』が\nほしいとのことで…　[紹介/しょうかい]していました。",
+    "french": "Il voulait « quelqu'un qui ne confond pas pizza et Pise »…\nalors je lui présentais des candidats.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "は～　ユニークな[人材/じんざい]をお[求/もと]めなんですな～！",
+    "french": "Ah, il cherchait quelqu'un d'original !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いま[思/おも]えば　それもピンとこんなぁ～…。\nどんな[人材/じんざい]がいいか　[考/かんが]えなおしてみるよ～。",
+    "french": "En y repensant, ça ne m'épate pas non plus…\nJe vais réfléchir au genre de candidat que je veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "どうも　ありがとうございます！\nほとほと[困/こま]っていたので　[助/たす]かりました…。",
+    "french": "Merci beaucoup !\nJ'étais vraiment à bout, vous m'avez sauvé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]こそは　みなさんの[番/ばん]ですね。\nとっておきの[方/かた]を　[見/み]つけてきましたよ。",
+    "french": "Maintenant, c'est votre tour.\nJ'ai trouvé quelqu'un d'exceptionnel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "おおっ！　[待/ま]ってましたー！！\nわれらが[不思議探偵社/ふしぎたんていしゃ]の　[新/しん]メンバー[候補/こうほ]っ！",
+    "french": "Ooh ! Enfin !!\nLe candidat au poste de nouveau membre de notre agence !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "では　お[連/つ]れしますので…\n[少々/しょうしょう]　お[待/ま]ちくださいね…。",
+    "french": "Je vais le chercher…\nPatientez un instant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "こちら…　『[銀田一/ぎんだいち]　[耕之助/こうのすけ]』さんです。\n[新/しん]メンバーに　[最/もっと]もふさわしい[方/かた]になります。",
+    "french": "Voici… M. « Kosuke Gindaichi ».\nLe candidat idéal pour devenir votre nouveau membre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほ！\nどうも　[銀田一/ぎんだいち]じゃ。",
+    "french": "Ho ho ho !\nEnchanté, je suis Gindaichi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ほほう！　そうくるとは…っ！",
+    "french": "Oh oh ! Je ne m'y attendais pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ただの[人間/にんげん]っぽいダニ…\nホントに　ふさわしいダニ～？",
+    "french": "On dirait juste un humain…\nIl est vraiment fait pour le poste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん…　[散歩中/さんぽちゅう]のおじいさんを\n[連/つ]れてきたようにしか　[見/み]えないよ…？",
+    "french": "Oui… On dirait juste qu'il a amené\nun petit vieux en promenade… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いやいや！\n[見/み]かけで　[判断/はんだん]してはいけませんよ～！",
+    "french": "Non, non !\nIl ne faut pas juger sur les apparences !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ええ　[銀田一/ぎんだいち]さんはですね…\n[知/し]る[人/ひと]ぞ[知/し]る…　スゴ[腕/うで]の[探偵/たんてい]さんなんですよ。",
+    "french": "Oui, M. Gindaichi est…\nun détective redoutable, connu des connaisseurs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　[見/み]えちゃうタイプの[方/かた]でして\n[妖怪/ようかい]にまつわる[難事件/なんじけん]を　いくつも[解決/かいけつ]してきました。",
+    "french": "En fait, il voit les Yo-kai,\net il a résolu de nombreuses affaires difficiles liées aux Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "なんですとっ！？\nやはり　[見/み]かけによりませんな…！",
+    "french": "Quoi ?!\nComme quoi, les apparences sont trompeuses… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ベテランの[探偵/たんてい]ってことダニ…！？\n[大物/おおもの]がきちゃったダニ…！",
+    "french": "Un détective expérimenté… ?!\nC'est quelqu'un d'important… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それと…　[銀田一/ぎんだいち]さんといっしょにおられる\n[愛犬/あいけん]の『スケキヨ』も　[有能/ゆうのう]でして…。",
+    "french": "Et puis… le chien de M. Gindaichi,\n« Sukekiyo », est aussi très doué…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[番犬/ばんけん]から　おつかい…　[妖怪/ようかい]さがしだって\nなんでも　できちゃうんです。",
+    "french": "Chien de garde, courses… chercher des Yo-kai…\nil sait tout faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おお～っ！！　[警察犬/けいさつけん]ならぬ　[探偵犬/たんていけん]ですな！\nマスコットキャラとしても[活躍/かつやく]しそうっ！",
+    "french": "Ooh !! Pas un chien policier, un chien détective !\nIl pourrait aussi faire une super mascotte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "や…　やばいダニ…。\nミーの[立場/たちば]も　とられるダニ…！",
+    "french": "C… C'est grave…\nIl va prendre ma place… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[実力/じつりょく]…　[経験/けいけん]…　[人柄/ひとがら]…　[全/すべ]てにおいて\nこの[方々/かたがた]しか　ありえません！",
+    "french": "Compétence, expérience, personnalité… En tout,\nil n'y a pas mieux qu'eux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[採用/さいよう]！　[採用/さいよう]！　[即採用/そくさいよう]っ！\nようこそ　わが[探偵社/たんていしゃ]にっ！",
+    "french": "Engagé ! Engagé ! Engagé sur-le-champ !\nBienvenue dans notre agence !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あっ…　[新/しん]メンバーって\nべつに[妖怪/ようかい]じゃなくてもいいんだ…！？",
+    "french": "Ah… Le nouveau membre\nn'a pas besoin d'être un Yo-kai… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]なのはともかく　おじいさんダニよ！？\n[本気/ほんき]で　[採用/さいよう]しちゃうダニ！？",
+    "french": "Qu'il soit humain, passe encore, mais c'est un petit vieux !\nTu vas vraiment l'engager ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "しちゃうしちゃう！\n[有能/ゆうのう]そうだし　[大歓迎/だいかんげい]っ！",
+    "french": "Oui, oui !\nIl a l'air doué, il est le bienvenu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほ！　よろしくのう。",
+    "french": "Ho ho ho ! Ravi de travailler avec vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[紹介/しょうかい]がうまくいったようで　なによりです。\nそれでは　[私/わたし]はほかの[仕事/しごと]がありますので…。",
+    "french": "Je suis content que la présentation se soit bien passée.\nSur ce, j'ai d'autres affaires à régler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございますー！",
+    "french": "Merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "イナホ…　ミーじゃ[力不足/ちからぶそく]ダニ？\nベテランな[探偵/たんてい]のほうが　いいダニ？",
+    "french": "Ariane… Je ne suis pas à la hauteur ?\nTu préfères un détective expérimenté ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "えっ？\n[ＵＳＡ/うさ]ピョン　どうしたの？",
+    "french": "Hein ?\nUsapyon, qu'est-ce qui t'arrive ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[新/しん]メンバーの[話/はなし]がでてから…\n[捨/す]てられるかもって　[不安/ふあん]だったダニ。",
+    "french": "Depuis que tu parles d'un nouveau membre…\nj'avais peur que tu me laisses tomber.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "そんな！　[捨/す]てるわけないじゃん！",
+    "french": "Voyons ! Je ne te laisserai jamais tomber !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "…のう　おじょうさんら。\nちょっと　[聞/き]いてくれんかね。",
+    "french": "… Dites, mesdemoiselles.\nÉcoutez-moi un instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "おじょうさんには　[名探偵/めいたんてい]の[素質/そしつ]がある。\nだから　[実力/じつりょく]をつけようと　あせってはならん。",
+    "french": "Vous avez l'étoffe d'une grande détective.\nAlors ne vous précipitez pas pour acquérir de l'expérience.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "ワシが[探偵/たんてい]として　[大事/だいじ]だと[思/おも]うんは…\nどうやって[成長/せいちょう]してきたか　じゃ。",
+    "french": "Ce qui compte, selon moi, pour un détective…\nc'est la façon dont il a grandi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "どうやって…　といいますと…！？",
+    "french": "La façon… c'est-à-dire… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ワシにも[相棒/あいぼう]がおる…　このスケキヨじゃ。\nかけだしの[頃/ころ]から　[苦楽/くらく]をともにしてきた[仲/なか]でな。",
+    "french": "Moi aussi, j'ai un partenaire… Sukekiyo.\nNous avons partagé les joies et les peines depuis mes débuts.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "お[互/たが]い　よく[失敗/しっぱい]したりしたもんじゃが…\n[地道/じみち]にやってきたからこそ　[成長/せいちょう]できた。",
+    "french": "Nous avons souvent échoué, l'un comme l'autre…\nmais c'est en persévérant que nous avons grandi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[探偵/たんてい]を[続/つづ]けてこられたのは　お[互/たが]いが[好/す]きで\nいっしょにいると　[楽/たの]しかったからじゃ。",
+    "french": "Si nous avons pu rester détectives, c'est parce que nous nous aimions bien\net que nous nous amusions ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "ミーも…　イナホといるの[楽/たの]しいダニ。\n[今/いま]のミーがダメなら　もっともっとがんばるダニ！",
+    "french": "Moi aussi… je m'amuse avec Ariane.\nSi je ne suis pas à la hauteur, je ferai encore plus d'efforts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "ほれ　そちらの[相棒/あいぼう]さんも\nおじょうさんのことが　[大好/だいす]きなようじゃ！",
+    "french": "Tenez, votre partenaire aussi\nvous adore, mademoiselle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "わしらを[採用/さいよう]する[前/まえ]に　まずは[２人/ふたり]で\nゆっくり[成長/せいちょう]していくのがよさそうじゃな。",
+    "french": "Avant de nous engager, vous feriez mieux\nde grandir tranquillement à deux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョン…　[不安/ふあん]にさせてごめん。\n[今/いま]までも　これからも…　ワタシたちは[相棒/あいぼう]だよ！",
+    "french": "Usapyon… Pardon de t'avoir inquiété.\nHier, aujourd'hui, demain… on est partenaires !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "イナホ～～～！！",
+    "french": "Arianeeeee !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほ。\nこの[探偵/たんてい]コンビの[成長/せいちょう]が　[楽/たの]しみじゃな。",
+    "french": "Ho ho ho.\nJ'ai hâte de voir grandir ce duo de détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "よかった　これで[一件落着/いっけんらくちゃく]かな…！\nオレ　なんもしてないけど…。",
+    "french": "Ouf, l'affaire est réglée… !\nMême si je n'ai rien fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　[銀田一/ぎんだいち]さんと[会/あ]えたのも\n<NAME_KETA_8888>さんの　おかげですし！",
+    "french": "Mais non, si on a pu rencontrer M. Gindaichi,\nc'est grâce à toi, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "ミーもスケキヨくらい　できる[相棒/あいぼう]になるダニ！",
+    "french": "Moi aussi, je vais devenir un partenaire aussi doué que Sukekiyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョンは　[意外/いがい]とマトモだから[安心/あんしん]するよね…\nウィスパーみたいに　[知/し]ったかぶりしないし。",
+    "french": "Usapyon est plutôt sérieux, c'est rassurant…\nIl ne fait pas semblant de tout savoir, comme Whisper.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "ちょっ　<NAME_KETA_8888>くん！？",
+    "french": "Hé, <NAME_KETA_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふ　ワタシの[頼/たよ]れる[相棒/あいぼう]ですからね！\n[妖怪探偵団/ようかいたんていだん]には　[入/い]れさせませんよ～！",
+    "french": "Hé hé hé, c'est mon partenaire de confiance !\nJe ne le laisserai pas entrer chez les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "いや…？　[ＵＳＡ/うさ]ピョンがどれだけ[有能/ゆうのう]か\n[皆/みな]さんに[見/み]せつけるチャンスではありますなぁ…？",
+    "french": "Mais… ce serait l'occasion de montrer à tout le monde\nà quel point Usapyon est doué… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "イナホ…　なに[言/い]ってるダニ…？",
+    "french": "Ariane… Qu'est-ce que tu racontes… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "よし！　<NAME_KETA_8888>さんっ！",
+    "french": "C'est décidé ! <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "なにかあれば　ウチの[自慢/じまん]の[ＵＳＡ/うさ]ピョンが\nヘルプで[駆/か]けつけますよっ！",
+    "french": "En cas de besoin, notre fierté, Usapyon,\nviendra te donner un coup de main !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "なんでそうなるダニ～！？",
+    "french": "Pourquoi ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいの？\nそりゃ　すっごく[心強/こころづよ]いけどさ…！",
+    "french": "Hein, c'est vrai ?\nC'est super rassurant, mais…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョン！　キミならやれるっ！\n[不思議探偵社/ふしぎたんていしゃ]のエースの[力/ちから]を　[見/み]せつけるのだっ！",
+    "french": "Usapyon ! Tu peux le faire !\nMontre-leur la force de l'as de l'agence de détectives de l'étrange !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "そっ　そこまで[言/い]うなら　しかたないダニね～。\n<NAME_KETA_8888>！　[困/こま]ったら　いつでも[呼/よ]ぶダニ！",
+    "french": "B… Bon, si tu insistes, je n'ai pas le choix.\n<NAME_KETA_8888> ! Si t'as un problème, appelle-moi quand tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[頼/たよ]りにするよ！\nイナホさんたちも　がんばってね！",
+    "french": "Merci, je compte sur toi !\nBon courage à vous aussi, Ariane !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>さんには　[負/ま]けませんよ～！\nたくさん[事件/じけん]を[解決/かいけつ]して　[成長/せいちょう]してみせます！",
+    "french": "On ne perdra pas contre toi, <NAME_KETA_8888> !\nOn va résoudre plein d'affaires et grandir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "…ねっ　[ＵＳＡ/うさ]ピョン！",
+    "french": "… Hein, Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "そうダニ～！\nイナホとなら　なんだってやれるダニ！",
+    "french": "Oui !\nAvec Ariane, je peux tout faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_1500.cfg.bin",
+        65
+      ]
+    ]
+  }
+]

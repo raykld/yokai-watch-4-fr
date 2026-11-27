@@ -1,0 +1,1146 @@
+[
+  {
+    "source": "おばば[特製/とくせい]の[秘薬/ひやく]で　[閻魔/えんま]レプリカに\nニセ[魂/こん]がふきこまれ　これで[閻魔大王/えんまだいおう]の\n[代/か]わりも　ちゃんとつとまりそうだ。\nカイラ[主催/しゅさい]の　[特別/とくべつ]な[取組/とりくみ]を[見/み]るため\n[妖獄国技館/ようごくこくぎかん]に[行/い]ってみよう！",
+    "french": "Grâce au remède secret de Mamie, la réplique d'Enma\na reçu une fausse âme : elle pourra\nremplacer le grand roi Enma sans problème.\nPour voir le combat spécial organisé par Ananta,\nva au stade des Tournois Sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        473
+      ]
+    ]
+  },
+  {
+    "source": "[無事/ぶじ]に[優勝/ゆうしょう]した　エンマと[妖怪探偵団/ようかいたんていだん]。\n[閻魔/えんま][大王/だいおう]に　エンマの[活躍/かつやく]を[見/み]せることが\nできて　[Ｗ/ダブル]ぬらりひょんの[計/はか]らいは[大成功/だいせいこう]！\n[未来/みらい]のぬらりひょんは　[閻魔大王/えんまだいおう]のためにも\nずっとエンマに[仕/つか]えていくと[誓/ちか]うのだった。",
+    "french": "Enma et les détectives Yo-kai ont gagné le tournoi.\nLe grand roi Enma a pu voir les exploits d'Enma :\nle plan des deux Zazel est un grand succès !\nLe Zazel du futur a juré de toujours servir Enma,\npour le grand roi Enma aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        474
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]のさくら[元町/もとまち]で　[待/ま]っている[人/ひと]が\nいるようだ。　[CR][朝/あさ]か[昼/ひる]のあいだ[C]に\n[過去/かこ]のさくら[元町/もとまち]へ[行/い]ってみよう！",
+    "french": "Quelqu'un attend à Granval du Passé.\n[CR]Le matin ou pendant la journée[C],\nva à Granval du Passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        475
+      ]
+    ]
+  },
+  {
+    "source": "ひさしぶりに　タエとイツキが[再会/さいかい]！\nつもる[話/はなし]もあるけれど　タエは\n<NAME_SHIN_8888>とイツキの３[人/にん]で\nどこかに　[遊/あそ]びにいきたい[様子/ようす]。\nタエのお[願/ねが]いを[聞/き]いてあげようか…？",
+    "french": "Colette et Daniel se retrouvent enfin !\nIls ont beaucoup à se dire, mais Colette\naimerait aller jouer quelque part à trois,\navec <NAME_SHIN_8888> et Daniel.\nEt si on exauçait le souhait de Colette… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        476
+      ]
+    ]
+  },
+  {
+    "source": "ひさしぶりに　タエとイツキが[再会/さいかい]！\nタエのお[願/ねが]いにより　[思/おも]い[出/で]に[残/のこ]る[場所/ばしょ]へ\n[遊/あそ]びにいくことになった３[人/にん]。\n[街/まち]を[案内/あんない]したり　[妖怪/ようかい]と[話/はな]したりして\nタエを[楽/たの]しませてあげよう！",
+    "french": "Colette et Daniel se retrouvent enfin !\nÀ la demande de Colette, tous les trois\nvont jouer dans des lieux pleins de souvenirs.\nFais-lui visiter la ville, parle aux Yo-kai,\net amuse Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        477
+      ]
+    ]
+  },
+  {
+    "source": "ひさしぶりに　３[人/にん]で[集/あつ]まることができて\nどうやら　[楽/たの]しんでくれた[様子/ようす]のタエ。\nたとえ　[離/はな]ればなれになったとしても\nあのとき　みんなで[集/あつ]まった[思/おも]い[出/で]を[胸/むね]に\n３[人/にん]は　キズナをたしかめ[合/あ]うのだろう。",
+    "french": "Réunis tous les trois après si longtemps,\nColette semble s'être bien amusée.\nMême s'ils sont séparés un jour,\navec le souvenir de ce moment ensemble au cœur,\ntous les trois garderont leur lien.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        478
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[妖魔界/ようまかい]に　[特別/とくべつ]な[場所/ばしょ]があるようだ。\n[詳/くわ]しい[話/はなし]を[聞/き]きに　[妖魔界/ようまかい]へ[行/い]ってみよう！",
+    "french": "Il y aurait un endroit spécial dans le monde des Yo-kai du passé.\nVa dans le monde des Yo-kai pour en savoir plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        479
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]には　[力/ちから]を[認/みと]められた[妖怪/ようかい]だけが\n[入/はい]る[事/こと]を[許/ゆる]された[特別/とくべつ]な[場所/ばしょ]があるらしい。\n[今/いま]までに[会/あ]ったことがない　[強/つよ]い[妖怪/ようかい]たちと\nともだちになる　チャンスかもしれない。\nさっそく　その[場所/ばしょ]をさがしてみよう！",
+    "french": "Dans le monde des Yo-kai, il y aurait un endroit spécial\noù seuls les Yo-kai reconnus pour leur force peuvent entrer.\nC'est peut-être l'occasion de devenir ami\navec des Yo-kai puissants jamais rencontrés.\nCherche vite cet endroit !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        480
+      ]
+    ]
+  },
+  {
+    "source": "[鬼食/おにく]いの[話/はなし]によると　さがしていた[場所/ばしょ]は\n『[釜/かま]ゆで[地獄/じごく]』と[呼/よ]ばれるところだった！\nしかも　そこに[棲/す]む[無法者妖怪/むほうものようかい]たちが\nあちこちで　[悪/わる]さをしているらしい。\n[情報/じょうほう]を[集/あつ]めて　[事件/じけん][解決/かいけつ]の[糸口/いとぐち]をつかもう！",
+    "french": "D'après Démophage, l'endroit recherché\ns'appelle « Fou'r-naiz » !\nEt les Yo-kai hors-la-loi qui y vivent\nsèmeraient la pagaille un peu partout.\nRassemble des informations pour trouver une piste !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        481
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]の[釜/かま]が[開/ひら]いて　いろいろな[世界/せかい]に\n[繋/つな]がったことを[突/つ]き[止/と]めた　[妖怪探偵団/ようかいたんていだん]。\nどうにかして[無法者妖怪/むほうものようかい]を[止/と]めなければ…！\nこんなときこそ　バスターズの[出番/でばん]だ！\n[団々坂/だんだんざか]にいるブリー[隊長/たいちょう]に[会/あ]いに[行/い]こう！",
+    "french": "Les détectives ont découvert que les marmites de l'Enfer\ns'étaient ouvertes sur toutes sortes de mondes.\nIl faut arrêter les Yo-kai hors-la-loi… !\nC'est le moment idéal pour les Blasters !\nVa voir le Coach Antonic au Coteau Fleuri !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        482
+      ]
+    ]
+  },
+  {
+    "source": "ブリー[隊長/たいちょう]と　バスターズ[協会/きょうかい]によって\n[臨時/りんじ]のバスターズ[本部/ほんぶ]が[建/た]てられた。\nその[名/な]も　バスターズ[地獄基地/じごくきち]！！\nメンバーも[集/あつ]まってくれて　[準備/じゅんび]は[万端/ばんたん]だ！\nミッションに[挑/いど]み[無法者妖怪/むほうものようかい]を[撃退/げきたい]しよう！",
+    "french": "Le Coach Antonic et l'association des Blasters\nont construit un QG provisoire :\nla base des Blasters en Enfer !!\nLes membres sont réunis, tout est prêt !\nRelève les missions et repousse les hors-la-loi !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        483
+      ]
+    ]
+  },
+  {
+    "source": "ネタバレリーナが[教/おし]えてくれたネタバレで\nレベル９９から　さらに[強/つよ]くなれると[知/し]り\n[限界/げんかい]を[超/こ]えようと[意気込/いきご]む　[妖怪探偵団/ようかいたんていだん]！\nどうすれば　レベルアップできるのか…\n[妖怪探偵団/ようかいたんていだん]は　その[秘密/ひみつ]に[迫/せま]る……！！",
+    "french": "Grâce à un spoiler de Déballerine,\nles détectives ont appris qu'on peut dépasser le niveau 99,\net ils sont bien décidés à dépasser leurs limites !\nComment monter encore de niveau…\nLes détectives percent ce secret… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        485
+      ]
+    ]
+  },
+  {
+    "source": "ネタバレリーナが[教/おし]えてくれたネタバレで\nレベル９９から　さらに[強/つよ]くなれると[知/し]り\n[限界/げんかい]を[超/こ]えようと[意気込/いきご]む　[妖怪探偵団/ようかいたんていだん]！\nウォッチの[力/ちから]を[解放/かいほう]する[方法/ほうほう]は　[団々坂/だんだんざか]の\nチョーシ[堂/どう]の[店主/てんしゅ]なら[知/し]っているかも！？",
+    "french": "Grâce à un spoiler de Déballerine,\nles détectives ont appris qu'on peut dépasser le niveau 99,\net ils sont bien décidés à dépasser leurs limites !\nLe patron de l'Horlogerie Chōshi, au Coteau Fleuri,\nsaurait comment libérer le pouvoir de la Watch !?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        486
+      ]
+    ]
+  },
+  {
+    "source": "ネタバレリーナが[教/おし]えてくれたネタバレで\nレベル９９よりさらに[強/つよ]くなれると[知/し]り\n[限界/げんかい]を[超/こ]えようと[意気込/いきご]む[妖怪探偵団/ようかいたんていだん]！\n[妖怪/ようかい]ウォッチの[力/ちから]を[解放/かいほう]するためには\n[過去/かこ]の[妖魔界/ようまかい]にいる[神様/かみさま]の[力/ちから]が[必要/ひつよう]だ！",
+    "french": "Grâce à un spoiler de Déballerine,\nles détectives ont appris qu'on peut dépasser le niveau 99,\net ils sont bien décidés à dépasser leurs limites !\nPour libérer le pouvoir de la Yo-kai Watch,\nil faut la force d'un dieu du monde des Yo-kai du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        487
+      ]
+    ]
+  },
+  {
+    "source": "ネタバレリーナが[教/おし]えてくれたネタバレで\nレベル９９よりさらに[強/つよ]くなれると[知/し]った\n[妖怪探偵団/ようかいたんていだん]は　[賢神/けんしん]アマテラスの[試練/しれん]に[挑/いど]み\n[妖怪/ようかい]ウォッチの[力/ちから]を[解放/かいほう]してもらった。\n[限界/げんかい]を[超/こ]えて　[更/さら]なる[強敵/きょうてき]に[挑戦/ちょうせん]しよう！",
+    "french": "Grâce à un spoiler de Déballerine, les détectives\nont appris qu'on peut dépasser le niveau 99.\nIls ont relevé l'épreuve du Roi Solis\net obtenu la libération du pouvoir de la Yo-kai Watch.\nDépasse tes limites et défie des ennemis encore plus forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        488
+      ]
+    ]
+  },
+  {
+    "source": "３[種類/しゅるい]の[薬草/やくそう]をさがしにきたキュンシー。\nどうやら　[目当/めあ]ての[漢方屋/かんぽうや]が[閉/し]まっていて\n[薬草/やくそう]が[手/て]に[入/はい]らなかったようだ。\nキュンシーのために　[薬草/やくそう]をさがして\n[持/も]っていってあげよう！",
+    "french": "Pâquerette est venue chercher trois herbes médicinales.\nApparemment, l'herboriste qu'elle voulait voir\nétait fermé, et elle n'a pas pu en avoir.\nCherche les herbes pour Pâquerette\net apporte-les-lui !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        490
+      ]
+    ]
+  },
+  {
+    "source": "あつめた[薬草/やくそう]を　キュンシーにわたすと\nあま～いチョコの[薬/くすり]が　[完成/かんせい]した！\n[忙/いそが]しいフクロウを[心配/しんぱい]するキュンシーは\nつくった[薬/くすり]を　[届/とど]けに[行/い]きたいそうだ。\n[閻魔宮殿/えんまきゅうでん]に[一緒/いっしょ]に[行/い]って　[薬/くすり]を[届/とど]けよう！",
+    "french": "En donnant les herbes à Pâquerette,\nun remède au chocolat bien sucré a été créé !\nInquiète pour Owl, toujours occupé,\nPâquerette veut lui apporter le remède.\nAccompagne-la au palais d'Enma pour le livrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        491
+      ]
+    ]
+  },
+  {
+    "source": "フクロウが[忙/いそが]しかった[理由/りゆう]は　こっそり\nひとりで　[修行/しゅぎょう]をしていたからだった。\nしかし　[戦/たたか]いがニガテなフクロウだけでは\nどうにも　いい[成果/せいか]が[出/で]ないという。\n[霊剣林/れいけんりん]で　[修行/しゅぎょう]を[手伝/てつだ]ってあげよう！",
+    "french": "Owl était si occupé parce qu'il\ns'entraînait en secret, tout seul.\nMais Owl, qui n'aime pas se battre,\nn'arrive pas à de bons résultats seul.\nAide-le à s'entraîner dans la forêt des épées spirituelles !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        492
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]の[力/ちから]に[圧倒/あっとう]され　[落/お]ちこむフクロウ。\nしかし　[自分/じぶん]を[認/みと]めてくれるカイラの[言葉/ことば]に\n[自/みずか]らの[目指/めざ]すべき[場所/ばしょ]を[見出/みいだ]したようだ。\n[妖魔界/ようまかい]のためにも　カイラのためにも\n[強/つよ]くなりたいと　[決意/けつい]を[固/かた]めるのだった。",
+    "french": "Écrasé par la force des détectives, Owl déprime.\nMais les paroles d'Ananta, qui le reconnaît,\nlui ont fait trouver le but à atteindre.\nPour le monde des Yo-kai comme pour Ananta,\nil est déterminé à devenir plus fort.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        493
+      ]
+    ]
+  },
+  {
+    "source": "フクロウが　[心配事/しんぱいごと]を[抱/かか]えているようだ。\n[未来/みらい]の[閻魔宮殿/えんまきゅうでん]へ　[会/あ]いに[行/い]ってみよう！",
+    "french": "Owl a un souci, on dirait.\nVa le voir au palais d'Enma du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        494
+      ]
+    ]
+  },
+  {
+    "source": "フクロウによると　このところ\nカイラの[様子/ようす]が　どうもおかしいらしい。\n[何/なに]かあったのかもしれないので\nカイラの[様子/ようす]を[探/さぐ]ってほしいそうだ。",
+    "french": "D'après Owl, ces derniers temps,\nAnanta se comporte bizarrement.\nIl s'est peut-être passé quelque chose,\nalors il voudrait qu'on surveille Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        495
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]が　カイラの[様子/ようす]を[見/み]に[行/い]ってみると\nフウくんとライちゃんにも[素/そ]っ[気/け]なく\nやはり　いつもとどこか[様子/ようす]がおかしい。\n[心配/しんぱい]した[探偵団/たんていだん]は　[調査/ちょうさ]のために\n[双剣山/そうけんざん]で　カイラを[尾行/びこう]することにした。",
+    "french": "En allant voir Ananta, les détectives ont trouvé\nqu'elle était froide même avec Démoni et Onirick,\nelle n'est vraiment pas comme d'habitude.\nInquiets, les détectives décident\nde filer Ananta au Bi-frog pour enquêter.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        496
+      ]
+    ]
+  },
+  {
+    "source": "[闇/やみ]に[惑/まど]わされてしまった　カイラだったが\nエンマと[合体/がったい]して『[闇/やみ]エンマ』となり\n[自/みずか]らの[闇/やみ]に　[打/う]ち[勝/か]つことができた。\n[特別/とくべつ]な[力/ちから]を[手/て]にした　ふたりが[待/ま]つ\n『[闇/やみ]エンマ[武闘会/ぶとうかい]』に[挑/いど]んでみよう！",
+    "french": "Égarée par les ténèbres, Ananta a fusionné\navec Enma pour devenir « Enma ténébreux »\net a pu triompher de ses propres ténèbres.\nLes deux attendent avec un pouvoir spécial :\nrelève le « tournoi d'Enma ténébreux » !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        497
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]に　[前世/ぜんせ]との[特別/とくべつ]な[縁/えん]があるようだ。\n[特別/とくべつ]な[縁/えん]とは[何/なん]なのか　[確/たし]かめよう！",
+    "french": "Le Bi-frog aurait un lien spécial avec une vie antérieure.\nDécouvre ce qu'est ce lien spécial !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        498
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]には　[朱夏/しゅか]を[祀/まつ]った[像/ぞう]があるらしい。\nかつて　[史上最強/しじょうさいきょう]の[妖魔王/ようまおう]として[遺/のこ]した\n[数々/かずかず]の[功績/こうせき]を[称/たた]えて　[建/た]てられたそうだ。\n[朱夏/しゅか]との　[特別/とくべつ]な[縁/えん]が[結/むす]べるかもしれない。\n[双剣山/そうけんざん]の[奥/おく]で　[朱夏/しゅか]の[像/ぞう]をさがしてみよう！",
+    "french": "Au Bi-frog, il y aurait une statue en l'honneur de Kaïa.\nElle aurait été érigée pour saluer ses nombreux exploits\ncomme roi démon le plus puissant de l'histoire.\nTu pourrais peut-être nouer un lien spécial avec Kaïa.\nCherche la statue de Kaïa au fond du Bi-frog !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        499
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]と[心/こころ]を[通/かよ]わせた<NAME_NATSUME_8>。\n[特別/とくべつ]な[縁/えん]とは　[前世/ぜんせ]の[魂/たましい]と[直/じか]に[語/かた]らい\nともだちに　なることだったのだ。\n[彼女/かのじょ]の[想/おも]いに[触/ふ]れ　より[朱/しゅ][夏/か]の[存在/そんざい]を\n[身近/みじか]に[感/かん]じる<NAME_NATSUME_8>であった。",
+    "french": "<NAME_NATSUME_8> a communié avec Kaïa.\nLe lien spécial, c'était parler directement\navec l'âme d'une vie antérieure et devenir amies.\nTouchée par ses sentiments, <NAME_NATSUME_8>\nse sent plus proche de Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        500
+      ]
+    ]
+  },
+  {
+    "source": "[宝剣殿/ほうけんでん]に　[前世/ぜんせ]との[特別/とくべつ]な[縁/えん]があるようだ。\n[特別/とくべつ]な[縁/えん]とは[何/なん]なのか　[確/たし]かめよう！",
+    "french": "Le pavillon de l'épée aurait un lien spécial avec une vie antérieure.\nDécouvre ce qu'est ce lien spécial !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        501
+      ]
+    ]
+  },
+  {
+    "source": "[宝剣殿/ほうけんでん]には　[玄冬/げんとう]を[祀/まつ]った[像/ぞう]があるらしい。\n[妖魔界/ようまかい]の[学/まな]びの[父/ちち]として[成/な]してきた\n[数々/かずかず]の[偉業/いぎょう]を[称/たた]えて　[建/た]てられたそうだ。\n[玄冬/げんとう]との　[特別/とくべつ]な[縁/えん]が[結/むす]べるかもしれない。\n[宝剣殿/ほうけんでん]の[奥/おく]で　[玄冬/げんとう]の[像/ぞう]をさがしてみよう！",
+    "french": "Au pavillon de l'épée, il y aurait une statue en l'honneur de Cyanta.\nElle aurait été érigée pour saluer ses nombreux exploits\ncomme père du savoir du monde des Yo-kai.\nTu pourrais peut-être nouer un lien spécial avec Cyanta.\nCherche la statue de Cyanta au fond du pavillon !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        502
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]と[語/かた]り[合/あ]った<NAME_TOUMA_888>。\n[特別/とくべつ]な[縁/えん]とは　[前世/ぜんせ]の[魂/たましい]と[想/おも]いを[共有/きょうゆう]し\nともだちに　なることだったのだ。\n[彼/かれ]の[心/こころ]を[癒/いや]した　<NAME_TOUMA_888>は\nより[玄冬/げんとう]との[絆/きずな]を[深/ふか]めるのであった。",
+    "french": "<NAME_TOUMA_888> a discuté avec Cyanta.\nLe lien spécial, c'était partager les sentiments\nd'une âme antérieure et devenir amis.\nAyant apaisé son cœur, <NAME_TOUMA_888>\na renforcé son lien avec Cyanta.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        503
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]に　[前世/ぜんせ]との[特別/とくべつ]な[縁/えん]があるようだ。\n[特別/とくべつ]な[縁/えん]とは[何/なん]なのか　[確/たし]かめよう！",
+    "french": "La forêt des épées spirituelles aurait un lien spécial avec une vie antérieure.\nDécouvre ce qu'est ce lien spécial !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        504
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]には　[白秋/はくしゅう]を[祀/まつ]った[像/ぞう]があるらしい。\n[妖魔界屈指/ようまかいくっし]の[名将/めいしょう]として[挙/あ]げてきた\n[数々/かずかず]の[武功/ぶこう]を[称/たた]えて　[建/た]てられたそうだ。\n[白秋/はくしゅう]との　[特別/とくべつ]な[縁/えん]が[結/むす]べるかもしれない。\n[霊剣林/れいけんりん]の[奥/おく]で　[白秋/はくしゅう]の[像/ぞう]をさがしてみよう！",
+    "french": "Dans la forêt des épées spirituelles, il y aurait une statue d'Ombrun.\nElle aurait été érigée pour saluer ses nombreux faits d'armes\ncomme l'un des plus grands généraux du monde des Yo-kai.\nTu pourrais peut-être nouer un lien spécial avec Ombrun.\nCherche la statue d'Ombrun au fond de la forêt !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        505
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]に[想/おも]いを[託/たく]された<NAME_AKINORI_8>。\n[特別/とくべつ]な[縁/えん]とは　[前世/ぜんせ]の[魂/たましい]と[拳/こぶし]を[交/か]わし\nともだちに　なることだったのだ。\n[白秋/はくしゅう]の[大/おお]きな[背中/せなか]に[向/む]かって　[男/おとこ]の[誓/ちか]いを\n[立/た]てる<NAME_AKINORI_8>であった。",
+    "french": "Ombrun a confié ses sentiments à <NAME_AKINORI_8>.\nLe lien spécial, c'était croiser les poings\navec une âme antérieure et devenir amis.\nFace au large dos d'Ombrun, <NAME_AKINORI_8>\na fait un serment d'homme.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        506
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]　[玄冬/げんとう]　[白秋/はくしゅう]の３[人/にん]と[特別/とくべつ]な[縁/えん]を[結/むす]んだ\n<NAME_NATSUME_8>たちは　ククリ[姫/ひめ]から\n[気/き]になる[言葉/ことば]を　[投/な]げかけられた。\n[彼女/かのじょ]の[言/い]う『あの４[人/にん]』とは　もしかして？\nククリ[姫/ひめ]と[話/はな]して　その[真意/しんい]を[確/たし]かめよう！",
+    "french": "Après avoir noué un lien spécial avec Kaïa, Cyanta et Ombrun,\n<NAME_NATSUME_8> et les autres ont entendu\nla princesse Clover dire quelque chose d'intrigant.\n« Ces quatre-là », ce serait… ?\nParle à la princesse Clover pour en avoir le cœur net !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        508
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]たちと[心/こころ]を[通/かよ]わせ　[天/てん]へと[昇/のぼ]った[空天/くうてん]。\nしかし　まだ[生/う]まれ[変/か]われていないらしい。\nもしかしたら[心残/こころのこ]りがあるのかもしれない。\nククリ[姫/ひめ]の[言/い]う『[記憶/きおく]の[世界/せかい]の[閻魔宮殿/えんまきゅうでん]』で\n[生/う]まれ[変/か]われない[原因/げんいん]を　さがしてみよう！",
+    "french": "Ilyos, monté au ciel après avoir communié avec Kaïa et les autres,\nne se serait pas encore réincarné.\nIl a peut-être encore des regrets.\nAu « palais d'Enma du monde des souvenirs » dont parle la princesse Clover,\ncherche pourquoi il ne peut pas se réincarner !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        509
+      ]
+    ]
+  },
+  {
+    "source": "[自身/じしん]の[闇/やみ]の[力/ちから]が　[大切/たいせつ]な[人/ひと]に[向/む]くことを[恐/おそ]れ\n[生/う]まれ[変/か]わることを　ためらっていた[空天/くうてん]。\n<NAME_NATSUME_8>たちは　[戦/たたか]いを[通/とお]して\n[彼/かれ]がすでに[闇/やみ]を[乗/の]り[越/こ]えていた[事/こと]を[伝/つた]える。\n[幾千/いくせん]の[時/とき]を[超/こ]え４[人/にん]は[再/ふたた]び[絆/きずな]を[取/と]り[戻/もど]した。",
+    "french": "Ilyos hésitait à se réincarner, de peur\nque son pouvoir des ténèbres se tourne contre ceux qu'il aime.\nPar le combat, <NAME_NATSUME_8> et les autres\nlui ont fait comprendre qu'il avait déjà surmonté les ténèbres.\nAu-delà des millénaires, les quatre ont retrouvé leur lien.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        510
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][龍見川端/たつみかわばた]・[南/みなみ]の[河川敷/かせんじき]で　[鎧/よろい]を[着/き]た[影/かげ]が\nさまよい[歩/ある]くのを　[見/み]たっていうウワサが\nたくさん[書/か]き[込/こ]まれているぞ！\n「きっと[落/お]ち[武者/むしゃ]の[幽霊/ゆうれい]に[違/ちが]いない」と\n[怖/こわ]がる[人/ひと]のためにも　[正体/しょうたい]をつきとめよう！",
+    "french": "[$gaiji_c0003_01]Sur les berges sud d'Émerade, plein de messages\nparlent d'une ombre en armure\nqui erre au bord de la rivière !\n« C'est sûrement le fantôme d'un samouraï déchu »…\nPour ceux qui ont peur, découvrons qui c'est !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        517
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][落/お]ち[武者/むしゃ]の[幽霊/ゆうれい]の[正体/しょうたい]は　ブシニャン。\nブシニャンの[俳句/はいく]をヒントに　[追/お]いかけて\nいろんな[場所/ばしょ]で　[一戦/いっせん]をまじえたぞ！\nブシニャンも[満足/まんぞく]して　[故郷/こきょう]に[戻/もど]ったから\nこの[怪奇案件/かいきあんけん]は　[一件落着/いっけんらくちゃく]だな！",
+    "french": "[$gaiji_c0003_01]Le fantôme du samouraï déchu, c'était Shogunyan.\nEn suivant les haïkus de Shogunyan,\non l'a poursuivi et affronté un peu partout !\nShogunyan, satisfait, est rentré chez lui,\nalors cette affaire étrange est réglée !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        518
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][街中/まちなか]で　[突然/とつぜん]ひとが[倒/たお]れちゃう[事件/じけん]が\n[最近/さいきん]このあたりでウワサになってるんだ！\nみんな[胸/むね]がキュンと[苦/くる]しいらしいんだけど\nいったい　[何/なに]が[起/お]こってるんだ～！？\n[目撃情報/もくげきじょうほう]は　[CR2][新元町商店街/しんもとまちしょうてんがい][C]が[多/おお]いらしいぞ！",
+    "french": "[$gaiji_c0003_01]Des gens qui s'effondrent d'un coup en pleine rue,\nc'est la rumeur du moment par ici !\nIls auraient tous le cœur qui s'emballe et fait mal,\nmais qu'est-ce qui se passe ?!\nIls ont surtout été vus au [CR2]Quartier d'Excellence[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        519
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][突然/とつぜん]ひとが[倒/たお]れちゃう[事件/じけん]の[犯人/はんにん]は\nキュンシーが[恋/こい]していたせいだったんだ！\n[好/す]きな[人/ひと]を[追/お]って[人間界/にんげんかい]に[来/き]たはいいけど\nどうやら[迷子/まいご]になっちゃったみたいだな。\nその[人/ひと]が[CR2][目撃/もくげき]された[場所/ばしょ][C]に[行/い]ってみるか！",
+    "french": "[$gaiji_c0003_01]La coupable des gens qui s'effondrent,\nc'était Pâquerette, qui était amoureuse !\nElle a suivi l'élu de son cœur dans le monde humain,\nmais on dirait qu'elle s'est perdue.\nAllons aux [CR2]endroits où on l'a vu[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        520
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][恋/こい]するキュンシーがさがしていたのは\nなんと　あのフクロウだったんだって！\nフクロウの[話/はなし]をしたらおどろいてたけど\nキュンシーは[妖魔界/ようまかい]に[戻/もど]って[事件/じけん]は[解決/かいけつ]！\nでも[元/もと]に[戻/もど]ってない[人/ひと]もいるみたいね…。",
+    "french": "[$gaiji_c0002_01]Celui que Pâquerette cherchait,\nc'était Owl, figure-toi !\nElle a été surprise quand on lui a parlé d'Owl,\nmais elle est rentrée et l'affaire est résolue !\nMais certains ne sont pas redevenus normaux…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        521
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]さくら[元町/もとまち]のあちこちのお[店/みせ]でお[菓子/かし]が\n[盗/ぬす]まれる[事件/じけん]が[起/お]きているらしいんだ！\nなんでか[CR2]『[妖精/ようせい]さん』[C]のせいってウワサに\nなってるみたいだな。まずは[被害/ひがい]にあった\n[商店街/しょうてんがい]のコンビニで[聞/き]きこみをしよう！",
+    "french": "[$gaiji_c0003_01]Dans plusieurs boutiques de Granval du Passé,\ndes bonbons sont volés !\nLa rumeur accuse les [CR2]« fées »[C],\nallez savoir pourquoi. D'abord, interrogeons\nla supérette du quartier, qui a été visée !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        522
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01]お[菓子/かし]を[盗/ぬす]む『[妖精/ようせい]さん』の[正体/しょうたい]は\n[前/まえ]に[僕/ぼく]を[助/たす]けてくれたオグたちだったんだ。\nお[菓子/かし]を[盗/ぬす]んじゃダメだよって[言/い]ったら\nわかってくれたし　[怪奇案件/かいきあんけん]は[解決/かいけつ]かな。\nでも　まさかこんなところで[会/あ]うなんてね。",
+    "french": "[$gaiji_c0001_01]Les « fées » qui volaient des bonbons,\nc'étaient Og et les autres, qui m'avaient sauvé.\nQuand je leur ai dit de ne plus voler,\nils ont compris, alors l'affaire est réglée.\nMais je n'aurais jamais cru les revoir ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        523
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][最近/さいきん]　[通称/つうしょう][CR2]『[鍋人間/なべにんげん]』[C]に[関/かん]する[書/か]き[込/こ]みが\n[増/ふ]えているんだ。[女/おんな]の[子/こ]が　[次々/つぎつぎ]とコイツに\nおそわれているらしい…！　[許/ゆる]せないな！！\n[被害/ひがい]にあった[子/こ]は　さくら[元町公園/もとまちこうえん]によく\nいるらしいから　[話/はなし]を[聞/き]きに[行/い]ってみよう！",
+    "french": "[$gaiji_c0003_01]Il y a de plus en plus de messages sur\nl'[CR2]« homme-marmite »[C]. Des filles se font attaquer\nles unes après les autres… ! Impardonnable !!\nLes victimes traînent souvent\nau parc de Sakura Motomachi, allons leur parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        524
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]ウワサの『[鍋人間/なべにんげん]』の[正体/しょうたい]は[寸胴丸/ずんどうまる]って\n[妖怪/ようかい]だった！[寸胴丸/ずんどうまる]はラーメン[屋/や]の[店主/てんしゅ]が\n[過去/かこ]にわたせなかった[手紙/てがみ]を[届/とど]けたくて\n[店主/てんしゅ]が[昔/むかし][好/す]きだった[子/こ]をさがしていたんだ。\nよーし　さがすのを[手伝/てつだ]ってやるか～！",
+    "french": "[$gaiji_c0003_01]Le fameux « homme-marmite », c'était un Yo-kai,\nMarmitor ! Il voulait remettre la lettre\nque le patron du restaurant de ramen n'avait pas pu donner,\net cherchait la fille qu'il aimait autrefois.\nBon, on va l'aider à la chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        525
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]３０[年前/ねんまえ]の[世界/せかい]で　[子/こ]どもの[頃/ころ]の\nラーメン[屋/や]の[店主/てんしゅ]に[会/あ]ったんだ！\nオレのナイスなアドバイスで　[無事/ぶじ]に\n[手紙/てがみ]をわたせたみたいで　[一件落着/いっけんらくちゃく]だな！\nあ～　オレも[幸/しあわ]せモリモリになりた～い！",
+    "french": "[$gaiji_c0003_01]Dans le monde d'il y a trente ans,\non a rencontré le patron du restaurant enfant !\nGrâce à mon super conseil, il a pu\nremettre sa lettre, affaire réglée !\nAaah, moi aussi, je veux déborder de bonheur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        526
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][香住台/かすみだい]の[河川敷/かせんじき]にお[寿司/すし]が[落/お]ちている！？\n[川/かわ]に[住/す]む『[水神/すいじん]さま』が　お[供/そな]えものを\n[求/もと]めているなんてウワサも[広/ひろ]まっている…。\nお[寿司/すし]をほしがる[不気味/ぶきみ]な[声/こえ]が　[川/かわ]から\n[聞/き]こえるとか…　さっそく[調査/ちょうさ]しよう！",
+    "french": "[$gaiji_c0003_01]Des sushis par terre sur les berges du Sentier d'Encens ?!\nLa rumeur dit aussi que le « dieu de l'eau »\nde la rivière réclame des offrandes…\nOn entendrait une voix sinistre réclamer des sushis\ndepuis la rivière… Enquêtons vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        528
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][河川敷/かせんじき]に[落/お]ちていたお[寿司/すし]は[河童/かっぱ]のせいで\n『[水神/すいじん]さま』の[声/こえ]の[正体/しょうたい]は　マグロドン…\nでも[本物/ほんもの]の『[水神/すいじん]さま』は　[青龍/せいりゅう]だった！\n[青龍/せいりゅう]は[昔/むかし]　<NAME_NATSUME_8>を[助/たす]けたことも\nあるらしい…　さすが[川/かわ]の[守護者/しゅごしゃ]だな！",
+    "french": "[$gaiji_c0003_01]Les sushis sur les berges, c'était à cause du kappa,\net la voix du « dieu de l'eau », c'était Megalothon…\nMais le vrai « dieu de l'eau », c'était Dragô !\nDragô aurait sauvé <NAME_NATSUME_8> autrefois…\nC'est bien le protecteur de la rivière !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        529
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]さくらぎヒルズにある　タプタプ[池/いけ]で\n『カエル[怪人/かいじん]』にひっぱりこまれるっていう\nおっかないウワサが　[広/ひろ]がっている…。\nカエルといえばアイツが[思/おも]い[浮/う]かぶけれど\nきっと[別/べつ]の[怪人/かいじん]　いや[妖怪/ようかい]のしわざだよな？",
+    "french": "[$gaiji_c0003_01]Au lac Tap-Tap de la Corniche,\nune rumeur effrayante circule :\nun « homme-grenouille » entraînerait les gens dans l'eau…\nUne grenouille, ça me fait penser à quelqu'un,\nmais c'est sûrement un autre homme… pardon, Yo-kai, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        530
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][池/いけ]の[中/なか]に　[人/ひと]をひっぱりこむ[妖怪/ようかい]の[正体/しょうたい]は\nオレたちの[時代/じだい]の[方/ほう]のコマじろうだった！\n[黒/くろ]い[太陽/たいよう]を[見/み]てから　[人/ひと]をおどろかすことが\n[楽/たの]しく[思/おも]うようになっちゃったらしい…。\nコマさんに[叱/しか]られて　[無事/ぶじ]に[改心/かいしん]したぞ！",
+    "french": "[$gaiji_c0003_01]Le Yo-kai qui entraîne les gens dans l'étang,\nc'était le Komajiro de notre époque !\nDepuis qu'il a vu le soleil noir,\nil adorait faire peur aux gens…\nGrondé par Komasan, il s'est bien repenti !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        531
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][CR2][夜/よる]のさくら[第二中学校/だいにちゅうがっこう][C]で　[動/うご]く[人体模型/じんたいもけい]が\n「あなたはどの[内臓/ないぞう]が[好/す]きですか？」なんて\n[不気味/ぶきみ]な[質問/しつもん]をしてくる　ウワサがある…。\n[書/か]き[込/こ]んだ[CR2][女子生徒/じょしせいと][C]は　[逃/に]げたらしいけれど\n[答/こた]えたらどうなるか[気/き]になってるみたいだ。",
+    "french": "[$gaiji_c0003_01]Au [CR2]collège n° 2, la nuit[C], un mannequin anatomique qui bouge\nposerait une question sinistre :\n« Quel organe préfères-tu ? »\nL'[CR2]élève[C] qui l'a postée s'est enfuie,\nmais elle se demande ce qui arrive si on répond.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        532
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][女/おんな]の[子/こ]に　[不気味/ぶきみ]な[質問/しつもん]をするという\n[動/うご]く[人体模型/じんたいもけい]の[正体/しょうたい]は　やっぱりジンタ！\n[黒/くろ]い[太陽/たいよう]を[見/み]てからおかしくなったとか…。\nハートを[返/かえ]してあげたら　[満足/まんぞく]していたけど\nもう[皆/みんな]を[驚/おどろ]かせるのは　やめてほしいよな！",
+    "french": "[$gaiji_c0003_01]Le mannequin anatomique qui pose des questions\nsinistres aux filles, c'était bien Morgan'ique !\nIl est devenu bizarre après avoir vu le soleil noir…\nIl était content qu'on lui rende son cœur,\nmais qu'il arrête de faire peur à tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        533
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][龍見川端/たつみかわばた]で[CR2]『[真夏/まなつ]のおしるこ[地獄/じごく]』[C]という\n[聞/き]くだけで[暑苦/あつくる]しいウワサが[広/ひろ]まってるぞ。\n[何/なん]でも[突然/とつぜん]　[自動販売機/じどうはんばいき]の[怪物/かいぶつ]が[襲/おそ]ってきて\nあつ～い　おしるこを　[飲/の]まされるとか…。\nまずは[襲/おそ]われた[人/ひと]を　さがしてみよう！",
+    "french": "[$gaiji_c0003_01]À Émerade, une rumeur étouffante circule :\nl'[CR2]« enfer du shiruko en plein été »[C].\nUn monstre-distributeur attaquerait d'un coup\net forcerait à boire du shiruko brûlant…\nD'abord, trouvons quelqu'un qui a été attaqué !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        534
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01]『[真夏/まなつ]のおしるこ[地獄/じごく]』は　[妖怪缶太郎/ようかいかんたろう]の\nしわざだった！　[生前/せいぜん]の[無念/むねん]を[晴/は]らすために\nおしるこ[缶/かん]を　１[万本/まんぼん]　[売/う]りたいらしい…。\n[大変/たいへん]な[数/かず]だけど　やってやれない[事/こと]はない！\nオレたちみんなで　[缶太郎/かんたろう]に[協力/きょうりょく]するんだ！",
+    "french": "[$gaiji_c0004_01]L'« enfer du shiruko en plein été », c'était\nle Yo-kai Canettrouille ! Pour se libérer de son regret,\nil veut vendre 10 000 canettes de shiruko…\nC'est énorme, mais rien n'est impossible !\nOn va tous aider Canettrouille !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        535
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01]ふぶき[姫/ひめ]や　マスターニャーダのおかげで\nおしるこ[缶/かん]１[万本/まんぼん]を　[売/う]り[切/き]ることに[成功/せいこう]！\nおいしいもので　みんなを[笑顔/えがお]できてさ…\n[何/なん]ていうか　オレもすごく[嬉/うれ]しかったんだ。\n[諦/あきら]めずに[挑戦/ちょうせん]してみて　[本当/ほんとう]によかったよ！",
+    "french": "[$gaiji_c0004_01]Grâce à Blizzaria et Maître Nyada,\non a vendu les 10 000 canettes de shiruko !\nFaire sourire les gens avec de bonnes choses…\ncomment dire, ça m'a vraiment rendu heureux.\nJe suis content d'avoir persévéré !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        536
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][香住台/かすみだい]にある　[霧立神社/きりたちじんじゃ]の[隣/となり]のお[屋敷/やしき]から\nどんどろ　どんどろと　[何/なに]かを[煮込/にこ]む[音/おと]が\nずっと[聞/き]こえて　[不気味/ぶきみ]でしょうがない。\nだれか[正体/しょうたい]をつきとめてくれないかって\n[書/か]き[込/こ]みがあるけど　まさかこの[場所/ばしょ]…！？",
+    "french": "[$gaiji_c0003_01]Dans le manoir à côté du sanctuaire Kiritachi, au Sentier d'Encens,\non entend sans arrêt un « doro, doro »,\ncomme un truc qui mijote, c'est trop sinistre.\nQuelqu'un demande qu'on découvre ce que c'est,\nmais ce manoir… ce serait… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        537
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]どんどろ　どんどろと　[何/なに]かを[煮込/にこ]む[音/おと]…\nその[正体/しょうたい]は　どんどろという[妖怪/ようかい]だった！\nおばばからもらった　どんどろの[作/つく]り[方/かた]を\n[参考/さんこう]にして　[元気/げんき]をとりもどせたぞ！\n[今度/こんど]はプチ[魂/こん]をあげて　[遊/あそ]んであげよう！",
+    "french": "[$gaiji_c0003_01]Le bruit de « doro, doro » qui mijote…\nc'était un Yo-kai, Potofeu !\nGrâce à la recette du Potofeu donnée par Mamie,\nil a retrouvé la forme !\nLa prochaine fois, donnons-lui des âmes de rang E et jouons avec lui !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        538
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][動画/どうが]を[配信/はいしん]する　[Ｙ/ワイ]チューバーが\n[次々/つぎつぎ]と　[神隠/かみかく]しにあってるってウワサだ！\nいなくなった[人/ひと]の[動画/どうが]には　[決/き]まって\n[人/ひと]じゃないモノが　[映/うつ]ってたらしい…！\nまずは　[新元町商店街/しんもとまちしょうてんがい]で　[聞/き]き[込/こ]み[調査/ちょうさ]だ！",
+    "french": "[$gaiji_c0003_01]Les Y-Tubeurs qui diffusent des vidéos\ndisparaîtraient les uns après les autres !\nDans les vidéos des disparus,\nquelque chose de non humain apparaissait toujours… !\nD'abord, enquête au Quartier d'Excellence !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        539
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][有名/ゆうめい]になりたいわいっ！　…って[叫/さけ]んだ\n[Ｙ/ワイ]チューバーが　[神隠/かみかく]しにあうって[事件/じけん]。\nその[真相/しんそう]は　[日ノ神/ひのしん]が[Ｙ/ワイ]チューバーを\n[企画合宿/きかくがっしゅく]に　[連/つ]れていってたんだ！\n[動画配信/どうがはいしん]　けっこう[楽/たの]しかったなー！",
+    "french": "[$gaiji_c0003_01]L'affaire des Y-Tubeurs qui disparaissent\naprès avoir crié « Je veux devenir célèbre ! ».\nEn vérité, Domniscian emmenait les Y-Tubeurs\nen stage de création !\nDiffuser des vidéos, c'était plutôt marrant !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        540
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][龍見川端/たつみかわばた]・[南/みなみ]にある　[稲荷神社/いなりじんじゃ]に\n[最近/さいきん]キツネのような[青白/あおじろ]い[光/ひかり]が[出/で]るらしい。\nキツネのお[化/ば]けが　[人間/にんげん]に[悪/わる]さをしようと\nたくらんでいる…　なんてウワサもある。\nキツネのお[化/ば]けの[正体/しょうたい]をつきとめるぞ！",
+    "french": "[$gaiji_c0003_01]Au sanctuaire Inari d'Émerade sud,\nune lumière bleu pâle en forme de renard apparaîtrait.\nLa rumeur dit aussi qu'un fantôme de renard\ncomplote pour faire des misères aux humains…\nDécouvrons qui est ce fantôme de renard !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        541
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]キツネのお[化/ば]けの[正体/しょうたい]はキュウビだった！\n[人間/にんげん]に[悪/わる]さをするどころか　[稲荷神社/いなりじんじゃ]を\n[任/まか]せるキツネ[妖怪/ようかい]をさがしていたみたいだ。\n[過去/かこ]のキュウビの[助言/じょげん]で　コンたんを[呼/よ]んで\n[稲荷神社/いなりじんじゃ]を　まかせることになったぞ！",
+    "french": "[$gaiji_c0003_01]Le fantôme de renard, c'était Kyubi !\nLoin de faire des misères aux humains, il cherchait\nun Yo-kai renard pour lui confier le sanctuaire Inari.\nSur conseil du Kyubi du passé, on a appelé Jeniflair\net on lui a confié le sanctuaire Inari !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        542
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01]も～！　[世界/せかい]のトビラが\n[$gaiji_space_01][開/ひら]きっぱなしなんて　どういうことなの？\n[$gaiji_c0001_01]どうやら　[僕/ぼく]たちの[世界/せかい]の[妖怪/ようかい]が\n[$gaiji_space_01]トラブルを[引/ひ]き[起/お]こしてるみたいだね…。\n[$gaiji_c0003_01]こういうときは　オレたちの[出番/でばん]だぜ！\n[$gaiji_y0254_01][妖怪探偵団/ようかいたんていだん]　がんばるダニ！\n[$gaiji_c0141_01]おるすばんなら　おまかせをっ！！",
+    "french": "[$gaiji_c0002_01]Franchement ! La Porte des mondes\n[$gaiji_space_01]qui reste ouverte, c'est quoi ce délire ?\n[$gaiji_c0001_01]On dirait que des Yo-kai de notre monde\n[$gaiji_space_01]provoquent des problèmes…\n[$gaiji_c0003_01]Dans ces cas-là, c'est à nous de jouer !\n[$gaiji_y0254_01]Courage, les détectives Yo-kai !\n[$gaiji_c0141_01]Pour garder la maison, comptez sur moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        576
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0005_01][未来妖怪/みらいようかい]トラブル　[全部解決/ぜんぶかいけつ]したね！\n[$gaiji_c0003_01]うんがい[鏡/きょう]も　[使/つか]えるようになったしな！\n[$gaiji_space_01]これからは　ガンガンワープしようぜ！\n[$gaiji_y0002_01]え？　<NAME_AKINORI_8>くんは\n[$gaiji_space_01]ちゃんと[歩/ある]いて[行/い]った[方/ほう]がよくないです？\n[$gaiji_c0003_01]！？　なんだと～！！\n[$gaiji_c0002_01]もう！　[早/はや]くイナホちゃんとこ[行/い]くわよ！",
+    "french": "[$gaiji_c0005_01]On a résolu tous les problèmes des Yo-kai du futur !\n[$gaiji_c0003_01]Et on peut utiliser Télémir, maintenant !\n[$gaiji_space_01]À partir de maintenant, on se téléporte à fond !\n[$gaiji_y0002_01]Hein ? <NAME_AKINORI_8>,\n[$gaiji_space_01]vous ne feriez pas mieux de marcher ?\n[$gaiji_c0003_01]?! Quoiii !!\n[$gaiji_c0002_01]Bon ! Allons vite voir Ariane !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        577
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0141_01][前回/ぜんかい]までのあらすじ！！\n[$gaiji_space_01][未来妖怪/みらいようかい]トラブルを[無事解決/ぶじかいけつ]した[探偵団/たんていだん]。\n[$gaiji_space_01]しかし『トビラ』を[守/まも]っていた[姫/プリンセス]こと\n[$gaiji_space_01][未空/みそら]イナホは　[謎/なぞ]の[凶悪妖怪/きょうあくようかい]によって\n[$gaiji_space_01][未来世界/みらいせかい]に[連/つ]れ[去/さ]られてしまうのだった！\n[$gaiji_space_01]はたして[探偵団/たんていだん]は　[姫/プリンセス]を[救/すく]えるのか…！？\n[$gaiji_c0005_01]イナホさん　さらわれたんだよね…？",
+    "french": "[$gaiji_c0141_01]Résumé des épisodes précédents !!\n[$gaiji_space_01]Les détectives ont résolu les problèmes des Yo-kai du futur.\n[$gaiji_space_01]Mais la princesse qui gardait la « Porte »,\n[$gaiji_space_01]Ariane Célestin, a été enlevée dans le futur\n[$gaiji_space_01]par un mystérieux Yo-kai féroce !\n[$gaiji_space_01]Les détectives sauveront-ils la princesse… ?!\n[$gaiji_c0005_01]Ariane a été enlevée, c'est ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        578
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0141_01][今度/こんど]は[ＵＳＡ/うさ]ピョンがさらわれるとは～！\n[$gaiji_c0005_01]うん！　[早/はや]く[助/たす]けなきゃ！\n[$gaiji_y0002_01]でも　[夜/よる]の[妖怪集会/ようかいしゅうかい]も[気/き]になりますねぇ。\n[$gaiji_c0141_01]こういうときは　[別行動/べつこうどう]で[動/うご]きましょう！\n[$gaiji_space_01]ワタシはゼッタイに　[ＵＳＡ/うさ]ピョンを\n[$gaiji_space_01][見/み]つけ[出/だ]しますから！　ゼッタイに！！\n[$gaiji_c0005_01][大丈夫/だいじょうぶ]かな…。",
+    "french": "[$gaiji_c0141_01]Et maintenant, c'est Usapyon qui est enlevé !\n[$gaiji_c0005_01]Oui ! Il faut vite le sauver !\n[$gaiji_y0002_01]Mais l'assemblée des Yo-kai de la nuit m'intrigue aussi.\n[$gaiji_c0141_01]Dans ces cas-là, séparons-nous !\n[$gaiji_space_01]Moi, je retrouverai Usapyon,\n[$gaiji_space_01]c'est sûr ! Absolument !!\n[$gaiji_c0005_01]Ça va aller… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        579
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0008_01]<NAME_KETA_8888>くんたちが\n[$gaiji_space_01][妖怪探偵団/ようかいたんていだん]だったなんて　びっくり…！\n[$gaiji_c0005_01]まさか<NAME_FUMI_8888>ちゃんが\n[$gaiji_space_01]ウォッチ[使/つか]いだなんて　[夢/ゆめ]みたいだよ…！\n[$gaiji_c0008_01]まだ　なんにも[分/わ]からないけど…\n[$gaiji_space_01]いっしょに　フクロウさんを[助/たす]けようね！\n[$gaiji_c0005_01]うん…！　い…いっしょにがんばろう！",
+    "french": "[$gaiji_c0008_01]<NAME_KETA_8888> et les autres\n[$gaiji_space_01]étaient des détectives Yo-kai, quelle surprise… !\n[$gaiji_c0005_01]<NAME_FUMI_8888>, porteuse de Watch…\n[$gaiji_space_01]on dirait un rêve… !\n[$gaiji_c0008_01]Je ne sais encore rien, mais…\n[$gaiji_space_01]sauvons Owl ensemble !\n[$gaiji_c0005_01]Oui… ! F… faisons de notre mieux ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        580
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0005_01][今回/こんかい]は<NAME_FUMI_8888>ちゃんの\n[$gaiji_space_01][大活躍/だいかつやく]のおかげで　[一件落着/いっけんらくちゃく]だよ！\n[$gaiji_c0008_01]えっ！　わたしは[何/なん]にも…！\n[$gaiji_space_01]でもよかった…フクロウさん[助/たす]かって…。\n[$gaiji_c0005_01]そ…そうだね！　そこが[一番/いちばん]よかった！\n[$gaiji_c0002_01]（ふふっ…！　ふたりとも\n[$gaiji_space_01]やっぱりお[父/とう]さんとお[母/かあ]さんだな～）",
+    "french": "[$gaiji_c0005_01]Cette fois, grâce aux exploits\n[$gaiji_space_01]de <NAME_FUMI_8888>, l'affaire est réglée !\n[$gaiji_c0008_01]Hein ! Moi, je n'ai rien fait… !\n[$gaiji_space_01]Mais tant mieux… Owl est sauvé…\n[$gaiji_c0005_01]O… oui ! C'est ça le mieux !\n[$gaiji_c0002_01](Hi hi… ! Ces deux-là,\n[$gaiji_space_01]ce sont bien papa et maman~)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        581
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0005_01]<NAME_FUMI_8888>ちゃんも[入/はい]ったし\n[$gaiji_space_01][今日/きょう]もバリバリ[怪奇案件/かいきあんけん]を[調査/ちょうさ]するぞ～！\n[$gaiji_y0002_01]わかりやすく　やる[気/き][出/で]てますねぇ～。\n[$gaiji_c0008_01]みんな！　これからよろしくね！\n[$gaiji_c0002_01]ねぇねぇ　この[町/まち]の[案内/あんない]もかねて\n[$gaiji_space_01][今日/きょう]はみんなで　[町/まち]に[出/で]かけてみようよ！\n[$gaiji_space_01]あ　その[前/まえ]に　[学校/がっこう]に[寄/よ]らないと！",
+    "french": "[$gaiji_c0005_01]Avec <NAME_FUMI_8888> en plus,\n[$gaiji_space_01]aujourd'hui encore, on enquête à fond sur les affaires étranges !\n[$gaiji_y0002_01]Vous êtes motivé, ça se voit.\n[$gaiji_c0008_01]Tout le monde ! Je compte sur vous !\n[$gaiji_c0002_01]Dites, pour vous faire visiter la ville,\n[$gaiji_space_01]si on sortait tous ensemble aujourd'hui ?\n[$gaiji_space_01]Ah, mais avant, il faut passer au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        582
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0008_01][中学校/ちゅうがっこう]も　[商店街/しょうてんがい]も　なんかオシャレ！\n[$gaiji_space_01][学校/がっこう]の[先生/せんせい]も[優/やさ]しそうだったね♪\n[$gaiji_c0002_01][島之内先生/しまのうちせんせい]は　[私/わたし]の[担任/たんにん]の[先生/せんせい]なの！\n[$gaiji_space_01]それにしても　ミッチーったら…\n[$gaiji_space_01][勝手/かって]にコンテストに[応募/おうぼ]するなんて…！\n[$gaiji_c0001_01]まぁまぁ　[僕/ぼく]たちも[応援/おうえん]するから。\n[$gaiji_space_01]もうそろそろ　プリコンが[始/はじ]まるかな？",
+    "french": "[$gaiji_c0008_01]Le collège, le quartier commerçant, tout est stylé !\n[$gaiji_space_01]Les profs avaient l'air gentils ♪\n[$gaiji_c0002_01]M. Shimanouchi, c'est mon professeur principal !\n[$gaiji_space_01]Mais quand même, Typ…\n[$gaiji_space_01]m'inscrire au concours sans me demander… !\n[$gaiji_c0001_01]Allons, allons, on va t'encourager.\n[$gaiji_space_01]Le Pri★Con va bientôt commencer, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        583
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01]みんな　コンテストお[疲/つか]れさま。\n[$gaiji_space_01][出場/しゅつじょう]する[側/がわ]も　[楽/たの]しそうだったね。\n[$gaiji_c0002_01]まあね。　あんな[機会/きかい]なかなかないし！\n[$gaiji_space_01]ミッチーは[許/ゆる]さないけど…。\n[$gaiji_c0003_01]ああ…！　プリンセス★アヤメさんが\n[$gaiji_space_01]まさか　[探偵団/たんていだん]に[来/き]てくれるなんて！！\n[$gaiji_space_01]アヤメさんも[加/くわ]わって　[百人力/ひゃくにんりき]だぜ！",
+    "french": "[$gaiji_c0001_01]Bravo à toutes pour le concours.\n[$gaiji_space_01]Les participantes avaient l'air de s'amuser.\n[$gaiji_c0002_01]C'est vrai, ce genre d'occasion est rare !\n[$gaiji_space_01]Mais je ne pardonne pas à Typ…\n[$gaiji_c0003_01]Aaah… ! La princesse Iris\n[$gaiji_space_01]rejoint les détectives, qui l'eût cru !!\n[$gaiji_space_01]Avec Iris, on est invincibles !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        584
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0008_01][怪奇案件/かいきあんけん]　いっぱい[解決/かいけつ]できたね！\n[$gaiji_space_01][妖精/ようせい]さんたち　かわいかったなぁ♪\n[$gaiji_c0002_01]この[町/まち]にも　だいぶ[慣/な]れたみたいね！\n[$gaiji_c0003_01]みんな…！　[大変/たいへん]だ！！\n[$gaiji_space_01]アヤメさんが　[怪/あや]しいヤツに\n[$gaiji_space_01][連/つ]れ[去/さ]られたかもしれないんだ…！\n[$gaiji_space_01][今/いま]すぐ　[中学校/ちゅうがっこう]に[集/あつ]まってくれ！",
+    "french": "[$gaiji_c0008_01]On a résolu plein d'affaires étranges !\n[$gaiji_space_01]Les fées étaient trop mignonnes ♪\n[$gaiji_c0002_01]Tu t'es bien habituée à la ville !\n[$gaiji_c0003_01]Tout le monde… ! C'est grave !!\n[$gaiji_space_01]Iris a peut-être été enlevée\n[$gaiji_space_01]par un type louche… !\n[$gaiji_space_01]Retrouvez-moi au collège tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        585
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]アヤメさんが…　[女郎蜘蛛/じょろうぐも]…！？\n[$gaiji_space_01][身体/からだ]を[乗/の]っ[取/と]られていたなんて…！\n[$gaiji_c0002_01]アヤメちゃんと[酒呑/さかみ]くんを[助/たす]けないと！\n[$gaiji_space_01]でも　[今/いま]の[私/わたし]たちの[力/ちから]じゃ[敵/かな]わない…。\n[$gaiji_c0001_01][新/あら]たな[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』の\n[$gaiji_space_01][力/ちから]があれば　[立/た]ち[向/む]かえるはずだ…！\n[$gaiji_space_01][玄武/げんぶ]の[試練/しれん]…　[乗/の]り[越/こ]えてみせる…。",
+    "french": "[$gaiji_c0003_01]Iris… était Inamygal… ?!\n[$gaiji_space_01]Son corps était possédé… !\n[$gaiji_c0002_01]Il faut sauver Iris et Sakami !\n[$gaiji_space_01]Mais avec notre force actuelle, on ne fait pas le poids…\n[$gaiji_c0001_01]Avec le pouvoir de la nouvelle épée sacrée,\n[$gaiji_space_01]la « Hache abîmale », on devrait pouvoir l'affronter… !\n[$gaiji_space_01]L'épreuve de Genbu… je la surmonterai…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        586
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01][新/あら]たな[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』…！\n[$gaiji_space_01]これで　[女郎蜘蛛/じょろうぐも]とだって[戦/たたか]える！\n[$gaiji_c0002_01][洞潔先生/どうけつせんせい]も　[今/いま]は[味方/みかた]になって\n[$gaiji_space_01]くれてるし　みんなの[力/ちから]があれば…！\n[$gaiji_c0003_01][待/ま]っててください…　アヤメさん！\n[$gaiji_space_01][今/いま]すぐ　オレが[助/たす]けにいきます…！！\n[$gaiji_space_01]うおおおおおっ！！",
+    "french": "[$gaiji_c0001_01]La nouvelle épée sacrée, la « Hache abîmale »… !\n[$gaiji_space_01]Avec elle, on peut affronter Inamygal !\n[$gaiji_c0002_01]M. Yoros est aussi de notre côté\n[$gaiji_space_01]pour l'instant, avec la force de tous… !\n[$gaiji_c0003_01]Attendez-moi… Iris !\n[$gaiji_space_01]Je viens vous sauver tout de suite… !!\n[$gaiji_space_01]Ouaaaaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        587
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]うおおおおお　アヤメさん…！\n[$gaiji_space_01]もう[大丈夫/だいじょうぶ]　[女郎蜘蛛/じょろうぐも]は[倒/たお]しましたよ！\n[$gaiji_c0001_01]<NAME_NATSUME_8>…　さっきの[力/ちから]…\n[$gaiji_space_01]いったい　[何/なに]をしたの？\n[$gaiji_c0002_01][必死/ひっし]だったから　[自分/じぶん]でもわからなくて。\n[$gaiji_space_01]でも　[本当/ほんとう]に[助/たす]かってよかった。\n[$gaiji_space_01][大事/だいじ]な[大事/だいじ]な　[探偵団/たんていだん]の[仲間/なかま]だもん。",
+    "french": "[$gaiji_c0003_01]Ouaaaah, Iris… !\n[$gaiji_space_01]Tout va bien, on a vaincu Inamygal !\n[$gaiji_c0001_01]<NAME_NATSUME_8>… ce pouvoir de tout à l'heure…\n[$gaiji_space_01]qu'est-ce que tu as fait ?\n[$gaiji_c0002_01]J'étais désespérée, je ne sais pas moi-même.\n[$gaiji_space_01]Mais je suis vraiment contente qu'elle soit sauvée.\n[$gaiji_space_01]C'est une amie précieuse des détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        588
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][夢/ゆめ]の[中/なか]の[私/わたし]は　ひとりぼっちで…\n[$gaiji_space_01]『[黒/くろ]い[太陽/たいよう]』に[激/はげ]しい[怒/いか]りをぶつけてて…\n[$gaiji_space_01][私/わたし]にも　[何/なに]かがとりついてるのかな…。\n[$gaiji_c0001_01]それを[確/たし]かめるためにも　[今度/こんど]は\n[$gaiji_space_01]その『[黒/くろ]い[太陽/たいよう]』のことを[調/しら]べよう。\n[$gaiji_c0003_01]ああ！　オレたちをもっと[頼/たよ]れよな！\n[$gaiji_c0002_01]うん…　みんなありがとう…！　",
+    "french": "[$gaiji_c0002_01]Dans le rêve, j'étais toute seule…\n[$gaiji_space_01]et je déchaînais ma colère contre le « soleil noir »…\n[$gaiji_space_01]Quelque chose m'envoûterait, moi aussi… ?\n[$gaiji_c0001_01]Pour le savoir, cette fois,\n[$gaiji_space_01]enquêtons sur ce « soleil noir ».\n[$gaiji_c0003_01]Ouais ! Compte un peu plus sur nous !\n[$gaiji_c0002_01]Oui… Merci, tout le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        589
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][黒/くろ]い[太陽/たいよう]の[巻物/まきもの]をさがしに　[過去/かこ]に[行/い]って\n[$gaiji_space_01][魂/たましい]をうばう[妖怪/ようかい]と　[出/で]くわすなんてな～！\n[$gaiji_c0002_01]でも[今/いま]は　タエちゃんを[助/たす]けなきゃ！\n[$gaiji_space_01][玉藻前/たまものまえ]に　[魂/たましい]をうばわれたんだよね…！？\n[$gaiji_c0004_01]う…オレが[妖怪/ようかい]ウォッチを[使/つか]えてれば…。\n[$gaiji_c0121_01][今/いま]は[落/お]ち[込/こ]んでる[場合/ばあい]じゃないぞ。\n[$gaiji_space_01]オレの[屋敷/やしき]で　タエ[救出/きゅうしゅつ]の[作戦会議/さくせんかいぎ]だ！",
+    "french": "[$gaiji_c0003_01]Aller dans le passé chercher le rouleau du soleil noir\n[$gaiji_space_01]et tomber sur un Yo-kai voleur d'âmes !\n[$gaiji_c0002_01]Mais pour l'instant, il faut sauver Colette !\n[$gaiji_space_01]Scolo-pendre lui a volé son âme… ?!\n[$gaiji_c0004_01]Ugh… Si seulement j'avais pu utiliser la Yo-kai Watch…\n[$gaiji_c0121_01]C'est pas le moment de déprimer.\n[$gaiji_space_01]Réunion stratégique chez moi pour sauver Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        590
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0005_01]ここがこの[時代/じだい]の[妖魔界/ようまかい]なんだね！\n[$gaiji_c0008_01][妖怪/ようかい]たちの[世界/せかい]に[来/こ]られるなんて…！\n[$gaiji_c0003_01][酒呑童子/しゅてんどうじ]のおかげだけど…[複雑/ふくざつ]だな～。\n[$gaiji_c0002_01][酒呑/さかみ]くん　[悪/わる]い[人/ひと]じゃないのかも…。\n[$gaiji_c0121_01]タマモをさがすために　まずは\n[$gaiji_space_01][宮殿/きゅうでん]で[閻魔大王/えんまだいおう]に[会/あ]うんだったな。\n[$gaiji_c0004_01]タエ…！　[絶対/ぜったい]に[助/たす]けるからな…！",
+    "french": "[$gaiji_c0005_01]Voici le monde des Yo-kai de cette époque !\n[$gaiji_c0008_01]Venir dans le monde des Yo-kai… !\n[$gaiji_c0003_01]C'est grâce à Sodartha, mais… c'est compliqué.\n[$gaiji_c0002_01]Sakami n'est peut-être pas méchant…\n[$gaiji_c0121_01]Pour trouver Scolo-pendre, d'abord,\n[$gaiji_space_01]on va voir le grand roi Enma au palais.\n[$gaiji_c0004_01]Colette… ! Je te sauverai, c'est sûr… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        591
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0121_01][結局/けっきょく]　[閻魔大王/えんまだいおう]には[会/あ]えなかったか…。\n[$gaiji_space_01][街/まち]でタマモの[情報/じょうほう]を[集/あつ]めないとな。\n[$gaiji_c0004_01][早/はや]く[見/み]つけ[出/だ]さなきゃ　タエが…！\n[$gaiji_c0005_01]フユニャンといっしょなら　[大丈夫/だいじょうぶ]だよ！\n[$gaiji_c0008_01]ふふっ　[妖怪/ようかい]の[知/し]り[合/あ]い[多/おお]いんだね！\n[$gaiji_c0005_01]うん！　いろんな[冒険/ぼうけん]したからね！\n[$gaiji_space_01][今度/こんど]だって　きっとなんとかなるって！",
+    "french": "[$gaiji_c0121_01]Finalement, on n'a pas pu voir le grand roi Enma…\n[$gaiji_space_01]Il faut chercher des infos sur Scolo-pendre en ville.\n[$gaiji_c0004_01]Si on ne la trouve pas vite, Colette… !\n[$gaiji_c0005_01]Avec Hovernyan, ça va aller !\n[$gaiji_c0008_01]Hi hi, tu connais plein de Yo-kai !\n[$gaiji_c0005_01]Oui ! J'ai vécu plein d'aventures !\n[$gaiji_space_01]Cette fois aussi, on va s'en sortir !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        592
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0121_01]タマモは　うばった[人間/にんげん]の[魂/たましい]を\n[$gaiji_space_01]だれかに[送/おく]っているみたいだな…。\n[$gaiji_c0004_01]そいつが[一番/いちばん][悪/わる]いやつなんだな…！\n[$gaiji_c0002_01]『[食/しょく]』にうるさいって[情報/じょうほう]もあったわね。\n[$gaiji_space_01]タマモの[居場所/いばしょ]の　ヒントになるかも！\n[$gaiji_y0232_01][一番/いちばん]うまそうな[店/みせ]なら　このオレっちが\n[$gaiji_space_01]さがしてやるニャン！　まかせるニャン！",
+    "french": "[$gaiji_c0121_01]Scolo-pendre envoie à quelqu'un\n[$gaiji_space_01]les âmes humaines qu'elle vole…\n[$gaiji_c0004_01]C'est lui le pire de tous… !\n[$gaiji_c0002_01]On a aussi appris qu'elle est exigeante sur la « nourriture ».\n[$gaiji_space_01]Ça peut être un indice pour la trouver !\n[$gaiji_y0232_01]Le meilleur restaurant, c'est moi\n[$gaiji_space_01]qui vais le trouver, nyan ! Compte sur moi, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        593
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0122_01]ありがと　<NAME_SHIN_8888>…！\n[$gaiji_space_01][私/わたし]　[全部/ぜんぶ][見/み]てた…！　カッコよかったよ！\n[$gaiji_c0004_01]あ…　ああ！　ホントに[無事/ぶじ]でよかった！\n[$gaiji_c0121_01][未来/みらい]の[世界/せかい]で　[妖怪探偵団/ようかいたんていだん]といっしょに\n[$gaiji_space_01]もっと[強/つよ]くなるんだろ？　だったら…　\n[$gaiji_c0122_01]「[最後/さいご]まで[投/な]げんな！」だね！　\n[$gaiji_c0004_01]もちろん！　オレ　[行/い]ってくるね！",
+    "french": "[$gaiji_c0122_01]Merci, <NAME_SHIN_8888>… !\n[$gaiji_space_01]J'ai tout vu… ! Tu étais trop classe !\n[$gaiji_c0004_01]Ah… oui ! Je suis vraiment content que tu ailles bien !\n[$gaiji_c0121_01]Tu vas devenir plus fort avec les détectives\n[$gaiji_space_01]dans le monde du futur, non ? Alors…\n[$gaiji_c0122_01]« N'abandonne jamais jusqu'au bout ! »\n[$gaiji_c0004_01]Bien sûr ! J'y vais !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        594
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01]<NAME_SHIN_8888>も[加/くわ]わって\n[$gaiji_space_01][探偵団/たんていだん]も　ついに７[人/にん]か～！\n[$gaiji_c0002_01][最初/さいしょ]は[私/わたし]たち３[人/にん]だけだったのにね！\n[$gaiji_space_01]にぎやかになったわね～！\n[$gaiji_c0001_01]さぁ　まずはみんなで[調査/ちょうさ]だね。\n[$gaiji_space_01][新/あたら]しい[怪奇案件/かいきあんけん]が３[件/けん]あるみたいだ。\n[$gaiji_c0004_01]よーし！　ガンガン[調査/ちょうさ]するぞ～！",
+    "french": "[$gaiji_c0003_01]Avec <NAME_SHIN_8888> en plus,\n[$gaiji_space_01]les détectives sont enfin sept !\n[$gaiji_c0002_01]Au début, on n'était que trois !\n[$gaiji_space_01]Ça devient animé !\n[$gaiji_c0001_01]Bon, d'abord, on enquête tous ensemble.\n[$gaiji_space_01]Il y a trois nouvelles affaires étranges.\n[$gaiji_c0004_01]Allez ! On enquête à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        595
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01][怪奇案件/かいきあんけん]　だいぶ[解決/かいけつ]できたね！\n[$gaiji_space_01]ちょっと[慣/な]れてきた[気/き]がするよ！\n[$gaiji_c0002_01][妖怪/ようかい]がおかしくなっちゃってるのって\n[$gaiji_space_01]やっぱり…　[私/わたし]の[夢/ゆめ]に[出/で]てきた\n[$gaiji_space_01][黒/くろ]い[太陽/たいよう]と　[何/なに]か[関係/かんけい]あるのかな‥。\n[$gaiji_c0004_01]うーん　[巻物/まきもの]があれば[何/なに]かわかるかも…\n[$gaiji_space_01]タエのところに[行/い]ってみようよ！",
+    "french": "[$gaiji_c0004_01]On a résolu pas mal d'affaires étranges !\n[$gaiji_space_01]J'ai l'impression de m'y faire un peu !\n[$gaiji_c0002_01]Les Yo-kai qui deviennent bizarres…\n[$gaiji_space_01]ce serait lié… au soleil noir\n[$gaiji_space_01]de mon rêve… ?\n[$gaiji_c0004_01]Hmm, avec le rouleau, on saurait peut-être…\n[$gaiji_space_01]Allons voir Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        596
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01][巻物/まきもの]によると　[黒/くろ]い[太陽/たいよう]っていうのは\n[$gaiji_space_01][空亡/そらなき]っていう[妖怪/ようかい]のことだったのか…。\n[$gaiji_c0002_01][空亡/そらなき]が[復活/ふっかつ]したら　[世界/せかい]は[滅亡/めつぼう]して\n[$gaiji_space_01]しまうかもしれないなんて…。\n[$gaiji_c0001_01]もしかしたら…　それに[対抗/たいこう]するために\n[$gaiji_space_01][僕/ぼく]たちが[集/あつ]まったのかもしれないね。\n[$gaiji_space_01][世界/せかい]を[救/すく]うために…！",
+    "french": "[$gaiji_c0003_01]D'après le rouleau, le soleil noir\n[$gaiji_space_01]serait un Yo-kai appelé Mavrilyos…\n[$gaiji_c0002_01]Si Mavrilyos revient, le monde\n[$gaiji_space_01]pourrait être détruit…\n[$gaiji_c0001_01]Peut-être… que c'est pour l'affronter\n[$gaiji_space_01]qu'on s'est tous réunis.\n[$gaiji_space_01]Pour sauver le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        597
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0111_01]ようやく[見/み]つけましたよ…　[姫/ひめ]！\n[$gaiji_space_01]あなたこそ　[鬼族最強/おにぞくさいきょう]の[王/おう]である\n[$gaiji_space_01][朱夏様/しゅかさま]の[生/う]まれ[変/か]わり…！\n[$gaiji_space_01]さあ　その[力/ちから]で　[妖魔界/ようまかい]の[支配/しはい]を…！\n[$gaiji_c0002_01]いきなり[姫/ひめ]って[言/い]われても[困/こま]るわよ！\n[$gaiji_space_01][私/わたし]は　フツーの[中学生/ちゅうがくせい]なんだから！\n[$gaiji_space_01][妖魔界/ようまかい]の[支配/しはい]なんてしません！",
+    "french": "[$gaiji_c0111_01]Je vous ai enfin trouvée… princesse !\n[$gaiji_space_01]Vous êtes la réincarnation de sire Kaïa,\n[$gaiji_space_01]le plus puissant roi des oni… !\n[$gaiji_space_01]Allez, avec ce pouvoir, régnez sur le monde des Yo-kai… !\n[$gaiji_c0002_01]M'appeler princesse comme ça, ça m'embête !\n[$gaiji_space_01]Je suis une collégienne normale !\n[$gaiji_space_01]Je ne vais pas régner sur le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        598
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0111_01][空亡/そらなき]の[目的/もくてき]は　[世界/せかい]の[滅亡/めつぼう]。\n[$gaiji_space_01][姫/ひめ]の[力/ちから]を[狙/ねら]いにくるともしれませんし\n[$gaiji_space_01][私/わたし]も[護衛/ごえい]として　[姫/ひめ]に[同行/どうこう]しましょう！\n[$gaiji_c0002_01]ちょっと！　[勝手/かって]に[決/き]めないでよね！\n[$gaiji_space_01]それより　[空亡/そらなき]のせいで[真魔/しんま]となってる\n[$gaiji_space_01][妖怪/ようかい]たちのことが　[気/き]になるわね…。\n[$gaiji_space_01][私/わたし]たち[探偵団/たんていだん]で　[調/しら]べてみましょう！",
+    "french": "[$gaiji_c0111_01]Le but de Mavrilyos, c'est la fin du monde.\n[$gaiji_space_01]Il pourrait viser le pouvoir de la princesse,\n[$gaiji_space_01]alors je vous accompagnerai comme garde !\n[$gaiji_c0002_01]Hé ! Ne décide pas tout seul !\n[$gaiji_space_01]Surtout, les Yo-kai devenus démons suprêmes\n[$gaiji_space_01]à cause de Mavrilyos m'inquiètent…\n[$gaiji_space_01]Enquêtons-y, nous les détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        599
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][酒呑/さかみ]くん！　ひとりで[帰/かえ]れるってば！\n[$gaiji_space_01]もう…　どこまでついてくるの？\n[$gaiji_c0111_01][姫/ひめ]！　あなたをお[守/まも]りするためなら\n[$gaiji_space_01]たとえ　[地/ち]の[果/は]て[海/うみ]の[底/そこ]までも\n[$gaiji_space_01][私/わたし]がおともいたしましょう！\n[$gaiji_c0002_01]ええ～～～！？\n[$gaiji_space_01]そんなに　ついてこなくていい～！",
+    "french": "[$gaiji_c0002_01]Sakami ! Je peux rentrer seule, je te dis !\n[$gaiji_space_01]Franchement… jusqu'où tu vas me suivre ?\n[$gaiji_c0111_01]Princesse ! Pour vous protéger,\n[$gaiji_space_01]jusqu'au bout de la terre et au fond des mers,\n[$gaiji_space_01]je vous accompagnerai !\n[$gaiji_c0002_01]Quoiiii ?!\n[$gaiji_space_01]Pas besoin de me suivre autant !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        600
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][私/わたし]をかばったせいで　[洞潔先生/どうけつせんせい]が…。\n[$gaiji_space_01]もし　[私/わたし]が[覚醒/かくせい]して[朱夏/しゅか]の[力/ちから]を\n[$gaiji_space_01][使/つか]えるようになったら……。\n[$gaiji_space_01]もう[誰/だれ]も[傷/きず]つかずに[済/す]むのかな…。\n[$gaiji_space_01]でも…　[覚醒/かくせい]したらどうなるの…？\n[$gaiji_space_01]……お[父/とう]さんたちだったら\n[$gaiji_space_01]こういうとき　どうするのかな…？",
+    "french": "[$gaiji_c0002_01]C'est parce qu'il m'a protégée que M. Yoros…\n[$gaiji_space_01]Si je m'éveille et que je peux\n[$gaiji_space_01]utiliser le pouvoir de Kaïa……\n[$gaiji_space_01]plus personne ne sera blessé ?\n[$gaiji_space_01]Mais… que se passera-t-il si je m'éveille… ?\n[$gaiji_space_01]…… Papa et les autres,\n[$gaiji_space_01]que feraient-ils dans un moment pareil… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        601
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][決/き]めた！　[私/わたし]　[覚醒/かくせい]する！\n[$gaiji_space_01][朱夏/しゅか]として[覚醒/かくせい]して　[空亡/そらなき]と[戦/たたか]う！\n[$gaiji_c0008_01]<NAME_NATSUME_8>さんが[決/き]めたなら\n[$gaiji_space_01]わたしたちも　[全力/ぜんりょく]で[助/たす]けるからね！\n[$gaiji_c0005_01][覚醒/かくせい]するには　[五本/ごほん]の[妖聖剣/ようせいけん]を\n[$gaiji_space_01][集/あつ]めるんだよね？　[最後/さいご]の[妖聖剣/ようせいけん]…\n[$gaiji_space_01]ビャッコ[大霊槍/だいれいそう]がある[霊剣林/れいけんりん]に[行/い]こう！",
+    "french": "[$gaiji_c0002_01]C'est décidé ! Je vais m'éveiller !\n[$gaiji_space_01]M'éveiller en Kaïa et combattre Mavrilyos !\n[$gaiji_c0008_01]Si <NAME_NATSUME_8> l'a décidé,\n[$gaiji_space_01]on va l'aider de toutes nos forces !\n[$gaiji_c0005_01]Pour s'éveiller, il faut réunir\n[$gaiji_space_01]les cinq épées sacrées, c'est ça ? La dernière…\n[$gaiji_space_01]Allons à la forêt des épées, où est la Lame raphia !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        602
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01]ビャッコ[大霊槍/だいれいそう]を[手/て]に[入/い]れた…！\n[$gaiji_space_01]これで[妖聖剣/ようせいけん]がそろったんだ！\n[$gaiji_c0003_01]なんかちっこい[不動明王/ふどうみょうおう]も[出/で]てきたり\n[$gaiji_space_01]いろいろあったけど　これで[覚醒/かくせい]の\n[$gaiji_space_01][準備/じゅんび]もととのったんだな！\n[$gaiji_c0002_01]みんな　ありがとう。\n[$gaiji_space_01][儀式/ぎしき]の[場所/ばしょ]…　[双剣山/そうけんざん]に[行/い]くわよ！",
+    "french": "[$gaiji_c0001_01]On a obtenu la Lame raphia… !\n[$gaiji_space_01]Les épées sacrées sont réunies !\n[$gaiji_c0003_01]Un mini Fudo-Myou est apparu\n[$gaiji_space_01]et il s'est passé plein de trucs, mais on est\n[$gaiji_space_01]prêts pour l'éveil !\n[$gaiji_c0002_01]Merci, tout le monde.\n[$gaiji_space_01]Le lieu du rituel… allons au Bi-frog !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        603
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][妖聖剣/ようせいけん]を[集/あつ]めたら　[朱夏/しゅか]として\n[$gaiji_space_01][覚醒/かくせい]できるんじゃなかったの…？\n[$gaiji_c0001_01][妖聖剣/ようせいけん]が[封印/ふういん]していたのは…\n[$gaiji_space_01][朱夏/しゅか]の[力/ちから]じゃなくて　[空亡/そらなき]だったのか！？\n[$gaiji_c0005_01]さっきの…　エンマだよね…？\n[$gaiji_space_01][空亡/そらなき]に…　け　[消/け]されちゃった！？\n[$gaiji_space_01]どうなってるの　コレ～！？",
+    "french": "[$gaiji_c0002_01]En réunissant les épées sacrées,\n[$gaiji_space_01]je ne devais pas m'éveiller en Kaïa… ?\n[$gaiji_c0001_01]Ce que les épées sacrées scellaient…\n[$gaiji_space_01]ce n'était pas le pouvoir de Kaïa, mais Mavrilyos ?!\n[$gaiji_c0005_01]Celui de tout à l'heure… c'était Enma, non… ?\n[$gaiji_space_01]Mavrilyos l'a… e… effacé ?!\n[$gaiji_space_01]Qu'est-ce qui se passe ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        604
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0111_01]まさか　あの[空亡/そらなき]が[復活/ふっかつ]するとは…。\n[$gaiji_space_01][姫/ひめ]…[私/わたし]は[何/なん]ということを……。\n[$gaiji_c0002_01]ううん　[酒呑/さかみ]くんのせいじゃない。\n[$gaiji_space_01][私/わたし]のために　がんばってくれたもの…。\n[$gaiji_c0001_01]エンマ[様/さま]を[復活/ふっかつ]できる[可能性/かのうせい]もあるんだ。\n[$gaiji_space_01]まだ[終/お]わってなんかないよ。\n[$gaiji_c0003_01]ああ！　[目指/めざ]すは[過去/かこ]の[閻魔武闘会/えんまぶとうかい]だ！",
+    "french": "[$gaiji_c0111_01]Que Mavrilyos soit ressuscité…\n[$gaiji_space_01]Princesse… qu'ai-je fait……\n[$gaiji_c0002_01]Non, ce n'est pas ta faute, Sakami.\n[$gaiji_space_01]Tu as fait de ton mieux pour moi…\n[$gaiji_c0001_01]On pourrait peut-être ramener sire Enma.\n[$gaiji_space_01]Rien n'est encore fini.\n[$gaiji_c0003_01]Ouais ! Cap sur le tournoi d'Enma du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        605
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01]やった！　[閻魔武闘会/えんまぶとうかい]に[出場/しゅつじょう]できるよ！\n[$gaiji_c0121_01]これで　[姉/ねえ]ちゃんたちの[魂/たましい]も[取/と]り[戻/もど]せる！\n[$gaiji_space_01][妖怪探偵団/ようかいたんていだん]の　みんなのおかげだな！\n[$gaiji_c0002_01][私/わたし]たちっていうか　ぬらりさんだけどね。\n[$gaiji_c0003_01][武闘会/ぶとうかい]なんて　きっと[強敵/きょうてき]だらけだぜ！\n[$gaiji_space_01]オレたちも　しっかり[準備/じゅんび]しないとな！\n[$gaiji_c0121_01]ああ！　オレの[家/いえ]で[作戦会議/さくせんかいぎ]といこうぜ！",
+    "french": "[$gaiji_c0004_01]Génial ! On peut participer au tournoi d'Enma !\n[$gaiji_c0121_01]Comme ça, on récupérera les âmes de ma sœur et des autres !\n[$gaiji_space_01]C'est grâce à vous, les détectives !\n[$gaiji_c0002_01]Pas nous, plutôt Zazel.\n[$gaiji_c0003_01]Un tournoi, ce sera plein d'adversaires coriaces !\n[$gaiji_space_01]Il faut bien se préparer, nous aussi !\n[$gaiji_c0121_01]Oui ! Réunion stratégique chez moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        606
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0111_01]かつて[洞潔/どうけつ]と[共/とも]にあったアシュラ[豪炎丸/ごうえんまる]…\n[$gaiji_space_01]お[前/まえ]が[受/う]け[継/つ]ぎ　[使/つか]いこなしてみせろ。\n[$gaiji_c0001_01]うん…　もっと[強/つよ]くなって　いっしょに\n[$gaiji_space_01]<NAME_NATSUME_8>を[守/まも]ろう。\n[$gaiji_c0111_01]フン…　オレは[妖聖剣/ようせいけん]などなくとも\n[$gaiji_space_01][姫/ひめ]を[守/まも]り[通/とお]してみせるがな。\n[$gaiji_c0001_01]ふふっ…　わかってるさ。",
+    "french": "[$gaiji_c0111_01]La Lame flamboyante, qui était avec Yoros…\n[$gaiji_space_01]À toi d'en hériter et de la maîtriser.\n[$gaiji_c0001_01]Oui… Devenons plus forts et protégeons\n[$gaiji_space_01]<NAME_NATSUME_8> ensemble.\n[$gaiji_c0111_01]Hmpf… Moi, même sans épée sacrée,\n[$gaiji_space_01]je protégerai la princesse jusqu'au bout.\n[$gaiji_c0001_01]Hé hé… Je sais.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        607
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0122_01]みんな！　[予選突破/よせんとっぱ]おめでとう！\n[$gaiji_space_01][私/わたし]　ずっと[応援/おうえん]してたよ！\n[$gaiji_c0004_01]ありがとう！　タエの[応援/おうえん]のおかげかも！\n[$gaiji_c0122_01]え！　そ　そうかな！？\n[$gaiji_c0121_01]おい　うかれてる[場合/ばあい]じゃないぞ。\n[$gaiji_space_01]タマモから　[魂/たましい]をうばう[妖怪/ようかい]のことを\n[$gaiji_space_01][聞/き]き[出/だ]せるかもしれない！　[追/お]うぞ！",
+    "french": "[$gaiji_c0122_01]Tout le monde ! Bravo pour les qualifications !\n[$gaiji_space_01]Je vous ai encouragés tout le temps !\n[$gaiji_c0004_01]Merci ! C'est peut-être grâce à tes encouragements, Colette !\n[$gaiji_c0122_01]Hein ! T… tu crois ?!\n[$gaiji_c0121_01]Hé, c'est pas le moment de rêvasser.\n[$gaiji_space_01]Scolo-pendre pourrait nous parler du Yo-kai\n[$gaiji_space_01]qui vole les âmes ! On la poursuit !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        608
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01][紫炎/しえん]…！　あいつがオレの[母/かあ]ちゃんたちの\n[$gaiji_space_01][魂/たましい]をうばった[犯人/はんにん]なんだな…！\n[$gaiji_c0121_01][武闘会/ぶとうかい]を[勝/か]ち[進/すす]めば　[必/かなら]ずあいつと\n[$gaiji_space_01][戦/たたか]うことになる…　みんな[頼/たの]んだぞ…！\n[$gaiji_c0005_01]うん！　オレたちにまかせて！！\n[$gaiji_c0008_01]イツキくんたちの　[家族/かぞく]のこと\n[$gaiji_space_01]ぜったいに　わたしたちが[助/たす]けるから…！",
+    "french": "[$gaiji_c0004_01]Lux… ! C'est lui qui a volé\n[$gaiji_space_01]les âmes de ma mère et des autres… !\n[$gaiji_c0121_01]En avançant dans le tournoi, on finira\n[$gaiji_space_01]forcément par l'affronter… On compte sur vous… !\n[$gaiji_c0005_01]Oui ! Comptez sur nous !!\n[$gaiji_c0008_01]Vos familles, Daniel,\n[$gaiji_space_01]on les sauvera, c'est sûr… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        609
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0122_01]もう～！　[閻魔大王/えんまだいおう]になるなんて\n[$gaiji_space_01]イツキも　[急/きゅう]にすごいこと[言/い]うよね～！\n[$gaiji_c0121_01]ははっ　[結構/けっこう]ホンキだったんだけどなぁ。\n[$gaiji_space_01]オレたち[戦/たたか]えないからさ　それならって。\n[$gaiji_c0002_01]ふふっ　その[気持/きも]ちだけでもうれしいな。\n[$gaiji_space_01][私/わたし]たち　[絶対/ぜったい]に[優勝/ゆうしょう]してみせるから！\n[$gaiji_c0004_01]うん！　[紫炎/しえん]を[倒/たお]して[魂/たましい]を[取/と]り[戻/もど]すんだ！",
+    "french": "[$gaiji_c0122_01]Franchement ! Devenir grand roi Enma,\n[$gaiji_space_01]Daniel, tu dis des trucs incroyables d'un coup !\n[$gaiji_c0121_01]Ha ha, j'étais plutôt sérieux, pourtant.\n[$gaiji_space_01]Comme on ne peut pas se battre, je me suis dit ça.\n[$gaiji_c0002_01]Hi hi, rien que l'intention me fait plaisir.\n[$gaiji_space_01]On va gagner, c'est sûr !\n[$gaiji_c0004_01]Oui ! On bat Lux et on récupère les âmes !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        610
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][過去/かこ]の[妖魔界/ようまかい]にあらわれた[空亡/そらなき]…。\n[$gaiji_space_01]エンマ[様/さま]はそこで[消/け]されちゃったんだね。\n[$gaiji_c0001_01]でも　[僕/ぼく]たちがその[歴史/れきし]を[食/く]い[止/と]めた。\n[$gaiji_c0003_01]そしてエンマ[大王/だいおう]　[堂々復活/どうどうふっかつ]ってな！\n[$gaiji_c0004_01][約束通/やくそくどお]り…エンマ[大王/だいおう]になったイツキと\n[$gaiji_space_01][未来/みらい]で　もう[一度/いちど][出会/であ]えたんだ…！\n[$gaiji_space_01]やっぱりオレたち…[永遠/えいえん]にともだちだよ！",
+    "french": "[$gaiji_c0002_01]Mavrilyos apparu dans le monde des Yo-kai du passé…\n[$gaiji_space_01]C'est là que sire Enma a été effacé.\n[$gaiji_c0001_01]Mais nous avons empêché cette histoire.\n[$gaiji_c0003_01]Et le grand roi Enma est revenu, triomphant !\n[$gaiji_c0004_01]Comme promis… Daniel, devenu le grand roi Enma,\n[$gaiji_space_01]je l'ai revu dans le futur… !\n[$gaiji_space_01]On est vraiment… amis pour toujours !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        611
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_y0002_01]エンマ[様/さま]は[戻/もど]ってきましたが　[妖魔界/ようまかい]は\n[$gaiji_space_01][大変/たいへん]なことになっているようです…！\n[$gaiji_c0005_01][妖魔界/ようまかい]で[戦/たたか]うために　オレたちは\n[$gaiji_space_01]『[破邪/はじゃ]の[力/ちから]』を[目覚/めざ]めさせるんだよね！\n[$gaiji_c0008_01]わたしに　そんな[力/ちから]があるのかな…？\n[$gaiji_c0002_01]みんななら　きっと[大丈夫/だいじょうぶ]！\n[$gaiji_space_01][私/わたし]も　[必/かなら]ず[覚醒/かくせい]してみせるから…！",
+    "french": "[$gaiji_y0002_01]Sire Enma est revenu, mais le monde des Yo-kai\n[$gaiji_space_01]est dans une situation terrible… !\n[$gaiji_c0005_01]Pour nous battre dans le monde des Yo-kai,\n[$gaiji_space_01]on doit éveiller le « pouvoir de purification », c'est ça !\n[$gaiji_c0008_01]Moi, j'ai un tel pouvoir… ?\n[$gaiji_c0002_01]Vous, ça va sûrement aller !\n[$gaiji_space_01]Moi aussi, je vais m'éveiller, c'est sûr… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        612
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_y0002_01]みなさん『[破邪/はじゃ]の[力/ちから]』[目覚/めざ]めましたね～！\n[$gaiji_space_01]<NAME_KETA_8888>きゅんの[試練/しれん]は…\n[$gaiji_space_01][正直/しょうじき]ちょっと…アレでしたけど…。\n[$gaiji_c0005_01]えー！　[目覚/めざ]めたからいいじゃん！\n[$gaiji_y0232_01]ついに[決戦/けっせん]ニャン！　[眠/ねむ]れないニャ～ン！\n[$gaiji_y0002_01]ええ　[散歩/さんぽ]がてら　お[話/はなし]でもどうです？\n[$gaiji_c0005_01]うん！　みんなとゆっくり[話/はな]してみよう！",
+    "french": "[$gaiji_y0002_01]Vous avez tous éveillé le « pouvoir de purification » !\n[$gaiji_space_01]L'épreuve de mon petit <NAME_KETA_8888>…\n[$gaiji_space_01]franchement, c'était… spécial…\n[$gaiji_c0005_01]Quoi ! C'est éveillé, c'est ce qui compte !\n[$gaiji_y0232_01]Enfin le combat final, nyan ! J'arrive pas à dormir, nyaaan !\n[$gaiji_y0002_01]Oui, et si on discutait en se promenant ?\n[$gaiji_c0005_01]Oui ! Parlons tranquillement avec tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        613
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01]いよいよ　[空亡/そらなき]との[決戦/けっせん]だね。\n[$gaiji_c0005_01]みんな　[準備/じゅんび]できてる！？\n[$gaiji_c0008_01]ばっちり！　ちゃーんと[休/やす]んだんだから！\n[$gaiji_c0004_01]オレもスーさんも　いつでも[戦/たたか]えるよ！\n[$gaiji_c0003_01]ああ　[帰/かえ]ってきたらオレ…アヤメさんに…\n[$gaiji_y0002_01]それ[真/ま]っ[先/さき]にヤラれるタイプでうぃす…。\n[$gaiji_c0002_01]ふふっ　それじゃみんな…[行/い]くわよ！",
+    "french": "[$gaiji_c0001_01]Enfin le combat final contre Mavrilyos.\n[$gaiji_c0005_01]Tout le monde est prêt ?!\n[$gaiji_c0008_01]Parfaitement ! Je me suis bien reposée !\n[$gaiji_c0004_01]Sussan et moi, on est prêts à se battre !\n[$gaiji_c0003_01]Ouais, en rentrant, je… à Iris…\n[$gaiji_y0002_01]C'est le genre qui se fait battre en premier, yo…\n[$gaiji_c0002_01]Hi hi, bon, tout le monde… on y va !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        614
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01][未来/みらい]の[妖魔界/ようまかい]…　オレも[知/し]ってる[街/まち]なのに\n[$gaiji_space_01]ボロボロで　[誰/だれ]もいなくなってる…。　\n[$gaiji_c0002_01]カイラ[様/さま]も[空亡/そらなき]にあやつられるなんて…。\n[$gaiji_c0003_01][空亡/そらなき]…なんてヒドいことしやがるんだ！\n[$gaiji_c0001_01]カイラ[様/さま]のためにも　[僕/ぼく]たちの[力/ちから]で\n[$gaiji_space_01][空亡/そらなき]の[野望/やぼう]を　[食/く]い[止/と]めないとね。\n[$gaiji_c0002_01]ええ　[私/わたし]たちの[因縁/いんねん]…ここで[終/お]わらせる！",
+    "french": "[$gaiji_c0004_01]Le monde des Yo-kai du futur… une ville que je connais,\n[$gaiji_space_01]en ruines, et il n'y a plus personne…\n[$gaiji_c0002_01]Même dame Ananta manipulée par Mavrilyos…\n[$gaiji_c0003_01]Mavrilyos… quelle horreur, ce qu'il fait !\n[$gaiji_c0001_01]Pour dame Ananta aussi, avec notre force,\n[$gaiji_space_01]il faut arrêter l'ambition de Mavrilyos.\n[$gaiji_c0002_01]Oui, notre destin commun… se termine ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        615
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][私/わたし]…[何/なに]もかも[思/おも]い[出/だ]した…　[私/わたし]たち\n[$gaiji_space_01][数千年前/すうせんねんまえ]からずっと…[仲間/なかま]だったんだね。\n[$gaiji_c0001_01]うん　[同/おな]じ[記憶/きおく]に[導/みちび]かれたんだ。\n[$gaiji_c0003_01]だから　[探偵団/たんていだん]の[仲間/なかま]になれたのかもな。\n[$gaiji_c0005_01]すごい！　[絆/きずな]の[力/ちから]で[空亡/そらなき]を[倒/たお]せたんだ！\n[$gaiji_c0002_01]もう　やっぱり[言/い]うことフツーだね…。\n[$gaiji_space_01]でも……　ありがとう　お[父/とう]さん。",
+    "french": "[$gaiji_c0002_01]Je… me souviens de tout… Nous sommes\n[$gaiji_space_01]amis depuis des millénaires…\n[$gaiji_c0001_01]Oui, guidés par les mêmes souvenirs.\n[$gaiji_c0003_01]C'est peut-être pour ça qu'on est devenus détectives ensemble.\n[$gaiji_c0005_01]Génial ! On a vaincu Mavrilyos par la force des liens !\n[$gaiji_c0002_01]Franchement, tu dis toujours des trucs banals…\n[$gaiji_space_01]Mais…… merci, papa.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        616
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01][空亡/そらなき]…！　まだ[終/お]わらないというの！？\n[$gaiji_space_01][今度/こんど]は　お[父/とう]さんの[町/まち]まで…！\n[$gaiji_c0001_01]それに[僕/ぼく]たちは…　まだ[大事/だいじ]なことを\n[$gaiji_space_01][思/おも]い[出/だ]せてない[気/き]がする…。\n[$gaiji_c0003_01]ああ…それを[確/たし]かめるためにも\n[$gaiji_space_01][今度/こんど]こそ　[決着/けっちゃく]をつけなきゃな！\n[$gaiji_c0002_01][空亡/そらなき]…　[私/わたし]はあなたを[必/かなら]ず[倒/たお]す…！",
+    "french": "[$gaiji_c0002_01]Mavrilyos… ! Ce n'est toujours pas fini ?!\n[$gaiji_space_01]Maintenant, même la ville de papa… !\n[$gaiji_c0001_01]Et puis… j'ai l'impression qu'on n'a pas encore\n[$gaiji_space_01]retrouvé un souvenir important…\n[$gaiji_c0003_01]Ouais… Pour en avoir le cœur net,\n[$gaiji_space_01]cette fois, il faut en finir !\n[$gaiji_c0002_01]Mavrilyos… je te vaincrai, c'est sûr… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        617
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01]みんなと[出会/であ]えたから　[空亡/そらなき]…ううん\n[$gaiji_space_01][空天/くうてん]と[再会/さいかい]できた…[本当/ほんとう]にありがとう。\n[$gaiji_c0004_01]オレも　イツキと[再会/さいかい]できたしね…！\n[$gaiji_c0001_01]でも[僕/ぼく]たち　もうお[別/わか]れみたいだね…。\n[$gaiji_c0003_01]この[妖怪探偵団/ようかいたんていだん]も　これで[解散/かいさん]かぁ～。\n[$gaiji_c0008_01]でも　また[会/あ]えるよ…！　いつかきっと！\n[$gaiji_c0005_01]うん！　またどこか…　[未来/みらい]とかでね！",
+    "french": "[$gaiji_c0002_01]C'est parce que je vous ai rencontrés que j'ai pu revoir\n[$gaiji_space_01]Mavrilyos… non, Ilyos… merci vraiment.\n[$gaiji_c0004_01]Moi aussi, j'ai pu revoir Daniel… !\n[$gaiji_c0001_01]Mais on dirait que c'est l'heure de se dire adieu…\n[$gaiji_c0003_01]Les détectives Yo-kai, c'est fini, alors…\n[$gaiji_c0008_01]Mais on se reverra… ! Un jour, c'est sûr !\n[$gaiji_c0005_01]Oui ! Quelque part… dans le futur, par exemple !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        618
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0005_01]みんなおわかれ…って[思/おも]ったのに\n[$gaiji_space_01]こんなすぐに[再会/さいかい]って　[聞/き]いてないよ～！\n[$gaiji_c0008_01]ふふっ！　ごめんね　[驚/おどろ]かせたくって！\n[$gaiji_c0001_01]でも　なんでトビラがまた[開/ひら]いたのかな。\n[$gaiji_c0003_01]まだまだ　[探偵団/たんていだん]の[力/ちから]が[必要/ひつよう]ってことさ！\n[$gaiji_c0004_01]うん！　もっと[怪奇案件/かいきあんけん]を[解決/かいけつ]しようよ！\n[$gaiji_c0002_01]よーし！　[妖怪探偵団/ようかいたんていだん]　[再結成/さいけっせい]ねっ！",
+    "french": "[$gaiji_c0005_01]Je croyais qu'on se disait adieu…\n[$gaiji_space_01]et on se retrouve aussi vite, on m'avait rien dit !\n[$gaiji_c0008_01]Hi hi ! Pardon, on voulait vous surprendre !\n[$gaiji_c0001_01]Mais pourquoi la Porte s'est-elle rouverte ?\n[$gaiji_c0003_01]C'est qu'on a encore besoin des détectives !\n[$gaiji_c0004_01]Oui ! Résolvons encore plus d'affaires étranges !\n[$gaiji_c0002_01]Allez ! Les détectives Yo-kai se reforment !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        619
+      ]
+    ]
+  }
+]

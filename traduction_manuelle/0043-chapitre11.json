@@ -1,0 +1,409 @@
+[
+  {
+    "source": "…[予言/よげん]の[災厄/さいやく]は　[無事/ぶじ]に[決着/けっちゃく]を[付/つ]けることができた。\nご[苦労/くろう]だったな　カイラ。",
+    "french": "… Le fléau de la prophétie a bien été réglé.\nBeau travail, Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]に[破壊/はかい]された[街/まち]の[再建/さいけん]も[始/はじ]まり…\n[妖魔界/ようまかい]の[民/たみ]も　ようやく[立/た]ち[直/なお]ろうとしている。",
+    "french": "La reconstruction de la ville détruite par Mavrilyos a commencé…\net le peuple du monde des Yo-kai commence enfin à se relever.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だが　[元/もと]の[街並/まちな]みに[戻/もど]るまで　まだまだ[先/さき]は[長/なが]い。\nどうしたものか…。",
+    "french": "Mais il faudra encore beaucoup de temps\npour retrouver la ville d'avant. Que faire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　そう[暗/くら]い[顔/かお]をするな。\nオレたちにはまだ　やれるコトがある。",
+    "french": "Hé, hé, ne fais pas une tête pareille.\nOn a encore des choses à faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[再建/さいけん]する…\nその[方法/ほうほう]は　ひとつではないということだ。",
+    "french": "Reconstruire le monde des Yo-kai…\nil n'y a pas qu'une seule façon d'y arriver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　ちょっと[考/かんが]えがあってな。\nまたしばらく　ここを[離/はな]れるつもりだ。",
+    "french": "En fait, j'ai une petite idée.\nJe vais encore m'absenter un moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]に[会/あ]うときは　[面白/おもしろ]い[物/もの]を[見/み]せてやる。\n[楽/たの]しみにしていろよ。",
+    "french": "La prochaine fois, je te montrerai quelque chose d'amusant.\nTu verras.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "こちらの[準備/じゅんび]が[整/ととの]い[次第/しだい]　[知/し]らせを[出/だ]すとしよう。\nさらばだ　カイラ[大王/だいおう]。",
+    "french": "Je te préviendrai dès que tout sera prêt.\nAdieu, grand roi Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]　[今年/ことし]の[夏場所/なつばしょ]は　アツくなりそうですな…！",
+    "french": "Seigneur Enma, le tournoi d'été de cette année\ns'annonce brûlant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　[史上最大/しじょうさいだい]の『[大一番/おおいちばん]』が\nオレたちを[待/ま]っているぜ…！",
+    "french": "Hé… Le plus grand « combat décisif » de l'histoire\nnous attend… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[大王/だいおう]の[座/ざ]を[降/お]りたというのに\nいそがしいヤツだ…。",
+    "french": "Il a quitté le trône,\net il est toujours aussi occupé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さて　[私/わたし]も[負/ま]けてはいられぬな。\n[王/おう]として　やるべきことは[山積/やまづ]みだ。",
+    "french": "Bien, je ne dois pas être en reste.\nEn tant que roi, j'ai une montagne de choses à faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "カイラさま　[一大事/いちだいじ]です！",
+    "french": "Roi Ananta, c'est grave !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[世界/せかい]のトビラが　[復活/ふっかつ]したのです！！",
+    "french": "Les portes des mondes se sont rouvertes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[予言書/よげんしょ]には　こんなコト[書/か]いてなかったのに！",
+    "french": "Le livre des prophéties ne disait rien de tel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　まだまだ　[何/なに]かが[起/お]こる…！？",
+    "french": "Est-ce que… quelque chose d'autre va encore se passer… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]…　お[前/まえ]たちにもまだ\nやるべきことが　[残/のこ]っているようだな…。",
+    "french": "Détectives Yo-kai… on dirait\nque vous avez encore du travail…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "…それじゃ　オレたちが　さよならした[後/あと]\nまたトビラが[復活/ふっかつ]したんだ…。",
+    "french": "… Alors, après nos adieux,\nles portes se sont rouvertes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうなの！　それで　せっかくだから\nみんなで<NAME_KETA_8888>くんのうちに[来/き]ちゃった♪",
+    "french": "Oui ! Alors, tant qu'à faire,\non est tous venus chez toi, <NAME_KETA_8888> ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "へへへっ　おどろいたでしょ～！",
+    "french": "Hé hé hé, ça t'a surpris, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "トビラが[復活/ふっかつ]した[理由/りゆう]は　まだ[分/わ]からないんだけどね。",
+    "french": "On ne sait pas encore pourquoi les portes se sont rouvertes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "きっとまだ　オレたちの[力/ちから]を[必要/ひつよう]としている[人/ひと]が\nいろんな[世界/せかい]にいるってことさ！",
+    "french": "Sûrement parce qu'il y a encore des gens\nqui ont besoin de nous dans plein de mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うすらぬらにも　[新/あたら]しい[怪奇案件/かいきあんけん]があるみたいだし！",
+    "french": "Il y a aussi de nouvelles enquêtes sur des affaires étranges !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]のことで　[困/こま]ってる[人/ひと]たち\n[助/たす]けてあげなきゃね！",
+    "french": "Il faut aider les gens\nqui ont des problèmes avec les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　そういえば<NAME_KETA_8888>も\n[気/き]になるコトがあるって[言/い]ってたよな。",
+    "french": "Ah ! Au fait, <NAME_KETA_8888>,\ntu disais qu'il y avait un truc qui t'intriguait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うん！　オレが[知/し]ってる[妖怪/ようかい]ウォッチって\nもっと　パワーアップできるはずなんだ。",
+    "french": "Oui ! La Yo-kai Watch que je connais\ndevrait pouvoir être encore améliorée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "エンマやカイラ[様/さま]なら　[何/なに]か[知/し]ってるかも。\nだから　[CR2][未来/みらい]の[閻魔宮殿/えんまきゅうでん][C]にも[行/い]ってみようよ！",
+    "french": "Enma ou le roi Ananta en savent peut-être quelque chose.\nAlors allons aussi au [CR2]palais d'Enma du futur[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]く[行/い]く！　オレもまだまだ[強/つよ]くなりたい！",
+    "french": "J'y vais, j'y vais ! Moi aussi, je veux devenir encore plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]の[CR2][Ｓ/エス]ランク[C]ってヤツでうぃすね！\n[妖魔界/ようまかい]には　まだまだ[強/つよ]い[妖怪/ようかい]もいるハズですし！",
+    "french": "Le fameux [CR2]rang S[C], le plus puissant !\nEt il y a sûrement encore des Yo-kai très forts dans le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうニャン！　オレっちたち　[大冒険/だいぼうけん]が[終/お]わった[後/あと]も\nもっともっと[強/つよ]くなれるニャ～ン！",
+    "french": "C'est vrai, miaou ! Même après la grande aventure,\non peut devenir encore plus forts, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "なるほどね。　うすらぬらの[調査/ちょうさ]や[事件/じけん]の[解決以外/かいけついがい]にも\nまだまだ　やることはありそうだ。",
+    "french": "Je vois. En plus des enquêtes et des affaires à résoudre,\nil y a encore plein de choses à faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　やっぱり\nトビラは[私/わたし]たちのために　[復活/ふっかつ]したのかもね。",
+    "french": "Hi hi, finalement,\nles portes se sont peut-être rouvertes pour nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うんうん！　また　みんなでいっしょに\nいろんな[世界/せかい]を[冒険/ぼうけん]しよっ！",
+    "french": "Oui, oui ! Repartons tous ensemble\nà l'aventure dans plein de mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうだね！　さっそく[外/そと]に[出/で]てみよう！！",
+    "french": "Oui ! Sortons tout de suite !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_0200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "みんなで[来/く]ること\nナイショにしててゴメンね？",
+    "french": "Désolée de t'avoir caché\nqu'on venait tous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんのコト\nビックリさせたかったの！",
+    "french": "On voulait te faire\nla surprise, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　めちゃくちゃ\nビックリしたよ…。",
+    "french": "Haha… J'ai vraiment\neu une sacrée surprise…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev11_7100.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

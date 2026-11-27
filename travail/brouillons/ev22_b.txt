@@ -1,0 +1,146 @@
+# Scènes ev22 — recrutement pour l'agence d'Ariane
+# イナホ = Ariane ; ＵＳＡピョン = Usapyon ; ヒキコウモリ = Chauvekipeut ; ピントコーン = Épigerien
+# 妖怪リクルート = Yo-kai Recrutement ; 銀田一耕之助 = Kosuke Gindaichi ; スケキヨ = Sukekiyo
+
+@ev22_1100
+0 Salut-salut, <NAME_KETA_8888> !\nQuelle coïncidence de se retrouver ici !
+1 Ariane ! Usapyon !\nQu'est-ce que vous faites là… ?
+2 Quand Owl m'a enlevé,\nil m'a jeté dans cette cabane.
+3 Alors, même après avoir sauvé Usapyon…\non a continué à tenir nos réunions de stratégie ici !
+4 Miaou ?\nQuelle stratégie, miaou ?
+5 Ah, zut ! Ça m'a échappé !
+6 Ariane… T'es trop étourdie.\nPourquoi tu dévoiles ça maintenant…
+7 Bon, tant pis ! Puisque c'est comme ça,\nvous allez nous aider, vous aussi !
+8 Pour la… [CR2]« Grande opération de recrutement d'un nouveau membre »[C]\nde notre agence de détectives de l'étrange !!
+9 Tiens, c'est plutôt sérieux…\nMais pourquoi un nouveau membre ?
+10 Eh bien ! En voyant les exploits\ndes détectives Yo-kai…
+11 Je me suis dit qu'en tant que détective, je ne pouvais pas être en reste !\n… et je me suis enflammée, voilà !
+12 Pour renforcer l'agence de détectives de l'étrange,\nj'ai décidé d'augmenter le nombre de membres !
+13 Pourquoi tu n'entres pas chez les détectives Yo-kai, miaou ?
+14 J'aimerais beaucoup entrer chez les détectives Yo-kai…\nmais j'ai déjà mon agence, vous voyez !
+15 Et puis… être rivaux,\nc'est bien plus palpitant, non ?
+16 Je vois !\nJ'ai hâte de voir quel membre va vous rejoindre !
+17 Mais… on n'arrive pas à se décider… !\nVous voulez bien nous aider à recruter ?!
+18 Je vais vous aider !\nJe suis curieux de voir le nouveau membre… !
+19 Merci mille fois !\nT'es génial, <NAME_KETA_8888> !
+20 Mais… recruter un détective…\nComment on cherche, au juste ?
+21 Ah, miaou ! Chauvekipeut\nsait peut-être, miaou !
+22 Vous parlez du Chauvekipeut\nqui vit chez <NAME_KETA_8888> ?
+23 Whisper, tu n'es pas au courant, miaou ?\nC'est pour [CR2]« Yo-kai Recrutement »[C], miaou.
+24 … Mais oui ! Il semblerait que Chauvekipeut\nparticipe aussi à la gestion de Yo-kai Recrutement…
+25 et qu'il propose un service de placement\nqui présente des Yo-kai faits pour un métier !
+26 Hmm hmm… Voilà une piste sérieuse !\nIl pourra sûrement nous présenter un Yo-kai à l'âme de détective !
+27 Il organise des [CR2]séances de présentation de candidats[C],\napparemment toujours la [CR2]nuit[C] !
+28 Voyons… L'endroit où elles ont lieu…\n[CR2]le jardin derrière chez <NAME_KETA_8888>[C] !
+29 Quoi ?!\nIl fait ça dans mon jardin ?!
+30 Pourquoi demander de l'aide à un rival…
+31 Et puis, même avec un nouveau membre,\nil s'entendra bien avec Ariane… ?
+32 T'inquiète, t'inquiète !\nÇa va bien se passer !
+33 Bon… Allons déjà\nen parler à Chauvekipeut !
+34 Oui, <NAME_KETA_8888> !\nOn compte sur toi !
+35 Quand il fera [CR2]nuit[C], allons dans le\n[CR2]jardin derrière chez <NAME_KETA_8888>[C] !
+36 Désolé, Ariane…\nPas tout de suite…
+37 Bon, tant pis !\nQuand tu seras disponible, ça ira aussi !
+38 On ne trouve pas de membre\nqui nous fasse vraiment tilt…
+
+@ev22_1200
+0 Miaou ?\nChauvekipeut n'est pas là, miaou.
+1 Hmm… Les séances de Yo-kai Recrutement\nont lieu ici la nuit, non… ?
+2 Je sens une énergie Yo-kai louche… !\nIl se cache peut-être quelque part !
+3 Peut-être… !\nJe vais faire une [CR2]recherche[C] dans le coin !
+
+@ev22_1300
+0 Hein, une porte… ?!\nChauvekipeut serait là-dedans ?!
+1 J'en ai bien l'impression !\nC'est tout à fait un endroit où Chauvekipeut s'enfermerait !
+2 Elle a l'air fermée à clé, miaou.\nOn fait quoi, miaou ?
+3 Est-ce qu'on pourrait l'ouvrir\navec le [CG2]Sésame de l'autre monde[C]… ?
+4 J'en doute un peu…\nmais essayons toujours !
+
+@ev22_1400
+0 Chauvekipeut, salut-salut !\nJ'étais curieuse, alors je suis venue aussi !
+1 S'il vous plaît ! Présentez-nous quelqu'un à l'âme de détective,\nparfait pour l'agence de détectives de l'étrange !
+2 Ah, Ariane et les autres, vous êtes là aussi.\nEuh, en fait… en ce moment…
+3 Hmm… Ça ne m'épate pas…
+4 Ah, ce serait Épigerien,\nle candidat au poste de nouveau membre… ?!
+5 Non… Ce monsieur…\nest un autre client…
+6 J'ai beau lui présenter des candidats qui correspondent à sa demande…\nil les refuse tous parce qu'ils « ne l'épatent pas »…
+7 Ça fait la 99e fois… J'ai beau lui dire que je ne peux pas faire plus,\nil ne veut rien comprendre…
+8 Je vois… !\nUn client pénible et malhonnête !
+9 Hein ? Moi, un client pénible ?\nÇa ne m'épate pas…
+10 Plutôt, t'as pas quelqu'un d'autre de bien ?\nPrésente-moi quelqu'un, vite, vite.
+11 Les clients pénibles ne se rendent généralement\npas compte qu'ils sont pénibles…
+12 Il ne faut pas l'empêcher de travailler !\nChauvekipeut est embêté… !
+13 L'empêcher ? Ça ne m'épate pas.\nJe suis un client, moi.
+14 Enfin ! Là, il faudrait que ça t'épate !
+15 Puisque vous insistez… On n'a qu'à se battre.\nSi je perds, j'abandonne.
+16 Quoi, un combat… ?!\nIl force un peu, là… !
+17 Allons-y, <NAME_KETA_8888> !
+18 Désolée de t'avoir embarqué là-dedans !\nOn compte sur toi… !
+
+@ev22_1500
+0 Ah, j'ai perdu…\nJ'ai promis, alors j'abandonne…
+1 Au fait… Épigerien,\ntu cherchais quel genre de candidat ?
+2 Il voulait « quelqu'un qui ne confond pas pizza et Pise »…\nalors je lui présentais des candidats.
+3 Ah, il cherchait quelqu'un d'original !
+4 En y repensant, ça ne m'épate pas non plus…\nJe vais réfléchir au genre de candidat que je veux.
+5 Merci beaucoup !\nJ'étais vraiment à bout, vous m'avez sauvé…
+6 Maintenant, c'est votre tour.\nJ'ai trouvé quelqu'un d'exceptionnel.
+7 Ooh ! Enfin !!\nLe candidat au poste de nouveau membre de notre agence !
+8 Je vais le chercher…\nPatientez un instant…
+9 Voici… M. « Kosuke Gindaichi ».\nLe candidat idéal pour devenir votre nouveau membre.
+10 Ho ho ho !\nEnchanté, je suis Gindaichi.
+11 Oh oh ! Je ne m'y attendais pas… !
+12 On dirait juste un humain…\nIl est vraiment fait pour le poste ?
+13 Oui… On dirait juste qu'il a amené\nun petit vieux en promenade… ?
+14 Non, non !\nIl ne faut pas juger sur les apparences !
+15 Oui, M. Gindaichi est…\nun détective redoutable, connu des connaisseurs.
+16 En fait, il voit les Yo-kai,\net il a résolu de nombreuses affaires difficiles liées aux Yo-kai.
+17 Quoi ?!\nComme quoi, les apparences sont trompeuses… !
+18 Un détective expérimenté… ?!\nC'est quelqu'un d'important… !
+19 Et puis… le chien de M. Gindaichi,\n« Sukekiyo », est aussi très doué…
+20 Chien de garde, courses… chercher des Yo-kai…\nil sait tout faire.
+21 Ooh !! Pas un chien policier, un chien détective !\nIl pourrait aussi faire une super mascotte !
+22 C… C'est grave…\nIl va prendre ma place… !
+23 Compétence, expérience, personnalité… En tout,\nil n'y a pas mieux qu'eux !
+24 Engagé ! Engagé ! Engagé sur-le-champ !\nBienvenue dans notre agence !
+25 Ah… Le nouveau membre\nn'a pas besoin d'être un Yo-kai… ?!
+26 Qu'il soit humain, passe encore, mais c'est un petit vieux !\nTu vas vraiment l'engager ?!
+27 Oui, oui !\nIl a l'air doué, il est le bienvenu !
+28 Ho ho ho ! Ravi de travailler avec vous.
+29 Je suis content que la présentation se soit bien passée.\nSur ce, j'ai d'autres affaires à régler…
+30 Merci beaucoup !
+31 Ariane… Je ne suis pas à la hauteur ?\nTu préfères un détective expérimenté ?
+32 Hein ?\nUsapyon, qu'est-ce qui t'arrive ?
+33 Depuis que tu parles d'un nouveau membre…\nj'avais peur que tu me laisses tomber.
+34 Voyons ! Je ne te laisserai jamais tomber !
+35 … Dites, mesdemoiselles.\nÉcoutez-moi un instant.
+36 Vous avez l'étoffe d'une grande détective.\nAlors ne vous précipitez pas pour acquérir de l'expérience.
+37 Ce qui compte, selon moi, pour un détective…\nc'est la façon dont il a grandi.
+38 La façon… c'est-à-dire… ?!
+39 Moi aussi, j'ai un partenaire… Sukekiyo.\nNous avons partagé les joies et les peines depuis mes débuts.
+40 Nous avons souvent échoué, l'un comme l'autre…\nmais c'est en persévérant que nous avons grandi.
+41 Si nous avons pu rester détectives, c'est parce que nous nous aimions bien\net que nous nous amusions ensemble.
+42 Moi aussi… je m'amuse avec Ariane.\nSi je ne suis pas à la hauteur, je ferai encore plus d'efforts !
+43 Tenez, votre partenaire aussi\nvous adore, mademoiselle !
+44 Avant de nous engager, vous feriez mieux\nde grandir tranquillement à deux.
+45 Usapyon… Pardon de t'avoir inquiété.\nHier, aujourd'hui, demain… on est partenaires !
+46 Arianeeeee !!
+47 Ho ho ho.\nJ'ai hâte de voir grandir ce duo de détectives.
+48 Ouf, l'affaire est réglée… !\nMême si je n'ai rien fait…
+49 Mais non, si on a pu rencontrer M. Gindaichi,\nc'est grâce à toi, <NAME_KETA_8888> !
+50 Moi aussi, je vais devenir un partenaire aussi doué que Sukekiyo !
+51 Usapyon est plutôt sérieux, c'est rassurant…\nIl ne fait pas semblant de tout savoir, comme Whisper.
+52 Hé, <NAME_KETA_8888> ?!
+53 Hé hé hé, c'est mon partenaire de confiance !\nJe ne le laisserai pas entrer chez les détectives Yo-kai !
+54 Mais… ce serait l'occasion de montrer à tout le monde\nà quel point Usapyon est doué… ?
+55 Ariane… Qu'est-ce que tu racontes… ?
+56 C'est décidé ! <NAME_KETA_8888> !
+57 En cas de besoin, notre fierté, Usapyon,\nviendra te donner un coup de main !
+58 Pourquoi ça ?!
+59 Hein, c'est vrai ?\nC'est super rassurant, mais…!
+60 Usapyon ! Tu peux le faire !\nMontre-leur la force de l'as de l'agence de détectives de l'étrange !
+61 B… Bon, si tu insistes, je n'ai pas le choix.\n<NAME_KETA_8888> ! Si t'as un problème, appelle-moi quand tu veux !
+62 Merci, je compte sur toi !\nBon courage à vous aussi, Ariane !
+63 On ne perdra pas contre toi, <NAME_KETA_8888> !\nOn va résoudre plein d'affaires et grandir !
+64 … Hein, Usapyon !
+65 Oui !\nAvec Ariane, je peux tout faire !

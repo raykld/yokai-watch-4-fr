@@ -1,0 +1,64 @@
+# Scènes ev25 — ingrédients pour la fausse âme
+# 妖薬フージラレン = Yo-lixir de désintoxication ; たらふく一番街 = Avenue Festive ; 和 食いしん房 = « Chez le Gourmand » ; 特上しもふり特選すき焼き = Sukiyaki deluxe extra
+
+@ev25_5620
+0 Mamie !\nJ'ai quelque chose à te demander… !
+1 Mamie,\nj'ai quelque chose à te demander…
+2 Mamie !\nJ'ai un truc à te demander !
+3 Oh… ? Il s'est encore passé quelque chose ?\nSi je peux aider, je t'écoute.
+4 Euh… en fait, dans le monde des Yo-kai d'autrefois,\non a fabriqué une réplique du roi Enma, mais…
+5 Euh… en fait, dans le monde des Yo-kai d'autrefois,\non a fabriqué une réplique du roi Enma, mais…
+6 Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est une vraie casserole !
+7 Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est un peu… une casserole !
+8 Elle lui ressemble parfaitement,\nmais à l'intérieur… c'est une casserole.
+9 Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est une vraie casserole !
+10 Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est une machine à blagues pourries !
+11 U… une casserole, dis-tu…
+12 On voudrait qu'elle fonctionne correctement,\nvous ne sauriez pas comment faire, Mamie ?
+13 On voudrait qu'elle marche correctement,\ntu saurais pas comment faire, Mamie ?
+14 Hmm… une réplique.\nIl me semble que j'en ai fabriqué une, autrefois.
+15 Je la laissais dans ma chambre à ma place,\net je séchais souvent l'entraînement !
+16 C… c'est bien Mamie…
+17 C… c'est bien Mamie…\nEt puis, ne sèche pas !
+18 Bien, pour faire l'intérieur d'une réplique,\nil faut y mettre une [CR2]fausse âme[C] de la personne d'origine.
+19 Selon le sortilège transmis dans la famille Arihoshi,\nil faut trois ingrédients pour y mettre une fausse âme.
+20 D'abord, pour libérer le pouvoir Yo-kai, un [CG2]Yo-lixir de désintoxication[C].\nÇa, on en trouve un peu partout.
+21 L'important, ce sont les deux autres.
+22 L'un, c'est le [CR2]plat préféré[C] de la personne qui sert de modèle…\net l'autre, c'est une [CR2]partie de son corps[C] !
+23 U… une partie de son corps ?!\nOn va pouvoir rapporter ça… ?
+24 Voyons… si c'est trop difficile,\nun [CR2]objet qu'elle porte souvent[C] fera l'affaire.
+25 Ça, on devrait y arriver !\nDemandons à Zazel !
+26 Ça, on devrait y arriver !\nDemandons à M. Zazel !
+27 Ça, on devrait y arriver !\nDemandons à M. Zazel !
+28 Ça, ça semble faisable.\nDemandons à M. Zazel.
+29 Ça, ça semble faisable !\nDemandons à M. Zazel !
+30 Ça, on devrait y arriver !\nJe vais demander à M. Zazel !
+31 Oui, le remède, on peut en trouver n'importe quand.\nCommencez par chercher les deux autres.
+32 Je vous attends ici.\nFaites bien attention en chemin !
+
+@ev25_5623
+0 Quoi ? Mettre une fausse âme dans la réplique… ?\nLa technologie est si développée dans le futur ?
+1 Oui ! Et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]…
+2 Oui ! Et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]…
+3 Oui, et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]…
+4 Ouais ! Et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C] !
+5 Le plat préféré du roi Enma… voyons…\nc'est sans doute le [CG2]Sukiyaki deluxe extra[C].
+6 Il le commande toujours spécialement\nau restaurant [CR2]« Chez le Gourmand »[C], sur l'Avenue Festive du monde des Yo-kai.
+7 Je vais m'arranger avec le restaurant\npour qu'on vous le remette quand vous irez.
+8 Et puis…\nun [CR2]objet que le roi Enma porte souvent[C]…
+9 Je n'ai rien trouvé de mieux que ceci…\nPas un mot au grand roi… s'il vous plaît.
+10 Dès que je vous l'aurai donné, rangez-le tout de suite !
+
+@ev25_5625
+0 Bienvenue !\nZazel m'a prévenu !
+1 La meilleure viande persillée qui fond\ndans la bouche, un plat sublime… !
+2 Voici le plat préféré du roi Enma…\nle [CG2]Sukiyaki deluxe extra[C] !
+3 Tiens ! Livre-le bien !
+
+@ev25_5628
+0 Pour faire fonctionner correctement\nla réplique du roi Enma…
+1 il faut un [CG2]Yo-lixir de désintoxication[C] pour libérer le pouvoir Yo-kai…\nun [CR2]plat préféré[C] du roi Enma…
+2 et un objet que le roi Enma\n[CR2]porte souvent[C].
+3 Oh ! Tu les as déjà !\nBien, tu veux bien me donner les ingrédients ?<SEL0001/0/1>
+4 Bien… je vais me préparer.
+5 Hmm, moi, je suis prête quand tu veux.\nQuand tu seras prêt, dis-le-moi.

@@ -1,0 +1,366 @@
+# Carte t203 (Coteau Fleuri) — dialogues de PNJ
+# さくらの湯 = bains Sakura ; 正天寺 = Temple de la Voie ; チョーシ堂 = Horlogerie Chōshi ; カンチ = Matt ; クマ = Balaise
+# オパール号 = Vélos Opale ; 小次郎 = Kojiro ; ヨロズマート = Tout pour Tous
+
+@map/t203_mob_npc_text
+0 Pfiou… Comme tu vois, je fais mon jogging.\nEn finir avec le manque d'exercice, c'est mon objectif de l'été !
+1 Il y a plein de côtes, c'est un bon exercice,\nalors je viens exprès courir par ici.
+2 Je veux vraiment en finir avec le manque d'exercice.\nMais à partir de combien d'exercice, c'est fini ?
+3 …… Non, inutile d'y réfléchir.\nPour l'instant, je cours, l'esprit vide……
+4 À force de courir tout l'été,\nj'ai pris pas mal de muscles.
+5 Grâce à ça, j'ai des jambes de bodybuilder.\n… Oui, juste les jambes.
+6 Toi aussi, quand tu fais du sport, je te conseille\nde te reposer avant d'être trop fatigué.
+7 Moi, je compte faire une pause bientôt…\nMais j'ai l'impression de pouvoir encore courir…
+8 Pour mes études, je vis dans une ville lointaine,\nmais là-bas, il n'y a pas de bains publics.
+9 En revenant après tout ce temps, je le pense encore.\nLes bains publics, c'est le top !
+10 Un bon bain le soir, c'est le top aussi.
+11 Sortir après le bain et regarder le ciel,\nc'est tellement agréable.
+12 Pour mes études, je vis dans une ville lointaine,\net y retourner sans bains publics, ça me déprime…
+13 Ugh… J'ai plus envie de repartir…\nIl va falloir y aller tous les jours jusqu'à la fin des vacances…
+14 Pour mes études, je vis dans une ville lointaine,\net comme il n'y a pas de bains là-bas, j'en profite maintenant.
+15 Cette sensation de l'eau chaude qui pénètre le corps,\nje veux la graver dans ma peau pour ne pas l'oublier !
+16 Pour aller à l'école, c'est la descente, trop facile !\nMais au retour, la montée, j'ai les genoux qui tremblent…
+17 Alors je laisse mes manuels en classe.\nEn vrai, c'est interdit, alors c'est un secret !
+18 Je voulais faire mes devoirs, mais je n'ai pas mes manuels !\nJe les ai laissés à l'école…
+19 Pendant les vacances, la classe est ouverte ?\nSi je dois demander qu'on m'ouvre, je vais me faire gronder…
+20 … Ne pas rapporter ses manuels, c'est contre les règles.\nMême s'ils étaient lourds, j'aurais dû les rapporter…
+21 Petite, je trouvais ça peu pratique,\nmais maintenant, je trouve ce coin plein de nature et charmant.
+22 Peu de voitures, de l'air pur…\nCe n'est pas vraiment pratique, mais moi, j'aime bien.
+23 C'est agréable de se promener par ici.\nOn sent l'ambiance d'autrefois, c'est sympa.
+24 … Dans trente ans, ça ressemblera à quoi ?\nJ'aimerais que ça reste le plus possible comme ça.
+25 Il fait chaud tous les jours ces temps-ci.\nPar un temps pareil, je resterais bien tranquille à la maison, mais…
+26 il faut que j'aille acheter de quoi faire le dîner.\nUne femme au foyer a tant à faire, c'est épuisant.
+27 Ces derniers temps, c'est souvent mon mari qui fait le dîner.\nIl dit que c'est « pour me remercier », figure-toi !
+28 J'en ai profité pour me détendre à la maison,\nmais je tenais pas en place, alors je me promène, hi hi !
+29 Tu as acheté quels bonbons ?
+30 Moi, des bonbons poisseux, des caramels…\net une boîte de bonbons aux fruits !
+31 Hein ? Tu as pris les bonbons aux fruits ?\nAprès avoir autant hésité, tu as pris les mêmes que moi ?!
+32 … Il y en a plein, je t'en aurais donné.
+33 Je n'ai pas encore choisi ce que j'achète…
+34 Je vais hésiter encore un peu\navant d'aller acheter… !
+35 Hé hé, je voulais qu'on ait les mêmes.\nOn les mange ensemble !
+36 Je vais aux bains Sakura tous les jours.\nC'est mon petit plaisir quotidien.
+37 Une eau juste à bonne température, ça fait du bien à mes vieux os.
+38 Le vent du soir sur le corps\naprès le bain, quel délice !
+39 Les soirs d'été où il a plu, c'est humide.
+40 Dans ces cas-là, rien de tel que de suer aux bains publics !
+41 Un lait bien glacé après le bain,\nc'est un délice incomparable !
+42 Même si les rues et les visages changent,\nce goût-là reste le même depuis toujours…
+43 Pour finir la journée, effacer sa fatigue aux bains…\nC'est la meilleure des routines, si je puis dire.
+44 Quand on finit la journée en beauté,\non a hâte de voir le soleil se lever le lendemain.
+45 Qu'il fasse beau ou qu'il pleuve, c'est toujours pareil :\nles bains publics, c'est formidable.
+46 L'eau brûlante qui pénètre le corps fatigué\nvous fait sentir que vous êtes vivant !
+47 Monter et descendre les escaliers et les côtes…\nrien que ça, je suis vite fatiguée maintenant.
+48 Je me croyais encore jeune…\nmais j'ai vieilli sans m'en rendre compte, peut-être.
+49 Avec l'âge, j'ai moins d'endurance…\nmais je veux quand même rester en forme.
+50 Pour ça, il faut garder la santé !\nAlors aujourd'hui encore, je monte et descends les côtes et les escaliers…
+51 Pourquoi les chats sont-ils aussi adorables…\nLes chats… Les chats… Rien que de les regarder, je suis heureux…
+52 En vrai, je ne veux pas me contenter de regarder.\nSi je pouvais, je les caresserais !
+53 Mais j'ai peur de me faire griffer,\nalors je n'ose pas m'approcher… hmm…
+54 Le chat qui est toujours ici se cache quand il pleut…\nIl doit s'abriter quelque part…
+55 Ah… Un chat qui attend que la pluie passe…\nRien que de l'imaginer, c'est adorable…
+56 Si je n'avais pas peur de me faire griffer,\nje pourrais caresser les chats… !
+57 Je ne peux que les regarder de loin comme ça…\nmais ils restent adorables… C'est ça, les chats…
+58 Les chats qui sont dehors d'habitude\ndisparaissent quand il pleut…
+59 C'est dommage de ne pas les voir pendant la pluie…\nmais s'ils n'ont pas froid, c'est l'essentiel…
+60 En primaire, les devoirs de vacances me torturaient déjà,\nmais au collège, c'est pareil… !
+61 Moi qui croyais en être enfin libérée… !\nJe veux paresser !!
+62 À la maison, j'ai une montagne de devoirs…\nAaah ! Je veux pas rentrer ! Je veux pas rentrer !
+63 Quelqu'un ne voudrait pas me laisser copier les réponses ?\nJe lui paie un jus…
+64 Une amie d'enfance gentille\net fiable… par exemple…
+65 Toi, tu n'as aucun sens de l'organisation.\nSi tu planifiais bien, tu finirais vite.
+66 C'est parce que tu paresses dès le début que ça va mal.\nTu n'apprends vraiment jamais.
+67 Hé, me regarde pas comme ça.\nUn jus, ça ne paie pas tous mes efforts.
+68 Non, même avec tes yeux de chiot.\n… C'est non ! Vraiment !
+69 Dis, pourquoi on vient dans un endroit plein de côtes\nalors qu'on est en vacances ?
+70 Au lieu de regarder des temples,\nallons dans un endroit plus frais, allez !
+71 Dis, il s'est mis à pleuvoir !\nRentrons vite avant qu'il fasse noir !
+72 Tiens, à force de rester, je commence à m'y plaire.\nLe temple était magnifique, c'était moins nul que prévu.
+73 Le paysage d'ici a un côté à l'ancienne, c'est sympa.\n… On fait encore un petit tour ! Dis !
+74 Tiens, le paysage sous la pluie a du charme…\nFinalement, ce coin me plaît !
+75 Prenons aussi des photos du temple sous la pluie ! Dis !
+76 Allez, allez, dis pas ça.\nOn reste pas longtemps, patiente un peu.
+77 C'est vrai qu'il fait super chaud,\nmais c'est les vacances, profitons-en !
+78 Allez, allez, dis pas ça.\nC'est juste encore un petit moment, patiente.
+79 C'est pas un endroit où on vient facilement,\nrentrer juste parce qu'il pleut, ce serait dommage !
+80 Hein, ça te plaît tant que ça ?\nÇa me fait plaisir de t'avoir emmenée, mais…
+81 … J'en ai assez vu, je voudrais passer à la suite…
+82 « Et si on laissait ce coin ? »…\nJe peux pas le dire, là…
+83 Oh, tu viens prier ?\nC'est bien, si jeune…
+84 Tu n'es pas fatigué d'être monté jusqu'ici ?\nIl ne faut jamais trop forcer.
+85 Oh, tu viens prier sous cette pluie ?\nC'est bien, si jeune…
+86 Le sol est glissant avec la pluie.\nFais attention en marchant.
+87 Oh, tu viens prier à cette heure-ci ?
+88 Veiller toute la nuit, c'est mauvais pour la santé.\nTu es jeune, prends soin de toi.
+89 La pluie de nuit gêne la vue…
+90 Fais attention et rentre vite.\nQuelqu'un attend ton retour, non ?
+91 Le neuf a du bon, mais l'ancien aussi.\nEn voyant un temple comme celui-ci, tu ne trouves pas ?
+92 Les jours de pluie ont quelque chose de froid.\nIls ont du charme, mais moi, je n'aime pas trop.
+93 Se coucher tôt pour bien se réveiller, c'est important aussi.\nQuand tu as fini, rentre vite.
+94 Depuis que tu es parti,\nje commence à me sentir seule…
+95 Je viendrai te rejoindre à mon rythme.\nJe ne me presse pas… veille sur moi…
+96 Je m'occupe des petits.\nLeur maman me les a confiés…
+97 Quand je vois des plus petits que moi,\nj'ai l'impression d'être devenu grand.
+98 Les jours de pluie, c'est bien.\nIl y a moins de monde, c'est calme.
+99 Mais c'est un petit peu triste aussi.
+100 Je devais juste les surveiller,\net me voilà nommé membre de leur escouade…
+101 Et en plus, ils croient que je déteste les légumes !\nAlors que j'adore ça…
+102 La pluie quand on part en excursion, c'est embêtant,\nmais la pluie quand on n'a rien à faire, j'aime bien.
+103 Rien que rester planté sous la pluie,\nça me paraît être un moment spécial.
+104 aujourd'hui aussi, la ville est en paix !
+105 on continue la surveillance !
+106 hé, toi ! tu ne réponds pas assez fort !\ntu manges bien tes légumes ?!
+107 comme ça, tu ne pourras pas protéger la paix de la ville !
+108 oui, chef !\nbien reçu !
+109 pas de caprices avec la nourriture !
+110 courage ! on t'encourage !
+111 J'ai pris l'habitude de laver ma voiture régulièrement.\nComme ça, ma chère voiture reste propre.
+112 Après tout, je l'ai achetée.\nIl faut en prendre soin, sinon c'est triste, non ?
+113 Même si tu crois qu'il y a un truc sous une voiture,\nne regarde jamais en dessous.
+114 Si la voiture démarre d'un coup, c'est dangereux !\nLe conducteur a plein d'angles morts. Fais attention !
+115 Toi ! Tu es venu voir mon chien adoré,\nKojiro ?
+116 Comme moi, il est très sociable.\nCaresse-le autant que tu veux.
+117 Dommage, quand il pleut, je le rentre.\nComme moi, il supporte mal les dépressions.
+118 D'habitude, il est dans la niche, là,\nalors tu pourras le caresser autant que tu veux.
+119 Comme moi, il est beau et gentil.\nCaresse-le autant que tu veux.
+120 Dommage, quand il pleut, je le rentre.\nComme moi, il déteste être mouillé.
+121 On joue à quoiii ?!
+122 Faut vite décider à quoi on joue,\nsinon les vacances vont être finies !
+123 Cache-cache ? Le loup ?
+124 Ou le jeu de la boîte, ou un, deux, trois, soleil…
+125 Et si on jouait aux jeux vidéo chez moi ?\nOn m'a acheté un nouveau jeu…
+126 Cache-cache, le loup, le jeu de la boîte,\nmaman a dit que c'était dangereux, alors non !
+127 Un, deux, trois, soleil, j'en ai marre, alors non !
+128 Maman a dit que les enfants jouent dehors,\nalors non !
+129 Ça fait un moment que j'écoute ces enfants,\nmais ils n'avancent guère.
+130 S'ils ne se dépêchent pas, ils n'auront plus le temps de jouer, non ?\nAh, ça m'énerve !
+131 Ça fait un moment que j'écoute ces enfants,\nmais ils ne se mettent toujours pas d'accord.
+132 Ils vont encore rentrer sans avoir rien décidé…\nChoisir le jeu, c'est peut-être un jeu aussi…
+133 Pour mon exposé de vacances,\nje compte les distributeurs automatiques.
+134 Si je réfléchis à pourquoi ils ont été placés là,\nça peut faire un bon exposé, non ?
+135 … Mais à force de les regarder, j'ai soif,\net je finis par acheter des jus…
+136 Pour mon exposé, je comptais les distributeurs,\nmais j'ai fini plus vite que prévu.
+137 Maintenant, j'étudie les produits de chaque distributeur.\nIl y en a vraiment de toutes sortes.
+138 À force de parler, j'ai encore soif…\nLa recherche, ça coûte cher… !
+139 Hm ? Ce que je fais ?\nIl fait chaud, je fais une pause.
+140 Se balader en costume, il fait super chaud.\nVivement qu'il fasse plus frais, vraiment…
+141 J'ai bien bossé aujourd'hui !
+142 Je voulais manger quelque part en rentrant,\nmais ce sera sûrement un bento de supérette…
+143 J'aimerais enlever ma cravate, mais c'est interdit.\n« On ne sait jamais qui regarde », dit le règlement…
+144 Je vais acheter plein de gâteaux\net me détendre à fond à la maison… !
+145 J'ai oublié pourquoi je suis sorti…
+146 Si je tourne en rond, j'ai l'impression que ça va me revenir…\nJ'y suis presque…
+147 Je me suis disputé avec ma femme…\nJe traîne dehors en attendant qu'elle se calme…
+148 Se disputer, c'est vraiment pas une bonne idée.\n… Surtout les jours de pluie.
+149 J'ai oublié pourquoi je suis sorti…
+150 Encore un aller-retour, et ça va me revenir…\nC'est ce que je me dis depuis tout à l'heure…
+151 Notre anniversaire de mariage approche,\nje réfléchis à ce que je vais offrir à ma femme.
+152 Qu'est-ce qui lui ferait plaisir…\nSi je tourne en rond, l'idée va peut-être venir…
+153 Je suis venue dormir chez ma grand-mère !\nOn se voit rarement, alors j'avais hâte !
+154 L'autre jour, on est allées au cinéma avec mamie !\nElle s'est endormie au milieu, cela dit !
+155 Je suis venue dormir chez ma grand-mère,\nmais je dois bientôt rentrer…
+156 Mes amis d'école me manquent,\nmais ma grand-mère va me manquer aussi…
+157 Je fais du sport avec ardeur\npour bien suer avant d'aller aux bains Sakura.
+158 Cette sueur que je verse, je la rincerai aux bains…\nC'est pour ce moment-là que je cours !
+159 Rincer d'un coup aux bains la sueur durement gagnée… !\nRien que de l'imaginer, ça fait du bien, non ?!
+160 Après le travail, je prends un bain aux bains publics…\nJe suis épuisée, mais je me sens bien remplie !
+161 Avec ça, je tiendrai le coup demain aussi !
+162 Après le travail, je prends un bain aux bains publics…\nPuis je rentre tranquillement sous la pluie.
+163 Qu'est-ce que je ferai en rentrant ?\nC'est le moment où j'y pense qui est le plus agréable.
+164 Rentrer chez moi d'ici,\nc'est un peu long, cela dit… !
+165 Qu'est-ce que je ferai en rentrant ?\nJe vais peut-être écouter de la musique et me détendre.
+166 Mamie !
+167 Vite, on va au bain !
+168 C'était trop bien, le bain !
+169 Tu aimes vraiment le bain.\nTu ne t'en lasses pas, même en venant tous les jours.
+170 Tu aimes vraiment le bain.\nOn reviendra demain.
+171 Dis, on va à la confiserie ?
+172 Ça me dirait de boire une limonade, ça fait longtemps.\nPetits, on en buvait souvent ensemble.
+173 Dis, on va à la confiserie ?
+174 On remplit un panier de chewing-gums à 10 yens\net on fait des achats d'adultes !
+175 Oh, bonne idée !
+176 On buvait tout le temps de la limonade.\nOn s'était fait gronder « T'en bois trop ! » quand j'ai eu mal au ventre…
+177 Remplir un panier entier de bonbons…\nPetits, on en rêvait.
+178 Le patron de l'Horlogerie Chōshi, là…\nil ne change pas depuis toujours.
+179 Quel est son secret anti-âge…\nJ'aimerais bien lui demander…
+180 Le moine du Temple de la Voie, en haut du Coteau Fleuri…\nil a toujours le sourire, il est charmant.
+181 Je dois prendre exemple sur lui ! Sourire !
+182 Tu ne trouves pas que c'est un temps idéal pour se promener ?
+183 Les jours comme ça,\non a envie de sortir sans raison.
+184 … Même s'il fait une chaleur terrible !
+185 Les jours comme ça,\non a envie d'aller faire du shopping sans but.
+186 Dis, tu as fini tes devoirs de vacances ?
+187 Moi, j'en ai fait la moitié dès la première semaine.
+188 Je vais bientôt camper !
+189 Mais la météo annonce de la pluie ce jour-là…\nJ'espère que ce ne sera pas annulé…
+190 Hein ? Tu as fini tes devoirs de vacances ?
+191 Moi, il m'en reste encore la moitié…\nJ'en ai trop fait au début, je suis essoufflé…
+192 L'autre jour, je suis allé camper !
+193 La météo annonçait de la pluie, mais il a fait beau !\nJ'ai attrapé plein de scarabées !
+194 Hein ? Les devoirs de vacances ?\nJe n'en ai même pas fait la moitié.
+195 Je dois aussi vite les finir.\nÊtre noyée sous les devoirs à la dernière minute, non merci.
+196 Moi, on doit m'emmener au parc d'attractions…
+197 La météo se trompe parfois, non ?\nPrions les dieux pour qu'il fasse beau…
+198 J'ai fini tous mes devoirs de vacances.
+199 Quand c'est fini, on se sent libérée.\nMaintenant, je vais me la couler douce.
+200 Moi aussi, on m'a emmenée au parc d'attractions !
+201 Ça valait le coup de faire\nun teru teru bōzu et de prier !
+202 Les toutous, c'est trop fort !\nIls courent autant et ils sont toujours en forme !
+203 Les toutous, c'est trop fort !\nIls courent autant et ils sont toujours en forme !
+204 … Moi, plus tard, je veux être un toutou !
+205 Ouaaaais ! Cours, cours !
+206 …… Mais il ne se fatigue jamais ?
+207 Ça me donne envie de courir aussi !\nOuaaaaaais !!
+208 Ah, tu aides au magasin !
+209 Alors, tu me conseilles quoi ?\nJe voudrais changer de vélo…
+210 Un truc pas cher qui casse tout de suite, non merci…\nmais je ne tiens pas non plus à un truc cher.
+211 J'aime le rouge et le jaune, mais c'est un peu voyant…\nMais l'argent, c'est trop austère, non… ?
+212 Le bain, c'était trop génial !
+213 Le bain intérieur est grand,\nmais le bain dehors est super grand aussi !
+214 Le bain dehors en forme de grotte !\nC'était comme une exploration, trop bien !
+215 Hi hi… Je suis contente que vous vous soyez amusés !
+216 Mais ne vous excitez pas trop,\nil ne faut pas courir dans les bains.
+217 Ha ha !\nVous êtes devenus fans des bains publics, tous les deux !
+218 Ha ha ha ! C'était chouette, hein !
+219 … J'ai bien fait de les amener !
+220 Ha ha ha ! On reviendra !
+221 Toute la famille aux bains publics…\nÇa me rappelle mes souvenirs d'enfance…
+222 Le bain était grand, c'était trop bien !\nOn revient tous ensemble, hein !
+223 Le lait aux fruits, c'était trop bon !
+224 Hein, papa !
+225 J'attends la livraison de mon repas.
+226 Je reçois tellement de prospectus\nque j'hésite toujours sur quoi commander.
+227 J'ai commandé un repas…
+228 Je n'aurais pas dû commander un jour de pluie.\nPauvre livreur…
+229 L'autre jour, j'ai invité les voisins et commandé des pizzas.\nJe me suis amusée comme une gamine !
+230 Je n'aurais pas dû commander un jour de pluie.\nLe livreur va bien, sous cette pluie… ?
+231 J'ai pris un chien, mais les promenades, c'est dur…
+232 Mais grâce à lui, fini le manque d'exercice !\nAujourd'hui encore, on va beaucoup marcher !
+233 Depuis que j'ai un chien, je m'amuse tous les jours…
+234 Je pensais passer une retraite tranquille…\nmais pour lui, je dois rester en forme !
+235 Vous n'avez pas vu un chat par ici ?
+236 Un voisin m'a dit en avoir vu un qui ressemble\nau chat qui s'est enfui de chez moi… Je le cherche…
+237 Il y a quelque temps, un chat s'était enfui de chez moi,\net l'autre jour, il est revenu tout seul.
+238 Il m'a bien fait m'inquiéter,\nmais je suis surtout heureux qu'il soit revenu…
+239 L'homme qui habitait cette maison il y a peu\ns'est installé près du Temple de la Voie, paraît-il.
+240 Il adore les chiens. Il voulait une rue plus passante\npour pouvoir montrer son chien.
+241 Bah, ce Kojiro est un chien\nvraiment adorable, c'est sûr.
+242 L'homme qui habite près du Temple de la Voie…\nest connu dans le coin pour son amour sans bornes des chiens.
+243 Il adore tellement son chien\nqu'il a déménagé pour le montrer aux passants.
+244 C'est gênant à dire, mais rien qu'à l'idée qu'une voiture arrive,\nj'ai trop peur de marcher dans la rue avec lui…
+245 Je n'arrive jamais à sortir d'ici…
+246 J'ai peur de promener le chien dans une rue où passent des voitures…\nJe ne bouge plus d'ici…
+247 Je vais peut-être le porter…\nMais est-ce que ça compte comme une promenade ?
+248 J'ai rendez-vous\navec quelqu'un qui habite ici…
+249 …… L'heure du rendez-vous est passée,\nmais elle ne sort toujours pas…
+250 Je vais peut-être aller acheter\nun jus chez Tout pour Tous…
+251 Après avoir fait tout ce qu'on avait à faire dans la journée,\non se sent soulagé, non ?
+252 Même quand c'est une chose agréable,\ncette sensation d'« avoir fini », c'est bon, non ?
+253 Elle a dit « je suis presque prête »,\nmais elle ne sort toujours pas…
+254 Bah, je la fais souvent attendre…\nUn petit retard, il faut le pardonner en souriant.
+255 Même sans avoir de raison de sortir,\nça ne vous arrive pas d'avoir envie de sortir sous la pluie ?
+256 Sentir l'air sous la pluie…\nrester immobile sans raison…
+257 Si tout le monde aimait la pluie,\ntout le monde comprendrait ce sentiment.
+258 Les nuits de pluie, il y a peu de monde.\nMême dans ce coin d'habitude animé.
+259 Alors c'est parfait pour réfléchir…\nC'est si calme, c'est agréable, non ?
+260 Madame ! Si vous hésitez, laissez-moi faire !\nJe vais vous dire ce que mon père dit toujours !
+261 Même pas chers, ils sont solides, et les chers valent leur prix !\nVoilà notre boutique, Vélos Opale !
+262 Ha ha.\nC'est les vacances, j'aide au magasin.
+263 Un vélo coloré, c'est amusant rien que de rouler,\net un vélo simple, on ne s'en lasse pas !
+264 L'herboriste d'ici est tombé malade,\nil est fermé depuis un moment, paraît-il.
+265 Qu'est-ce qu'il vendait comme plantes…\nJe trouverais sur Internet, tu crois ?
+266 Je croyais que l'herboriste d'ici\nétait fermé parce qu'il était malade…
+267 L'autre jour, j'ai trouvé le compte du patron sur les réseaux.\nIl est en voyage à l'étranger, il ne reviendra pas avant un moment !
+268 Les vacances, c'est la chasse aux insectes !\nQuels insectes vais-je attraper aujourd'hui ?
+269 Je vais bientôt comparer nos insectes avec des amis,\nalors je veux en attraper un gros qui a l'air fort !
+270 Aujourd'hui encore, je chasse les insectes !\nMais je ne trouve pas celui que je veux…
+271 Je vais bientôt comparer nos insectes avec des amis.\nPour ça, je dois trouver un bel insecte… !
+272 Et pourquoi pas, et pourquoi pas !\nDanser, et pourquoi pas !
+273 Hah hah hah… !
+274 Miaou ?
+275 Waf waf ! Heh heh heh…
+276 Miaou.
+277 Mmmm…
+278 Mii…
+279 …… Nya ?
+280 Myuu…
+281 Miaou.
+
+@map/t203_npc_text
+0 Le dieu qui peut libérer le pouvoir de la Watch régnait autrefois\nsouvent sur [CR2]l'Enfer du monde des Yo-kai[C], paraît-il.
+1 Aller dans le passé, c'est peut-être impossible…\nmais c'est tout ce que je sais.
+2 Oh, tu as une belle montre.\nPrends-en bien soin.
+3 Alors, tu as trouvé les herbes médicinales ?
+6 Ho ho… Autrefois, quand on se blessait,\non buvait souvent des infusions d'herbes.
+7 Ho ho ho…\nVous avez affaire au temple, les enfants ?
+8 Il faut [CR2]trois sortes d'herbes médicinales[C] !\nAu temple appelé [CR2]Temple de la Voie[C], quelqu'un s'y connaît, paraît-il !
+9 Merci, tout le monde !\nToute seule, on ne m'aurait pas laissée entrer au palais d'Enma !
+10 Cette fois, je donnerai le remède à maître Owl\nmoi-même, c'est sûr !
+11 Vous aussi, quand vous serez prêts,\nretrouvez-nous à [CR2]Fou'r-naiz[C], dans le monde des Yo-kai du passé !
+12 C'est le lancement des nouveaux Blasters !!
+13 Un jour, j'aimerais bien\naller camper avec <NAME_KETA_8888> et Matt !
+14 <NAME_FUMI_8888> joue souvent\navec <NAME_KETA_8888> ces temps-ci, non ?
+15 Ces temps-ci, je fais des rêves bizarres.\nDes rêves où apparaissent des amis du futur…
+16 Quand on sera grands,\non ira s'amuser partout !
+17 <NAME_KETA_8888>, il est banal,\nmais on s'amuse bien avec lui, non ?
+18 Dans mon rêve, <NAME_KETA_8888>\navait l'air d'un adulte sérieux.
+19 J'en parlais avec Balaise…\nUn jour, on devrait voyager ensemble.
+20 Ah, <NAME_FUMI_8888>,\ntu n'es pas sur les réseaux sociaux ?
+21 Pour la rédaction des devoirs, il y avait le sujet\n« Moi plus tard ».
+22 Pour l'instant, papa et maman s'inquiéteraient…\nQuand on sera grands, on s'amusera plein !
+23 Si tu t'y mets… abonne-toi à moi !\nJe poste plein de belles photos.
+24 J'ai l'impression que je jouerai encore\navec mes amis actuels quand on sera grands.
+25 Hi hi, j'avais envie d'un goûter, alors je suis venue en acheter.\n<NAME_FUMI_8888>, tu veux quelque chose ?
+26 Depuis petite, je vais souvent à la confiserie.\nAcheter mon goûter, c'était mon plaisir quotidien.
+27 Salut, <NAME_FUMI_8888> !\nPapa a bien travaillé !
+28 Chaque fois que je rentre du travail, je me dis…\nqu'avoir sa famille à la maison, c'est rassurant.
+29 Toi…\nQu'est-ce que tu fais à cette heure-ci ?
+30 … Hm ?\nTu ne comprends pas ce que je fais ici, on dirait.
+31 Ici repose quelqu'un.\nQuelqu'un d'important pour moi.
+32 … J'en ai trop dit.\nIl se fait tard. Rentre vite chez toi.
+33 Bonjour.\nSois le bienvenu.<SEL5001/0/1>
+34 Voilà, merci bien.
+35 Il te faut autre chose ?<SEL5001/0/1>
+36 Merci bien.\nReviens quand tu veux.
+37 Excusez-moi~.\nVous, là, vous voulez bien m'écouter ?
+38 Figurez-vous que moi,\nj'ai fait une gaffe énorme.
+39 Je n'avais pas de sac réutilisable,\net j'ai dit que je ne voulais pas de sac plastique.
+40 Du coup, j'ai dû rentrer à la maison\nles bras chargés de légumes.
+41 J'avais oublié mon portefeuille quelque part,\nje l'ai cherché partout.
+42 Et il est sorti du micro-ondes !\nJ'ai failli le faire chauffer !
+43 En rentrant après une journée dehors,\nil faisait drôlement chaud dans la pièce.
+44 J'avais allumé le chauffage en plein été\net j'étais partie en oubliant de l'éteindre, incroyable, non ?
+45 J'ai fait tomber une assiette, elle s'est cassée.\nC'était ma préférée, quel choc.
+46 Mais elle s'est cassée de façon si artistique\nque je l'ai exposée comme sculpture.
+47 Mon enfant voulait lire un livre d'images,\nalors je l'ai commandé sur Internet.
+48 Mais je me suis trompée de quantité,\net j'en ai reçu dix ! Quelle galère.
+49 J'ai eu un coup de foudre en magasin\npour un nouveau vêtement, et je l'ai acheté.
+50 Mais à la maison, j'avais déjà trois fois le même !\nJe l'avais déjà, quelle tête en l'air.
+51 L'entrée était un peu sale,\nalors je passais l'aspirateur.
+52 Je me suis tellement prise au ménage\nque j'ai fini par passer l'aspirateur dans le jardin.
+53 Ha ha ! M'avoir trouvé, bravo !\nVoici ma récompense.
+54 Hmm… Puisque je suis découvert, tant pis…\nEn garde ! Affrontez-moi !
+55 Oh là là, je suis découverte !\nAlors, en récompense, je te donne ça.
+56 Oh là là… Tu veux m'affronter ?\nD'accord, je vais m'occuper de toi.
+57 T'es doué pour trouver les gens !\nHé hé ! Tiens, prends ça !
+58 Hein ? Qu'est-ce que tu viens me trouver ?\nBats-toi avec moi !
+59 Oh ! Vous m'avez trouvé !\nAlors, je vais vous donner un truc sympa !
+60 Hmm… Vous m'avez trouvé…\nAlors je vais vous le faire oublier par un combat !
+63 Ah, tu m'as trouvé, évidemment.\nEn souvenir, prends ça…
+64 Pfff… Puisque je suis découvert,\nil n'y a plus qu'à se battre…
+65 Je suis content que tu m'aies trouvé !\nTiens, c'est pour toi !
+66 Brrr… Je commence à avoir froid…\nJe veux me réchauffer en me battant.
+
+@map/t203i051_mob_npc_text
+0 Il fait vraiment trop chaud ces temps-ci.\nSans un jus, je tiens pas !
+1 J'hésite sur ce que j'achète.\nJ'ai soif, je voudrais vite me décider !
+2 Je cherche une glace que j'ai vue dans une pub…\nCe magasin n'en vend pas ?
+3 Ma femme m'a dit d'acheter une glace…\nMais laquelle acheter… J'hésite…
+4 Si je rapporte un truc bizarre, je vais me faire gronder.\nIl faut bien choisir… Hmm…
+5 Tenter un nouveau goût inconnu…\nou prendre mon préféré, celui que je connais bien…
+6 Quel dilemme… Mais je ne dois pas céder…\nSi j'arrête de réfléchir maintenant, c'est perdu… Allez…
+
+@map/t203i051_npc_text
+0 Bienvenue !\nChez Tout pour Tous, on a de tout !<SEL5000/0/2>
+2 Autre chose ?<SEL5000/0/2>
+3 Au plaisir\nde vous revoir !

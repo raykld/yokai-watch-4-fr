@@ -1,0 +1,893 @@
+[
+  {
+    "source": "よしっ！\nこのへんなら　みんなが[隠/かく]れる[場所/ばしょ]もありそう！",
+    "french": "Parfait !\nPar ici, on a de quoi se cacher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[願/ねが]いしておいて　[何/なん]なんだけど…\nアヤメちゃん　[本当/ほんとう]にいいの？",
+    "french": "C'est moi qui te l'ai demandé, mais…\nIris, tu es vraiment sûre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　だってこのままじゃ\nまた　だれかが[被害/ひがい]にあうかもしれないでしょ？",
+    "french": "Oui, parce que sinon,\nquelqu'un d'autre risque d'être attaqué, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[探偵団/たんていだん]として[何/なに]か[役/やく]に[立/た]ちたいの！",
+    "french": "Je veux me rendre utile,\nmoi aussi, en tant que détective !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うん…　よし　わかった！\nでもお[願/ねが]いだから　[無茶/むちゃ]だけはしないでね。",
+    "french": "Oui… D'accord, compris !\nMais s'il te plaît, ne fais rien d'imprudent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "（ア…　アヤメさん…　[大丈夫/だいじょうぶ]かな…）",
+    "french": "(I… Iris… Ça va aller… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "（シーッ　だまって[見守/みまも]りましょ）",
+    "french": "(Chut ! Taisons-nous et observons.)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "（なにかあったら　すぐに[助/たす]けるからね…！）",
+    "french": "(S'il se passe quoi que ce soit, on vient tout de suite t'aider… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うおおおおおおおおっ！",
+    "french": "Ouaaaaaaaaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "きゃああ…っ！",
+    "french": "Kyaaaa… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんっ！！",
+    "french": "Iris !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "みんな！　アヤメさんを[助/たす]けるぞっ！！",
+    "french": "Tout le monde !\nOn va aider Iris !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なっ　なんだこいつ…！？",
+    "french": "Qu… qu'est-ce que c'est que ce truc… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うわっ　ちょ　ちょっとこれって…！",
+    "french": "Ouah, at… attendez, c'est quoi ça… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ハ～ハッハッハ！！！",
+    "french": "Ha ha ha ha !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[私/わたし]のタックルを[受/う]け[止/と]めるとは\nなかなかやるな　[少年/しょうねん]たちよ！",
+    "french": "Résister à ma charge…\nVous êtes doués, les enfants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[名/な]は　[寸/ずん]・[胴/どう]・[丸/まる]　だ～！！",
+    "french": "Mon nom est Mar-mi-tor !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "う…っ。",
+    "french": "Ugh…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "さ　さっきのお[鍋/なべ]の[姿/すがた]とは[全然/ぜんぜん]ちがうのね…。",
+    "french": "Il… il n'a plus rien à voir avec\nla marmite de tout à l'heure…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "け　[警察/けいさつ]に[通報/つうほう]するわ…！",
+    "french": "J… je vais appeler la police… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いや　[妖怪/ようかい]だから…\n[警察/けいさつ]に[言/い]っても　[意味/いみ]がないんじゃ…。",
+    "french": "Non, c'est un Yo-kai…\nÇa ne servirait à rien d'appeler la police…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ね　ねえ　[寸胴丸/ずんどうまる]。\nなんで　こんな[騒/さわ]ぎを[起/お]こしてたの？",
+    "french": "D… dis, Marmitor.\nPourquoi tu as semé une telle pagaille ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんを　おそおうとするなんて\n[理由/りゆう]によっちゃ　オレが[妖術/ようじゅつ]で[消/け]し[去/さ]ってやる…！",
+    "french": "Essayer d'attaquer Iris…\nSelon ta raison, je t'efface avec ma magie… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　それはすまなかったな　[少年/しょうねん]たち。",
+    "french": "Ah… Je suis désolé,\nles enfants.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　[私/わたし]は　[香住台/かすみだい]にあるラーメン[屋/や]…\n『[霞/かすみ]ラーメン』の[寸胴鍋/ずんどうなべ]から[生/う]まれた　[妖怪/ようかい]なのだ。",
+    "french": "En fait, je suis un Yo-kai né de la grande marmite\ndu restaurant de ramen du Sentier d'Encens, « Kasumi Ramen ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ああ　あそこのラーメン[屋/や]か！\nこってりのトンコツが　うまいんだよな～！",
+    "french": "Ah, ce restaurant !\nSon tonkotsu bien riche est trop bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うっ　ラーメン[食/た]べたくなってきた…。",
+    "french": "Ugh… Ça me donne envie de manger des ramen…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "トコトンこってりばい！　ハッハッハ！\nいつでも　[食/た]べにきてくれよ！",
+    "french": "Riche jusqu'au bout, té ! Ha ha ha !\nVenez manger quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "…だが　そこの[店主/てんしゅ]が\nこのところ　[元気/げんき]をなくしてしまっていてな…。",
+    "french": "… Mais ces derniers temps,\nle patron a perdu tout son entrain…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]　[書/か]いた[手紙/てがみ]を[渡/わた]せなかったらしく\nそのことを　ずっと[後悔/こうかい]しているのだ。",
+    "french": "Il n'a jamais pu remettre une lettre qu'il avait écrite autrefois,\net il le regrette depuis toujours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[店主/てんしゅ]は　[長年/ながねん]ラーメン[道/どう]を[連/つ]れそった[相棒/あいぼう]だ。\n[相棒/あいぼう]のためにも　[手紙/てがみ]を[渡/わた]してやりたくてな！",
+    "french": "Le patron est mon compagnon de route sur la voie du ramen depuis des années.\nPour lui, je voulais remettre cette lettre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それで　[相棒/あいぼう]が[持/も]ってた[写真/しゃしん]と[手紙/てがみ]をたよりに\n[手紙/てがみ]の[相手/あいて]を[探/さが]していたんだが…",
+    "french": "Alors, en me fiant à la photo et à la lettre qu'il gardait,\nje cherchais la destinataire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]の[顔/かお]は　さっぱりワカランで\n[手当/てあ]たり[次第/しだい]　[似/に]ている[子/こ]をあたってたわけだ！",
+    "french": "Mais je ne comprends rien aux visages humains,\nalors j'abordais toutes celles qui lui ressemblaient !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　あの[店主/てんしゅ]のお[兄/にい]さんの[相手/あいて]なら\nアヤメさんより　もっと[年上/としうえ]だろ！！",
+    "french": "Hé, attends ! Si c'est pour le patron,\nla fille doit être bien plus âgée qu'Iris !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ったく　しょうがないな～！\nオレたちもいっしょに　その[子/こ]を[探/さが]してやるよ！",
+    "french": "Pff, bon, ça va !\nOn va t'aider à la retrouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なにっ　[本当/ほんとう]か！？　[本当/ほんとう]にいいのか！？",
+    "french": "Quoi, vraiment ?!\nVous voulez bien ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "オレたち　[妖怪探偵団/ようかいたんていだん]だもんね！\nそういうことなら　まかせてよ！",
+    "french": "On est les détectives Yo-kai, non ?\nSi c'est pour ça, compte sur nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "う…　うう…",
+    "french": "Ou… ouin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[少年/しょうねん]たちよ～～～！",
+    "french": "Merci, les enfaaaaants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "こいつが　その[写真/しゃしん]と[手紙/てがみ]だ。\n[相棒/あいぼう]に[話/はなし]を[聞/き]いてみたら　[何/なに]かわかるかもしれんな。",
+    "french": "Voici la photo et la lettre.\nSi vous interrogez mon compagnon, vous en apprendrez peut-être plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "なーんか　おなかもすいてきちゃったし\nまずは　ラーメン[屋/や]さんに[行/い]ってみましょ！",
+    "french": "Moi, je commence à avoir faim…\nAllons d'abord au restaurant de ramen !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8300.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "どうしよう…　うーん…　でも…",
+    "french": "Comment faire… Hmm… Mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれ…？　あの[子/こ]　どうしたんだろう？",
+    "french": "Hein… ?\nQu'est-ce qu'il a, ce garçon ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[悩/なや]んでるみたいだね。",
+    "french": "On dirait qu'il a un souci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　キミ　どうかしたの？",
+    "french": "Dis, toi, ça ne va pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わあっ！",
+    "french": "Waah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[急/きゅう]に[話/はな]しかけないでくださいよ…！\nびっくりしたぁ～。",
+    "french": "Ne me parlez pas comme ça d'un coup… !\nVous m'avez fait peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なーんか　[困/こま]ってるみたいだったからさ！",
+    "french": "T'avais l'air d'avoir un problème,\nc'est tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[悩/なや]み[事/ごと]なら　オレたち[妖怪探偵団/ようかいたんていだん]にお[任/まか]せあれ！",
+    "french": "Si t'as un souci, confie-le\naux détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よ　[妖怪探偵団/ようかいたんていだん]…？",
+    "french": "Les dé… détectives Yo-kai… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "…あのさ　[妖怪/ようかい]とかは[全然/ぜんぜん]カンケーないんだけど。",
+    "french": "… Euh, ça n'a rien à voir avec les Yo-kai, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[兄/にい]さんたちって　これまでに\n[失敗/しっぱい]するかもって[思/おも]って　やらなかったことってある？<TALK_SEL1505>",
+    "french": "Vous avez déjà renoncé à faire quelque chose\nparce que vous aviez peur d'échouer ?<TALK_SEL1505>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そりゃあ　あるさ！",
+    "french": "Bien sûr que oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そっか…。",
+    "french": "Je vois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　[失敗/しっぱい]して[後悔/こうかい]するくらいなら\nやらないほうがいいのかな…。",
+    "french": "Alors, plutôt que de rater et le regretter,\nil vaut peut-être mieux ne rien faire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うーん　でもさ…",
+    "french": "Hmm, mais tu sais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "「やっぱりあのとき　やっていればよかった」\nって[後悔/こうかい]が　ずっと[残/のこ]っちゃうんだよな～。",
+    "french": "« J'aurais dû le faire ce jour-là »…\nCe regret-là, il reste toute la vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だから　やらないで[後悔/こうかい]するより\nやって[後悔/こうかい]するほうが　オレはきっといいと[思/おも]うな！",
+    "french": "Alors je pense que mieux vaut regretter d'avoir agi\nque regretter de n'avoir rien fait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "オレはないな！",
+    "french": "Jamais, moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "どんなことでもさ　やらなかったことを\nあとで[後悔/こうかい]するほうが　ツライと[思/おも]うんだよな。",
+    "french": "Quoi que ce soit, je pense que regretter\nce qu'on n'a pas fait, c'est plus dur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "たとえ　それで[失敗/しっぱい]しても\n[一歩/いっぽ][踏/ふ]み[出/だ]した[自分/じぶん]のほうが　[好/す]きになれそうだしさ！",
+    "french": "Même si tu échoues, tu t'aimeras plus\nd'avoir osé faire le premier pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "…そっか。　うん　そうだね！",
+    "french": "… Je vois. Oui, c'est vrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　お[兄/にい]さんたち！",
+    "french": "Merci, les grands !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>　たまにはイイコト[言/い]うじゃない。",
+    "french": "<NAME_AKINORI_8>, il t'arrive\nde dire des trucs bien, parfois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "だろ～？",
+    "french": "Pas vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "っておい！　たまにはってなんだよ！\nオレはいつでも　イイコト[言/い]ってるぞ！",
+    "french": "Hé, attends ! Comment ça, « parfois » ?!\nJe dis toujours des trucs bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ねえ　あの[子/こ]じゃない？\nほら　[写真/しゃしん]の[子/こ]とそっくり！",
+    "french": "Ah, dites, ce ne serait pas elle ?\nRegardez, elle ressemble trait pour trait à la photo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　たしかに　あの[子/こ]みたいだね。\nラーメン[屋/や]の[店主/てんしゅ]さんの[手紙/てがみ]…　[渡/わた]してあげよう。",
+    "french": "Oui, on dirait bien que c'est elle.\nRemettons-lui la lettre du patron du restaurant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おーい！　そこの…",
+    "french": "Hé ! Toi, là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ねえ！　ごめん　ちょっといいかな！？",
+    "french": "Hé ! Pardon, tu as une minute ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あれ？　キミ　となりのクラスの…？",
+    "french": "Hein ? Tu es de la classe d'à côté… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あの…\nよかったら　コレ[読/よ]んでほしいんだ！",
+    "french": "Euh…\nSi tu veux bien, j'aimerais que tu lises ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[私/わたし]に…？",
+    "french": "Hein, pour moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あの…　[手紙/てがみ]ありがとう。　[大事/だいじ]に[読/よ]むね。",
+    "french": "Euh… Merci pour la lettre.\nJe la lirai avec attention.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "お…　おい！　[先/さき]こされちゃったぞ！",
+    "french": "H… hé ! Il nous a devancés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いや　ちょっと[待/ま]って。\nあの[手紙/てがみ]…　[店主/てんしゅ]さんのと[同/おな]じ[封筒/ふうとう]じゃないか！？",
+    "french": "Non, attendez.\nCette lettre… c'est la même enveloppe que celle du patron, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "え？　あっ　ホントだ！\nじゃあまさか　あの[男/おとこ]の[子/こ]って…。",
+    "french": "Hein ? Ah, c'est vrai !\nAlors ce garçon, ce serait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[店主/てんしゅ]のお[兄/にい]さんの　[子/こ]どもの[頃/ころ]ってことか～！？",
+    "french": "Le patron du restaurant\nquand il était petit ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとちょっと～！\nなんか　イイカンジじゃない！",
+    "french": "Oh là là !\nÇa a l'air bien parti entre eux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]で　[一歩/いっぽ][踏/ふ]み[出/だ]せたんだね。",
+    "french": "Il a réussi à faire\nle premier pas tout seul.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ね！　[店主/てんしゅ]さんのとこ　[戻/もど]ってみようよ！",
+    "french": "Dites ! Retournons voir le patron !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8500.cfg.bin",
+        14
+      ]
+    ]
+  }
+]

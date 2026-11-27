@@ -1,0 +1,1047 @@
+[
+  {
+    "source": "まったくもー…\nミッチー　[気/き]が[晴/は]れた？",
+    "french": "Franchement…\nTyp, tu te sens mieux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すみません…\n[私/わたし]としたことが　ついつい[暴走/ぼうそう]してしまい…！",
+    "french": "Désolé…\nMoi qui suis si raisonnable, je me suis laissé emporter… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[主催者/しゅさいしゃ]とはりきっていながら　こんなことになって…\n[私/わたし]こそが　[大会/たいかい]を[盛/も]りあげないといけないのに！",
+    "french": "Moi qui jouais les organisateurs pleins d'entrain, voilà le résultat…\nC'est moi qui devrais mettre de l'ambiance dans ce tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーさん　[落/お]ち[込/こ]まんでよかよか！",
+    "french": "Typ, ne sois pas déprimé, ça va, ça va !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぼくらは　ミッチーさんがこの[大会/たいかい]をやろうって\n[言/い]ってくれたけん　ここに[集/あつ]まったとばい！",
+    "french": "Si on s'est tous réunis ici,\nc'est parce que tu as proposé ce tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "バトルして　[仲良/なかよ]くなって…\nそれでみんな　ともだちになれたばい！",
+    "french": "On s'est battus, on a sympathisé…\net on est tous devenus amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう…　ジャー[坊/ぼう]くん…。",
+    "french": "Merci… Serpentin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…そうだな　[私/わたし]が\nクヨクヨしていては　[始/はじ]まらないな！",
+    "french": "… C'est vrai, si je me morfonds,\nça ne mènera à rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "みんなの　スーパーヒーロー！！\nアメイジング・ミッチー　ふっかぁつ！！",
+    "french": "Le super-héros de tous !!\nL'incroyable Typ est de retouuur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "やれやれ…。",
+    "french": "Pfff…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　ご[迷惑/めいわく]をおかけいたしました！\nそれでは　あらためまして…。",
+    "french": "Tout le monde, désolé pour le dérangement !\nEt maintenant, reprenons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "『[Ｈ/ヘビ]－[１/ワン]グランプリ』！\n[表彰式/ひょうしょうしき]を　はじめさせていただきます！",
+    "french": "La remise des prix du « Grand Prix S-1 »\nva commencer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[元気/げんき]がでたみたいで　よかったね。",
+    "french": "Tant mieux, il a retrouvé le moral.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーは　やっぱりこうでないとな！",
+    "french": "Typ, c'est comme ça qu'on l'aime !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[優勝/ゆうしょう]チームに\n[優勝/ゆうしょう]カップを[贈与/ぞうよ]させていただきます！",
+    "french": "Nous allons maintenant remettre\nla coupe à l'équipe gagnante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あなた[方/がた]が　ヘビ[妖怪業界/ようかいぎょうかい]のナンバーワンです！\nおめでとうございます！",
+    "french": "Vous êtes les numéros un du monde des Yo-kai serpents !\nFélicitations !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "みんなでナンバーワンたい！\nやったぁ！",
+    "french": "On est tous numéro un !\nOuais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たちも　ヘビ[妖怪業界/ようかいぎょうかい]のナンバーワン…。",
+    "french": "Nous aussi, numéros un du monde des Yo-kai serpents…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "では！　つづきまして\n[優勝者/ゆうしょうしゃ]インタビューを　[行/おこな]いたいと[思/おも]いますが…。",
+    "french": "Bien ! Nous allons maintenant\npasser à l'interview des vainqueurs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　ここはジャー[坊/ぼう]でしょ！",
+    "french": "Bien sûr, c'est Serpentin qui s'y colle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ…　この[場/ば]を[借/か]りて\nオームタのこと　[紹介/しょうかい]してもよか…？",
+    "french": "Alors… je peux en profiter\npour vous présenter Ômuta… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ええ！　もちろんですとも！",
+    "french": "Oui ! Bien sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\nそれじゃあ　いくばい！",
+    "french": "Merci !\nAlors, c'est parti !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ぼくはジャー[坊/ぼう]！\nオームタからやってきた　オームタの[守/まも]り[神/がみ]ばい！",
+    "french": "Je suis Serpentin !\nLe dieu protecteur d'Ômuta, venu d'Ômuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "オームタは　[歴史/れきし]ある[炭鉱/たんこう]の[町/まち]！\n[炭鉱/たんこう]や[港/みなと]が　[世界遺産/せかいいさん]になっとると！",
+    "french": "Ômuta est une ville minière pleine d'histoire !\nSes mines et son port sont classés au patrimoine mondial !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "もうひとつのシンボルは　[大蛇山/だいじゃやま]まつり！\n[大/おお]きな[山車/だし]の[走/はし]る　[迫力満点/はくりょくまんてん]のお[祭/まつ]りばい！",
+    "french": "Son autre symbole, c'est le festival du Daijayama !\nUne fête impressionnante où roulent d'immenses chars !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "みんなも　オームタに[遊/あそ]びに[来/こ]んね！！\nみんなで[歓迎/かんげい]するばい！",
+    "french": "Venez tous vous amuser à Ômuta !!\nOn vous accueillera avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ナイスな[紹介/しょうかい]だったぞ　ジャー[坊/ぼう]くん！\nオームタに[行/い]きたくなったな！",
+    "french": "Super présentation, Serpentin !\nÇa donne envie d'aller à Ômuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "えへへ\nそう[言/い]ってもらえると　テレるばい…！",
+    "french": "Hé hé…\nQuand on me dit ça, je suis tout gêné… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！　みんなに　コレをわたしておくばい！",
+    "french": "Ah oui ! Je vous donne ça, à tous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "え！？　いいの！？",
+    "french": "Hein ?! C'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ぼくらは　もうとっくに　ともだちばい！\nいつでも　[呼/よ]んでくれんね！",
+    "french": "On est amis depuis longtemps !\nAppelez-moi quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　ありがたくもらっておくね！",
+    "french": "Alors, merci, je le prends avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "あー　[楽/たの]しかった！\nジャー[坊/ぼう]　また[会/あ]おうね！",
+    "french": "Ah, c'était trop bien !\nSerpentin, à bientôt !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "うん！\n[呼/よ]ばれたら　まっさきに[飛/と]んでくるけんね！",
+    "french": "Oui !\nSi vous m'appelez, j'accourrai le premier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "それではこれにて　ヘビ[妖怪/ようかい]の[夢/ゆめ]の[祭典/さいてん]\n『[Ｈ/ヘビ]－[１/ワン]グランプリ』は[閉幕/へいまく]です！",
+    "french": "Ainsi se termine la grande fête des Yo-kai serpents,\nle « Grand Prix S-1 » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "それではみなさん　さようなら！\nおうちに[帰/かえ]るまでが『[Ｈ/ヘビ]－[１/ワン]グランプリ』ですよ！",
+    "french": "Au revoir, tout le monde !\nLe « Grand Prix S-1 » dure jusqu'à votre retour à la maison !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "オームタのこと　よろしくば～い！！",
+    "french": "Pensez à Ômuta !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3400.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "そこのひと！\nぼくのことば　[助/たす]けてくれん？",
+    "french": "Hé, toi !\nTu veux bien m'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　その[前/まえ]に\n[自己紹介/じこしょうかい]ば　せんといかんね！",
+    "french": "Ah ! Avant ça,\nil faut que je me présente !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぼくは　ジャー[坊/ぼう]！\nオームタっていう[所/ところ]から[来/き]た　[大蛇/だいじゃ]の[化身/けしん]ばい！",
+    "french": "Je suis Serpentin !\nL'incarnation d'un grand serpent, venu d'un endroit appelé Ômuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オームタを　いろんな[人/ひと]に[知/し]ってもらって\nオームタを[盛/も]り[上/あ]げるのが　ぼくの[役目/やくめ]たい！",
+    "french": "Faire connaître Ômuta à plein de gens\net lui donner de l'éclat, c'est mon rôle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "それで　[大蛇/だいじゃ]ともだちのオロチに　さそわれて\n『[Ｈ/ヘビ]－[１/ワン]グランプリ』って[大会/たいかい]に[出/で]ることにしたとたい。",
+    "french": "Alors, mon ami serpent Octorgone m'a invité\nà participer à un tournoi appelé « Grand Prix S-1 ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "その[大会/たいかい]で[優勝/ゆうしょう]すれば　オームタに\nもっともっと　みんなが[来/き]てくれるはずばい！",
+    "french": "Si je gagne ce tournoi, encore plus de gens\nviendront sûrement à Ômuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "でもそれで　ちょっと[困/こま]ったことがあるったい…。\nよかったら　[相談/そうだん]に[乗/の]ってくれんね？",
+    "french": "Mais il y a un petit problème…\nTu veux bien m'aider, si ça ne te dérange pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "よかった～　[助/たす]かったばい！",
+    "french": "Ouf, tu me sauves !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は…　『[Ｈ/ヘビ]－[１/ワン]グランプリ』の\n[会場/かいじょう]の[場所/ばしょ]が　[分/わ]からんとたい…。",
+    "french": "En fait… je ne sais pas où se trouve\nle lieu du « Grand Prix S-1 »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "『さくら[第二中学校/だいにちゅうがっこう]』って\nどこにあるか　[教/おし]えてばい！",
+    "french": "Dis-moi où se trouve\nle « collège Sakura » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それなら　そこのゲートをくぐって\nまっすぐ[行/い]けば　つくはずだよ。",
+    "french": "Il suffit de passer cette grille\net d'aller tout droit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それなら　そこのゲートをくぐって\nまっすぐ[行/い]くといいわ。",
+    "french": "Passe cette grille\net va tout droit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "それなら　そこのゲートをくぐって\nまっすぐ[進/すす]めば　つくはずだよ。",
+    "french": "Passe cette grille et continue tout droit,\ntu devrais y arriver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "それなら　そこのゲートをくぐって\nまっすぐ[行/い]けば　[大丈夫/だいじょうぶ]だ！",
+    "french": "Passe cette grille\net va tout droit, ça ira !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\nさっそく[行/い]ってみるたい！",
+    "french": "Merci !\nJ'y vais tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "『[Ｈ/ヘビ]－[１/ワン]グランプリ』で\nオームタのいいとこ　[広/ひろ]めてくるばい！",
+    "french": "Je vais faire connaître les bons côtés d'Ômuta\nau « Grand Prix S-1 » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[大会/たいかい]は　[CR2][中学校/ちゅうがっこう]の[体育館/たいいくかん][C]でやるげな！\nよかなら　[見/み]に[来/こ]んね！",
+    "french": "Le tournoi a lieu dans le [CR2]gymnase du collège[C] !\nSi tu veux, viens voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』かあ～\n[面白/おもしろ]そうだし　ちょっと[行/い]ってみようかな？）",
+    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air amusant, je vais peut-être y faire un tour ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』…\n[面白/おもしろ]そうだし　[様子/ようす]を[見/み]にいってみようかな？）",
+    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air amusant, je vais peut-être aller voir ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』かぁ…\nちょっと　[様子/ようす]を[見/み]にいってみようかな）",
+    "french": "(Le « Grand Prix S-1 »…\nJe vais peut-être aller jeter un œil.)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』…\nちょっと[気/き]になるかも…）",
+    "french": "(Le « Grand Prix S-1 »…\nÇa m'intrigue un peu…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』か…\n[面白/おもしろ]そうだな！　ちょっと[見/み]にいってみよう！）",
+    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air amusant ! Je vais aller voir !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』か…\nなんかおもしろそうだから　[行/い]ってみようかな！）",
+    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air sympa, je vais peut-être y aller !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そっかぁ…\nいそがしかなら　しょんなかね…。",
+    "french": "Ah bon…\nSi t'es occupé, tant pis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "キュピーン！　[運命/うんめい]を[感/かん]じたよ！\nきみたちが　１[回戦/かいせん]の[相手/あいて]だね！",
+    "french": "Ding ! J'ai senti le destin !\nC'est vous, nos adversaires du premier tour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ボクたち『[幸運/こううん]のニョロロンズ』に[勝/か]てるかな？\nそれじゃ　さっそくバトルしようか！<SEL0001/0/1>",
+    "french": "Pourrez-vous battre les « Ondulants de la chance » ?\nAlors, on se bat tout de suite ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そうこなくっちゃ！\nじゃあ　いくよ～！",
+    "french": "C'est ce que je voulais entendre !\nAllez, c'est parti !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "わかったよ。\nもうちょっと　[待/ま]つね～。",
+    "french": "D'accord.\nOn va attendre encore un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチ[使/つか]いに　ジャー[坊/ぼう]か…。\n[相手/あいて]にとって[不足/ふそく]なしだな。",
+    "french": "Un porteur de Watch et Serpentin…\nDes adversaires à ma mesure.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "では　さっそく２[回戦/かいせん]をはじめよう。\n[準備/じゅんび]はいいか？<SEL0001/0/1>",
+    "french": "Alors commençons tout de suite le deuxième tour.\nVous êtes prêts ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "チーム『[ＯＲＯＣＨＩ/オロチ][隊/たい]』…　[参/まい]る！",
+    "french": "L'équipe « Escadron Octorgone »… en garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうか。\n[準備/じゅんび]ができたら[声/こえ]をかけてくれ。",
+    "french": "Je vois.\nQuand vous serez prêts, adressez-vous à moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ジャー[坊/ぼう]　それにウォッチ[使/つか]いたち。\nここまで[勝/か]ち[上/あ]がってくると[信/しん]じていたぞ。",
+    "french": "Serpentin, et vous, porteurs de Watch.\nJe savais que vous arriveriez jusqu'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決勝戦/けっしょうせん]は　シャドウサイドの[姿/すがた]で[相手/あいて]をしよう。\nお[前/まえ]たちの[準備/じゅんび]はいいか？<SEL0001/0/1>",
+    "french": "Pour la finale, je vous affronterai sous ma forme Crépusculaire.\nVous êtes prêts ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "では　はじめよう。\n[Ｈ－１/ヘビワン]グランプリの[優勝者/ゆうしょうしゃ]を[決/き]める[戦/たたか]いを！",
+    "french": "Alors commençons.\nLe combat qui désignera le vainqueur du Grand Prix S-1 !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうか…。\n[準備/じゅんび]ができたら　[決勝戦/けっしょうせん]をはじめよう。",
+    "french": "Je vois…\nQuand vous serez prêts, nous commencerons la finale.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "（なんか　[様子/ようす]がへんかも…\n[声/こえ]をかけてみようかな？）<SEL0001/0/1>",
+    "french": "(Il a l'air bizarre…\nJe vais peut-être lui parler ?)<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "（すごく[落/お]ち[込/こ]んじゃってる…\n[声/こえ]をかけてみようかな？）<SEL0001/0/1>",
+    "french": "(Il est complètement abattu…\nJe vais peut-être lui parler ?)<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（まったく　いつまで[落/お]ち[込/こ]んでるんだか…\n[嫌/いや]な[予感/よかん]がするけど　[声/こえ]をかけようかな…）<SEL0001/0/1>",
+    "french": "(Franchement, jusqu'à quand il va déprimer…\nJ'ai un mauvais pressentiment, mais je lui parle ?)<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "（なんだろう　[胸騒/むなさわ]ぎがする…\n[声/こえ]をかけてみようかな）<SEL0001/0/1>",
+    "french": "(Je ne sais pas pourquoi, j'ai un pressentiment…\nJe vais peut-être lui parler.)<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "（なんだか　ミッチーらしくないなぁ…\n[声/こえ]をかけてあげようか）<SEL0001/0/1>",
+    "french": "(Ça ne ressemble pas à Typ…\nJe devrais lui parler.)<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "（こんなに[落/お]ち[込/こ]むなんて…\n[声/こえ]をかけてあげようかな）<SEL0001/0/1>",
+    "french": "(Être aussi déprimé…\nJe vais peut-être lui parler.)<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "（もう[少/すこ]し　[時間/じかん]をおこう…）",
+    "french": "(Laissons-lui encore un peu de temps…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3650.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ボクらに[勝/か]つなんてすごいね！\nきっといいことあるよ！",
+    "french": "Vous nous avez battus, bravo !\nIl va sûrement vous arriver des choses bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\nいい[戦/たたか]いやったばい！",
+    "french": "Merci !\nC'était un bon combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "２[回戦/かいせん]も　がんばってね！\n[応援/おうえん]してるよ～。",
+    "french": "Bon courage pour le deuxième tour !\nOn vous encourage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オームタのみんなにも\n[見/み]せてやりたかったばい！",
+    "french": "J'aurais voulu montrer ça\nà tout le monde à Ômuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[負/ま]けるとは　[無念/むねん]…。",
+    "french": "Perdre… quel regret…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だが　いい[勝負/しょうぶ]だったぜッ！\n[悔/く]いはないッ！",
+    "french": "Mais c'était un bon combat !\nAucun regret !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]な[戦/たたか]いだった。\n[次/つぎ]は[決勝/けっしょう]だ…　[必/かなら]ず[勝/か]てよ。",
+    "french": "Superbe combat.\nProchaine étape, la finale… Gagnez, quoi qu'il arrive.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3820.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[負/ま]けてしまったか…。",
+    "french": "J'ai perdu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "シャドウのオロチも[強/つよ]か～～！\nさすが　ぼくのともだちばい！",
+    "french": "Octorgone en forme Crépusculaire aussi est trop fort !\nC'est bien mon ami !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も[満足/まんぞく]のいく[戦/たたか]いができた。\nありがとう　ジャー[坊/ぼう]。",
+    "french": "J'ai pu livrer un combat satisfaisant.\nMerci, Serpentin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーとも[戦/たたか]えるとか\nうれしか～～！",
+    "french": "Se battre contre Typ aussi,\nc'est trop bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーのわがままに\nつきあわせて　ゴメンね…！",
+    "french": "Désolée qu'on vous ait embarqués\ndans les caprices de Typ… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "くぅ…　[勝負/しょうぶ]ありです…！",
+    "french": "Ugh… J'ai perdu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "エキシ『ヘビ』ション・マッチ\n[終/お]わったばい！",
+    "french": "Le match d'exhibi-serpent\nest terminé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_3850.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

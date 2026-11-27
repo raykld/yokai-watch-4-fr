@@ -1,0 +1,981 @@
+[
+  {
+    "source": "やっぱり…　[妖怪/ようかい]のしわざだったのね。\nでも　なんだか[様子/ようす]がヘンかも…？",
+    "french": "Je le savais… C'était un coup de Yo-kai.\nMais il a l'air bizarre… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり！　ジンタのしわざだったのね。\nでも　[雰囲気/ふんいき]が[前/まえ]と[変/か]わってるような…。",
+    "french": "Je le savais ! C'était Morgan'ique.\nMais il n'a plus la même allure qu'avant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あなたハ　どんな[内臓/ないぞう]　が　[好/す]き　デスか？<TALK_SEL1515>",
+    "french": "Quel organe\npréfères-tu ?<TALK_SEL1515>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　[胃/い]かな。",
+    "french": "Hmm… L'estomac, je dirais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[胃/い]…　[胃/い]！\nイイ！　[胃/い]！　イイ[胃/い]！",
+    "french": "L'estomac… L'estomac !\nÇa m'estomaque ! L'estomac ! Superbe estomac !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "……あなたに　コレ　あげます。",
+    "french": "…… Je te donne\nceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "これは　ちょっと…。",
+    "french": "Ça, euh…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　いらないから！",
+    "french": "Non, non, j'en veux pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ボクが　[人体/じんたい][模型/もけい]　だから…\n[受/う]け[取/と]れない　デスか？",
+    "french": "C'est parce que je suis\nun mannequin anatomique… que tu refuses ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "え！？　えっと　その…。",
+    "french": "Hein ?! Euh, c'est que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[何/なん]でそうなるワケ！？",
+    "french": "Hein ? Pourquoi tu dis ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[人体模型/じんたいもけい]でも　[受/う]け[入/い]れて　ホシイ…。\nボクのことを　[好/す]きに　なって　ホシイ…！",
+    "french": "Même si je suis un mannequin anatomique, je veux être accepté…\nJe veux que tu m'aimes… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[愛/あい]…　ハート…　ホシイ…。\nお[前/まえ]の　[心臓/しんぞう]　を　ヨコセ…！！",
+    "french": "L'amour… Un cœur… Je le veux…\nDonne-moi… ton cœur… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "か　[肝臓/かんぞう]です！",
+    "french": "Le… le foie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "か　[肝臓/かんぞう]だよ！",
+    "french": "Le… le foie, voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[肝臓/かんぞう]…　[肝臓/かんぞう]…。\n[飲/の]みすぎは　[肝臓/かんぞう]に　いカンゾウ。",
+    "french": "Le foie… Le foie…\nTrop boire, c'est une vraie foie-lie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "……。\nコレ　あなたに　あげます。",
+    "french": "……\nJe te donne ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "う　うーん…　エンリョしておくね…。",
+    "french": "Eu… euh… Non merci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うん　エンリョしておく！",
+    "french": "Oui, non merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そんな……。",
+    "french": "Comment ça……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "どうして　[受/う]けとらない？\nボクが　キライ　ですか？",
+    "french": "Pourquoi tu refuses ?\nTu ne m'aimes pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうじゃなくて…。",
+    "french": "C… ce n'est pas ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうじゃないけど…。",
+    "french": "C… c'est pas ça, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ボク　ボクは…\nボクを　スキになって　ホシイ…！",
+    "french": "Je… je…\nje veux que tu m'aimes… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[愛/あい]…　ハートが　ホシイ…。\nオマエの　ハート　よ　こ　せ！",
+    "french": "L'amour… Un cœur… Je le veux…\nTon cœur… Donne-le-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　[腸/ちょう]かな。",
+    "french": "Euh… L'intestin, je dirais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ん～…　[腸/ちょう]かな。",
+    "french": "Hmm… L'intestin, je dirais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[腸/ちょう]…　[腸/ちょう]…　いいカンジ…。　\n[腸/ちょう]！　[腸/ちょう]！　[腸/ちょう]！　イイ[感/かん]じですネ！",
+    "french": "L'intestin… L'intestin… Très bien…\nIntestin ! Intestin ! C'est intes-tinctivement bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "……これ　あげます。",
+    "french": "…… Je te donne ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "き　[気持/きも]ちだけもらうね…。",
+    "french": "M… merci, mais l'intention suffit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ごめん　いらないわ…。",
+    "french": "Désolée, j'en veux pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[腸/ちょう]　[腸/ちょう]　[腸/ちょう]　よくないカンジ…。\n[人体/じんたい][模型/もけい]だから　[受/う]け[入/い]れてもらえナイ…。",
+    "french": "Intestin, intestin… pas bien du tout…\nComme je suis un mannequin anatomique, on ne m'accepte pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　そういう[問題/もんだい]じゃ…。",
+    "french": "Hmm… Ce n'est pas le problème…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　[別/べつ]に　そういう[問題/もんだい]じゃなくて…。",
+    "french": "Hmm… Ce n'est pas vraiment le problème…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "どうして　どうして…\n[愛/あい]が…　ハートが　ホシイだけナノニ…。",
+    "french": "Pourquoi, pourquoi…\nJe veux juste de l'amour… un cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ハート…　[心臓/しんぞう]…　ヨコセ……！！",
+    "french": "Un cœur… Le cœur… Donne-le-moi……!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "だ　[大丈夫/だいじょうぶ]！？",
+    "french": "Ç… ça va ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[倒/たお]せてよかったけど…\nどうしてジンタは　また[暴/あば]れたんだろう…。",
+    "french": "Heureusement qu'on l'a vaincu…\nmais pourquoi Morgan'ique s'est encore déchaîné ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "み　みんな！\nこの[妖怪/ようかい]　なにか[言/い]ってるみたい…！",
+    "french": "T… tout le monde !\nCe Yo-kai a l'air de dire quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ボ…の　……ト…。",
+    "french": "Mon… …œ…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ボクの…　ハートが……。",
+    "french": "Mon… cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…[CR2]ハート[C]？",
+    "french": "… Son [CR2]cœur[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ジンタのハートって　もしかして\n[CG2][心臓/しんぞう][C]のパーツかな。",
+    "french": "Le cœur de Morgan'ique, ce serait\nla pièce de son [CG2]cœur[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "どういうこと？\nさっきのバトルで　なくしちゃったとか？",
+    "french": "Comment ça ?\nIl l'a perdue pendant le combat ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ハートがないと…　ボクは……。",
+    "french": "Sans mon cœur…\nje…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[困/こま]ってるみたいだし\n[心臓/しんぞう]を　さがしてあげよう？",
+    "french": "Il a l'air embêté.\nOn l'aide à chercher son cœur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "で　でも　また[暴/あば]れ[出/だ]したりしないかな？",
+    "french": "M… mais il ne va pas\nse déchaîner de nouveau ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さっきのバトルで　すこし[落/お]ちついてるだろうし\nしばらくは　[大丈夫/だいじょうぶ]だと[思/おも]うよ。",
+    "french": "Le combat l'a un peu calmé,\nalors pour un moment, ça devrait aller.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "むしろ　[落/お]ちついている[今/いま]こそ\n[話/はなし]を[聞/き]くチャンスかもしれない。",
+    "french": "Au contraire, c'est justement maintenant qu'il est calme\nqu'on a une chance de lui parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…それに　ハートがないと\n[動/うご]けないみたい。",
+    "french": "… Et puis, sans son cœur,\nil n'a pas l'air de pouvoir bouger.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そ…　それなら　はやく[心臓/しんぞう]をさがしにいこう。\nきっと　この[近/ちか]くにあるはずだよね。",
+    "french": "A… alors allons vite chercher son cœur.\nIl doit être tout près.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ボクのハートを　[見/み]つけてくれて\nありがとうございました…！",
+    "french": "Merci d'avoir retrouvé\nmon cœur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もう　また[騒/さわ]ぎをおこして！\n[今度/こんど]は　どうしちゃったのよ。",
+    "french": "Encore toi qui sèmes la pagaille !\nQu'est-ce qui t'est arrivé, cette fois ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[理由/りゆう]によっては　[本気/ほんき]で[怒/おこ]るからな！",
+    "french": "Selon ta raison, je vais me fâcher pour de bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ご　ごめんなさい！\n[自分/じぶん]で[自分/じぶん]を　[抑/おさ]えきれなくなっちゃったんです！",
+    "french": "P… pardon !\nJe n'arrivais plus à me contrôler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ボクは　[一途/いちず]で[有名/ゆうめい]な[人体模型/じんたいもけい]ですけど\nとつぜん　[誰/だれ]かに[好/す]きになってもらいたくなって…。",
+    "french": "Je suis un mannequin anatomique réputé pour sa fidélité,\nmais d'un coup, j'ai eu envie que quelqu'un m'aime…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　[手当/てあ]たりしだいに[女/おんな]の[子/こ]に[声/こえ]をかけて\nボクの[内臓/ないぞう]を[渡/わた]したくなっただけなんです！！",
+    "french": "J'avais juste envie d'aborder toutes les filles\net de leur offrir mes organes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ええ～っ！　[一途/いちず]な[人体模型/じんたいもけい]とか\n[女/おんな]の[子/こ]にモテたい[人体模型/じんたいもけい]なんて　[聞/き]いたことないよ！",
+    "french": "Quoi ?! Un mannequin anatomique fidèle, un mannequin\nqui veut plaire aux filles… J'ai jamais entendu ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[内臓/ないぞう]をあげても　[怖/こわ]がらせちゃうだけだし\n[質問/しつもん]も　なんか[気持/きも]ち[悪/わる]いって！",
+    "french": "Offrir tes organes, ça fait juste peur,\net ta question, elle est franchement glauque !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そうだよ！　[好/す]きな[内臓/ないぞう]とか　ビミョーすぎ！\n<NAME_FUMI_8888>ちゃんも　イヤだったよね！？",
+    "french": "Exactement ! L'organe préféré, c'est trop chelou !\nÇa t'a dérangée, toi aussi, <NAME_FUMI_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ウッ！　そんな[風/ふう]に[言/い]われると\nプラスチックの[心臓/しんぞう]も　パキッと[割/わ]れそうです…。",
+    "french": "Aïe ! Quand on me dit ça,\nmon cœur en plastique est près de se fendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "どうせ　どうせボクなんて…\n[誰/だれ]にも[愛/あい]されない　ちっぽけな[人体模型/じんたいもけい]なんだ！",
+    "french": "De toute façon, de toute façon, je ne suis…\nqu'un minable mannequin anatomique que personne n'aime !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "な　なんかすっごく[落/お]ち[込/こ]んじゃった…。",
+    "french": "Il… il a l'air complètement abattu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　「[一途/いちず]な[人体模型/じんたいもけい]」って[言/い]ってたけど\nまだ　マナミちゃんのことが[好/す]きなの？",
+    "french": "Dis, tu as dit « mannequin anatomique fidèle »…\nTu es toujours amoureux de Maud ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[当/あ]たり[前/まえ]ですよ！　\nマナミさんへの[想/おも]いは　ホンモノなんです！",
+    "french": "Évidemment !\nMes sentiments pour Maud sont sincères !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なら[何/なん]で　[手当/てあ]たりしだい　[女/おんな]の[子/こ]に[声/こえ]かけたの？\nぜんっぜん　[一途/いちず]な[行動/こうどう]じゃないでしょ！",
+    "french": "Alors pourquoi tu as abordé toutes les filles ?\nC'est pas du tout fidèle, ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ジンタが[本来/ほんらい]ならとらない[行動/こうどう]をしたってことは\n[黒/くろ]い[矢/や]のときみたいに　[何/なに]かあったんじゃないか？",
+    "french": "Si Morgan'ique a fait quelque chose qu'il ne ferait pas normalement,\nil s'est peut-être passé un truc, comme avec la flèche noire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！　[思/おも]い…　[出/だ]しました！",
+    "french": "Mais oui ! Ça me… revient !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[空/そら]を[見上/みあ]げて　マナミさんのことを[考/かんが]えていたら…\n[変/へん]なものが[見/み]えたんです！",
+    "french": "Je regardais le ciel en pensant à Maud…\net j'ai vu quelque chose de bizarre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[変/へん]なもの？　[人/ひと]の[顔/かお]にみえる[雲/くも]とか？",
+    "french": "Quelque chose de bizarre ?\nUn nuage en forme de visage ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "いいえ…　[CR2][黒/くろ]い[太陽/たいよう][C]です！！",
+    "french": "Non… Un [CR2]soleil noir[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "く…　『[黒/くろ]い[太陽/たいよう]』！？",
+    "french": "Le… le « soleil noir » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ほっ　[他/ほか]になんか[見/み]てないの？\n[黒/くろ]い[太陽/たいよう]をあやつってる　[妖怪/ようかい][的/てき]なのとかさ！",
+    "french": "T… tu n'as rien vu d'autre ?\nGenre un Yo-kai qui contrôle le soleil noir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "すみません　[黒/くろ]い[太陽/たいよう]くらいしか[記憶/きおく]になくて…。",
+    "french": "Désolé, je ne me souviens que du soleil noir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "…あの　みなさん。\n[本当/ほんとう]にご[迷惑/めいわく]をおかけして　すみませんでした。",
+    "french": "… Euh, tout le monde.\nJe suis vraiment désolé pour les ennuis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "みなさんが　ボクのハートを[見/み]つけてくれたおかげで\nちょっぴり　[元気/げんき]がでました。",
+    "french": "Grâce à vous qui avez retrouvé mon cœur,\nj'ai repris un peu de courage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "まるで　[愛/あい]をもらったみたいな…\nとっても[満/み]たされた[気分/きぶん]です！",
+    "french": "C'est comme si on m'avait donné de l'amour…\nJe me sens tout comblé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "えぇ……　[愛/あい]って…。",
+    "french": "Euh…… de l'amour… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "あなたたちには　２[度/ど]も[助/たす]けられました。\nせめてのお[礼/れい]に……。",
+    "french": "Vous m'avez sauvé deux fois.\nAu moins, pour vous remercier……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　もしかして　アークくれるの！？",
+    "french": "Hein ! Tu vas nous donner ton Sésame ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ちがいます！　ボクには　マナミさんという\n[心/こころ]に[決/き]めた[人/ひと]がいるんですよ。",
+    "french": "Non ! Mon cœur est déjà pris :\nil appartient à Maud.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[都合/つごう]のいい[人体模型/じんたいもけい]あつかい　しないでください！\nボク　そんな[安/やす]い[人体模型/じんたいもけい]じゃないんですから。",
+    "french": "Ne me traitez pas comme un mannequin anatomique bien pratique !\nJe ne suis pas un mannequin bon marché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "（うわ…　ひょっとしてこの[妖怪/ようかい]\nけっこう　めんどくさい[性格/せいかく]なのかも？）",
+    "french": "(Ouah… Ce Yo-kai a peut-être\nun caractère franchement pénible…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "これが　ボクの[感謝/かんしゃ]の[気持/きも]ちです！",
+    "french": "Voici l'expression de ma gratitude !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[皆/みな]さんに　[好/す]きだと[言/い]ってもらえた[内臓/ないぞう]…\n[実/じつ]は　ボクの[自慢/じまん]のパーツなんです！",
+    "french": "Les organes que vous avez dit aimer…\nsont en fait mes pièces préférées !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "これって　もう[相思相愛/そうしそうあい]みたいなものですよね！？\nなんだかちょっと　ドキドキしちゃうっていうか…。",
+    "french": "C'est presque comme un amour réciproque, non ?!\nÇa me fait un peu chavirer le cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "キャッ！　なんだか　はずかしくなってきちゃった。\nそれではみなさん　さようなら！",
+    "french": "Kya ! Je commence à être tout gêné.\nSur ce, au revoir, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "な　なんていうか\nちょっと　[個性的/こせいてき]な[妖怪/ようかい]だったね？",
+    "french": "C'était… comment dire…\nun Yo-kai un peu original, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "うん　まあ…　[悪/わる]い[妖怪/ようかい]じゃないんだけど\nもう[騒/さわ]ぎは　[起/お]こしてほしくないよね…。",
+    "french": "Oui, bon… Ce n'est pas un méchant Yo-kai,\nmais j'aimerais qu'il arrête de semer la pagaille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2400.cfg.bin",
+        39
+      ]
+    ]
+  }
+]

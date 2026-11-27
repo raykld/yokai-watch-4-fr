@@ -1,0 +1,506 @@
+[
+  {
+    "source": "チャットは　ひとりプレイのときにも[使/つか]えるけど…\n…それはちょっと　さびしくない？",
+    "french": "Le chat marche aussi quand tu joues seul…\n… mais c'est un peu triste, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        628
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バスターズミッションでの[戦/たたか]い[方/かた]",
+    "french": "Comment combattre en mission Blasters",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        629
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "よし！　お[前/まえ]らに　バスターズミッションの[基本/きほん]を\nイチから　[叩/たた]き[込/こ]んでやろう！！",
+    "french": "Bien ! Je vais vous inculquer les bases\ndes missions Blasters depuis le début !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        630
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "といっても　[基本/きほん]は[CR2]いつものアクションバトル[C]だ！\nこうげき・わざは　いつも[通/どお]りにガンガン[使/つか]え！",
+    "french": "Cela dit, la base, c'est le [CR2]combat d'action habituel[C] !\nAttaques et techniques, utilisez-les comme d'habitude !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        631
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ウォッチャーはいないが　ミッションでも\n[$gaiji_key_all_s200]を[押/お]せば　[操作/そうさ]する[妖怪/ようかい]を[変/か]えられるからな！",
+    "french": "Il n'y a pas de Watcheur, mais en mission aussi,\nappuie sur [$gaiji_key_all_s200] pour changer de Yo-kai contrôlé !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        632
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "だが　ミッションでは　[街/まち]じゅうをパトロールする！\n[CR2][広/ひろ]いフィールドでのバトル[C]は　いつもとは[違/ちが]うぞ！",
+    "french": "Mais en mission, on patrouille dans toute la ville !\nLes [CR2]combats sur un grand terrain[C], c'est différent !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        633
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミッション[中/ちゅう]は　[画面右側/がめんみぎがわ]の[CR2]ミニマップ[C]で\n[自分/じぶん]や[敵/てき]の[位置/いち]を　[常/つね]にチェックしておけよ！",
+    "french": "En mission, surveille toujours ta position et celle des ennemis\nsur la [CR2]mini-carte[C], à droite de l'écran !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        634
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして　ミッションには[CR2][制限時間/せいげんじかん][C]もある！\nタイムアップでも[CR2]ミッション[失敗/しっぱい][C]だ！　[気/き]をつけろ！",
+    "french": "Et les missions ont une [CR2]limite de temps[C] !\nSi le temps est écoulé, c'est l'[CR2]échec de la mission[C] ! Attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        635
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミッション[中/ちゅう]に<CMD_SETTING_RETIRE>を[押/お]せば　カメラの[設定/せってい]や\nそのミッションの　リタイアも[可能/かのう]だ。",
+    "french": "En mission, appuie sur <CMD_SETTING_RETIRE> pour régler la caméra\nou abandonner la mission.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        636
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "リタイアすれば　[途中/とちゅう]でやめることもできるが…\nお[前/まえ]らなら　[CR2][最後/さいご]までやりとげる[C]と[信/しん]じてるぞ！",
+    "french": "En abandonnant, tu peux arrêter en cours de route…\nmais je suis sûr que vous [CR2]irez jusqu'au bout[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        637
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[街/まち]の[中/なか]には　[釜/かま]ゆで[地獄/じごく]から[解/と]き[放/はな]たれて\n[CR2][悪/わる]さをたくらむ[妖怪/ようかい][C]が　ウヨウヨしているぞ！",
+    "french": "La ville grouille de [CR2]Yo-kai malfaisants[C]\nlibérés de Fou'r-naiz qui préparent de mauvais coups !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        640
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "パトロール[中/ちゅう]に　そんな[妖怪/ようかい]を[見/み]つけたら\nガンガンこうげきして　こらしめてしまえ！",
+    "french": "Si tu trouves un de ces Yo-kai pendant la patrouille,\nattaque-le sans relâche et donne-lui une leçon !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        641
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[地獄/じごく]の[妖怪/ようかい]たちを[倒/たお]せば　[CR2][鬼玉/おにだま][C]をポロッと[落/お]とす！\n[鬼玉/おにだま]はいろんなところで[使/つか]うぞ！　[忘/わす]れずに[拾/ひろ]えよ！",
+    "french": "Les Yo-kai des Enfers vaincus laissent tomber des [CR2]Orboss[C] !\nLes Orboss servent un peu partout ! N'oublie pas de les ramasser !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        642
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミッション[中/ちゅう]は　バスターズ[協会/きょうかい]の[全面協力/ぜんめんきょうりょく]によって\nなぜか　[善良/ぜんりょう]な[人間/にんげん]や[妖怪/ようかい]たちは　いなくなってるぞ！",
+    "french": "Pendant les missions, grâce à l'aide totale de l'association des Blasters,\nles humains et Yo-kai inoffensifs ont mystérieusement disparu !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        643
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いいか？　まわりのことなんて　[心配/しんぱい]せずに\n[地獄/じごく]の[妖怪/ようかい]どもを　[CR2]ガンガンぶっ[倒/たお]せ[C]！！",
+    "french": "Compris ? Ne t'occupe pas de ce qui t'entoure,\net [CR2]bats sans pitié[C] les Yo-kai des Enfers !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        644
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "とりつきで　ミッションを[有利/ゆうり]に！",
+    "french": "Prends l'avantage en mission grâce à la possession !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        646
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミッション[中/ちゅう]は　バスターズ[協会/きょうかい]の[全面協力/ぜんめんきょうりょく]によって\nオレたちと　[敵/てき]の[妖怪/ようかい]だけのバトルになるハズだが…",
+    "french": "Pendant les missions, grâce à l'aide totale de l'association des Blasters,\nle combat devrait opposer seulement nous et les Yo-kai ennemis, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        647
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "たまーに　[妖気/ようき]にビンカンな　[CR2][特別/とくべつ]な[人間/にんげん]や[妖怪/ようかい][C]が\nまぎれこんでしまうコトもある…！",
+    "french": "de temps en temps, des [CR2]humains ou Yo-kai spéciaux[C],\nsensibles à l'énergie Yo-kai, se glissent parmi eux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        648
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[協会/きょうかい]の[力/ちから]にも[限界/げんかい]ってモンがあるからな…　[仕方/しかた]ない！\nだが　そんなヤツがいたら　[逆/ぎゃく]に[力/ちから]を[借/か]りてしまえ！",
+    "french": "Même le pouvoir de l'association a ses limites… Tant pis !\nMais si tu en croises un, emprunte-lui plutôt sa force !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        649
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それが　バスターズでの[CR2]『とりつき』[C]だ！！\n[特別/とくべつ]な[人間/にんげん]や[妖怪/ようかい]を[見/み]つけたら　<CMD_GHOST_NPC>でとりつける！",
+    "french": "C'est ça, la [CR2]« possession »[C] chez les Blasters !!\nSi tu trouves un humain ou un Yo-kai spécial, possède-le avec <CMD_GHOST_NPC> !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        650
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "とりつきに[成功/せいこう]すると　そいつ[自身/じしん]を[CR2][操作/そうさ]できる[C]んだ！\n[CR2][特別/とくべつ]な[能力/のうりょく][C]で　ミッションを[有利/ゆうり]に[進/すす]められるぞ！",
+    "french": "Si la possession réussit, tu peux le [CR2]contrôler[C] lui-même !\nSes [CR2]capacités spéciales[C] t'aideront dans ta mission !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        651
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "だが　とりつきは　[CR2][時間/じかん]が[経/た]つと[解除/かいじょ][C]されてしまう…！\n[画面左下/がめんひだりした]の　[CR2][顔/かお]のまわりのゲージ[C]をよーく[見/み]ておけよ！",
+    "french": "Mais la possession [CR2]prend fin au bout d'un moment[C]… !\nSurveille bien la [CR2]jauge autour du visage[C], en bas à gauche de l'écran !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        652
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<CMD_CANCEL_GHOST_NPC>[長押/ながお]しで　[CR2][自分/じぶん]で[解除/かいじょ][C]することもできるぞ！\n[他/ほか]のヤツにとりつきたいときは　[一度/いちど][解除/かいじょ]するんだ！",
+    "french": "Tu peux aussi [CR2]l'arrêter toi-même[C] en maintenant <CMD_CANCEL_GHOST_NPC> !\nPour posséder quelqu'un d'autre, arrête d'abord la possession !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        653
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バスターズでは[出動/しゅつどう]しない　ウォッチャーたちも\n『とりつき』なら　[力/ちから]を[借/か]りることができる！",
+    "french": "Même les Watcheurs, qui ne partent pas en mission chez les Blasters,\npeuvent te prêter leur force grâce à la « possession » !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        654
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ウォッチャーの[力/ちから]を[借/か]りれば　[百人力/ひゃくにんりき]だ！\n[特別/とくべつ]な[人間/にんげん]や[妖怪/ようかい]を[見/み]つけたら　ガンガンとりつけよ！",
+    "french": "Avec la force des Watcheurs, tu vaux cent hommes !\nSi tu trouves un humain ou un Yo-kai spécial, possède-le sans hésiter !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        655
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "このときに[CR2]『[昇天/しょうてん]ゲージ』[C]が[減/へ]っていくんだ！\nゲージがゼロになると[昇天/しょうてん]して　[CR2][戦/たたか]えなくなる[C]ぞ…！",
+    "french": "À ce moment-là, la [CR2]« jauge d'ascension »[C] diminue !\nSi elle tombe à zéro, il monte au ciel et [CR2]ne peut plus combattre[C]… !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        659
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "だが　[完全/かんぜん]に[昇天/しょうてん]する[前/まえ]なら　なんと[助/たす]けられる！！\n[気絶/きぜつ]してるヤツに[近/ちか]づき　<CMD_HELP>で[CR2][蘇生/そせい][C]してやれ！",
+    "french": "Mais tant qu'il n'est pas complètement monté au ciel, on peut le sauver !!\nApproche-toi de celui qui est évanoui et [CR2]ranime-le[C] avec <CMD_HELP> !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        660
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<CMD_HELP>を[押/お]しているあいだ　[昇天/しょうてん]ゲージがたまるぞ！\nゲージが[最大/さいだい]までたまると　そいつは[CR2][復活/ふっかつ][C]できるんだ！",
+    "french": "Tant que tu maintiens <CMD_HELP>, la jauge d'ascension se remplit !\nQuand elle est pleine, il peut [CR2]revenir au combat[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        661
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "メンバー[全員/ぜんいん]が[気絶/きぜつ]か[昇天/しょうてん]すると　[CR2]ミッション[失敗/しっぱい][C]だ！\nその[前/まえ]に[復活/ふっかつ]させて　[CR2][全員/ぜんいん]でクリアを[目指/めざ]す[C]んだ！！",
+    "french": "Si tous les membres s'évanouissent ou montent au ciel, c'est l'[CR2]échec de la mission[C] !\nRanime-les avant et [CR2]vise la réussite tous ensemble[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        662
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "マルチプレイやってて　おとも[妖怪/ようかい]もいないときは\n[昇天/しょうてん]しちゃったら　[何/なに]もできないって[思/おも]うでしょ？",
+    "french": "En multijoueur, sans Yo-kai compagnon,\ntu penses ne plus rien pouvoir faire une fois monté au ciel, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        665
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "でも　そういうときは　[昇天/しょうてん]しても\n[CR2]『ぷらぷら[犬/けん]』[C]っていう　[犬/いぬ]のすがたになれるの。",
+    "french": "Mais dans ce cas, même monté au ciel,\ntu peux prendre la forme d'un chien appelé [CR2]« Chien baladeur »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        666
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "まあ　カンタンにやられる[妖怪/ようかい]なんて\n[犬/いぬ]にでもなってなさい　ってコトじゃない？",
+    "french": "En gros, un Yo-kai qui se fait battre aussi facilement\nn'a qu'à devenir un chien, c'est ça, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        667
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "けど　ぷらぷら[犬/けん]になったら　[戦/たたか]えなくても\n[街/まち]をぷらぷら[歩/ある]きまわれて　[CR2][鬼玉/おにだま]とか[C]は[拾/ひろ]えるみたい。",
+    "french": "Mais en Chien baladeur, même sans pouvoir combattre,\ntu peux te balader en ville et ramasser [CR2]des Orboss, par exemple[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        668
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "すぐに[昇天/しょうてん]しちゃうヒトは　わんわん[吠/ほ]えながら\n[玉/たま]を[追/お]いかけまわしてるのが　お[似合/にあ]いかもね？",
+    "french": "Ceux qui montent au ciel trop vite feraient peut-être mieux\nde courir après des balles en aboyant, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        669
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ビッグボスに　ガチなバトルを[挑/いど]めるミッション…\nそれが[CR2]『ビッグボスミッション』[C]だ！",
+    "french": "La mission où l'on peut défier pour de vrai un Big Boss…\nc'est la [CR2]« mission Big Boss »[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        671
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[最初/さいしょ]に[戦/たたか]える『ノーマル』のボスを[倒/たお]せば\nさらに[強/つよ]くなった[CR2]『[超/ちょう]モード』[C]に　[挑戦/ちょうせん]できるぞ！",
+    "french": "Si tu bats le boss « Normal » du premier combat,\ntu peux défier le [CR2]« mode Super »[C], encore plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        672
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ただし　ノーマルと[超/ちょう]モードでは　[CR2]レベル[制限/せいげん][C]がある！\n[Ｂ/バスターズ]レベルが[高/たか]すぎると　[一定/いってい]のレベルに[下/さ]げられるぞ！",
+    "french": "Mais en Normal et en mode Super, il y a une [CR2]limite de niveau[C] !\nSi ton niveau Blasters est trop élevé, il est ramené à un certain niveau !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        673
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "こちらが[強/つよ]すぎても　ガチな[勝負/しょうぶ]はできんからな！\nまあ　[制限/せいげん]されるくらいに　[強/つよ]くなれってコトだ！",
+    "french": "Si on est trop forts, ce n'est plus un vrai combat !\nBref, deviens assez fort pour être limité !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        674
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして…　お[前/まえ]らが　もし[超/ちょう]モードも[倒/たお]せたら…\n[最強最悪/さいきょうさいあく]の[CR2]『[極/ごく]モード』[C]ミッションが　ついに[解禁/かいきん]だ！",
+    "french": "Et… si vous arrivez aussi à battre le mode Super…\nles missions du [CR2]« mode Ultra »[C], les plus redoutables, seront enfin débloquées !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        675
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[挑戦/ちょうせん]するには[CG2]『[Ｂ/ビー][極玉/ごくだま]』[C]が[必要/ひつよう]にはなるが…\nお[前/まえ]らもボスも[制限/せいげん]ナシの　[真/しん]の[最強決定戦/さいきょうけっていせん]だぞ！！",
+    "french": "Il te faudra un [CG2]« Orbe Ultra B »[C] pour les défier…\nmais c'est un vrai duel au sommet, sans limite ni pour vous ni pour le boss !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        676
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして　[CR2]ボスが[落/お]とす[素材/そざい][C]を[使/つか]えば　[特定/とくてい]の[種族/しゅぞく]への\nダメージがアップする[武器/ぶき]を　[超強化/ちょうきょうか]できる！",
+    "french": "Et avec les [CR2]matériaux que laissent les boss[C], tu peux énormément renforcer\nles armes qui infligent plus de dégâts à certaines tribus !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        677
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[Ｂ/バスターズ]レベルを[上/あ]げまくるのもいいが　ビッグボスを[倒/たお]して\nガンガン[武器/ぶき]を[作/つく]るのも　[最強/さいきょう]への[道/みち]のひとつだぞ！",
+    "french": "Monter à fond son niveau Blasters, c'est bien, mais battre des Big Boss\npour fabriquer plein d'armes, c'est aussi un chemin vers la toute-puissance !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        678
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

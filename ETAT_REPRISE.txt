@@ -1,0 +1,176 @@
+TRADUCTION INTÉGRALE YO-KAI WATCH 4 FR — EN COURS
+Mise à jour : 26 novembre 2026
+
+OBJECTIF ACTIF
+L'utilisateur veut le jeu à 100 % en français, pas seulement quelques lots.
+Il a demandé pourquoi l'assistant ne traduisait pas lui-même : les nouvelles
+traductions sont donc rédigées directement par l'assistant, sans moteur local.
+Ollama a seulement été essayé sur trois phrases ; aucune de ces sorties n'est
+dans les livrables. Ne pas reprendre une traduction automatique silencieuse.
+
+BASE DE TRAVAIL
+Les archives text_jp.cpk, text_all.cpk et text.cpk ont été extraites sous
+travail/corpus/. Les corpus japonais de text_jp et text_all sont identiques.
+Le corpus principal compte 2 316 fichiers et 34 807 chaînes.
+corpus_fr.py index lit les originaux et superpose le patch existant quand les
+références concordent. Deux fichiers de ce patch ont des références invalides :
+ev01_7500.cfg.bin et ev20_4810.cfg.bin ; leurs deux répliques respectives ont été
+retraduites, et les fichiers reconstruits depuis les originaux valides.
+
+SOURCES DE VÉRITÉ
+traduction_manuelle/*.json : paires source/français rédigées directement.
+travail/francais/corpus.json : texte original, français existant, provenance.
+travail/francais/a_traduire.json : liste dédupliquée du japonais restant.
+travail/francais/avancement.json : compteurs courants.
+Les fichiers lot*_fr.txt sont des brouillons de saisie. Les corrections finales
+peuvent être seulement dans traduction_manuelle/*.json : ne pas les écraser
+en réimportant aveuglément ces brouillons.
+
+CONSTRUCTION
+python -X utf8 corpus_fr.py build
+Crée livrables/YW4-FR-traduction-en-cours.zip (complément au patch existant).
+Vérifie les balises, l'identité des sources, la relecture structurelle de chaque
+fichier reconstruit et l'intégrité du ZIP. Ne modifie pas le jeu installé.
+Une même source exacte peut être réutilisée à plusieurs endroits : contrôler
+les contextes si une traduction nécessite un genre ou un ton particulier.
+
+AVANCEMENT À CETTE ÉTAPE
+855 traductions distinctes rédigées/récupérées ; 878 occurrences dans 76 fichiers.
+Événements ev05_* : aucun japonais restant dans les 46 fichiers (687 chaînes,
+y compris le français préexistant et les chaînes sans texte japonais).
+Le chapitre 5 n'est pas encore testé visuellement en jeu.
+Chapitre 6 : traduction commencée, jusqu'à ev06_0500 inclus.
+Restent 18 351 textes distincts contenant du japonais dans le périmètre étudié.
+Ce n'est PAS une mesure de couverture complète : l'anglais existant doit être
+audité, ainsi que les textes d'images, interfaces graphiques et contenus DLC.
+
+TERMINOLOGIE RÉCUPÉRÉE DU PATCH
+イナホ = Ariane ; 未空イナホ = Ariane Célestin ; ＵＳＡピョン = Usapyon.
+洞潔 = Yoros ; 酒呑童子 = Sodartha ; フクロウ = Owl ; 朱夏 = Kaïa.
+麒麟 = Kyryn ; フウくん = Démoni ; ライちゃん = Onirick.
+土蜘蛛 = Arachnus ; 大ガマ = Crapop ; オロチ = Octorgone ; キュウビ = Kyubi.
+蛇王カイラ = Ananta ; 風神 = Ventonile ; 雷神 = Élecrick.
+ひも爺 = Granpapéti ; マナミ = Maud ; ミッチー = Typ (variante Triptyk à vérifier).
+ジーたん = Junyor (correspondance avec « ジーたん？ » dans le patch).
+おおもり山 = Mont Sylvestre ; さくらニュータウン = Hauts de Granval.
+龍見川端 = Émerade ; 新元町商店街 = Quartier d'Excellence.
+Vérifier la terminologie des passages précédents et les appellations scolaires :
+le patch dit « Lycée » pour un collège ; les nouveaux dialogues disent collège.
+
+SUITE
+Continuer les événements ev06_* depuis la file a_traduire.json, scène entière
+par scène entière, puis les chapitres suivants, les quêtes et les dialogues de
+carte. Le texte principal, les noms et les menus restent dans la même file.
+Vérifier l'anglais résiduel et les balises perdues dans le patch préexistant.
+Préparer ensuite un test en jeu avec sauvegarde/restauration du patch installé.
+Ne jamais annoncer « 100 % » en se fondant uniquement sur l'absence de japonais.
+
+--- 26/11/2026 ---
+- Test en jeu réussi (ev01_0100 / ev01_0250) : accents, œ, « », tiret long et lignes plus longues que le japonais s'affichent. Captures : livrables/test-en-jeu/.
+- Règle du pipeline : une ligne déjà traduite par l'autre équipe est gardée. Nos traductions ne comblent que les lignes encore en japonais, sauf si la correction porte "remplacer_equipe": true (cas d'une vraie faute). Comparaison : python -X utf8 travail/comparer_equipe.py
+- Zip installé dans C:\Games\YW4 Recomp\mods\contents (68 fichiers). Les 8 fichiers remplacés sont sauvegardés dans livrables/sauvegarde-mods-avant-installation/.
+- Chapitre 6 terminé (ev06_* : plus de japonais). 463 nouvelles traductions dans traduction_manuelle/0010 à 0015-chapitre06.json.
+  Brouillons de saisie : travail/brouillons/ch06_a à f.txt ; conversion : python -X utf8 travail/ajouter_lot.py <brouillon> <json>.
+  Contexte d'une scène : python -X utf8 travail/voir_scenes.py ev07_0100 ...
+- Noms choisis : 姫乃アヤメ = Iris Hime (comme le menu de vote ; chara_text de l'équipe dit « Isabelle », à harmoniser),
+  ヒメアヤ = Hime-Iris, 女郎蜘蛛 = Inamygal, ゲンブ法典斧 = Hache abîmale (l'équipe écrit « Hâche »), 玄武 = Genbu,
+  宝剣殿 = pavillon de l'épée, ハルヤ = Antony (Antony Sakami), 有星 = Arihoshi, 月浪 = Tsukinami, 天野 = Adams.
+- Longueur : lignes gardées à 64 caractères max (le test en jeu passe à ~62).
+- Zip réinstallé : 117 fichiers dans mods ; 68 fichiers de l'équipe sauvegardés dans livrables/sauvegarde-mods-avant-installation/.
+
+--- 26/11/2026 (suite, objectif : jeu à 100 %) ---
+- Terminé : chapitres 6 à 11 (histoire principale complète), scènes ev21 et ev22.
+  Fichiers traduction_manuelle/0010 à 0057. Brouillons : travail/brouillons/*.txt.
+- Volontairement NON traduit : event/ev10_2410 (15 lignes = paroles de la chanson du générique).
+- Outils : travail/voir_scenes.py (saute les doublons « == »), travail/terme.py (cherche un nom déjà traduit),
+  travail/ajouter_lot.py, travail/installer.ps1 (installe le zip dans mods), travail/stats_avancement.py + page_avancement.py.
+- Page d'avancement publiée : https://claude.ai/artifact/KjsftUnqURMaAYYoViERXM (republier après chaque gros bloc).
+- Noms ajoutés : Scolo-pendre (玉藻前), Mavrilyos (空亡), Ilyos (空天), Kaïa (朱夏), Cyanta (玄冬), Ombrun (白秋),
+  Lux (紫炎), Enma Yaksha, Azura (阿修羅), Genbu, Byakko, Fudo-Myou Jr, Hovernyan, Sussan, Daniel (イツキ), Colette (タエ),
+  Zazel (ぬらりひょん), Orqanos (黒鬼), Télémir (うんがい鏡), Blizzaria, Serpentin (ジャー坊), Flèche d'Azur, Deadcool, Sumochi.
+- Ordre de la suite : ev23 → ev26, ev40/41, ev50-ev91, puis map/, konkatsu, chara_nickname, quest_*, purpose/phase/mission, reste.
+
+--- 26/11/2026 (fin de session) ---
+ÉTAT : patch installé à 77,8 % de lignes en français (stats_avancement.py : 26 865 FR, 26 EN, 7 647 JP).
+Rien n'a été vérifié en jeu depuis le test du chapitre 1.
+
+- Terminé depuis la note précédente :
+  * Scènes ev23, ev24, ev25, ev26 (traduction_manuelle/0058 à 0128).
+  * Tous les menus d'interface (0129 à 0139) : phases, objectifs de chapitre (purpose/), missions Blasters,
+    noms des boutiques, system_text, common_talk_text, chara_text, titres de quêtes,
+    consignes courtes de quest_purpose_text, help_list_text, item_text, battle_skill_text, shop_serif_text.
+    L'anglais laissé par l'équipe dans ces menus a été remplacé (il ne reste plus d'anglais dans les menus).
+  * Surnoms (chara_nickname_text, 0140 à 0143) : 1 129 surnoms ADAPTÉS en français (créations sur le même thème
+    que le japonais, pas une traduction littérale des jeux de mots).
+
+- Reste en japonais :
+  * Dialogues de carte (map/, environ 3 100 lignes sur 15 zones ; ~34 % en français).
+  * Scènes ev40 (39 %), ev41, ev71, ev72, ev81 à ev85, ev90, ev91 (0 à 3 %), ev50 (59 %), ev70 (84 %), ev30 (95 %).
+  * Chapitre 10 : 15 lignes ; prologue (ev00) : 26 lignes encore en anglais.
+  * Encyclo-kai (dictionary_text, 61 biographies), résumés longs de quest_purpose_text (223), konkatsu_text (1 144).
+  * map/z01_* = dialogues de test des développeurs (« モブNPC会話テスト »), sans intérêt à traduire.
+  Ces textes de récit n'ont pas été traduits par l'assistant de cette session (choix volontaire) ;
+  la suite est à reprendre par quelqu'un d'autre.
+
+- Outils modifiés / ajoutés :
+  * travail/ajouter_lot.py accepte les fichiers de menu : « @item_text » ou « @purpose/c06_purpose_text ».
+    « @!nom » autorise le remplacement de l'anglais laissé par l'équipe (ajoute "remplacer_equipe": true).
+  * travail/voir_menu.py <fichier> [début] [fin] : liste les lignes JP / EN restantes d'un menu.
+  * travail/restants.py event/ev40 : liste les scènes restantes d'un préfixe (lignes uniques et nombre de caractères).
+
+- Livrables :
+  * livrables/YW4-FR-traduction-en-cours.zip : nos fichiers seuls (932 fichiers).
+  * livrables/YW4-FR-patch-complet-equipe-plus-nous.zip : copie complète du dossier mods installé
+    (patch de l'équipe + nos traductions, 1 612 fichiers, 26 Mo). À extraire dans <jeu>\mods\.
+  * Page d'avancement : https://claude.ai/artifact/KjsftUnqURMaAYYoViERXM (version à 77,8 %).
+
+- Rappel de la séquence après chaque lot :
+  python -X utf8 travail/ajouter_lot.py travail/brouillons/X.txt traduction_manuelle/NNNN-nom.json
+  python -X utf8 corpus_fr.py build
+  powershell -NoProfile -ExecutionPolicy Bypass -File travail/installer.ps1
+  python -X utf8 travail/stats_avancement.py ; python -X utf8 travail/page_avancement.py
+
+- Noms ajoutés (glossaire) :
+  ev24/25 : M. Wictotum (臼田), Shaucho (鳴釜), Corde de Fudo (不動のケンジャク), Fudo-Myou céleste (不動明王・天),
+  Démoni/Onirick (フウ/ライ, formes Démoni-maru / Onirick-nishiki au sumo), Suzaku (朱雀), plume aux sept couleurs,
+  Jiba Jinpei, Octorgombre (影オロチ), Cratroce (チョッキー), Bossumo (雷電龍), Tournois Sumo Yo-kai (妖怪大相撲),
+  stade des Tournois Sumo (妖獄国技館), puissance DoSKOI (どすこいパワー), tournoi d'Ananta (カイラ武闘会),
+  Vélodrome Oni (鬼闘技場), Réplique Enma (閻魔レプリカ), Âmalgame G, Mamie (おばば), Pâquerette (キュンシー),
+  roi Solis (アマテラス), reine Lunam (ツクヨミ), Ardent (炎極), Orbrulante (炎極玉), Déballerine (ネタバレリーナ),
+  Savantard (うんちく魔), Nanpart (ムリカベ), Démophage (鬼食い), Fou'r-naiz (釜ゆで地獄), Coteau Fleuri (団々坂),
+  Horlogerie Chōshi (チョーシ堂), Temple de la Voie (正天寺), Pont de Réunion (出逢頭大橋), Granval du Passé (さくら元町).
+  ev26 : Enma ténébreux (闇エンマ), clan Izana / clan Mikado, princesse Clover (ククリ姫).
+  Menus : Marcognito (ジミー), Jojojoyeux (ホノボーノ), Vito (ばくそくコーチ), Émettor (でんじん親方), Orboss (鬼玉),
+  Bingo-kai Oni (鬼ガシャ), tribus Protecteur / Assaillant / Inactif / Rancunier / Bestial / Insouciant,
+  Padbowl (真魔軍神フクロウ), Atom'ique (ジンゲキ), Triptyk (ミツマタノヅチ).
+  Termes de stats choisis : Force (腕力), Esprit (妖力), Défense (物理まもり), Déf. magique (妖術まもり),
+  PM (ＹＰ), envoûtement (とりつき), Aspiration (スイトール).
+
+--- 26/11/2026 (session suivante) ---
+ÉTAT : 86,5 % de lignes en français (29 860 FR, 26 EN, 4 651 JP). Patch reconstruit et installé (1 820 fichiers).
+- Terminé : ev30, ev40, ev41, ev50, ev70, ev71, ev72, ev81, ev82, ev83, ev84, ev85, ev90
+  (traduction_manuelle/0144 à 0172, brouillons travail/brouillons/ev40_a..ev90.txt).
+- Nouvel outil : travail/compact.py event/ev91 (liste compacte des lignes JP restantes d'un préfixe).
+- Reste : ev91 (107 lignes, séquence d'intro de démo avec Nate/ケータ), dialogues de carte map/ (~3 100),
+  konkatsu_text, dictionary_text, résumés de quest_purpose_text, prologue (26 lignes EN), ev10_2410 (paroles, volontaire).
+- Noms ajoutés : Dragô (青龍), Potofeu (どんどろ), Canettrouille (缶太郎), Domniscian (日ノ神), Arihossy,
+  Jeniflair (コンたん), Obskyurbi, Sabruine/Sableux/Sabrille, Marmitor, Crocho/Mini-Crocho, Mégnyan (デカニャン),
+  Thonroc (マグロック), homme-cheval (馬ニンゲン), Mao Hikage (日影真生), Histoire de l'Ombre (影歴史), Flamboyant (煌炎).
+  Démo ev90 : ナツメ = Alizée, トウマ = Thomas, アキノリ = Bruno. Rien n'a été testé en jeu.
+- Dialogues de carte commencés : t202, t201 (+ark, i002, last), t102 terminés (0173 à 0175). 87,3 % FR, installé.
+  Reste en carte : t103, t104, t105, t203, t300 (+i401…), t301, t310, t100i001, d100, d105, d301 (z01 = tests dev, ignorer).
+  ケータ = Nathan ; グレるりん = Loubarbare ; ヒキコウモリ = Chauvekipeut ; 妖気汚染 = Yo-krasse.
+- Carte : t310, t105, t103 aussi terminés (0176-0178). Reste t104, t203, t300(+i401...), t301, t100i001, d100, d105, d301.
+- Carte (27/11) : t103, t104, t301 terminés (0178-0180). Reste t203, t300 (+i001, i018, i201, i401, ark), t100i001, d100, d105, d301.
+- Carte terminée (27/11) : t203, t300+intérieurs, t100i001, d100, d105, d301 (0181-0187). Reste : ev91, dictionary, quest_purpose (résumés), konkatsu, z01, prologue EN, paroles ev10_2410.
+- 27/11 : ev91, Encyclo-kai, résumés de quêtes terminés (0188-0191). Reste : konkatsu (1144), z01 (160), ev10_2410 (15, paroles), prologue EN (26).
+
+--- 27/11/2026 : TRADUCTION TERMINÉE ---
+ÉTAT : 100 % (34 537 lignes FR, 0 JP, 0 EN détectée). Patch reconstruit et installé (1 887 fichiers).
+- Faits : application des âmes (konkatsu, 0192-0195), z01 (tests dev, traduits littéralement), prologue anglais (0197),
+  ~310 chaînes anglaises de l'équipe remplacées (compétences, boutiques, rues, aide : 0198-0200).
+- Paroles du générique (event/ev10_2410) : NON traduites (droits d'auteur), remplacées par « ♪ (chanson du générique) ♪ ».
+- Nouvel outil : travail/audit_anglais.py (repère les restes anglais même courts ; quelques faux positifs normaux :
+  « Yes, yes », « I'll be back », « Let's treasure », noms propres comme « The Bright »).
+- Rien n'a été testé en jeu depuis le chapitre 1. Points à vérifier en jeu : longueur des biographies de l'Encyclo-kai
+  et des résumés de quêtes (texte FR plus long que le japonais), profils de l'application des âmes.

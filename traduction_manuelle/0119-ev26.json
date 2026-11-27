@@ -1,0 +1,651 @@
+[
+  {
+    "source": "フッ…　まさか　ここまでやるとはな…。",
+    "french": "Hmph… je ne pensais pas que vous iriez aussi loin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[治/おさ]める　このふたりの[王/おう]をも[制/せい]するとは\nお[前/まえ]たち…　[本当/ほんとう]に[大/たい]したもんだぜ。",
+    "french": "Vaincre même les deux rois qui gouvernent le monde des Yo-kai…\nvous êtes… vraiment impressionnants.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちがうよ　イツキ。\nオレたちだけの[力/ちから]じゃない。",
+    "french": "Non, Daniel.\nCe n'est pas seulement notre force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[力/ちから]を[貸/か]してくれた\nともだち[妖怪/ようかい]や　みんなのおかげだよ！",
+    "french": "Oui ! C'est grâce à nos amis Yo-kai\net à tous ceux qui nous ont prêté leur force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]と[人間/にんげん]が　[真/しん]に[手/て]を[取/と]り[合/あ]う[未来/みらい]に…\nみんなを[導/みちび]く[存在/そんざい]…　か。",
+    "french": "Ceux qui guident tout le monde… vers un avenir\noù Yo-kai et humains se donnent vraiment la main…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　[妖怪/ようかい]ウォッチに[選/えら]ばれたワケが\nわかる[気/き]がするよ。",
+    "french": "Je crois comprendre pourquoi\nla Yo-kai Watch vous a choisis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "イツキ……？",
+    "french": "Daniel…… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうな。\nお[前/まえ]たちに[出会/であ]えて　[本当/ほんとう]によかった。",
+    "french": "Merci.\nJe suis vraiment content de vous avoir rencontrés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "オレの[力/ちから]も　お[前/まえ]たちに[預/あず]けよう。",
+    "french": "Je vous confie aussi mon pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "これからも[頼/たの]むぜ…　[妖怪探偵団/ようかいたんていだん]。",
+    "french": "Je compte sur vous, à l'avenir aussi… détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[探偵団/たんていだん]のみなさん！\n[閻魔宮殿/えんまきゅうでん]にようこそ。",
+    "french": "Ah, les détectives !\nBienvenue au palais d'Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　<NAME_FUMI_8888>さん…！\nようこそ　[閻魔宮殿/えんまきゅうでん]にいらっしゃいました。",
+    "french": "Ah, <NAME_FUMI_8888>… !\nBienvenue au palais d'Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はぁ……。",
+    "french": "Haaa……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ　どうしたの？",
+    "french": "Owl, qu'est-ce qu'il y a ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさん　どうしたんですか？",
+    "french": "Owl, qu'est-ce qui se passe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いえ…　[実/じつ]は…　このところ\nカイラ[様/さま]のご[様子/ようす]が　[少/すこ]しおかしくてですね…。",
+    "french": "Non… en fait… ces derniers temps,\nle roi Ananta est un peu bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[日/ひ]に[日/ひ]に　[深刻/しんこく]な[表情/ひょうじょう]をされて…\n[宮殿/きゅうでん]の[者/もの]たちも　[皆/みな]　[心配/しんぱい]しているのです。",
+    "french": "Il a l'air plus soucieux de jour en jour…\nTout le monde au palais s'inquiète.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "えっ　カイラ[様/さま]が？",
+    "french": "Hein, le roi Ananta ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "はい…　[私/わたし]の[杞憂/きゆう]ならばいいのですが\nもしや[何/なに]かあったのでは…　と。",
+    "french": "Oui… j'espère que je m'inquiète pour rien,\nmais il s'est peut-être passé quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "でも　カイラ[様/さま]に　たずねてみても\n「[何/なん]でもない」と[言/い]うばかりなのです。",
+    "french": "Mais quand on lui pose la question,\nle roi Ananta répond seulement « ce n'est rien ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "こんなことをお[願/ねが]いするのは\nたいへん[申/もう]し[訳/わけ]ないのですが…",
+    "french": "Je suis vraiment désolé\nde vous demander ça, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よろしければ　カイラ[様/さま]のご[様子/ようす]を\nそれとなく[探/さぐ]ってみてはもらえないでしょうか？",
+    "french": "si vous le voulez bien, pourriez-vous essayer\nde découvrir discrètement ce qui arrive au roi Ananta ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいよ！\nカイラ[様/さま]のことなら　[放/ほう]っておけないもんね！",
+    "french": "Oui, d'accord !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいですよ！\nカイラ[様/さま]のことなら　[放/ほう]っておけないもんね！",
+    "french": "Oui, d'accord !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うん　もちろん。\nカイラ[様/さま]のことなら　[放/ほう]っておけないしね。",
+    "french": "Oui, bien sûr.\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ああ　いいぜ！\nカイラ[様/さま]のことなら　[放/ほう]っておけないしな！",
+    "french": "Ouais, OK !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいよ！\nカイラ[様/さま]のことなら　[放/ほう]っておけないもんな！",
+    "french": "Oui, d'accord !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あ…　ありがとうございます！",
+    "french": "M… merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "きっと　[探偵団/たんていだん]のみなさんになら\n[何/なに]か　お[話/はな]ししてくださると[思/おも]うのです！",
+    "french": "Je pense qu'à vous, les détectives,\nil acceptera sûrement de parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]は　[今/いま]\n[CR2][玉座/ぎょくざ][C]のほうにいらっしゃるはずです。",
+    "french": "Le roi Ananta devrait être\ndu côté du [CR2]trône[C], en ce moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]があったのか　わかりませんが…\nどうか　カイラ[様/さま]をよろしくお[願/ねが]いしますね。",
+    "french": "Je ne sais pas ce qui s'est passé…\nmais je vous en prie, prenez soin du roi Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…。\nでも　あのカイラ[様/さま]のご[様子/ようす]　[尋常/じんじょう]ではないのです。",
+    "french": "Je vois…\nMais l'état du roi Ananta n'est vraiment pas normal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "どうか　お[時間/じかん]できましたら\nまたご[相談/そうだん]させてください…。",
+    "french": "Quand vous aurez un moment,\nlaissez-moi vous en reparler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[来/き]たな　お[前/まえ]たち！\n",
+    "french": "Oh, vous voilà !\n",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[CR2][闇/やみ]エンマ[武闘会/ぶとうかい][C]に　[挑戦/ちょうせん]するか？\nオレとカイラが[相手/あいて]になるぜ！<SEL0001/0/1>",
+    "french": "Alors, vous relevez le défi du [CR2]tournoi d'Enma ténébreux[C] ?\nAnanta et moi serons vos adversaires !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そう[来/こ]なくっちゃな！\nへへ…　カイラと[暴/あば]れさせてもらうぜ！",
+    "french": "Voilà qui me plaît !\nHé hé… je vais me défouler avec Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　やらないのか？\nいつでも[待/ま]ってるぜ！",
+    "french": "Quoi, vous ne voulez pas ?\nOn vous attend quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "さすがは　[妖怪探偵団/ようかいたんていだん]だな！\nなかなか[楽/たの]しませてもらったぜ！",
+    "french": "Vous êtes bien les détectives Yo-kai !\nJe me suis bien amusé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だが　オレを[本気/ほんき]にさせるには\nまだまだ　[熱/あつ]さが[足/た]りてないんじゃないか？",
+    "french": "Mais pour me pousser à me battre pour de vrai,\nil vous manque encore un peu de feu, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "このオレを[超/こ]えるような　[強/つよ]さを[身/み]につけたら\n[闇/やみ]を[制/せい]した『この[力/ちから]』　お[前/まえ]たちに[預/あず]けてもいいぜ！",
+    "french": "Quand vous aurez acquis une force capable de me dépasser,\nje pourrai vous confier « ce pouvoir » qui a maîtrisé les ténèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　[次/つぎ]こそ　[全力/ぜんりょく]でかかってこい！",
+    "french": "Allez ! La prochaine fois, donnez tout ce que vous avez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさん…\nすっごく[心配/しんぱい]そうだったね。",
+    "french": "Owl…\navait l'air super inquiet.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]　[何/なに]があったのかな。\nとにかく[会/あ]いに[行/い]ってみよう！",
+    "french": "Qu'est-il arrivé au roi Ananta ?\nEn tout cas, allons le voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なあ！　あれっ！\nカイラ[様/さま]じゃないか！？",
+    "french": "Dis ! Là-bas !\nCe n'est pas le roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　カイラ[様/さま]…\n[CR]なんか[落/お]としていった[C]みたい。",
+    "french": "Tiens, le roi Ananta…\na [CR]laissé tomber quelque chose[C], on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "しっ　[足音/あしおと]を[立/た]てないで…\n[慎重/しんちょう]に　[尾行/びこう]を[続/つづ]けよう。",
+    "french": "Chut, ne fais pas de bruit en marchant…\ncontinuons à le suivre prudemment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ほら！\nカイラ[様/さま]　[発見/はっけん]！",
+    "french": "Ah, regardez !\nLe roi Ananta, repéré !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "しーっ　<NAME_KETA_8888>くん\n[静/しず]かにしないとバレちゃうよ！",
+    "french": "Chut, <NAME_KETA_8888>,\nsi on ne se tait pas, il va nous voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　みんな！\nあそこにカイラ[様/さま]がいるぞ！",
+    "french": "Ah, tout le monde !\nLe roi Ananta est là-bas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まだ　[僕/ぼく]たちには\n[気/き]づいていないみたいだね。",
+    "french": "On dirait qu'il ne nous\na pas encore remarqués.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[見/み]つからないって\n[尾行/びこう]の[才能/さいのう]あるかもな～！",
+    "french": "Pas repérés jusqu'ici,\non a peut-être un talent pour la filature~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　カイラ[様/さま]…\nあそこで[何/なに]してるんだろう？",
+    "french": "Tiens, le roi Ananta…\nqu'est-ce qu'il fait là-bas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　コワイ[雰囲気/ふんいき]…。\n[近/ちか]くに[行/い]ってみよう。",
+    "french": "Il y a une ambiance inquiétante…\nAllons voir de plus près.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]！\nどうしちゃったんだよ！",
+    "french": "Roi Ananta !\nQu'est-ce qui vous arrive ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[自我/じが]を[失/うしな]っている…\nまさか　[空亡/そらなき]ウイルスか！？",
+    "french": "Il a perdu la raison…\nCe ne serait pas le virus Mavrilyos ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0860.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ううん　[空亡/そらなき]とはちがう…\nとにかく[止/と]めないと！",
+    "french": "Non, ce n'est pas Mavrilyos…\nEn tout cas, il faut l'arrêter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0860.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "くっ…　カイラ[様/さま]…！\n[力/ちから]が　[暴走/ぼうそう]しているのか…！？",
+    "french": "Ngh… roi Ananta… !\nVotre pouvoir est hors de contrôle… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0870.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うぃす～～～っ！？\nいったい　そのお[姿/すがた]は！？",
+    "french": "Ouisss~~~ ?!\nMais qu'est-ce que c'est que cette apparence ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0880.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フッ　[細/こま]かいことはあとだ！\nさあ…　[来/く]るぜ…！",
+    "french": "Hmph, les détails, ce sera pour plus tard !\nAllez… le voilà… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0880.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

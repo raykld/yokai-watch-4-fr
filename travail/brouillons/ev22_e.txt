@@ -1,0 +1,97 @@
+# Scènes ev22 — passage au rang B de la Watch
+# 怪異の杖 = Baguette merveilleuse ; イボイボシールド = Bouclier verruqueux ; 姫イチゴ★Ｐパフェ = Parfait à la fraise
+# キュンシー = Pâquerette ; ズッキュンシー = Cœurir ; そうびカスタム = création d'équipement ; 4150 = doublon de 4100
+
+@ev22_4100
+0 Tiens, voilà tout ce que tu nous avais demandé.
+1 Hmm, bien reçu.
+2 La Watch va passer au rang B, c'est ça ?\nJ'ai trop hâte de voir quels Yo-kai on va rencontrer !
+3 Bien, je me mets au travail.\nAttendez un peu.
+4 Bon, d'abord la Baguette merveilleuse…\n… Hmm, pas mal du tout.
+5 Ensuite, on pose le Bouclier verruqueux ici…\nOh ! Parfait, comme je le pensais !
+6 … Bien, avant la touche finale,\nune petite pause avec le Parfait à la fraise…
+7 L'amélioration de la Yo-kai Watch est terminée.
+8 Oh ! Merci beaucoup, Mamie.
+9 Je me demandais quelle tête elle aurait avec ces ingrédients,\nmais tu es incroyable, Mamie !
+10 … Dis, Mamie, ce qu'on t'a rapporté,\nce n'était pas vraiment pour l'amélioration, si ?
+11 N… Ne dis pas de bêtises !\nJe m'en suis parfaitement servie !
+12 Et la « Baguette merveilleuse », tu en as fait quoi ?
+13 Quand je manipulais les pièces internes de la Watch,\nje m'en suis servie pour soulager mes épaules.
+14 Juste pour te masser les épaules… ?
+15 Se servir d'un équipement pour se masser les épaules…\nC'est bien Mamie… Quelle classe…
+16 A… Alors !\nEt le Bouclier verruqueux… ?!
+17 Quand on reste assise longtemps, on a froid aux pieds.\nJe m'en suis servie pour masser la plante de mes pieds.
+18 Hein ! Ça peut servir d'accessoire bien-être ?
+19 C'est un bouclier, et ça a l'air de faire mal…
+20 Et le Parfait à la fraise…
+21 …… Tu l'as mangé, c'est ça ?
+22 Ça faisait longtemps que je voulais y goûter.\nJe l'ai mangé pendant une pause, c'était délicieux !
+23 Grâce à ce que vous m'avez apporté,\nle travail de passage au rang supérieur a bien avancé !
+24 Ce qu'on a pris la peine de réunir,\nce n'était pas « le matériel nécessaire au passage de rang »…
+25 mais « les accessoires dont Mamie avait besoin\npour travailler confortablement » ?!
+
+@ev22_4610
+0 Hmm ? Qu'est-ce qui t'arrive ?\nTu en fais, une tête de quémandeur…
+1 J'ai un service à te demander, Mamie…
+2 Euh, Mamie, j'ai un service à vous demander.
+3 Euh, j'aimerais vous demander un service, Mamie…
+4 J'ai un service à vous demander, Mamie…
+5 En fait, j'ai un truc à te demander, Mamie.
+6 Hé hé hé… Pas besoin d'en dire plus !\nTu veux améliorer ta Yo-kai Watch, c'est ça ?
+7 Je me doutais que tu viendrais bientôt me parler,\nalors j'ai préparé l'amélioration.
+8 Ta Watch est actuellement au rang C…\nLe rang suivant, c'est le B !
+9 Alors ? L'épreuve de passage au rang supérieur de la Yo-kai Watch…\nes-tu prêt à la relever ?!
+10 Bien sûr !
+11 O… Oui ! Je vais faire de mon mieux.
+12 Bien sûr ! Je vais faire de mon mieux.
+13 Oui, je suis prêt.
+14 Évidemment !\nC'est pour ça que je te le demande !
+15 Bien sûr !
+16 Hmm ! Bonne réponse.
+17 … Seulement, pour l'amélioration,\nil me manque certaines choses.
+18 Certaines choses ?
+19 Certaines choses… ?\nLesquelles ?
+20 Il faut rapporter du matériel, c'est ça ?\nDe quoi avez-vous besoin ?
+21 Je vois.\nIl vous faut quelque chose.
+22 Certaines choses… ?\nC'est quoi ?
+23 Certaines choses… ?!
+24 Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C]…\net un [CG2]Parfait à la fraise[C] !
+25 Hein, je ne vois pas du tout !\nIl faut vraiment ces trois choses ?
+26 Le Parfait à la fraise,\nc'est à manger, non… ? Ça sert à quoi ?
+27 Ces trois choses suffisent vraiment ?\nJe n'arrive pas du tout à imaginer le résultat…
+28 Un Parfait à la fraise… ?\nEuh, ça sert à quoi ?
+29 At… Attends !\nÀ quoi ça sert, un Parfait à la fraise ?!
+30 Un Parfait à la fraise… ?\nÀ quoi ça peut bien servir… ?!
+31 Ça, tu le verras quand ce sera terminé !
+32 Allez, allez, si tu veux passer au rang supérieur,\nva vite les chercher !
+33 … Enfin, c'est ce que je dis,\nmais on dirait que tu as autre chose à faire ?
+34 Termine ce que tu as à faire, puis reviens.\nJe serai ici…
+
+@ev22_4620
+0 La [CG2]Baguette merveilleuse[C] se vend dans une boutique du monde des Yo-kai.\nOn peut aussi l'obtenir par la [CR2]création d'équipement[C] !
+1 Le [CG2]Bouclier verruqueux[C] s'obtient aussi\npar la [CR2]création d'équipement[C].
+2 Le [CG2]Parfait à la fraise[C] est lâché par [CG2]Pâquerette[C]\net [CG2]Cœurir[C], qu'on trouve notamment au pavillon de l'épée.
+3 Je suis ici,\nreviens me parler quand tu auras tout.
+4 Oh, tu as bien rapporté\nle matériel…
+5 Mais tu as encore des objets équipés !\nCe genre de chose, il faut le déséquiper avant de venir.
+6 Prépare une [CG2]Baguette merveilleuse[C] et un [CG2]Bouclier verruqueux[C],\nnon équipés, un exemplaire de chaque.
+7 Dans l'application Inventaire, si tu choisis « Équipement »,\ntu verras facilement qui porte quoi.
+8 Mamie,\nj'ai apporté ce que tu m'as demandé !
+9 Mamie,\nj'ai apporté ce que vous m'avez demandé, mais…
+10 Mamie !\nJ'ai apporté ce que tu m'as demandé !
+11 Oh, bravo !
+12 Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch…
+13 Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch…
+14 Je ne crois pas qu'on ait besoin de ça\npour améliorer la Yo-kai Watch…
+15 Qu'est-ce que tu racontes !
+16 Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C],\nun [CG2]Parfait à la fraise[C]…
+17 Ce sont des objets indispensables !\nNe te fais pas prier, donne-les-moi !<SEL0001/0/1>
+18 Désolé…\nFinalement, attendez encore un peu.
+19 Hmm…\nFinalement, attendez encore un peu.
+20 Hmm…\nFinalement, je te les donnerai plus tard.
+21 Quoi ?! Plus tard ?\nTu me fais languir… !
+22 Bon, donne-les-moi quand tu seras prêt.\nAvec ça, je ferai monter le rang de ta Watch.
+
+@ev22_4810
+0 Bon ! On réunit tout ça vite fait\net on passe au rang supérieur !
+1 À quoi peut bien servir le parfait ?\nPour y mettre de la crème… ?

@@ -1,0 +1,629 @@
+[
+  {
+    "source": "きみたち　[知/し]ってるクマ？",
+    "french": "Vous savez quoi, nounours ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[妖魔界/ようまかい]には　[力/ちから]を[認/みと]められた[妖怪/ようかい]だけが\n[入/はい]ることを[許/ゆる]された[場所/ばしょ]があるクマ。",
+    "french": "Dans ce monde des Yo-kai, il existe un endroit où seuls\nles Yo-kai dont la force est reconnue ont le droit d'entrer, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うんと[強/つよ]い[妖怪/ようかい]たちが　わんさかいて\nとっても　にぎわってるクマ！",
+    "french": "Il y a plein de Yo-kai super forts,\net c'est très animé, nounours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なにそれ　おもしろそう！！\nどうやったら[入/はい]れるの？",
+    "french": "C'est quoi, ça ? Ça a l'air génial !!\nComment on fait pour y entrer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わぁ！　おもしろそう！！\nどうやったら[入/はい]れるの？",
+    "french": "Waouh ! Ça a l'air génial !!\nComment on fait pour y entrer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "へぇ。　おもしろそうだね。\nどうやったら[入/はい]れるの？",
+    "french": "Ah bon. Ça a l'air intéressant.\nComment on fait pour y entrer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なにそれ　おもしろそうじゃん！！\nどうやったら[入/はい]れるんだ？",
+    "french": "C'est quoi, ça ? Ça a l'air trop bien !!\nComment on fait pour y entrer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに][言/い]ってるクマ？\nそう[簡単/かんたん]に[入/はい]れたら　[苦労/くろう]はないクマ。",
+    "french": "Qu'est-ce que tu racontes, nounours ?\nSi c'était si facile d'y entrer, ce ne serait pas drôle, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[入/はい]るには　[気/き]が[遠/とお]くなるほどの\nそれはそれは　[長/なが]～い[手続/てつづ]きが[必要/ひつよう]なんだクマ。",
+    "french": "Pour y entrer, il faut des démarches longues,\nmais alors longues à en perdre la tête, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それに　その[場所/ばしょ]には[門番/もんばん]がいて\n[無断/むだん]で[入/はい]ろうとしても　[止/と]められるクマ。",
+    "french": "Et puis, il y a un gardien,\nqui arrête ceux qui veulent entrer sans permission, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そっか…。\n[残念/ざんねん]だけど[仕方/しかた]ないね。",
+    "french": "Je vois…\nDommage, mais tant pis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そっか…。\n[残念/ざんねん]だけど[仕方/しかた]ないな。",
+    "french": "Je vois…\nDommage, mais tant pis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "……まぁ　[方法/ほうほう]が\nないわけでもないクマ。",
+    "french": "…… Bon, il y aurait bien\nun moyen, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ただ　ホイホイ[教/おし]えるわけにもいかないクマ～。\nぼくにも　[信用/しんよう]ってものがあるクマ。",
+    "french": "Mais je ne peux pas le dire à n'importe qui, nounours~.\nJ'ai une réputation, moi, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "でも　どうしてもって[言/い]うんなら\n[考/かんが]えてやっても　いいクマよ？",
+    "french": "Mais si tu insistes vraiment,\nje veux bien y réfléchir, nounours ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "このぼくだからこそ　[知/し]ってる\nとびっきりエキサイティングな[方法/ほうほう]クマ！",
+    "french": "Un moyen ultra-excitant\nque je suis le seul à connaître, nounours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]もが[聞/き]いて[驚/おどろ]く\nすんごい『[裏/うら]ワザ』クマ！！",
+    "french": "Une « astuce secrète » incroyable\nqui surprendrait n'importe qui, nounours !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ほらほら　どうクマ？\n[気/き]になってきたクマ？？",
+    "french": "Alors, alors, nounours ?\nÇa t'intrigue, nounours ??",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[聞/き]きたいクマ？\n[教/おし]えてほしいクマ？？",
+    "french": "Tu veux savoir, nounours ?\nTu veux que je te le dise, nounours ??",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "よろしいクマ！\nボクが[特別/とくべつ]に　[教/おし]えてあげるクマ！",
+    "french": "Très bien, nounours !\nJe vais te le dire, exceptionnellement, nounours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "やった！\nありがとう　うんちく[魔/ま]！",
+    "french": "Super !\nMerci, Savantard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "やった！\nありがとう　うんちく[魔/ま]さん！",
+    "french": "Super !\nMerci, Savantard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　うんちく[魔/ま]。\n[助/たす]かるよ。",
+    "french": "Merci, Savantard.\nTu m'aides beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "やった！\nサンキュー　うんちく[魔/ま]！",
+    "french": "Super !\nMerci, Savantard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふー　[感謝/かんしゃ]するクマ。\nそれと　[誰/だれ]にも[言/い]っちゃダメクマ。",
+    "french": "Hé hé hé, tu peux me remercier, nounours.\nEt pas un mot à personne, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[言/い]うクマ。\nその[方法/ほうほう]とは　ずばり…",
+    "french": "Alors je te le dis, nounours.\nCe moyen, c'est tout simplement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[強行突破/きょうこうとっぱ]クマ！！",
+    "french": "de forcer le passage, nounours !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[門番/もんばん]がいるなら　バトルで[勝/か]てばいいクマ。\n[力/ちから]ずくで　[黙/だま]らせるクマ～！",
+    "french": "S'il y a un gardien, il suffit de le battre, nounours.\nOn le fait taire par la force, nounours~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "な　なにクマ？\nその…　[何/なん]のひねりもないじゃないか[的/てき]な[目/め]は…！",
+    "french": "Qu… quoi, nounours ?\nC'est quoi, ce regard qui dit… « c'est sans aucune originalité » … !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "とにかく！　この[妖魔界/ようまかい]の[東/ひがし]にある[裏路地/うらろじ]\n[CR2]ウスラ[番外地/ばんがいち][C]ってとこの[奥/おく]に　[行/い]ってみるクマ！",
+    "french": "Bref ! Va au fond de la ruelle à l'est de ce monde des Yo-kai,\nun endroit qui s'appelle la [CR2]Rue Naturelle[C], nounours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[門番/もんばん]に[勝/か]って\n[妖怪/ようかい]たちの[楽園/らくえん]に　[突入/とつにゅう]クマ～！！",
+    "french": "Bats le gardien et fonce\ndans le paradis des Yo-kai, nounours~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "（でも…　そう[簡単/かんたん]にはいかないと[思/おも]うクマ…）<no_lip_sync>",
+    "french": "(Mais… je pense que ce ne sera pas si facile, nounours…)<no_lip_sync>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "え？\n[今/いま]なんて[言/い]ったの？",
+    "french": "Hein ?\nQu'est-ce que tu as dit, là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "え？\n[今/いま]なんて[言/い]ったんだ？",
+    "french": "Hein ?\nQu'est-ce que t'as dit, là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "なな　なんでもないクマ！\nじゃあ　[行/い]ってらっしゃいクマ～！",
+    "french": "R… rien du tout, nounours !\nBon, bonne route, nounours~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "え…！？\n[知/し]りたくないクマ？　[本当/ほんとう]に？",
+    "french": "Hein… ?!\nTu ne veux pas savoir, nounours ? Vraiment ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "……ふん。\nおもしろくないクマ。",
+    "french": "…… Hmph.\nT'es pas drôle, nounours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]　[認/みと]められてないヤツは[立/た]ち[入/い]り[禁止/きんし]だ！\n[入/はい]ろうとしてもムーリー！",
+    "french": "Interdit d'entrer ici si on n'est pas reconnu !\nMême si tu essaies, c'est impossible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うんちく[魔/ま]が[言/い]ってた[門番/もんばん]って　ムリカベのこと？\nバトルに[勝/か]ったら　[通/とお]してもらえるの？",
+    "french": "Le gardien dont parlait Savantard, c'est toi, Nanpart ?\nSi je gagne un combat, tu me laisses passer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うんちく[魔/ま]が[言/い]ってた[門番/もんばん]って　あなたのこと？\nバトルに[勝/か]ったら　[通/とお]してもらえるの？",
+    "french": "Le gardien dont parlait Savantard, c'est toi ?\nSi je gagne un combat, tu me laisses passer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うんちく[魔/ま]が[言/い]ってた[門番/もんばん]って　ムリカベのこと？\nバトルに[勝/か]ったら　[通/とお]してもらえるのか？",
+    "french": "Le gardien dont parlait Savantard, c'est toi, Nanpart ?\nSi je gagne un combat, tu me laisses passer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "こ…　[答/こた]えるのムーリー！",
+    "french": "R… répondre, c'est impossible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "（これなら[勝/か]てそうかも）<no_lip_sync>",
+    "french": "(Je devrais pouvoir le battre…)<no_lip_sync>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "（あ…　[勝/か]てそうかも）<no_lip_sync>",
+    "french": "(Ah… je devrais pouvoir le battre…)<no_lip_sync>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "（これなら[勝/か]てるな…）<no_lip_sync>",
+    "french": "(Je vais le battre sans problème…)<no_lip_sync>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よし！　バトルだ！",
+    "french": "Bon ! Combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "バトル　お[願/ねが]いします！",
+    "french": "Un combat, s'il te plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "よし！　バトルよ！",
+    "french": "Bon ! Combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よし　バトルだ！",
+    "french": "Bon, combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ムムムム　ムーリー！",
+    "french": "Mmmmm, impossible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[先生/せんせい]　お[願/ねが]いします～！",
+    "french": "Maître, à vous de jouer~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[先生/せんせい]って！？",
+    "french": "Hein, maître ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "どうした？\nワシに[何/なに]か[用/よう]か？",
+    "french": "Qu'y a-t-il ?\nTu as affaire à moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ほぉ　[無法者妖怪/むほうものようかい]を[調/しら]べておるのか…。\n[若/わか]いのに　なかなか[感心/かんしん]じゃのぉ！",
+    "french": "Oh, tu enquêtes sur les Yo-kai hors-la-loi…\nC'est admirable, si jeune !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そうだな…。\n[関係/かんけい]があるかは　わからんが…",
+    "french": "Voyons…\nJe ne sais pas si ça a un rapport, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なにやら[CR2][地獄/じごく]の[釜/かま][C]の[近/ちか]くで　[物騒/ぶっそう]な[連中/れんちゅう]が\nこそこそと　[悪/わる]だくみをしているようだったな。",
+    "french": "près de la [CR2]marmite des Enfers[C], une bande d'individus dangereux\nsemblait manigancer quelque chose en douce.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "まったく…。\n[面倒事/めんどうごと]が[起/お]こらなければよいがのぉ…。",
+    "french": "Franchement…\nPourvu que ça ne cause pas d'ennuis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7630.cfg.bin",
+        4
+      ]
+    ]
+  }
+]

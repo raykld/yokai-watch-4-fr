@@ -1,0 +1,750 @@
+[
+  {
+    "source": "や　[約束通/やくそくどお]り\nみんなをキュンとさせたよ…！",
+    "french": "C… Comme promis,\nj'ai fait chavirer le cœur de tout le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[想像以上/そうぞういじょう]の[成果/せいか]だね。",
+    "french": "Un résultat qui dépasse mes espérances.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "きみはまじめで　どんなことにも[真剣/しんけん]だ。\nだから[成功/せいこう]したのだろう。",
+    "french": "Tu es sérieuse et tu prends tout à cœur.\nC'est pour ça que tu as réussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふだんの[授業態度/じゅぎょうたいど]からも\nそれがよくあらわれているしね。",
+    "french": "Ça se voit aussi\ndans ton attitude en classe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ？　[授業/じゅぎょう]？",
+    "french": "Hein ? En classe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "さて　[修行/しゅぎょう]のしあげだ…。",
+    "french": "Bien, la touche finale de l'entraînement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今夜/こんや]は　きみに[特別/とくべつ]レッスンをつけるため\nある[妖怪/ようかい]を　ここに[呼/よ]んでいる。",
+    "french": "Ce soir, pour te donner une leçon particulière,\nj'ai fait venir un certain Yo-kai ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ほら　きみはまだ　[相手/あいて]をキュンとさせることへの\nはずかしさを[残/のこ]しているよね？",
+    "french": "Tu vois, tu as encore un peu honte\nde faire chavirer le cœur des autres, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "その[妖怪/ようかい]の[力/ちから]で　はずかしさを　とりはらい\nきみの[底力/そこぢから]を　[引/ひ]き[出/だ]すのが[目的/もくてき]さ。",
+    "french": "Le but, c'est de chasser cette gêne grâce au pouvoir de ce Yo-kai\net de faire ressortir ta vraie force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それって　[一体/いったい]どんな[妖怪/ようかい]なの…！？",
+    "french": "Mais c'est quel Yo-kai… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "きみも　とりつかれたことのある[妖怪/ようかい]だよ。",
+    "french": "Un Yo-kai qui t'a déjà possédée, toi aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ほら　[言/い]ってたでしょう。\n「タッチアップ！　タッチアップ！」って。",
+    "french": "Tu sais bien, tu disais :\n« Et touche ! Et touche ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ええー！　まさか　[CG2]ブリー[隊長/たいちょう][C]！？",
+    "french": "Quoi ! Ne me dis pas que c'est [CG2]Coach Antonic[C] ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ど…　どうして　\nとりつかれたこと　[知/し]ってるの…！？",
+    "french": "C… Comment tu sais\nqu'il m'a possédée… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ボクに[隠/かく]し[事/ごと]はできないってことさ…。",
+    "french": "On ne peut rien me cacher, voilà tout…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ブリー[隊長/たいちょう]は　まもなくここに[到着/とうちゃく]する。\nきみも[準備/じゅんび]ができたら　ボクに[声/こえ]をかけてくれ。",
+    "french": "Coach Antonic va bientôt arriver.\nQuand tu seras prête, viens me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8650.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]は　[決/き]まったかい？\nそれじゃあ　[修行/しゅぎょう]のしあげといこうか。<SEL0001/0/1>",
+    "french": "Tu es décidée ?\nAlors, passons à la touche finale de l'entraînement.<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8660.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よろしい　では[始/はじ]めよう…。\nはずかしさを[乗/の]り[越/こ]えるための　[最後/さいご]の[修行/しゅぎょう]だ！",
+    "french": "Très bien, commençons…\nLe dernier entraînement pour surmonter la gêne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8660.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふぅん…　まぁ　[待/ま]ってあげてもいいけれど。\n[緊張/きんちょう]がおさまったら　また[声/こえ]をかけてよ。",
+    "french": "Hmm… Je veux bien attendre.\nQuand tu auras moins le trac, reviens me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8660.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[世界/せかい]で[受/う]けることができる\n『[破邪/はじゃ]の[力/ちから]』の[試練/しれん]…。",
+    "french": "L'épreuve du « pouvoir de purification »\nqu'on peut passer dans mon monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どんなに[厳/きび]しくても\n[負/ま]けないんだから…！",
+    "french": "Aussi dure soit-elle,\nje ne perdrai pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わぁぁ…　ものすごく…\nはずかしかったぁ…！",
+    "french": "Waaah… C'était…\ntellement gênant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フフッ…　はずかしがるきみも\nまたキュンとするね。",
+    "french": "Hé hé… Même gênée,\ntu fais chavirer les cœurs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわわわ…！　もーっ\nはずかしい！　はずかしい！！",
+    "french": "Waaah… ! Rhaa,\nque c'est gênant ! Trop gênant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はずかしがると\nよけいに　はずかしいよ！",
+    "french": "Plus tu es gênée,\nplus c'est gênant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もう　どうにでもなーれ！\nという[気持/きも]ちが[大事/だいじ]さ。",
+    "french": "L'important, c'est de se dire :\n« Tant pis, advienne que pourra ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あのオロチまで\nキュンとさせるとはねぇ…。",
+    "french": "Faire chavirer le cœur\nmême d'Octorgone…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キュンってしてました？\n[相手/あいて]が[優/やさ]しいだけな[気/き]が…。",
+    "french": "Il a vraiment chaviré ?\nJ'ai l'impression qu'il était juste gentil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もう！　はずかしいから\nこの[話/はなし]はおしまい！",
+    "french": "Arrête ! C'est trop gênant,\non n'en parle plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よぉし　[燃/も]えてきたぜ～！\n[CR]ひっさつゲージ[C]も[ＭＡＸ/マックス]だ！",
+    "french": "Bien, je m'enflamme !\nLa [CR]jauge de pouvoir[C] est au MAX !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[新/あたら]しい[必殺技/ひっさつわざ]\nド[派手/はで]にキメていくぜー！",
+    "french": "Je vais lancer ma nouvelle technique spéciale\nen mettant le paquet !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（[不動明王/ふどうみょうおう]ボーイが　[試練/しれん]を[導/みちび]く[者/もの]…なのかな？）",
+    "french": "(Fudo-Myou Jr serait celui\nqui guide mon épreuve… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "サンキューなっ　チョコボー[先輩/せんぱい]！",
+    "french": "Merci, grand frère Barre chocolat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ボーイ　がんばれ！\nチョコボー[食/く]って　[強/つよ]くなれ　だぜ！",
+    "french": "Jr, courage !\nMange des barres chocolat et deviens fort ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おう　<NAME_TOUMA_888>じゃねーか！\nお[前/まえ]も　チョコボー[食/た]べるか？　ウマいぞ！",
+    "french": "Oh, <NAME_TOUMA_888> !\nTu veux une barre chocolat, toi aussi ? C'est trop bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いや　[僕/ぼく]はいいかな…。\nちょっと　ボーイに[話/はなし]があってさ。",
+    "french": "Non, merci…\nJ'ai quelque chose à te dire, Jr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　アレか？\n『[破邪/はじゃ]の[力/ちから]』とかいうやつ！！",
+    "french": "Ne me dis pas que c'est pour ça ?\nLe truc du « pouvoir de purification » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そう　その[力/ちから]の[試練/しれん]のことで[来/き]たんだ。\nやっぱり　ボーイが[僕/ぼく]の[試練/しれん]を[導/みちび]いてくれるんだね。",
+    "french": "Oui, je suis venu pour l'épreuve de ce pouvoir.\nC'est donc bien toi qui vas guider mon épreuve, Jr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[試練/しれん]なんだけどな\nオレ[様/さま][的/てき]には　やんなくていいと[思/おも]うぜっ！",
+    "french": "Hmm, pour l'épreuve…\nmoi, je trouve qu'on n'a pas besoin de la faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "このオレ[様/さま]がいれば　[空亡/そらなき]なんて\nブッ[倒/たお]せるんだから　[必要/ひつよう]ね～って！！",
+    "french": "Avec le grand moi, on peut écraser Mavrilyos,\nalors pas besoin, voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そんなはずがあるか　アホめ…。",
+    "french": "Comme si c'était possible, imbécile…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うわっ　[出/で]た！！",
+    "french": "Waah, le voilà !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "しょうがねーな　ベイビーちゃんは…。\nオレたちが　[説明/せつめい]してやるよ！",
+    "french": "Il n'y a rien à faire avec le bébé…\nOn va t'expliquer, nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>　お[前/まえ]の[試練/しれん]ってのは　ズバリ\n[最強/さいきょう]の[剣武魔神/けんぶまじん]　[不動明王/ふどうみょうおう]を[目覚/めざ]めさせることだ。",
+    "french": "<NAME_TOUMA_888>, ton épreuve, c'est tout simplement\nde réveiller le dieu guerrier le plus fort, Fudo Myou.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[憑依召喚/ひょういしょうかん]もできない[小僧/こぞう]の[状態/じょうたい]じゃ\nコイツを[最強/さいきょう]たぁ　[呼/よ]べねぇってことよ！",
+    "french": "Un gamin qui ne peut même pas faire de convesprit,\non ne peut pas dire que c'est le plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[憑依召喚/ひょういしょうかん]なんか　できなくっても\nオレ[様/さま]は　イケイケの[最強/さいきょう]だっつーの！",
+    "french": "Même sans convesprit,\nle grand moi est le plus fort, je vous dis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なあ　<NAME_TOUMA_888>も　そう[思/おも]うだろ！？\n[試練/しれん]なんて　[必要/ひつよう]ない…",
+    "french": "Hein, <NAME_TOUMA_888>, toi aussi, tu penses ça, non ?!\nPas besoin d'épreuve…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ボーイ　いや　[不動明王/ふどうみょうおう]…。\n[僕/ぼく]からも[頼/たの]むよ。",
+    "french": "Jr… non, Fudo Myou…\nMoi aussi, je te le demande.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]が[最後/さいご]に　[不動明王/ふどうみょうおう]を[憑依/ひょうい]させたとき\nキミは[全/すべ]ての[力/ちから]を[使/つか]って　[僕/ぼく]らを[守/まも]ってくれた…。",
+    "french": "La dernière fois que j'ai fait un convesprit avec Fudo Myou,\ntu as utilisé toute ta force pour nous protéger…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "だから　[今度/こんど]は[僕/ぼく]に　キミの[力/ちから]を[取/と]り[戻/もど]させてくれ。",
+    "french": "Alors cette fois, laisse-moi\nt'aider à retrouver ton pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "いっしょに[試練/しれん]を[越/こ]えよう　[不動明王/ふどうみょうおう]。\nそして…　[最強/さいきょう]を[越/こ]える[力/ちから]を　[手/て]に[入/い]れよう！！",
+    "french": "Surmontons cette épreuve ensemble, Fudo Myou.\nEt… obtenons un pouvoir qui dépasse le plus fort !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そんなコト[言/い]われたら　オレ[様/さま]だって\nやる[気/き][出/だ]すしか　ねーじゃねぇかよっ！",
+    "french": "Si tu dis des trucs pareils,\nle grand moi n'a plus qu'à se motiver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ヘッ　やっとその[気/き]になりやがったか。\nんじゃ　オレたちも[手伝/てつだ]うとするかねぇ！",
+    "french": "Hé, il se décide enfin.\nAlors on va aider, nous aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]を[越/こ]えるつもりなら\nお[前/まえ]たちが[全力/ぜんりょく]で[戦/たたか]える[相手/あいて]が[必要/ひつよう]だろ？",
+    "french": "Si vous voulez dépasser le plus fort,\nil vous faut des adversaires contre qui vous battre à fond, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "そなたらの[本気/ほんき]を[引/ひ]き[出/だ]すには\nより[多/おお]くの[力/ちから]が[必要/ひつよう]…　ならば！",
+    "french": "Pour faire ressortir votre vraie force,\nil faut plus de puissance… Alors !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]ら[全員/ぜんいん]で[相手/あいて]になろう！！",
+    "french": "Nous serons tous vos adversaires !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]…　そして<NAME_TOUMA_888>。\n[最強/さいきょう]の[力/ちから]とやら　[我/われ]らが[引/ひ]き[出/だ]してやろうではないか！",
+    "french": "Fudo Myou… et <NAME_TOUMA_888>.\nCe pouvoir suprême, nous allons le faire ressortir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[汝/なんじ]ら　ふたりでかかってくるがよい。\nいつでも　[相手/あいて]をしてやる！",
+    "french": "Attaquez-nous tous les deux.\nNous vous affronterons quand vous voudrez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "あっはっはっはっは！！",
+    "french": "Ahahahaha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "スッゲーー！　なんだこれ！！\n[今/いま]までの[戦/たたか]いで　いっちばん[面白/おもしろ]かったぜ！！",
+    "french": "Génial ! C'était quoi, ça ?!\nLe combat le plus amusant que j'aie jamais fait !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[我々/われわれ]　[全員/ぜんいん]を[相手/あいて]にして\n[見事/みごと]な[立/た]ち[回/まわ]りであった…。",
+    "french": "Contre nous tous réunis,\nvous vous êtes brillamment battus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おめーらも　なかなかやるじゃねーか！\n[久/ひさ]しぶりに　『[本気/ほんき]』ってヤツを[思/おも]い[出/だ]したぜ…。",
+    "french": "Vous vous débrouillez pas mal non plus !\nÇa m'a rappelé ce que c'est, se battre « pour de vrai »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]なら　ホントの[力/ちから]が[出/だ]せる…。\n<NAME_TOUMA_888>！　オレ[様/さま]と[戦/たたか]ってくれ！！",
+    "french": "Maintenant, je peux montrer ma vraie force…\n<NAME_TOUMA_888> ! Bats-toi contre moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ボーイ…　わかったよ。\n[僕/ぼく]も[本気/ほんき]で　キミに[挑/いど]もう！",
+    "french": "Jr… D'accord.\nMoi aussi, je vais t'affronter sérieusement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]まで　[待/ま]たせちまったな　<NAME_TOUMA_888>…。\n[剣武魔神/けんぶまじん]としての[使命/しめい]…　[果/は]たすときが[来/き]たぜ！！",
+    "french": "Je t'ai fait attendre, <NAME_TOUMA_888>…\nL'heure est venue d'accomplir ma mission de dieu guerrier !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "また[会/あ]えたね…　[不動明王/ふどうみょうおう]…！",
+    "french": "Nous nous retrouvons… Fudo Myou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]こそは　[剣武魔神/けんぶまじん]…　[不動明王/ふどうみょうおう]！！",
+    "french": "Je suis le dieu guerrier… Fudo Myou !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[月浪/つきなみ]<NAME_TOUMA_888>よ！\n[我/わ]が[試練/しれん]を[越/こ]えてみせよ！！",
+    "french": "Allez, <NAME_TOUMA_888> Tsukinami !\nSurmonte mon épreuve !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9300.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

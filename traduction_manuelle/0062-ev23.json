@@ -1,0 +1,1113 @@
+[
+  {
+    "source": "<NAME_SHIN_8888>！\n[必要/ひつよう]かと[思/おも]って　これ[持/も]ってきたよ！",
+    "french": "<NAME_SHIN_8888> !\nJe me suis dit que tu en aurais besoin, alors je l'ai apporté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ　オレの[自転車/じてんしゃ]！\nありがとう　タエ！",
+    "french": "Ah, mon vélo !\nMerci, Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "でも　ちょっと[問題/もんだい]があって…。",
+    "french": "Mais il y a un petit problème…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[問題/もんだい]…？　なにが[問題/もんだい]なの？",
+    "french": "Un problème… ? Lequel ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　[長/なが]く[使/つか]ってなかったせいか\nチェーンがサビついて　[動/うご]かなくなってて…。",
+    "french": "En fait, comme il n'a pas servi depuis longtemps,\nla chaîne a rouillé et il ne roule plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あ～　たしかに\nずっと[外/そと]に[置/お]いといたからね…。",
+    "french": "Ah… C'est vrai que je l'ai\nlaissé dehors tout ce temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なんとか　サビを[落/お]としたいんだけど…\n<NAME_SHIN_8888>　[手伝/てつだ]ってくれる？",
+    "french": "J'aimerais bien enlever la rouille…\n<NAME_SHIN_8888>, tu veux bien m'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もちろん！　そもそも[自分/じぶん]の[自転車/じてんしゃ]だし！",
+    "french": "Bien sûr ! C'est mon vélo, après tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[用意/ようい]してくれただけでも[十分/じゅうぶん]なのに\n[修理/しゅうり]までしてもらったら　バチが[当/あ]たっちゃうよ！",
+    "french": "Tu l'as déjà préparé, ça suffit largement,\nsi tu le répares en plus, je vais avoir des remords !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "……！！　うん！\n[２人/ふたり]で[自転車/じてんしゃ]　[動/うご]かせるようにがんばろっ！",
+    "french": "…… ! Oui !\nFaisons tout pour qu'il roule de nouveau, tous les deux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…とは[言/い]ったけど　[自転車/じてんしゃ]のサビって\nどう[直/なお]せばいいのかな？",
+    "french": "… Bon, c'est ce que j'ai dit, mais la rouille d'un vélo,\ncomment on l'enlève ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　まずは[CR2]『よろず[屋/や]』[C]にでも[行/い]ってみる？\nもしかしたら　サビ[落/お]としが[売/う]ってるかも！",
+    "french": "Hmm, on pourrait d'abord aller au [CR2]bazar[C] ?\nIls vendent peut-être un dérouillant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あっ　そうだね！\nちょっと[CR2]『よろず[屋/や]』[C]を[見/み]てくるよ！",
+    "french": "Ah, bonne idée !\nJe vais jeter un œil au [CR2]bazar[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ごめん　タエ！\n[今/いま]　ちょっと[他/ほか]にやることがあって…。",
+    "french": "Désolé, Colette !\nJ'ai autre chose à faire en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そっか～　それは[残念/ざんねん]…。",
+    "french": "Ah bon… Dommage…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "すぐ[終/お]わらせて　また[来/く]るからさ！\nちょっと[待/ま]っててくれる？",
+    "french": "Je termine vite et je reviens !\nTu peux m'attendre un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった！　[私/わたし]のことは[気/き]にしなくていいから\n<NAME_SHIN_8888>は[自分/じぶん]のやるべきことをやって！",
+    "french": "Oui, d'accord ! Ne t'en fais pas pour moi,\nfais ce que tu as à faire, <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "それまで　この[自転車/じてんしゃ]は\n[私/わたし]が[大事/だいじ]にもっておくからね！",
+    "french": "En attendant,\nje prendrai bien soin de ce vélo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい。　[何/なん]かおさがしかな？",
+    "french": "Bienvenue. Tu cherches quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すみません　[自転車/じてんしゃ]に[使/つか]える\nサビ[落/お]としって[売/う]ってますか？",
+    "french": "Excusez-moi, vous vendez\ndu dérouillant pour vélo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あ～　[自転車/じてんしゃ]のサビ[落/お]としか…\n[残念/ざんねん]だけど　この[店/みせ]では[扱/あつか]ってなくてね…。",
+    "french": "Ah, du dérouillant pour vélo…\nDésolé, mais je n'en ai pas dans ce magasin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…\nう～ん　どうしようかな…。",
+    "french": "Ah bon…\nHmm, qu'est-ce que je fais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…\nう～ん　どうしようか…。",
+    "french": "Ah bon…\nHmm, qu'est-ce qu'on fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…\nう～ん　どうすっかな…。",
+    "french": "Ah bon…\nHmm, je fais comment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ここらへんの[店/みせ]じゃ　どこも[売/う]ってなさそうだし…",
+    "french": "Dans le coin, aucun magasin ne doit en vendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "いっそのこと　[自分/じぶん]で[作/つく]ったほうが[早/はや]かったりして！\n…なんつってな。",
+    "french": "Le plus simple, ce serait peut-être de le fabriquer soi-même !\n… Je plaisante.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]で[作/つく]る…。\nオレたちでも　[簡単/かんたん]に[作/つく]れるものなのかなぁ…。",
+    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]で[作/つく]る…。\nわたしたちでも　[簡単/かんたん]に[作/つく]れるものなのかなぁ…。",
+    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]で[作/つく]る…。\n[私/わたし]たちでも　[簡単/かんたん]に[作/つく]れるものなのかなぁ…。",
+    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]で[作/つく]る…。\n[僕/ぼく]たちでも　[簡単/かんたん]に[作/つく]れるものなのかな…。",
+    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "タエちゃんなら　[物知/ものし]りそうだし\nなにか[知/し]らないか　[聞/き]いてみよう。",
+    "french": "Colette s'y connaît sûrement,\ndemandons-lui si elle sait quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "タエなら　[物知/ものし]りそうだし\nなにか[知/し]らないか　[聞/き]いてみるか。",
+    "french": "Colette s'y connaît sûrement,\non va lui demander si elle sait quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "タエなら　[物知/ものし]りそうだし\nなにか[知/し]らないか　[聞/き]いてみよう。",
+    "french": "Colette s'y connaît sûrement,\ndemandons-lui si elle sait quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あ　あれ？　もしかして[真/ま]に[受/う]けてる…？",
+    "french": "H… Hein ? Tu m'as pris au sérieux… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございました！\nなんとか　がんばってみます！",
+    "french": "Merci beaucoup !\nOn va se débrouiller !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございました。\nなんとか　がんばってみます。",
+    "french": "Merci beaucoup.\nOn va se débrouiller.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございました！\nなんとか　がんばってみるよ！",
+    "french": "Merci beaucoup !\nOn va se débrouiller !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "お　おお…！　なんだかわからないけど\nがんばってな！",
+    "french": "O… Oh… ! Je ne sais pas trop ce qui se passe,\nmais bon courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　どうだった？",
+    "french": "Ah ! Alors ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だけど　よろず[屋/や]に\nサビ[落/お]としは[売/う]ってなかったよ…。",
+    "french": "Dommage, mais le bazar\nne vend pas de dérouillant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そっかー…。\nうーん　どうしよっか…。",
+    "french": "Ah bon…\nHmm, qu'est-ce qu'on fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　オレたちで[作/つく]れないかなって…。",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　わたしたちで[作/つく]れないかなって…。",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　[私/わたし]たちで[作/つく]れないかなって…。",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　[僕/ぼく]たちで[作/つく]れないかなって…。",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[作/つく]れないにしても　[他/ほか]のもので[代用/だいよう]するとか…\nなにか[方法/ほうほう]ないかな？",
+    "french": "Même si on ne peut pas en fabriquer, on pourrait le remplacer par autre chose…\nIl n'y a pas un moyen ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "え～　そんな[簡単/かんたん]に[作/つく]ったり[代用/だいよう]したりなんか…",
+    "french": "Quoi, on ne peut pas fabriquer ou remplacer\nça aussi facilement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あっ　いや！　できるかも！",
+    "french": "Ah, attends ! On pourrait peut-être !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ホントに！？\nどうすればいいの！？",
+    "french": "Hein, c'est vrai ?!\nComment on fait ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ホントに？\nどうすればいいかな？",
+    "french": "Hein, c'est vrai ?\nComment on fait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ホントに！？\nどうすればいいんだ！？",
+    "french": "Hein, c'est vrai ?!\nComment on fait ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　[思/おも]い[出/だ]したんだけど\n[有星家/ありほしけ]に[伝/つた]わる[知恵/ちえ]で　こんなものがあってね…。",
+    "french": "Je viens de m'en souvenir : il existe\nune astuce transmise dans la famille Arihoshi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]が[力/ちから]を[合/あ]わせるとね\nどんなヨゴレも[落/お]とすことが　できるんだって！",
+    "french": "Quand [CR2]trois sortes de Yo-kai gluants[C] unissent leurs forces,\nils peuvent enlever n'importe quelle saleté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]か。\nどんなヨゴレも[落/お]とすって…。",
+    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]ね。\nどんなヨゴレも[落/お]とすって…。",
+    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "へぇ　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]か。\nどんなヨゴレも[落/お]とすって…。",
+    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　その[力/ちから]で[自転車/じてんしゃ]のサビも\n[落/お]とすことができるんじゃないかな！",
+    "french": "Avec ce pouvoir, on pourrait peut-être\naussi enlever la rouille du vélo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "え～　そんなの[上手/うま]くいくのかなぁ…。\nヨゴレとサビって　なんか[違/ちが]う[気/き]がするし…。",
+    "french": "Quoi… Ça va vraiment marcher… ?\nLa saleté et la rouille, ce n'est pas pareil, si…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "それって　[上手/うま]くいくのかなぁ…。\nヨゴレとサビって　なんか[違/ちが]う[気/き]がするけど…。",
+    "french": "Ça va vraiment marcher… ?\nLa saleté et la rouille, ce n'est pas pareil, il me semble…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "それは　[上手/うま]くいくかな…。\nヨゴレとサビって　なんか[違/ちが]う[気/き]がするし…。",
+    "french": "Est-ce que ça va marcher…\nLa saleté et la rouille, ce n'est pas pareil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "まぁまぁ。　ものは[試/ため]しだから！\nやってみようよ！",
+    "french": "Allez, allez. Il faut essayer !\nOn tente le coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "わかったよ…　とりあえず\nその[妖怪/ようかい]たちを[連/つ]れてくればいいんだよね？",
+    "french": "Bon, d'accord… En tout cas,\nil faut amener ces Yo-kai, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "わかったよ…　とりあえず\nその[妖怪/ようかい]たちを[連/つ]れてくればいいんだよな？",
+    "french": "Bon, d'accord… En tout cas,\nil faut amener ces Yo-kai, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]と\nともだちになれたら　[私/わたし]に[教/おし]えてね！",
+    "french": "Oui ! Quand tu seras devenu ami\navec [CR2]trois sortes de Yo-kai gluants[C], dis-le-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2630.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]　[見/み]つけられた？<SEL0001/0/1>",
+    "french": "Tu as trouvé [CR2]trois sortes de Yo-kai gluants[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ホントに！？　さっすが♪",
+    "french": "C'est vrai ?! Génial ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　さっそく[見/み]せてくれる？",
+    "french": "Alors, tu me les montres tout de suite ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれ…　[連/つ]れている[妖怪/ようかい]に\nさがしている[妖怪/ようかい]は　いないみたい。",
+    "french": "Hein… Parmi les Yo-kai qui t'accompagnent,\nil n'y a pas ceux qu'on cherche.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]だよ！\nともだちになれたら　[私/わたし]に[教/おし]えてね！",
+    "french": "Ce sont [CR2]trois sortes de Yo-kai gluants[C] !\nQuand tu seras devenu ami avec eux, dis-le-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あ　まだ[見/み]つけられてなかった？\nごめん　ごめん！",
+    "french": "Ah, tu ne les as pas encore trouvés ?\nPardon, pardon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "サビ[落/お]としくらい\n[CR]『よろず[屋/や]』[C]に[売/う]ってるはず！",
+    "french": "Le [CR]bazar[C] doit forcément\nvendre du dérouillant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　サビ[落/お]としなんて\n[自分/じぶん]で[作/つく]れるのかなぁ。",
+    "french": "Mais est-ce qu'on peut vraiment\nfabriquer soi-même un dérouillant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "とりあえず　タエに\n[事情/じじょう]を[説明/せつめい]しにいこう。",
+    "french": "Allons d'abord expliquer\nla situation à Colette.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_2820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いや～　それにしても\n[今回/こんかい]は[楽勝/らくしょう]だったよな！",
+    "french": "Ah, quand même,\ncette fois, c'était facile !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんか　あっさり[終/お]わっちゃったね。\nこのまま　フツーに[報告/ほうこく]してもいいのかな…？",
+    "french": "Ça s'est terminé super vite.\nOn peut vraiment faire notre rapport comme ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]だって！　オレたちも\nもう[結構/けっこう]　[強/つよ]くなったんだから！",
+    "french": "Ça va ! On est devenus\nvraiment forts, maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "まったくもう　[調子/ちょうし]がいいんだから…。",
+    "french": "Franchement, toujours aussi vantard…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも　やっと[Ａ/エー]ランクになれるんだから\n<NAME_AKINORI_8>が[喜/よろこ]ぶのも　わかるよ。",
+    "french": "Mais on va enfin passer au rang A,\nalors je comprends que <NAME_AKINORI_8> soit content.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まあ　そうよね。\n[探偵団/たんていだん]を[結成/けっせい]したときは　ランク[Ｅ/イー]だったしね。",
+    "french": "C'est vrai.\nQuand on a créé les détectives, on était au rang E.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それって　すごいじゃない！\nもっと　[喜/よろこ]んでもいいと[思/おも]うな。",
+    "french": "Mais c'est génial !\nTu peux être encore plus content, je trouve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[喜/よろこ]ぶのは　ランク[Ａ/エー]になってからと[思/おも]って。\nじゃあ　おばばさんに[報告/ほうこく]しよっか！",
+    "french": "Je me réjouirai une fois au rang A.\nBon, allons faire notre rapport à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん！\n[妖怪/ようかい]　キッチリたおしてきました！",
+    "french": "Mamie !\nOn a bien vaincu le Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おお　そうか！\nよくやったのう　おぬしたち！",
+    "french": "Oh, vraiment !\nBien joué, les enfants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "へっへへ～ん！　\nあれくらい　ヨユーだぜ！",
+    "french": "Hé hé hé !\nC'était les doigts dans le nez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>も　[妖怪/ようかい]ウォッチの[扱/あつか]い[方/かた]に[慣/な]れて\nうまく[戦/たたか]えるようになってるしね。",
+    "french": "<NAME_SHIN_8888> aussi s'est habitué à la Yo-kai Watch,\net il se bat de mieux en mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "みんなのおかげだよ。\nどんな[妖怪/ようかい]だって　[負/ま]ける[気/き]がしないや！",
+    "french": "C'est grâce à vous tous.\nJe n'ai peur d'aucun Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うんうん！　\nちょっとオレたち　[強/つよ]すぎかも？",
+    "french": "Oui, oui !\nOn est peut-être un peu trop forts ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　<NAME_KETA_8888>くんってば。\nともだち[妖怪/ようかい]の　おかげでしょ？",
+    "french": "Hi hi, <NAME_KETA_8888>.\nC'est grâce à tes amis Yo-kai, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　おばば！\n[試練/しれん]も[達成/たっせい]ってことで　ランクアップの[強化/きょうか]を…。",
+    "french": "Bon, Mamie !\nL'épreuve est réussie, alors l'amélioration pour passer au rang…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "……あ～　その　なんじゃ。　\nわしとしたことが　すっかり[忘/わす]れておったわい。",
+    "french": "…… Ah, euh, comment dire.\nJ'ai complètement oublié.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ちょうど　[飲/の]み[物/もの]がなくなってしまってのう！\n[公園/こうえん]にある[自販機/じはんき]で　[買/か]ってきてくれんか？",
+    "french": "Je n'ai justement plus rien à boire !\nTu pourrais m'acheter quelque chose au distributeur du parc ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そんなん　ランクアップが[終/お]わってからいいじゃん！\nはやく[妖怪/ようかい]ウォッチのランクアップしてくれよ～！",
+    "french": "Ça peut attendre la fin du passage de rang !\nAméliore vite notre Yo-kai Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ランクアップした[妖怪/ようかい]ウォッチ\nはやく　[着/つ]けた～い！",
+    "french": "J'ai trop hâte de porter\nla Yo-kai Watch améliorée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もう　<NAME_KETA_8888>くん！\nそんなこと[言/い]わないで　[買/か]いに[行/い]こうよ。",
+    "french": "Enfin, <NAME_KETA_8888> !\nNe dis pas ça, allons lui acheter quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうだね！　[家/いえ]から[近/ちか]いし！",
+    "french": "C'est vrai ! C'est près de la maison !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ええ～っ！？\n[変/か]わり[身/み]　はやっ！！",
+    "french": "Quoiii ?!\nIl a changé d'avis super vite !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　[飲/の]み[物/もの]を[買/か]ってきますね。\nおばばさん　[何/なに]がいいですか？",
+    "french": "Bon, on va acheter à boire.\nMamie, qu'est-ce que vous voulez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "この[CR2][香住/かすみ][台/だい]にある　[公園/こうえん]の[近/ちか]くの[自販機/じはんき][C]で\n[CG2][妖緑茶/ようりょくちゃ][C]を１[本/ぽん]　[買/か]ってくるのじゃ。",
+    "french": "Va acheter une bouteille de [CG2]Thé de l'âme[C]\nau [CR2]distributeur près du parc du Sentier d'Encens[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "え　[買/か]ってくる[場所/ばしょ]も[決/き]まってるの？\n[別/べつ]にどこでも　[同/おな]じなんじゃ…。",
+    "french": "Hein, même l'endroit est imposé ?\nC'est pareil partout, non…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]のヨロズマートは　[少/すこ]し[距離/きょり]があるからのう\nすこし　ぬるくなってしまうじゃろ？",
+    "french": "Le Tout pour Tous du Sentier d'Encens est un peu loin,\nla boisson aurait le temps de tiédir, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　よろしく[頼/たの]んだぞい。",
+    "french": "Alors, je compte sur toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4200.cfg.bin",
+        19
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1036 @@
+[
+  {
+    "source": "[敵/てき]の[妖怪/ようかい]を[倒/たお]しまくれ！",
+    "french": "Bats un maximum de Yo-kai ennemis !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi080100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "シャドウサイドの　ブシニャンを[倒/たお]せ！",
+    "french": "Bats Shogunyan, forme Crépuscule !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi080100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[万尾獅子/まんおじし]を[倒/たお]せ！",
+    "french": "Bats Rugis !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi080200_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "シャドウサイドの　[百鬼姫/ひゃっきひめ]を[倒/たお]せ！",
+    "french": "Bats Damona, forme Crépuscule !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi080300_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[荒々/あらあら]しい[妖怪/ようかい]たちを　すべて[倒/たお]せ！",
+    "french": "Bats tous les Yo-kai déchaînés !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi090100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[黒鬼/くろおに]を[倒/たお]せ！",
+    "french": "Bats Orqanos !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi090100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[謎/なぞ]のメカ[妖怪軍団/ようかいぐんだん]を　すべて[倒/たお]せ！",
+    "french": "Bats toute la mystérieuse armée de Yo-kai robots !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi090200_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ロボニャン[OO/ダブルオー]たちを[倒/たお]せ！",
+    "french": "Bats Robonyan 00 et ses alliés !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi090200_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おのぼり[黒/くろ]トンを[倒/たお]せ！",
+    "french": "Bats Porcinator !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おのぼり[黒/くろ]トンを[追/お]いかけろ！",
+    "french": "Poursuis Porcinator !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おのぼり[黒/くろ]トンを[追/お]って[銭湯/せんとう]に[向/む]かえ！",
+    "french": "Suis Porcinator jusqu'aux bains publics !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100100_mission_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おのぼり[黒/くろ]トンを[倒/たお]せ！ ",
+    "french": "Bats Porcinator !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100100_mission_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[神々/かみがみ]の[刺客/しかく]たちを　すべて[倒/たお]せ！",
+    "french": "Bats tous les assassins des dieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100200_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[賢神/けんしん]アマテラス・[月神/げっしん]ツクヨミを[倒/たお]せ！",
+    "french": "Bats le roi Solis et la reine Lunam !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100200_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]の[神々/かみがみ]を　すべて[倒/たお]せ！",
+    "french": "Bats tous les dieux Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100200_mission_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]たちを　すべて[倒/たお]せ！",
+    "french": "Bats tous les dieux guerriers !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100300_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[闇/やみ]にのまれた[妖怪/ようかい]たちを[倒/たお]せ！",
+    "french": "Bats les Yo-kai engloutis par les ténèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100400_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]を[倒/たお]せ！",
+    "french": "Bats Lux !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100400_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[Ｂ/ビー]ジバニャンたちを[倒/たお]せ！",
+    "french": "Bats les Jibanyan B !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100500_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[小学校/しょうがっこう]で　[Ｂ/ビー]ジバニャンたちを[倒/たお]せ！",
+    "french": "Bats les Jibanyan B à l'école primaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi100500_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "のぼせトンマンを[倒/たお]せ！",
+    "french": "Bats Crocho !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi210100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "のぼせトンマンを[追/お]いかけろ！",
+    "french": "Poursuis Crocho !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi210100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "のぼせトンマンを[追/お]って[銭湯/せんとう]に[向/む]かえ！",
+    "french": "Suis Crocho jusqu'aux bains publics !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi210100_mission_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "のぼせトンマンを[倒/たお]せ！ ",
+    "french": "Bats Crocho !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi210100_mission_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[赤鬼/あかおに]・[青鬼/あおおに]・[黒鬼/くろおに]を[倒/たお]せ！",
+    "french": "Bats Gargaros, Ogralos et Orqanos !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi220100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[山姥/やまんば]を[倒/たお]せ！",
+    "french": "Bats Babouchka !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi240100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[手下/てした]を　すべて[倒/たお]せ！",
+    "french": "Bats tous les sbires de Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi250100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモたちを[倒/たお]せ！",
+    "french": "Bats Scolo-pendre et ses alliés !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi250100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[玉藻前/たまものまえ]を[倒/たお]せ！",
+    "french": "Bats Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi250100_mission_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[鬼食/おにく]いの[手下/てした]を　すべて[倒/たお]せ！",
+    "french": "Bats tous les sbires de Démophage !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi260100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[鬼食/おにく]いを[倒/たお]せ！",
+    "french": "Bats Démophage !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi260100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イカカモネ[議長/ぎちょう]の[手下/てした]を　すべて[倒/たお]せ！",
+    "french": "Bats tous les sbires de McKraken !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi260100_mission_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "イカカモネ[議長/ぎちょう]を[倒/たお]せ！",
+    "french": "Bats McKraken !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi260100_mission_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "イカカモネ[議長/ぎちょう]・[鬼食/おにく]いを[倒/たお]せ！",
+    "french": "Bats McKraken et Démophage !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi260100_mission_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "どんどろたちを[倒/たお]せ！",
+    "french": "Bats Potofeu et ses alliés !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi270100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[日ノ神/ひのしん]たちを[倒/たお]せ！",
+    "french": "Bats Domniscian et ses alliés !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi270100_mission_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[日ノ神/ひのしん]・どんどろを[倒/たお]せ！",
+    "french": "Bats Domniscian et Potofeu !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi270100_mission_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]を[倒/たお]せ！",
+    "french": "Bats Bossumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "mission/mi280100_mission_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ストーリークエストタイトル",
+    "french": "Titre de quête d'histoire",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぴり×とろ！ゆずれない[戦/たたか]い！",
+    "french": "Piquant × fondant ! Un combat sans merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[恐怖/きょうふ]！もんげ～[妖怪/ようかい]あらわる！",
+    "french": "Terreur ! Un Yo-kai Monge~ apparaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[脅威/きょうい]！すべてを[飲/の]み[込/こ]む[魔鏡/まきょう]！",
+    "french": "Menace ! Le miroir maléfique qui avale tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]！ふぶき[姫/ひめ]♥おっかけ[隊/たい]！",
+    "french": "Quelle plaie ! Le fan-club de Blizzaria !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[不思議探偵社/ふしぎたんていしゃ]の[新/しん]メンバー！？",
+    "french": "Un nouveau membre à l'Agence Mystère ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[激闘/げきとう]！[Ｈ/ヘビ]－[１/ワン]グランプリ！",
+    "french": "Combat acharné ! Le Grand Prix H-1 !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[Ｂ/ビー]ランクへの[材料/ざいりょう]！",
+    "french": "Les matériaux pour le rang B !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[新時代/しんじだい]のヒーロー[爆誕/ばくたん]！？",
+    "french": "Naissance d'un héros des temps nouveaux ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "すなおに[楽/たの]しむ[妖魔観光/ようまかんこう]",
+    "french": "Tourisme sans prise de tête au monde des Yo-kai",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "タマモをたずねて～フゥミン[編/へん]～",
+    "french": "À la recherche de Scolo-pendre ~ Insomnelle ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "タマモをたずねて～ちからモチ[編/へん]～",
+    "french": "À la recherche de Scolo-pendre ~ Sumochi ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "タマモをたずねて～ふぶき[姫/ひめ][編/へん]～",
+    "french": "À la recherche de Scolo-pendre ~ Blizzaria ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]からの[挑戦/ちょうせん]～さらば[有能執事/ゆうのうしつじ]～",
+    "french": "Le défi de Wictotum ~ Adieu, majordome modèle ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]の[父/とう]さん　さがしています",
+    "french": "Je cherche mon père",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "サビついた[自転車/じてんしゃ]",
+    "french": "Le vélo rouillé",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[Ａ/エー]ランクへの[激闘/げきとう]！",
+    "french": "Combat acharné pour le rang A !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[追跡/ついせき]！[指名手配妖怪/しめいてはいようかい]！",
+    "french": "Poursuite ! Le Yo-kai recherché !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "あつまれ☆ノリノリ[超試練/ちょうしれん]♪",
+    "french": "Tous ensemble ☆ Les super épreuves ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[解/と]き[放/はな]て！[秘/ひ]められし[才能/さいのう]",
+    "french": "Libère ton talent caché !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[目覚/めざ]めよ！フドウ[雷鳴剣/らいめいけん]",
+    "french": "Éveille-toi ! Lame foudroyante",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[荒/あら]ぶる[神/かみ]と[清/きよ]き[心/こころ]",
+    "french": "Un dieu déchaîné et un cœur pur",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[限界突破/げんかいとっぱ]！ホースの[覚醒/かくせい]",
+    "french": "Au-delà des limites ! L'éveil du Tuyau",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "[見習/みなら]い[妖術師/ようじゅつし]の[決意/けつい]",
+    "french": "La détermination d'une apprentie sorcière",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[反省/はんせい]しろ　[食/く]い[逃/に]げ[犯/はん]！",
+    "french": "Repens-toi, resquilleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "[Ｓ/エス]ランクへの[登竜門/とうりゅうもん]！",
+    "french": "La porte d'entrée vers le rang S !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]く[燃/も]える[炎/ほのお]の[影/かげ]に",
+    "french": "Dans l'ombre des flammes noires",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さんの[知/し]られざる[秘密/ひみつ]",
+    "french": "Le secret inconnu de M. Wictotum",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[解放/かいほう]されし『[天/てん]』の[力/ちから]",
+    "french": "Le pouvoir « céleste » libéré",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "[大王/だいおう]たる[資格/しかく]",
+    "french": "L'étoffe d'un grand roi",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "[奮闘/ふんとう]！フウ・ライの[試練/しれん]！",
+    "french": "Courage ! L'épreuve de Démoni et Onirick !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ][学園/がくえん]からの[訪問者/ほうもんしゃ]",
+    "french": "Un visiteur de l'Académie Y",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]～めざせ[妖獄国技館/ようごくこくぎかん]！～",
+    "french": "Tournois Sumo Yo-kai ~ Direction le stade ! ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]～どすこい[夏場所開幕/なつばしょかいまく]！～",
+    "french": "Tournois Sumo Yo-kai ~ Ouverture du tournoi d'été ! ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]～よみがえる[大横綱伝説/だいよこづなでんせつ]！～",
+    "french": "Tournois Sumo Yo-kai ~ Le retour du grand yokozuna ! ~",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんの[極秘指令/ごくひしれい]",
+    "french": "L'ordre secret de Zazel",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "いつの[日/ひ]までも３[人/にん]で",
+    "french": "Tous les trois, pour toujours",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]の[底/そこ]から[ＧＯＧＯＧＯ/ゴーゴゴー]！",
+    "french": "Du fond des Enfers, GO GO GO !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "ロード・オブ・ザ・[限界突破/げんかいとっぱ]",
+    "french": "Le Seigneur du dépassement des limites",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "あのひとに[届/とど]けたくて",
+    "french": "Un cadeau pour lui",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "[王/おう]たちの[光/ひかり]と[闇/やみ]",
+    "french": "Lumière et ténèbres des rois",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[黄昏時/たそがれどき]に[桜花/おうか][舞/ま]う",
+    "french": "Des fleurs de cerisier dansent au crépuscule",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "[俊永/しゅんえい]なる[守護/しゅご]の[剣/けん]",
+    "french": "L'épée vive de la garde",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "[剛腕/ごうわん]たる[守護/しゅご]の[盾/たて]",
+    "french": "Le bouclier puissant de la garde",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "[太陽/たいよう]は[夜/よる]を[越/こ]えて",
+    "french": "Le soleil au-delà de la nuit",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "さまよう[落/お]ち[武者/むしゃ]のうわさ",
+    "french": "La rumeur du samouraï errant",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "ズッキュン♥[大量/たいりょう]キュン[死/し][事件/じけん]！？",
+    "french": "Coup de cœur ♥ L'affaire des cœurs foudroyés en masse ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "さくら[元町/もとまち]の[妖精/ようせい]さん",
+    "french": "La fée de Granval du Passé",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "あぶない！[鍋人間/なべにんげん]エンカウント",
+    "french": "Attention ! Rencontre avec l'homme-marmite",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "[水神/すいじん]さまはスシが[好/す]き",
+    "french": "Le dieu de l'eau adore les sushis",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "お[池/いけ]にいざなうカエル[怪人/かいじん]",
+    "french": "L'homme-grenouille qui attire vers l'étang",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "[人体模型/じんたいもけい]の[不気味/ぶきみ]な[質問/しつもん]",
+    "french": "L'étrange question du mannequin d'anatomie",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "[真夏/まなつ]のおしるこ[地獄/じごく]",
+    "french": "L'enfer du shiruko en plein été",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "どんどろどんどろ[煮込/にこ]む[音/おと]",
+    "french": "Le bruit du mijotage, glouglou, glouglou",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ]チューバー[神隠/かみかく]し[事件/じけん]",
+    "french": "L'affaire du Y-Tubeur disparu",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "[稲荷神社/いなりじんじゃ]を[照/て]らす[光/ひかり]",
+    "french": "La lumière qui éclaire le sanctuaire Inari",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_title_text.cfg.bin",
+        83
+      ]
+    ]
+  }
+]

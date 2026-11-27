@@ -1,0 +1,174 @@
+# Remplacement de l'anglais laissé par l'autre équipe — compétences de combat (battle_skill_text)
+# 腕力 = Force ; 妖力 = Esprit ; 物理まもり = Défense ; 妖術まもり = Déf. magique ; すばやさ = Vitesse ; とりつき = envoûtement
+# おんみつ = discrétion ; スイトール = Absorption ; ついげき = attaque bonus ; こんすい = K.-O. ; ミンナヘンゲ = Métamorphose générale
+
+@!battle_skill_text
+107 Force ↑ pour tous les alliés.
+109 Défense et Déf. magique ↑ pour tous les alliés.
+111 Soin progressif des PV de tous les alliés
+113 Déf. magique ↑ pour tous les alliés
+114 Défense ↑ pour tous les alliés
+115 Force et Esprit ↑ en cas de danger
+116 Défense et Déf. magique ↑ en cas de danger.
+117 Vitesse ↑ en cas de danger
+118 Toutes les stats ↑ en cas de danger
+119 Soin progressif des PV en cas de danger
+122 Vitesse ↑ quand les PV sont au max.
+125 Toutes les stats ↑ quand les PM sont au max.
+126 Soin progressif des PV quand on n'est pas ciblé.
+127 Toutes les stats ↑ sous un mauvais envoûtement !
+131 Discrétion en cas de danger
+136 Soin progressif des PV sous un mauvais envoûtement
+138 Défense ↑↑ sous un mauvais envoûtement.
+139 Prolonge vos bons envoûtements.
+143 Raccourcit vos mauvais envoûtements
+145 Taux de coups critiques ↑
+146 Taux de critiques infligés et subis ↑
+147 Taux de critiques ↑ pour tous les alliés
+148 Taux de critiques ↑ en discrétion
+149 Puissance des critiques ↑
+150 Taux de critiques ↓
+151 Taux de critiques ↑ à longue distance
+152 Taux de critiques ↑ sans attaquer
+153 Dégâts de foudre ↑
+155 Soin des PV à la résurrection.
+164 Récupère des PM quand on est attaqué
+166 Récupération de PM ↑ pour tous les alliés
+167 Vitesse de recharge ↑
+178 Résistance aux techniques d'absorption ↑
+183 Dégâts de feu ↑
+188 Dégâts de feu et de glace ↑
+196 Dégâts ↑ à longue distance.
+197 Dégâts ↑ à courte distance.
+200 Risque d'être ciblé ↑.
+202 Vitesse de charge ↑
+206 Puissance des techniques ↑
+207 Puissance des Amultimes ↑ !
+210 Taux d'obtention d'objets ↑
+211 Taux d'apparition des orbes errants ↑
+212 Risque d'être ciblé ↓
+214 Toutes les stats ↑ en ranimant un allié
+215 Annule envoûtements et critiques
+218 Expérience obtenue ↑
+219 Consommation de PM ↑
+223 Jauge d'Amultime ↑ quand on est attaqué.
+225 Argent obtenu ↑
+226 Vitesse de récupération d'endurance ↑
+227 Taux de paresse des alliés ↓
+228 Distance d'Absorption ↑
+229 Quantité absorbée ↑
+230 Consommation de PM ↓
+232 Risque d'être ciblé ↑ pendant l'Absorption
+233 Dégâts ↓ pendant l'Absorption
+234 Distance d'esquive ↑
+235 Taux d'attaque bonus ↑
+236 Puissance des attaques bonus ↑
+238 Prolonge les Amultimes de transformation
+239 Taux de K.-O. ↑
+240 Puissance du Bras oni ↑
+242 Transformation en Enma éveillé
+243 Transformation en Enma Yaksha
+244 Conversprit avec Fudo-Myou céleste
+245 Transformation en Félin Kamaitachi
+246 Transformation en forme Divine
+247 Hyper-transformation
+248 Purification par technique de soin
+251 Taux de critiques ↑ en cas de danger
+252 Transformation en Enma ténébreux
+257 Toutes les stats ↑ après 1 minute de combat.
+259 Taux d'obtention d'Orboss ↑ !
+260 Taux d'obtention d'âmes de tribu ↑ !
+261 Taux d'obtention d'âmes de rang E ↑.
+265 Vitesse ↑ à chaque expulsion
+266 Récupère des PM en expulsant !
+267 Force et Esprit ↑ aux Tournois Sumo
+268 Taux de critiques ↑ à courte distance
+269 Transformation en Scolo-pendre
+277 Esprit de tous toujours ↑ I
+286 Déf. magique de tous toujours ↑ I
+287 Déf. magique de tous toujours ↑ II
+288 Déf. magique de tous toujours ↑ III
+291 Défense de tous toujours ↑ III
+292 Toutes les stats ↑ quand seul I
+293 Toutes les stats ↑ quand seul II
+294 Toutes les stats ↑ quand seul III
+303 Bons envoûtements des alliés prolongés III
+305 Mauvais envoûtements des alliés raccourcis II
+306 Mauvais envoûtements des alliés raccourcis III
+307 Vos mauvais envoûtements raccourcis I
+309 Vos mauvais envoûtements raccourcis III
+310 Taux de critiques ↑ I
+311 Taux de critiques ↑ II
+312 Taux de critiques ↑ III
+316 Récupère des PM en subissant des dégâts I
+317 Récupère des PM en subissant des dégâts II
+319 Récupération de PM de tous toujours ↑ I
+320 Récupération de PM de tous toujours ↑ II
+321 Récupération de PM de tous toujours ↑ III
+322 Dégâts de tous les éléments ↓ I
+323 Dégâts de tous les éléments ↓ II
+324 Dégâts de tous les éléments ↓ III
+334 Vitesse de charge ↑ I
+335 Vitesse de charge ↑ II
+336 Vitesse de charge ↑ III
+349 Effet des encouragements ↑ I
+350 Effet des encouragements ↑ II
+355 Taux de paresse des alliés ↓ I
+356 Taux de paresse des alliés ↓ II
+357 Taux de paresse des alliés ↓ III
+358 Distance d'Absorption ↑ I
+359 Distance d'Absorption ↑ II
+360 Distance d'Absorption ↑ III
+364 Consommation de PM ↓ I
+365 Consommation de PM ↓ II
+366 Consommation de PM ↓ III
+373 Dégâts ↓ pendant l'Absorption I
+374 Dégâts ↓ pendant l'Absorption II
+375 Dégâts ↓ pendant l'Absorption III
+376 Distance d'esquive ↑ I
+377 Distance d'esquive ↑ II
+378 Distance d'esquive ↑ III
+379 Taux d'attaque bonus ↑ I
+380 Taux d'attaque bonus ↑ II
+381 Taux d'attaque bonus ↑ III
+382 Puissance des attaques bonus ↑ I
+383 Puissance des attaques bonus ↑ II
+384 Puissance des attaques bonus ↑ III
+388 Amultimes de transformation prolongés I
+389 Amultimes de transformation prolongés II
+390 Amultimes de transformation prolongés III
+397 Effet des techniques de garde ↑ I
+398 Effet des techniques de garde ↑ II
+399 Effet des techniques de garde ↑ III
+400 Récupération de PM ↑ I
+401 Récupération de PM ↑ II
+412 Défense ↑ en cas de danger I
+413 Défense ↑ en cas de danger II
+414 Défense ↑ en cas de danger III
+415 Temps de recharge des techniques ↓ I
+417 Temps de recharge des techniques ↓ III
+421 Éveille un pouvoir caché\net augmente la puissance.
+427 Se transforme en renard dévoreur d'âmes\net augmente la puissance.
+530 Absorbe les attaques subies par l'ennemi\npendant l'Absorption et soigne un peu les PV.
+534 Absorbe l'énergie Yo-kai de jusqu'à\nquatre ennemis proches à la fois.
+1004 Méta. générale (ATQ)
+1005 Méta. générale (DÉF)
+1006 Méta. générale (SOIN)
+1007 Super-forme générale
+1348 Flammes de la colère
+1350 Tempête de sable cauchemardesque
+1355 Attaque dans le dos
+1392 Il ne fait pas un peu froid ?
+1396 Appel
+1398 La touche Entrée décisive
+1399 Coup de poing tout simple
+1401 Acupression du moine
+1407 Voyage spatial
+1410 Envoûtement · levée
+1596 Déchiquetage furieux
+1603 Lame maudite fend-casque
+1604 Lame maudite balayante
+1608 Main des lamentations
+1618 Cri de l'oni céleste
+1632 Plouf dans le baquet
+1634 Trempette dans le bain

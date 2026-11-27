@@ -1,0 +1,926 @@
+[
+  {
+    "source": "ちょっと　[待/ま]ったぁ！\nウソウソ！　これ　ウソだから！",
+    "french": "Attendez !\nC'est faux, c'est faux ! C'était pour rire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　からかうつもりで\n「おにぎり[欲/ほ]しいなぁ～」って　[言/い]ってみただけモチ！",
+    "french": "Je voulais juste vous taquiner\nen disant « J'aimerais une boulette de riz », mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　[言/い]ってみただけか…。",
+    "french": "Ah, c'était juste pour dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "まったく　うかつに\n[冗談/じょうだん]も[言/い]えないモチ！",
+    "french": "Franchement, on ne peut même plus\nfaire une blague, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あはは　ごめんごめん！\n[気/き]を[取/と]り[直/なお]して　[CR2]カンパーイ[C]！！！",
+    "french": "Haha, pardon, pardon !\nOn oublie ça et… [CR2]santé[C] !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もーっ！　カンパイモチ！！！",
+    "french": "Pff ! Santé, mochi !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "かぁー！\nやっぱ[強/つえ]ぇ！　がっはっはっ！",
+    "french": "Haaa !\nT'es fort, toi ! Gwahaha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あーっ　びっくりした！\nなまはげ　ホントに[強/つよ]かったし！",
+    "french": "Ah, j'ai eu peur !\nFouétar était vraiment fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さっきの[敵/てき]は　[今/いま]の[友/とも]だ！\nカンパイしようでねがー！",
+    "french": "L'ennemi d'avant est l'ami de maintenant !\nTrinquons, pardi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カンパーイ！！！",
+    "french": "Santé !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "カンパーイでねがー！！！",
+    "french": "Santé, pardi !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "みんなー　[盛/も]りあがってるかーいっ！",
+    "french": "Tout le monde, ça va, l'ambiance ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さて　[今日/きょう]はここで\n[特別/とくべつ]ゲストを　[紹介/しょうかい]しちゃいましょう！",
+    "french": "Bien, aujourd'hui,\nnous allons vous présenter un invité spécial !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ともだち[妖怪/ようかい]を[作/つく]るためなら　[過去/かこ]へ[未来/みらい]へ[ＵＳＡ/ユーエスエー]へ！\nさくらニュータウンが[生/う]んだ　[伝説/でんせつ]のウォッチ[使/つか]い！",
+    "french": "Pour se faire des amis Yo-kai, il va dans le passé, dans le futur, aux USA !\nLe porteur de Watch légendaire né aux Hauts de Granval !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんでーすっ！",
+    "french": "Voici <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "では　[自己紹介/じこしょうかい]の[方/ほう]をどうぞ！",
+    "french": "Alors, présente-toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えーっと…",
+    "french": "Euh…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ほら　<NAME_KETA_8888>！\n[黙/だま]ってないで　[何/なに]か[言/い]うニャン！",
+    "french": "Allez, <NAME_KETA_8888> !\nNe reste pas planté là, dis quelque chose, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん\nがんばって！",
+    "french": "<NAME_KETA_8888>,\ncourage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "オレの[名前/なまえ]は<NAME_KETA_8888>！\n[伝説/でんせつ]のウォッチ[使/つか]い！",
+    "french": "Je m'appelle <NAME_KETA_8888> !\nLe porteur de Watch légendaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[取/と]り[戻/もど]すため　[空亡/そらなき]はオレが[倒/たお]す！",
+    "french": "Pour rendre la paix au monde des Yo-kai, c'est moi qui battrai Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]って　[誰/だれ]だろ…？",
+    "french": "Mavrilyos, c'est qui… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よくわからないっすけど…　どうせまた\nやべーラスボスと　[戦/たたか]ってるんじゃないっすか？",
+    "french": "Je ne sais pas trop… mais il doit encore\naffronter un boss final hyper dangereux, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なるほど～！\n[伝説/でんせつ]のウォッチ[使/つか]いは　[格/かく]が[違/ちが]いますね～！",
+    "french": "Je vois !\nLe porteur de Watch légendaire, c'est pas le même niveau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[盛/も]りあがってる…！",
+    "french": "L'ambiance est au top… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いいぞ！　いいぞ！\n<NAME_KETA_8888>くーん！",
+    "french": "Bravo ! Bravo !\n<NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　[楽/たの]しそうね。\n[私/わたし]たちも　[混/ま]ざっていいかしら？",
+    "french": "Vous avez l'air de vous amuser.\nOn peut se joindre à vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[混/ま]ざるだと？　ガハハッ　[楽/たの]しそうだべ！",
+    "french": "Se joindre à nous ? Gwaha, ça a l'air amusant, pardi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "しょうがないっすねぇ…\nオレの[本気/ほんき]　[見/み]せてやるっす！",
+    "french": "Bon, tant pis…\nJe vais vous montrer de quoi je suis capable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "まねまねキンキーン！\n[盛/も]りあがってきました！",
+    "french": "Imite-imite, mannequiiin !\nL'ambiance monte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そっか　[妖怪/ようかい]たちみんなと[一緒/いっしょ]に…。",
+    "french": "Ah, avec tous les Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいね！\nみんなで[一緒/いっしょ]に　[空亡/そらなき]を[倒/たお]しちゃおっか！",
+    "french": "Oui, super !\nOn va battre Mavrilyos tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そうと[決/き]まれば　みんなで[一緒/いっしょ]に\n[空亡/そらなき]を[倒/たお]す[修行/しゅぎょう]　いってみよう！　ウェーイ！！！",
+    "french": "C'est décidé, tous ensemble, on s'entraîne\npour battre Mavrilyos ! Ouaiiis !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "これぞ[必殺/ひっさつ]　トモダチ[召喚/しょうかん]・[天/てん]！\n[完成/かんせい]だーっ！",
+    "french": "Voilà ma technique spéciale, « Allez, mes amis ! » céleste !\nElle est prête !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さっすが　<NAME_KETA_8888>！\nほとんど[勢/いきお]いだけで　[必殺技/ひっさつわざ]を[編/あ]みだしたニャン！",
+    "french": "T'es trop fort, <NAME_KETA_8888> !\nTu as inventé une technique spéciale presque juste avec de l'enthousiasme, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]って　これのこと？\nパーッと　[盛/も]りあがっただけみたいだけど…。",
+    "french": "C'était ça, l'épreuve ?\nOn dirait juste qu'on a fait la fête…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いいじゃないですか！\nある[意味/いみ]　<NAME_KETA_8888>くんらしい[試練/しれん]ですし！",
+    "french": "Et alors ?\nD'une certaine façon, c'est une épreuve bien digne de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どんな[妖怪/ようかい]でも　みんな　ともだちにしてしまう。\nそれが<NAME_KETA_8888>くんの　[強/つよ]さの[形/かたち]でうぃっす！",
+    "french": "Se faire des amis de tous les Yo-kai, quels qu'ils soient.\nVoilà la forme que prend la force de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[力/ちから]があれば　『[破邪/はじゃ]の[力/ちから]』だって\n[生/う]み[出/だ]すことができるかもしれない…。",
+    "french": "Avec ce pouvoir, on pourrait peut-être même\nfaire naître le « pouvoir de purification »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "みんな！\n[力/ちから]をあわせて　[一緒/いっしょ]に[空亡/そらなき]を[倒/たお]そう！",
+    "french": "Tout le monde !\nUnissons nos forces et battons Mavrilyos ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ウェーイ！！！",
+    "french": "Ouaiiis !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　[人間/にんげん]さんじゃないですか～！\nここに[何/なに]かご[用/よう]ですか？",
+    "french": "Tiens, un humain !\nVous voulez quelque chose ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キミが　オレに[試練/しれん]を[与/あた]えてくれる[妖怪/ようかい]？",
+    "french": "C'est toi, le Yo-kai qui va me faire passer l'épreuve ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]はできているよ！\nどんな[試練/しれん]でも[来/こ]い！",
+    "french": "Je suis prêt !\nN'importe quelle épreuve, vas-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]…。",
+    "french": "L'épreuve…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なんですか　それ？\n[今/いま]ボクたち　[妖怪/ようかい]たちでパーティー[中/ちゅう]なんですけど！",
+    "french": "De quoi vous parlez ?\nOn est en pleine fête entre Yo-kai, là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "パーティー？",
+    "french": "Une fête ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ていうかあなた　[妖怪/ようかい]ウォッチ[使/つか]いの\n<NAME_KETA_8888>くんじゃないですか！？",
+    "french": "D'ailleurs, vous seriez pas <NAME_KETA_8888>,\nle porteur de Yo-kai Watch ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あなた　[妖怪/ようかい]の[間/あいだ]では　[有名人/ゆうめいじん]なんですよ！\nこれは　[一緒/いっしょ]にパーティーしなきゃですね！",
+    "french": "Vous êtes une célébrité chez les Yo-kai !\nIl faut absolument faire la fête avec nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いやいや！　オレ　[試練/しれん]を[受/う]けなきゃいけないから\nそんなことしている[場合/ばあい]じゃないんですけど！",
+    "french": "Non non ! Je dois passer une épreuve,\nce n'est pas le moment de faire ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そんな　かたいこと[言/い]わないで\n[CR2]みんなとカンパイ[C]してきてくださいよー！",
+    "french": "Ne soyez pas si sérieux,\nallez [CR2]trinquer avec tout le monde[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "イェェ～イッ！！！",
+    "french": "Ouaiiiis !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "「イェェ～イッ！」って　[言/い]われても…！\n[仕方/しかた]ないなぁ…！",
+    "french": "Même si vous me dites « Ouaiiiis ! »… !\nBon, tant pis… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[久/ひさ]しぶりだねー！\nあれから<NAME_FUMI_8888>ちゃんとの[仲/なか]はどう？",
+    "french": "Ça faisait longtemps !\nAlors, avec <NAME_FUMI_8888>, ça avance ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あーっ　キミはもしかして\n<NAME_FUMI_8888>ちゃんに[化/ば]けてたやつ！",
+    "french": "Ah, toi, tu ne serais pas celui\nqui s'était déguisé en <NAME_FUMI_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれはおもしろかったな～！\n『[偶然/ぐうぜん]であったパターン』を　あの[手/て]この[手/て]で…！",
+    "french": "C'était trop drôle !\nLes « rencontres par hasard », sous toutes les formes… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[待/ま]ったー！\nここで　その[話/はなし]は…！",
+    "french": "Attends !\nPas cette histoire ici… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　しかたない\n[秘密/ひみつ]にしておいてあげるか！",
+    "french": "Hmm, tant pis,\nje garde le secret !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そうそう！　この[話/はなし]はおしまい！\n[CR2]カンパイ[C]！",
+    "french": "C'est ça ! On n'en parle plus !\n[CR2]Santé[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "カンパーイ！",
+    "french": "Santé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あっ！\n<NAME_KETA_8888>くんじゃないっすか！",
+    "french": "Ah !\nMais c'est <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ノガッパも[来/き]てたんだ。",
+    "french": "Kappacap, tu es là aussi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いまどきのカッパは　[流行/りゅうこう]に[敏感/びんかん]っすからね！\n[楽/たの]しそうなことがあったら　すぐ[首/くび]をつっこむっす！",
+    "french": "Les kappa d'aujourd'hui suivent la mode de près !\nDès qu'il y a un truc amusant, on fonce !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんも\nいろんな[所/ところ]を　[旅/たび]してるっすよね？",
+    "french": "<NAME_KETA_8888>, toi aussi,\ntu voyages un peu partout, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[旅/たび]の[思/おも]い[出/で]とか　[聞/き]かせてほしいっす！<TALK_SEL1521>",
+    "french": "Raconte-moi tes souvenirs de voyage !<TALK_SEL1521>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[過去/かこ]の[世界/せかい]でも[河童/かっぱ]を[見/み]たよ。",
+    "french": "Au fait, dans le monde du passé, j'ai aussi vu un kappa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "マジっすか！？\nどんなやつだったっすか！？",
+    "french": "Sérieux ?!\nIl était comment ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんというか…\nちゃんとした[河童/かっぱ]って[感/かん]じだった！",
+    "french": "Comment dire…\nUn vrai kappa, bien comme il faut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まるでオレが　ちゃんとしてない\n[河童/かっぱ]みたいじゃないっすか！",
+    "french": "Comme si moi,\nj'étais pas un vrai kappa !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あはは　それ[言/い]えてるかも！\nというわけで　[CR2]カンパイ[C]！",
+    "french": "Haha, c'est peut-être pas faux !\nAllez, [CR2]santé[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なんすか　も～！\nカンパーイ！！",
+    "french": "Pfff, enfin !\nSanté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[一番/いちばん]　[思/おも]い[出/で]に[残/のこ]っているのは…\n[大物妖怪/おおものようかい]たちが　[大集合/だいしゅうごう]したことかな？",
+    "french": "Mon meilleur souvenir…\nc'est peut-être quand plein de Yo-kai célèbres se sont réunis ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "オロチに　キュウビに　[土蜘蛛/つちぐも]に　[大/おお]ガマに…。",
+    "french": "Octorgone, Kyubi, Arachnus, Crapop…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[大/だい]スターばかりじゃないっすか！\nすげーっす！　オレもそこに[混/ま]ざりたいっす！",
+    "french": "Que des grandes stars du monde des Yo-kai !\nTrop fort ! Moi aussi, je veux être avec eux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "オロチとキュウビの[間/あいだ]に　ノガッパ…？",
+    "french": "Kappacap entre Octorgone et Kyubi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あははっ　ないない！\nそれじゃあ　[CR2]カンパーイ[C]！",
+    "french": "Haha, impossible !\nAllez, [CR2]santé[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なんで[笑/わら]うんすか！　も～！\nカンパーイ！！",
+    "french": "Pourquoi tu rigoles ? Pfff !\nSanté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　３０[年後/ねんご]の[未来/みらい]に[行/い]ったよ。",
+    "french": "Au fait, je suis allé trente ans dans le futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "３０[年後/ねんご]！？　すげーっすね…\n３０[年後/ねんご]のオレにも[会/あ]ったっすか？",
+    "french": "Trente ans ?! C'est fou…\nTu m'as rencontré, moi, dans trente ans ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[会/あ]ってないなぁ…。",
+    "french": "Maintenant que tu le dis, non…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "３０[年後/ねんご]のノガッパなら\nロボットになってたりして！",
+    "french": "Le Kappacap dans trente ans,\nc'est peut-être un robot !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ロボット！？\nも～　そんなわけないじゃないっすか！",
+    "french": "Un robot ?!\nEnfin, n'importe quoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ごめんごめん！\nほら　[CR2]カンパーイ[C]！",
+    "french": "Pardon, pardon !\nAllez, [CR2]santé[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "カンパーイ！！",
+    "french": "Santé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_7630.cfg.bin",
+        23
+      ]
+    ]
+  }
+]

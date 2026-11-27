@@ -1,0 +1,1069 @@
+[
+  {
+    "source": "くっ…　[見事/みごと]…\n[我/わ]が[暗殺術/あんさつじゅつ]を[破/やぶ]るか…。",
+    "french": "Ngh… Bien joué…\nVous avez déjoué mon art de l'assassinat…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ほっ…　なんとか[勝/か]てたよ～…。",
+    "french": "Ouf… on a réussi à gagner…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フン！　オレ[様/さま]はまだ\nあばれ[足/た]りないニャン。",
+    "french": "Hmph ! Moi, je ne me suis\npas encore assez défoulé, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれ　もう[終/お]わっちゃった！？\n[俺/おれ]も　[交/ま]ざろうと[思/おも]ったのに～！",
+    "french": "Hein, c'est déjà fini ?!\nMoi qui voulais me joindre à vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]のせいで　こうなってるニャン！\nちょっとは　[反省/はんせい]するニャン！",
+    "french": "C'est ta faute si on en est là, nyan !\nRéfléchis un peu à ce que tu as fait, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　[我/われ]もまだまだだな…\nさらに[術/じゅつ]を[磨/みが]かねば…。",
+    "french": "Hmph… J'ai encore beaucoup à apprendre…\nJe dois perfectionner mes techniques…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？　いいって！\nもう　[CR2]たくさん[C]だよ！",
+    "french": "Hein ?! Pas la peine !\nOn en a [CR2]soupé[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もう[CR2]たくあん[C]だよ！　もう[福神漬/ふくじんづ]けだよ！\nって　いつまで[漬物/つけもの]の[話/はなし]をひっぱる[気/き]だっ！",
+    "french": "Une [CR2]soupe[C] au fromage ! Une raclette !\n… Jusqu'à quand tu vas me parler de fromage ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いや　[言/い]ってないよ！？",
+    "french": "Mais personne n'a dit ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　これを[受/う]け[取/と]ってくれ…。",
+    "french": "Hmm… Accepte ceci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "これは…？",
+    "french": "Qu'est-ce que c'est… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]は　[極秘任務/ごくひにんむ]にもどるが…\nそれがあれば　また[会/あ]えるだろう…。",
+    "french": "Je retourne à ma mission secrète…\nmais avec ceci, nous nous reverrons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "その[時/とき]は　[我/われ]の[本気/ほんき]を[見/み]せてやる…。\nそなたたちも　[技/わざ]を[磨/みが]いておくがいい…。",
+    "french": "Ce jour-là, je te montrerai ma vraie force…\nVous aussi, perfectionnez vos techniques…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おーい！　[極秘任務/ごくひにんむ]って\n[結局/けっきょく]なんだったんだー？",
+    "french": "Hé ! Ta mission secrète,\nc'était quoi, finalement ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "では　さらばだ…。",
+    "french": "Adieu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "スルー！！",
+    "french": "Il l'ignore !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ふぅ～　とりあえず[一件落着/いっけんらくちゃく]…。",
+    "french": "Ouf~, l'affaire est réglée pour l'instant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あ　ジンペイ[君/くん]\n[大丈夫/だいじょうぶ]？",
+    "french": "Ah, Jinpei,\nça va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "コマ[君/くん]！\n[今/いま]　ちょうど[悪/あく]を[成敗/せいばい]してやったところだ。",
+    "french": "Komasan !\nJe viens justement de punir le mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]　さっき[戦/たたか]ってないだろうが…。",
+    "french": "T'as même pas combattu, toi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ジンペイ[君/くん]　そこで\nいったい[何/なに]をしてるの。",
+    "french": "Jinpei, qu'est-ce que\ntu fabriques là-bas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ジンペイ[君/くん]が[違/ちが]う[世界/せかい]に[呼/よ]ばれたのには\n[何/なに]か　[理由/りゆう]があると[思/おも]うんだけど。",
+    "french": "Je pense que si tu as été appelé dans un autre monde,\nil y a une raison, Jinpei.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "コマ[君/くん]…　それなんだが…。\n[俺/おれ]が[思/おも]うに…。",
+    "french": "Komasan… justement…\nmoi, je pense que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "この[世界/せかい]も『ヒーロー』を[必要/ひつよう]としている。\nまあ　そんなところじゃないだろうか。",
+    "french": "ce monde aussi a besoin d'un « héros ».\nC'est sûrement un truc comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "もう　なんだっていいニャン…。",
+    "french": "Peu importe, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あ！　あと[帰/かえ]り[方/かた]がわかったから[案内/あんない]するよ！\n[今/いま]から[言/い]うところに　[来/き]てみて！",
+    "french": "Ah ! Et j'ai trouvé comment rentrer, je vais te guider !\nVa à l'endroit que je vais te dire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "え　マジで？　オッケー！",
+    "french": "Hein, sérieux ? OK !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "では　[異世界/いせかい]の[住人/じゅうにん]たちよ。\nまた[会/あ]おうな！",
+    "french": "Bien, habitants d'un autre monde.\nOn se reverra !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "う　うん…　[気/き]をつけて。\n[無事/ぶじ]に[帰/かえ]れるといいね。",
+    "french": "O… Oui… Fais attention.\nJ'espère que tu rentreras sans problème.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "おっと　[忘/わす]れてた！\nこれ　[渡/わた]しておくぜ！",
+    "french": "Oups, j'allais oublier !\nTiens, je te donne ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "えっ　これってさっきの…？",
+    "french": "Hein, c'est le truc de tout à l'heure… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[記念/きねん]にやるよ。　[仲間/なかま]と[話/はな]したりできるやつだけど\nここで[使/つか]えるかどうかは　わかんないな。",
+    "french": "Je te le donne en souvenir. Ça sert à parler avec les copains,\nmais je ne sais pas si ça marche ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "う　うん…　ありがとう…。",
+    "french": "O… Oui… Merci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "じゃあな！　アバヨ！",
+    "french": "Salut ! À la prochaine !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "い…　[行/い]っちゃった…。\nなんだったの…？",
+    "french": "Il… il est parti…\nC'était quoi, ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[嵐/あらし]のようなヤツだったニャン…。",
+    "french": "Il est passé comme une tornade, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "オレっち　つかれたニャ～ン…。",
+    "french": "Moi, je suis crevé, nyaaan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "あれ…　なんか[楽/たの]しそうだね。\nどうかしたの？",
+    "french": "Tiens… tu as l'air de bonne humeur.\nIl s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "そうだな～。\nまあ　けっこう[楽/たの]しかったかな。",
+    "french": "Voyons~.\nBah, c'était plutôt marrant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[変/へん]な[奴/やつ]らと[会/あ]ってさ。",
+    "french": "J'ai rencontré des gens bizarres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "はじめて[見/み]たはずなんだけど　なんか\n[昔/むかし]から[知/し]ってるような[気/き]もして…。",
+    "french": "Je ne les avais jamais vus, mais j'ai l'impression\nde les connaître depuis toujours…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "まあいいや。　あ　それと…",
+    "french": "Bah, peu importe. Ah, et aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "『おまえ』とも　またどっかで[会/あ]えそうだな。\nじゃあな！",
+    "french": "« Toi » aussi, je sens qu'on se reverra quelque part.\nSalut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1300.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "あ　<NAME_NATSUME_8>だ～。\n[部活/ぶかつ]は[休/やす]みだけど　どうしたの～？",
+    "french": "Ah, c'est <NAME_NATSUME_8>~.\nLe club est fermé aujourd'hui, qu'est-ce qui t'amène~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あ　[月浪/つきなみ]くんだ～。　[学校/がっこう]になにか[用事/ようじ]～？",
+    "french": "Ah, c'est Tsukinami~. Tu as quelque chose à faire à l'école~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは～。\nうちの[学校/がっこう]に　なにか[用事/ようじ]かな？",
+    "french": "Bonjour~.\nTu as quelque chose à faire dans notre école ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれ　それどうしたの？\nなにかのアクセサリー？",
+    "french": "Tiens, c'est quoi, ça ?\nUn genre d'accessoire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　[CG2]イヤーチップ[C]？　…みたい。\nたぶん　だれかの[落/お]とし[物/もの]だと[思/おも]うんだけど…。",
+    "french": "Euh… une [CG2]oreillette[C] ? … On dirait.\nJe crois que quelqu'un l'a perdue…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "え～　[落/お]とし[物/もの]？\nう～ん　だれのだろ…。",
+    "french": "Hein~, un objet perdu ?\nHmm~, à qui ça peut être…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…そういえば　さっき[校内/こうない]で\n[落/お]とし[物/もの]をさがしてる[子/こ]がいたけど…。",
+    "french": "… D'ailleurs, tout à l'heure, à l'école,\nil y avait quelqu'un qui cherchait un objet perdu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　その[子/こ]のじゃない？",
+    "french": "C'est peut-être à cette personne ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[物/もの]をさがしてる…\nたしかに　その[人/ひと]のものかも！",
+    "french": "Quelqu'un qui cherche un objet perdu…\nC'est peut-être bien à cette personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[物/もの]をさがしてる[人/ひと]か…\nたしかに　その[人/ひと]のものかもしれないな…。",
+    "french": "Quelqu'un qui cherche un objet perdu…\nC'est peut-être bien à cette personne…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[物/もの]をさがしてる[人/ひと]…\nたしかに　その[人/ひと]のものかも！",
+    "french": "Quelqu'un qui cherche un objet perdu…\nC'est peut-être bien à cette personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "この[学校/がっこう]にいるみたいだし\n[届/とど]けてあげようかな…？",
+    "french": "Elle a l'air d'être dans cette école,\nje pourrais peut-être lui rapporter… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よし！　きっと[困/こま]っているし　[届/とど]けてあげよう！",
+    "french": "Bon ! Elle doit être embêtée, je vais lui rapporter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん。　きっと[困/こま]ってると[思/おも]うし　[届/とど]けてあげよう。",
+    "french": "Oui. Elle doit être embêtée, je vais lui rapporter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "よし！　きっと[困/こま]っているし　[届/とど]けてあげるか！",
+    "french": "Bon ! Elle doit être embêtée, je vais lui rapporter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あ　[届/とど]けてあげるんだ～。　えらい　えらい。",
+    "french": "Ah, tu vas lui rapporter~. C'est bien, c'est bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "まだ　この[学校/がっこう]にいると[思/おも]うよ。\nその[子/こ]のためにも　よろしくね～。",
+    "french": "Je pense que cette personne est encore dans l'école.\nPour elle aussi, je compte sur toi~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "はい　わかりました！　ありがとうございます！",
+    "french": "Oui, d'accord ! Merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった！　ありがとう　サキ。",
+    "french": "Oui, d'accord ! Merci, Saki.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "たしかに　そうだね。　ありがとう。",
+    "french": "C'est vrai. Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "たしかに…　そうしてみるよ。　ありがとう！",
+    "french": "C'est vrai… je vais essayer. Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "よし　[落/お]とし[物/もの]をして[困/こま]っている[人/ひと]を\nさがしてみよう！",
+    "french": "Bon, cherchons la personne\nqui a perdu cet objet !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "よし　[落/お]とし[物/もの]をして[困/こま]っている[人/ひと]を\nさがしてみよう。",
+    "french": "Bon, cherchons la personne\nqui a perdu cet objet.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "よし　[落/お]とし[物/もの]をして[困/こま]っている[人/ひと]を\nさがしてみるか！",
+    "french": "Bon, cherchons la personne\nqui a perdu cet objet !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…[今/いま]はやることがあるし\nやっぱり　やめておこうかな…。",
+    "french": "… J'ai des choses à faire pour l'instant,\nje crois que je vais laisser tomber…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "…[今/いま]はやることがあるし\nやっぱり　やめておくか…。",
+    "french": "… J'ai des choses à faire pour l'instant,\nje vais laisser tomber…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]に[自分/じぶん]のことを　すませちゃおう。",
+    "french": "Je vais d'abord régler mes affaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]に[自分/じぶん]のことを　すませよう！",
+    "french": "Je vais d'abord régler mes affaires !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]に[自分/じぶん]のことを　すませなくちゃ。",
+    "french": "Il faut que je règle d'abord mes affaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]に[自分/じぶん]のことを　すませなくちゃな。",
+    "french": "Faut que je règle d'abord mes affaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　そなたたちか…\nまた[会/あ]ったな…。",
+    "french": "Hmph… c'est vous…\nNous nous retrouvons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[前/まえ]は[見事/みごと]だった…\n[我/われ]の[暗殺術/あんさつじゅつ]を　[退/しりぞ]けるとは…。",
+    "french": "L'autre jour, c'était remarquable…\nRepousser mon art de l'assassinat…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]に　[我/われ]の[極秘任務/ごくひにんむ]を[教/おし]えてやる…\n[我/われ]の[極秘任務/ごくひにんむ]とは…",
+    "french": "Exceptionnellement, je vais vous révéler ma mission secrète…\nMa mission secrète, c'est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[本気/ほんき]の[我/われ]を[倒/たお]せる　[強/つよ]き[者/もの]をさがすことだ…。",
+    "french": "de trouver quelqu'un d'assez fort pour me vaincre quand je me bats sérieusement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "さらなる[高/たか]みを[目指/めざ]すためには\nしのぎを[削/けず]ることができる　ライバルが[必要/ひつよう]…。",
+    "french": "Pour viser encore plus haut,\nil me faut un rival avec qui rivaliser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そして　そなたは[強/つよ]い…\nこの[我/われ]が[認/みと]めるほどにな…。",
+    "french": "Et tu es fort…\nAu point que je le reconnais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "どうだ？　[互/たが]いの[限界/げんかい]を[超/こ]えるため\n[本気/ほんき]のバトルをしないか…？",
+    "french": "Qu'en dis-tu ? Pour dépasser nos limites à tous deux,\npourquoi pas un vrai combat… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]の[真/しん]の[力/ちから]…　そなたに\n[受/う]け[止/と]める[覚悟/かくご]があるならな…。<SEL0001/0/1>",
+    "french": "Si tu es prêt à encaisser\nma vraie force…<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よかろう…\nでは[参/まい]るぞ！",
+    "french": "Soit…\nAllons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[影流/かげりゅう]・オロチ[分身/ぶんしん]の[術/じゅつ]…！",
+    "french": "Clonage Octorgombre de l'école de l'ombre… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そうか…\nそれもいいだろう…。",
+    "french": "Je vois…\nCela me convient aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]は　ここで[待/ま]つ…\n[覚悟/かくご]ができたら　[来/く]るがいい…。",
+    "french": "J'attendrai ici…\nQuand tu seras prêt, viens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…\nまた[我/われ]と[手合/てあ]わせがしたいのか…？<SEL0001/0/1>",
+    "french": "Hmm…\nTu veux encore te mesurer à moi… ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[物/もの]をした[人/ひと]\nどこにいるんだろ？",
+    "french": "La personne qui a perdu l'objet,\noù est-ce qu'elle peut bien être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[学校/がっこう]にいるって\n[言/い]ってたニャンね。",
+    "french": "Elle a dit qu'elle était\ndans cette école, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フン…　\nさっさと[見/み]つけるニャン。",
+    "french": "Hmph…\nTrouvons-la vite, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ここらへんに\nいないかニャ～ン…？",
+    "french": "Elle ne serait pas\npar ici, nyaaan… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]しろ…！",
+    "french": "Préparez-vous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おぉ…！\n[本物/ほんもの]は　どれだー！？",
+    "french": "Ooh… !\nLequel est le vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こうなったら　[全員/ぜんいん]\n[相手/あいて]にするしかないな！",
+    "french": "Dans ce cas, il faut\ntous les affronter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぐっ…！　まさか[我/われ]が\n[敗/やぶ]れるとは…。",
+    "french": "Ngh… ! Je ne pensais pas\nêtre vaincu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おお～　グッジョブ！\nナイスなチームワークだぜ！",
+    "french": "Ooh~, bien joué !\nSuper travail d'équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[分身/ぶんしん]の[術/じゅつ]\nそなたに[破/やぶ]れるか…！？",
+    "french": "Ce clonage,\nsauras-tu le déjouer… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　[見事/みごと]だ…。\n[機会/きかい]があれば　また[戦/たたか]おう…。",
+    "french": "Hmph… Remarquable…\nSi l'occasion se présente, battons-nous de nouveau…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_1860.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

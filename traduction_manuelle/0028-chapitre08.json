@@ -1,0 +1,739 @@
+[
+  {
+    "source": "[未来/みらい]って　すっげー！\nいろんなものが　あるんだな！",
+    "french": "Le futur, c'est trop fort !\nIl y a plein de trucs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へへ　うちにあるものは\n[好/す]きに[使/つか]っていいからな！",
+    "french": "Hé hé, tu peux utiliser\ntout ce qu'il y a chez moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さっすが　<NAME_AKINORI_8>！\nふとっぱら～！",
+    "french": "T'es génial, <NAME_AKINORI_8> !\nTrop généreux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うーん　タエ…\n[巻物/まきもの]　[見/み]つけてくれてるかなぁ。",
+    "french": "Hmm, Colette…\nJ'espère qu'elle a trouvé le parchemin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]か[発見/はっけん]があるかもしれないし\nとりあえず　[行/い]ってみようよ！",
+    "french": "Elle a peut-être découvert quelque chose,\nallons-y déjà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん…　[本当/ほんとう]に\n[夢/ゆめ]のことを[知/し]ってるのかな…。",
+    "french": "Sakami… Est-ce qu'il sait vraiment\nquelque chose sur mon rêve… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たしか　[CR]おうぎ[公園/こうえん][C]に[来/こ]いって\n[言/い]ってたよね…。",
+    "french": "Il m'a dit de venir\nau [CR]parc Ovale[C], c'est ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[真実/しんじつ]を[知/し]りたいなら\n[全力/ぜんりょく]で　オレにかかってこい！",
+    "french": "Allez, si tu veux connaître la vérité,\nattaque-moi de toutes tes forces !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと[待/ま]って…！\n[酒呑/さかみ]くんと[戦/たたか]うつもりは…！",
+    "french": "At… Attends… !\nJe ne veux pas me battre contre toi, Sakami… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ハハハ　やるじゃないか！\nさすがだなぁ　[天野/あまの]さん。",
+    "french": "Haha, pas mal du tout !\nTu es impressionnante, Adams.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "からかわないで！\n[酒呑/さかみ]くん　もう[十分/じゅうぶん]でしょ！",
+    "french": "Ne te moque pas de moi !\nSakami, ça suffit, maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うーん　オレが[見/み]たいのは\nもっと[本気/ほんき]の[姿/すがた]なんだけどね。",
+    "french": "Hmm, ce que je veux voir,\nc'est toi quand tu te bats vraiment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こんな[形/かたち]で[呼/よ]び[起/お]こされるとは\n[最悪/さいあく]の[目覚/めざ]めだな…。",
+    "french": "Être réveillée de cette façon…\nQuel affreux réveil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]…　[静/しず]まりください…！\n[私/わたし]はあなたと[戦/たたか]う[気/き]など…！",
+    "french": "Princesse… Calmez-vous, je vous en prie… !\nJe n'ai aucune intention de vous combattre… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "く…っ　やはりお[強/つよ]い…！",
+    "french": "Ngh… Elle est vraiment forte… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]…！\nここは　[私/わたし]におまかせを！",
+    "french": "Seigneur Sodartha… !\nLaissez-moi faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "かまわん　[洞潔/どうけつ]…\nお[前/まえ]は[下/さ]がっていろ…！",
+    "french": "Inutile, Yoros…\nRecule… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なぁなぁ　[真魔妖怪/しんまようかい]って\nどうやってさがせばいいんだ？",
+    "french": "Dis, dis, comment on trouve\nles Yo-kai Milyos ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばば[特製/とくせい]の[妖魔/ようま]レーダーなら\nそういう[妖気/ようき]をさがせるんだ！",
+    "french": "Avec le radar à Yo-kai spécial de Mamie,\non peut repérer ce genre d'énergie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そんなものまであるのか！？\n[未来/みらい]って　すっげえなぁ…。",
+    "french": "Il existe même un truc pareil ?!\nLe futur, c'est trop fort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "っていうか　おばばさんが\nすごすぎるんですけど！",
+    "french": "C'est surtout Mamie qui est\ntrop forte, si vous voulez mon avis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]いオーラ！\nあれって[真魔妖怪/しんまようかい]…　よね？",
+    "french": "Une aura noire !\nC'est un Yo-kai Milyos… c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええ…　[空亡/そらなき]ウイルスに\nとりつかれているようです…。",
+    "french": "Oui… Il a l'air possédé\npar le virus Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]　ここはお[任/まか]せを。",
+    "french": "Princesse, laissez-moi faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふう～っ\n[何/なん]とか　やったみたいだな！",
+    "french": "Ouf…\nOn dirait qu'on a réussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フン　[口/くち]ほどにもないな。\n[姫/ひめ]…　おケガはありませんか？",
+    "french": "Hmph, il n'était pas si redoutable.\nPrincesse… vous n'êtes pas blessée ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]だけど…\n[姫/ひめ]って[呼/よ]ぶの　やめてよね！",
+    "french": "Ça va, mais…\narrête de m'appeler princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_7900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おっと…　[真魔妖怪/しんまようかい]だな。\nさっさと[片/かた]づけるか。",
+    "french": "Oh… Un Yo-kai Milyos.\nDébarrassons-nous-en vite fait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[主/あるじ]と…\nそして　[姫/ひめ]のために[消/き]えよ！",
+    "french": "Pour mon maître…\net pour la princesse, disparais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ザコにしては[妖気/ようき]が[強/つよ]い…。\nやはり[空亡/そらなき]ウイルスの[影響/えいきょう]か。",
+    "french": "Pour un minable, son énergie est forte…\nC'est l'effet du virus Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖力/ようりょく]まであがるなんて…\n[洞潔先生/どうけつせんせい]も[気/き]をつけてください。",
+    "french": "Même sa puissance augmente…\nProfesseur Yoros, faites attention, vous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こいつも[空亡/そらなき]ウイルスを…。\n[真魔/しんま]になるとは[哀/あわ]れだねぇ。",
+    "french": "Lui aussi a attrapé le virus Mavrilyos…\nDevenir un Milyos, c'est pitoyable.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やはり　フクロウのように\n[正気/しょうき]を[失/うしな]っているようですね。",
+    "french": "Comme Owl, il semble\navoir perdu la raison.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フクロウのときは\n[怪物/かいぶつ]にまでなったもんな…。",
+    "french": "Owl, lui, était même devenu\nun monstre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[終/お]わったか…。\n[姫/ひめ]…！　ご[無事/ぶじ]ですか！？",
+    "french": "C'est fini…\nPrincesse… ! Vous allez bien ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もう　[心配/しんぱい]しすぎだって！\n[私/わたし]だって　[戦/たたか]えるんだし。",
+    "french": "Arrête de t'inquiéter autant !\nMoi aussi, je sais me battre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　[酒呑/さかみ]くん…\n[私/わたし]　[１人/ひとり]で[帰/かえ]れるってば。",
+    "french": "Dis, Sakami…\nJe peux rentrer toute seule, je te dis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いえ　[姫/ひめ]が[行/ゆ]かれるのなら\n[地獄/じごく]の[果/は]てまでもお[供/とも]します！",
+    "french": "Non, partout où ira la princesse,\nje la suivrai jusqu'au fond des enfers !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子/しゅてんどうじ]…\n[我/わ]が[主/あるじ]とて　[手加減/てかげん]はせんぞ。",
+    "french": "Sodartha…\nMême si tu es mon maître, je ne te ferai pas de cadeau.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]にあやつられるなど\nお[前/まえ]らしくもない…！",
+    "french": "Te laisser manipuler par Mavrilyos…\nça ne te ressemble pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]の[目/め]を[覚/さ]ましてやる…！\n[行/ゆ]くぞ　[洞潔/どうけつ]！",
+    "french": "Je vais te ramener à la raison… !\nEn garde, Yoros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうした？\nその[程度/ていど]の[力/ちから]ではなかろう！",
+    "french": "Qu'y a-t-il ?\nTu vaux mieux que ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "チッ　[空亡/そらなき]ウイルス…\n[消/け]し[去/さ]るにはどうすれば…。",
+    "french": "Tch, le virus Mavrilyos…\nComment l'éliminer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まだそんな[甘/あま]い[事/こと]を…\nどこまでも[覚悟/かくご]の[足/た]りぬ[男/おとこ]よ！",
+    "french": "Encore ces faiblesses…\nTu manqueras toujours de détermination !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フハハ　[酒呑童子/しゅてんどうじ]よ！\nようやく　やる[気/き]になったか！",
+    "french": "Hahaha, Sodartha !\nTe voilà enfin décidé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[本気/ほんき]の[貴様/きさま]と\n[一度/いちど]　[戦/たたか]ってみたかった…！",
+    "french": "J'ai toujours voulu t'affronter\nquand tu te bats sérieusement… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フン　ならば[容赦/ようしゃ]はせん…！\n[覚悟/かくご]せよ　[洞潔/どうけつ]…！",
+    "french": "Hmph, alors je ne retiendrai pas mes coups… !\nPrépare-toi, Yoros… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　どうやって\nカギを[見/み]つけたの…？",
+    "french": "Au fait, comment tu as trouvé\nla clé… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "それは…　ヒミツだ。",
+    "french": "Ça… c'est un secret.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　このトビラみたい！\nこんな[場所/ばしょ]にあるなんてね！",
+    "french": "Ah, c'est cette porte, on dirait !\nDans un endroit pareil, en plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[霧/きり]が[多/おお]くて\nお[昼/ひる]なのにちょっと[暗/くら]いね…。",
+    "french": "Il y a tellement de brouillard\nqu'il fait un peu sombre, même en plein jour…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃん\n[転/ころ]ばないように[気/き]をつけてね。",
+    "french": "<NAME_FUMI_8888>,\nfais attention à ne pas tomber.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\nみんなも[気/き]をつけてね…！",
+    "french": "Merci !\nVous aussi, faites attention… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_8900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あわわわ…。\n[妖怪/ようかい]がウヨウヨしてますね…。",
+    "french": "Oh là là…\nÇa grouille de Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おや？　あの[岩/いわ]にかくれて\n[先/さき]に　[進/すす]めそうでうぃっす！",
+    "french": "Oh ? En se cachant derrière ces rochers,\non dirait qu'on peut avancer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "な　な　なにあのトラ～！\nめちゃくちゃ[怖/こわ]いんですけど！",
+    "french": "Mais c'est quoi, ce tigre ?!\nIl fait super peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あんなのに　[見/み]つかったら\n[丸飲/まるの]みにされちゃうニャン！",
+    "french": "S'il nous repère,\nil va nous avaler tout rond, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]づかれないように\nこっそり　[進/すす]もう…！",
+    "french": "Avançons discrètement\npour qu'il ne nous remarque pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へー　けっこうやるなぁ。\nちょっと[甘/あま]く[見/み]すぎてたか。",
+    "french": "Tiens, vous vous débrouillez bien.\nJe vous ai un peu sous-estimés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも…　まだまだ[遅/おそ]いぜ？",
+    "french": "Mais… vous êtes encore trop lents !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オラオラオラァ！\nオレ[様/さま]　いっくぜーーー！",
+    "french": "Allez, allez, allez !\nC'est parti pour le grand moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ま　あの[不動明王/ふどうみょうおう]だからな！\nこっちも[本気/ほんき][出/だ]してくぜ！",
+    "french": "Bah, c'est quand même Fudo Myou !\nJe vais m'y mettre sérieusement, moi aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ボ…　ボーイがめちゃくちゃ\n[暴/あば]れまわってるんですけど～！",
+    "french": "Le… Le Jr se déchaîne\ncomplètement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9350.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あんなに[小/ちい]さいのに…\nすごいパワーだ…。",
+    "french": "Si petit…\net pourtant si puissant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9350.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "スザク[蒼天斬/そうてんざん]のあった[場所/ばしょ]に\n[行/い]けばいいんだよね？",
+    "french": "Il faut aller là où se trouvait\nla Lame exaltante, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふうん　[朱雀/すざく]さんって\nこんなところにいたんだね！",
+    "french": "Hmm, alors c'est ici\nque se trouvait Suzaku !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　なんか[赤/あか]い[実/み]がある！\n[食/た]べてみていいかな～！",
+    "french": "Ah, il y a des fruits rouges !\nJe peux goûter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_9400.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

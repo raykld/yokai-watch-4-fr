@@ -1,0 +1,464 @@
+[
+  {
+    "source": "うわぁ！　ムリカベじゃなくて\nなんか[強/つよ]そうなのが[出/で]てきた～！",
+    "french": "Ouah ! Ce n'est pas Nanpart,\nc'est un truc qui a l'air super fort~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああああれは\n[鬼食/おにく]いでうぃす～！！",
+    "french": "C-c-c'est\nDémophage, ouiss~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[鬼/おに]を[頭/あたま]からバリバリ[食/た]べてしまう\nおそろしい[妖怪/ようかい]ですよ～！！",
+    "french": "Un Yo-kai effrayant qui dévore\nles onis tout crus, en commençant par la tête~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えぇ～～～！？\n[聞/き]いてないってー！",
+    "french": "Quoiiii~ ?!\nOn ne nous avait pas prévenus~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7810.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わぁ！　ここが[地獄/じごく]なんだね！\nなんだか[楽/たの]しそうかも！",
+    "french": "Waouh ! C'est ça, les Enfers !\nÇa a l'air plutôt amusant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！？\nでも　[確/たし]かに[怖/こわ]くない[感/かん]じ…。",
+    "french": "Hein ?!\nMais c'est vrai que ça ne fait pas peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おもしろそうなところじゃん！\nこりゃ[探検/たんけん]しがいがあるな～！",
+    "french": "Ça a l'air génial, ici !\nÇa vaut le coup d'explorer~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ここが　[団々坂/だんだんざか]なんだね。",
+    "french": "C'est donc ça, le Coteau Fleuri.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～！　[雰囲気/ふんいき]があって\nステキじゃない！",
+    "french": "Waouh~ ! Il y a de l'ambiance,\nc'est chouette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]に[入/い]ってもらえてうれしい！\nお[寺/てら]とか　[銭湯/せんとう]もあるんだよ。",
+    "french": "Je suis content que ça te plaise !\nIl y a même un temple et des bains publics.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[銭湯/せんとう]か～。\nいつか[行/い]ってみたいなぁ…。",
+    "french": "Des bains publics~.\nJ'aimerais bien y aller un jour…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7830.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]の[相手/あいて]は…　この[者/もの]だ！",
+    "french": "L'adversaire de l'épreuve… c'est lui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ[大妖魔/だいようま]よ　[炎極/えんごく]の[力/ちから]に[目覚/めざ]めるがよい！",
+    "french": "Allez, grand démon, éveille-toi au pouvoir Ardent !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8050.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はひ～～～ん……。",
+    "french": "Haaa~~~n……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ミッチーに[戻/もど]ったわね…。",
+    "french": "Ah, il est redevenu Typ…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ハッ！　<NAME_NATSUME_8>さ～ん！\nミッチーとの[愛/あい]の[試練/しれん]　いかがでしたか！",
+    "french": "Ah ! <NAME_NATSUME_8>~ !\nAlors, cette épreuve d'amour avec Typ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "このミッチーが！　パワーアップして！\n<NAME_NATSUME_8>さんへの[愛/あい]をぶつけました！",
+    "french": "Moi, Typ ! J'ai gagné en puissance\net je t'ai lancé tout mon amour, <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "パワーアップはわかったけど\n[愛/あい]はいらないから！",
+    "french": "La puissance, j'ai compris,\nmais l'amour, j'en veux pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[強大/きょうだい]な[力/ちから]さえも　ひれ[伏/ふ]させるとは…\nこれが　[魔導鏡/まどうきょう]に[選/えら]ばれし[者/もの]の[強/つよ]さか。",
+    "french": "Faire plier même un pouvoir aussi immense…\nc'est la force de ceux que le miroir magique a choisis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "っていうか…　ミッチー　[一体/いったい]どうなったの！？\nめっちゃ　パワーアップしてたんですけど！",
+    "french": "Et d'abord… qu'est-ce qui est arrivé à Typ ?!\nIl était devenu super puissant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]がアマテラスの[神力/じんりき]によって\n『[極/ごく]』を[超/こ]えし[力/ちから]…　『[炎極/えんごく]』が[覚醒/かくせい]したのだ。",
+    "french": "Grâce à mon pouvoir divin de Solis, un pouvoir qui dépasse l'« Ultra »…\nle pouvoir « Ardent » s'est éveillé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここにある[地獄/じごく]の[釜/かま]のように　[魂/たましい]をたぎらせ…\n[激/はげ]しい[闘争/とうそう]の[本能/ほんのう]に　[目覚/めざ]めさせた。",
+    "french": "Comme cette marmite des Enfers, il fait bouillonner l'âme…\net réveille un violent instinct de combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そうです！　[炎極/えんごく]パワーを[初体験/はつたいけん]しちゃったのです！\nすごいでしょう　<NAME_NATSUME_8>さん！",
+    "french": "Exactement ! J'ai goûté au pouvoir Ardent pour la première fois !\nC'est incroyable, hein, <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　ミッチーが[強/つよ]くなったんじゃなくて\nアマテラス[様/さま]の[力/ちから]がすごいってことね。",
+    "french": "Ah, ce n'est pas Typ qui est devenu fort,\nc'est le pouvoir du roi Solis qui est incroyable.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ガビーン！！",
+    "french": "Coup dur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[炎極/えんごく]…　かっこいいな。",
+    "french": "Ardent… c'est la classe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ともかく　これでお[前/まえ]たちは[試練/しれん]をこなした。\n[約束通/やくそくどお]り　[私/わたし]の[力/ちから]を[授/さず]けようではないか。",
+    "french": "Quoi qu'il en soit, vous avez réussi l'épreuve.\nComme promis, je vais vous confier mon pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[神様/かみさま]…！",
+    "french": "Merci, ô dieu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[儀式/ぎしき]を[始/はじ]めよう！",
+    "french": "Bien, commençons le rituel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[魔導鏡/まどうきょう]よ！　[秘/ひ]めし[力/ちから]を[解放/かいほう]せよ！",
+    "french": "Miroir magique ! Libère ton pouvoir caché !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "おおっ…　これでついに…！\nオレたち　もっとレベルアップできるんだな！",
+    "french": "Ooh… enfin… !\nOn va pouvoir monter encore plus de niveaux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[不思議/ふしぎ]だ…　[自信/じしん]がわいてくるっていうか…\nオレならもっと　できる[気/き]がしてきた！",
+    "french": "C'est étrange… j'ai l'impression de prendre confiance…\nje sens que je peux faire encore mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "その[自信/じしん]こそが　[力/ちから]の[源/みなもと]。\nあとは[強敵/きょうてき]に[挑/いど]み　[己/おのれ]を[高/たか]めるがよい。",
+    "french": "Cette confiance est la source de la force.\nIl ne vous reste plus qu'à défier des ennemis puissants pour vous dépasser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[力/ちから]を[宿/やど]した　[CG2]『[炎極玉/えんごくだま]』[C]を[手/て]にすれば…\n[炎極/えんごく]に[覚醒/かくせい]した[大妖魔/だいようま]にも　[挑/いど]めるであろう。",
+    "french": "Avec une [CG2]Orbrulante[C] qui abrite mon pouvoir…\nvous pourrez défier les grands démons éveillés au pouvoir Ardent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "バレ～♪　レベルアップといえば…\nネタバレをしてあげるリーナ♪",
+    "french": "Ta-daa~ ♪ En parlant de montée de niveau…\nje vais te faire un petit spoiler-ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "わっ！　[急/きゅう]に[出/で]てきた！？",
+    "french": "Ouah ! Elle est sortie de nulle part ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]の[CR2][妖怪大相撲/ようかいおおずもう][C]は　[行/い]ったことあるリーナ？\nまだやってない[本場所/ほんばしょ]が　[増/ふ]えてるかもリーナ！",
+    "french": "Tu es déjà allé aux [CR2]Tournois Sumo Yo-kai[C] du stade, -ina ?\nIl y a peut-être de nouveaux tournois que tu n'as pas faits, -ina !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あと…　[閻魔武闘会/えんまぶとうかい]で　[新/しん]やりこみバトル[大会/たいかい]が[開催/かいさい]！\n[CR2]『でたガシャ[勝負/しょうぶ]』[C]で　[強/つよ]ーい[敵/てき]たちと[戦/たたか]えるリーナ♪",
+    "french": "Et puis… un nouveau tournoi de défis s'ouvre au tournoi d'Enma !\nDans les [CR2]« Combats Bingo »[C], tu peux affronter des ennemis super forts, -ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[強/つよ]くなれるところ　いっぱいリーナ♪\n[戦/たたか]ってレベルアップだリーナ♪",
+    "french": "Il y a plein d'endroits pour devenir fort, -ina ♪\nBats-toi et monte de niveau, -ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[親切/しんせつ]なネタバレだね！",
+    "french": "Hé hé, c'est un spoiler bien gentil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "よしっ　[燃/も]えてきた～！\nみんな　もっと[強/つよ]くなるぞー！",
+    "french": "Bon, je suis tout feu tout flamme~ !\nTout le monde, on va devenir encore plus forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　[高/たか]みを[目指/めざ]すのはよいことだ。\nこれからも[励/はげ]むといい。",
+    "french": "Hmph… viser plus haut, c'est bien.\nContinuez vos efforts.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8100.cfg.bin",
+        28
+      ]
+    ]
+  }
+]

@@ -1,0 +1,173 @@
+# Scènes ev40 — Shogunyan en voyage, Pâquerette amoureuse
+# ブシニャン = Shogunyan ; キュンシー = Pâquerette ; アヤメ = Iris ; ケースケ = Nolan
+# さくらぎヒルズ = Corniche ; 妖魔レーダー = Détecteur Yo-kai ; 妖魔界 = monde des Yo-kai
+
+@ev40_2810
+0 Quelqu'un qui en fait tellement qu'il en devient pénible… ?\nEncore un coup d'un Yo-kai, sans doute.
+1 Il faut régler ça vite,\navant que d'autres problèmes surviennent.
+
+@ev40_4100
+0 Bravo !\nVous êtes un véritable guerrier, noble ami !
+1 Tu m'as fait peur… !\nPourquoi tu m'attaques comme ça d'un coup ?
+2 Tu m'as fait peur… !\nPourquoi tu m'attaques comme ça d'un coup, toi ?
+3 Pourquoi… ?\nMais c'était une simple salutation.
+4 Pour un samouraï de mon rang,\ncroiser le fer tient lieu de bonjour.
+5 Les autres humains s'enfuyaient tous en criant :\n« Un Yo-kai de samouraï déchu ! »
+6 C'est à force de faire ça\nque cette rumeur a circulé…
+7 C'est à force de faire ça\nque cette rumeur a circulé, non… ?
+8 C'est à force de faire ça\nque cette rumeur a circulé !
+9 Ah, au fait… J'ai apporté\nun souvenir de mon époque.
+10 Je comptais le partager avec ceux que je croise en voyage…\nEn voulez-vous un ?
+11 Merci ! J'en prendrai soin !
+12 Merci. J'en prendrai soin.
+13 Génial ! J'en prendrai soin !
+14 Hm ! Votre joie\nme comble de bonheur !
+15 Bien. J'ai pleinement profité de ces lieux,\naussi vais-je bientôt partir vers ma prochaine étape.
+16 Hmmm… Quel endroit\nconviendrait pour la suite… ?
+18 [CR2]La grenouille de pierre où loge le dieu des montagnes…[C]
+19 C'est décidé ! Voici ma prochaine destination !\nSur ce, je prends congé !
+20 Il est parti…
+21 Il s'est barré…
+22 Si je le croise,\nj'irai encore lui parler…
+23 Si je le croise,\nj'irai encore lui causer…
+
+@ev40_4200
+0 Bravo ! Parer deux fois ma lame !\nAvec vous, la salutation en vaut la peine !
+1 La prochaine fois, un bonjour normal,\nça ne suffirait pas… ?
+2 La prochaine fois, un bonjour normal,\nça suffirait pas… ?
+3 À propos… J'ai ramassé ceci près du Bingo-kai.\nLe voulez-vous en souvenir ?
+4 C'est vrai ?! Merci !
+5 C'est vrai ? Merci beaucoup.
+6 Génial ! Merci, mon pote !
+11 [CR2]Des rues teintées d'argent, un bonhomme de neige…[C]
+
+@ev40_4300
+0 Bravo ! Me vaincre trois fois… !\nVous avez l'étoffe d'un samouraï !
+1 L'étoffe d'un samouraï,\nça ne me fait pas spécialement plaisir…
+2 Et maintenant,\nl'habituel moment des souvenirs…
+3 Cette fois, j'ai trouvé un orbe porte-bonheur !\nEn voulez-vous un, en guise de souvenir ?
+11 [CR2]Celle qui troua la pleine lune, quelle douceur…[C]
+
+@ev40_4400
+0 Bravo ! Je m'avoue vaincu !
+1 Ce devait être un petit voyage commémoratif,\net me voici face à un tel champion…
+3 Non, je n'exagère point.\nJe vous suis sincèrement reconnaissant.
+4 Vous m'avez abordé en voyage, et vous avez même\nrelevé mon défi absurde de combat surprise.
+5 Donc il savait que c'était\nun défi absurde…
+6 Et voici le dernier\nmoment des souvenirs !
+7 Ouah ! Merci pour tout,\nShogunyan !
+8 Oh… Merci pour tout,\nShogunyan.
+9 Génial ! Merci pour tout,\nShogunyan !
+11 … Bien, je crois qu'il est temps\nde regagner mon époque.
+12 Un voyage n'a de sens que si l'on a un foyer\noù revenir. Il faut parfois rentrer chez soi…
+13 Reviens quand tu veux.\nSi je te vois, je viendrai te parler !
+14 Reviens quand tu veux.\nSi je te vois, je viendrai te parler.
+15 Reviens quand tu veux !\nSi je te vois, je viendrai te causer !
+16 Mille mercis ! Sur ce, adieu !
+
+@ev40_4610
+0 À toute époque,\nle murmure d'une rivière est un délice…
+1 … Hm ?
+2 Ça alors, vous là ! Vous me voyez ?\nEnfin un humain avec qui parler, quelle chance !
+3 Je suis Shogunyan !\nJ'ai franchi la porte du temps pour venir du passé !
+4 Tu viens du passé ?!\nEt qu'est-ce que tu fais ici ?
+5 Tu viens du passé… !\nEt qu'est-ce que tu fais ici ?
+6 Tu viens du passé ?!\nEt tu fais quoi, ici ?
+7 La voie du samouraï, c'est le voyage !\nArpenter des terres inconnues est ma mission !
+8 La porte du temps qui s'ouvre, quelle occasion !\nJamais je ne l'aurais laissée passer !
+9 Bref, puisqu'on peut désormais traverser les époques,\nje suis venu « faire un voyage pour fêter ça » !
+10 C'est une raison étonnamment simple !
+11 C'est une raison étonnamment simple…
+12 C'est une raison étonnamment simple !
+13 Au fait…
+14 Notre rencontre n'est pas un hasard, noble ami.\nQue diriez-vous d'un duel avec moi ?
+15 Un duel… ?\nQu'est-ce que tu comptes faire ?
+16 Un duel…\nqu'est-ce que tu comptes faire ?
+17 Un duel…\nqu'est-ce que tu comptes faire, au juste ?
+18 Voyons, un samouraï,\nça se mesure avec ceci !
+
+@ev40_4620
+1 Oh, ne seriez-vous pas mon noble ami de l'autre jour ?\nQuelle joie de vous recroiser !
+2 Shogunyan ?!\nTu es venu en voyage ici ?
+3 Shogunyan…\nTu es venu en voyage ici.
+4 Shogunyan ?!\nT'es venu en voyage ici ?
+5 Oui ! L'air de cette montagne est pur,\nc'est fort agréable !
+6 J'ai aussi vu la curiosité locale, le « Bingo-kai ».\nQuelle allure majestueuse !
+7 C'est une curiosité locale, ce truc… ?
+9 Si vous m'adressez la parole, c'est que je peux\n« dégainer », n'est-ce pas ?
+10 Dégainer quoi ?
+11 Mon sabre.
+12 Ton sabre ?! On se bat encore ?!
+13 Ton sabre ?! On se bat encore ?!
+14 Pas de discussion !\nEn garde, en guise de salutation !
+
+@ev40_4630
+5 Oui ! Je vois rarement la neige,\nalors je m'amuse beaucoup !
+6 Ces rues à l'ancienne\nont un charme fou !
+7 Il trouve l'ancien charmant,\nalors que c'est un Yo-kai samouraï…
+8 Il trouve l'ancien charmant,\nalors que c'est un Yo-kai samouraï, lui…
+10 Nous voici à la troisième fois.\nOn fait comme d'habitude ?
+11 Il faut vraiment\nqu'on fasse « ça »…
+12 Il faut vraiment\nqu'on fasse « ça »… ?
+13 Bien sûr !\nC'est la vie d'un samouraï ! En garde !
+
+@ev40_4640
+5 Oui ! Je suis venu goûter les « donuts »\nque j'ai vus l'autre jour à la télévision !
+6 Je n'aurais jamais cru qu'une douceur\npuisse avoir cette texture… J'en suis ému !
+7 Les samouraïs regardent la télé…
+8 Les samouraïs regardent la télé, alors…
+9 Les samouraïs regardent la télé, sérieux…
+12 Allons-y… !
+13 Bon, allons-y…
+14 Allons-y…
+15 Ha ha ha ! Vous commencez à comprendre\nl'esprit du samouraï… En garde !
+
+@ev40_4810
+0 Un Yo-kai de samouraï déchu…\nIl doit être terrifiant… !
+1 Je dois rester\nsur mes gardes !
+2 Ce sont les berges sud d'Émerade.\nFaisons une [CR]recherche[C] de Yo-kai !
+
+@ev40_6100
+0 Ce jeune homme\na l'air de souffrir !
+1 C'est encore un coup de Yo-kai ?\nIl a l'air de souffrir, ça m'inquiète…
+2 Hein ? <NAME_AKINORI_8> ?
+3 Ugh… C'est éblouissant… !
+4 La beauté d'Iris est bien trop éblouissante… !!
+5 Ou… ouaaaaah !!
+6 Hé… hé ! Voilà que <NAME_AKINORI_8>\ns'effondre aussi !
+7 <NAME_AKINORI_8> ! Ça va ?
+8 Ne me dis pas que <NAME_AKINORI_8>\nest envoûté, lui aussi… ?
+9 Le Détecteur Yo-kai capte un nouveau signal.\nDu côté de [CR2]la Corniche[C]… Allons voir !
+
+@ev40_6200
+0 Ouah ! Cette personne aussi s'est effondrée !\nEt elle criait des trucs incompréhensibles… !
+1 Il y a un truc pas net !\nC'est forcément un Yo-kai !!
+2 Je sens une présence suspecte autour de cet homme…\nFaisons une [CR2]recherche[C] avec la Yo-kai Watch !
+
+@ev40_6300
+0 Hé, ça va pas, non ?!
+1 C'est à moi de dire ça !\nRends-nous <NAME_AKINORI_8> comme avant !
+2 Haaa… Irriiiiis…\nTu es la beauté d'une génération sur cent mille !
+3 J'en sais rien, moi !\nJe cherche juste quelqu'un !
+4 Mais à cause de toi,\nplein de gens se comportent bizarrement ces temps-ci.
+5 Tu peux toujours dire ça…\nJe ne rentrerai pas tant que je ne l'aurai pas vu… !
+6 Dis, « lui » ?\nTu cherches quelqu'un ?
+7 Oui !\nJe suis venue dans le monde humain pour suivre l'élu de mon cœur… !
+8 Je l'ai rencontré dans le monde des Yo-kai,\net il est troooop beau !
+9 Quand je pense à lui…\nhaaa, mon cœur n'arrête plus de battre !!
+10 Hi hi, tu es amoureuse,\nPâquerette.
+11 Ah, Iris sourit !\nTu es un ange descendu sur terre… non, une déesse !!
+12 Ouah, <NAME_AKINORI_8>\nest encore pire qu'avant !
+13 Hmm, les gens autour d'elle sont peut-être\ninfluencés par les sentiments de Pâquerette…
+14 Mais ces derniers temps,\nje ne le croise plus du tout dans le monde des Yo-kai…
+15 Une amie m'a dit qu'elle l'avait vu dans le monde humain,\nalors je suis venue le chercher !
+16 Mais je ne connais rien au monde humain,\nje me suis perdue… et je ne sais plus quoi faire.
+17 Dis, s'il te plaît !\nAide-moi à le retrouver !
+18 Il faut que je le voie pour lui avouer mes sentiments,\nsinon je ne vais pas tenir !
+19 Qu… qu'est-ce qu'on fait… ?
+20 Sinon, <NAME_AKINORI_8> ne nous servira à rien…\nOn aide Pâquerette ?
+21 Ouah ! Merci beaucoup !
+22 Euh… J'aimerais que vous m'emmeniez\naux endroits où on l'a aperçu !
+23 D'abord, je veux aller\nà l'école primaire du coin !
+24 Ce doit être [CR2]l'école primaire n° 1 de Granval du Passé[C],\ncelle où va Nolan !
+25 Allez ! Allons le chercher !

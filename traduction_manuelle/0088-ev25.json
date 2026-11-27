@@ -1,0 +1,376 @@
+[
+  {
+    "source": "[怖/こわ]がらせて　ごめんチョキ…！\nこのハサミで『[刃/は]』が[立/た]たないなんて　[強/つよ]いチョキね！",
+    "french": "Pardon de t'avoir fait peur, pince… !\nMes pinces n'ont rien pu contre toi, tu es fort, pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オイラは　チョッキー。\n[妖獄国技館/ようごくこくぎかん]のトビラを　[見張/みは]ってたチョキ！",
+    "french": "Moi, c'est Cratroce.\nJe gardais la porte du stade des Tournois Sumo, pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[約束通/やくそくどお]り　[通/とお]っていいチョキ！\nこれを[使/つか]えば　トビラを[開/あ]けられるチョキ！",
+    "french": "Comme promis, tu peux passer, pince !\nAvec ceci, tu pourras ouvrir la porte, pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　チョッキー！",
+    "french": "Merci, Cratroce !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ありがとね！　チョッキー！",
+    "french": "Merci, Cratroce !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　チョッキー。",
+    "french": "Merci, Cratroce.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ありがとな！　チョッキー！",
+    "french": "Merci, Cratroce !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "キミには　[可能性/かのうせい]を[感/かん]じたチョキ！\nきっと　ビッグな[力士/りきし]になれるチョキ！",
+    "french": "Je sens que tu as du potentiel, pince !\nTu deviendras sûrement un grand lutteur, pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そしていつか　あの[伝説/でんせつ]の[大横綱/だいよこづな]とも…。\nそのときを　[楽/たの]しみにしてるチョキ！",
+    "french": "Et un jour, peut-être même face au légendaire grand champion…\nJ'ai hâte de voir ça, pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ここが　[妖獄国技館/ようごくこくぎかん]…！",
+    "french": "Voici le stade des Tournois Sumo… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すごい　[豪華/ごうか]だなー…！\nここで[相撲/すもう]できたら　[絶対/ぜったい]たのしいよ！",
+    "french": "C'est super luxueux… !\nFaire du sumo ici, ça doit être trop bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレ　[相撲/すもう]ってテレビでしか[見/み]たことないんだよね。\nちょっと[緊張/きんちょう]してきたかも…。",
+    "french": "Moi, le sumo, je n'en ai vu qu'à la télé.\nJe commence à être un peu nerveux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]たちも　たくさんいるね！\nみんな　[相撲/すもう]をとるのかな？",
+    "french": "Il y a plein de Yo-kai aussi !\nIls vont tous faire du sumo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ひえ～　[勝/か]てるかな～？",
+    "french": "Hiii~, est-ce qu'on va gagner~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あっ　あそこにいるのって…。",
+    "french": "Ah, là-bas, c'est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よお　お[前/まえ]ら！\nちゃんとたどり[着/つ]けたみたいで　[安心/あんしん]したぜ！",
+    "french": "Salut, vous autres !\nJe suis rassuré de voir que vous êtes bien arrivés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "チョッキーのやつにも[会/あ]っただろ？\nトビラの[門番/もんばん]を　[任/まか]せていたからな。",
+    "french": "Vous avez rencontré Cratroce, non ?\nJe lui avais confié la garde de la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　[知/し]ってたんなら[教/おし]えてよ～！\n[勝/か]たないと[通/とお]せないって　[言/い]われてさ～。",
+    "french": "Ah ! Si tu le savais, tu aurais pu nous le dire~ !\nIl nous a dit qu'on ne passerait pas sans le battre~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "はは　[黙/だま]ってて[悪/わる]かったな！\nこれも[試練/しれん]のうちと[思/おも]ってさ。",
+    "french": "Haha, désolé de ne rien avoir dit !\nJe me suis dit que ça faisait partie de l'épreuve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ともかく　これで[試練/しれん]は[合格/ごうかく]だ。\n[相撲/すもう]も　バンバン[勝/か]ちあがってくれよ！",
+    "french": "Bref, l'épreuve est réussie.\nPour le sumo aussi, enchaînez les victoires !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[参加登録/さんかとうろく]は　[階段/かいだん]をのぼった[先/さき]の…\n[入口前/いりぐちまえ]にある[受付/うけつけ]からできる。",
+    "french": "L'inscription se fait à l'accueil,\ndevant l'entrée, en haut des escaliers.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よろしく[頼/たの]んだぞ　[妖怪探偵団/ようかいたんていだん]！",
+    "french": "On compte sur vous, les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "チョッキ～ン！！\nこのトビラの[先/さき]は　[妖獄国技館/ようごくこくぎかん]！",
+    "french": "Clac clac !!\nDerrière cette porte, c'est le stade des Tournois Sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]に　[出場/しゅつじょう]したいなら…\nオイラに[勝/か]って『[白星/しろぼし]』をあげるチョキ！",
+    "french": "Si tu veux participer aux Tournois Sumo Yo-kai…\nbats-moi et décroche une « étoile blanche », pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[心/こころ]の[準備/じゅんび]はできたチョキ？\nさあ　バトルするチョキ！！<SEL0001/0/1>",
+    "french": "Tu es prêt dans ta tête, pince ?\nAllez, on se bat, pince !!<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "グッフッフ…！！\n[弱/よわ]かったら　チョッキンしてやる！",
+    "french": "Gnéhéhé… !!\nSi t'es faible, je te coupe en deux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "このハサミに　ビビったチョキ～？\n[根性/こんじょう]ナシに　[大相撲/おおずもう]はできないチョキ！",
+    "french": "Mes pinces t'ont fait peur, pince~ ?\nSans courage, pas de Tournois Sumo, pince !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]ね…\nトビラはどこにあるんだっけ？",
+    "french": "Le stade des Tournois Sumo…\nla porte, elle était où, déjà ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[体/からだ]が　めいっぱい[動/うご]かせる\nところって　どこだろ…？",
+    "french": "Un endroit où l'on peut\nbien se dépenser… où ça peut être… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]って[言/い]ってたし\nいったん　[戻/もど]ってみよう！",
+    "french": "Ils ont parlé du monde des humains,\nalors retournons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれ　なんだろ。\n[運動場/うんどうじょう]に　[模様/もよう]…？",
+    "french": "Tiens, qu'est-ce que c'est ?\nUn motif sur le terrain de sport… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんだか『[土俵/どひょう]』みたいに\n[見/み]えなくもないかも！",
+    "french": "On dirait presque\nun « ring de sumo » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おぉ！　トビラ[発見/はっけん]！\n[土俵/どひょう]の[真/ま]ん[中/なか]ってことは…",
+    "french": "Oh ! Une porte !\nAu milieu du ring, ça veut dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]のトビラかな…？\n[入/はい]って[確/たし]かめてみよう。",
+    "french": "que c'est la porte du stade des Tournois Sumo… ?\nEntrons pour vérifier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_2830.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

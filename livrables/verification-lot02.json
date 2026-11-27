@@ -1,0 +1,167 @@
+{
+  "new_dialogues": 29,
+  "total_dialogues_with_lot01": 82,
+  "files_in_bundle": 5,
+  "remaining_japanese_in_this_file": 0,
+  "source_unchanged": true,
+  "roundtrip_verified": true,
+  "installed": false,
+  "tested_in_game": false,
+  "changes": [
+    {
+      "index": 0,
+      "source": "どうして　[宝剣殿/ほうけんでん]から[双剣山/そうけんざん]に…？\\n[時空/じくう]がゆがんでいるのか…　それとも…。",
+      "french": "Comment sommes-nous passés du pavillon de l'épée au Mont Zéphyr… ?\\nL'espace-temps serait-il déformé… ? À moins que…"
+    },
+    {
+      "index": 1,
+      "source": "[酒呑/さかみ]くん…　あれって[洞潔先生/どうけつせんせい]だよね？\\nでも　[私/わたし]たちには[気/き]づいていないみたい…。",
+      "french": "Sakami… C'est bien le professeur Dôketsu, là-bas ?\\nMais on dirait qu'il ne nous a pas remarqués…"
+    },
+    {
+      "index": 2,
+      "source": "おいおい…　いったいどうなってるんだ？\\nここ　[本当/ほんとう]に[双剣山/そうけんざん]なのか？　",
+      "french": "Hé… Qu'est-ce qui se passe ici ?\\nOn est vraiment au Mont Zéphyr ?"
+    },
+    {
+      "index": 6,
+      "source": "[朱夏様/しゅかさま]の[像/ぞう]は　[人目/ひとめ]につかぬよう\\n[隠/かく]された[場所/ばしょ]に　[建/た]てられている。",
+      "french": "La statue de Shuka a été érigée\\ndans un lieu caché, à l'abri des regards."
+    },
+    {
+      "index": 7,
+      "source": "[鬼/おに]の[力/ちから]をもつお[前/まえ]たちであれば　[見/み]つけられるだろうが\\n[気/き]をつけて[行/い]くんじゃぞ。",
+      "french": "Avec vos pouvoirs d'Oni, vous devriez pouvoir la trouver.\\nMais soyez prudents en chemin."
+    },
+    {
+      "index": 8,
+      "source": "[朱夏/しゅか]の[像/ぞう]だ。\\nなんだか　[見守/みまも]られてるような[気/き]がするなぁ…。",
+      "french": "C'est la statue de Shuka.\\nJ'ai l'impression qu'elle veille sur nous…"
+    },
+    {
+      "index": 9,
+      "source": "[朱夏/しゅか]の[像/ぞう]ね。\\nなんだか　[見守/みまも]られてるような[気/き]がするなぁ…。",
+      "french": "Voilà la statue de Shuka.\\nJ'ai l'impression qu'elle veille sur nous…"
+    },
+    {
+      "index": 10,
+      "source": "[朱夏/しゅか]の[像/ぞう]だわ。　やさしくて　[凛/りん]とした[顔/かお]ね…。\\n…[私/わたし]もあなたみたいに　なれるかしら？",
+      "french": "C'est la statue de Shuka. Son visage est doux et digne…\\nEst-ce que je pourrai un jour être comme toi ?"
+    },
+    {
+      "index": 11,
+      "source": "[朱夏/しゅか]の[像/ぞう]だ…。　どことなく\\n<NAME_NATSUME_8>にも　[面影/おもかげ]がある[気/き]がする…。",
+      "french": "C'est la statue de Shuka… Je trouve\\nqu'elle a un petit air de <NAME_NATSUME_8>…"
+    },
+    {
+      "index": 12,
+      "source": "[朱夏/しゅか]の[像/ぞう]だ。　へへっ！\\nなんか　[幸/しあわ]せそうな[顔/かお]してる[気/き]がするぜ…！",
+      "french": "C'est la statue de Shuka. Hé hé !\\nJe trouve qu'elle a l'air heureuse… !"
+    },
+    {
+      "index": 13,
+      "source": "『フドウ[雷鳴/らいめい][剣/けん]』を[持/も]つ[小僧/こぞう]…\\nいったい　[何者/なにもの]だ…？",
+      "french": "Ce gamin qui porte l'épée de foudre de Fudo…\\nQui est-il donc… ?"
+    },
+    {
+      "index": 14,
+      "source": "[双剣山/そうけんざん]に[住/す]まう　[気高/けだか]き[剣武魔神/けんぶまじん]・[朱雀/すざく]…。\\nよもや[人間/にんげん]などに　[押/お]し[負/ま]けるとはな…。",
+      "french": "Suzaku, le noble dieu guerrier du Mont Zéphyr…\\nQui aurait cru qu'un simple humain puisse le surpasser…"
+    },
+    {
+      "index": 27,
+      "source": "[朱雀様/すざくさま]の[東/ひがし]の[山/やま]は \\n[今/いま]は　[立/た]ち[入/い]ることはできぬ。",
+      "french": "La montagne de l'est, où réside Suzaku,\\nest inaccessible pour le moment."
+    },
+    {
+      "index": 28,
+      "source": "[麒麟様/きりんさま]の[西/にし]の[山/やま]ならば　[乗/の]せていってやろう。\\n[我/われ]の[背/せ]に[乗/の]って　[西/にし]へと[向/む]かうか？<SEL0001/0/1>",
+      "french": "Je peux vous porter jusqu'à la montagne de l'ouest, celle de Kirin.\\nVoulez-vous monter sur mon dos pour vous y rendre ?<SEL0001/0/1>"
+    },
+    {
+      "index": 29,
+      "source": "[西/にし]の[山/やま]だな…　[承知/しょうち]した。\\nでは[参/まい]ろうか。",
+      "french": "La montagne de l'ouest… Entendu.\\nAllons-y."
+    },
+    {
+      "index": 30,
+      "source": "そうか…　[西/にし]の[山/やま]に[行/い]きたくなったら\\n[声/こえ]をかけるがいい。",
+      "french": "Bien… Si vous voulez aller à la montagne de l'ouest,\\nvenez me parler."
+    },
+    {
+      "index": 31,
+      "source": "[双剣山/そうけんざん]の[試練/しれん]を[乗/の]り[越/こ]えし[者/もの]たちよ…\\n[麒麟様/きりんさま]の[西/にし]の[山/やま]と　[朱雀様/すざくさま]の[東/ひがし]の[山/やま]　どちらへ[向/む]かう？<SEL1001/0/2>",
+      "french": "Vous qui avez surmonté les épreuves du Mont Zéphyr…\\nIrez-vous à l'ouest, chez Kirin, ou à l'est, chez Suzaku ?<SEL1001/0/2>"
+    },
+    {
+      "index": 32,
+      "source": "[東/ひがし]の[山/やま]だな…　[承知/しょうち]した。\\nでは[参/まい]ろうか。",
+      "french": "La montagne de l'est… Entendu.\\nAllons-y."
+    },
+    {
+      "index": 33,
+      "source": "そうか…　[上/うえ]に[行/い]きたくなったら\\n[声/こえ]をかけるがいい。",
+      "french": "Bien… Si vous voulez monter,\\nvenez me parler."
+    },
+    {
+      "index": 34,
+      "source": "[我/われ]の[背/せ]に[乗/の]って　[少/すこ]し[下/した]の[方/ほう]へ[降/お]りるか？<SEL0001/0/1>",
+      "french": "Voulez-vous monter sur mon dos pour redescendre un peu ?<SEL0001/0/1>"
+    },
+    {
+      "index": 35,
+      "source": "わかった。\\n[降/お]りたくなったら　[声/こえ]をかけろ。",
+      "french": "Entendu.\\nVenez me parler quand vous voudrez descendre."
+    },
+    {
+      "index": 39,
+      "source": "ここの[景色/けしき]は　[素晴/すば]らしいからな…。\\nでは　しばし[待/ま]っていよう。",
+      "french": "La vue est magnifique, ici…\\nJe vais donc vous attendre un moment."
+    },
+    {
+      "index": 41,
+      "source": "フウくんとライちゃんに\\n[食/た]べものをあげますか？<SEL0001/0/1>",
+      "french": "Donner à manger\\nà Fû et Rai ?<SEL0001/0/1>"
+    },
+    {
+      "index": 42,
+      "source": "フウくんとライちゃんに\\n[CG2][極上/ごくじょう]にぎり[C]を[CR2]２[個/こ][C]あげますか？<SEL0001/0/1>",
+      "french": "Donner à Fû et Rai\\n[CR2]2[C] [CG2]boulettes de riz de luxe[C] ?<SEL0001/0/1>"
+    },
+    {
+      "index": 43,
+      "source": "フウくんに[CG2]シャケおにぎり[C]をあげた！",
+      "french": "Vous donnez du [CG2]Riz au saumon[C] à Fû !"
+    },
+    {
+      "index": 44,
+      "source": "ライちゃんに[CG2]いくらおにぎり[C]をあげた！",
+      "french": "Vous donnez du [CG2]Riz aux œufs[C] à Rai !"
+    },
+    {
+      "index": 45,
+      "source": "フウくんに[CG2][鴨/かも]せいろそば[C]をあげた！",
+      "french": "Vous donnez des [CG2]Nouilles au canard[C] à Fû !"
+    },
+    {
+      "index": 46,
+      "source": "ライちゃんに[CG2][大海老天/おおえびてん]うどん[C]をあげた！",
+      "french": "Vous donnez des [CG2]udon à la grosse crevette frite[C] à Rai !"
+    },
+    {
+      "index": 47,
+      "source": "フウくんとライちゃんに\\n[CG2][極上/ごくじょう]にぎり[C]を[CR2]２[個/こ][C]あげた！",
+      "french": "Vous donnez à Fû et Rai\\n[CR2]2[C] [CG2]boulettes de riz de luxe[C] !"
+    }
+  ],
+  "terminology_to_review": [
+    "Shuka",
+    "Sakami",
+    "Dôketsu",
+    "Kirin",
+    "Fû",
+    "Rai",
+    "boulettes de riz de luxe",
+    "udon à la grosse crevette frite"
+  ]
+}

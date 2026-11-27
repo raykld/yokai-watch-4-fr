@@ -1,0 +1,85 @@
+# Scènes ev24 — le tournoi d'Ananta (1)
+# カイラ武闘会 = tournoi d'Ananta ; 閻魔武闘会 = tournoi d'Enma ; 鬼闘技場 = Vélodrome Oni (nom de la carte)
+# ワルノリン = Deadcool ; フユニャン = Hovernyan ; アメイジング・ミッチー = l'Incroyable Typ ; Ｙフォース = Y-Force
+
+@ev24_9100
+0 Oh, cela faisait longtemps.\nMerci pour ton aide lors de l'assemblée des Yo-kai.
+1 Oh, tu fais aussi partie des détectives Yo-kai ?\nTu ne sembles pas être de cette époque.
+2 Salut ! Depuis, on s'entend bien avec les Yo-kai du futur !\nQuoi, t'as pas apporté de souvenir ?
+3 Ça fait longtemps !\nEuh, je n'ai pas apporté de souvenir, mais…
+4 Ça fait longtemps !\nEuh, je n'ai pas apporté de souvenir, mais…
+5 Ça fait longtemps.\nDésolé, je n'ai pas apporté de souvenir, mais…
+6 Ça fait longtemps !\nEuuuh, j'ai pas apporté de souvenir, mais…
+7 Vous vous êtes vraiment illustrés un peu partout.\nEuh, je n'ai pas apporté de souvenir, mais…
+8 Tenez, voilà !\nLe roi Ananta m'a demandé de vous remettre ça.
+9 Tenez, voilà !\nLe roi Ananta m'a demandé de vous remettre ça.
+10 On m'a confié ceci.\nLe roi Ananta m'a demandé de vous le remettre.
+11 Tiens, une livraison !\nLe roi Ananta m'a demandé de vous la remettre !
+12 Hmm… Y aurait-il encore eu une affaire ?
+13 Hé, lisons-la vite !
+14 Hé hé… Je vois.\nLe roi du futur a de drôles d'idées.
+15 Hé hé, moi, j'adore ce genre de truc !
+16 Transmets ceci au roi Ananta.\nNous deux acceptons.
+17 Ouais, j'ai hâte !\nNous, on est prêts quand il veut !
+
+@ev24_9200
+0 Oh, les détectives Yo-kai.\nQu'est-ce qui vous amène, cette fois ?
+1 En fait, le roi Ananta, qui vit dans le futur,\nnous a confié ceci.
+2 Oh, du roi du futur.
+3 Une lettre qui a traversé le temps…\nDe quoi peut-il bien s'agir ?
+4 C'est peut-être urgent.\nCette lettre… montrez-la-moi.
+5 Bien, lisons-la sans tarder.
+6 Hmm… Je vois.
+7 Ha ha ha, très bien !\nDites au roi du futur : « Accordé avec plaisir. »
+8 Ah… Oui, d'accord.
+
+@ev24_9300
+0 Vous avez remis les lettres. Merci pour votre peine.
+1 Qu'est-ce qu'il y avait d'écrit dedans ?
+2 Hmph, c'est vrai.\nIl est temps de vous l'expliquer, à vous aussi.
+3 … Autrefois, dans le monde des Yo-kai, pour choisir le prochain roi Enma,\non organisait un tournoi pour désigner le Yo-kai le plus fort…
+4 Il s'appelait le [CR2]tournoi d'Enma[C].\nVous y avez participé, vous aussi, dans le monde des Yo-kai du passé, non ?
+5 Mais moi, c'est Enma en personne qui m'a confié le trône.\nMa force n'a pas été reconnue par les habitants du monde des Yo-kai…
+6 C'est justement pour ça que je veux me mettre à l'épreuve.\nVoir si j'ai vraiment l'étoffe d'un roi.
+7 L'étoffe d'un roi…
+8 Oui. Alors, j'ai eu une idée.
+9 Un tournoi où s'affronteraient les plus forts de tout le monde des Yo-kai…\nnon, de tous les mondes, à travers le temps…
+10 Oui ! Moi, le roi serpent Ananta, l'ordonne !\nQue s'ouvre le [CR2]tournoi d'Ananta[C] !
+11 Le t… tournoi d'Ananta ?!
+12 Oui, et bien sûr, j'y participerai moi aussi.
+13 Celui qui montrera la plus grande force dans le tournoi\net le remportera sera reconnu comme le vrai roi.
+14 En tant que roi de ce monde des Yo-kai, je ne perdrai jamais.
+15 Le tournoi d'Ananta aura lieu au [CR2]Vélodrome Oni[C] du monde des Yo-kai du passé.\nÀ notre époque, il a déjà été démoli.
+16 C'est pour ça que vous avez écrit au roi Enma…
+17 Exactement. Je pars devant au tournoi.\nVous aussi, participez-y, je vous en prie.
+
+@ev24_9400
+0 C'est parti ! Voici le tournoi d'Ananta, organisé par le roi du futur !\nLe premier tour oppose les équipes suivantes !
+1 Finalistes du tournoi d'Enma !\nDes porteurs de miroir de légende, les « Détectives Yo-kai »…
+2 Après les originaux, l'alliance du passé et du futur !\nContre la « Grande Alliance Passé-Futur » !!
+3 Un tournoi au-delà des mondes, voilà qui a du style.\nNous avons fait équipe avec des Yo-kai du futur.
+4 Cette ambiance me rappelle le tournoi d'Enma !\nÇa fait longtemps que j'ai pas vu un combat aussi énorme… !
+5 L'occasion de combattre aux côtés de Yo-kai du passé… je vous en remercie.\nJe vais moi aussi donner tout ce que j'ai… !
+6 Vous, porteurs de Watch, m'avez bien aidé…\nmais dans ce combat, je ne ferai aucun cadeau… !
+8 Allons-y ! Tournoi d'Ananta, premier tour…\nQue le meilleur… gagne !!
+
+@ev24_9500
+0 Oh lààà !\nLe premier tour est remporté par les « Détectives Yo-kai » !!
+1 Place au deuxième tour ! Comme les « Détectives Yo-kai »,\nl'équipe qui a remporté son premier tour est…
+2 Le héros Yo-kai solitaire forme enfin une équipe ?!\nLa nouvelle équipe de héros menée par Deadcool s'appelle…
+3 Hé, hé, hé ! Laissez-nous au moins dire notre nom !!\nL'équipe ultra-méga-forte que j'ai fondée ! Son nom…
+4 Y-Force… !!
+5 Moi, c'est Hovernyan ! Le héros qui traverse le temps !\nEncaissez le cran de notre équipe de super-héros !
+6 Deadcool est vraiment pénible…\nBon, le tournoi a l'air sympa, alors je vais tout donner !
+7 La recrue prometteuse, l'Incroyable Typ !!\nMaintenant que je suis dans l'équipe la plus forte, je vais forcément gagneeer !!
+9 Allons-y, deuxième tour…\nCombat ! Commencez !!
+
+@ev24_9600
+0 Une louche équipe de héros ? Aucun problème !\nLe deuxième tour est remporté par les « Détectives Yo-kai » !!
+1 Et maintenant ! Place aux quarts de finale !\nLes « Détectives Yo-kai », en pleine forme dans ce tournoi, affrontent…
+2 Le légendaire dieu guerrier débarque à la tête des Yo-kai légendaires !\nLes « Super Legend Boys » !!
+3 Un tournoi, c'est trop génial !!\nAnanta a eu une idée de fou !
+4 Me battre aux côtés du dieu guerrier que j'admire…\nC'est pour moi le plus grand des honneurs !
+5 Shura-wouf ! Nous, les Yo-kai légendaires,\non va vous montrer un combat de folie !
+6 Les légendes du monde des Yo-kai sont réunies !\nC'est nous, l'équipe de légende la plus forte !
+8 Allons-y, place aux quarts de finale !\nNe ratez pas ce combat de légende !!

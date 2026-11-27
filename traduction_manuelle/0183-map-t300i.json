@@ -1,0 +1,3423 @@
+[
+  {
+    "source": "この[先/さき]には　[閻魔大王様/えんまだいおうさま]がおられる！\nくれぐれも　[無礼/ぶれい]なマネはせんことじゃ！",
+    "french": "Le grand roi Enma se trouve plus loin !\nSurtout, ne manquez pas de respect !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[大王様/だいおうさま]の[前/まえ]で　[怪/あや]しい[動/うご]きをしてみろ！\n[地下/ちか]の[牢屋/ろうや]から　[千年/せんねん]は[出/で]られないと[思/おも]え！",
+    "french": "Faites un geste suspect devant le grand roi,\net vous ne sortirez pas du cachot avant mille ans !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんじゃぁ！　[人間/にんげん]がなぜここにいる！？\nこの[閻魔宮殿/えんまきゅうでん]に　なんの[用/よう]じゃあ！",
+    "french": "Quoi ! Que fait un humain ici ?!\nQu'est-ce que tu viens faire au palais d'Enma ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[以前/いぜん]　この[宮殿/きゅうでん]に[賊/ぞく]が[進入/しんにゅう]したことがあったのだ。\nそいつは　ものの[数秒/すうびょう]で[捕/つか]まったがな。",
+    "french": "Autrefois, un intrus s'est introduit dans ce palais.\nIl a été arrêté en quelques secondes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そいつが　[今/いま]どうなったか[知/し]りたいだと？\n…ふっ　[知/し]らない[方/ほう]がいいこともあるぞ。",
+    "french": "Tu veux savoir ce qu'il est devenu ?\n… Hé, il y a des choses qu'il vaut mieux ignorer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[閻魔武闘会/えんまぶとうかい]の　[準備/じゅんび]で[忙/いそが]しい[時/とき]に…\nなんの[用/よう]じゃ　[人間/にんげん]！",
+    "french": "En pleine préparation du tournoi d'Enma…\nQu'est-ce que tu veux, humain !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]では　[見事/みごと]な[戦/たたか]いじゃった！\nしかも　[巨大/きょだい]な[妖怪/ようかい]まで[退/しりぞ]けるとはな！",
+    "french": "Un magnifique combat au tournoi d'Enma !\nEt tu as même repoussé ce Yo-kai géant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[会場/かいじょう]は\nこの[宮殿/きゅうでん]の[兵士/へいし]たちで　[警護/けいご]されるのだ。",
+    "french": "L'arène du tournoi d'Enma\nest gardée par les soldats de ce palais.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "…フンッ！　[我/われ]に[声/こえ]をかけるとは\nなかなか[肝/きも]がすわっている[人間/にんげん]だ！",
+    "french": "… Hmpf ! M'adresser la parole…\nTu as du cran, humain !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "この[宮殿/きゅうでん]の[兵士/へいし]は　[我/われ]が[鍛/きた]えている！\nゆえに　ここの[兵士/へいし]は[最強/さいきょう]で[最凶/さいきょう]なのである！",
+    "french": "C'est moi qui entraîne les soldats de ce palais !\nAussi, ils sont les plus forts et les plus féroces !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あお～ん！　なにゆえ[人間/にんげん]が[宮殿内/きゅうでんない]を\nウロついている！？",
+    "french": "Bleuuu ! Pourquoi un humain\nrôde-t-il dans le palais ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "いいか！　[怪/あや]しい[動/うご]きをしたら\nすぐに　たたき[出/だ]してやるからな！",
+    "french": "Écoute bien ! Au moindre geste suspect,\nje te jette dehors !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "くろ～ん！　ここは[神聖/しんせい]なる[閻魔宮殿/えんまきゅうでん]！\n[命/いのち]が[惜/お]しくば　[行動/こうどう]には[気/き]をつけることじゃ！",
+    "french": "Noiiir ! Ici, c'est le sacré palais d'Enma !\nSi tu tiens à la vie, surveille ta conduite !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "しかし　ご[子息/しそく]には[困/こま]ったものじゃ…\n[大王様/だいおうさま]の[意思/いし]が　まるで[伝/つた]わっておらん。",
+    "french": "Mais le fils du roi nous donne du souci…\nLa volonté du grand roi ne lui parvient pas du tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "まさか　ご[子息/しそく]があのような[姿/すがた]になられるとは…\nなにが[起/お]こったのか　まるでわからん…。",
+    "french": "Que le fils du roi prenne cette apparence…\nJe ne comprends pas du tout ce qui s'est passé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "しっ！　どこで[誰/だれ]が[聞/き]いているか　わからんぞ！",
+    "french": "Chut ! On ne sait jamais qui écoute !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ううむ…　これから[妖魔界/ようまかい]は\n[大/おお]きく[変/か]わっていくかもしれんな…。",
+    "french": "Hmm… Le monde des Yo-kai\nva peut-être beaucoup changer…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ここの[兵士/へいし]たちは　[選/えら]ばれた[精鋭/せいえい]ぞろいだ。\nかこくな[試練/しれん]を[突破/とっぱ]した[者/もの]が　ここにいるのだ。",
+    "french": "Les soldats d'ici sont une élite triée sur le volet.\nIls ont surmonté des épreuves terribles pour être là.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]でも[修行/しゅぎょう]は[欠/か]かさないが　[辛/つら]いと[思/おも]ったことはない…\nこの[宮殿/きゅうでん]を[守/まも]れることは　それほど[名誉/めいよ]なことなのだ。",
+    "french": "Je m'entraîne toujours, mais je n'ai jamais trouvé ça dur…\nProtéger ce palais est un tel honneur.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_mob_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[魔導鏡使/まどうきょうつか]いたちよ…\nお[前/まえ]たちの[戦/たたか]い　[私/わたし]が[見届/みとど]けるとしよう。",
+    "french": "Porteurs du miroir magique…\nJe serai témoin de votre combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よく[来/き]たな　[妖怪探偵団/ようかいたんていだん]。\n[妖魔界/ようまかい]は　お[前/まえ]たちを[歓迎/かんげい]するぞ。",
+    "french": "Bienvenue, détectives Yo-kai.\nLe monde des Yo-kai vous accueille.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こういった[内容/ないよう]ならば　いつでも[許可/きょか]しよう。\nふふふ…　[私/わたし]も[若/わか]い[頃/ころ]を[思/おも]い[出/だ]したぞ。",
+    "french": "Pour ce genre de chose, je donnerai toujours mon accord.\nHé hé… Ça me rappelle ma jeunesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おお　[探偵団/たんていだん]か　よく[来/き]た。\nすまないが　[今/いま]は[公務/こうむ]で[忙/いそが]しくてな。",
+    "french": "Oh, les détectives, bienvenue.\nDésolé, mais je suis occupé par les affaires officielles.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりも　[宮殿内/きゅうでんない]を[走/はし]り[回/まわ]っておる。\n[今/いま]は　[宮殿/きゅうでん]の[入/い]り[口/ぐち]のほうにいるのではないかな。　",
+    "french": "Zazel court aussi partout dans le palais.\nIl doit être du côté de l'entrée en ce moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "これは…　ううむ…\nしかし[大王/だいおう]としては…。",
+    "french": "Ceci… Hmm…\nMais en tant que grand roi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ぬらり…　いつの[間/ま]に　このようなものを…。\n[部下/ぶか]に[気/き]をつかわせるなど　[私/わたし]もまだまだだな。",
+    "french": "Zazel… Quand a-t-il préparé ceci…\nObliger mes subordonnés à s'inquiéter pour moi, j'ai encore à apprendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちのおかげで　[相撲/すもう]を[見/み]に[行/ゆ]ける。\nいつも[世話/せわ]をかけてしまって　すまないな。",
+    "french": "Grâce à vous, je peux aller voir le sumo.\nJe vous cause toujours du souci, désolé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[遠出/とおで]の[支度/したく]をせねばな。\n…はて？　[私/わたし]のふんどしが[見当/みあ]たらぬぞ…？",
+    "french": "Bon, il faut que je me prépare pour le voyage.\n… Hm ? Je ne trouve plus mon pagne… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちのおかげで　[相撲/すもう]を[見/み]に[行/ゆ]ける。\n[実/じつ]は　[私/わたし]は[雷電龍/らいでんりゅう]という[大横綱/だいよこづな]の[大/だい]ファンなのだ。",
+    "french": "Grâce à vous, je peux aller voir le sumo.\nEn fait, je suis un grand fan du grand champion Bossumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]…　あのシビれるような[強/つよ]さは\n[未来/みらい]の[妖魔界/ようまかい]でも　きっと[人気/にんき]なのであろう。",
+    "french": "Bossumo… Sa force électrisante\ndoit être populaire aussi dans le monde des Yo-kai du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[開催/かいさい]は[間近/まぢか]だ。\n[大王/だいおう][様/さま]のご[厚意/こうい]を　[無駄/むだ]にするでないぞ。",
+    "french": "Le tournoi d'Enma est imminent.\nNe gâchez pas la bienveillance du grand roi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[先日/せんじつ]の[閻魔武闘会/えんまぶとうかい]では\nあらたな[閻魔大王/えんまだいおう]を[決/き]めることはできなかった…。",
+    "french": "Lors du dernier tournoi d'Enma,\nnous n'avons pas pu désigner de nouveau roi Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ゆえに　[当面/とうめん]のところは\n[閻魔大王様/えんまだいおうさま]が　その[任/にん]を[続/つづ]けておられる。",
+    "french": "Aussi, pour l'heure,\nle grand roi Enma continue d'exercer sa charge.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]たちが[妖怪/ようかい]であったなら\n[無理/むり]にでも　[大王/だいおう]の[座/ざ]を[引/ひ]き[継/つ]がせたがな。",
+    "french": "… Si vous étiez des Yo-kai,\nje vous aurais fait succéder au trône, même de force.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]の[御前/ごぜん]である。\n[失礼/しつれい]のないように。",
+    "french": "Vous êtes devant le grand roi Enma.\nPas d'impolitesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "む…　[妖怪探偵団/ようかいたんていだん]か。\n[閻魔大王様/えんまだいおうさま]に　なにか[用/よう]か？",
+    "french": "Hm… Les détectives Yo-kai.\nVous voulez voir le grand roi Enma ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　いろいろと[手続/てつづ]きを[進/すす]めなければ…。\n[少/すこ]し　[忙/いそが]しくなるな…。",
+    "french": "Hm, il faut avancer les diverses démarches…\nJe vais être un peu occupé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[協力/きょうりょく]　[感謝/かんしゃ]するぞ。\n[CR2][明日/あす][C]になったら　[CR2][玉座/ぎょくざ]の[間/ま][C]に[来/き]てほしい。",
+    "french": "Merci de votre aide.\n[CR2]Demain[C], venez à la [CR2]salle du trône[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　[見/み]た[目/め]は[完璧/かんぺき]なのに\nいったい　[何/なに]が[足/た]りないというのか。",
+    "french": "Hm… L'apparence est parfaite,\nmais que peut-il bien manquer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]が[CR2]よく[身/み]に[着/つ]けているもの[C]…\n[私/わたし]が[渡/わた]したことは　[決/けっ]して[口外/こうがい]するなよ。",
+    "french": "Ce que le grand roi Enma [CR2]porte souvent sur lui[C]…\nNe dites jamais que c'est moi qui vous l'ai donné.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]の[大好物/だいこうぶつ]は[CR2]『[和/わ]　[食/く]いしん[房/ぼう]』[C]に\n[特注/とくちゅう]している　[CG2][特上/とくじょう]しもふり[特選/とくせん]すき[焼/や]き[C]だ。",
+    "french": "Le plat préféré du grand roi Enma, c'est la [CG2]fondue sukiyaki de bœuf persillé de premier choix[C]\ncommandée spécialement chez [CR2]« Chez le Gourmand »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "こちらで　[店/みせ]には[連絡/れんらく]しておく。\nすまないが　[受/う]け[取/と]りは[頼/たの]んだぞ。",
+    "french": "Je vais prévenir le restaurant.\nDésolé, mais je compte sur vous pour la récupérer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "さて…　[時空/じくう]を[超/こ]えた[旅/たび]になるな…\nあれも[必要/ひつよう]だしこれも…　カバンは２[個/こ]で[足/た]りるか？",
+    "french": "Bien… Ce sera un voyage à travers le temps…\nIl faut ceci, et cela… Deux valises suffiront ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[必要/ひつよう]な[物/もの]は\n[CG2]みがわり[人形/にんぎょう][C]　[CR2]１０[個/こ][C]だ。",
+    "french": "Ce qu'il faut, ce sont\n[CR2]dix[C] [CG2]poupées de fuite[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[世話/せわ]をかけるが\nできるだけ　[急/いそ]ぎでたのむぞ。",
+    "french": "Désolé pour le dérangement,\nmais faites au plus vite, je vous prie.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]たちは　[鬼闘技場/おにとうぎじょう]にいらっしゃる。\n[今/いま]　[大王/だいおう]の[間/ま]に[行/い]っても[誰/だれ]もおらぬぞ！",
+    "french": "Le grand roi Enma et les autres sont au Vélodrome Oni.\nSi vous allez à la salle du roi maintenant, il n'y aura personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "…ええのう　ぬらりさまは。\nワシも　[観覧席/かんらんせき]で[見/み]たかったわい！",
+    "french": "… Il a de la chance, sire Zazel.\nMoi aussi, j'aurais voulu regarder depuis les gradins !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "あお～ん！　[閻魔武闘会/えんまぶとうかい]に[出/で]るのだろう！？\nとっとと　[鬼闘技場/おにとうぎじょう]へ[向/む]かえぃっ！！",
+    "french": "Bleuuu ! Tu participes au tournoi d'Enma, non ?!\nFile au Vélodrome Oni !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "…ええのう　お[前/まえ]たちは。\nワシも　[出場/しゅつじょう]したかったわい！",
+    "french": "… Vous avez de la chance, vous.\nMoi aussi, j'aurais voulu participer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "プシュー…　ピー…　ガガ…\n[閻魔/えんま]…[大王/だいおう]イカ…！　[大王/だいおう]イカ…！　ププ…！",
+    "french": "Pshhh… Biip… Grr…\nGrand roi… Calamar… ! Grand calamar… ! Pff… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "よく[来/き]タな　[妖怪探偵団/ようかいたんていだん]。\n[妖魔界/ようまかい]は　お[前/まえ]たちヲ[歓迎/かんげい]するゾ。",
+    "french": "Bienvenue, détectives Yo-kai.\nLe monde des Yo-kai vous accueille.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　ちょっとオトナっぽい[場所/ばしょ]だな。\n[向/む]こうで　[魂/こん]サルが[待/ま]ってるぜ。",
+    "french": "Hé hé, c'est un endroit un peu adulte.\nLe Tâmarin t'attend là-bas.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i018_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ともだち[紹介/しょうかい]だってさ～！\nイイ[感/かん]じのともだち　できるといいな。",
+    "french": "Il paraît qu'il présente des amis !\nJ'espère que tu te feras de bons amis.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i018_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さっきの[妖怪/ようかい]…　コマさんだっけ？\nものすごい　[強運/きょううん]の[持/も]ち[主/ぬし]だったね～！",
+    "french": "Le Yo-kai de tout à l'heure… Komasan, c'est ça ?\nIl avait une chance incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i018_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[当店/とうてん]　はじまって[以来/いらい]の　[大当/おおあ]たりだったよ～！\nおもしろいものを[見/み]れてよかった～！",
+    "french": "C'était le plus gros lot depuis l'ouverture de la boutique !\nJ'ai vu un truc marrant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i018_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]は　[CR2]ヨーデル[大門/だいもん][C]に[行/い]きたかったんだよね？\nだったら　このお[店/みせ]をでて　[右/みぎ]にいったところだよ～！",
+    "french": "Ensuite, tu voulais aller à [CR2]Yotel[C], c'est ça ?\nAlors, sors de la boutique et prends à droite !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i018_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うい～　ひいっく…。\n[CG2]とろ～りピザチップ[C]…　もっと[食/た]べたぁい…。",
+    "french": "Hips… hic…\nDes [CG2]chips fondantes goût pizza[C]… j'en veux encore…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ママさ～ん…\nあと　ヨカコーラもおかわりぃ～…。",
+    "french": "Madaaame…\nEncore un Y-Cola aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　『スナックゆきおんな』のママさんに\nこうやって　[会/あ]える[日/ひ]が[来/く]るなんて…！",
+    "french": "Ah ! Rencontrer la patronne du « bar d'Angélik »\ncomme ça, quel jour… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[選/えら]ばれし[者/もの]だけがたどりつける　このお[店/みせ]…\nスナック[菓子/がし]マニアにとっては　まさに[聖地/せいち]…！",
+    "french": "Ce bar que seuls les élus peuvent trouver…\npour un fan de chips, c'est une véritable terre sainte… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なんだぁ？　[新顔/しんがお]かぁ！？\nオレの[宴/うたげ]の　ジャマすんなよ！？",
+    "french": "Quoi ? Un nouveau ?!\nNe gâche pas ma fête, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[店/みせ]は[最高/さいこう]でちゅねー！！\nオレちゃま　ここ[気/き]に[入/い]ったでちゅ！",
+    "french": "Ce bar est trop génial !!\nMoi, z'adore cet endroit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どんどん　おかわり[持/も]ってくるでちゅー！",
+    "french": "Apportez-en encore et encore !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　オレちゃまの[帰/かえ]るトコはここでちゅ！",
+    "french": "Ze sais bien que ma maison, c'est ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ママ～　スナックおかわりでちゅー！\nガンガン　[持/も]ってくるでちゅ～！",
+    "french": "Madame, encore des chips !\nApportez-en à volonté !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺ！　ぬっぺぬっぺ！！",
+    "french": "Nuppe ! Nuppe nuppe !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺっほ　ぬぺっほ！\nぬっぺぬっぺ～！！",
+    "french": "Nupeho, nupeho !\nNuppe nuppe !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うっうっ…　かなしい…",
+    "french": "Snif snif… Quelle tristesse…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "やってらんないよぉ～\nもうボクは　おしまいだ～…。",
+    "french": "J'en peux plus…\nC'est fini pour moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい。　[好/す]きなものを[頼/たの]んでね。<SEL5001/0/1>",
+    "french": "Bienvenue. Commandez ce qui vous plaît.<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]に　[注文/ちゅうもん]はないかしら？<SEL5001/0/1>",
+    "french": "Autre chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]てくれて　うれしかったわ。\nたまには　[顔/かお]を[見/み]せに[来/き]てちょうだいね。",
+    "french": "J'étais contente de te voir.\nPasse de temps en temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんが[帰/かえ]らないと　お[店/みせ]の[準備/じゅんび]ができないの。\n[悪/わる]いけど　[帰/かえ]らない[理由/りゆう]を[聞/き]いてみてちょうだいね。",
+    "french": "Tant que les clients ne partent pas, je ne peux pas préparer le bar.\nDésolée, mais demande-leur pourquoi ils ne partent pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんが　みんな[帰/かえ]ったら\nタマモについて　[教/おし]えてあげるわ。",
+    "french": "Quand tous les clients seront partis,\nje te parlerai de Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "（[行/い]っちゃった…　オレたちも[会場/かいじょう]に[行/い]こう）",
+    "french": "(Elle est partie… Allons aussi à l'arène.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "（[行/い]っちゃった…　わたしたちも[会場/かいじょう]に[行/い]こう）",
+    "french": "(Elle est partie… Allons aussi à l'arène.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "（[行/い]っちゃったわね…\n[私/わたし]たちも　[会場/かいじょう]に[行/い]きましょうか）",
+    "french": "(Elle est partie…\nAllons nous aussi à l'arène.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "（[行/い]っちゃったね…　[僕/ぼく]たちも[会場/かいじょう]に[行/い]こうか）",
+    "french": "(Elle est partie… Allons aussi à l'arène.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "（[行/い]っちゃったな…　オレたちも[会場/かいじょう]に[行/い]くかな）",
+    "french": "(Elle est partie… On va à l'arène nous aussi.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "（[行/い]っちゃった…　よし！　オレたちも[会場/かいじょう]に[行/い]こう）",
+    "french": "(Elle est partie… Bon ! Allons aussi à l'arène.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん。　[今/いま]は[仕事/しごと]はお[休/やす]み[中/ちゅう]です。",
+    "french": "Slurp. Je suis en pause pour l'instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ここは　[常連/じょうれん]さんが[多/おお]いんですよ～。\nこれも　ママさんが[人気/にんき]の[証拠/しょうこ]ですね。",
+    "french": "Il y a beaucoup d'habitués ici.\nC'est la preuve que la patronne est populaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ここだけの[話/はなし]　おエライ[方/かた]たちも\nおしのびで　ここに[通/かよ]ってるってウワサですよ…。",
+    "french": "Entre nous, il paraît que des gens importants\nviennent ici incognito…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i201_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]からどんなバトルが[見/み]れるのか\nすごく　[楽/たの]しみっす！",
+    "french": "J'ai trop hâte de voir\nquels combats on va voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界中/ようまかいじゅう]の　[強者/つわもの]が[集/あつ]まっているらしいです。\n[今日/きょう]は　[全力/ぜんりょく]で[応援/おうえん]しますよ～！",
+    "french": "Les plus forts de tout le monde des Yo-kai sont réunis, paraît-il.\nAujourd'hui, j'encourage à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[受付/うけつけ]はこのまま　[真/ま]っすぐ[進/すす]め！\nでも　[力/ちから][不足/ぶそく]のヤツの[出場/しゅつじょう]はムーリー！",
+    "french": "L'accueil, c'est tout droit !\nMais pour les faibles, participer, c'est impossiiible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[黒/くろ]いヤツらも　[意外/いがい]と\nこういう[大会/たいかい]が[好/す]きみたいじゃのう。",
+    "french": "Ces types noirs aussi ont l'air\nd'aimer ce genre de tournoi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ハッハッハ！　[今日/きょう]は[筋肉/きんにく]の[祭典/さいてん]！\n[一瞬/いっしゅん]たりとも　[目/め]が[離/はな]せないな！",
+    "french": "Ha ha ha ! Aujourd'hui, c'est la fête des muscles !\nOn ne peut pas en perdre une miette !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おぉ…　イイぞ…\n[我/わ]が[肉体/にくたい]が　[熱/あつ]くなってくるのを[感/かん]じる…！",
+    "french": "Oh… C'est bien…\nJe sens mon corps qui s'échauffe… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[強者/きょうしゃ]と[呼/よ]ばれる　[妖怪同士/ようかいどうし]のぶつかり[合/あ]い！\nこれは　[見逃/みのが]せませんよ～！",
+    "french": "Le choc des Yo-kai qu'on dit les plus forts !\nIl ne faut pas rater ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[流/なが]れダマが　[飛/と]んでくることもあるらしいので\n[観客席/かんきゃくせき]でも　[気/き]をつけないとですよっ！",
+    "french": "Il paraît que des tirs perdus peuvent arriver jusqu'ici,\nalors il faut faire attention même dans les gradins !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いつもは[宮殿/きゅうでん]を[守/まも]っているが\n[閻魔武闘会/えんまぶとうかい]の[開催中/かいさいちゅう]は　ここを[守/まも]るのが[務/つと]めなのだ。",
+    "french": "D'habitude, je garde le palais,\nmais pendant le tournoi d'Enma, mon devoir est de garder ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]は　[出場/しゅつじょう]する[妖怪/ようかい]たちの[控/ひか]え[室/しつ]だ。\n[人間/にんげん]は　[立/た]ち[入/い]り[禁止/きんし]である！",
+    "french": "Plus loin, ce sont les vestiaires des Yo-kai participants.\nInterdit aux humains !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あっか～ん！\nこの[先/さき]　[人間/にんげん]は[立/た]ち[入/い]り[禁止/きんし]じゃあ！",
+    "french": "C'est pas bieeeen !\nPlus loin, c'est interdit aux humains !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あの[太陽/たいよう]みたいな[妖怪/ようかい]は\nいったい　なにものだったっす…？",
+    "french": "Ce Yo-kai qui ressemblait à un soleil…\nc'était qui, au juste… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　すごくイヤな[感/かん]じがしたっす…\n[思/おも]い[出/だ]しただけで　[皿/さら]がかわいてきたっす！",
+    "french": "J'ai eu une sale impression…\nRien que d'y repenser, ma soucoupe se dessèche !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あの[大/おお]きな[目玉/めだま]　[怖/こわ]かったのう…\nお[主/ぬし]は　[大丈夫/だいじょうぶ]じゃったか？",
+    "french": "Cet œil géant faisait peur…\nTu vas bien, toi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "まさか　あんな[怪物/かいぶつ]が[現/あらわ]れるとは…\nびっくりしました～！",
+    "french": "Un monstre pareil, qui s'y attendait…\nQuelle surprise !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[飛/と]んできたビームが　[私/わたし]のしっぽをかすめたんですよ！\nおかげで　[美/うつく]しい[毛並/けな]みがチリチリです…。",
+    "french": "Un rayon a frôlé ma queue !\nDu coup, mon beau pelage est tout grillé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あの[時/とき]　お[前/まえ]たちがいてくれてよかった。",
+    "french": "Heureusement que vous étiez là à ce moment-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "おかげで　[観客/かんきゃく]たちを[逃/に]がすことができた。\n[礼/れい]を[言/い]わせてくれ…　[強/つよ]き[人間/にんげん]たちよ。",
+    "french": "Grâce à vous, on a pu évacuer les spectateurs.\nPermettez-moi de vous remercier… puissants humains.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あのような[悪/あ]しき[妖怪/ようかい]の[侵入/しんにゅう]を[許/ゆる]してしまうとは…",
+    "french": "Laisser entrer un Yo-kai aussi malfaisant…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "あっか～ん！\nイチから[鍛/きた]えなおしじゃあ～！",
+    "french": "C'est pas bieeeen !\nIl faut tout reprendre l'entraînement à zéro !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あの[太陽/たいよう]みたいな[妖怪/ようかい]を　やっつけたっす！？",
+    "french": "Vous avez vaincu ce Yo-kai qui ressemblait à un soleil ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "あんな[怖/こわ]い[妖怪/ようかい]に[立/た]ち[向/む]かえなんて\nすごい[強/つよ]いっすね～！",
+    "french": "Affronter un Yo-kai aussi effrayant,\nvous êtes trop forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "オレ　[勇気/ゆうき]もらえたっす！　ありがとうっす！",
+    "french": "Vous m'avez donné du courage ! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あの[時/とき]　[大会/たいかい]に[出場/しゅつじょう]していた[人間/にんげん]が\n[世界/せかい]を[救/すく]うとはのう。",
+    "french": "Qui aurait cru que les humains qui participaient au tournoi\nsauveraient le monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[人生/じんせい]は　なにが[起/お]こるかわらないものじゃの。\nそれがまた　[面白/おもしろ]かったりするんじゃがね。",
+    "french": "On ne sait jamais ce qui peut arriver dans la vie.\nEt c'est justement ce qui la rend intéressante.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[聞/き]きましたよ！\nあの　ワルい[妖怪/ようかい]をやっつけたとか！",
+    "french": "J'ai appris !\nVous avez vaincu ce méchant Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "いや～　あなたのおかげで[妖魔界/ようまかい]は[救/すく]われました！\n[本当/ほんとう]に　ありがとうございます！",
+    "french": "Eh bien, grâce à vous, le monde des Yo-kai est sauvé !\nMerci infiniment !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[時/とき]から　ただものでないとは[思/おも]っていたが\nまさか　あの[悪/あ]しき[妖怪/ようかい]を[倒/たお]すほどとは…！",
+    "french": "Depuis le tournoi d'Enma, je savais que vous n'étiez pas n'importe qui,\nmais vaincre ce Yo-kai malfaisant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "グワハハハ！\nワシも　まだまだ[若/わか]いモンには[負/ま]けてられないな！",
+    "french": "Gwahahaha !\nMoi non plus, je ne vais pas me laisser battre par les jeunes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]　[手合/てあ]わせしてくれ！\nひさしぶりに　[血/ち]がたぎってきたわ！",
+    "french": "Affronte-moi un de ces jours !\nÇa fait longtemps que je n'ai pas eu le sang aussi chaud !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "あっか～ん！！\nワシは[感動/かんどう]したんじゃあ！",
+    "french": "C'est pas bieeeen !!\nJ'en suis tout ému !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち[人間/にんげん]が　[妖魔界/ようまかい]を[救/すく]ってくれたことに\n[心/こころ]の[底/そこ]から　[感謝/かんしゃ]じゃ～！",
+    "french": "Que vous, des humains, ayez sauvé le monde des Yo-kai,\nje vous en remercie du fond du cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_mob_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[急/いそ]ごうぜ！！\n[閻魔武闘会/えんまぶとうかい]　もう[開会式/かいかいしき]がはじまるってよ！",
+    "french": "Allez, dépêchons-nous !!\nLa cérémonie d'ouverture du tournoi d'Enma commence !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "とうとう　ここまで[来/き]たか…。\nなんか　[緊張/きんちょう]してきたな！",
+    "french": "On est enfin arrivés jusque-là…\nJe commence à être nerveux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[休憩/きゅうけい]なしで　３[連戦/れんせん]か…。\n[準備/じゅんび]　しっかりしとこうぜ。",
+    "french": "Trois combats d'affilée sans pause…\nPréparons-nous bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いよいよ[本戦/ほんせん]だな…。\n[紫炎/しえん]を[倒/たお]すためにも　[勝/か]ち[進/すす]んでやろうぜ！",
+    "french": "Enfin la phase finale…\nPour vaincre Lux, on va gagner match après match !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちは　オレの[希望/きぼう]なんだ。\n[決勝戦/けっしょうせん]…　よろしく[頼/たの]んだぜ！！",
+    "french": "Vous êtes mon espoir.\nLa finale… je compte sur vous !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[会場/かいじょう]　すごい[妖気/ようき]がうずまいてる…。\n[妖怪/ようかい]たちの[戦/たたか]う[気持/きも]ちで　いっぱいだよ。",
+    "french": "Cette arène… une énergie Yo-kai énorme tourbillonne…\nElle est remplie de l'envie de combattre des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "みんな…　がんばってね！\n[私/わたし]　せいいっぱい[応援/おうえん]してるから！！",
+    "french": "Tout le monde… bon courage !\nJe vous encourage de toutes mes forces !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "みんなが[負/ま]けないように　お[祈/いの]りしてるからね。\n[紫炎/しえん]なんか　[大王様/だいおうさま]にさせちゃダメだよ…。",
+    "french": "Je prie pour que vous ne perdiez pas.\nNe laissez pas Lux devenir le grand roi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[来/こ]れたんだもん　きっと[大丈夫/だいじょうぶ]…。\nみんなのコト　[信/しん]じてるよ！",
+    "french": "Vous êtes arrivés jusqu'ici, ça va sûrement aller…\nJe crois en vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "この[閻魔武闘会/えんまぶとうかい]で　[空亡/そらなき]を[倒/たお]す[手/て]がかりを[見/み]つける…。\n[今度/こんど]こそ　[姫/ひめ]の[力/ちから]にならねば。",
+    "french": "Dans ce tournoi d'Enma, je trouverai un moyen de vaincre Mavrilyos…\nCette fois, je dois être utile à la princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]ともあろうお[方/かた]が　[予選/よせん]から[出場/しゅつじょう]させられるとは…\nですが　[私/わたし]たちに[勝/か]てる[奴/やつ]はいないでしょうね。",
+    "french": "Que la princesse doive participer dès les qualifications…\nMais personne ne pourra nous battre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[予選/よせん][程度/ていど]で　[負/ま]けるはずがない。\nこのオレが　[姫/ひめ]のそばにいるんだからな。",
+    "french": "Impossible de perdre en qualifications.\nPas avec moi aux côtés de la princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[本戦/ほんせん]は　そこそこの[実力/じつりょく]をもった[連中/れんちゅう]がいます。\n[戦/たたか]うのならば　[私/わたし]もお[連/つ]れください。",
+    "french": "En phase finale, il y a des adversaires d'un certain niveau.\nSi vous combattez, emmenez-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]の[戦/たたか]い　[少/すこ]しは[骨/ほね]のあるヤツが[出/で]そうだな。\nオレも[楽/たの]しませてもらうとするか…。",
+    "french": "Au prochain combat, il y aura peut-être quelqu'un de coriace.\nJe vais m'amuser aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]…　[紫炎/しえん]と[戦/たたか]うならば　[私/わたし]をお[連/つ]れください。\n[必/かなら]ず　[姫/ひめ]をお[守/まも]りいたしましょう。",
+    "french": "Princesse… Si vous affrontez Lux, emmenez-moi.\nJe vous protégerai, c'est certain.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]の[息子/むすこ]　か…。\nフン　[一度/いちど][戦/たたか]ってみたいと[思/おも]っていた。",
+    "french": "Le fils du grand roi Enma…\nHmpf, j'ai toujours voulu l'affronter.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "さあさあ　[開会式/かいかいしき]が[始/はじ]まっちゃうよ～！\n[待/ま]ってるおともだちに　[声/こえ]をかけてあげたら？",
+    "french": "Allez, allez, la cérémonie d'ouverture va commencer !\nVa donc parler à tes amis qui t'attendent ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "はぁい♪　[閻魔武闘会/えんまぶとうかい]　[受付/うけつけ]にようこそ～♪\nきみたちが　ウワサの『[妖怪探偵団/ようかいたんていだん]』ね～！",
+    "french": "Coucou ♪ Bienvenue à l'accueil du tournoi d'Enma ♪\nC'est vous, les fameux « détectives Yo-kai » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりさんから「[魔導鏡/まどうきょう]の『[格/かく]』を[見/み]ておけ」って\n[言/い]われてるんだよねぇ～。",
+    "french": "Zazel m'a dit : « Vérifie le rang de leur miroir magique. »",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "どれどれぇ…？",
+    "french": "Voyons voir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "すごぉい　バッチリじゃ～ん！\nさっすが　[大王様/だいおうさま]がお[認/みと]めになった[人間/にんげん]っ！！",
+    "french": "Génial, c'est parfait !\nVous êtes bien les humains reconnus par le grand roi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　さっそく\n[予選大会/よせんたいかい]の[説明/せつめい]　してあげるっ♪",
+    "french": "Alors, je vais tout de suite\nvous expliquer les qualifications ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[予選/よせん]の[会場/かいじょう]に　[入場/にゅうじょう]すると\n[休憩/きゅうけい]なし　ぶっ[続/つづ]けの[CR2]３[連戦/れんせん][C]がはじまるよ～！",
+    "french": "Une fois dans l'arène des qualifications,\nce sont [CR2]trois combats d'affilée[C] sans pause !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ここから[先/さき]は[CR2]セーブなし[C]　バトル[以外/いがい]での[CR2][回復/かいふく]もなし[C]！\n『[妖怪探偵団/ようかいたんていだん]』のみんな　[心/こころ]の[準備/じゅんび]はできてるぅ？<SEL0001/0/1>",
+    "french": "À partir de là, [CR2]pas de sauvegarde[C] et [CR2]pas de soins[C] en dehors des combats !\nDétectives Yo-kai, vous êtes prêts dans vos têtes ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]が[閻魔武闘会/えんまぶとうかい]に[挑/いど]むなんて　[前代未聞/ぜんだいみもん]！\n[胸/むね]がドキドキしちゃうねっ。",
+    "french": "Des humains au tournoi d'Enma, c'est du jamais vu !\nMon cœur bat la chamade.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ『[鬼闘技場/おにとうぎじょう]』までお[進/すす]みくださいませ～。\nご[武運/ぶうん]　[祈/いの]ってるねぇ～♪",
+    "french": "Alors, avancez jusqu'au « Vélodrome Oni ».\nJe vous souhaite bonne chance ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "…ウフフ　[私/わたし]も　[緊張/きんちょう]しちゃう～っ。\n[準備/じゅんび]は　[万全/ばんぜん]にお[願/ねが]いね♪",
+    "french": "… Hi hi, je suis nerveuse moi aussi.\nPréparez-vous bien ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ヤダッ　[大変/た～いへん]！　きみたち　[魔道鏡/まどうきょう]の『[格/かく]』\n[上/あ]げてないじゃな～い！！",
+    "french": "Oh non, catastrophe ! Vous n'avez pas augmenté\nle « rang » de votre miroir magique !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "まだ　[予選/よせん]までちょっとだけ[時間/じかん]はあるから\n[急/いそ]いで　[格/かく]を[上/あ]げてきちゃいなさ～いっ！！",
+    "french": "Il reste encore un peu de temps avant les qualifications,\nalors dépêchez-vous d'augmenter le rang !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[本戦/ほんせん]は　まだ[始/はじ]まらないわよぉ～。\n[休憩/きゅうけい]するなら　[今/いま]がチャンスっ♪",
+    "french": "La phase finale n'a pas encore commencé.\nSi vous voulez vous reposer, c'est le moment ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "え？　それどころじゃないの？\nよくわからないけど…　きっと[戻/もど]ってきてね。",
+    "french": "Hein ? Vous avez autre chose à faire ?\nJe ne comprends pas trop… mais revenez, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "まさか　[本戦/ほんせん]まで[勝/か]ち[進/すす]んじゃうなんて…\nきみたち　[本当/ほんとう]に[強/つよ]いんだねっ♪",
+    "french": "Arriver jusqu'en phase finale…\nVous êtes vraiment forts ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[本戦/ほんせん]は　これまで[以上/いじょう]に[激/はげ]しくなっちゃうよ♪\n『[妖怪探偵団/ようかいたんていだん]』のみんな　[心/こころ]の[準備/じゅんび]はできてるぅ？<SEL0001/0/1>",
+    "french": "La phase finale sera encore plus intense ♪\nDétectives Yo-kai, vous êtes prêts dans vos têtes ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　ついに　[行/い]っちゃうのねっ。\nこんなにドキドキするの　ひさしぶりだわぁ…。",
+    "french": "Ah, vous y allez enfin.\nÇa faisait longtemps que je n'avais pas eu le cœur qui bat autant…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ『[鬼闘技場/おにとうぎじょう]』までお[進/すす]みくださ～いっ。\nご[武運/ぶうん]　お[祈/いの]りしてるわね…♪",
+    "french": "Alors, avancez jusqu'au « Vélodrome Oni ».\nJe vous souhaite bonne chance…♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ふぅっ　[私/わたし]も　なんか[震/ふる]えてきちゃう～っ！\nくれぐれも　[準備/じゅんび]はしっかりしてねぇ♪",
+    "french": "Pfiou, je commence à trembler aussi !\nPréparez-vous vraiment bien ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "みんな　とうとう[決勝/けっしょう]に[挑/いど]んじゃうのね！\n[泣/な]いても[笑/わら]っても　[閻魔武闘会/えんまぶとうかい]　[最後/さいご]の[戦/たたか]いよぉ～♪",
+    "french": "Vous allez enfin disputer la finale !\nQuoi qu'il arrive, c'est le dernier combat du tournoi d'Enma ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎様/しえんさま]は　とっても[強/つよ]いわよ。\n『[妖怪探偵団/ようかいたんていだん]』のみんな　[心/こころ]の[準備/じゅんび]はできてる？<SEL0001/0/1>",
+    "french": "Sire Lux est très fort.\nDétectives Yo-kai, vous êtes prêts dans vos têtes ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎様/しえんさま]は　[妖魔界/ようまかい]で[一番/いちばん]の[実力者/じつりょくしゃ]だけど\nこわがってる[妖怪/ようかい]たちも[多/おお]いの～…。",
+    "french": "Sire Lux est le plus fort du monde des Yo-kai,\nmais beaucoup de Yo-kai ont peur de lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "ここだけの[話/はなし]…　[私/わたし]も　[紫炎様/しえんさま]より\nきみたちのこと　[応援/おうえん]してるか・も♥",
+    "french": "Entre nous… moi aussi, peut-être\nque je vous encourage plus que sire Lux ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "では『[鬼闘技場/おにとうぎじょう]』までお[進/すす]みくださいませぇ～♪\n[妖怪探偵団/ようかいたんていだん]　ゴーゴー！！",
+    "french": "Alors, avancez jusqu'au « Vélodrome Oni » ♪\nAllez, les détectives Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "うん　[準備/じゅんび]はしっかりしてねぇ～。\nまってるよぉ～♪",
+    "french": "Oui, préparez-vous bien.\nJe vous attends ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "がんばってね～　[応援/おうえん]してるわ♥",
+    "french": "Bon courage, je vous encourage ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[上手/うま]くいったみたいで　よかったわ♥\nまた　[何/なに]かあったら　[声/こえ]をかけてちょうだいね～。",
+    "french": "Je suis contente que ça ait marché ♥\nSi vous avez encore besoin, faites-moi signe.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "はぁい♪　[閻魔武闘会/えんまぶとうかい]　[鬼闘技場/おにとうぎじょう]へようこそ～♪\n[今/いま]は　[受付/うけつけ]お[休/やす]み[中/ちゅう]で～す。",
+    "french": "Coucou ♪ Bienvenue au Vélodrome Oni du tournoi d'Enma ♪\nL'accueil est fermé pour l'instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "でも　[話/はな]しかけてくれて　ありがと♪\n[私/わたし]に[会/あ]いたくなったら　いつでも[来/き]てねぇ～っ。",
+    "french": "Mais merci de m'avoir parlé ♪\nSi tu as envie de me voir, viens quand tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "カンカラカーン！　すげぇでやすよ！\nふぶき[姫/ひめ]さんが　スゴイ[仲間/なかま]を[集/あつ]めてくれやした！",
+    "french": "Kling-klang-klong ! C'est génial !\nBlizzaria a réuni des alliés incroyables !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "これなら　おしるこ[缶/かん]も　きっと[売/う]れやすよ！\nオイラも　[全身/ぜんしん][全霊/ぜんれい]の[全力/ぜんりょく]で　がんばりやすとも！",
+    "french": "Avec ça, les canettes de shiruko vont sûrement se vendre !\nMoi aussi, je vais donner tout ce que j'ai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "おお　ついに[始/はじ]まるんでやすね…。\nふぶき[姫/ひめ]さんも　[頼/たの]もしい[仲間/なかま]を[集/あつ]めてくれやした！",
+    "french": "Oh, ça commence enfin…\nBlizzaria a réuni des alliés fiables !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "あとはオイラが　おしるこ[缶/かん]を　[売/う]りまくるだけ！\nこの[缶太郎/かんたろう]　[命/いのち]をかけて　やってやりやすとも！",
+    "french": "Il ne me reste plus qu'à vendre mes canettes de shiruko à fond !\nMoi, Canettrouille, j'y mettrai ma vie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "ホントに　ありがとうございやした！\nおかげで　ついに　[無念/むねん]を[晴/は]らすことができやした！",
+    "french": "Merci infiniment !\nGrâce à vous, j'ai enfin pu me libérer de mon regret !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "オイラも　これから[心機/しんき][一転/いってん]　がんばってまいりやす！\nみなさまも　お[達者/たっしゃ]で！",
+    "french": "Moi aussi, je vais repartir à zéro et donner le meilleur !\nPortez-vous bien, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　この[子/こ]たちにも[声/こえ]をかけちゃった。\nこれなら　きっと[盛/も]りあがるわよ。",
+    "french": "Hi hi, j'ai aussi invité ces filles.\nAvec elles, ça va sûrement mettre l'ambiance.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "え！？　もう[集/あつ]めちゃったの！？",
+    "french": "Quoi ?! Tu les as déjà réunies ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！？　すごい…　もう[集/あつ]めちゃったんだ。",
+    "french": "Hein ?! Génial… Tu les as déjà réunies.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "うそ…　すごい…！　もう[集/あつ]めちゃうなんて。",
+    "french": "C'est pas vrai… génial… ! Les réunir aussi vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "すごい…！　こんなに[早/はや]く　[集/あつ]めるなんて…。",
+    "french": "Génial… ! Les réunir aussi vite…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "すごいな…！　こんなに[早/はや]く　[集/あつ]めちゃうなんて…。",
+    "french": "Génial… ! Les réunir aussi vite…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "すごい！　こんなに[早/はや]く　[集/あつ]めてくれるなんて！",
+    "french": "Génial ! Tu les as réunies aussi vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "うふふっ…　ありがとう。\nそう[言/い]ってもらえると　[頑張/がんば]った　かいがあったわ。",
+    "french": "Hi hi… merci.\nÇa valait la peine de faire des efforts.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[受付/うけつけ]で　[試合/しあい]のお[願/ねが]いをしてきてくれるかしら？\n[私/わたし]たちは　ここで[待/ま]ってるわ。",
+    "french": "Alors, tu peux aller demander le match à l'accueil ?\nNous, on t'attend ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "おつかれさま。\nうまくいったようで　よかったわ～。",
+    "french": "Bravo à tous.\nJe suis contente que ça ait marché.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]もそろそろ　お[店/みせ]に[帰/かえ]るわね。\nアナタたちも　またお[店/みせ]に[遊/あそ]びに[来/き]てね。",
+    "french": "Moi aussi, je vais rentrer au bar.\nVenez y faire un tour, vous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "[話/はなし]は[聞/き]かせてもらったわ。　[私/わたし]も　[協力/きょうりょく]するわね♪\nうふふ…　[会場/かいじょう]を　[思/おも]いっきり[寒/さむ]くしてやるんだから！",
+    "french": "J'ai entendu l'histoire. Je vais vous aider aussi ♪\nHi hi… Je vais refroidir l'arène à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "[頼/たの]まれた[以上/いじょう]　キッチリ[役目/やくめ]をこなさないとね…。\n[任/まか]せておいて！　[会場/かいじょう]をすごーく[寒/さむ]くしてみせるから！",
+    "french": "Puisqu'on me l'a demandé, je vais bien faire mon travail…\nComptez sur moi ! Je vais rendre l'arène glaciale !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "なかなか　[盛/も]りあがって　[楽/たの]しかったわ。\nまたこういうのがあったら　[呼/よ]んでくれてもいいわよ。",
+    "french": "C'était bien animé, je me suis amusée.\nS'il y a encore ce genre de chose, appelez-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちこそ　[妖魔界/ようまかい]の[頂点/ちょうてん]に[立/た]つチームよ。\n[楽/たの]しみにしていなさいっ！",
+    "french": "C'est nous l'équipe au sommet du monde des Yo-kai.\nAttendez-vous à du spectacle !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "[大王/だいおう][様/さま]には　[手/て]が[届/とど]かなかったけど\n[私/わたし]たちは　[夢/ゆめ]をあきらめたりしないわ！",
+    "french": "On n'a pas atteint le trône du grand roi,\nmais on n'abandonne pas nos rêves !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "[暑/あつ]くて[困/こま]ってるみんなのために\n[妖魔界/ようまかい]の　ひんやりクイーンを[目指/めざ]すの！",
+    "french": "Pour tous ceux qui souffrent de la chaleur,\nje vise le titre de reine fraîcheur du monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "おしるこを[売/う]るために　[会場/かいじょう]を[寒/さむ]くするんだよね？\n[私/わたし]も　[力/ちから]いっぱい　がんばるね。",
+    "french": "On refroidit l'arène pour vendre du shiruko, c'est ça ?\nJe vais aussi faire de mon mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　がんばって　[会場/かいじょう]を[寒/さむ]くしてみせるね。\nいっしょに　がんばろうね。",
+    "french": "Moi aussi, je vais refroidir l'arène.\nFaisons de notre mieux ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "おしるこ　ちゃんと[売/う]れてよかった…\n[私/わたし]も　なんだか　うれしいかも。",
+    "french": "Tant mieux, le shiruko s'est bien vendu…\nÇa me fait un peu plaisir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちのおかげで　[大/おお]いに[盛/も]り[上/あ]がった。\n[次回/じかい]の『[閻魔武闘会/えんまぶとうかい]』も　ぜひ[参加/さんか]してくれ。",
+    "french": "Grâce à vous, l'ambiance a été extraordinaire.\nParticipez aussi au prochain « tournoi d'Enma ».",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "[時代/じだい]を[超/こ]え　[未来/みらい]の[王/おう]の[雄姿/ゆうし]を[見/み]られるとはな。\n[面白/おもしろ]いこともあったものだ。",
+    "french": "Voir à travers le temps la bravoure du roi du futur…\nQuelle chose amusante.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ　[若/わか]き[王/おう]ではあるが…\n[立派/りっぱ]な『[大王/だいおう]』の[導/みちび]く　[未来/みらい]の[妖魔界/ようまかい]が[楽/たの]しみだな。",
+    "french": "C'est encore un jeune roi…\nmais j'ai hâte de voir le futur monde des Yo-kai guidé par ce « grand roi » remarquable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "この[時代以外/じだいいがい]にも　あれほどの[強者/つわもの]たちがいるのだな。\n[私/わたし]も[大王様/だいおうさま]の[側近/そっきん]として　[腕/うで]を[磨/みが]いておかねば…。",
+    "french": "Il existe donc d'aussi puissants guerriers en dehors de cette époque.\nEn tant que bras droit du grand roi, je dois aussi m'entraîner…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "ほほう…　[閻魔武闘会/えんまぶとうかい]の[観戦/かんせん]に[来/き]たのか？\n[我/われ]ら『[暑寒統一軍/あつさむとういつぐん]』の[応援/おうえん]　よろしく[頼/たの]むぞ！",
+    "french": "Oh oh… Tu viens voir le tournoi d'Enma ?\nEncourage bien notre « Armée Chaud-Froid » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "[天下/てんか][統一/とういつ]の[夢/ゆめ]　やぶれたり…。\nしかし　[我/われ]ら『[暑寒統一軍/あつさむとういつぐん]』は[永遠/えいえん]なり！",
+    "french": "Notre rêve d'unifier le pays est brisé…\nMais l'« Armée Chaud-Froid » est éternelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "メラ！　メラメラ～！\n（いよいよ[本番/ほんばん]だ…　[熱/あつ]くなってきたぜ！！）",
+    "french": "Flamme ! Flamme flamme !\n(C'est enfin le moment… Ça chauffe !!)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "メラ…　メラメラ～！\n（[誰/だれ]かが[炎/ほのお]を[求/もと]める[限/かぎ]り…　オレは[燃/も]え[続/つづ]けるぜ！）",
+    "french": "Flamme… Flamme flamme !\n(Tant que quelqu'un aura besoin de feu… je brûlerai !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　[武闘会/ぶとうかい]に[参加/さんか]するというウワサは\n[本当/ほんとう]だったようだな。",
+    "french": "La rumeur selon laquelle vous participez au tournoi\nétait donc vraie.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "だが　オレたちも[本気/ほんき]で[優勝/ゆうしょう]を[狙/ねら]っている…。\nお[互/たが]い　ベストを[尽/つ]くそうじゃないか！",
+    "french": "Mais nous aussi, nous visons sérieusement la victoire…\nDonnons tous deux le meilleur de nous-mêmes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]…　お[前/まえ]たちと[戦/たたか]えたこと\nオレは　[誇/ほこ]りに[思/おも]っているぜ！",
+    "french": "Détectives Yo-kai… Je suis fier\nd'avoir pu vous affronter !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "フユニャンから　お[前/まえ]たちの[話/はなし]は[聞/き]いている。\n[戦/たたか]うときを　[楽/たの]しみにしているぞ。",
+    "french": "Hovernyan m'a parlé de vous.\nJ'ai hâte de vous affronter.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "[悔/く]いの[無/な]い[戦/たたか]いだった　とは[言/い]い[切/き]れないが…\n[強敵/とも]と[会/あ]えたことには　[感謝/かんしゃ]しないとな。",
+    "french": "Je ne peux pas dire que je n'ai aucun regret…\nmais je dois être reconnaissant d'avoir rencontré de grands adversaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　ボクたちと[戦/たたか]うまで\n[敗退/はいたい]なんて　しないでおくれよ？",
+    "french": "Hé hé… Ne vous faites pas éliminer\navant de nous affronter, d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　きみたちが[優勝/ゆうしょう]したら\nみんな　ビックリするだろうねぇ。",
+    "french": "Hé hé… Si vous gagnez,\ntout le monde va être surpris.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "[大王様/だいおうさま]が　[出場/しゅつじょう]を[認/みと]めたといえど…\nお[前/まえ]たちに[負/ま]けるような[戦/たたか]いはせぬぞ！",
+    "french": "Même si le grand roi a autorisé votre participation…\nnous ne livrerons pas un combat à perdre contre vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[実力/じつりょく]を　あなどっていたようだ…。\n[人間/にんげん]も　なかなかやるのう！",
+    "french": "Nous avons sous-estimé votre force…\nLes humains ne sont pas mauvais non plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "ワシらは[無敵/むてき]の『[地獄/じごく]の[門番/もんばん]ズ』…\n[誰/だれ]が[相手/あいて]でも　[叩/たた]きのめしてやるわい！",
+    "french": "Nous sommes les invincibles « Gardiens de l'Enfer »…\nNous écraserons n'importe qui !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "カァ～～～ッ…。\nまだまだ　[修行/しゅぎょう]が[足/た]りんかったのう。",
+    "french": "Kaaah……\nNotre entraînement était encore insuffisant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は[閻魔大王様/えんまだいおうさま]が　ワシらの[戦/たたか]いを[見/み]てくださる！\n[気合/きあ]いがみなぎってきたぞ　あお～～～んっ！！",
+    "french": "Aujourd'hui, le grand roi Enma assiste à notre combat !\nJ'en ai l'énergie qui déborde, bleuuuuuu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "この[日/ひ]のために　[鍛錬/たんれん]を[積/つ]んできたというのに…。\nううっ　くやしいのう…！",
+    "french": "Nous qui nous sommes entraînés pour ce jour…\nOuin, quelle rage… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "あお～～～んっ！！\n[青鬼/あおおに]の　[遠吠/とおぼ]えじゃいっ！！",
+    "french": "Bleuuuuuu !!\nLe hurlement de l'oni bleu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "ああん…？　[人間/にんげん]が[閻魔武闘会/えんまぶとうかい]に[参加/さんか]するだと？\nバカも[休/やす]み[休/やす]み[言/い]えってんだよぉ！！",
+    "french": "Hein… ? Des humains au tournoi d'Enma ?\nArrête de dire des bêtises !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "ほぉう…　お[前/まえ]たち　[本戦/ほんせん]まで[上/あ]がってきたのか。\nオレらと[当/あ]たったら　[遠慮/えんりょ]なくぶっ[潰/つぶ]してやるぜ…。",
+    "french": "Oh… Vous êtes arrivés jusqu'en phase finale.\nSi on tombe contre vous, on vous écrase sans pitié…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]らのこと　[人間/にんげん]のクセにって[思/おも]ってたけどよ…\nその[強/つよ]さは　[認/みと]めるしかねぇよなぁ。",
+    "french": "Je me disais « c'est que des humains »…\nmais faut bien reconnaître votre force.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "[勝/か]ってくれや　[妖怪探偵団/ようかいたんていだん]。\nオレは…　[信/しん]じてるぜ。",
+    "french": "Gagnez, les détectives Yo-kai.\nMoi… je crois en vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "あの[閻魔様/えんまさま]が　[大王/だいおう]の[座/ざ]を[降/お]りると[決意/けつい]するとは\nなにか　[深/ふか]いお[考/かんが]えがあってのことであろう。",
+    "french": "Si le seigneur Enma a décidé de quitter le trône,\nc'est qu'il a de profondes raisons.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "ゆえに　[我/われ]らはあのお[方/かた]の[想/おも]いを[継/つ]ぎ\n[妖魔界/ようまかい]の[平和/へいわ]を　[保/たも]たねばならぬのだ…。",
+    "french": "Aussi, nous devons reprendre ses idéaux\net préserver la paix du monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[王/おう]…　その[座/ざ]にふさわしい[者/もの]となるべく\n[吾輩/わがはい]たちは　この[戦/たたか]いに[挑/いど]んでおる。",
+    "french": "Pour devenir dignes du trône du monde des Yo-kai,\nnous relevons ce défi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "たとえ　お[主/ぬし]らが[相手/あいて]だとしても\n[手加減/てかげん]はできぬぞ…。",
+    "french": "Même contre vous,\nje ne pourrai pas retenir mes coups…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎殿/しえんどの]は　[非情/ひじょう]なまでに[力/ちから]を[求/もと]めておる。\nゆえに[多/おお]くの[妖怪/ようかい]たちが　あのお[方/かた]を[恐/おそ]れているのだ。",
+    "french": "Sire Lux recherche la puissance de façon impitoyable.\nC'est pourquoi tant de Yo-kai le craignent.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ　あのお[方/かた]を[倒/たお]してくれ。\n[妖魔界/ようまかい]の[命運/めいうん]は　お[主/ぬし]らの[手/て]にかかっておる…。",
+    "french": "Détectives Yo-kai, battez-le.\nLe destin du monde des Yo-kai est entre vos mains…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "ここはひとつ　オレたちが[優勝/ゆうしょう]して\n[閻魔様/えんまさま]を　ゆっくりさせてやるぜ！",
+    "french": "On va gagner ce tournoi\net permettre au seigneur Enma de se reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "しかし…　[妖魔界/ようまかい]の[未来/みらい]をつくっていくって\n[考/かんが]えただけでも　ワクワクするよなぁ！",
+    "french": "Mais… rien que l'idée de construire l'avenir du monde des Yo-kai,\nça m'excite trop !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "[大王/だいおう][様/さま]は[厳/きび]しいが　[慈悲/じひ][深/ぶか]いお[方/かた]でなぁ。\nオレも[土蜘蛛/つちぐも]も　ずーっと[昔/むかし]から[尊敬/そんけい]してるんだ。",
+    "french": "Le grand roi est sévère, mais très bon.\nArachnus et moi, on l'admire depuis toujours.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "だからさ…　この[戦/たたか]いに[勝/か]って\nあのお[方/かた]の[跡/あと]を　[継/つ]いでみてぇんだよな！",
+    "french": "Alors… je veux gagner ce combat\net lui succéder !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "ついに　[紫炎様/しえんさま]のお[出/で]ましってワケだ…。\nヤベぇ[妖気/ようき]が　ビシビシ[伝/つた]わってくるぜ。",
+    "french": "Voilà enfin sire Lux…\nSon énergie Yo-kai terrifiante me parvient de plein fouet.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "オレらの[分/ぶん]も　ぶちかましてきてくれよな。\n[頼/たの]んだぜ　[妖怪探偵団/ようかいたんていだん]！",
+    "french": "Donnez-leur tout, pour nous aussi.\nOn compte sur vous, les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほ…　お[主/ぬし]の[考/かんが]えはお[見通/みとお]しじゃ。\nこのワシの　サイン[色紙/しきし]が[欲/ほ]しいんじゃろ？",
+    "french": "Ho ho ho… Je sais ce que tu as en tête.\nTu veux mon autographe, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]で[優勝/ゆうしょう]するのは　ワシらじゃからな。\n[今/いま]なら[特別/とくべつ]に　[握手/あくしゅ]もしてやるぞい。",
+    "french": "C'est nous qui allons gagner le tournoi d'Enma.\nPour l'instant, je te serre même la main, exceptionnellement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほ…　お[主/ぬし]の[考/かんが]えはお[見通/みとお]しじゃ。\nこのワシと　[記念写真/きねんしゃしん]を[撮/と]りたいんじゃろ？",
+    "french": "Ho ho ho… Je sais ce que tu as en tête.\nTu veux une photo souvenir avec moi, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]で[優勝/ゆうしょう]するのは　ワシらじゃからな。\n[好/す]きなポーズを　リクエストしていいぞい。",
+    "french": "C'est nous qui allons gagner le tournoi d'Enma.\nTu peux demander la pose que tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほ…　お[主/ぬし]の[考/かんが]えはお[見通/みとお]しじゃ。\nあの[男/おとこ]…　[紫炎/しえん]を[倒/たお]すつもりなんじゃろう？",
+    "french": "Ho ho ho… Je sais ce que tu as en tête.\nCet homme… tu comptes vaincre Lux, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "ワシも　お[主/ぬし]らに[命運/めいうん]をたくそう。\nホースとともにあらんことを…。",
+    "french": "Moi aussi, je vous confie notre destin.\nQue la Farce soit avec vous…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "やあ　[応援/おうえん]ありがとう！\n[妖魔界/ようまかい]は　[我/われ]ら『ニャベンジャーズ』が[守/まも]る！",
+    "french": "Salut, merci pour ton soutien !\nLe monde des Yo-kai est protégé par nous, les « Nyavengers » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "まさかキミたちも　[参加者/さんかしゃ]だったとは…。\n『ニャベンジャーズ』[史上/しじょう]　かつてない[強敵/きょうてき]だな！",
+    "french": "Vous aussi, vous participiez…\nUn adversaire comme les « Nyavengers » n'en ont jamais eu !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "『ニャベンジャーズ』は　エンドゲームとなったが…\nキミたちの[戦/たたか]いは　ここからが[本番/ほんばん]だ！",
+    "french": "Pour les « Nyavengers », c'est la fin de partie…\nmais pour vous, le vrai combat commence maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[新/あら]たなヒーローよ！\nキミたちの[幸運/こううん]を[祈/いの]っているぞ！！",
+    "french": "Nouveaux héros du monde des Yo-kai !\nNous vous souhaitons bonne chance !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "[自由/じゆう]と[平和/へいわ]のために　アタシら[妖怪/ようかい]ヒーローは\n[大王様/だいおうさま]の[座/ざ]を　[手/て]に[入/い]れるんだ！",
+    "french": "Pour la liberté et la paix, nous, les héros Yo-kai,\nallons conquérir le trône du grand roi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "アンタたちと[戦/たたか]うのが　[楽/たの]しみになってきたよ。\nつまんないところで[負/ま]けちゃダメだからね？",
+    "french": "J'ai hâte de vous affronter.\nNe perdez pas bêtement, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "あーあ　[決勝戦/けっしょうせん]　[出/で]たかったなぁ！\nアンタたち　[強/つよ]すぎるんだもん！！",
+    "french": "Pfff, je voulais trop être en finale !\nVous êtes beaucoup trop forts !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "こうなったら　アンタたちを[応援/おうえん]するしかないねぇ。\nさあ　[優勝/ゆうしょう]めざして[行/い]ってきな！！",
+    "french": "Puisque c'est comme ça, il n'y a plus qu'à vous encourager.\nAllez, foncez vers la victoire !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "[剣豪/けんごう]ブシニャンの[戦/たたか]いを　[我/われ]らの[技術/ぎじゅつ]でサポートする…\nこれぞまさに　[未来/みらい]の[戦/たたか]い[方/かた]だ！！",
+    "french": "Soutenir le combat du grand bretteur Shogunyan avec notre technologie…\nVoilà vraiment le combat du futur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "まさか　ブシニャンと[我/われ]らの[合体変形剣術/がったいへんけいけんじゅつ]が\n[大会/たいかい]のルールに[違反/いはん]していたとはな…。",
+    "french": "Qui aurait cru que la technique de sabre combinée de Shogunyan et nous\nenfreignait le règlement du tournoi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "[刀/かたな]を[構/かま]えたブシニャンを　[高速/こうそく]で[回転/かいてん]させる…\n[未来/みらい]の[技術/ぎじゅつ]は　[受/う]け[入/い]れられなかったようだ。",
+    "french": "Faire tourner à toute vitesse Shogunyan, sabre en main…\nLa technologie du futur n'a pas été acceptée.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]のサムライと　[未来/みらい]のロボットが[力/ちから]を[合/あ]わせれば\nどんな[相手/あいて]も　かなうはずがないのだ！",
+    "french": "Si le samouraï légendaire et les robots du futur unissent leurs forces,\npersonne ne peut leur résister !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "うむ　[時代/じだい]にあった[戦/たたか]い[方/かた]を[考/かんが]えねばな！\n[次/つぎ]の[武闘会/ぶとうかい]では　きっと[優勝/ゆうしょう]してみせよう。",
+    "french": "Hm, il faut penser à une façon de combattre adaptée à l'époque !\nAu prochain tournoi, nous gagnerons, c'est sûr.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "それがしの[軍団/ぐんだん]　『ロボザムライ』こそ\nこの[武闘会/ぶとうかい]の[覇者/はしゃ]になるのでござる！",
+    "french": "Mon armée, les « Robo-Samouraïs »,\nva dominer ce tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "お[主/ぬし]らと[戦/たたか]う[前/まえ]に　[散/ち]ってしまうとは…。\n[無念/むねん]なり　『ロボザムライ』…。",
+    "french": "Tomber avant même de vous affronter…\nQuelle infortune, « Robo-Samouraïs »…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "…うう　[目/め]が[回/まわ]って　[気持/きも]ち[悪/わる]いでござる…。",
+    "french": "… Ugh, j'ai la tête qui tourne, j'ai mal au cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        132
+      ]
+    ]
+  },
+  {
+    "source": "やはり　[我/われ]ら『[闇の探究者/ダークシーカー]』こそ\nもっとも[王/おう]に[近/ちか]き[者/もの]ということだな…。",
+    "french": "Comme prévu, nous, les « Chercheurs des Ténèbres »,\nsommes les plus proches du trône…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]ら『[闇の探究者/ダークシーカー]』は…\n[闇/やみ]より[出/い]でて　[闇/やみ]に[消/き]える…。",
+    "french": "Nous, les « Chercheurs des Ténèbres »…\nnaissons des ténèbres et disparaissons dans les ténèbres…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "だが…　ここで[出会/であ]えた[闇/やみ]の[仲間/なかま]たちを\n[我/われ]は[永遠/とわ]に　[忘/わす]れぬと[誓/ちか]おう…。",
+    "french": "Mais… je jure de ne jamais oublier\nles compagnons des ténèbres rencontrés ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "[我々/われわれ]　『おしのび[絶命団/ぜつめいだん]』が　[王/おう]となった[暁/あかつき]には\n[闇鍋/やみなべ]パーティーを　[開催/かいさい]する…。",
+    "french": "Quand nous, la « Brigade Fatale Incognito », serons rois,\nnous organiserons une fête de la fondue à l'aveugle…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "『おしのび[絶命団/ぜつめいだん]』の[戦/たたか]いは[終/お]わった…。\n[実家/じっか]に　[帰/かえ]らせてもらう…。",
+    "french": "Le combat de la « Brigade Fatale Incognito » est terminé…\nJe rentre chez mes parents…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "…[今日/きょう]は　[楽/たの]しかった。\n[仲間/なかま]とは　いいものだな…。",
+    "french": "… Aujourd'hui, c'était amusant.\nLes amis, c'est bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "まったく…　チーム[名/めい]は『[黄泉/よみ]ガエリーズ』だと\n[何度/なんど]も[言/い]っておるだろうに！！",
+    "french": "Franchement… Je vous ai dit cent fois\nque l'équipe s'appelle les « Revenants-Grenouilles » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "おお…　お[主/ぬし]ら！！\nワシも　[今日/きょう]のことは[忘/わす]れぬぞ！！",
+    "french": "Oh… vous !!\nMoi non plus, je n'oublierai pas cette journée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "『[黄泉/よみ]ガエリーズ』は　[永久/えいきゅう]に[不滅/ふめつ]じゃ～っ！！",
+    "french": "Les « Revenants-Grenouilles » sont immortels !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃいませ～\n[足/た]りないものがあれば　[買/か]っておくといいの～！<SEL5001/0/1>",
+    "french": "Bienvenue !\nAchète ce qui te manque !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "ハイ　どーぞなの！",
+    "french": "Voilà, tiens !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "もう　[買/か]わなくていいの～？<SEL5001/0/1>",
+    "french": "Tu n'as plus besoin d'acheter quelque chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "なにかあれば　また[来/く]るの～。",
+    "french": "Si tu as besoin, reviens !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃいませ～\nほしいものがあれば　[買/か]っておくといいの～！<SEL5001/0/1>",
+    "french": "Bienvenue !\nSi tu veux quelque chose, achète-le !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "マスターニャーダに\nおしるこ[缶/かん]を　ぜーんぶ[売/う]ってあげた！",
+    "french": "Tu as vendu toutes tes canettes de shiruko\nà Maître Nyada !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "あら～　いらっしゃ～い♪\n[CR2]『でたガシャ[勝負/しょうぶ]』[C]へようこそ～♥",
+    "french": "Oh là là, bienvenue ♪\nBienvenue au [CR2]« Défi du Bingo »[C] ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "ここでは　[CG2]ガシャどくろ[C]さんたちの\n[妖怪/ようかい]コレクションと[戦/たたか]えちゃうの～。",
+    "french": "Ici, tu peux affronter la collection de Yo-kai\nde [CG2]Grolos[C] et des autres.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "どんな[相手/あいて]と　[戦/たたか]えるかは\nきみたちの[運/うん]しだい～♥",
+    "french": "Quel adversaire tu affronteras,\nça dépend de ta chance ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "ふふふ～　[興味津々/きょうみしんしん]ってカンジね～。\nじゃあ　くわしく[説明/せつめい]しちゃうわよぉ♥",
+    "french": "Hi hi, tu as l'air très intéressé.\nAlors je t'explique en détail ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "あら～　いらっしゃ～い♪\n[CG2]『でたガシャ[勝負/しょうぶ]』[C]に[挑戦/ちょうせん]するの～？",
+    "french": "Oh là là, bienvenue ♪\nTu veux tenter le [CG2]« Défi du Bingo »[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "ガシャには　[超/ちょう]レアな[CG2]ツチノコ[C]さんもいるのぉ♪\nきみたちは　もう[出会/であ]えたかしら～？",
+    "french": "Dans le Bingo, il y a aussi le super rare [CG2]Noko[C] ♪\nTu l'as déjà rencontré ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "もし　[CG2]ツチノコ[C]さんに[勝/か]てたら\nお[金/かね]と[経験値/けいけんち]が　た～っぷりもらえるわよ～♥",
+    "french": "Si tu bats [CG2]Noko[C],\ntu gagnes plein d'argent et d'expérience ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "あら～　いらっしゃ～い♪\n[CR2]『でたガシャ[勝負/しょうぶ]』[C]の[調子/ちょうし]はいかが～？",
+    "french": "Oh là là, bienvenue ♪\nComment se passe ton [CR2]« Défi du Bingo »[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "ガシャどくろさんは　レベル４５～６５までの\nガシャどくろ[Ｇ/ジー]さんは　レベル７５～９５までの…",
+    "french": "Grolos a des Yo-kai de niveau 45 à 65,\nGrolos G, de niveau 75 à 95…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマンどくろさんは　レベル１００[以上/いじょう]の\n[妖怪/ようかい]を　コレクションしてるのよ～。",
+    "french": "et Bogos collectionne\ndes Yo-kai de niveau 100 et plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "きみたちのレベルに[合/あ]ったガシャを[選/えら]んで\nいっぱい[楽/たの]しんでいってね～♥",
+    "french": "Choisis le Bingo adapté à ton niveau\net amuse-toi bien ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "あら～　いらっしゃ～い♪\n[CR2]『でたガシャ[勝負/しょうぶ]』[C]を[楽/たの]しんでるみたいね～♥",
+    "french": "Oh là là, bienvenue ♪\nTu as l'air de bien t'amuser au [CR2]« Défi du Bingo »[C] ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "いっぱい[戦/たたか]ってくれてるみたいだから\n[私/わたし]から　ゴ・ホ・ウ・ビ　あげちゃう～♪",
+    "french": "Tu te bats beaucoup,\nalors je te donne une ré-com-pense ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "うふふ～　お[礼/れい]はいいのよ～。\nもっとも～っと　がんばってね～♥",
+    "french": "Hi hi, pas besoin de me remercier.\nContinue tes efforts ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～！　お[客/きゃく]かのう？\nまずは　[受付/うけつけ]のフゥミンに[話/はなし]を[聞/き]いておいで～。",
+    "french": "Grooolos ! Un client ?\nVa d'abord parler à Insomnelle, à l'accueil.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～！　よく[来/き]たな～！\n[CR2]でたガシャ[勝負/しょうぶ]【[梅/うめ]】[C]に[挑戦/ちょうせん]するのか～？<SEL0001/0/1>",
+    "french": "Grooolos ! Bienvenue !\nTu veux tenter le [CR2]Défi du Bingo (Prune)[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "ガッシャ～ン　よかろう～！\nさあ　なにが[出/で]るかな～？",
+    "french": "Grrolos, très bien !\nAllez, qu'est-ce qui va sortir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～…　そうか…。\nまた[今度/こんど]　ガシャをまわしにおいで～。",
+    "french": "Grooolos… Je vois…\nReviens faire tourner le Bingo une autre fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "ガッシャ～ン？\nまだ　[CR2]でたガシャ[勝負/しょうぶ]【[梅/うめ]】[C]に[挑戦/ちょうせん]したいのか～？",
+    "french": "Grrolos ?\nTu veux encore tenter le [CR2]Défi du Bingo (Prune)[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "もう[今日/きょう]の[無料/むりょう]サービス[分/ぶん]は　[終/お]わっておるから\n[CR2]3000[円/えん][C]かかるが　もう１[回挑戦/かいちょうせん]するのか～？<SEL0001/0/1>",
+    "french": "Le service gratuit du jour est terminé,\nça coûte [CR2]3 000 ¥[C]. Tu retentes ta chance ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "ガッシャ～ン　お[代/だい]はいただいたぞ～！\nさあ　なにが[出/で]るかな～？",
+    "french": "Grrolos, c'est payé !\nAllez, qu'est-ce qui va sortir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～　そうかそうか。\n[CR2]また[明日/あした][C]になったら[無料/むりょう]でまわさせてやろう。",
+    "french": "Grooolos, je vois, je vois.\n[CR2]Demain[C], je te laisserai tourner gratuitement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "もう[今日/きょう]の[無料/むりょう]サービス[分/ぶん]は　[終/お]わっておるから\n[CR2]3000[円/えん][C]かかるが　もう１[回挑戦/かいちょうせん]するのか～？",
+    "french": "Le service gratuit du jour est terminé,\nça coûte [CR2]3 000 ¥[C]. Tu retentes ta chance ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "…おっと　お[金/かね]を[持/も]っておらんようだな～。\n[CR2]3000[円/えん][C][持/も]って　またおいで～。",
+    "french": "… Oups, tu n'as pas assez d'argent.\nReviens avec [CR2]3 000 ¥[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～じーっ！　お[客/きゃく]かのう？\nまずは　[受付/うけつけ]のフゥミンに[話/はなし]を[聞/き]いておいで～。",
+    "french": "Grooolos G ! Un client ?\nVa d'abord parler à Insomnelle, à l'accueil.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～じーっ！\n[CR2]でたガシャ[勝負/しょうぶ]【[竹/たけ]】[C]に[挑戦/ちょうせん]したいのか～？",
+    "french": "Grooolos G !\nTu veux tenter le [CR2]Défi du Bingo (Bambou)[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "だが　おぬしら…\n[見/み]たところ　まだまだヒヨッコだのう。",
+    "french": "Mais vous…\nà vous voir, vous êtes encore des oisillons.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "う～む　その[腕/うで]の[魔導鏡/まどうきょう]の『[格/かく]』…\nそいつを[CR2][最高/さいこう]ランクまで[上/あ]げてくる[C]んだな。",
+    "french": "Hmm, le « rang » du miroir magique à ton bras…\n[CR2]monte-le au rang maximal[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "それぐらいの[実力/じつりょく]があったら\nワシのコレクションを　[見/み]せてやろう。",
+    "french": "Quand tu auras ce niveau,\nje te montrerai ma collection.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        176
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～じーっ！　よく[来/き]たな～！\n[CR2]でたガシャ[勝負/しょうぶ]【[竹/たけ]】[C]に[挑戦/ちょうせん]するのか～？<SEL0001/0/1>",
+    "french": "Grooolos G ! Bienvenue !\nTu veux tenter le [CR2]Défi du Bingo (Bambou)[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "ガッシャ～ン　よかろう～！\nさあ　でたガシャ[勝負/しょうぶ]じゃ～♪",
+    "french": "Grrolos, très bien !\nAllez, Défi du Bingo ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～じー…　そうか…。\nまた[今度/こんど]　ガシャをまわしにおいで～。",
+    "french": "Grooolos G… Je vois…\nReviens faire tourner le Bingo une autre fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～じーっ！\nまだ　[CR2]でたガシャ[勝負/しょうぶ]【[竹/たけ]】[C]に[挑戦/ちょうせん]したいのか～？",
+    "french": "Grooolos G !\nTu veux encore tenter le [CR2]Défi du Bingo (Bambou)[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "もう[今日/きょう]の[無料/むりょう]サービス[分/ぶん]は　[終/お]わっておるから\n[CR2]10000[円/えん][C]かかるが　もう１[回挑戦/かいちょうせん]するのか～？<SEL0001/0/1>",
+    "french": "Le service gratuit du jour est terminé,\nça coûte [CR2]10 000 ¥[C]. Tu retentes ta chance ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "ガ～シャ～じーっ　そうかそうか。\n[CR2]また[明日/あした][C]になったらおいで～。",
+    "french": "Grooolos G, je vois, je vois.\nReviens [CR2]demain[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "もう[今日/きょう]の[無料/むりょう]サービス[分/ぶん]は　[終/お]わっておるから\n[CR2]10000[円/えん][C]かかるが　もう１[回挑戦/かいちょうせん]するのか～？",
+    "french": "Le service gratuit du jour est terminé,\nça coûte [CR2]10 000 ¥[C]. Tu retentes ta chance ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "…おっと　お[金/かね]を[持/も]っておらんようだな～。\n[CR2]10000[円/えん][C][持/も]って　またおいで～。",
+    "french": "… Oups, tu n'as pas assez d'argent.\nReviens avec [CR2]10 000 ¥[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        184
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマーン！　お[客/きゃく]かのう？\nまずは　[受付/うけつけ]のフゥミンに[話/はなし]を[聞/き]いておいで～。",
+    "french": "Booogos ! Un client ?\nVa d'abord parler à Insomnelle, à l'accueil.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        185
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマーン！\n[CR2]でたガシャ[勝負/しょうぶ]【[松/まつ]】[C]に[挑戦/ちょうせん]したいのか～？",
+    "french": "Booogos !\nTu veux tenter le [CR2]Défi du Bingo (Pin)[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        186
+      ]
+    ]
+  },
+  {
+    "source": "だが　おぬしら…\nそんなウデマエでは　[相手/あいて]にならんぞ～。",
+    "french": "Mais vous…\navec ce niveau, vous ne faites pas le poids.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        187
+      ]
+    ]
+  },
+  {
+    "source": "おぬしらが　さらなる[力/ちから]を[身/み]につけ\n[CR2][限界/げんかい]を[突破/とっぱ][C]したら　また[来/く]ることだな。",
+    "french": "Quand vous aurez gagné en puissance\net [CR2]dépassé vos limites[C], revenez.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        188
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマーン！　よく[来/き]たな～！\n[CR2]でたガシャ[勝負/しょうぶ]【[松/まつ]】[C]に[挑戦/ちょうせん]するのか～？<SEL0001/0/1>",
+    "french": "Booogos ! Bienvenue !\nTu veux tenter le [CR2]Défi du Bingo (Pin)[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "よかろう～　ワシのコレクションは[強/つよ]いぞ～。\n[何/なに]が[出/で]るかは　お[楽/たの]しみだ～♪",
+    "french": "Très bien, ma collection est puissante.\nSurprise pour ce qui va sortir ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマーン…　そうか…。\nワシのコレクション…　また[今度/こんど][見/み]ておくれ。",
+    "french": "Booogos… Je vois…\nMa collection… viens la voir une autre fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマーン？\nまだ　[CR2]でたガシャ[勝負/しょうぶ]【[松/まつ]】[C]に[挑戦/ちょうせん]したいのか～？",
+    "french": "Booogos ?\nTu veux encore tenter le [CR2]Défi du Bingo (Pin)[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "もう[今日/きょう]の[無料/むりょう]サービス[分/ぶん]は　[終/お]わっておるから\n[CR2]30000[円/えん][C]かかるが　もう１[回挑戦/かいちょうせん]するのか～？<SEL0001/0/1>",
+    "french": "Le service gratuit du jour est terminé,\nça coûte [CR2]30 000 ¥[C]. Tu retentes ta chance ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "ギヤマーン　そうかそうか。\n[CR2]また[明日/あした][C]になったらおいで～。",
+    "french": "Booogos, je vois, je vois.\nReviens [CR2]demain[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        194
+      ]
+    ]
+  },
+  {
+    "source": "もう[今日/きょう]の[無料/むりょう]サービス[分/ぶん]は　[終/お]わっておるから\n[CR2]30000[円/えん][C]かかるが　もう１[回挑戦/かいちょうせん]するのか～？",
+    "french": "Le service gratuit du jour est terminé,\nça coûte [CR2]30 000 ¥[C]. Tu retentes ta chance ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        195
+      ]
+    ]
+  },
+  {
+    "source": "…おっと　お[金/かね]を[持/も]っておらんようだな～。\n[CR2]30000[円/えん][C][持/も]って　またおいで～。",
+    "french": "… Oups, tu n'as pas assez d'argent.\nReviens avec [CR2]30 000 ¥[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        196
+      ]
+    ]
+  }
+]

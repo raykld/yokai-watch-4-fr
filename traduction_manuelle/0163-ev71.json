@@ -1,0 +1,563 @@
+[
+  {
+    "source": "なつかしいな…\n[姉/ねえ]ちゃん…　[元気/げんき]そうだな。",
+    "french": "Ça me rappelle des souvenirs…\nGrande sœur… Elle a l'air d'aller bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のイツキの[姿/すがた]が　お[姉/ねえ]さんにも\n[見/み]えたらよかったのにな…。",
+    "french": "Si seulement ta sœur pouvait voir\nà quoi tu ressembles maintenant, Daniel…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いや　いいんだ。\n[元気/げんき]でやってるなら　それで。",
+    "french": "Non, ça va.\nSi elle va bien, ça me suffit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "たまには　こうやってさ\nお[姉/ねえ]さんに[会/あ]いに[来/こ]ような！",
+    "french": "Revenons de temps en temps\nvoir ta grande sœur comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…\nああ　ありがとな。",
+    "french": "<NAME_SHIN_8888>…\nOui, merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えっと…\nお　お[邪魔/じゃま]しま～す！！",
+    "french": "Euh…\nE… excusez-moi de déranger !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんの[家/いえ]に\n[堂々/どうどう]と[来/こ]れるなんて…♥",
+    "french": "Venir chez <NAME_FUMI_8888>\nsans me cacher… ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ともだちだし[当/あ]たり[前/まえ]でしょ？\n[変/へん]な<NAME_KETA_8888>くん。",
+    "french": "On est amis, c'est normal, non ?\nT'es bizarre, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そ　そっか！　[当/あ]たり[前/まえ]か～！\nえへ　えへへへ…。",
+    "french": "A… ah oui ! C'est normal, bien sûr !\nHé… hé hé hé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もう　お[父/とう]さん…。",
+    "french": "Franchement, papa…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "やあ！　きみたち[楽/たの]しんでるクマ？\nぼくは　[CG2]すもうんちく[魔/ま][C]だクマ。",
+    "french": "Salut ! Vous vous amusez bien, nours ?\nMoi, c'est le [CG2]Savantard du sumo[C], nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]のことなら　ぼくにおまかせクマ！\nどうクマ？　いろいろ[聞/き]いてみたいクマ？？<SEL6600/0/3>",
+    "french": "Pour tout ce qui touche aux Tournois Sumo Yo-kai, compte sur moi, nours !\nAlors, nours ? Tu veux me poser des questions ??<SEL6600/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]のことなら　ぼくにおまかせクマ！\nどうクマ？　いろいろ[聞/き]いてみたいクマ？？<SEL6610/0/4>",
+    "french": "Pour tout ce qui touche aux Tournois Sumo Yo-kai, compte sur moi, nours !\nAlors, nours ? Tu veux me poser des questions ??<SEL6610/0/4>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えぇ…　おもしろくないクマ…。\nまあ　[聞/き]きたくなったらいつでも[来/く]るクマ～！",
+    "french": "Oh… T'es pas drôle, nours…\nBon, reviens quand tu veux me poser des questions, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[CR2]『ノックバック』[C]について\n[教/おし]えてあげるクマ♪",
+    "french": "Alors je vais t'expliquer\nle [CR2]« recul »[C], nours ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[土俵/どひょう]で[攻撃/こうげき]を[受/う]けた[時/とき]に　ズザーッ！と\n[CR2][後/うし]ろにすべる[C]ことを　ノックバックというクマ。",
+    "french": "Quand on prend un coup sur le dohyo et qu'on [CR2]glisse en arrière[C]\ncomme ça, vzzzzz !, ça s'appelle le recul, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]はこれ　[CR2][相手/あいて]のＨＰが[少/すく]ないほど[C]\nたくさん　すべっていくクマ！",
+    "french": "En fait, [CR2]moins l'adversaire a de PV[C],\nplus il glisse loin, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "カンのいい　きみなら\nなんとなく　わかってると[思/おも]うけど…",
+    "french": "Toi qui es malin,\ntu l'avais sans doute deviné, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ノックバックの[力/ちから]は　<CMD_NORMAL_ATTACK>の[通常/つうじょう]こうげきよりも\n<CMD_SKILL>の[CR2]わざ[C]の[方/ほう]が　[CR2][大/おお]きくノックバックさせる[C]クマ。",
+    "french": "Pour le recul, les [CR2]techniques[C] <CMD_SKILL> font [CR2]reculer\nbeaucoup plus[C] que les attaques normales <CMD_NORMAL_ATTACK>, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[当然/とうぜん]　[強力/きょうりょく]なわざほど　[効果/こうか]も[高/たか]いんだけど\n[CR2][状態異常系/じょうたいいじょうけい][C]のわざは　[CR2]ノックバックの[力/ちから]は[小/ちい]さい[C]クマ。",
+    "french": "Évidemment, plus la technique est puissante, plus l'effet est fort,\nmais les techniques [CR2]d'altération d'état[C] ont [CR2]peu de recul[C], nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "だから　ノックバックの[大/おお]きさを[優先/ゆうせん]するのか\nわざの[効果/こうか]を[優先/ゆうせん]するのかは　きみ[次第/しだい]クマ！",
+    "french": "Alors, privilégier la force du recul\nou l'effet de la technique, c'est à toi de voir, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "つまり！　<CMD_SKILL_SELECT>で[切/き]り[替/か]えながら　[次々/つぎつぎ]と\nわざを[使/つか]うのが　[敵/てき]をぶっとばすコツってことクマね。",
+    "french": "Bref ! Changer avec <CMD_SKILL_SELECT> et enchaîner les techniques,\nc'est le secret pour envoyer valser l'ennemi, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　わざの[組/く]み[合/あ]わせで\nすんごい[戦略/せんりゃく]が　[見/み]つかるかもしれないクマよ！",
+    "french": "Selon les combinaisons de techniques, tu trouveras\npeut-être une stratégie de folie, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "『ノックバック』についての　うんちくは\nまあ　こんなところクマ～。",
+    "french": "Voilà pour mon savoir\nsur le « recul », nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[CR2]『ふらふら[状態/じょうたい]』[C]について\n[教/おし]えてあげるクマ♪",
+    "french": "Alors je vais t'expliquer\nl'état [CR2]« étourdi »[C], nours ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[読/よ]んで[字/じ]のごとく　ふらふらした[状態/じょうたい]クマ。\n[CR2][連続/れんぞく]でダメージを[受/う]け[続/つづ]ける[C]と　[発生/はっせい]しやすいクマ～。",
+    "french": "Comme son nom l'indique, c'est quand on est tout étourdi, nours.\nÇa arrive surtout quand on [CR2]encaisse des dégâts sans arrêt[C], nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だから　[敵/てき]がたくさん[出/で]てきたときなんかは\n[CR2][誰/だれ]かを[集中/しゅうちゅう]してねらう[C]のも　イイかもしれないクマ。",
+    "french": "Alors quand il y a beaucoup d'ennemis,\n[CR2]viser toujours le même[C], ça peut être une bonne idée, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "さらに　[CR2]ニガテ[属性/ぞくせい][C]でこうげきすると\n[格段/かくだん]に　ふらふら[状態/じょうたい]にさせやすくなるクマ！",
+    "french": "En plus, si tu attaques avec un [CR2]élément faible[C],\nl'ennemi sera bien plus facilement étourdi, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ふらふら[状態/じょうたい]になったら　すかさず\n[強力/きょうりょく]なわざを　お[見舞/みま]いしてやるといいクマよ！",
+    "french": "Quand il est étourdi, envoie-lui\naussitôt une technique puissante, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ではでは　ここからは[応用編/おうようへん]クマ。\nどうしても[勝/か]てないとき　そうびは[見直/みなお]してるクマ？",
+    "french": "Bon, passons au niveau avancé, nours.\nQuand tu n'arrives vraiment pas à gagner, tu revois ton équipement, nours ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][相手/あいて]のニガテ[属性/ぞくせい][C]に[合/あ]わせたり　[CR2][手数/てかず]の[多/おお]そうな[武器/ぶき][C]を\n[使/つか]うだけでも　[効果/こうか]があるクマよ。",
+    "french": "Rien qu'en t'adaptant à [CR2]l'élément faible de l'adversaire[C]\nou en prenant [CR2]une arme qui frappe souvent[C], ça aide, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]い[方/かた][次第/しだい]で　[相撲/すもう]バトルの[印象/いんしょう]が\nガラッと[変/か]わることも　あるかもしれないクマ～。",
+    "french": "Selon ta façon de combattre, ton impression des combats\nde sumo pourrait changer du tout au tout, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "『ふらふら[状態/じょうたい]』についての　うんちくは\nまあ　こんなところクマ～。",
+    "french": "Voilà pour mon savoir\nsur l'état « étourdi », nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[CR2]『のこった！』[C]について\n[教/おし]えてあげるクマ♪",
+    "french": "Alors je vais t'expliquer\nle [CR2]« Tiens bon ! »[C], nours ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう]で　[強烈/きょうれつ]な[攻撃/こうげき]が[当/あ]たると　たま～に\n[CR2][土俵際/どひょうぎわ]で[踏/ふ]みとどまることがある[C]クマ。",
+    "french": "Aux Tournois Sumo, quand une attaque puissante touche, il arrive parfois\nque l'adversaire [CR2]résiste au bord du dohyo[C], nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[勝負/しょうぶ]が[決/き]まりそうで[決/き]まらない…！\n[国技館中/こくぎかんじゅう]が　ワクワクする[瞬間/しゅんかん]でもあるクマ！",
+    "french": "La victoire semble acquise, mais non… !\nC'est un moment où tout le stade frissonne, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]ファンなら　この『のこった！』を\n[知/し]ってないと　モグリって[言/い]われちゃうクマよ。",
+    "french": "Un fan des Tournois Sumo Yo-kai qui ne connaît pas le « Tiens bon ! »,\non le traite d'imposteur, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ただ　この『のこった！』は\nいつでも[発生/はっせい]するわけじゃないクマ。",
+    "french": "Mais ce « Tiens bon ! »\nn'arrive pas à tous les coups, nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[連続攻撃/れんぞくこうげき]でノックバックしまくって\n[CR2][土俵際/どひょうぎわ]に[追/お]い[詰/つ]められたとき[C]に　[発生/はっせい]しやすいクマ！",
+    "french": "Ça arrive surtout quand tu le fais beaucoup reculer avec des attaques\nen rafale et qu'il est [CR2]acculé au bord du dohyo[C], nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "もし　[土俵際/どひょうぎわ]で[踏/ふ]みとどまってる[敵/てき]がいたら\n<CMD_RESERVE_CHANGE>でドーン！と　トドメをさしてやるクマ！",
+    "french": "Si un ennemi résiste au bord du dohyo,\nachève-le d'un grand coup avec <CMD_RESERVE_CHANGE>, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[実況/じっきょう]の「のこってなぁ～い！」って[叫/さけ]びは\n[何度/なんど][聞/き]いても　クセになるくらい[気持/きも]ちいいクマ♪",
+    "french": "Le cri du commentateur, « Il n'a pas tenuuu ! »,\nc'est si bon qu'on ne s'en lasse jamais, nours ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "『のこった！』についての　うんちくは\nまあ　こんなところクマ～。",
+    "french": "Voilà pour mon savoir\nsur le « Tiens bon ! », nours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[CR2]『[伝説/でんせつ]の[大横綱/だいよこづな]』[C]について\n[教/おし]えてあげるクマ♪",
+    "french": "Alors je vais t'expliquer\nle [CR2]« grand champion légendaire »[C], nours ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふ…　とうとうアレを\n[教/おし]えるときが[来/き]たクマね…。",
+    "french": "Hé hé hé… Le moment est enfin venu\nde t'apprendre « ça », nours…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "アレってのは　ずばり…\n[CR2][伝説/でんせつ]の[大横綱/だいよこづな]のスキ[C]を[引/ひ]き[出/だ]す　[裏/うら]ワザだクマ！！",
+    "french": "« Ça », c'est tout simplement… l'astuce pour\nprovoquer [CR2]une faille chez le grand champion légendaire[C], nours !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "パワー　スピード　[体力/たいりょく]…\nどれをとっても　まさに[最強/さいきょう]…。",
+    "french": "Puissance, vitesse, endurance…\nIl est vraiment le plus fort en tout…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "さらに　[本気/ほんき]を[出/だ]したとき\n[全身/ぜんしん]からエネルギーがあふれ[出/で]る[姿/すがた]は　[圧巻/あっかん]クマ！",
+    "french": "Et quand il se donne à fond, l'énergie qui jaillit\nde tout son corps, c'est impressionnant, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "でも[実/じつ]は　この[時/とき]こそ\n[唯一/ゆいいつ]　[CR2]ふらふら[状態/じょうたい]を[狙/ねら]えるチャンス[C]なんだクマ！",
+    "french": "Mais en fait, c'est justement là\nla [CR2]seule chance de l'étourdir[C], nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "つまり　[雷電龍/らいでんりゅう]が　[CR2][体/からだ]に[雷/かみなり]をまとってるとき[C]は\n[積極的/せっきょくてき]に　[CR2][強/つよ]いわざ[C]で[攻撃/こうげき]してみるクマ！",
+    "french": "Autrement dit, quand Bossumo est [CR2]couvert d'éclairs[C],\nattaque-le sans hésiter avec des [CR2]techniques puissantes[C], nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[簡単/かんたん]なことじゃないけど\n[試/ため]してみる[価値/かち]は　[充分/じゅうぶん]にあると[思/おも]うクマ！",
+    "french": "Bien sûr, ce n'est pas facile,\nmais ça vaut largement le coup d'essayer, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大横綱/だいよこづな]との[大一番/おおいちばん]\n[健闘/けんとう]を[祈/いの]ってるクマよ～！",
+    "french": "Pour ton grand combat contre le grand champion légendaire,\nje croise les doigts pour toi, nours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_3000.cfg.bin",
+        40
+      ]
+    ]
+  }
+]

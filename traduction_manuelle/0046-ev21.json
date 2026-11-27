@@ -1,0 +1,1663 @@
+[
+  {
+    "source": "たいへんズラ～　たいへんズラ～！",
+    "french": "C'est grave, c'est grave !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "コマさん　コマじろう！\nなにが　たいへんなの？",
+    "french": "Komasan, Komajiro !\nQu'est-ce qui est grave ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オラたち　[見/み]ちまったズラ！",
+    "french": "On l'a vu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうズラ！\nとんでもないヤツが　[現/あらわ]れたんズラ！",
+    "french": "Oui !\nUn type incroyable est apparu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！　とんでもないヤツ！？",
+    "french": "Quoi ! Un type incroyable ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ズラ…　\nあれは[妖怪/ようかい]とは　[思/おも]えない[見/み]た[目/め]だったズラよ…。",
+    "french": "Il n'avait vraiment pas\nl'air d'un Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[思/おも]い[出/だ]しただけで\n[身/み]の[毛/け]がおどるくらい　[怖/こわ]かったズラ…。",
+    "french": "Rien que d'y repenser,\nj'en ai les poils qui dansent tellement j'ai eu peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん！　それを[言/い]うなら「[身/み]の[毛/け]がよだつ」ズラ！\n[毛/け]がおどってたら　なんだか[楽/たの]しそうズラ！",
+    "french": "Frérot ! On dit « les poils qui se dressent » !\nSi tes poils dansent, ça a l'air plutôt joyeux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　[気味/きみ]が[悪/わる]いズラ～！\nいっしょに[正体/しょうたい]を　つきとめてほしいズラ！",
+    "french": "En tout cas, c'est trop bizarre !\nAide-nous à découvrir qui c'est !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うん！　なんだか[気/き]になるし\nいっしょに　つきとめよう！",
+    "french": "Oui ! Ça m'intrigue,\naidons-les !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "（もしかしたら　[未来/みらい]の[妖怪/ようかい]のことかも…！）",
+    "french": "(C'est peut-être un Yo-kai du futur… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ありがとズラ～！\nさすが<NAME_KETA_8888>ズラ！",
+    "french": "Merci !\nT'es vraiment génial, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "それで　コマさんたちが[見/み]たのは\nどんなヤツだったの？",
+    "french": "Et alors, il ressemblait à quoi,\nce que vous avez vu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "とにかく[背/せ]が[高/たか]くて　ひょろっとしてて…。",
+    "french": "Il était très grand, tout maigre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "キョロキョロ　あたりを[見回/みまわ]しながら\nブキミな[声/こえ]を[上/あ]げてて…。",
+    "french": "Il regardait partout autour de lui\net poussait des cris bizarres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あっ　そうズラ。\nちょうどあんな[感/かん]じの　[見/み]た[目/め]をしてたズラよ。",
+    "french": "Ah, voilà.\nIl ressemblait exactement à ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～～　たしかにそれはブキミだね…。",
+    "french": "Hein… C'est vrai que c'est bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "もんげ～～！！\nでたズラ～～～～！！",
+    "french": "Tourneboulant !!\nLe voilàààà !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ええーー！！　アレなの！？\nっていうかキモチ[悪/わる]っ！",
+    "french": "Quoiii ?! C'est lui ?!\nEt puis il est trop glauque !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ああー！　[逃/に]げた！！",
+    "french": "Ah ! Il s'enfuit !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]がさないズラー！！\n[追/お]いかけるズラよ！！",
+    "french": "Tu ne t'échapperas pas !!\nPoursuivons-le !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ズラ～…　いそがしかったズラ？",
+    "french": "Oh… Tu étais occupé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん！　あきらめることないズラ！\nオラたちだけでも　[正体/しょうたい]をつきとめるズラよー！！",
+    "french": "Frérot ! Pas question d'abandonner !\nOn va découvrir qui c'est, même tout seuls !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ズラ…！　とーぜんズラ！\n[兄/にい]ちゃんに　ついてくるズラ！！",
+    "french": "Oh… ! Évidemment !\nSuis ton grand frère !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "い　いつでも[手伝/てつだ]いにきていいズラよ…？",
+    "french": "T… Tu peux venir nous aider quand tu veux, hein… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "もんゲ～ロ～…。",
+    "french": "Tourneboulâââ…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あ～　ブキミだった…。",
+    "french": "Ah… C'était glauque…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ここまでズラ！\nオラのマネはやめて　かんねんするズラ！",
+    "french": "C'est fini !\nArrête de m'imiter et rends-toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ～………",
+    "french": "Croââââ………",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]つぁん………。",
+    "french": "Frangin…………",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[元/もと]いたところに[帰/かえ]るズラ！！",
+    "french": "Allez, retourne d'où tu viens !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ま　[待/ま]つズラ！",
+    "french": "A… Attends !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]ちゃん…？　どうしたズラ？",
+    "french": "Frérot… ? Qu'est-ce qu'il y a ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "…オラ　なんだか　このコマじろうが\n[悪/わる]いヤツには[見/み]えないズラよ。",
+    "french": "… Je ne sais pas pourquoi,\nmais ce Komajiro n'a pas l'air méchant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それに…　なんだか[困/こま]っているように[見/み]えるズラ。",
+    "french": "Et puis… on dirait qu'il a des ennuis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "コマさん…。",
+    "french": "Komasan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "コマじろうに[悪/わる]いヤツはいないズラ！\nオラが[断言/だんげん]するズラ！",
+    "french": "Il n'y a pas de méchant Komajiro !\nJe te le garantis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[妖気/ようき]を[感/かん]じたんで\nもしやと[思/おも]ったが　やっぱり[来/き]ておったか。",
+    "french": "Oh, j'ai senti de l'énergie Yo-kai,\nje me doutais bien que tu étais venu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]つぁん！！",
+    "french": "Frangin !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ええ～！　[兄/にい]ちゃん～！？",
+    "french": "Quoi ?! Son grand frère ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[皆/みな]　[弟/おとうと]が[迷惑/めいわく]かけたみたいだのう。",
+    "french": "Mon petit frère vous a causé du souci, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "それで　お[前/まえ]はここで　なにをしていたんだ？",
+    "french": "Et alors, qu'est-ce que tu faisais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "オラ　[怪/あや]しいトビラを[見/み]つけて\nなにか[事件/じけん]が[起/お]きてると[感/かん]じたゲロ！",
+    "french": "J'ai trouvé une porte louche\net j'ai senti qu'il se passait quelque chose, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "だからオラ　パトロールをして\nなにが[起/お]きているか　[調/しら]べていたんゲロ！",
+    "french": "Alors j'ai patrouillé\npour voir ce qui se passait, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "なるほどのう…　あいかわらず\nお[前/まえ]は　[正義感/せいぎかん]が[強/つよ]いやつだわい。",
+    "french": "Je vois… Tu as toujours\nautant le sens de la justice.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　[悪/わる]いヤツじゃなかったズラ！\nコマじろうは　みんないいヤツズラ！",
+    "french": "Je savais bien qu'il n'était pas méchant !\nLes Komajiro sont tous gentils !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "いきなり　[襲/おそ]いかかって[悪/わる]かったゲロ。\nお[前/まえ]たちがあまりに[怪/あや]しかったから　つい…。",
+    "french": "Pardon de vous avoir attaqués comme ça, croâ.\nVous aviez l'air tellement louches que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "その[姿/すがた]で　[怪/あや]しいとか[言/い]われたくないズラ…。",
+    "french": "J'aimerais pas qu'on me traite de louche\navec une tête pareille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　[２人/ふたり]はこのコマさんたちの\n[未来/みらい]の[姿/すがた]なの？",
+    "french": "Euh… Vous deux, vous êtes la forme future\nde ces Komasan ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　[名前/なまえ]が[同/おな]じだけで\nオレらは　[完全/かんぜん]に[赤/あか]の[他人/たにん]だな。",
+    "french": "Hmm, on a juste le même nom,\nmais on est de parfaits inconnus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ええ！　[名前/なまえ]いっしょなのに！？",
+    "french": "Quoi ! Avec le même nom ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ほっ…　オラの[未来/みらい]が\nあの[姿/すがた]じゃなくて　[安心/あんしん]したズラ…。",
+    "french": "Ouf… Je suis soulagé que mon avenir\nne ressemble pas à ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ま　[兄弟/きょうだい]がいるとこは[同/おな]じじゃな。\nオレらは[種族/しゅぞく]は[違/ちが]えど　[真/しん]のキズナで[結/むす]ばれておる。",
+    "french": "Bon, on a bien un frère, nous aussi.\nOn n'est pas de la même espèce, mais un vrai lien nous unit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ！　オラと[兄/にい]つぁんは\n[負/ま]けなし[無敵/むてき]の[兄弟/きょうだい]ゲロ！",
+    "french": "Croâ ! Mon frangin et moi,\non est les frères invincibles !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "へえ　いい[兄弟/きょうだい]なんだね。",
+    "french": "Oh, vous vous entendez bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]ず[知/し]らずのオラをかばうなんて\nお[前/まえ]の[兄/にい]つぁんは[変/か]わったやつゲロね。",
+    "french": "Me défendre alors que tu ne me connais même pas…\nton grand frère est un drôle de type, croâ.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "でも　オラの[兄/にい]つぁんみたいに\nかっこいい[兄/にい]つぁんだと[思/おも]う…　ゲロ。",
+    "french": "Mais c'est un grand frère classe,\ncomme le mien… croâ.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "とーぜんズラ！\nオラの[兄/にい]ちゃんはかっこいいんズラ！",
+    "french": "Évidemment !\nMon grand frère, il est trop classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "なんだってできるし　バトルだって[強/つよ]いズラ！\nねっ　[兄/にい]ちゃん！",
+    "french": "Il sait tout faire, et il est fort au combat !\nHein, frérot !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ズラッ！？　あ　あったり[前/まえ]ズラ！\n[兄/にい]ちゃんの[戦/たたか]うとこ　[見/み]せてやるズラよ～！",
+    "french": "Hein ?! É… Évidemment !\nJe vais te montrer comment ton grand frère se bat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "い　いつでもバトルに[呼/よ]んでくれていいズラ！\n[大活躍/だいかつやく]するズラよ！",
+    "french": "T… Tu peux m'appeler en combat quand tu veux !\nJe vais tout casser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "いいの！？　ありがとう　コマさん！",
+    "french": "C'est vrai ?! Merci, Komasan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　この[世界/せかい]に[来/き]て\nいい[経験/けいけん]をしたようだの。",
+    "french": "On dirait que tu as vécu\nune bonne expérience en venant dans ce monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ…　まあ[悪/わる]くなかったゲロ。",
+    "french": "Croâ… C'était pas mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "ところで　いつまでその[姿/すがた]でいるんだ？",
+    "french": "Au fait, tu comptes rester\nsous cette forme encore longtemps ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "そうだったゲロ。\nそろそろ　[元/もと]にもどるゲロ。",
+    "french": "C'est vrai, croâ.\nIl est temps que je reprenne ma forme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "もんゲーーロ！！",
+    "french": "Tourneboulâââ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "ズラッ！？　[小/ち]っちゃくなっちゃったズラ！",
+    "french": "Hein ?! Il est devenu tout petit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "この[見/み]た[目/め]も　コマじろうに\nそっくりズラね～。",
+    "french": "Comme ça aussi, il ressemble\ntrop à Komajiro.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "だから　そっくりじゃないズラー！！",
+    "french": "Je te dis qu'il ne lui ressemble pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと～！　[聞/き]いて[聞/き]いて！！\nさっきにそこに　[超怪/ちょうあや]しいヤツがいたんだけど～！！",
+    "french": "Hé ! Écoutez, écoutez !!\nIl y avait un type super louche juste là !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[超怪/ちょうあや]しいヤツ…？\nもしかして　ひょろっとしてた？",
+    "french": "Un type super louche… ?\nIl était tout maigre, par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[超怪/ちょうあや]しいヤツ…？\nもしかしてソイツって　ひょろっとしてた？",
+    "french": "Un type super louche… ?\nIl n'était pas tout maigre, par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうそう！　そこのお[店/みせ]をね\n[外/そと]からジーッと[見/み]てて　[超怖/ちょうこわ]かったの！",
+    "french": "Oui, oui ! Il fixait ce magasin\nde l'extérieur, j'ai eu super peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えぇ　なにそれ…　こわっ…。",
+    "french": "Quoi ? Mais… ça fait peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それは…　[怖/こわ]いね…。",
+    "french": "Ça… ça fait peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "こわ！！　なんだよソレ！！",
+    "french": "Flippant !! C'est quoi, ce truc ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "でしょ！？　あんな[妖怪/ようかい]　[見/み]たことないんだけど！",
+    "french": "Hein ?! J'ai jamais vu un Yo-kai pareil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それから　その[妖怪/ようかい]はどこに[行/い]ったの？",
+    "french": "Et ensuite, il est allé où, ce Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それから　その[妖怪/ようかい]はどこに[行/い]ったんだ？",
+    "french": "Et ensuite, il est allé où, ce Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "しばらくお[店/みせ]を[見/み]た[後/あと]　[CR2]「のどかわいた…」[C]ってだけ\nつぶやいて　どこかに[走/はし]っていっちゃった…。",
+    "french": "Après avoir regardé le magasin un moment, il a juste murmuré\n[CR2]« J'ai soif… »[C] et il est parti en courant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "コンたん　このままじゃ\n[怖/こわ]くてお[外/そと][歩/ある]けないから　つかまえてー！",
+    "french": "Jeniflair a trop peur pour sortir maintenant,\nalors attrapez-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった！　オレにまかせて！",
+    "french": "D'accord ! Laisse-moi faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった！　[私/わたし]にまかせて！",
+    "french": "D'accord ! Laisse-moi faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった。　[後/あと]は[僕/ぼく]にまかせて。",
+    "french": "D'accord. Je m'occupe du reste.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "オーケー！　[妖怪探偵団/ようかいたんていだん]にまかせろ！",
+    "french": "OK ! Laisse faire les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　もしかして\nここに[怪/あや]しい[妖怪/ようかい]とか[来/こ]なかった？",
+    "french": "Dis, est-ce qu'un Yo-kai louche\nserait passé par ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　もしかして\nここに[怪/あや]しい[妖怪/ようかい]とか[来/こ]なかったかな？",
+    "french": "Dis, est-ce qu'un Yo-kai louche\nserait passé par ici, par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なあ　もしかして\nここに[怪/あや]しい[妖怪/ようかい]とか[来/こ]なかったか？",
+    "french": "Dis, un Yo-kai louche\nne serait pas passé par ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "んー？　[怪/あや]しいかはわからないけど…。",
+    "french": "Hmm ? Je ne sais pas s'il était louche, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そこの[川/かわ]で　バタフライで[泳/およ]いでる[妖怪/ようかい]ならいたわよ。\n[水/みず]をガブガブ[飲/の]みながらね。",
+    "french": "Il y avait un Yo-kai qui nageait le papillon dans la rivière.\nEn buvant de l'eau à grandes gorgées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いや　[充分/じゅうぶん]　[怪/あや]しいよ！　[絶対/ぜったい]さっきの[妖怪/ようかい]だ！\nやっぱり　[川/かわ]の[水/みず]を[飲/の]みに[来/き]てたんだ！",
+    "french": "Mais si, c'est super louche ! C'est sûrement le Yo-kai de tout à l'heure !\nIl venait bien boire l'eau de la rivière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いや　[充分/じゅうぶん]　[怪/あや]しいよ！\nさっきの[妖怪/ようかい]　やっぱり　[川/かわ]の[水/みず]を[飲/の]みに[来/き]てたんだ…。",
+    "french": "Mais si, c'est super louche !\nLe Yo-kai de tout à l'heure venait bien boire l'eau de la rivière…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それは[充分/じゅうぶん]　[怪/あや]しいよ…\nやっぱり　さっきの[妖怪/ようかい]が[川/かわ]の[水/みず]を[飲/の]みに[来/き]てたのか。",
+    "french": "C'est très louche…\nLe Yo-kai de tout à l'heure venait bien boire l'eau de la rivière.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いや　[充分/じゅうぶん]　[怪/あや]しいだろ！　[絶対/ぜったい]さっきの[妖怪/ようかい]だな！\nやっぱり　[川/かわ]の[水/みず]を[飲/の]みに[来/き]たな！",
+    "french": "Mais si, c'est super louche ! C'est sûrement le Yo-kai de tout à l'heure !\nIl venait bien boire l'eau de la rivière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "よく[考/かんが]えたら　ブキミね…\nアレは　いったい[何/なん]だったの？",
+    "french": "En y repensant, c'est bizarre…\nC'était quoi, ce truc ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "オレたち　その[妖怪/ようかい]を[追/お]っているんだ。\nどこに[行/い]ったか　わからないかな？",
+    "french": "On poursuit ce Yo-kai.\nTu ne saurais pas où il est allé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たち　その[妖怪/ようかい]を[追/お]っているの。\nどこに[行/い]ったか　わからないかな？",
+    "french": "On poursuit ce Yo-kai.\nTu ne saurais pas où il est allé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たち　その[妖怪/ようかい]を[追/お]っているんだ。\nどこに[行/い]ったか　わからないかな？",
+    "french": "On poursuit ce Yo-kai.\nTu ne saurais pas où il est allé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "オレたち　その[妖怪/ようかい]を[追/お]っているんだ！\nどこに[行/い]ったか　[見/み]てないか？",
+    "french": "On poursuit ce Yo-kai !\nTu l'as vu partir quelque part ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "どこに[行/い]ったかは　わからないけど…\nそういえば　[気/き]になる[行動/こうどう]をしてたわね。",
+    "french": "Je ne sais pas où il est allé…\nmais il faisait un truc bizarre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]かをさがしているのか　キョロキョロして…\nたしか「[高/たか]い[所/ところ]からさがす…」って[言/い]ってたわ。",
+    "french": "Il regardait partout comme s'il cherchait quelqu'un…\nIl a dit « Je vais chercher d'en haut… ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]かをさがして…？\nこっちの[世界/せかい]に　[知/し]り[合/あ]いがいるってことなのかな…。",
+    "french": "Il cherche quelqu'un… ?\nIl connaît quelqu'un dans ce monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]かをさがして…？\nこの[世界/せかい]に[知/し]り[合/あ]いがいるってことなのかな…。",
+    "french": "Il cherche quelqu'un… ?\nIl connaît quelqu'un dans ce monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]かをさがして…？\nこの[世界/せかい]に[知/し]り[合/あ]いがいるってことか？",
+    "french": "Il cherche quelqu'un… ?\nIl connaît quelqu'un dans ce monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[高/たか]い[所/ところ]といえば　[CR2]おおもり[山/やま][C]だよね。\nもしかしたら　そこに[向/む]かったのかも。",
+    "french": "Un endroit en hauteur, c'est le [CR2]Mont Sylvestre[C].\nIl y est peut-être allé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[高/たか]い[所/ところ]といえば　[CR2]おおもり[山/やま][C]かな。\nもしかしたら　そこに[向/む]かったのかも。",
+    "french": "Un endroit en hauteur… le [CR2]Mont Sylvestre[C], peut-être.\nIl y est peut-être allé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "このあたりで[高/たか]い[所/ところ]といえば　[CR2]おおもり[山/やま][C]か。\nもしかしたら　そこに[向/む]かったのかもな…。",
+    "french": "Par ici, l'endroit le plus haut, c'est le [CR2]Mont Sylvestre[C].\nIl y est peut-être allé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[思/おも]い[出/だ]したら　[今/いま]になって[怖/こわ]くなってきた…！\nお[願/ねが]い！　きっとアイツをつかまえてね！",
+    "french": "Rien que d'y repenser, j'ai peur maintenant… !\nS'il te plaît ! Attrape-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[必/かなら]ずつかまえてみせるよ！",
+    "french": "Oui ! Je vais l'attraper, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "うん　[必/かなら]ずつかまえてみせるよ！",
+    "french": "Oui, je vais l'attraper, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "おう！　[必/かなら]ずつかまえてみせるぜ！",
+    "french": "Ouais ! Je vais l'attraper, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "きっと[CR2]おおもり[山/やま][C]に[行/い]ったはず！\n[今度/こんど]こそ　[追/お]いつめるぞ！",
+    "french": "Il est sûrement allé au [CR2]Mont Sylvestre[C] !\nCette fois, on va le coincer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "きっと[CR2]おおもり[山/やま][C]に[行/い]ったはず！\n[今度/こんど]こそ　[追/お]いつめてみせる！",
+    "french": "Il est sûrement allé au [CR2]Mont Sylvestre[C] !\nCette fois, je vais le coincer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "きっと[CR2]おおもり[山/やま][C]に[行/い]ったはず。\n[今度/こんど]こそ　[追/お]いつめる…！",
+    "french": "Il est sûrement allé au [CR2]Mont Sylvestre[C].\nCette fois, on le coince… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "きっと[CR2]おおもり[山/やま][C]に[行/い]ったはずだ！\n[今度/こんど]こそ　[追/お]いつめてやる！",
+    "french": "Il est sûrement allé au [CR2]Mont Sylvestre[C] !\nCette fois, je vais le coincer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8620.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "いたー！！　フツーに[立/た]ってた！",
+    "french": "Le voilà !! Il est juste planté là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "……！！　フツーに[立/た]ってた…！",
+    "french": "…… !! Il est juste planté là… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いたー！！　フツーに[立/た]ってるし！",
+    "french": "Le voilà !! Il est juste planté là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけたぞ　[怪/あや]しい[妖怪/ようかい]！\nもしかして　あのトビラから[来/き]た[妖怪/ようかい]なの！？",
+    "french": "On t'a trouvé, Yo-kai louche !\nTu viens de cette porte, c'est ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ここまでよ！　[怪/あや]しい[妖怪/ようかい]！\nアナタは　あのトビラから[来/き]た[妖怪/ようかい]なの！？",
+    "french": "C'est fini, Yo-kai louche !\nTu es venu par cette porte ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけたぞ　[怪/あや]しい[妖怪/ようかい]！\nもしかして　あのトビラから[来/き]た[妖怪/ようかい]なのか…！？",
+    "french": "On t'a trouvé, Yo-kai louche !\nTu viendrais de cette porte… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけたぞ　[怪/あや]しい[妖怪/ようかい]！\nもしかして　あのトビラから[来/き]た[妖怪/ようかい]なのか！？",
+    "french": "On t'a trouvé, Yo-kai louche !\nTu viens de cette porte, c'est ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ～？　お[前/まえ]たちは[何/なに]モンゲロ？",
+    "french": "Croâ ? Vous êtes qui, vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ…って　もしかしてカエルの[妖怪/ようかい]…？\nそれにしては　[体/からだ]のバランスおかしいけど…。",
+    "french": "Croâ… Ce serait un Yo-kai grenouille… ?\nPourtant, son corps a des proportions bizarres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ゲロ…って　もしかしてカエルの[妖怪/ようかい]か…？\nそれにしては　[体/からだ]のバランスおかしいだろ！",
+    "french": "Croâ… Un Yo-kai grenouille… ?\nPourtant, son corps a des proportions bizarres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ゲロッ！　よく[見/み]たら\nお[前/まえ]たちは　さっき[街/まち]で[見/み]かけた[怪/あや]しいヤツらゲロ！！",
+    "french": "Croâ ! En fait, vous êtes les types louches\nque j'ai vus en ville tout à l'heure !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それは　こっちのセリフだよ！",
+    "french": "C'est plutôt à moi de dire ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "それは　こっちのセリフよ！",
+    "french": "C'est plutôt à moi de dire ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "いや…　それはこっちのセリフかな…。",
+    "french": "Non… C'est plutôt à moi de dire ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いや　お[前/まえ]に[怪/あや]しいとか[言/い]われたくないよ！",
+    "french": "Non, j'aimerais pas que tu me traites de louche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "まさかあの[変/へん]なトビラは　お[前/まえ]たちのしわざゲロ！？",
+    "french": "Cette porte bizarre, c'est votre œuvre, croâ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "いやいや！　あのトビラのことは\nオレたちも　よくわかってなくて…。",
+    "french": "Non non ! Cette porte,\non ne la comprend pas bien nous-mêmes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "いやいや！　あのトビラのことは\n[私/わたし]たちも　よくわかってなくて…。",
+    "french": "Non non ! Cette porte,\non ne la comprend pas bien nous-mêmes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "それは　[僕/ぼく]たちにもわからないんだ。\nいったい[何/なに]が[起/お]こっているのか…。",
+    "french": "Ça, on ne le sait pas non plus.\nOn ne sait pas ce qui se passe…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]が　トビラのことを[知/し]ってるなんて[怪/あや]しいゲロ！\nさては　お[前/まえ]ら[悪/わる]いヤツらゲロね！？",
+    "french": "Des humains qui connaissent la porte, c'est louche, croâ !\nVous êtes des méchants, c'est ça, croâ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ちょちょっ！　オレたち[悪/わる]いヤツじゃないって！",
+    "french": "Hé, hé ! On n'est pas des méchants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと…！\n[私/わたし]たちは　そんなんじゃないってば…！",
+    "french": "At… Attends… !\nOn n'est pas du tout comme ça… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ちょ…　ちょっと[落/お]ち[着/つ]いて…。",
+    "french": "At… Attends, calme-toi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ちょちょっ！　ちょっと[落/お]ち[着/つ]けって！",
+    "french": "Hé, hé ! Calme-toi un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ここで　オラが[成敗/せいばい]してやるゲロー！",
+    "french": "Je vais vous punir ici même, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8630.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のなに！？\nもしかして[未来/みらい]の[妖怪/ようかい]…！？",
+    "french": "C'était quoi, ça ?!\nUn Yo-kai du futur… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんか　コマじろうに\nそっくりだったズラね～。",
+    "french": "Il ressemblait\ntrop à Komajiro.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[全然/ぜんぜん]　[似/に]てないズラ！！\n[早/はや]く[追/お]いかけるズラ～！",
+    "french": "Il ne me ressemble pas du tout !!\nPoursuivons-le vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CR]「のどかわいた…」[C]って\n[言/い]ってたってことは…。",
+    "french": "Il a dit\n[CR]« J'ai soif… »[C], donc…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら[水/みず]が[飲/の]める[場所/ばしょ]に\n[向/む]かったかもしれないズラ！",
+    "french": "Il est peut-être allé\nlà où on peut boire de l'eau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[水/みず]があるところに\n[行/い]ってみよう！",
+    "french": "Oui ! Allons voir\nlà où il y a de l'eau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よし！　[急/いそ]いで\n[CR]おおもり[山/やま][C]に[行/い]こう！",
+    "french": "Bon ! Dépêchons-nous\nd'aller au [CR]Mont Sylvestre[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "コマじろうに[似/に]てたから\nきっと[見/み]つけやすいズラ！",
+    "french": "Il ressemblait à Komajiro,\nalors il sera facile à trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だから　[似/に]てないズラー！！",
+    "french": "Je te dis qu'il ne me ressemble pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ここにいるはずズラ！\n[正体/しょうたい]をつきとめるズラ！",
+    "french": "Il doit être ici !\nOn va découvrir qui c'est !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_8840.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

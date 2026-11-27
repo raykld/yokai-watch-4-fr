@@ -1,0 +1,706 @@
+[
+  {
+    "source": "アヤメちゃん　[見/み]つかるかなあ？\nここ　[体育館/たいいくかん]だけど…。",
+    "french": "Tu crois qu'on va trouver Iris ?\nOn est au gymnase, là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれっ！　あそこにいるのって…",
+    "french": "Hé ! Là-bas, ce ne serait pas… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんと　[酒呑/さかみ]くん…？",
+    "french": "Iris et Sakami… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさーーーん！！",
+    "french": "Iriiiiis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くん！　みんな！\nどうしたの　そんな[顔/かお]して。",
+    "french": "<NAME_AKINORI_8> ! Tout le monde !\nQu'est-ce qui se passe ? Vous en faites une tête.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "みんなで　アヤメさんのコトさがしてたの。\n[何/なに]かあったんじゃないかって　[心配/しんぱい]で…。",
+    "french": "On te cherchait tous, Iris.\nOn avait peur qu'il te soit arrivé quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[私/わたし]　どうしてこんなところに…？",
+    "french": "C'est vrai, ça… qu'est-ce que je fais ici… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ううっ　とにかく[無事/ぶじ]でよかったですぅ…。",
+    "french": "Snif… En tout cas, je suis content que vous alliez bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "みんな…　[心配/しんぱい]かけてごめんね！",
+    "french": "Tout le monde… Pardon de vous avoir inquiétés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　[意外/いがい]な[組/く]み[合/あ]わせ…。\n[酒呑/さかみ]くんと　ともだちになったの？",
+    "french": "Quand même, c'est un drôle de duo…\nTu es devenue amie avec Sakami ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ともだち…？",
+    "french": "Amie… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ウッフッフ…　ともだちなんかじゃないわ…。",
+    "french": "Hi hi hi… Ce n'est pas du tout mon ami…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "この[子/こ]は[私/わたし]の　かわいいかわいいシモベ…。",
+    "french": "Ce garçon est mon adorable petit serviteur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ぐあああああっ！！",
+    "french": "Graaaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん！？",
+    "french": "Sakami ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと！！\nアヤメさん　どうしちゃったの！？",
+    "french": "Hé… Hé, attends !\nIris, qu'est-ce qui t'arrive ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　フフフッ…",
+    "french": "Hmph… Hi hi hi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "アーーーーーハッハッハ！！",
+    "french": "AHAHAHAHAHA !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "フフフッ…　[驚/おどろ]かせちゃったかしら？\nこれが[私/わたし]の　[本当/ほんとう]の[姿/すがた]なのよぉ…♥",
+    "french": "Hi hi hi… Je vous ai fait peur ?\nVoici ma véritable apparence… ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんが　[妖怪/ようかい]に…！？",
+    "french": "Iris est devenue… un Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だったわねぇ　[子/こ]ブタちゃん♥\nこのカラダはもう　[姫乃/ひめの]アヤメのモノじゃなくって…",
+    "french": "Dommage pour toi, mon petit cochon ♥\nCe corps n'appartient plus à Iris Hime…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "たった[今/いま]から　\nこの　[女郎蜘蛛様/じょろうぐもさま]のモノになったのさぁ！！",
+    "french": "À partir de maintenant,\nil appartient à la grande Inamygal !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　[姫/ひめ]では…　ないだと…！？\nふざけるなっ！！　この[性悪女/しょうわるおんな]めっ…！！",
+    "french": "Comment… Tu n'es pas… la princesse ?!\nNe te moque pas de moi ! Sale vipère… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]のような[下劣/げれつ]な[者/もの]が　オレを[利用/りよう]するなどと…\n[図/ず]に[乗/の]るなっ…！！",
+    "french": "Une misérable créature comme toi, oser se servir de moi…\nNe prends pas la grosse tête… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　ハルヤくん…♥\nアナタの[妖気/ようき]　とっても　[美味/おい]しいわよぉ♪",
+    "french": "Ah, Antony… ♥\nTon énergie Yo-kai est absolument délicieuse ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[次/つぎ]のゴチソウは　[誰/だれ]にしようかしら…？",
+    "french": "Bon, qui sera mon prochain festin… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち！　そこで[何/なに]をしている！！",
+    "french": "Vous, là ! Qu'est-ce que vous faites ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "せ　[先生/せんせい]！？",
+    "french": "M… Monsieur ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "あら　センセイまで[私/わたし]のジャマをするつもりなの？\nせっかく　[仲良/なかよ]くなれると[思/おも]ってたのに…",
+    "french": "Oh, même le professeur veut se mettre en travers de mon chemin ?\nMoi qui pensais qu'on allait bien s'entendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "それはそれは　[残念/ざんねん]ねえっ！！",
+    "french": "Quel dommage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "せ…　[先生/せんせい]が　[洞潔/どうけつ]…！？",
+    "french": "Le… Le prof, c'est Yoros… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ええ～～～～～っ！！\nどういうコトなの　コレ！？",
+    "french": "QUOIIII ?!\nQu'est-ce que ça veut dire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "アハハッ！　[笑/わら]えちゃ～う！！\nその[程度/ていど]の[妖術/ようじゅつ]で　[私/わたし]と[戦/たたか]おうだなんてっ！！",
+    "french": "Ahaha ! Trop drôle !\nTu crois me battre avec une magie aussi faible ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "チッ…　[余計/よけい]な[力/ちから]をつけおって！",
+    "french": "Tch… Elle a gagné bien trop de puissance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "やむをえん…　[離脱/りだつ]するぞ！！",
+    "french": "Pas le choix… On se replie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　[助/たす]けてやったというのに\n[礼/れい]のひとつも[言/い]えんようだな。",
+    "french": "Hmph… Je vous ai sauvés,\net vous n'êtes même pas capables de me remercier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]…　どうして[僕/ぼく]たちを[助/たす]けたんだ？",
+    "french": "Yoros… Pourquoi est-ce que tu nous as sauvés ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "マヌケな[質問/しつもん]だな。　[生徒/せいと]を[危険/きけん]から[守/まも]る…\n[教師/きょうし]として[当然/とうぜん]のことだろう？",
+    "french": "Quelle question idiote. Protéger ses élèves du danger…\nc'est le devoir d'un professeur, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "まあ　[好/す]きなだけ[疑/うたが]えばいいさ。\nだが　[残/のこ]された[時間/じかん]も[長/なが]くはない。",
+    "french": "Enfin, soupçonnez-moi autant que vous voulez.\nMais il ne reste plus beaucoup de temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメと[酒呑/さかみ]ハルヤ…\n[放/ほう]っておけば　あの[２人/ふたり]は[女郎蜘蛛/じょろうぐも]に[殺/ころ]される。",
+    "french": "Iris Hime et Antony Sakami…\nSi on ne fait rien, Inamygal les tuera tous les deux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ヤツは[力/ちから]をつけすぎた。\nもはや　[今/いま]の[俺/おれ]やお[前/まえ]たちでは[太刀打/たちう]ちできん。",
+    "french": "Elle a acquis trop de puissance.\nNi moi ni vous ne pouvons lui tenir tête pour l'instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメの[意識/いしき]は\nかろうじて　[女郎蜘蛛/じょろうぐも]の[中/なか]に[残/のこ]っているが…",
+    "french": "La conscience d'Iris Hime\nsurvit encore à peine à l'intérieur d'Inamygal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[力尽/ちからつ]きる[前/まえ]に　[女郎蜘蛛/じょろうぐも]を[倒/たお]せなければ\n[人間/にんげん]としての[命/いのち]は　そこで[終/お]わるだろう。",
+    "french": "Si on ne bat pas Inamygal avant qu'elle s'épuise,\nsa vie d'humaine s'arrêtera là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "くっ…　どうしたらいいんだ…！",
+    "french": "Ngh… Qu'est-ce qu'on peut faire… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そこでだ…　お[前/まえ]たちに\nとっておきの[切/き]り[札/ふだ]をくれてやる。",
+    "french": "C'est là que j'interviens…\nJe vais vous donner un atout décisif.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あらゆる[邪気/じゃき]を[断/た]ち[切/き]る[妖聖剣/ようせいけん]…\n『ゲンブ[法典斧/ほうてんふ]』のありかへ[導/みちび]くカギだ。",
+    "french": "La clé qui mène à l'épée sacrée capable\nde trancher tout mal : la « Hache abîmale ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ゲンブ[法典斧/ほうてんふ]…！？",
+    "french": "La Hache abîmale… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "どうして　[私/わたし]たちにそんなモノを…。\nあなたは　[妖聖剣/ようせいけん]を[集/あつ]めているんじゃなかったの？",
+    "french": "Pourquoi tu nous donnes ça… ?\nTu ne cherchais pas à réunir les épées sacrées ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]を[求/もと]める[理由/りゆう]など\nお[前/まえ]たちには[関係/かんけい]のないことだ。",
+    "french": "Mes raisons de chercher les épées sacrées\nne vous regardent pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[急/いそ]がねば　ふたりとも[救/すく]えぬぞ。\nさあ　どうするのだ。",
+    "french": "Sans vous presser, vous ne sauverez ni l'un ni l'autre.\nAlors, qu'est-ce que vous décidez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "…[本当/ほんとう]に　そのカギで\n[女郎蜘蛛/じょろうぐも]を[倒/たお]せる[武器/ぶき]が[手/て]に[入/はい]るんだな？",
+    "french": "… Avec cette clé, on obtiendra vraiment\nune arme capable de battre Inamygal ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "それは　お[前/まえ]たち[次第/しだい]だ。",
+    "french": "Ça ne dépend que de vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "このカギが[導/みちび]く[場所/ばしょ]…　『[宝剣殿/ほうけんでん]』の\n[試練/しれん]を[越/こ]えねば　[妖聖剣/ようせいけん]は[得/え]られん。",
+    "french": "L'endroit où mène cette clé… le « pavillon de l'épée ».\nSans réussir son épreuve, pas d'épée sacrée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "みんな…　[行/い]ってみよう。",
+    "french": "Tout le monde… allons-y.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "では　これはお[前/まえ]たちのモノだ。",
+    "french": "Dans ce cas, elle est à vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[宝剣殿/ほうけんでん]へは　[俺/おれ]もついていく。\n[妖聖剣/ようせいけん]を[持/も]ち[逃/に]げされては　かなわんからな。",
+    "french": "Je vous accompagne au pavillon de l'épée.\nJe ne veux pas que vous partiez avec l'épée sacrée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そんなことしないよ！\nわたしたち　[絶対/ぜったい]アヤメさんを[助/たす]けるんだから！",
+    "french": "On ne ferait jamais ça !\nOn va sauver Iris, quoi qu'il arrive !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[一時的/いちじてき]に　[休戦/きゅうせん]ってワケか…。\n[洞潔/どうけつ]　オレたちのジャマはするなよ！",
+    "french": "Une trêve pour l'instant, quoi…\nYoros, ne te mets pas en travers de notre route !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "フン…　お[前/まえ]たちこそ\n[足手/あしで]まといになるなよ。",
+    "french": "Hmph… C'est plutôt à vous\nde ne pas me ralentir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "トビラのカギは　[CR2][川/かわ]の[方向/ほうこう][C]に[反応/はんのう]を[示/しめ]している。\nまずは　トビラの[場所/ばしょ]を[目指/めざ]すのだ。",
+    "french": "La clé réagit dans la [CR2]direction de la rivière[C].\nCommencez par trouver la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_2300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "うわぁ　なんか[神秘的/しんぴてき]…。",
+    "french": "Waouh, c'est mystérieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_3200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[奥/おく]に　[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』と\nそれを[守/まも]る[剣武魔神/けんぶまじん]がいる。",
+    "french": "Au fond se trouvent l'épée sacrée, la « Hache abîmale »,\net le dieu guerrier qui la protège.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_3200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たな[妖聖剣/ようせいけん]の[試練/しれん]か…。",
+    "french": "Une nouvelle épreuve d'épée sacrée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_3200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "とっとと[手/て]に[入/い]れて\n[女郎蜘蛛/じょろうぐも]を[倒/たお]しに[行/い]こうぜ！！",
+    "french": "On la récupère vite fait\net on va battre Inamygal !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_3200.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

@@ -1,0 +1,684 @@
+[
+  {
+    "source": "[Ｙ/ワイ]チューバー[神隠/かみかく]し[事件/じけん]のこと…\nいろんなウワサが　[広/ひろ]がってるみたいだったね。",
+    "french": "L'affaire du Y-Tubeur disparu…\nOn dirait que plein de rumeurs circulent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり[CR2]『[千手様/せんじゅさま]』[C]ってやつが　[怪/あや]しいな！\n[何本/なんぼん]も[手/て]が[生/は]えてるなんて　ぜったい[妖怪/ようかい]だ！",
+    "french": "Ce [CR2]« seigneur Senju »[C] est forcément louche !\nAvoir plein de bras, c'est forcément un Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　[神隠/かみかく]しにあった[人/ひと]たちの[動画/どうが]に\n[映/うつ]っていたっていう　ナゾの[人物/じんぶつ]のことだね。",
+    "french": "Ah… Le mystérieux personnage qui apparaissait\ndans les vidéos des gens disparus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あと…　[動画/どうが]で[CR2]「[有名/ゆうめい]になりたいわいっ！」[C]って\n３[回/かい][叫/さけ]んだら　[神隠/かみかく]しにあうって[話/はなし]もあったわね。",
+    "french": "Et puis… il paraît que si on crie trois fois\n[CR2]« Je veux devenir célèbre ! »[C] dans une vidéo, on disparaît.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "それだ！　オレたちも[Ｙ/ワイ]チューバーになって\nその[通/とお]りにすれば…　[千手様/せんじゅさま]に[会/あ]えるかも！",
+    "french": "C'est ça ! Si on devient Y-Tubeurs et qu'on fait exactement ça…\non rencontrera peut-être le seigneur Senju !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[今/いま]まで[神隠/かみかく]しにあった[人/ひと]も\nみんな　[有名/ゆうめい]になりたがってたらしいし…",
+    "french": "C'est vrai que tous ceux qui ont disparu\nvoulaient devenir célèbres, paraît-il…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>の[言/い]うとおり\n[動画/どうが]を[配信/はいしん]してみるのが　[一番/いちばん]いいかもね。",
+    "french": "Comme dit <NAME_AKINORI_8>,\ndiffuser une vidéo, c'est peut-être le mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "まあ　それはそうよね…。\nウワサが[本当/ほんとう]か　[確/たし]かめてみるしかないか。",
+    "french": "Bon, c'est vrai…\nIl n'y a plus qu'à vérifier si la rumeur est vraie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　[決/き]まりだな！\n[Ｙ/ワイ]チューバー　やるぞー！",
+    "french": "Alors, c'est décidé !\nOn devient Y-Tubeurs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>のパソコンを\n[借/か]りさせてもらうことになるかな？",
+    "french": "On va devoir emprunter\nl'ordinateur de <NAME_AKINORI_8>, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うん　そうだな！\n[CR2][妖怪探偵団/ようかいたんていだん]の[事務所/じむしょ][C]で　[配信/はいしん]するぞ！",
+    "french": "Oui, c'est ça !\nOn diffuse depuis [CR2]le bureau des détectives Yo-kai[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さーて　[動画/どうが]を[配信/はいしん]するのはいいけど…\nだれが　[Ｙ/ワイ]チューバーになるの？",
+    "french": "Bon, diffuser une vidéo, d'accord…\nmais qui sera le Y-Tubeur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はいはーい！　オレやるよ！\nむしろ　オレにやらせてほしい！",
+    "french": "Moi, moi ! Je m'en charge !\nEn fait, laissez-moi faire, s'il vous plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいと[思/おも]うよ。\n[僕/ぼく]も　しゃべるのは[得意/とくい]じゃないし…。",
+    "french": "Oui, ça me va.\nMoi, je ne suis pas doué pour parler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よし　[任/まか]せろ！\n[神隠/かみかく]しの[正体/しょうたい]…　あばいてやるよ！",
+    "french": "OK, compte sur moi !\nJe vais démasquer ces disparitions !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どうもどうもー！\n[期待/きたい]の[新星/しんせい]！　アリホッシーです！",
+    "french": "Salut, salut tout le monde !\nC'est la future star, Arihossy !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[世/よ]の[中/なか]の[全/すべ]てのことには　[表/おもて]と[裏/うら]があります…。\nもちろん　それは…　[Ｙ/ワイ]チューブにも！",
+    "french": "Toute chose en ce monde a son endroit et son envers…\nEt bien sûr, c'est aussi vrai… pour Y-Tube !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…ってことで　[今回/こんかい]は[Ｙ/ワイ]チューブにまつわる\nとあるウワサについて　[検証/けんしょう]したいと[思/おも]います！",
+    "french": "… Donc, aujourd'hui, je vais vérifier\nune certaine rumeur au sujet de Y-Tube !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　[聞/き]いたことあります？\n[Ｙ/ワイ]チューバー[神隠/かみかく]し[事件/じけん]のこと…。",
+    "french": "Vous en avez entendu parler ?\nL'affaire du Y-Tubeur disparu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[動画/どうが]を[配信/はいしん]しているときに\n「[有名/ゆうめい]になりたいわいっ！」って３[回/かい][叫/さけ]ぶと…",
+    "french": "Pendant qu'on diffuse une vidéo,\nsi on crie trois fois « Je veux devenir célèbre ! »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "『[千手様/せんじゅさま]』に[連/つ]れていかれちゃうっていう\n[怖/こわ]～いウワサがあるんですよっ！",
+    "french": "on se fait emporter par le « seigneur Senju » !\nC'est une rumeur effraaayante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それでは[早速/さっそく]　やってみましょうか！\nせーのっ！！",
+    "french": "Alors, essayons tout de suite !\nUn, deux… trois !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[有名/ゆうめい]になりたいわいっ！",
+    "french": "Je veux devenir célèbre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[有名/ゆうめい]になりたいわいっ！！",
+    "french": "Je veux devenir célèbre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[有名/ゆうめい]になりたいわいっ！！！",
+    "french": "Je veux devenir célèbre !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "はぁ…　はぁ……。\nどうだ[千手様/せんじゅさま]…　[言/い]ってやったぞ…。",
+    "french": "Haa… Haa……\nAlors, seigneur Senju… Je l'ai dit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ま…　まあ…　ウワサなんて\nどうせ　こんなものですよね…。",
+    "french": "B… bon…\nLes rumeurs, c'est toujours comme ça, de toute façon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "やあ！　キミの[声/こえ]　[届/とど]いたよ！\n[有名/ゆうめい]になりたいんだって！？",
+    "french": "Salut ! Ta voix m'est bien parvenue !\nTu veux devenir célèbre, c'est ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "で…　でた～～っ！？\nホントに　[千手様/せんじゅさま]が[出/で]た～～～っ！？",
+    "french": "Il… il est làààà ?!\nLe seigneur Senju est vraiment làààà ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "アリホッシー[君/くん]！　なかなかアツかったよ！\nそんなに[有名/ゆうめい]になりたいなら…",
+    "french": "Arihossy ! T'as mis le feu, bravo !\nSi tu veux tant devenir célèbre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]　[CR2][龍見川端/たつみかわばた]の[南側/みなみがわ][C]にある\n[CR2][河川敷/かせんじき][C]まで　[来/き]てみなよ！",
+    "french": "viens donc faire un tour sur les [CR2]berges[C]\n[CR2]au sud d'Émerade[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ただし　[CR2][夜/よる][C]になったらね！\nじゃあ　[楽/たの]しみにしているよ！",
+    "french": "Mais seulement [CR2]la nuit[C] !\nAllez, j'ai hâte de te voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "あの[人/ひと]が　[千手様/せんじゅさま]だったの…！？\nたしかに　[手/て]がいっぱい[生/は]えてはいたけど…！",
+    "french": "C'était lui, le seigneur Senju… ?!\nC'est vrai qu'il avait plein de bras, mais…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[聞/き]いてた[話/はなし]とちがうよな…。\nどっか[連/つ]れさられるかと[思/おも]って　ビビった…。",
+    "french": "C'est pas vraiment ce qu'on m'avait raconté…\nJ'ai cru qu'il allait m'emporter quelque part, j'ai flippé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][夜/よる][C]に　[CR2][龍見川端/たつみかわばた]の[河川敷/かせんじき][C]か…。\nアリホッシーをそこに[呼/よ]んで　どうするんだろう。",
+    "french": "Les [CR2]berges d'Émerade[C], [CR2]la nuit[C]…\nPourquoi il veut faire venir Arihossy là-bas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[有名/ゆうめい]になれるかもよ？　アリホッシー！\nアリホッシー　[気/き]に[入/い]られてたっぽいし！",
+    "french": "Tu vas peut-être devenir célèbre, Arihossy !\nIl avait l'air de bien t'aimer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ばっ　バカにしてるだろ～！\nいやそりゃ　ちょっと[期待/きたい]してるけどさ！",
+    "french": "Tu… tu te moques de moi, là !\nBon, d'accord, j'y crois un peu, quand même !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ハハハ！\nやっと[来/き]たね　アリホッシー！",
+    "french": "Ha ha ha !\nTe voilà enfin, Arihossy !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "せ…　[千手様/せんじゅさま]…！？\nここに[呼/よ]んだのは　[一体/いったい]なんで…！",
+    "french": "S… seigneur Senju… ?!\nPourquoi vous m'avez fait venir ici… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ん～～？　センジュってなんのこと？\nオレの[名前/なまえ]は　[日ノ神/ひのしん]さ！",
+    "french": "Hmm ? Senju, c'est qui, ça ?\nMoi, je m'appelle Domniscian !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[早速/さっそく]…　[始/はじ]めちゃおっか！\nサクサク[答/こた]えちゃってね～！",
+    "french": "Allez, on commence tout de suite !\nRéponds du tac au tac, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ！？\n[始/はじ]めるって　なにを…！？",
+    "french": "Quoi ?!\nCommencer quoi… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そうだねぇ　まずは…\nキミのチャームポイントは　なにかな？<TALK_SEL1507>",
+    "french": "Voyons, d'abord…\nC'est quoi, ton point fort ?<TALK_SEL1507>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]を[率/ひき]いる\nカリスマ[性/せい]！",
+    "french": "Le charisme du chef\ndes détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ふくよかな　[可愛/かわい]らしさ！",
+    "french": "Mes rondeurs\ntrop mignonnes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ボケもツッコミもできる\nノリの[良/よ]さ！",
+    "french": "L'entrain de quelqu'un qui sait\nfaire le clown et le repousser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ふむふむ…。\n[自分/じぶん]のことが　よく[分/わ]かっている[感/かん]じだね。",
+    "french": "Je vois, je vois…\nTu as l'air de bien te connaître.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[次/つぎ]に…　キミの[動画/どうが]をみるユーザーに\nなにを[伝/つた]えたいと　[思/おも]ってるんだい？<TALK_SEL1508>",
+    "french": "Ensuite… Qu'est-ce que tu veux transmettre\naux gens qui regardent tes vidéos ?<TALK_SEL1508>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ゲーム[実況/じっきょう]の[楽/たの]しさ！",
+    "french": "Le plaisir des vidéos de jeux commentées !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おいしいグルメのリポート！",
+    "french": "Des reportages sur la bonne bouffe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]になるウワサの[真実/しんじつ]！",
+    "french": "La vérité sur les rumeurs intrigantes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なるほど　なるほど…。\n[自分/じぶん]がやりたいことも　[定/さだ]まってるね。",
+    "french": "Je vois, je vois…\nTu sais aussi ce que tu veux faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　もうひとつ…\nキミの[特技/とくぎ]を　[教/おし]えてくれよ！<TALK_SEL1509>",
+    "french": "Alors, une dernière…\nDis-moi ton talent spécial !<TALK_SEL1509>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]と[力/ちから]を[合/あ]わせて\n[事件/じけん]を[解決/かいけつ]すること！",
+    "french": "Résoudre des affaires\navec l'aide des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[有星家/ありほしけ]に[伝/つた]わる\n[妖術/ようじゅつ]をつかえること！",
+    "french": "Utiliser la magie transmise\ndans la famille Arihoshi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチで\n[妖怪/ようかい]を[召喚/しょうかん]すること！",
+    "french": "Invoquer des Yo-kai\navec la Yo-kai Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "…って　なんだよ！　この[質問/しつもん]オンパレード！\nおもわず　ノリで[答/こた]えちゃったけどさ…！",
+    "french": "… Hé, c'est quoi ce défilé de questions ?!\nJ'ai répondu sur ma lancée, mais bon… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "いいね　いいね～！　たまらないね！\nキミ　いろんな[経験/けいけん]を[積/つ]んできたんだねぇ！",
+    "french": "Génial, génial ! J'adore !\nT'en as vécu, des choses, toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "さて…　それじゃ[試/ため]しに\nその[実力/じつりょく]を　みせてもらおうか…！",
+    "french": "Bon… Alors, pour voir,\nmontre-moi ce que tu vaux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "これが[最後/さいご]の[試練/しれん]だ！\nオレとバトルしてみてよ！",
+    "french": "C'est l'épreuve finale !\nAffronte-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "シャドウサイドか…っ！\nなんだこの　[激/はげ]しいオーラ…！",
+    "french": "La forme Crépuscule… !\nC'est quoi, cette aura féroce… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あーもうっ！　よく[分/わ]かんないけど\nとりあえず　やってやるよっ！！",
+    "french": "Ah, et puis zut ! Je comprends rien,\nmais je vais le faire quand même !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5300.cfg.bin",
+        24
+      ]
+    ]
+  }
+]

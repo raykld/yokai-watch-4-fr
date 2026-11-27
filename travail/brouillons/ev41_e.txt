@@ -1,0 +1,100 @@
+# Scènes ev41 — Canettrouille et ses 10 000 canettes de shiruko
+# 缶太郎 = Canettrouille ; おしるこ缶 = canette de shiruko ; ふぶき姫 = Blizzaria
+# スナックゆきおんな = bar d'Angélik ; マスターニャーダ = Maître Nyada ; ホースの人 = le monsieur de la Farce
+
+@ev41_3100
+0 Kling-klang-klong…\nHmm… Qu'est-ce qui m'est arrivé…
+1 Misère ! J'ai encore fait des miennes, comme d'habitude !\nVous êtes pas blessés, m'sieurs-dames ?
+2 Non ! On va bien !\nMais toi, qui es-tu… ?
+3 Moi, c'est Canettrouille !\nAvant d'être un Yo-kai, j'étais distributeur automatique !
+4 Seulement voilà, à c'te époque, j'ai gardé un regret.\nAlors j'suis revenu en Yo-kai pour m'en débarrasser…
+5 Un regret ?
+6 À la base, j'étais un distributeur fait pour vendre du shiruko,\nun distributeur spécial canettes de shiruko, voyez.
+7 Mais ça s'vendait pas comme prévu,\net en un rien d'temps, j'ai fini à la casse…
+8 Rater son commerce, ça arrive ! Mais n'pas avoir pu faire connaître\nmes délicieuses canettes de shiruko, ça, je l'digère pas…
+9 Alors voilà, je me suis mis à vendre des canettes\nde shiruko aux passants.
+10 Mais forcer les gens, c'est pas bien, non ?\nÇa a plutôt l'effet inverse, je trouve…
+11 Pardon…\nÇa s'vendait pas, alors j'paniquais.
+12 Euh… J'ai honte de demander,\nmais j'ai une faveur à vous d'mander.
+13 Vous voudriez pas m'aider à vendre mon shiruko ?\nJe veux me débarrasser de ce regret, coûte que coûte !
+14 T'aider, ça ne me dérange pas, mais…\ncombien il faut en vendre, au juste ?
+15 Ouais ! Dans les 10 000 !\nToutes les canettes de shiruko que j'ai sur moi !
+16 10 000… ?!\nÇa fait quand même beaucoup…
+17 C… c'est bien ce que j'pensais…\nC'est mission impossible, hein…
+18 Non… Canettrouille !\nC'est pas impossible ! Essayons, en tout cas !
+19 Il ne faut pas abandonner avant d'avoir essayé !\nRéfléchissons tous ensemble à un moyen !
+20 C'est vrai…\nTant qu'on n'essaie pas, rien ne commence.
+21 Pour de vrai… Pour de vrai, vous voulez bien ?\nMerci ! Merci mille fois !!
+22 Mais 10 000,\nreste à savoir comment les vendre…
+23 Et puis, en plein été,\nqui a envie de boire du shiruko ?
+24 Hmm… Si seulement il faisait plus froid…\nMais changer la saison en hiver tout de suite, c'est impossible…
+25 J'ai trouvé ! Si on ne peut pas changer la saison,\nalors c'est nous qui irons à la saison froide !
+26 On passe la Porte et on va à mon époque !\nChez moi, en ce moment, c'est justement l'hiver !
+27 Je vois… Ça pourrait marcher !
+28 Par précaution, évitons la nuit et allons-y en journée.\nLa nuit, il y aura sûrement moins de clients…
+29 Bon, allons tout de suite vendre\ndu shiruko à mon époque !
+
+@ev41_3200
+0 M'sieurs-dames…\nComment ça se vend, le shiruko ?
+1 Ça se vend, mais à ce rythme-là,\non n'aura jamais fini…
+2 Il n'y aurait pas un moyen\nd'en vendre plein d'un coup ?
+3 Il vaudrait mieux vendre là où il y a plus de monde, non ?\n<NAME_SHIN_8888>, tu connais un endroit comme ça ?
+4 Hmm… Ici, il passe déjà pas mal de monde,\nalors changer d'endroit ne changera pas grand-chose.
+5 Alors, il faudrait trouver un moyen…\nde rassembler plein de gens d'un coup…
+6 Mais oui ! C'est ça !\nOn n'a qu'à rassembler les clients nous-mêmes !
+7 L'autre fois, au tournoi d'Enma,\nplein de Yo-kai s'étaient réunis, non ?
+8 On organise un combat du même genre dans cette arène !\nEt on vend aux Yo-kai qui viendront !
+9 Mais là, on vendrait dans le monde des Yo-kai.\nIl n'y fait pas froid, ça se vendra, des canettes de shiruko… ?
+10 J'y ai pensé aussi !\nS'il ne fait pas froid, on n'a qu'à le refroidir !
+11 Refroidir le monde des Yo-kai ?!\nC'est pas un peu démesuré, ça… ?
+12 Pas besoin de refroidir tout le monde des Yo-kai.\nIl suffit que l'arène où les Yo-kai se rassemblent soit froide.
+13 On demande l'aide d'un Yo-kai capable de refroidir l'air\net on lui demande de nous affronter !
+14 Le combat attire les clients et refroidit l'arène.\nComme ça, on vendra plein de canettes de shiruko !
+15 Je vois…\nÇa pourrait vraiment marcher !
+16 Dans ce cas, le Yo-kai qu'il nous faut,\nc'est sans doute [CG2]Blizzaria[C].
+17 Elle peut refroidir l'air, et elle est forte et belle :\nelle attirera sûrement plein de spectateurs !
+18 Ohhh !\nJ'ai l'impression que ça va vraiment s'vendre !
+19 Blizzaria se trouve, semble-t-il,\nau bar d'Angélik, dans le monde des Yo-kai.
+20 C'est décidé.\nAllons tout de suite demander son aide à Blizzaria.
+
+@ev41_3300
+0 M'sieurs-dames… !\nDésolé de vous avoir fait attendre… !
+1 Canettrouille, te revoilà !\nAlors… les canettes de shiruko se sont vendues… ?
+2 Ouais ! Le plan a fait un tabac ! Un succès monstre !\nEt au total, on en a vendu… dans les 5 000… !
+3 Mais… on n'a pas atteint l'objectif de 10 000… !\nPardon… C'est ma faute, j'suis qu'un bon à rien… !
+4 Canettrouille ! C'est trop tôt pour abandonner !\nOn n'en a pas vendu « que » 5 000, on en a vendu « déjà » 5 000 !
+5 Et il reste encore pas mal de clients.\nSi on se répartit le travail, on devrait en vendre encore un peu !
+6 Tout vendre tout de suite, c'est peut-être impossible…\nMais si on n'abandonne pas, la chance finira par tourner !
+7 C'est vrai, on va y arriver !\nC'est trop tôt pour baisser les bras !
+8 Hi hi… Tant qu'à faire,\nje vais vous donner un petit coup de main ♪
+9 <NAME_SHIN_8888>…\nEt vous tous…
+10 Snif ! Mer… merci infiniment !!!\nAllons-y ! Moi non plus, j'abandonnerai plus jamais !
+11 Bien !\nAlors répartissons tout de suite les canettes…
+12 Hé ho ! Attendez un peu !
+13 Ah ! C'est vous,\nle monsieur de la Farce !
+14 Ho ho ho… Toujours en forme, à ce que je vois !\nMais surtout, cette fois, j'ai un service à vous demander.
+15 Vos canettes de shiruko…\nJe voudrais que vous me les vendiez toutes !
+16 J'suis en train de rêver ou quoi ?!\nV… vous allez vraiment les acheter ?!!!
+17 J'en ai bu une tout à l'heure et je n'en oublie pas le goût.\nJe veux en acheter beaucoup et en boire tout mon soûl !
+18 Mais il y en a 5 000 en tout…\nVous êtes sûr que ça va… ?
+19 Allons, pas d'inquiétude !\nPour Maître Nyada, c'est du gâteau !
+20 Génial… On a réussi, Canettrouille !\nTiens ! 5 000 shirukos !!
+21 O… ouais !\nLes voilà, mon bon monsieur !
+22 Ho ho hoï ! C'est ça, c'est ça !\nC'est ce que j'attendais !
+23 Oh, j'allais oublier.\nTenez, les enfants, voici pour vous !
+24 Hein ?! Vraiment ?!
+25 Hm ! J'ai un peu entendu votre histoire,\net votre esprit qui n'abandonne jamais est admirable !
+26 Continuez à vous perfectionner !\nAdieu ! Que la Farce soit avec vous !
+27 Merci, le monsieur de la Farce !
+28 On a réussi… ! Ça y est… ! Enfin… !\nLes 10 000 tant espérées ! Objectif atteint… !
+29 Merci, vraiment, merci… !\nJ'ai vraiment bien fait d'vous demander… !
+30 Et surtout vous, <NAME_SHIN_8888>,\nvous êtes vraiment quelqu'un d'incroyable…
+31 Les défis impossibles, vous les surmontez avec des idées géniales !\nEt dans les moments durs, vous redonnez du courage à tout le monde…
+32 Non… Tout seul, je n'y serais pas arrivé.\nC'est parce qu'on a coopéré qu'on a réussi, je crois.
+33 Comment dire… Apporter de bonnes choses aux gens\net leur donner le sourire… c'est chouette !
+34 Canettrouille… Merci à toi.\nC'était dur, mais je me suis vraiment amusé !
+35 Quel grand cœur vous avez… !\nPlus tard, vous deviendrez quelqu'un d'important, c'est sûr… !
+36 Bah… Quand on me dit ça…\nça me gêne… !
+37 Bref, en tout cas,\nl'affaire est réglée.
+38 Merci pour tout !\nPortez-vous bien, m'sieurs-dames !
+39 Oui ! À la prochaine, Canettrouille !

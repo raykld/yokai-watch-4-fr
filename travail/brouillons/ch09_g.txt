@@ -1,0 +1,171 @@
+# Chapitre 9 — petites scènes et répliques du tournoi (ev09_7050 à ev09_8800)
+# 猫又 = Abyssinyan ; ホース = tuyau (parodie « Que la force soit avec toi »)
+
+@ev09_7050
+0 Un allié de poids…\nde qui elle parle… ?
+
+@ev09_7100
+0 C'est toujours aussi dur, mais avec plus de compagnons,\non se sent plus fort !
+1 Ouais, c'est vrai !\nOn va tous faire de notre mieux !!
+2 Enfin un pas en avant !\nAttends-nous, tournoi d'Enma… !
+
+@ev09_7200
+0 Dis, <NAME_SHIN_8888>,\nça va vraiment aller… ?
+1 Hé hé, laisse-moi faire !\nÇa va marcher, tu vas voir !!
+
+@ev09_7300
+0 Waouh… C'est ça, le palais d'Enma ?!\nC'est immense… !!
+1 Arrête de regarder partout,\nsinon on va se faire mépriser…
+
+@ev09_7400
+0 Alors c'est lui, le grand roi Enma…\nUn sacré costaud…
+1 Enfin ! Ne dis pas des choses pareilles !\nC'est impoli envers Sa Majesté !!
+
+@ev09_7500
+0 Qui de nous deux mérite\nde porter la Lame flamboyante…
+1 Ce combat va le décider !!
+
+@ev09_7600
+0 Je ne pensais pas que tu me mettrais\naussi en difficulté…
+1 Hé hé, pour un simple humain,\ntu te débrouilles bien…
+
+@ev09_7700
+0 Pas mal, ce corps !\nJe déborde de puissance !!
+1 Toi aussi, tu es prêt !\nViens, attaque quand tu veux !
+
+@ev09_7800
+0 On va gagner et revenir, c'est sûr !\nOccupez-vous de la maison, M. Wictotum !!
+1 Allez, en route pour\nle tournoi d'Enma !!
+
+@ev09_7900
+0 Ugh… Il y a plein de Yo-kai\nqui ont l'air forts…
+1 Ils visent tous\nle trône du grand roi Enma… ?
+
+@ev09_7910
+0 C'est votre premier combat, un moment historique !\nMontrez-nous que vous êtes classe !
+1 Allez-y !\nVous allez gagner, c'est sûr !
+
+@ev09_7911
+0 M… Moi, vaincu…\nQuelle honte… !!
+
+@ev09_7912
+0 Mé… Méraaa… !\n(Vous êtes forts, vous… !)
+
+@ev09_7913
+0 Qu'est-ce que vous êtes, vous…\nVous êtes plutôt forts… !
+
+@ev09_7915
+0 Hmm, perdre aux éliminatoires,\nqui l'eût cru !
+1 Méraméra, mérameeeraaa !!\n(Mais c'était brûlant à fond !)
+2 Vous avez intérêt à passer les éliminatoires !\nSi vous perdez, je ne vous le pardonnerai pas !
+
+@ev09_7920
+0 Bien, deuxième tour !!\nDonnez tout !
+1 Faites attention à votre endurance !\nAllez, tout le monde !!
+
+@ev09_7921
+0 Désolé, tout le monde… !\nOn dirait que je m'arrête là…
+
+@ev09_7922
+0 Ngh, c'est fini !\nVous êtes doués…
+
+@ev09_7923
+0 Hé, belle attaque…\nBien joué, détectives Yo-kai…
+
+@ev09_7925
+0 Une défaite nette et sans bavure !!\nVotre courage est formidable !
+1 Hé, perdre, c'est dommage, mais…\nc'était un combat amusant !
+2 Les combats qui vous attendent…\nnous les suivrons de près.
+
+@ev09_7930
+0 Finale des éliminatoires !\nFoncez comme ça !!
+1 Vous pouvez y arriver !\nEncore un petit effort !!
+
+@ev09_7931
+0 C'est pas permiiis !\nOn a perduuuu !!
+
+@ev09_7932
+0 Grooon !\nC'est fini… !!
+
+@ev09_7933
+0 Ahouuuu !!\nQuel dommage !!
+
+@ev09_7935
+0 In… In… Incroyable !!\nLes « détectives Yo-kai » passent les éliminatoires !
+1 C'est une équipe mystérieuse,\nautorisée à participer par le grand roi Enma…
+2 Elle va sûrement nous offrir\ndes combats à ne pas manquer !!
+
+@ev09_7940
+0 C'est le tournoi principal…\nLes ennemis ont l'air bien forts !
+1 Mais <NAME_SHIN_8888> et les autres\nne perdront jamais !!
+
+@ev09_7941
+0 Grouah… !!\nMoi, perdre ?!
+
+@ev09_7942
+0 Vous êtes de redoutables guerriers…\nBien joué, vous autres… !!
+
+@ev09_7943
+0 Ouah, sérieux ?!\nOn s'est fait battre…
+
+@ev09_7945
+0 Pff ! On a perdu, on a perdu !\nVous êtes incroyables, vous !!
+1 Le lien entre humains et Yo-kai…\nJ'ai hâte de voir jusqu'où vous irez.
+2 Vous feriez peut-être de bons rois, finalement ?\nCourage, détectives Yo-kai !!
+
+@ev09_7950
+0 Même ce petit vieux\nvise le trône d'Enma ?!
+1 Même s'il est petit, il ne faut pas baisser la garde !\nFaites attention, tout le monde !!
+
+@ev09_7951
+0 Oh my god… !\nPardon, Maître !!
+
+@ev09_7952
+0 Non, on a perdu… !\nMaître, désolée !!
+
+@ev09_7953
+0 Que le tuyau… soit…\navec vous…
+
+@ev09_7955
+0 Incroyable !\nL'équipe qui va en finale du tournoi est…
+1 l'équipe mêlant humains et Yo-kai,\nles « détectives Yo-kai » !
+2 Comment va se passer\ncette finale ?!
+
+@ev09_8000
+0 J'absorberai vos âmes aussi\net je les changerai en ma force !!
+1 Je ne te laisserai pas faire !\nOn y va à fond, tout le monde !!
+
+@ev09_8100
+0 Ngh… Quelle puissance…\nOn ne fait pas le poids… !!
+1 C'était évident…\nAvec votre niveau, vous n'avez aucune chance…
+
+@ev09_8200
+0 Bastet, le roi des chats, est là !\nGoûte à mes coussinets divins, miaou !!
+1 Les Abyssinyan se sont transformés ?!\nC'est le pouvoir de la Watch de Daniel… !
+2 Quelle insolence !!\nQuel que soit mon adversaire, je ne perdrai pas !
+
+@ev09_8300
+0 Non… Daniel !!\nDanieeeel !!
+1 Mavrilyos ! Je ne te laisserai jamais\nprendre Daniel !!
+
+@ev09_8400
+0 Bon sang… Rends-nous Daniel !!\nRends-le, je te dis… !!
+1 Comme ça, on n'y arrivera pas…\nOn va tous se faire battre… !!
+
+@ev09_8500
+0 Ne crois pas pouvoir me vaincre\nsimplement parce que tu es revenu d'entre les morts… !
+1 Les attaques de la famille Enma\nne peuvent rien contre cette [CR]barrière[C] !
+2 Il avait donc préparé\nau moins ça… !
+3 Allez… Enma !\nPlie-toi devant ma puissance !!
+
+@ev09_8600
+0 Si je ne termine pas vite ce combat,\n<NAME_SHIN_8888> sera en danger… !
+1 Il faut au moins\nles laisser s'enfuir… !
+
+@ev09_8700
+0 Même avec plus de renforts,\nvous ne me vaincrez pas… !!
+1 Hé… Si on peut te vaincre ou pas,\nc'est nous qui allons le décider !!
+
+@ev09_8800
+0 C'est fini, Daniel… !\nComme ça, l'âme de ma mère aussi…
+1 Oui, on a enfin\nréussi… !!

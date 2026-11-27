@@ -1,0 +1,684 @@
+[
+  {
+    "source": "た　タイヘンなのだ～！！",
+    "french": "C… c'est terrible~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カイラさまが　いなくなってしまった～！！",
+    "french": "Le roi Ananta a disparu~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ　カイラ[様/さま]が！？",
+    "french": "Hein, le roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "きっと　[雷神/らいじん]が\nあんなことをしてしまったからだ！",
+    "french": "C'est sûrement parce qu'Élecrick\na fait cette chose-là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ちがうぞ　[風神/ふうじん]が\nカイラさまの　だいじなアレをー！",
+    "french": "Non, c'est Ventonile qui a pris\nle truc précieux du roi Ananta~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "い　いったい[何/なに]したのよ…。",
+    "french": "M… mais qu'est-ce que vous avez fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うう～　カイラさま～！\nどこに[行/い]ってしまわれたのです…！",
+    "french": "Ouh~, roi Ananta~ !\nOù êtes-vous parti… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "どうした　お[前/まえ]たち。\nそんなに[慌/あわ]てて　[何/なに]かあったのか？",
+    "french": "Qu'y a-t-il, vous deux ?\nVous êtes bien agités, il s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "カイラさま～！！",
+    "french": "Roi Anantaaa~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "カイラさまが　どこにもおらず\nてっきり　いなくなってしまったのかと～！",
+    "french": "On ne vous trouvait nulle part,\non croyait que vous aviez disparu~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ああ　すまない。\nこのところ　[少々/しょうしょう]　[忙/いそが]しくてな…。",
+    "french": "Ah, désolé.\nCes derniers temps, je suis un peu occupé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[雷神/らいじん]が　カイラさまのカレーを[食/た]べてしまって\n[怒/おこ]っていらっしゃるのですか！？",
+    "french": "Vous êtes fâché parce qu'Élecrick\na mangé votre curry, roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[風神/ふうじん]が　カイラさまのおやつを[取/と]ってしまって\nあきれていらっしゃるのですか！？",
+    "french": "Vous êtes exaspéré parce que Ventonile\na pris votre goûter, roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…\n[食/た]べ[物/もの]のウラミは[深/ふか]いって[言/い]うしな…。",
+    "french": "Hmm… on dit que les rancunes\nliées à la nourriture sont tenaces…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうだね。\nとくに　<NAME_AKINORI_8>はね。",
+    "french": "C'est vrai.\nSurtout pour toi, <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "おい！　どういうことだよ！",
+    "french": "Hé ! Qu'est-ce que tu veux dire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "いや……",
+    "french": "Non……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…すまないが　また[少/すこ]し[留守/るす]にする。",
+    "french": "… Désolé, je dois encore m'absenter un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "カイラさま…？",
+    "french": "Roi Ananta… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさんも　[最近/さいきん]カイラ[様/さま]が[元気/げんき]ないって\n[心配/しんぱい]してたけど…　[何/なに]かあったの？",
+    "french": "Owl aussi s'inquiétait de voir le roi Ananta\nmanquer d'entrain ces derniers temps… il s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "わからないのだ…。\nでも[最近/さいきん]のカイラさまは　ちょっとヘンなのだ。",
+    "french": "On ne sait pas…\nMais ces derniers temps, le roi Ananta est un peu bizarre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "どこかに[出/で]かけて　[帰/かえ]ってくると\nいつも　ツラそうな　お[顔/かお]なのだ。",
+    "french": "Il sort quelque part, et quand il revient,\nil a toujours l'air de souffrir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]…　[何/なに]があったのかな。\nなんか　[険/けわ]しい[顔/かお]してたし！",
+    "french": "Le roi Ananta… qu'est-ce qui lui arrive ?\nIl avait l'air tendu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "うん…　ちょっと[心配/しんぱい]ね。\nどこに[出/で]かけてるんだろう？",
+    "french": "Oui… c'est un peu inquiétant.\nOù est-ce qu'il peut bien aller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "うむ　[宮殿/きゅうでん]のものたちによると　[双剣山/そうけんざん]のほうで\nよくモクゲキされているらしいのだが…。",
+    "french": "Oui, d'après les gens du palais, on le voit souvent\ndu côté du Mont Zéphyr…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "よーし　こうなったら！\nスーパーミッション　カイラ[様/さま]の[尾行調査/びこうちょうさ]だ！",
+    "french": "Bon, dans ce cas !\nSuper mission : la filature du roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　[尾行/びこう]～！？\nそんなのしていいのかな～…。",
+    "french": "Quoi, le suivre~ ?!\nOn a le droit de faire ça~… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "…でも　タダごとじゃなさそうな[雰囲気/ふんいき]だったし\nこうなったら　やるしかないか！",
+    "french": "… Mais il avait l'air de vivre quelque chose de grave,\nalors on n'a pas le choix !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "うむ…　われらにも[何/なに]も[話/はな]してくれないのだ。\n[探偵団/たんていだん]ならば　なにか　わかるかもしれぬ。",
+    "french": "Oui… il ne nous dit rien, à nous non plus.\nLes détectives découvriront peut-être quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "すまないが\nカイラさまをたのんだぞ　[探偵団/たんていだん]たち！",
+    "french": "Désolés, mais on vous confie\nle roi Ananta, les détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　なんか[様子/ようす]がおかしくないか？",
+    "french": "Dis, il n'a pas l'air bizarre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あの…　カイラ[様/さま]　[何/なに]してるんですか？",
+    "french": "Euh… roi Ananta, qu'est-ce que vous faites ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なるほどな…　そういうことか。",
+    "french": "Je vois… c'est donc ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フフフ…　ハハハハハ…ッ！",
+    "french": "Hé hé… Hahahaha… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ちょっとコレ…\nやばいんじゃないか！？",
+    "french": "Hein, attendez, ça…\nça ne sent pas bon, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち…　[何者/なにもの]だ？",
+    "french": "Vous… qui êtes-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに][言/い]ってるんだよ！",
+    "french": "Qu'est-ce que vous racontez ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり[様子/ようす]がおかしい…　[止/と]めるぞ　みんな！",
+    "french": "Il est vraiment bizarre… on l'arrête, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "フン…！\nお[前/まえ]たちも　[我/わ]がイザナ[族/ぞく]に[仇/あだ]なす[者/もの]か…！",
+    "french": "Hmph… ! Vous aussi, vous êtes des ennemis\nde mon clan Izana… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ならば　お[前/まえ]たちも\n[我/わ]が[一族/いちぞく]のために　[散/ち]るがよい！",
+    "french": "Alors, vous aussi,\npérissez pour mon clan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　フハハハ…",
+    "french": "Hé hé… Hahaha…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　くそっ…　[手強/てごわ]いな…。",
+    "french": "Ngh… zut… il est coriace…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]…\nオレたちが　わからないのか…？",
+    "french": "Roi Ananta…\nvous ne nous reconnaissez pas… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]がイザナ[族/ぞく]のために…　[消/き]えるがよい。",
+    "french": "Pour mon clan Izana… disparaissez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]てっ！！",
+    "french": "Attends !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]！！",
+    "french": "Seigneur Enma !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "カイラ…！　その[力/ちから]は　まさか…！",
+    "french": "Ananta… ! Ce pouvoir, ce ne serait pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]は　そんな[闇/やみ]に\nとらわれるような[男/おとこ]ではないはずだ！",
+    "french": "Tu n'es pas homme à te laisser\nemprisonner par de telles ténèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "くっ…　エン…マ…？\nオレは…っ！",
+    "french": "Ngh… En… ma… ?\nJe… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]は　このオレが[認/みと]めた\n[妖魔界/ようまかい]の[王/おう]なのだぞ！！",
+    "french": "Tu es le roi du monde des Yo-kai\nque j'ai reconnu, moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はぁっ…　うっ…。",
+    "french": "Haa… ngh…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]が…　ふたり！？",
+    "french": "Il y a… deux rois Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あれは[私/わたし]であって　[私/わたし]ではない！",
+    "french": "Celui-là, c'est moi, sans être moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "イザナの[憎/にく]しみの[歴史/れきし]にとらわれ\n[闇/やみ]に[沈/しず]んでいた　[昔/むかし]の[私/わたし]だ…！",
+    "french": "C'est le moi d'autrefois, prisonnier de l'histoire de haine des Izana,\net englouti par les ténèbres… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]の…　カイラ[様/さま]！？",
+    "french": "L'ancien… roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]はもう！　[闇/やみ]などには[負/ま]けぬ！",
+    "french": "Moi, je ne perdrai plus jamais face aux ténèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "エンマ！\nオレに[波長/はちょう]を[合/あ]わせろ！",
+    "french": "Enma !\nAccorde-toi sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　ああ！！",
+    "french": "Hmph… Oui !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えええ～っ！？\nエンマとカイラ[様/さま]が[合体/がったい]した！？",
+    "french": "Quoiiii~ ?!\nEnma et le roi Ananta ont fusionné ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…！？",
+    "french": "Daniel… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[憎/にく]しみに[満/み]ちた[過去/かこ]など…\n[断/た]ち[切/き]ってみせる！",
+    "french": "Ce passé rempli de haine…\nje vais le trancher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]くぞ！",
+    "french": "Allons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0300.cfg.bin",
+        21
+      ]
+    ]
+  }
+]

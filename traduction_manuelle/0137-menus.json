@@ -1,0 +1,1262 @@
+[
+  {
+    "source": "[妖怪/ようかい]ガシャから[出/で]てきた　[不思議/ふしぎ]な[腕時計/うでどけい]。\n[選/えら]ばれし[少女/しょうじょ]は　その[宿命/しゅくめい]を[未/いま]だ[知/し]らない。",
+    "french": "Une montre mystérieuse sortie du Bingo-kai.\nLa fille choisie ne connaît pas encore son destin.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        710
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[手/て]のひらサイズになった　ゲンブ[法典斧/ほうてんふ]。\n[剣武魔神/けんぶまじん]・[玄武/げんぶ]の[力/ちから]が　[宿/やど]っている。",
+    "french": "La Hache abîmale, devenue grande comme la main.\nLe pouvoir de Genbu, dieu guerrier, y réside.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        718
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[手/て]のひらサイズになった　アシュラ[豪炎丸/ごうえんまる]。\n[剣武魔神/けんぶまじん]・[阿修羅/あしゅら]の[力/ちから]が　[宿/やど]っている。",
+    "french": "L'Épée flamboyante d'Azura, devenue grande comme la main.\nLe pouvoir d'Azura, dieu guerrier, y réside.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        719
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[手/て]のひらサイズになった　ビャッコ[大霊槍/だいれいそう]。\n[剣武魔神/けんぶまじん]・[白虎/びゃっこ]の[力/ちから]が　[宿/やど]っている。",
+    "french": "La Lance raphia de Byakko, devenue grande comme la main.\nLe pouvoir de Byakko, dieu guerrier, y réside.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        720
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "アニマスの[力/ちから]で　[幻獣/げんじゅう]を[召喚/しょうかん]するディスク。\n[幻獣/げんじゅう]・[玄武/げんぶ]に[認/みと]められし[者/もの]に　[授/さず]けられる。",
+    "french": "Un disque qui invoque une bête mythique grâce à l'Animus.\nRemis à ceux que Genbu, bête mythique, a reconnus.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        723
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "アニマスの[力/ちから]で　[幻獣/げんじゅう]を[召喚/しょうかん]するディスク。\n[幻獣/げんじゅう]・[白虎/びゃっこ]に[認/みと]められし[者/もの]に　[授/さず]けられる。",
+    "french": "Un disque qui invoque une bête mythique grâce à l'Animus.\nRemis à ceux que Byakko, bête mythique, a reconnus.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        724
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "アニマスの[力/ちから]で　[幻獣/げんじゅう]を[召喚/しょうかん]するディスク。\n[幻獣/げんじゅう]・[蒼龍/そうりゅう]に[認/みと]められし[者/もの]に　[授/さず]けられる。",
+    "french": "Un disque qui invoque une bête mythique grâce à l'Animus.\nRemis à ceux que Dragô azur, bête mythique, a reconnus.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        725
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]ガシャから[出/で]てきた　[不思議/ふしぎ]なカギ。\nいったい　[何/なに]に[使/つか]うんだろうか…？",
+    "french": "Une clé mystérieuse sortie du Bingo-kai.\nÀ quoi peut-elle bien servir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        727
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[新/あら]たな[世界/せかい]へ[導/みちび]いてくれる　[不思議/ふしぎ]なカギ。\nその[先/さき]は　どこに[繋/つな]がっているのか…。",
+    "french": "Une clé mystérieuse qui mène vers un nouveau monde.\nOù peut-elle bien mener…",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        730
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[世界/せかい]のトビラを[開/ひら]くための　[不思議/ふしぎ]なカギ。\n[開/ひら]いた[先/さき]は　[過去/かこ]の[妖魔界/ようまかい]に[繋/つな]がっている。",
+    "french": "Une clé mystérieuse qui ouvre la Porte des mondes.\nElle mène au monde des Yo-kai du passé.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        731
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[世界/せかい]のトビラを[開/ひら]くための　[不思議/ふしぎ]なカギ。\n[開/ひら]いた[先/さき]は　[未来/みらい]の[妖魔界/ようまかい]に[繋/つな]がっている。",
+    "french": "Une clé mystérieuse qui ouvre la Porte des mondes.\nElle mène au monde des Yo-kai du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        732
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[封剣/ふうけん]のトビラを[開/ひら]くための　[不思議/ふしぎ]なカギ。\n[開/ひら]いた[先/さき]は　[宝剣殿/ほうけんでん]に[繋/つな]がっている。",
+    "french": "Une clé mystérieuse qui ouvre la porte de l'épée scellée.\nElle mène au pavillon de l'épée.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        734
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[封剣/ふうけん]のトビラを[開/ひら]くための　[不思議/ふしぎ]なカギ。\n[開/ひら]いた[先/さき]は　[霊剣林/れいけんりん]に[繋/つな]がっている。",
+    "french": "Une clé mystérieuse qui ouvre la porte de l'épée scellée.\nElle mène à la forêt Raphiakko.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        735
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖獄/ようごく]のトビラを[開/ひら]くための　[不思議/ふしぎ]なカギ。\n[開/ひら]いた[先/さき]は　[妖獄国技館/ようごくこくぎかん]に[繋/つな]がっている。",
+    "french": "Une clé mystérieuse qui ouvre la porte des Enfers.\nElle mène au stade des Tournois Sumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        736
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[母/かあ]さんに[頼/たの]まれた　おつかいの[品物/しなもの]。\n[落/お]としたりしないように　[気/き]をつけよう。",
+    "french": "Les courses que maman t'a demandées.\nFais attention à ne pas les faire tomber.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        737
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これがあれば　かの[閻魔大王/えんまだいおう]と[謁見/えっけん]できる。\nやっぱり　[妖怪評議会議長/ようかいひょうぎかいぎちょう]はダテじゃない！",
+    "french": "Avec ceci, tu peux obtenir une audience avec le roi Enma.\nLe président du conseil des Yo-kai n'est pas n'importe qui !",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        739
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さくらプリンセス★コンテストの[優勝賞品/ゆうしょうしょうひん]。\n[南/みなみ]の[島/しま]の[魅惑/みわく]のリゾートへ　ご[招待/しょうたい]。",
+    "french": "Le prix du gagnant du Sakura Princess★Contest.\nUne invitation dans une île du Sud enchanteresse.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        740
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さくらプリンセス★コンテストの　[参加賞/さんかしょう]。\n[新元町商店街限定/しんもとまちしょうてんがいげんてい]の　[商品券/しょうひんけん]のようだ。　",
+    "french": "Le prix de participation du Sakura Princess★Contest.\nUn bon d'achat valable au Quartier d'Excellence.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        741
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[有星家/ありほしけ]に[代々/だいだい][伝/つた]わるという　[古/ふる]い[絵巻物/えまきもの]。\n[恐/おそ]るべき[妖怪/ようかい]の[伝承/でんしょう]について[記/しる]されている。",
+    "french": "Un vieux rouleau illustré transmis dans la famille Arihoshi.\nIl raconte la légende d'un Yo-kai redoutable.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        742
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どことなく　かわいらしい[雰囲気/ふんいき]の[自転車/じてんしゃ]。\nペダルを[踏/ふ]めば　かろやかに[走/はし]ってくれる。",
+    "french": "Un vélo à l'allure plutôt mignonne.\nIl roule tout en légèreté quand on pédale.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        744
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "とてつもなく[速/はや]そうな　スポーツバイク。\nこげば　ギュンギュン[前/まえ]へと[進/すす]んでくれる。",
+    "french": "Un vélo de sport qui a l'air incroyablement rapide.\nEn pédalant, il fonce droit devant.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        747
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[独特/どくとく]の[空気/くうき]をかもしだす　レトロな[自転車/じてんしゃ]。\n[雪/ゆき]の[町/まち]ではスピードを[出/だ]しすぎないように。",
+    "french": "Un vélo rétro à l'allure singulière.\nNe roule pas trop vite dans la ville enneigée.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        748
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[捨/す]てられてボロボロになった　[赤/あか]い[自転車/じてんしゃ]。\nでも　[修理/しゅうり]すれば　いい[感/かん]じに[使/つか]えそうだ。",
+    "french": "Un vélo rouge abandonné, en piteux état.\nMais une fois réparé, il devrait bien rouler.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        749
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[捨/す]てられてボロボロになった　[黒/くろ]い[自転車/じてんしゃ]。\nでも　[修理/しゅうり]すれば　いい[感/かん]じに[使/つか]えそうだ。",
+    "french": "Un vélo noir abandonné, en piteux état.\nMais une fois réparé, il devrait bien rouler.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        750
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プラスチックで[作/つく]られた　[胃/い]の[模型/もけい]。\n[安/やす]っぽく　[何/なん]となくオモチャみたいだ。",
+    "french": "Une maquette d'estomac en plastique.\nBon marché, on dirait presque un jouet.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        751
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プラスチックで[作/つく]られた　[肝臓/かんぞう]の[模型/もけい]。\n[肝臓/かんぞう]とは　お[肉/にく]でいう　レバーのこと。",
+    "french": "Une maquette de foie en plastique.\nLe foie, en boucherie, c'est ce qu'on appelle le foie de veau.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        752
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プラスチックで[作/つく]られた　[腸/ちょう]の[模型/もけい]。\n[落/お]とすと　カチャカチャと[軽/かる]い[音/おと]がする。",
+    "french": "Une maquette d'intestin en plastique.\nQuand on la fait tomber, elle fait un léger cliquetis.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        753
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プラスチックで[作/つく]られた　[心臓/しんぞう]の[模型/もけい]。\n[微妙/びみょう]に　[脈打/みゃくう]ってるような[気/き]がする…。",
+    "french": "Une maquette de cœur en plastique.\nOn a l'impression qu'elle bat légèrement…",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        754
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どんな[作業/さぎょう]も[完璧/かんぺき]にこなす　[便利/べんり]マシーン。\nこれさえあれば　[機械/きかい]いじりは[思/おも]いのまま！",
+    "french": "Une machine pratique qui réussit tous les travaux.\nAvec elle, on bricole tout ce qu'on veut !",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        755
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]お[気/き]に[入/い]りの　[真/ま]っ[赤/か]なふんどし。\n[大事/だいじ]な[日/ひ]は　[必/かなら]ずコレを[締/し]めて[行/い]くらしい。",
+    "french": "Le pagne rouge vif préféré du roi Enma.\nIl paraît qu'il le met toujours pour les grands jours.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        756
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[閻魔宮殿特注/えんまきゅうでんとくちゅう]の　[幻/まぼろし]の[最高級/さいこうきゅう]すき[焼/や]き。\nそのトロける[美味/おい]しさに[閻魔様/えんまさま]もニッコリ。",
+    "french": "Le sukiyaki de luxe légendaire, commande spéciale du palais d'Enma.\nSi fondant que même le roi Enma en sourit.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        757
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "キュンシーが[想/おも]いを[寄/よ]せる　あのひとの[羽/はね]。\nわずかに[残/のこ]るその[妖気/ようき]も[愛/いと]おしい…らしい。",
+    "french": "Une plume de celui qu'aime Pâquerette.\nMême son infime énergie Yo-kai lui est chère… paraît-il.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        758
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "キュンシーが[想/おも]いを[寄/よ]せる　あのひとの[矢/や]。\nこの[矢/や]でハートも[射抜/いぬ]かれたい…らしい。",
+    "french": "Une flèche de celui qu'aime Pâquerette.\nElle voudrait qu'il lui transperce le cœur avec… paraît-il.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        759
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "３０[年前/ねんまえ]あの[子/こ]に[渡/わた]せなかったラブレター。\nその[後悔/こうかい]は　いつまでも[心/こころ]を[縛/しば]りつづける。",
+    "french": "La lettre d'amour jamais donnée à cette fille il y a 30 ans.\nCe regret emprisonne le cœur pour toujours.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        760
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[一滴/いってき]で　[目/め]がパチッとクリーンになる[目薬/めぐすり]。\n[一目/ひとめ]でわかる[効/き]き[目/め]は　その[目/め]で[確/たし]かめて！",
+    "french": "Un collyre qui rend la vue claire en une goutte.\nSon effet saute aux yeux : vois par toi-même !",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        762
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "その[昔/むかし]　[好/す]きだった　あの[子/こ]が[写/うつ]った[写真/しゃしん]。\nもし[自分/じぶん]に[勇気/ゆうき]があれば　[今/いま]でもそう[思/おも]う。",
+    "french": "Une photo de la fille qu'on aimait autrefois.\nSi seulement on avait eu du courage… on y pense encore.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        763
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "とっても[立派/りっぱ]な　[黄金/おうごん]の[優勝/ゆうしょう]カップ。\n[Ｈ－１/ヘビワン]グランプリの[優勝者/ゆうしょうしゃ]に[贈/おく]られる。",
+    "french": "Une magnifique coupe en or.\nOfferte au vainqueur du Grand Prix H-1.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        765
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボロボロで[色/いろ]あせた　それは[古/ふる]～い[書物/しょもつ]。\nとある[妖怪/ようかい]の[作/つく]り[方/かた]が　[書/か]かれている。",
+    "french": "Un très vieux livre usé et délavé.\nOn y explique comment fabriquer un certain Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        767
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ポケットサイズの　[小/ちい]さなうんがい[鏡/きょう]。\nこれ[一枚/いちまい]で　どこからでもワープが[可能/かのう]に。",
+    "french": "Un petit Télémir de poche.\nAvec lui, tu peux te téléporter de n'importe où.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        768
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[幻獣/げんじゅう]・[朱雀/すざく]の[翼/つばさ]から[抜/ぬ]け[落/お]ちた　[七色/なないろ]の[羽/はね]。\n[実/じつ]は　ごくまれに[生/は]えるという[激/げき]レアな[羽/はね]。",
+    "french": "Une plume aux sept couleurs tombée des ailes de Suzaku, bête mythique.\nEn fait, une plume ultra-rare qui pousse très rarement.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        769
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[邪気/じゃき]を[浄化/じょうか]する『[聖/せい]なる[幻水/げんすい]』を[放/はな]つ[神器/じんぎ]。\n[宝剣殿秘蔵/ほうけんでんひぞう]の　[玄武/げんぶ]コレクションのひとつ。",
+    "french": "Une relique qui projette « l'eau sacrée des illusions », qui purifie le mal.\nUne pièce de la collection de Genbu, gardée au pavillon de l'épée.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        770
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "カイラが　[土蜘蛛/つちぐも]と[大/おお]ガマに[宛/あ]てた[書簡/しょかん]。\n[何/なに]やら　[重大/じゅうだい]なことが[書/か]かれているらしい。",
+    "french": "Une lettre d'Ananta adressée à Arachnus et Crapop.\nElle contiendrait quelque chose d'important.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        771
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "カイラが　[過去/かこ]の[閻魔大王/えんまだいおう]に[宛/あ]てた[書簡/しょかん]。\n[何/なに]やら　[重大/じゅうだい]なことが[書/か]かれているらしい。",
+    "french": "Une lettre d'Ananta adressée au roi Enma du passé.\nElle contiendrait quelque chose d'important.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        772
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[閻魔/えんま]レプリカを[動/うご]かすための　あやしい[薬/くすり]。\nニセモノの[魂/たましい]を[入/い]れることができるらしい。",
+    "french": "Un remède louche pour faire fonctionner la Réplique Enma.\nIl permettrait d'y mettre une fausse âme.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        773
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "わりとフツーの[見/み]た[目/め]をした　[緑色/みどりいろ]の[薬草/やくそう]。\n[傷/きず]を[治/なお]すだけでなく[安眠効果/あんみんこうか]が[期待/きたい]できる。",
+    "french": "Une herbe médicinale verte d'aspect plutôt ordinaire.\nElle soigne les blessures et aiderait à bien dormir.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        774
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ふわふわとした　やわらかい[手触/てざわ]りの[薬草/やくそう]。\nかすかだが　[妖気/ようき]を[帯/お]びているようだ。",
+    "french": "Une herbe médicinale toute douce au toucher.\nElle semble chargée d'une faible énergie Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        775
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[一枚/いちまい][食/た]べると　[疲/つか]れがふっとぶ[茶色/ちゃいろ]い[薬草/やくそう]。\nほのかに　やさしく[甘/あま]いにおいがする。",
+    "french": "Une herbe médicinale brune : une feuille et la fatigue s'envole.\nElle dégage une douce odeur sucrée.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        776
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "キュンシーが[心/こころ]を[込/こ]めて[作/つく]った[薬膳/やくぜん]チョコ。\n[元気/げんき]が[出/で]るのはもちろん[疲/つか]れも[取/と]る[一級品/いっきゅうひん]。",
+    "french": "Un chocolat-remède préparé avec amour par Pâquerette.\nUn produit de premier choix qui redonne de l'énergie et chasse la fatigue.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        777
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "イザナ[族/ぞく]の[歴史/れきし]について[書/か]いてあるメモ。\n[苦難/くなん]の[道/みち]を[歩/あゆ]んできたことがうかがえる…。",
+    "french": "Une note sur l'histoire du clan Izana.\nOn devine qu'ils ont suivi un chemin difficile…",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        778
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "イザナ[族/ぞく]の[文化/ぶんか]について[書/か]いてあるメモ。\n[音/おと]を[奏/かな]でることを[好/この]む[民族/みんぞく]だったようだ…。",
+    "french": "Une note sur la culture du clan Izana.\nIls semblaient aimer jouer de la musique…",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        779
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "イザナ[族/ぞく]の[偉人/いじん]について[書/か]いてあるメモ。\n[無実/むじつ]の[罪/つみ]で　[処刑/しょけい]されてしまったようだ…。",
+    "french": "Une note sur un grand homme du clan Izana.\nIl semble avoir été exécuté pour un crime qu'il n'avait pas commis…",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        780
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nオマモリ[族/ぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté à la tribu Protecteur.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        793
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nゴーリキ[族/ぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté à la tribu Assaillant.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        794
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nツクモノ[族/ぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté à la tribu Inactif.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        795
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nオンネン[族/ぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté à la tribu Rancunier.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        796
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nモノノケ[族/ぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté à la tribu Bestial.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        797
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nウワノソラ[族/ぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté à la tribu Insouciant.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        798
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\n[鬼族/おにぞく]に[合/あ]った[装備/そうび]を　[作/つく]り[出/だ]せる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer un équipement adapté au clan des onis.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        799
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[武器/ぶき]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\n[妖怪大相撲/ようかいおおずもう]で[活躍/かつやく]した[妖怪/ようかい]の[装備/そうび]を[作/つく]れる。",
+    "french": "Un livre qui explique comment fabriquer des armes spéciales.\nPermet de créer l'équipement de Yo-kai brillants aux Tournois Sumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        800
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[装備/そうび]の[作/つく]り[方/かた]が　[書/か]いてある[本/ほん]。\nユニークな[効果/こうか]を[持/も]つ[様々/さまざま]な[武器/ぶき]が[作/つく]れる。",
+    "french": "Un livre qui explique comment fabriquer des équipements spéciaux.\nPermet de créer toutes sortes d'armes aux effets uniques.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        801
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ガシャを[引/ひ]くと　ポイントがたまるカード。\nためておくと　イイことがあるかも…？",
+    "french": "Une carte qui accumule des points à chaque Bingo-kai.\nEn les accumulant, il pourrait se passer quelque chose de bien… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        802
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『さくらニュータウン　[公民館/こうみんかん]』の[近/ちか]くで\nゴルニャンとの[戦/たたか]いに[挑/いど]める[手形/てがた]。",
+    "french": "Un laissez-passer pour défier Oronyan\nprès de la « salle municipale des Hauts de Granval ».",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        803
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[誰/だれ]のものか[分/わ]からない　[謎/なぞ]のイヤーチップ。\n[持/も]ち[主/ぬし]に　[届/とど]けてあげたいところだが…。",
+    "french": "Une mystérieuse oreillette dont on ignore le propriétaire.\nOn aimerait bien la lui rendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        810
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[寺刃/じば]ジンペイからもらった　イヤーチップ。\n[彼/かれ]なりの[友情/ゆうじょう]の[証/あかし]として　[押/お]しつけられた。",
+    "french": "L'oreillette donnée par Jiba Jinpei.\nIl te l'a imposée comme preuve de son amitié.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        811
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\nミツマタノヅチとの　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Triptyk revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        813
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\nジンゲキとの　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Atom'ique revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        814
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\n[真魔軍神/しんまぐんしん]フクロウとの　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Padbowl revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        815
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\n[女郎蜘蛛/じょろうぐも]との　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Inamygal revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        816
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\n[空亡/そらなき]との　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Mavrilyos revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        817
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\n[魔天/まてん]・[空亡/そらなき]との　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Mavrilyos céleste revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        818
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大妖魔/だいようま]のトビラを[開/ひら]ける　[恐/おそ]ろしいカギ。\n[紫炎/しえん]との　[戦/たたか]いの[記憶/きおく]が[蘇/よみがえ]る。",
+    "french": "Une clé effrayante qui ouvre la porte d'un grand démon.\nLe souvenir du combat contre Lux revient.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        819
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族/しゅぞく]の　エネルギーの[塊/かたまり]。\nゴーリキ[族/ぞく]の[妖怪/ようかい]たちの　[意思/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de tribu.\nOn sent la volonté des Yo-kai de la tribu Assaillant.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        820
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族/しゅぞく]の　エネルギーの[塊/かたまり]。\nオンネン[族/ぞく]の[妖怪/ようかい]たちの　[意思/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de tribu.\nOn sent la volonté des Yo-kai de la tribu Rancunier.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        821
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族/しゅぞく]の　エネルギーの[塊/かたまり]。\nモノノケ[族/ぞく]の[妖怪/ようかい]たちの　[意思/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de tribu.\nOn sent la volonté des Yo-kai de la tribu Bestial.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        822
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族/しゅぞく]の　エネルギーの[塊/かたまり]。\nツクモノ[族/ぞく]の[妖怪/ようかい]たちの　[意思/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de tribu.\nOn sent la volonté des Yo-kai de la tribu Inactif.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        823
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族/しゅぞく]の　エネルギーの[塊/かたまり]。\nウワノソラ[族/ぞく]の[妖怪/ようかい]たちの　[意思/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de tribu.\nOn sent la volonté des Yo-kai de la tribu Insouciant.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        824
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族/しゅぞく]の　エネルギーの[塊/かたまり]。\nオマモリ[族/ぞく]の[妖怪/ようかい]たちの　[意思/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de tribu.\nOn sent la volonté des Yo-kai de la tribu Protecteur.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        825
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\nミツマタノヅチの　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Triptyk.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        826
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\nジンゲキの　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté d'Atom'ique.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        827
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[真魔軍神/しんまぐんしん]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Padbowl.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        828
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[女郎蜘蛛/じょろうぐも]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté d'Inamygal.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        829
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[空亡/そらなき]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        830
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[魔天/まてん]・[空亡/そらなき]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Mavrilyos céleste.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        831
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[夜叉/やしゃ]エンマの　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté d'Enma Yaksha.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        832
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[紫炎/しえん]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Lux.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        833
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[山姥/やまんば]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Babouchka.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        834
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[玉藻前/たまものまえ]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        835
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ボスの　エネルギーの[塊/かたまり]。\n[雷電龍/らいでんりゅう]の　[強/つよ]い[意志/いし]を[感/かん]じる。",
+    "french": "Une masse d'énergie de boss.\nOn sent la forte volonté de Bossumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        836
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[魔神/まじん]の　エネルギーの[塊/かたまり]。\n[不動明王/ふどうみょうおう]の　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de dieu guerrier.\nOn sent l'aura de Fudo-Myou.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        837
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[魔神/まじん]の　エネルギーの[塊/かたまり]。\n[朱雀/すざく]の　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de dieu guerrier.\nOn sent l'aura de Suzaku.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        838
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[魔神/まじん]の　エネルギーの[塊/かたまり]。\n[玄武/げんぶ]の　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de dieu guerrier.\nOn sent l'aura de Genbu.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        839
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[魔神/まじん]の　エネルギーの[塊/かたまり]。\n[白虎/びゃっこ]の　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de dieu guerrier.\nOn sent l'aura de Byakko.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        840
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[魔神/まじん]の　エネルギーの[塊/かたまり]。\n[阿修羅/あしゅら]の　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de dieu guerrier.\nOn sent l'aura d'Azura.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        841
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[妖怪/ようかい]の　エネルギーの[塊/かたまり]。\n[猫王/ねこおう]バステトの　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de Yo-kai spécial.\nOn sent l'aura du Roi Matatabi.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        842
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[妖怪/ようかい]の　エネルギーの[塊/かたまり]。\n[河童王/かっぱおう]サゴジョウの　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de Yo-kai spécial.\nOn sent l'aura du Roi Isobu.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        843
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[妖怪/ようかい]の　エネルギーの[塊/かたまり]。\n[天狗王/てんぐおう]クラマの　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de Yo-kai spécial.\nOn sent l'aura du Roi Kurama.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        844
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[妖怪/ようかい]の　エネルギーの[塊/かたまり]。\n[軍神/ぐんしん]スサノオの　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de Yo-kai spécial.\nOn sent l'aura de Suzano.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        845
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[妖怪/ようかい]の　エネルギーの[塊/かたまり]。\n[賢神/けんしん]アマテラスの　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de Yo-kai spécial.\nOn sent l'aura du roi Solis.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        846
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[特別/とくべつ]な[妖怪/ようかい]の　エネルギーの[塊/かたまり]。\n[月神/げっしん]ツクヨミの　オーラを[感/かん]じる。",
+    "french": "Une masse d'énergie de Yo-kai spécial.\nOn sent l'aura de la reine Lunam.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        847
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチッと[小/こ]ぶりな　エネルギーの[塊/かたまり]。\n[Ｅ/イー]ランクの[妖怪/ようかい]から　[抜/ぬ]け[落/お]ちたようだ。",
+    "french": "Une petite masse d'énergie.\nElle semble s'être détachée d'un Yo-kai de rang E.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        848
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチッと[小/こ]ぶりな　エネルギーの[塊/かたまり]。\n[Ｄ/ディー]ランクの[妖怪/ようかい]から　[抜/ぬ]け[落/お]ちたようだ。",
+    "french": "Une petite masse d'énergie.\nElle semble s'être détachée d'un Yo-kai de rang D.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        849
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチッと[小/こ]ぶりな　エネルギーの[塊/かたまり]。\n[Ｃ/シー]ランクの[妖怪/ようかい]から　[抜/ぬ]け[落/お]ちたようだ。",
+    "french": "Une petite masse d'énergie.\nElle semble s'être détachée d'un Yo-kai de rang C.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        850
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチッと[小/こ]ぶりな　エネルギーの[塊/かたまり]。\n[Ｂ/ビー]ランクの[妖怪/ようかい]から　[抜/ぬ]け[落/お]ちたようだ。",
+    "french": "Une petite masse d'énergie.\nElle semble s'être détachée d'un Yo-kai de rang B.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        851
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチッと[小/こ]ぶりな　エネルギーの[塊/かたまり]。\n[Ａ/エー]ランクの[妖怪/ようかい]から　[抜/ぬ]け[落/お]ちたようだ。",
+    "french": "Une petite masse d'énergie.\nElle semble s'être détachée d'un Yo-kai de rang A.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        852
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチッと[小/こ]ぶりな　エネルギーの[塊/かたまり]。\n[Ｓ/エス]ランクの[妖怪/ようかい]から　[抜/ぬ]け[落/お]ちたようだ。",
+    "french": "Une petite masse d'énergie.\nElle semble s'être détachée d'un Yo-kai de rang S.",
+    "review": "manual",
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        853
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

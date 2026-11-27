@@ -1,0 +1,3236 @@
+[
+  {
+    "source": "[何/なん]だかイヤな[予感/よかん]がするけど…\n[CG2][妖緑茶/ようりょくちゃ][C]を[買/か]おうかな？<SEL0001/0/1>",
+    "french": "J'ai un mauvais pressentiment, mais…\nj'achète un [CG2]Thé de l'âme[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[何/なん]だかイヤな[予感/よかん]がするけど…\n[CG2][妖緑茶/ようりょくちゃ][C]を[買/か]ってみようかな？<SEL0001/0/1>",
+    "french": "J'ai un mauvais pressentiment, mais…\nje vais acheter un [CG2]Thé de l'âme[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[何/なん]だかイヤな[予感/よかん]がするけど…\n[CG2][妖緑茶/ようりょくちゃ][C]を[買/か]ってみようかな。<SEL0001/0/1>",
+    "french": "J'ai un mauvais pressentiment, mais…\nje vais essayer d'acheter un [CG2]Thé de l'âme[C].<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[何/なん]だかイヤな[予感/よかん]がするけど…\n[CG2][妖緑茶/ようりょくちゃ][C]を[買/か]ってみるか…。<SEL0001/0/1>",
+    "french": "J'ai un mauvais pressentiment, mais…\nbon, j'achète un [CG2]Thé de l'âme[C]…<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんとしゃべったら\nちょっと[安心/あんしん]したかも…　ありがとね。",
+    "french": "D'avoir parlé avec toi, <NAME_KETA_8888>,\nje suis un peu rassurée… merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんといっしょなら　きっとうまくいくよ。\n[頼/たよ]りにしてるね　<NAME_KETA_8888>くん！",
+    "french": "Avec papa, ça va sûrement bien se passer.\nJe compte sur toi, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]の[話/はなし]　[聞/き]いてくれてありがとう。\nおやすみ　<NAME_KETA_8888>。",
+    "french": "Merci de m'avoir écouté.\nBonne nuit, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんのためにも　[絶対/ぜったい][無事/ぶじ]で[戻/もど]ってこような！\nよろしく[頼/たの]むぜ　<NAME_KETA_8888>！",
+    "french": "Pour Iris, on revient sains et saufs, c'est sûr !\nJe compte sur toi, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "オレたちで　みんなを[救/すく]うんだ…。\n<NAME_KETA_8888>　がんばろうね。",
+    "french": "C'est nous qui allons sauver tout le monde…\n<NAME_KETA_8888>, faisons de notre mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[主/ぬし]ら　[妖怪/ようかい]たちはしっかり[集/あつ]めておるか？\nウォッチの[強化/きょうか]にも　[大事/だいじ]じゃからの！",
+    "french": "Vous rassemblez bien des Yo-kai, vous autres ?\nC'est important pour renforcer la Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ほっほ…　[眠/ねむ]れないようじゃな。\nしばらく　みんなとしゃべってくるといい。",
+    "french": "Ho ho… Tu n'arrives pas à dormir, on dirait.\nVa donc discuter un moment avec les autres.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとは　[緊張/きんちょう]もほぐれたようじゃな。\n[明日/あした]にそなえて　[眠/ねむ]っておくかのう？<SEL0001/0/1>",
+    "french": "Ta nervosité s'est un peu calmée, on dirait.\nTu vas dormir pour être en forme demain ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よしよし　では　おやすみな。\n[良/よ]い[夢/ゆめ]が[見/み]られるように　[願/ねが]っておくぞ…。",
+    "french": "Bien, bien, bonne nuit.\nJe vais prier pour que tu fasses de beaux rêves…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうか　まあ[好/す]きにするとええ。",
+    "french": "Je vois. Bah, fais comme tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　さっそく[小学校/しょうがっこう]に[行/い]って\n『[謎/なぞ]の[妖怪/ようかい][Ｍ/エム]』を　やっつけてくるのじゃ！",
+    "french": "Allez ! File à l'école primaire\net va battre le « mystérieux Yo-kai M » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチの[強化作業/きょうかさぎょう]のためじゃ！\nロボニャンとやらに　よろしくたのむぞ！",
+    "french": "C'est pour renforcer la Watch !\nJe compte sur ce Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "いや～　ありがとう。\n[正直/しょうじき]　こんなに[強化作業/きょうかさぎょう]が　[楽/らく]になるとは[思/おも]わなんだ。",
+    "french": "Eh bien, merci.\nFranchement, je ne pensais pas que le renforcement serait aussi facile.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "これなら　[日課/にっか]の[機械/きかい]いじりにだって[使/つか]えそうじゃ。\nむふふふふ…　これはまさに　ロボニャン[様様/さまさま]じゃな！　",
+    "french": "Je pourrai même m'en servir pour bricoler mes machines tous les jours.\nHé hé hé… Vive Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いや～　[体/からだ]がかるくなったわい！\n[肩/かた]たたきと　[足/あし]つぼマッサージのおかげじゃな！",
+    "french": "Eh bien, je me sens toute légère !\nGrâce au massage des épaules et des pieds !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "…なんじゃ　[呆/あき]れた[顔/かお]をするでない！\nちゃんと　ランクアップはしてやったじゃろ！",
+    "french": "… Quoi, ne fais pas cette tête dépitée !\nJe t'ai bien fait monter de rang, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "よいか　もう[一度/いちど]\nたおしてくる[妖怪/ようかい]について　[話/はな]すぞい？",
+    "french": "Bon, je te répète\nles Yo-kai que tu dois aller battre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "まずは　[CR2]ヨロズマート[近/ちか]くの[路地/ろじ][C]におる　[CG2][雨女/あめおんな][C]！\nこやつは　[CR2][雨/あめ][C]のときにしか[姿/すがた]を[現/あらわ]さん。",
+    "french": "D'abord, [CG2]Sabruine[C], dans [CR2]la ruelle près de Tout pour Tous[C] !\nElle n'apparaît [CR2]que quand il pleut[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そして２[体/たい][目/め]は　[龍見川端/たつみかわばた]の[北側/きたがわ]…\n[CR2]モグモグバーガー[C]の[近/ちか]くにおる　[CG2]メラメライオン[C]じゃ！",
+    "french": "Ensuite, au nord d'Émerade…\n[CG2]Feulion[C], près du [CR2]Miam Burger[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[最後/さいご]に　[CR2]さくら[第/だい]２[中学校/ちゅうがっこう]の[体育館裏/たいいくかんうら][C]におる\n[CG2][亡霊番長/ぼうれいばんちょう][C]じゃ！！",
+    "french": "Et enfin, [CG2]Légendarme[C],\n[CR2]derrière le gymnase du collège n° 2 de Granval[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "３[体/たい]たおしたら　[戻/もど]ってくるがよい。\n[待/ま]っておるぞ！",
+    "french": "Quand tu en auras battu trois, reviens.\nJe t'attends !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "よいか？　[CG2][妖緑茶/ようりょくちゃ][C]を[買/か]うのは\n[CR2][香住台/かすみだい]の[公園/こうえん]の[近/ちか]くにある　[自販機/じはんき][C]じゃ。",
+    "french": "Écoute bien : le [CG2]Thé de l'âme[C], tu l'achètes\nau [CR2]distributeur près du parc du Sentier d'Encens[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "キンッキンに[冷/ひ]えた[妖緑茶/ようりょくちゃ]が　[飲/の]みたいからのう\nはやく　[買/か]ってくるのじゃ！",
+    "french": "Je veux un Thé de l'âme bien glacé,\nalors va vite me l'acheter !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "だますような[真似/まね]をして　[悪/わる]かったのう。\nおぬしらなら　やれると[信/しん]じておったんじゃ！",
+    "french": "Désolée de t'avoir un peu piégé.\nJe savais que vous en étiez capables !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "むぅ　[寒/さむ]いのう…\nまさか[妖怪/ようかい]にとり[憑/つ]かれるとは　[油断/ゆだん]したわい…。",
+    "french": "Brr, qu'il fait froid…\nMoi, envoûtée par un Yo-kai… J'ai baissé ma garde…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][妖薬/ようやく]シャッキリン[C]を[CR2]５[本/ほん][C]！　これが[効/き]くんじゃ！\nちょっぱやで[頼/たの]むぞい！",
+    "french": "[CR2]Cinq[C] [CG2]Yo-lixirs de raison[C] ! Voilà ce qui marche !\nEt en vitesse, s'il te plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "さあさあ！　[時間/じかん]は[待/ま]っちゃくれないよ！\n[CG2]モノマネキン[C]を　[CR2]メインメンバー[C]に[入/い]れてくるんだよ！",
+    "french": "Allez, allez ! Le temps n'attend pas !\nMets [CG2]Humainequin[C] dans ton [CR2]équipe principale[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "４３[秒/びょう]で　したくしなァ！",
+    "french": "Prépare-toi en 43 secondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[寝/ね]ぼけてるのかい！？\n[CG2]モノマネキン[C]を　[CR2]メインメンバー[C]に[入/い]れてくるんだよ！",
+    "french": "Tu dors encore ou quoi ?!\nMets [CG2]Humainequin[C] dans ton [CR2]équipe principale[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "４１[秒/びょう]で　したくしなァ！",
+    "french": "Prépare-toi en 41 secondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "くだらないこと　やってんじゃないよ！\n[CG2]モノマネキン[C]を　[CR2]メインメンバー[C]に[入/い]れてくるんだよ！",
+    "french": "Arrête tes bêtises !\nMets [CG2]Humainequin[C] dans ton [CR2]équipe principale[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "さすがに　[夜/よる]に[修行/しゅぎょう]するのは[危険/きけん]さね。\nしょうがない　[明/あか]るくなってから[出直/でなお]しだ！",
+    "french": "S'entraîner la nuit, c'est quand même dangereux.\nTant pis, on reprendra quand il fera jour !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[破邪/はじゃ]の[試練/しれん]を[導/みちび]く[者/もの]は　その[試練/しれん]を\n[乗/の]り[越/こ]える[者/もの]にのみ　[応/こた]えるもの…。",
+    "french": "Le guide de l'épreuve de purification ne répond\nqu'à celui qui doit la surmonter…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "すまぬが　わしは　おぬしを[導/みちび]くことはできぬ。\n<NAME_AKINORI_8>と　[話/はなし]をさせておくれ。",
+    "french": "Désolée, mais je ne peux pas te guider.\nLaisse-moi parler à <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "『もっとも[清/きよ]き[幻獣/げんじゅう]』…おぬしなら\nきっと　その[力/ちから]を[解放/かいほう]できるじゃろう。",
+    "french": "« La bête mythique la plus pure »… Toi,\ntu sauras sûrement libérer son pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "がんばるのじゃぞ　<NAME_AKINORI_8>…。",
+    "french": "Courage, <NAME_AKINORI_8>…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[破邪/はじゃ]の[力/ちから]の[試練/しれん]…　おぬしらの[力/ちから]ならば\nきっと　[乗/の]り[越/こ]えられるはずじゃ。",
+    "french": "L'épreuve du pouvoir de purification… Avec votre force,\nvous la surmonterez sûrement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[材料/ざいりょう]がそろったら　また[来/く]るといいぞい。",
+    "french": "Quand tu auras réuni les ingrédients, reviens me voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "レプリカの[調子/ちょうし]はどうじゃ？\nあの[薬/くすり]がうまく[効/き]くといいのう。",
+    "french": "Comment va la réplique ?\nJ'espère que ce remède fera effet.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][幻水/げんすい]の[神器/じんぎ][C]は　[CR2][宝剣殿/ほうけんでん][C]にあるようです。\n[危/あぶ]ないですから　[姫/ひめ]はここでお[待/ま]ちを…。",
+    "french": "La [CG2]relique de l'eau des illusions[C] se trouve au [CR2]pavillon de l'épée[C].\nC'est dangereux, princesse, attendez ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "またそうやって…　[心配/しんぱい]しすぎだってば。\n[私/わたし]も　みんなと[一緒/いっしょ]に[行/い]くから！！",
+    "french": "Encore… Tu t'inquiètes trop, je te dis.\nMoi aussi, je viens avec tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][幻水/げんすい]の[神器/じんぎ][C]は　[CR2][宝剣殿/ほうけんでん][C]にある。\nもたもたしていると　[置/お]いていくぞ。",
+    "french": "La [CG2]relique de l'eau des illusions[C] est au [CR2]pavillon de l'épée[C].\nSi vous traînez, je vous laisse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "ハルヤ[様/さま]…　[行/ゆ]かれるのですか？\nならば　[私/わたし]もついていきましょう。",
+    "french": "Sire Antony… Vous y allez ?\nAlors je vous accompagne.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "しかし　この[神社/じんじゃ]はなかなか[立派/りっぱ]ですね。\n[子豚/こぶた]の[生家/せいか]とは　[思/おも]えんな…。",
+    "french": "Mais ce sanctuaire est plutôt imposant.\nDifficile de croire que ce petit cochon est né ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "なんだとー！！\nうちは[古/ふる]くからある　[由緒正/ゆいしょただ]しい[神社/じんじゃ]なんだぞ。",
+    "french": "Comment ça ?!\nC'est un sanctuaire ancien et respectable, chez moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]　お[帰/かえ]りになりますか？\nハルヤ[様/さま]が[行/ゆ]かれるのなら　[私/わたし]もお[供/とも]しましょう。",
+    "french": "Princesse, vous rentrez ?\nSi sire Antony y va, je vous accompagne.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "んも～！　[先生/せんせい]までついてこなくって[大丈夫/だいじょうぶ]！\nいきなり[家庭訪問/かていほうもん]なんて　お[母/かあ]さんがおどろくでしょ！",
+    "french": "Franchement ! Même vous, monsieur, pas besoin de venir !\nUne visite à domicile comme ça, maman va avoir peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "『[黒/くろ]い[太陽/たいよう]』って　なんだろうね…\n[早/はや]く　おばばさんに[聞/き]きにいこっ！",
+    "french": "Le « soleil noir », qu'est-ce que ça peut être…\nAllons vite demander à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "その[顔/かお]は　なにかわかったんだね！\nよかった～！",
+    "french": "À ta tête, tu as compris quelque chose !\nTant mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[他/ほか]に[手/て]がかりがないか\nいろいろ　さがしてみるね！",
+    "french": "Moi aussi, je vais chercher\ns'il y a d'autres indices !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くんが　さがしていた『[姫/ひめ]』って\n[結局/けっきょく]　なんだったんだろう…。",
+    "french": "La « princesse » que cherchait Sakami,\nc'était quoi, au final…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が　『[姫乃/ひめの]アヤメ』って[名前/なまえ]だから\nカン[違/ちが]いしちゃったのかなぁ…？",
+    "french": "Comme je m'appelle « Iris Hime »,\nil a peut-être fait une confusion… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "あっ…　[酒呑/さかみ]くん…\nえっと…　こ　こんにちは…？",
+    "french": "Ah… Sakami…\nEuh… bon… bonjour… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "なんだ？\n…ああ　[女郎蜘蛛/じょろうぐも]だったオンナか。",
+    "french": "Quoi ?\n… Ah, la fille qui était Inamygal.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　アヤメちゃんに[何/なん]てこと[言/い]うの！\nていうか　[迷惑/めいわく]かけたんだから　あやまりなさいっ！",
+    "french": "Hé ! Comment tu parles à Iris !\nEt puis, tu lui as causé des ennuis, alors excuse-toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　[姫/ひめ]の[命令/めいれい]なら…　[仕方/しかた]ない。\nフン　[悪/わる]かったな　[人間/にんげん]。",
+    "french": "Ugh… Si c'est un ordre de la princesse… soit.\nHmpf, désolé, humaine.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ううん…\n[私/わたし]はもう[気/き]にしてないから　[大丈夫/だいじょうぶ]…！",
+    "french": "Ah, non, non…\nJe ne lui en veux plus, ça va… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "（<NAME_NATSUME_8>ちゃんって…　[強/つよ]い…。）",
+    "french": "(<NAME_NATSUME_8>… elle est forte…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "まさか　<NAME_NATSUME_8>ちゃんが\n[妖怪/ようかい]の『[姫/ひめ]』の[生/う]まれ[変/か]わりだったなんて…！",
+    "french": "Je n'aurais jamais cru que <NAME_NATSUME_8>\nétait la réincarnation de la « princesse » des Yo-kai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]には　[応援/おうえん]することしかできないけど…\nみんな　がんばってね…！",
+    "french": "Moi, je ne peux que vous encourager…\nmais faites de votre mieux, tout le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんが[呼/よ]んだ『[心強/こころづよ]い[味方/みかた]』…\nきっと　みんなビックリすると[思/おも]うな♪",
+    "french": "L'« allié de taille » qu'a appelé Mamie…\nje suis sûre que vous allez être surpris ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "ボーイくんも[来/き]てくれて\nますます　にぎやかになるね♪",
+    "french": "Avec Fudo-Myou Jr en plus,\nça devient encore plus animé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "これから　[妖怪/ようかい]の[武闘会/ぶとうかい]に[行/い]くんだよね？\nボーイくんと[一緒/いっしょ]に　がんばってきてね！",
+    "french": "Vous allez au tournoi des Yo-kai maintenant, c'est ça ?\nBon courage avec Fudo-Myou Jr !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』…\nそんな[力/ちから]が　みんなに[眠/ねむ]ってたんだね。",
+    "french": "Le « pouvoir de purification »…\nVous aviez donc un tel pouvoir en vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "きっと　すごくすごく[大変/たいへん]な[試練/しれん]だろうけど\n[休/やす]みたいときは　いつでも[戻/もど]ってきてね！",
+    "french": "Ce sera sûrement une épreuve terriblement difficile,\nmais revenez quand vous voulez vous reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くん…。\n[探偵団/たんていだん]のみんなのこと　[守/まも]ってあげてね。",
+    "french": "<NAME_AKINORI_8>…\nProtège bien les détectives, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "みんなが[無事/ぶじ]に[戻/もど]ってこれるように\nおばばさんと　お[祈/いの]りしてるね。",
+    "french": "Je prie avec Mamie\npour que vous reveniez tous sains et saufs.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]の[団長/だんちょう]さんは　とっても[強/つよ]い[人/ひと]だって\n[私/わたし]　[信/しん]じてるから♪",
+    "french": "Je crois que le chef des détectives Yo-kai\nest quelqu'un de très fort ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]も　[怪奇案件/かいきあんけん]の[調査/ちょうさ]だよね？\nみんな　がんばってね♪",
+    "french": "Encore une enquête sur une affaire étrange aujourd'hui ?\nBon courage, tout le monde ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　ここで　おばばさんのお[手伝/てつだ]いしてるね！\n[妖怪/ようかい]のこと　もっと[勉強/べんきょう]しないと！",
+    "french": "Moi, j'aide Mamie ici !\nIl faut que j'en apprenne plus sur les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん　[優/やさ]しく[教/おし]えてくれるし\nこのお[家/うち]　ずっといたくなっちゃうな♪",
+    "french": "Mamie m'apprend des choses avec gentillesse,\nj'ai envie de rester tout le temps dans cette maison ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "うすらぬらって　[本当/ほんとう]に[色/いろ]んな[怪奇案件/かいきあんけん]があって\nこわいけど　ちょっと[興味/きょうみ]でちゃうよね。",
+    "french": "Les Enquêtes, il y a vraiment des affaires étranges de toutes sortes,\nça fait peur, mais ça intrigue un peu, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "あーあ　[私/わたし]も　みんなみたいに[戦/たたか]えたらなぁ…\nこれでも　[小/ちい]さい[頃/ころ]から[空手/からて][習/なら]ってるんだよ？",
+    "french": "Pfff, si seulement je pouvais me battre comme vous…\nJe fais du karaté depuis toute petite, tu sais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "えへへ…　あのね　[聞/き]いて[聞/き]いて！\n[商店街/しょうてんがい]で　[探偵団/たんていだん]のことを[話/はな]してる[人/ひと]がいたの！",
+    "french": "Hé hé… Dis, écoute, écoute !\nAu quartier commerçant, des gens parlaient des détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "もうすっかり　[街/まち]の[有名人/ゆうめいじん]だね！\nなんだか　[私/わたし]までうれしくなっちゃった♪",
+    "french": "Vous êtes devenus des célébrités en ville !\nÇa me rend contente, moi aussi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "みんなの[活躍/かつやく]で　[世界/せかい]が[救/すく]われたって\nもっと[色/いろ]んな[人/ひと]に　[知/し]ってほしいけど…",
+    "french": "J'aimerais que plus de gens sachent\nque c'est grâce à vous que le monde a été sauvé, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "でも　おばばさんや[私/わたし]だけが[知/し]ってるのも\nちょっと[特別/とくべつ]な[感/かん]じがして　うれしいな♪",
+    "french": "Mais que seules Mamie et moi le sachions,\nc'est un peu spécial, et ça me plaît ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "みんなで　[妖怪/ようかい]の[相撲大会/すもうたいかい]に[出/で]るんでしょ？\nおばばさんが　[教/おし]えてくれたの！",
+    "french": "Vous allez participer au tournoi de sumo des Yo-kai, c'est ça ?\nC'est Mamie qui me l'a dit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "うーん　いいなぁ　[私/わたし]も[行/い]ってみたい！\n[一本/いっぽん][背負/ぜお]いとか　[見/み]れるのかな～♪",
+    "french": "Hmm, ça me fait envie, je veux y aller aussi !\nOn verra peut-être des projections d'épaule ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "みんなー！　[聞/き]いたよ！\nバスターズっていうのが　できたんでしょ？",
+    "french": "Tout le monde ! J'ai appris !\nIl paraît qu'il y a des « Blasters », maintenant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "すごいね！　[正義/せいぎ]のヒーローみたい！\n[妖怪探偵団/ようかいたんていだん]　[ＧＯ/ゴー]　[ＧＯ/ゴー]！　だね♪",
+    "french": "Génial ! On dirait des héros de la justice !\nAllez, les détectives Yo-kai ! ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃん！\nい…　いっしょに[帰/かえ]ろうよ！",
+    "french": "<NAME_FUMI_8888> !\nO… on rentre ensemble ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "うん　[途中/とちゅう]までいっしょに[帰/かえ]ろっか♪\nそろそろ　パパとママも[心配/しんぱい]しそうな[時間/じかん]だもんね。",
+    "french": "Oui, rentrons ensemble jusqu'à mi-chemin ♪\nPapa et maman vont bientôt s'inquiéter.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "なーんか　おなかすいたな～！\nイツキたち　もう[夕飯/ゆうはん][食/た]べちゃったかな？",
+    "french": "J'ai un petit creux, moi !\nDaniel et les autres ont déjà dîné, tu crois ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]…！\n[拙者/せっしゃ]は　おにぎりが[食/た]べたいでござる！！",
+    "french": "Sire <NAME_SHIN_8888>… !\nJ'ai envie d'onigiri !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "[父/とう]さんは　この[町/まち]が[気/き]に[入/い]ったみたいでね。\nしばらく　このあたりを[見/み]てまわろうと[思/おも]う。",
+    "french": "Mon père semble apprécier cette ville.\nIl compte la visiter un moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]　キミたちの[邪魔/じゃま]はしないよ。\nキミたちの[問題/もんだい]は　キミたちで[解決/かいけつ]するべきだ。",
+    "french": "Ne t'inquiète pas, je ne vous gênerai pas.\nVos problèmes, c'est à vous de les résoudre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "ワシをさがすために\nいろいろ[苦労/くろう]かけたのう。",
+    "french": "Vous vous êtes donné bien du mal\npour me retrouver.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]　といったか…。\nおぬしたちの[活躍/かつやく]　これからも[期待/きたい]しておるぞ！",
+    "french": "Détectives Yo-kai, c'est ça…\nJ'attends beaucoup de vos exploits à l'avenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "まんぼ～♪",
+    "french": "Manbooo ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "あの　[目玉/めだま]のかがやき…\n[負/ま]けていられないぎょろ！",
+    "french": "L'éclat de cet œil…\nJe ne vais pas me laisser battre, glop !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "おう！　おめぇたちも[来/き]たか！",
+    "french": "Ah ! Vous êtes venus aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]のダンナのこと　さがしてたんだろ？\nはずかしがらずに　[話/はな]しかけてみな！",
+    "french": "Vous cherchiez le monsieur à l'œil géant, non ?\nN'ayez pas peur d'aller lui parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "すげぇなぁ　メガパチクリーン[Ｚ/ゼット]！\nオレもいつか[手/て]に[入/い]れたいぜ！",
+    "french": "C'est trop fort, le Mégapachi Clean Z !\nMoi aussi, un jour, je veux en avoir un !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "おれたち　[言/い]っただろ？\n[見/み]つけたら　ぜったいに[伝/つた]えるって！",
+    "french": "On te l'avait dit, non ?\nQue si on le trouvait, on te le dirait !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　おれたち　[約束/やくそく]まもる！",
+    "french": "Oui, nous, tenir promesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "[約束/やくそく]　いえーい。",
+    "french": "Promesse, youpi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "テンション[最高/さいこう]！　いえーい！",
+    "french": "Moral au top ! Youpi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]の[世界/せかい]を[守/まも]るなんて…[人間/にんげん]は[不思議/ふしぎ]だな。\nでも　おれたちうれしいぞ！　いえーい！",
+    "french": "Protéger le monde des Yo-kai… Les humains sont bizarres.\nMais nous, on est contents ! Youpi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～　あの[白目/しろめ]のプルプル[感/かん]\nあこがれちゃうわ～♪",
+    "french": "Haa, le blanc de son œil tout tremblotant…\nJ'en rêve ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "[水神/すいじん]さま　[今/いま]はお[寿司/すし]より[果物/くだもの]が[好/す]きらしいですね。\nドラゴンズファンとして　[肝/きも]に[銘/めい]じておきます！",
+    "french": "Il paraît que le dieu de l'eau préfère les fruits aux sushis, maintenant.\nEn tant que fan des Dragons, je m'en souviendrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "へへへっ　チョコボーだったら\nいくらでも[食/く]えるぜ！！",
+    "french": "Hé hé hé, des barres chocolatées,\nj'en mangerais autant que je veux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "それにしても<NAME_TOUMA_888>のヤツ　おせーなー。\nそろそろ[来/き]ても　おかしくないんだけど…。",
+    "french": "Mais qu'est-ce qu'il fabrique, <NAME_TOUMA_888> ?\nIl devrait déjà être là…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>…　オレ[様/さま]たちの[力/ちから]\nこいつらに[見/み]せてやろうぜ！",
+    "french": "<NAME_TOUMA_888>… Montrons-leur\nnotre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]い　[今/いま]はちょっと[遊/あそ]ぶ[気分/きぶん]じゃねーんだ。\nこいつらと　[戦/たたか]わなくちゃいけねーからな！",
+    "french": "Désolé, j'ai pas trop envie de jouer, là.\nJe dois me battre contre eux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]い　[今/いま]はちょっと[遊/あそ]ぶ[気分/きぶん]じゃねーんだ。\n<NAME_TOUMA_888>との[勝負/しょうぶ]に　[集中/しゅうちゅう]したいからさ！",
+    "french": "Désolé, j'ai pas trop envie de jouer, là.\nJe veux me concentrer sur mon duel avec <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>　お[前/まえ]といっしょなら\n[絶対/ぜったい]にやれるって　[信/しん]じてるぜ！",
+    "french": "<NAME_TOUMA_888>, avec toi,\nje suis sûr qu'on peut y arriver !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]のヤロー　ぶっ[飛/と]ばしてやろうな！",
+    "french": "On va éclater ce Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]のヤロー　オレ[様/さま]たちで\nぶっ[飛/と]ばしてやろうな！",
+    "french": "Ce Mavrilyos, on va\nl'éclater nous-mêmes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>のやつ　おせーなぁ。",
+    "french": "Il traîne, ce <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "このオレ[様/さま]を[待/ま]たせるとは…\nなあ！　<NAME_TOUMA_888>を[呼/よ]んできてくれよ！",
+    "french": "Me faire attendre, moi…\nHé ! Va me chercher <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！　[今/いま]からオレ[様/さま]を[相手/あいて]に[戦/たたか]うってのに\nなんで[CR2]メインメンバー[C]に[入/い]れてんだよ？",
+    "french": "Hé, oh ! Tu vas te battre contre moi,\nalors pourquoi tu m'as mis dans ton [CR2]équipe principale[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[CG2][不動明王/ふどうみょうおう]ボーイ[C]は\n[CR2]メインメンバー[C]から[外/はず]しておかないと。",
+    "french": "Ah oui… Il faut retirer [CG2]Fudo-Myou Jr[C]\nde l'[CR2]équipe principale[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "この[力/ちから]　[早/はや]く<NAME_TOUMA_888>にも\n[使/つか]いこなしてもらわねーとな！",
+    "french": "Ce pouvoir, il faut que <NAME_TOUMA_888>\napprenne vite à le maîtriser !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "ん？　コツか？\nそんなもんアレだ！",
+    "french": "Hm ? Une astuce ?\nC'est facile !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "ジャギッ！とかまえて　ドカン！とふって\nそんでもって　ギュインよ！",
+    "french": "Tu te mets en garde, tchak ! Tu frappes, boum !\nEt après, vrrr !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "オレ[様/さま]たちの[手/て]で　[空亡/そらなき]をブッ[倒/たお]すんだ。\n[頼/たよ]りにしてるぜ　<NAME_KETA_8888>！",
+    "french": "C'est nous qui allons abattre Mavrilyos.\nJe compte sur toi, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "ボーイ　チョコボー[好/す]き！\nジーたん　いっぱいあげる　だぜ！",
+    "french": "Fudo-Myou Jr aimer barres chocolatées !\nJunyor en donner beaucoup ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>　いっぱいがんばった！\nあしたもきっと　うまくいく！　だぜ！！",
+    "french": "<NAME_FUMI_8888> avoir fait plein d'efforts !\nDemain aussi, ça marchera ! Ouais !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "この[小僧/こぞう]には　かつての[不動明王/ふどうみょうおう]の[強/つよ]さが\n[戻/もど]ってきておる…。",
+    "french": "Ce gamin a retrouvé la force\nde l'ancien Fudo-Myou…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]の[姿/すがた]で　[再/ふたた]び[剣/けん]を[交/まじ]えるのが[楽/たの]しみだ。",
+    "french": "J'ai hâte de croiser à nouveau le fer avec lui sous sa forme de dieu guerrier.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らの[試練/しれん]に[挑/いど]むのは　[月浪/つきなみ]<NAME_TOUMA_888>…。\n[我/われ]らには　[汝/なんじ]を[導/みちび]くことはできぬ。",
+    "french": "Celui qui relève notre épreuve, c'est <NAME_TOUMA_888> Tsukinami…\nNous ne pouvons pas te guider.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]ら[剣武魔神/けんぶまじん]は　[汝/なんじ]らと[共/とも]にある。\n[妖聖剣/ようせいけん]の[力/ちから]　[存分/ぞんぶん]に[振/ふ]るうがよい。",
+    "french": "Nous, les dieux guerriers, sommes avec vous.\nManiez à votre guise le pouvoir des épées sacrées.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]は　ここで[洞潔/どうけつ]から\nそなたらを[守/まも]ったのだな…。",
+    "french": "C'est donc ici que Fudo-Myou\nvous a protégés de Yoros…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]の[剣武魔神/けんぶまじん]　[不動明王/ふどうみょうおう]…。\nついに　[目覚/めざ]めるときが[来/き]たのだな。",
+    "french": "Fudo-Myou, le plus fort des dieux guerriers…\nL'heure de son réveil est enfin venue.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        132
+      ]
+    ]
+  },
+  {
+    "source": "[決戦/けっせん]のときは[近/ちか]い…\n[空亡/そらなき]との[因縁/いんねん]　[必/かなら]ず[決着/けっちゃく]をつけてみせよう。",
+    "french": "Le combat décisif approche…\nJ'en finirai avec mon passé commun avec Mavrilyos, c'est certain.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "オレたちの[力/ちから]で　ベイビーちゃんの[本気/ほんき]\n[引/ひ]き[出/だ]してやろうじゃねーか！",
+    "french": "Avec notre force, on va faire sortir\nle vrai potentiel du petit bébé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "ヘヘッ　ベイビーちゃんって\nからかうのも　そろそろおしまいだな！",
+    "french": "Hé hé, le taquiner en l'appelant « petit bébé »,\nça va bientôt être fini !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[来/き]たんだ　[絶対/ぜったい][勝/か]ってやろうな！\nオレたちも　[全力/ぜんりょく]で[戦/たたか]うからよ。",
+    "french": "On est allés si loin, on va forcément gagner !\nNous aussi, on va se battre à fond.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "オレたち[剣武魔神/けんぶまじん]が　[力/ちから]を[合/あ]わせて[戦/たたか]うなんて\n[何千年/なんぜんねん]ぶりかねぇ…。",
+    "french": "Nous, les dieux guerriers, combattre ensemble…\nÇa fait combien de milliers d'années ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]の[闘志/とうし]が　バシバシ[伝/つた]わってきやがるぜ。\nこいつぁ　すげえ[戦/たたか]いになりそうだ。",
+    "french": "L'ardeur de Fudo-Myou me parvient de plein fouet.\nÇa va être un combat incroyable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "オレらの[力/ちから]と　お[前/まえ]さんたちの[力/ちから]…\n[全部/ぜんぶ]　[空亡/そらなき]に[喰/く]らわせちまおうぜ！",
+    "french": "Notre force et la vôtre…\nBalançons tout sur Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "このあたりにも\nあのひとは　いないみたいなの…。",
+    "french": "Il n'est pas par ici\nnon plus, on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "そういえば…　[CR2]すっごく[前/まえ][C]にも\n[CR2][人間界/にんげんかい]の[小学校/しょうがっこう][C]に[来/き]てたらしいの！",
+    "french": "Ah oui… Il serait aussi venu [CR2]il y a très longtemps[C]\ndans [CR2]une école primaire du monde humain[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "[時間/じかん]を[超/こ]える　[特別/とくべつ]なトビラを[通/とお]ってたみたいなの！\nもしかしたら　また[来/き]てるかもしれないの！",
+    "french": "Il serait passé par une porte spéciale qui traverse le temps !\nIl est peut-être revenu !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラで　ずっと[前/まえ]の[小学校/しょうがっこう]に[来/き]てた…？\nってことは　オレの[小学校/しょうがっこう]かも！？",
+    "french": "Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nAlors, c'est peut-être mon école !?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラで　ずっと[前/まえ]の[小学校/しょうがっこう]に[来/き]てたの…？\nもしかして…　わたしの[小学校/しょうがっこう]かも！",
+    "french": "Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait peut-être mon école !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラで　ずっと[前/まえ]の[小学校/しょうがっこう]に[来/き]てたの…？\nもしかして　<NAME_KETA_8888>くんたちの[小学校/しょうがっこう]かも！",
+    "french": "Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait peut-être l'école de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラで　ずっと[前/まえ]の[小学校/しょうがっこう]に[来/き]てた…？\nもしかして　<NAME_KETA_8888>たちの[小学校/しょうがっこう]かな？",
+    "french": "Il serait venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait peut-être l'école de <NAME_KETA_8888> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラで　ずっと[前/まえ]の[小学校/しょうがっこう]に[来/き]てたって…？\nもしかして　<NAME_KETA_8888>たちの[小学校/しょうがっこう]か！？",
+    "french": "Venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nCe serait l'école de <NAME_KETA_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラで　ずっと[前/まえ]の[小学校/しょうがっこう]に[来/き]てた…？\nもしかして　<NAME_KETA_8888>たちの[小学校/しょうがっこう]かもな！",
+    "french": "Venu il y a très longtemps dans une école primaire par une porte spéciale… ?\nC'est peut-être l'école de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]なトビラを[知/し]ってるの？\n[時間/じかん]を[超/こ]えちゃうなんて　あのひとはすごいの！",
+    "french": "Tu connais la porte spéciale ?\nTraverser le temps, il est trop fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "ねえ！　[見/み]て[見/み]てなの！\nきっとこれは　あのひとが[落/お]としていったの！",
+    "french": "Dis ! Regarde, regarde !\nC'est sûrement lui qui l'a fait tomber !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "みんなとしゃべったら　きっと[落/お]ち[着/つ]くニャン。\nその[辺/へん]にいるから　[会/あ]ってくるニャン♪",
+    "french": "Parler avec tout le monde, ça va sûrement te calmer, nyan.\nIls sont dans le coin, va les voir, nyan ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "[眠/ねむ]れない[夜/よる]があるのも　また[人生/じんせい]…。\n[今日/きょう]という[日/ひ]も　いつか[思/おも]い[出/で]になるじゃろう。",
+    "french": "Les nuits sans sommeil font aussi partie de la vie…\nUn jour, cette journée deviendra un souvenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "オラ　[兄/にい]つぁんのこと　[応援/おうえん]しに[来/き]たゲーロ。\n<NAME_KETA_8888>もついでに　[応援/おうえん]しとくゲロ！",
+    "french": "Je suis venu encourager le frangin, croâ.\nEt <NAME_KETA_8888>, je l'encourage aussi au passage, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "もんげ～[戦/たたか]いが　オラたちを[待/ま]ってるズラ…。\n<NAME_KETA_8888>　がんばるズラよ。",
+    "french": "Un combat de folie nous attend…\n<NAME_KETA_8888>, fais de ton mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[助/たす]けるって[言/い]ってくれて　ありがとズラ！\nあそこは　オラたちの[大事/だいじ]な[場所/ばしょ]なんズラ…。",
+    "french": "Merci d'avoir dit que vous aideriez le monde des Yo-kai !\nC'est un endroit précieux pour nous…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]をお[守/まも]りするためなら　なんでもする…。\nお[前/まえ]も　せいぜい[父親/ちちおや]らしい[姿/すがた]を[見/み]せるんだな。",
+    "french": "Pour protéger la princesse, je ferai tout…\nToi, montre-toi au moins digne d'être son père.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "たとえどんなピンチが[迫/せま]ろうとも\n<NAME_NATSUME_8>さんは　[必/かなら]ずお[助/たす]けします！",
+    "french": "Quel que soit le danger qui menace,\nje sauverai <NAME_NATSUME_8>, c'est promis !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "[物思/ものおも]いにふけるには　ピッタリの\n[静/しず]かな[夜/よる]でうぃす…。",
+    "french": "Une nuit calme,\nparfaite pour se perdre dans ses pensées, yo…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "うおおおおっ！　[拙者/せっしゃ]　[燃/も]えているでござる！\n<NAME_SHIN_8888>[殿/どの]を　お[守/まも]りいたすっ！！",
+    "french": "Ouaaaah ! Je brûle d'ardeur !\nJe protégerai sire <NAME_SHIN_8888> !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』を[導/みちび]く[者/もの]は　お[前/まえ]たちそれぞれに\n[異/こと]なる[試練/しれん]を[与/あた]えるだろう…。",
+    "french": "Les guides du « pouvoir de purification » vous imposeront\nà chacun une épreuve différente…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが[育/そだ]った　それぞれの[世界/せかい]へ[行/い]くがいい。\n[導/みちび]く[者/もの]は　そこで[待/ま]っている。",
+    "french": "Allez chacun dans le monde où vous avez grandi.\nVotre guide vous y attend.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "[破邪/はじゃ]の[力/ちから]　よくぞ[引/ひ]き[出/だ]せたな。\nこれまでの[努力/どりょく]が　きっとお[前/まえ]たちを[救/すく]うだろう。",
+    "french": "Vous avez bien éveillé le pouvoir de purification.\nVos efforts jusqu'ici vous sauveront sûrement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "フッ　[緊張/きんちょう]してるみたいだな…。\n[心配/しんぱい]するな　お[前/まえ]の[強/つよ]さはオレが[保証/ほしょう]する。",
+    "french": "Hé, tu as l'air nerveux…\nNe t'inquiète pas, je te garantis que tu es fort.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "あったあった　オレの[自転車/じてんしゃ]！\nへへっ　これで[移動/いどう]もラクになるなっ！",
+    "french": "Le voilà, mon vélo !\nHé hé, ce sera plus facile de se déplacer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "これって　<NAME_AKINORI_8>の[自転車/じてんしゃ]かな？\nけっこうカッコいいじゃん！",
+    "french": "C'est le vélo de <NAME_AKINORI_8> ?\nIl est plutôt classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "これ　<NAME_AKINORI_8>さんの[自転車/じてんしゃ]かな？\nなんか　スポーティでカッコいい！",
+    "french": "C'est le vélo de <NAME_AKINORI_8> ?\nIl a l'air sportif, il est classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "これ　<NAME_AKINORI_8>の[自転車/じてんしゃ]かな？\nおばばさんに　[貸/か]してるって[言/い]ってたっけ…。",
+    "french": "C'est le vélo de <NAME_AKINORI_8> ?\nIl disait qu'il le prêtait à Mamie…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "これ　<NAME_AKINORI_8>の[自転車/じてんしゃ]かな？\n[未来/みらい]の[自転車/じてんしゃ]って　やっぱカッコいいな～！",
+    "french": "C'est le vélo de <NAME_AKINORI_8> ?\nLes vélos du futur, c'est trop classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[調査/ちょうさ]の[時/とき]もずっと[歩/ある]いてたけど…\nもしかしたら　[自転車/じてんしゃ]のコト[忘/わす]れてるのかも！",
+    "french": "C'est vrai qu'il marchait pendant toute l'enquête…\nIl a peut-être oublié son vélo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "さすがに　ずっと[貸/か]してるワケじゃないだろうけど…\n<NAME_AKINORI_8>　[自転車/じてんしゃ]のコト[忘/わす]れてそう！",
+    "french": "Il ne le lui prête sûrement pas tout le temps, mais…\n<NAME_AKINORI_8> a l'air d'avoir oublié son vélo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "さすがに　ずっと[貸/か]してるワケじゃないだろうけど…\n[自転車/じてんしゃ]のコト　[忘/わす]れてるのかもしれないな。",
+    "french": "Il ne le lui prête sûrement pas tout le temps, mais…\nil a peut-être oublié son vélo.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "こんなにカッコいい[自転車/じてんしゃ]を[放/ほう]っておくなんて…\n<NAME_AKINORI_8>　もったいないよ！！",
+    "french": "Laisser un vélo aussi classe à l'abandon…\n<NAME_AKINORI_8>, quel gâchis !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "カギが　かかってるみたいだから\nちゃんと<NAME_AKINORI_8>に[開/あ]けてもらおう。",
+    "french": "Il est cadenassé, alors demandons\nà <NAME_AKINORI_8> de l'ouvrir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "カギが　かかってるみたいだし　ちゃんと\n<NAME_AKINORI_8>さんに[開/あ]けてもらわなくちゃ。",
+    "french": "Il est cadenassé, alors il faut\nque <NAME_AKINORI_8> l'ouvre lui-même.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "カギが　かかってるみたいだから　ちゃんと\n<NAME_AKINORI_8>に[開/あ]けてもらおうっと！",
+    "french": "Il est cadenassé, alors je vais demander\nà <NAME_AKINORI_8> de l'ouvrir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "おばばに\n[頼/たの]まれていたアイテムを　[手/て]わたした！",
+    "french": "Tu as remis à Mamie\nl'objet qu'elle avait demandé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        176
+      ]
+    ]
+  },
+  {
+    "source": "おばばに\n[買/か]ってきた[CG2][妖緑茶/ようりょくちゃ][C]を　[手/て]わたした！",
+    "french": "Tu as remis à Mamie\nle [CG2]Thé de l'âme[C] acheté !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "おばばから\n[CG2][妖緑茶/ようりょくちゃ][C]を　[返/かえ]された！",
+    "french": "Mamie t'a rendu\nle [CG2]Thé de l'âme[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "これで　[寒/さむ]さも[治/なお]るはずだ。\n[CR2]おばばさん[C]の　[様子/ようす]を[見/み]てみよう…。",
+    "french": "Ça devrait guérir son froid.\nAllons voir comment va [CR2]Mamie[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "これで　[寒/さむ]さも[治/なお]るよな。\n[CR2]おばば[C]の　[様子/ようす]を[見/み]てみよう…。",
+    "french": "Ça devrait guérir son froid.\nAllons voir comment va [CR2]Mamie[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "はあ…　あの[子/こ]　[今頃/いまごろ]なにしてるんだろうな…。",
+    "french": "Haa… Qu'est-ce qu'elle peut bien faire en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "[手紙/てがみ]を[渡/わた]してりゃ　[今/いま]も[会/あ]えてたのかもなぁ。",
+    "french": "Si je lui avais donné la lettre, je la verrais peut-être encore…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "おっと　いけねぇ！\nお[客/きゃく]さん　すまねぇな！",
+    "french": "Oups, ça va pas, ça !\nDésolé, mon client !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "はぁ…。",
+    "french": "Haa…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        188
+      ]
+    ]
+  },
+  {
+    "source": "ここにさ…　ボクの[集/あつ]めた\nとっておきのコレクションがあるんだけど…。",
+    "french": "Ici… il y a la collection\nque j'ai réunie, ma collection précieuse…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "いまから　これを[売/う]ろうと[思/おも]うんだ…。",
+    "french": "Je pense la vendre maintenant…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "え　[売/う]っちゃうんですか？\nせっかく[集/あつ]めたのに　どうして？",
+    "french": "Hein, vous allez la vendre ?\nAprès l'avoir rassemblée ? Pourquoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "え　[売/う]るんですか…？\nせっかく[集/あつ]めたのに　どうして？",
+    "french": "Hein, vous la vendez… ?\nAprès l'avoir rassemblée ? Pourquoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　[家族/かぞく]に\n「そんなガラクタ　[邪魔/じゃま]だから[売/う]ってこい」と…。",
+    "french": "En fait, ma famille m'a dit :\n« Ces vieilleries nous encombrent, va les vendre »…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "ん！？\nヘイ！　[誰/だれ]かと[思/おも]えば！",
+    "french": "Hm ?!\nHey ! Si c'est pas vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        199
+      ]
+    ]
+  },
+  {
+    "source": "スパイダーのモンスターから[助/たす]けてくれた\nキッズたちじゃないか！",
+    "french": "Les kids qui m'ont sauvé\ndu monstre spider !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        200
+      ]
+    ]
+  },
+  {
+    "source": "その[節/せつ]は　サンキューベリーマッチ！\nあれは　ベリベリデンジャラスだったぜ！",
+    "french": "Thank you very much pour l'autre fois !\nC'était very very dangerous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        201
+      ]
+    ]
+  },
+  {
+    "source": "あいつめ…　[今度/こんど][会/あ]ったら\nミートパイの[具/ぐ]にしてやるぜ！",
+    "french": "Celui-là… la prochaine fois que je le vois,\nj'en fais la garniture d'une meat pie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        202
+      ]
+    ]
+  },
+  {
+    "source": "オーウ！　そうだ、[紹介/しょうかい]が[遅/おく]れたな！\nミーは[世界/せかい][中/じゅう]のお[宝/たから]をさがす　トレジャーハンター！",
+    "french": "Oh ! C'est vrai, j'ai oublié de me présenter !\nMe, je suis treasure hunter, je cherche les trésors du monde entier !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        203
+      ]
+    ]
+  },
+  {
+    "source": "ナウは　このあたりのリサーチで\nベリービジーさ！",
+    "french": "Now, je fais des recherches dans le coin,\nje suis very busy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        204
+      ]
+    ]
+  },
+  {
+    "source": "キャットの[手/て]も　レンタルしたいくらいさ！\n[ＨＡＨＡＨＡ/ハハハ]！",
+    "french": "J'ai tellement de boulot que je louerais même la patte d'un cat !\nHA HA HA !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        205
+      ]
+    ]
+  },
+  {
+    "source": "…そうだ！\nユーたちも　トレジャーハントしてみないか？",
+    "french": "… Ah, j'y pense !\nVous voulez faire de la chasse au trésor, you ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        206
+      ]
+    ]
+  },
+  {
+    "source": "そんな[事/こと]　[誰/だれ]にでもできるのかって？\nハッ！　ドントウォーリー！",
+    "french": "Si n'importe qui peut le faire ?\nHa ! Don't worry !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        207
+      ]
+    ]
+  },
+  {
+    "source": "そのまさかだ。",
+    "french": "Eh oui, exactement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        208
+      ]
+    ]
+  },
+  {
+    "source": "ロマンを[求/もと]めるものは\nエブリバディが　トレジャーハンター！",
+    "french": "Ceux qui cherchent l'aventure,\neverybody, ce sont des treasure hunters !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        209
+      ]
+    ]
+  },
+  {
+    "source": "[新米/しんまい]だって　いつでもウェルカムさ！\nビッグボートに[乗/の]ったつもりで　[安心/あんしん]するんだ！",
+    "french": "Les débutants sont toujours welcome !\nVous pouvez dormir sur vos deux oreilles !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        210
+      ]
+    ]
+  },
+  {
+    "source": "…[ＯＫ/オーケー]こうしよう。",
+    "french": "… OK, faisons comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        211
+      ]
+    ]
+  },
+  {
+    "source": "ミーが　トレジャー[写真/しゃしん]のデータをあげよう！\nユーたちは　[写真/しゃしん]をヒントにトレジャーをさがすのだ！",
+    "french": "Je vous donne des données de photos de trésors !\nVous chercherez les trésors grâce aux photos !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        212
+      ]
+    ]
+  },
+  {
+    "source": "そしてもちろん\nトレジャーは　ユーたちのものだ！",
+    "french": "Et bien sûr,\nles trésors seront à vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        213
+      ]
+    ]
+  },
+  {
+    "source": "[新/あたら]しい[写真/しゃしん]をゲットしたら\nユーたちにあげよう！",
+    "french": "Quand j'aurai de nouvelles photos,\nje vous les donnerai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        214
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　[頼/たの]んだぜブラザー！\nレッツ・トレジャー！",
+    "french": "Alors, je compte sur vous, brother !\nLet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        215
+      ]
+    ]
+  },
+  {
+    "source": "よう　ブラザー！\n[宝/たから]さがしは[順調/じゅんちょう]かい？",
+    "french": "Hey, brother !\nLa chasse au trésor avance bien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        216
+      ]
+    ]
+  },
+  {
+    "source": "どれどれ…\n[見/み]つけたトレジャーは　<TREASURE_DISCOVER_COUNT>[個/こ]か…！",
+    "french": "Voyons voir…\nVous avez trouvé <TREASURE_DISCOVER_COUNT> trésors… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        217
+      ]
+    ]
+  },
+  {
+    "source": "この[世界/せかい]には　[君/きみ]の[迎/むか]えを[待/ま]っているトレジャーが\nまだまだ　スリーピングしている！",
+    "french": "Dans ce monde, des trésors qui attendent qu'on vienne les chercher\nsont encore en train de sleeping !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        218
+      ]
+    ]
+  },
+  {
+    "source": "フッ　お[宝/たから]のニオイがするぜ！\n[世界/せかい][中/じゅう]から　プンプンとな！",
+    "french": "Ha, ça sent le trésor !\nÇa sent fort, de partout dans le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        219
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　はりきって　さがしてくれ！\nレッツ・トレジャー！",
+    "french": "Allez ! Cherchez avec entrain !\nLet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        220
+      ]
+    ]
+  },
+  {
+    "source": "いい[調子/ちょうし]だ！\nだが　まだまだだな。",
+    "french": "C'est bien parti !\nMais ce n'est pas encore assez.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        221
+      ]
+    ]
+  },
+  {
+    "source": "なあ　たまに\nこんな[風/ふう]に[思/おも]うことはないか？",
+    "french": "Dis, tu ne te dis pas,\nparfois…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        222
+      ]
+    ]
+  },
+  {
+    "source": "[俺/おれ]は　[悪/わる]い[夢/ゆめ]でも[見/み]てるんじゃないかって…。",
+    "french": "que tu es peut-être en train de faire un mauvais rêve… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        223
+      ]
+    ]
+  },
+  {
+    "source": "[追/お]い[求/もと]めても　ロマンというゴールは[見/み]えない。\nまったく　[野良犬/のらいぬ]にでもなった[気分/きぶん]だ。",
+    "french": "On a beau courir après l'aventure, on n'en voit jamais le bout.\nOn se sent comme un chien errant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        224
+      ]
+    ]
+  },
+  {
+    "source": "まさにこれこそ\nトレジャー・ハーント！",
+    "french": "Voilà, c'est exactement ça,\nla treasure hunt !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        225
+      ]
+    ]
+  },
+  {
+    "source": "ユーはついに\n[才能/さいのう]を[開花/かいか]させてしまったみたいだな！",
+    "french": "You, tu as enfin\nrévélé ton talent !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        226
+      ]
+    ]
+  },
+  {
+    "source": "たいしたキッズたちだ！　[信/しん]じられない！\nまったく…　[笑/わら]えないジョークだ！",
+    "french": "Quels kids incroyables ! Unbelievable !\nVraiment… c'est une blague qui ne fait pas rire !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        227
+      ]
+    ]
+  },
+  {
+    "source": "この[世界/せかい]の[全/すべ]ての　トレジャーを[見/み]つけるまで\nもうあと[一息/ひといき]だ！",
+    "french": "Vous êtes tout près d'avoir trouvé\ntous les trésors de ce monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        228
+      ]
+    ]
+  },
+  {
+    "source": "この　ロマンというウェイの[先/さき]に\nお[宝/たから]が[待/ま]ってるぜ…。",
+    "french": "Au bout de ce way qu'on appelle l'aventure,\nun trésor vous attend…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        229
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ってたぜ…　マイスイート・トレジャー\nこの[日/ひ]が[来/く]るのを…！",
+    "french": "Je t'attendais… my sweet treasure…\nJ'attendais ce jour… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        230
+      ]
+    ]
+  },
+  {
+    "source": "まさかと[思/おも]うかもしれないが…\nそう　またなんだ…！",
+    "french": "Vous n'allez peut-être pas y croire…\nmais oui, c'est encore arrivé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        231
+      ]
+    ]
+  },
+  {
+    "source": "だが　ドントウォーリー！\nまだ[未知/みち]のトレジャー[写真/しゃしん]は　どこかにあるはずだ！",
+    "french": "Mais don't worry !\nIl reste sûrement des photos de trésors inconnues quelque part !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        232
+      ]
+    ]
+  },
+  {
+    "source": "それも　とびっきりビッグなトレジャーだ！",
+    "french": "Et un trésor vraiment big, en plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        233
+      ]
+    ]
+  },
+  {
+    "source": "ミーは　それをゲットしにいく！\n[見/み]つけるまで　ユーたちも[楽/たの]しみにしてくれよ！",
+    "french": "Me, je vais aller le chercher !\nAttendez avec impatience que je le trouve !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        234
+      ]
+    ]
+  },
+  {
+    "source": "ワクワクしてきたぜ！\nレッツ　トレジャー！",
+    "french": "Ça m'excite !\nLet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        235
+      ]
+    ]
+  },
+  {
+    "source": "よう　ブラザー！",
+    "french": "Hey, brother !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        236
+      ]
+    ]
+  },
+  {
+    "source": "[良/い]い[知/し]らせと[悪/わる]い[知/し]らせがある…\nどっちから[聞/き]きたい？",
+    "french": "J'ai une bonne et une mauvaise nouvelle…\nTu veux laquelle d'abord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        237
+      ]
+    ]
+  },
+  {
+    "source": "…[ＯＫ/オーケー]　まずは[良/い]い[知/し]らせだ。",
+    "french": "… OK, d'abord la bonne nouvelle.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        238
+      ]
+    ]
+  },
+  {
+    "source": "なんと　[新/あたら]しい[写真/しゃしん]が[見/み]つかったんだ！",
+    "french": "J'ai trouvé une nouvelle photo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        239
+      ]
+    ]
+  },
+  {
+    "source": "アプリに[送/おく]ったから\n[要/よう]　チェケラウッ！！",
+    "french": "Je l'ai envoyée sur l'appli,\nalors check it out !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        240
+      ]
+    ]
+  },
+  {
+    "source": "そして　[悪/わる]い[知/し]らせだが…。",
+    "french": "Et la mauvaise nouvelle…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        241
+      ]
+    ]
+  },
+  {
+    "source": "[追/お]い[求/もと]めるロマンが　[増/ふ]えちまったってことだ！！",
+    "french": "C'est que l'aventure à poursuivre a encore augmenté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        242
+      ]
+    ]
+  },
+  {
+    "source": "ハッ！\nなんてクレイジーなんだ！",
+    "french": "Ha !\nComplètement crazy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        243
+      ]
+    ]
+  },
+  {
+    "source": "レッツ　トレジャー！",
+    "french": "Let's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        244
+      ]
+    ]
+  },
+  {
+    "source": "よう　ブラザー！\n[調子/ちょうし]はどうだい？",
+    "french": "Hey, brother !\nComment ça va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        245
+      ]
+    ]
+  },
+  {
+    "source": "ワッツ！？　ロマンが[足/た]りなくて\nスモウレスラーになっただって！？",
+    "french": "What ?! Par manque d'aventure,\ntu es devenu sumo wrestler ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        246
+      ]
+    ]
+  },
+  {
+    "source": "なんてクレイジーなんだ！",
+    "french": "Complètement crazy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        247
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　ユーたちは\nニューロマンスを[求/もと]めているようだな！",
+    "french": "On dirait que vous cherchez\nune new romance !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        248
+      ]
+    ]
+  },
+  {
+    "source": "…[ＯＫ/オーケー]　ならばミーからも\nさらなるロマンを　ユーたちにあげよう！",
+    "french": "… OK, alors moi aussi,\nje vais vous donner encore plus d'aventure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        249
+      ]
+    ]
+  },
+  {
+    "source": "そう！　[新/あたら]しいトレジャーの[写真/しゃしん]だ！",
+    "french": "Oui ! Une nouvelle photo de trésor !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        250
+      ]
+    ]
+  },
+  {
+    "source": "これは　これまでのとは[違/ちが]ってベリーハード…\nだが　ユーたちならきっと[見/み]つけられるはずだ！",
+    "french": "Celle-ci est very hard, pas comme les autres…\nmais vous saurez sûrement la trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        251
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　さらなるロマンを[追/お]い[求/もと]めて\nレッツ　トレジャー！",
+    "french": "Allez ! À la poursuite de nouvelles aventures,\nlet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        252
+      ]
+    ]
+  },
+  {
+    "source": "よう　ブラザー！\nスモウレスリングは[楽/たの]しんでるかい？",
+    "french": "Hey, brother !\nTu t'amuses bien au sumo wrestling ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        253
+      ]
+    ]
+  },
+  {
+    "source": "ワッツ！？　[横綱/よこづな]までいって\n[今度/こんど]はデンジャラスなミッションをしているだって！？",
+    "french": "What ?! Vous êtes allés jusqu'au rang de yokozuna\net maintenant, vous faites des missions dangerous ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        254
+      ]
+    ]
+  },
+  {
+    "source": "まったく　たいしたキッズたちだぜ…\nまだまだ　ロマンを[追/お]い[求/もと]めてやがる！",
+    "french": "Vraiment, quels kids incroyables…\nToujours à courir après l'aventure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        255
+      ]
+    ]
+  },
+  {
+    "source": "…[ＯＫ/オーケー]　そんなユーたちに\nとっておきのサプライズだ！",
+    "french": "… OK, pour vous,\nune surprise exceptionnelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        256
+      ]
+    ]
+  },
+  {
+    "source": "そのまさかだ！\n[新/あたら]しい[写真/しゃしん]を[見/み]つけたんだ！",
+    "french": "Eh oui, exactement !\nJ'ai trouvé une nouvelle photo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        257
+      ]
+    ]
+  },
+  {
+    "source": "なんでも　ベリーホットな[場所/ばしょ]にある\nスペシャルなトレジャーらしいぞ！",
+    "french": "Il paraît que c'est un trésor special\ncaché dans un endroit very hot !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        258
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　[新/あら]たなトレジャーを[探/さが]しに\nレッツ　トレジャー！",
+    "french": "Allez ! À la recherche d'un nouveau trésor,\nlet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        259
+      ]
+    ]
+  },
+  {
+    "source": "ほう…　\nバスターズミッションに…　スモウレスリング…",
+    "french": "Oh… Des missions de Blasters…\ndu sumo wrestling…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        260
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…\nエキサイティングなことをしているのはわかった！",
+    "french": "Je vois…\nJ'ai compris que vous faites des trucs exciting !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        261
+      ]
+    ]
+  },
+  {
+    "source": "ほんとうに　たいしたキッズたちだぜ…\nなんてクレイジーなんだ！",
+    "french": "Vraiment, quels kids incroyables…\nComplètement crazy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        262
+      ]
+    ]
+  },
+  {
+    "source": "[ＯＫ/オーケー]　！\nそんなユーたちに　とびっきりのプレゼントだ！",
+    "french": "OK !\nPour vous, un cadeau exceptionnel !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        263
+      ]
+    ]
+  },
+  {
+    "source": "そのまさかだ！\nまた[新/あたら]しい[写真/しゃしん]を[見/み]つけたんだ！",
+    "french": "Eh oui, exactement !\nJ'ai encore trouvé une nouvelle photo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        264
+      ]
+    ]
+  },
+  {
+    "source": "どの[写真/しゃしん]も　ベリーハードだが\nユーたちなら　きっと[見/み]つけられるはずだ！",
+    "french": "Toutes les photos sont very hard,\nmais vous saurez sûrement les trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        265
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　さらなるトレジャー[求/もと]めて！\nレッツ・トレジャー！",
+    "french": "Allez ! À la poursuite de nouveaux trésors !\nLet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        266
+      ]
+    ]
+  },
+  {
+    "source": "ワッツ！？　バスターズというチームに[入/はい]って\nデンジャラスなミッションをしているだって！？",
+    "french": "What ?! Vous êtes dans une équipe appelée « Blasters »\net vous faites des missions dangerous ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        267
+      ]
+    ]
+  },
+  {
+    "source": "[話/はなし]を[聞/き]くかぎり　\nとてもエキサイティングじゃないか！",
+    "french": "À vous entendre,\nc'est super exciting !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        268
+      ]
+    ]
+  },
+  {
+    "source": "…[ＯＫ/オーケー]　ならミーからは\nこれをプレゼントしよう！",
+    "french": "… OK, alors moi,\nje vous offre ceci !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        269
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　さらなるロマンを[追/お]い[求/もと]めて\nレッツ・トレジャー！",
+    "french": "Allez ! À la poursuite de nouvelles aventures,\nlet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        270
+      ]
+    ]
+  },
+  {
+    "source": "まったく　たいしたキッズたちだぜ… \nまさか　これだけトレジャーハントしてしまうなんて…",
+    "french": "Vraiment, quels kids incroyables…\nTrouver autant de trésors…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        271
+      ]
+    ]
+  },
+  {
+    "source": "ミーの[目/め]に　[狂/くる]いはなかった！\nやっぱり　ユーたちには[才能/さいのう]がある！",
+    "french": "Je ne m'étais pas trompé !\nVous avez vraiment du talent !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        272
+      ]
+    ]
+  },
+  {
+    "source": "おっと！　\n[新/あたら]しいトレジャーかい？",
+    "french": "Oh !\nUn nouveau trésor ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        273
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]ながら　[今/いま]は[手元/てもと]にない。\nだが　まだ[見/み]ぬトレジャー[写真/しゃしん]はたくさんあるはずだ！",
+    "french": "Malheureusement, je n'en ai pas sous la main.\nMais il reste sûrement plein de photos de trésors inconnues !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        274
+      ]
+    ]
+  },
+  {
+    "source": "ミーはこれから\nそのトレジャー[写真/しゃしん]をゲットしにいく！",
+    "french": "Me, je pars maintenant\nchercher ces photos de trésors !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        275
+      ]
+    ]
+  },
+  {
+    "source": "とびっきりのトレジャーが[見/み]つかる[日/ひ]まで\n[楽/たの]しみにしてくれよ！",
+    "french": "Attendez avec impatience le jour\noù je trouverai un trésor exceptionnel !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        276
+      ]
+    ]
+  },
+  {
+    "source": "グレイトだ！\nマイスイート・トレジャー！",
+    "french": "Great !\nMy sweet treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        277
+      ]
+    ]
+  },
+  {
+    "source": "だが　ここからがベリーハード。\nミーですら　ハントが[難/むずか]しいものばかりになるだろう…",
+    "french": "Mais à partir d'ici, c'est very hard.\nMême pour moi, ce seront des trésors difficiles à dénicher…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        278
+      ]
+    ]
+  },
+  {
+    "source": "どんな[難題/なんだい]がくるかはわからない。\nだがユーたちならきっと　[見/み]つけられるはずだ！",
+    "french": "Je ne sais pas quels défis arriveront.\nMais vous saurez sûrement les trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        279
+      ]
+    ]
+  },
+  {
+    "source": "[難/むずか]しくてもワクワクしてしまう！\nそれがトレジャーなんだ！",
+    "french": "Même si c'est dur, c'est excitant !\nC'est ça, les trésors !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        280
+      ]
+    ]
+  },
+  {
+    "source": "さぁ！　[今日/きょう]も[元気/げんき]に\nレッツ　トレジャー！",
+    "french": "Allez ! Aujourd'hui encore, avec entrain,\nlet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        281
+      ]
+    ]
+  },
+  {
+    "source": "やっぱりユーたちは　\nクレイジーだぜ！",
+    "french": "Vous êtes vraiment\ncrazy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        282
+      ]
+    ]
+  },
+  {
+    "source": "スパイダーのモンスターを[倒/たお]して　ミーを[助/たす]けたり…\nこれだけの[数/かず]のトレジャーを　ハントしたり…",
+    "french": "Vaincre le monstre spider pour me sauver…\nTrouver autant de trésors…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        283
+      ]
+    ]
+  },
+  {
+    "source": "ミーには[到底/とうてい]　[真似/まね]できないことばかりだ。\nだが　ユーたちは　それらをなしとげている！",
+    "french": "Ce sont des choses que je ne pourrais jamais faire.\nMais vous, vous les avez accomplies !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        284
+      ]
+    ]
+  },
+  {
+    "source": "[認/みと]めよう！　\nユーたちがナンバーワンだ！",
+    "french": "Je l'admets !\nVous êtes number one !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        285
+      ]
+    ]
+  },
+  {
+    "source": "そして　[最後/さいご]のトレジャーまであと[少/すこ]し…\nロマンというウェイも　あと[少/すこ]しでゴールだ！",
+    "french": "Et le dernier trésor est tout proche…\nLe way de l'aventure arrive bientôt au but !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        286
+      ]
+    ]
+  },
+  {
+    "source": "さあ　ラストスパートをかけようぜ！\nレッツ　トレジャー！",
+    "french": "Allez, dernier sprint !\nLet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        287
+      ]
+    ]
+  },
+  {
+    "source": "[信/しん]じられない…！\nなんてクレイジーなんだ！",
+    "french": "Unbelievable… !\nComplètement crazy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        288
+      ]
+    ]
+  },
+  {
+    "source": "まさか　この[数/かず]のトレジャーをハントするなんて！\nまったく　[笑/わら]えないジョークだ。",
+    "french": "Trouver autant de trésors !\nVraiment, c'est une blague qui ne fait pas rire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        289
+      ]
+    ]
+  },
+  {
+    "source": "ユーたちは　ここまで[成/な]しとげたんだ！\n[実/じつ]にグレイトなことだ！",
+    "french": "Vous êtes allés jusque-là !\nC'est vraiment great !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        290
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　\n[新/あたら]しいトレジャー[写真/しゃしん]かい？",
+    "french": "Ah…\nUne nouvelle photo de trésor ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        291
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だが　もう[手元/てもと]にない…\nだが　ドントウォーリー！",
+    "french": "Malheureusement, je n'en ai plus…\nMais don't worry !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        292
+      ]
+    ]
+  },
+  {
+    "source": "この[世界/せかい]は[広/ひろ]い！\nまだまだ[未知/みち]のトレジャーがあるはずだ！",
+    "french": "Le monde est vaste !\nIl reste sûrement plein de trésors inconnus !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        293
+      ]
+    ]
+  },
+  {
+    "source": "ミーは　その[未知/みち]のトレジャー[写真/しゃしん]を\nゲットしに[行/い]くぜ！",
+    "french": "Me, je pars chercher\nces photos de trésors inconnues !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        294
+      ]
+    ]
+  },
+  {
+    "source": "[目指/めざ]すは　レジェンドなトレジャーだ！\n[首/くび]をろーんぐにして　[待/ま]っていてくれ！",
+    "french": "Mon objectif : un trésor légendaire !\nAttendez-moi en tendant bien le cou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        295
+      ]
+    ]
+  },
+  {
+    "source": "よう　ブラザー！\nやけに　[清々/すがすが]しいフェイスをしているじゃないか！",
+    "french": "Hey, brother !\nT'as une fresh face, dis donc !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        296
+      ]
+    ]
+  },
+  {
+    "source": "ワッツ！？　５０[個/こ]もコレクションしたのかい！？\nなんて　クレイジーなんだ！",
+    "french": "What ?! Tu en as collectionné 50 ?!\nComplètement crazy !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        297
+      ]
+    ]
+  },
+  {
+    "source": "…[嘘/うそ]だろ？　[信/しん]じられない…！\nまさか…　[本当/ほんとう]に…！",
+    "french": "… C'est pas vrai ? Unbelievable… !\nNe me dis pas… que c'est vrai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        298
+      ]
+    ]
+  },
+  {
+    "source": "ああ…その…なんていうか…とてもキュートだ\nまさか　ミーでもハントするのが[難/むずか]しいこれを…",
+    "french": "Ah… euh… comment dire… very cute…\nMême moi, j'ai du mal à trouver ceux-là…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        299
+      ]
+    ]
+  },
+  {
+    "source": "コングラチュレーション！\nユーたちはついに　やりとげた！",
+    "french": "Congratulations !\nVous avez enfin réussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        300
+      ]
+    ]
+  },
+  {
+    "source": "デンジャラスなミッションをしたり　スモウレスリング…\nそのうえ　これだけのトレジャーを[見/み]つけたんだ。",
+    "french": "Des missions dangerous, du sumo wrestling…\net en plus, vous avez trouvé tous ces trésors.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        301
+      ]
+    ]
+  },
+  {
+    "source": "まさに　ユーたちこそ　\n[真/しん]のトレジャーハンターだ！",
+    "french": "C'est vous\nles vrais treasure hunters !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        302
+      ]
+    ]
+  },
+  {
+    "source": "でも　[忘/わす]れないでくれ。\nロマンというウェイは　まだまだ[続/つづ]く！",
+    "french": "Mais n'oubliez pas.\nLe way de l'aventure continue encore !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        303
+      ]
+    ]
+  },
+  {
+    "source": "ユーたちが　５０[個/こ]もコレクションしても\n[世界/せかい]に[隠/かく]れたロマンは　インフィニティ！！",
+    "french": "Même si vous en avez collectionné 50,\nl'aventure cachée dans le monde est infinity !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        304
+      ]
+    ]
+  },
+  {
+    "source": "それを[探/さが]すのもまた　ロマンというものだ！",
+    "french": "La chercher, c'est aussi ça, l'aventure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        305
+      ]
+    ]
+  },
+  {
+    "source": "さあ　もっとロマンを[求/もと]めようぜ！\nレッツ　トレジャー！",
+    "french": "Allez, cherchons encore plus d'aventure !\nLet's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t104_npc_text.cfg.bin",
+        306
+      ]
+    ]
+  }
+]

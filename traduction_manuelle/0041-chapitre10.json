@@ -1,0 +1,431 @@
+[
+  {
+    "source": "[楽/たの]しかった[冒険/ぼうけん]の[日々/ひび]も[終/お]わって\nいつもの[夏休/なつやす]みに[帰/かえ]ってきましたが…",
+    "french": "Les jours d'aventure si amusants sont terminés,\net les vacances d'été habituelles sont revenues…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん！\n[今日/きょう]は　どこかにお[出/で]かけしないんですかー？",
+    "french": "<NAME_KETA_8888> !\nVous ne sortez pas, aujourd'hui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふ…！",
+    "french": "Hé hé hé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は<NAME_FUMI_8888>ちゃんと\nふたりっきりで　[出/で]かけるんだもんね～っ！！",
+    "french": "Aujourd'hui, je sors avec <NAME_FUMI_8888>,\nrien que tous les deux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>　いつの[間/ま]に\nそんな[約束/やくそく]してたニャン！？",
+    "french": "<NAME_KETA_8888>, depuis quand\ntu as prévu ça, miaou ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "「また[怪奇案件/かいきあんけん]の[調査/ちょうさ]　いっしょにしようね」って\nさそわれちゃったんだよね～！",
+    "french": "Elle m'a dit « On enquêtera encore ensemble\nsur des affaires étranges », trop bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "まるで　デートの[約束/やくそく]でもしたかのような\nハシャぎようですね…。",
+    "french": "Il s'excite comme s'il avait\nobtenu un rendez-vous galant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>\n<NAME_FUMI_8888>ちゃん　[来/き]たみたいよ～？",
+    "french": "<NAME_KETA_8888>,\n<NAME_FUMI_8888> est arrivée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おじゃましま～す！",
+    "french": "Bonjour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんが　オレの[部屋/へや]に[来/く]る！\nなんて[感動的/かんどうてき]な[日/ひ]なんだ…！！",
+    "french": "<NAME_FUMI_8888> vient dans ma chambre !\nQuelle journée émouvante… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん！\nむかえにきたよ！！",
+    "french": "<NAME_KETA_8888> !\nJe viens te chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "いっしょに[怪奇案件/かいきあんけん]　さがしにいこっ！",
+    "french": "Allons chercher des affaires étranges ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ええ～～～っ！！\nみんな[来/き]てるじゃん！？",
+    "french": "Quoiiii ?!\nMais tout le monde est là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんと　ふたりっきりじゃなくて\n[残念/ざんねん]だったニャンね～♪",
+    "french": "Dommage, tu n'es pas tout seul\navec <NAME_FUMI_8888>, miaou ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "というか　みなさん！\nどうやって　こっちの[世界/せかい]に[来/き]たんですか！？",
+    "french": "D'ailleurs, vous tous !\nComment êtes-vous venus dans ce monde ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "まっ　いろいろあってね♪\nくわしい[話/はなし]は　あとで[聞/き]かせてあげるから！",
+    "french": "Bah, il s'est passé plein de choses ♪\nOn vous racontera tout plus tard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[妖怪探偵団/ようかいたんていだん]　[再結成/さいけっせい]だ！\nまだ[見/み]ぬ[怪奇案件/かいきあんけん]が　オレたちを[待/ま]ってるぜ！！",
+    "french": "Allez, les détectives Yo-kai sont de retour !\nDes affaires étranges inconnues nous attendent !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[今日/きょう]は　なにを[調査/ちょうさ]しよっか\n<NAME_KETA_8888>くん？",
+    "french": "Hi hi, sur quoi on enquête aujourd'hui,\n<NAME_KETA_8888> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]はさ…　オレ　[気/き]になってるコトがあるんだ！\nみんな　ちょっと[聞/き]いてくれる？",
+    "french": "En fait… il y a un truc qui m'intrigue !\nVous voulez bien m'écouter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_2500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは　[閻魔大王様/えんまだいおうさま]！",
+    "french": "Bonjour, grand roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おお　[妖怪探偵団/ようかいたんていだん]か。\nまた[少/すこ]し　[成長/せいちょう]したようだな。",
+    "french": "Oh, les détectives Yo-kai.\nVous avez encore un peu grandi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あのときは　オレたちを[閻魔武闘会/えんまぶとうかい]に[出/だ]してくれて\nありがとうございました！",
+    "french": "Merci de nous avoir laissés participer\nau tournoi d'Enma, l'autre fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うむ…　その[様子/ようす]だと　お[前/まえ]たちの[求/もと]めていた\n『[次/つぎ]のエンマ』は　[無事/ぶじ]に[救/すく]えたようだな。",
+    "french": "Hmm… À vous voir, vous avez réussi\nà sauver le « prochain Enma » que vous cherchiez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "さすが　[閻魔大王様/えんまだいおうさま]…\nなんでもお[見通/みとお]しみたいだね。",
+    "french": "Le grand roi Enma est vraiment\nau courant de tout…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "フ…　[顔/かお]を[見/み]れば　たいていのことはわかる。",
+    "french": "Hé… Il suffit de voir un visage pour comprendre la plupart des choses.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "たとえば　お[前/まえ]たちが\n『[別/べつ]の[世界/せかい]から[来/き]た』ということもな…。",
+    "french": "Par exemple, que vous êtes\n« venus d'un autre monde »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "わわっ　[黙/だま]ってて　すみませんでした！\nオレたち　あやしい[人間/にんげん]じゃないんです！！",
+    "french": "Ah ! Pardon de ne rien vous avoir dit !\nOn n'est pas des humains louches !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は[私/わたし]たち　[未来/みらい]から[来/き]たんです。\nこの[前/まえ]は　[詳/くわ]しく[説明/せつめい]しなくて　ごめんなさいっ！",
+    "french": "En fait, on vient du futur.\nPardon de ne pas avoir tout expliqué l'autre fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "この[者/もの]たちが　[未来/みらい]から…！？",
+    "french": "Ces enfants… viennent du futur… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　やはりな。\nお[前/まえ]たちは　[不思議/ふしぎ]な[子/こ]らだと[思/おも]っていたのだ。",
+    "french": "Hé… Je m'en doutais.\nJe vous trouvais bien mystérieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[紫炎/しえん]は　[生/う]まれ[変/か]わることができたか。",
+    "french": "Je vois… Lux a donc pu renaître.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]と[妖怪/ようかい]を[守/まも]る\n[優/やさ]しき『エンマ』となったのだな…。",
+    "french": "Il est devenu un « Enma » bienveillant,\nqui protège humains et Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　お[前/まえ]たちの[世/よ]では\nもう[大王/だいおう]の[任/にん]を[降/お]りているとは…。",
+    "french": "Et pourtant, dans votre monde,\nil a déjà quitté ses fonctions de grand roi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　カイラ[様/さま]という　イザナ[族/ぞく]の[大王様/だいおうさま]が\nエンマ[様/さま]の[代/か]わりに　[妖魔界/ようまかい]を[治/おさ]めておられます。",
+    "french": "Aujourd'hui, c'est le roi Ananta, un grand roi de la famille Izana,\nqui gouverne le monde des Yo-kai à la place du seigneur Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんと…　ミカド[族/ぞく]と[対立/たいりつ]していた\nイザナ[族/ぞく]が　[妖魔界/ようまかい]の[王/おう]に！？",
+    "french": "Comment… La famille Izana, rivale des Mikado,\nrègne sur le monde des Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　ふふ　[時代/じだい]は[変/か]わるものだな。",
+    "french": "Je vois… Hé hé, les temps changent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ　お[前/まえ]たちは　[我/われ]らに\n[多/おお]くの[良/よ]き[知/し]らせを　[運/はこ]んできてくれた。",
+    "french": "Détectives Yo-kai, vous nous avez apporté\nbien des bonnes nouvelles.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[行/ゆ]く[先/さき]に　[幸多/さちおお]からんことを\n[願/ねが]っておるぞ。",
+    "french": "Je vous souhaite tout le bonheur possible\nsur votre route.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます　[大王様/だいおうさま]！",
+    "french": "Merci beaucoup, Votre Majesté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_5000.cfg.bin",
+        19
+      ]
+    ]
+  }
+]

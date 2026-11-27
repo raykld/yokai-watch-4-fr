@@ -1,0 +1,27 @@
+# Fichiers du jeu et données extraites : jamais publiés (propriété de Level-5)
+sources/
+travail/corpus/
+travail/francais/corpus.json
+travail/francais/a_traduire.json
+inventaire.json
+traductions.json
+dialogues_*.json
+archives_precedentes/
+# Outils tiers (voir README pour les liens)
+outils/
+# Livrables lourds (publiés dans les Releases)
+livrables/*.zip
+livrables/versions/
+livrables/lot02/
+livrables/test-en-jeu/
+livrables/sauvegarde-mods-avant-installation/
+livrables/images_mod/romfs/
+# Divers
+__pycache__/
+*.log
+travail/tests-outils/
+travail/konkatsu_jp.txt
+travail/francais/patch/
+resultat final/
+livrables/images_mod/
+travail/francais/verification-construction.json

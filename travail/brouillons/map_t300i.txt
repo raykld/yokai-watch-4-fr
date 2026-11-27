@@ -1,0 +1,328 @@
+# Carte t300 — intérieurs : palais d'Enma (i001), Tâmarin (i018), bar d'Angélik (i201), Vélodrome Oni (i401)
+# ガシャどくろ = Grolos ; ガシャどくろＧ = Grolos G ; ギヤマンどくろ = Bogos ; フゥミン = Insomnelle ; でたガシャ勝負 = Défi du Bingo
+# ヨーデル大門 = Yotel ; ヨカコーラ = Y-Cola ; みがわり人形 = poupée de fuite ; 雷電龍 = Bossumo ; 紫炎 = Lux ; ぬらり = Zazel
+
+@map/t300i001_mob_npc_text
+0 Le grand roi Enma se trouve plus loin !\nSurtout, ne manquez pas de respect !
+1 Faites un geste suspect devant le grand roi,\net vous ne sortirez pas du cachot avant mille ans !
+2 Quoi ! Que fait un humain ici ?!\nQu'est-ce que tu viens faire au palais d'Enma ?!
+3 Autrefois, un intrus s'est introduit dans ce palais.\nIl a été arrêté en quelques secondes.
+4 Tu veux savoir ce qu'il est devenu ?\n… Hé, il y a des choses qu'il vaut mieux ignorer.
+5 En pleine préparation du tournoi d'Enma…\nQu'est-ce que tu veux, humain !
+6 Un magnifique combat au tournoi d'Enma !\nEt tu as même repoussé ce Yo-kai géant !
+7 L'arène du tournoi d'Enma\nest gardée par les soldats de ce palais.
+8 … Hmpf ! M'adresser la parole…\nTu as du cran, humain !
+9 C'est moi qui entraîne les soldats de ce palais !\nAussi, ils sont les plus forts et les plus féroces !
+10 Bleuuu ! Pourquoi un humain\nrôde-t-il dans le palais ?!
+11 Écoute bien ! Au moindre geste suspect,\nje te jette dehors !
+12 Noiiir ! Ici, c'est le sacré palais d'Enma !\nSi tu tiens à la vie, surveille ta conduite !
+13 Mais le fils du roi nous donne du souci…\nLa volonté du grand roi ne lui parvient pas du tout.
+14 Que le fils du roi prenne cette apparence…\nJe ne comprends pas du tout ce qui s'est passé…
+15 Chut ! On ne sait jamais qui écoute !
+16 Hmm… Le monde des Yo-kai\nva peut-être beaucoup changer…
+17 Les soldats d'ici sont une élite triée sur le volet.\nIls ont surmonté des épreuves terribles pour être là.
+18 Je m'entraîne toujours, mais je n'ai jamais trouvé ça dur…\nProtéger ce palais est un tel honneur.
+
+@map/t300i001_npc_text
+0 Porteurs du miroir magique…\nJe serai témoin de votre combat.
+1 Bienvenue, détectives Yo-kai.\nLe monde des Yo-kai vous accueille.
+2 Pour ce genre de chose, je donnerai toujours mon accord.\nHé hé… Ça me rappelle ma jeunesse.
+3 Oh, les détectives, bienvenue.\nDésolé, mais je suis occupé par les affaires officielles.
+4 Zazel court aussi partout dans le palais.\nIl doit être du côté de l'entrée en ce moment.
+5 Ceci… Hmm…\nMais en tant que grand roi…
+6 Zazel… Quand a-t-il préparé ceci…\nObliger mes subordonnés à s'inquiéter pour moi, j'ai encore à apprendre.
+7 Grâce à vous, je peux aller voir le sumo.\nJe vous cause toujours du souci, désolé.
+8 Bon, il faut que je me prépare pour le voyage.\n… Hm ? Je ne trouve plus mon pagne… ?
+9 Grâce à vous, je peux aller voir le sumo.\nEn fait, je suis un grand fan du grand champion Bossumo.
+10 Bossumo… Sa force électrisante\ndoit être populaire aussi dans le monde des Yo-kai du futur.
+11 Le tournoi d'Enma est imminent.\nNe gâchez pas la bienveillance du grand roi.
+12 Lors du dernier tournoi d'Enma,\nnous n'avons pas pu désigner de nouveau roi Enma…
+13 Aussi, pour l'heure,\nle grand roi Enma continue d'exercer sa charge.
+14 … Si vous étiez des Yo-kai,\nje vous aurais fait succéder au trône, même de force.
+15 Vous êtes devant le grand roi Enma.\nPas d'impolitesse.
+16 Hm… Les détectives Yo-kai.\nVous voulez voir le grand roi Enma ?
+17 Hm, il faut avancer les diverses démarches…\nJe vais être un peu occupé…
+18 Merci de votre aide.\n[CR2]Demain[C], venez à la [CR2]salle du trône[C].
+19 Hm… L'apparence est parfaite,\nmais que peut-il bien manquer ?
+20 Ce que le grand roi Enma [CR2]porte souvent sur lui[C]…\nNe dites jamais que c'est moi qui vous l'ai donné.
+21 Le plat préféré du grand roi Enma, c'est la [CG2]fondue sukiyaki de bœuf persillé de premier choix[C]\ncommandée spécialement chez [CR2]« Chez le Gourmand »[C].
+22 Je vais prévenir le restaurant.\nDésolé, mais je compte sur vous pour la récupérer.
+23 Bien… Ce sera un voyage à travers le temps…\nIl faut ceci, et cela… Deux valises suffiront ?
+24 Ce qu'il faut, ce sont\n[CR2]dix[C] [CG2]poupées de fuite[C].
+25 Désolé pour le dérangement,\nmais faites au plus vite, je vous prie.
+26 Le grand roi Enma et les autres sont au Vélodrome Oni.\nSi vous allez à la salle du roi maintenant, il n'y aura personne !
+27 … Il a de la chance, sire Zazel.\nMoi aussi, j'aurais voulu regarder depuis les gradins !
+28 Bleuuu ! Tu participes au tournoi d'Enma, non ?!\nFile au Vélodrome Oni !!
+29 … Vous avez de la chance, vous.\nMoi aussi, j'aurais voulu participer !
+31 Pshhh… Biip… Grr…\nGrand roi… Calamar… ! Grand calamar… ! Pff… !
+34 Bienvenue, détectives Yo-kai.\nLe monde des Yo-kai vous accueille.
+
+@map/t300i018_npc_text
+0 Hé hé, c'est un endroit un peu adulte.\nLe Tâmarin t'attend là-bas.
+1 Il paraît qu'il présente des amis !\nJ'espère que tu te feras de bons amis.
+2 Le Yo-kai de tout à l'heure… Komasan, c'est ça ?\nIl avait une chance incroyable !
+3 C'était le plus gros lot depuis l'ouverture de la boutique !\nJ'ai vu un truc marrant !
+4 Ensuite, tu voulais aller à [CR2]Yotel[C], c'est ça ?\nAlors, sors de la boutique et prends à droite !
+
+@map/t300i201_mob_npc_text
+0 Hips… hic…\nDes [CG2]chips fondantes goût pizza[C]… j'en veux encore…
+1 Madaaame…\nEncore un Y-Cola aussi…
+2 Ah ! Rencontrer la patronne du « bar d'Angélik »\ncomme ça, quel jour… !
+3 Ce bar que seuls les élus peuvent trouver…\npour un fan de chips, c'est une véritable terre sainte… !
+
+@map/t300i201_npc_text
+1 Quoi ? Un nouveau ?!\nNe gâche pas ma fête, hein ?!
+2 Ce bar est trop génial !!\nMoi, z'adore cet endroit !
+3 Apportez-en encore et encore !
+4 Ze sais bien que ma maison, c'est ici !
+5 Madame, encore des chips !\nApportez-en à volonté !
+6 Nuppe ! Nuppe nuppe !!
+7 Nupeho, nupeho !\nNuppe nuppe !!
+8 Snif snif… Quelle tristesse…
+9 J'en peux plus…\nC'est fini pour moi…
+10 Bienvenue. Commandez ce qui vous plaît.<SEL5001/0/1>
+12 Autre chose ?<SEL5001/0/1>
+13 J'étais contente de te voir.\nPasse de temps en temps.
+14 Tant que les clients ne partent pas, je ne peux pas préparer le bar.\nDésolée, mais demande-leur pourquoi ils ne partent pas.
+15 Quand tous les clients seront partis,\nje te parlerai de Scolo-pendre.
+16 (Elle est partie… Allons aussi à l'arène.)
+17 (Elle est partie… Allons aussi à l'arène.)
+18 (Elle est partie…\nAllons nous aussi à l'arène.)
+19 (Elle est partie… Allons aussi à l'arène.)
+20 (Elle est partie… On va à l'arène nous aussi.)
+21 (Elle est partie… Bon ! Allons aussi à l'arène.)
+22 Slurp. Je suis en pause pour l'instant.
+23 Il y a beaucoup d'habitués ici.\nC'est la preuve que la patronne est populaire.
+24 Entre nous, il paraît que des gens importants\nviennent ici incognito…
+
+@map/t300i401_mob_npc_text
+0 J'ai trop hâte de voir\nquels combats on va voir !
+1 Les plus forts de tout le monde des Yo-kai sont réunis, paraît-il.\nAujourd'hui, j'encourage à fond !
+2 L'accueil, c'est tout droit !\nMais pour les faibles, participer, c'est impossiiible !
+3 Ces types noirs aussi ont l'air\nd'aimer ce genre de tournoi.
+4 Ha ha ha ! Aujourd'hui, c'est la fête des muscles !\nOn ne peut pas en perdre une miette !
+5 Oh… C'est bien…\nJe sens mon corps qui s'échauffe… !
+6 Le choc des Yo-kai qu'on dit les plus forts !\nIl ne faut pas rater ça !
+7 Il paraît que des tirs perdus peuvent arriver jusqu'ici,\nalors il faut faire attention même dans les gradins !
+8 D'habitude, je garde le palais,\nmais pendant le tournoi d'Enma, mon devoir est de garder ici.
+9 Plus loin, ce sont les vestiaires des Yo-kai participants.\nInterdit aux humains !
+10 C'est pas bieeeen !\nPlus loin, c'est interdit aux humains !
+11 Ce Yo-kai qui ressemblait à un soleil…\nc'était qui, au juste… ?
+12 J'ai eu une sale impression…\nRien que d'y repenser, ma soucoupe se dessèche !
+13 Cet œil géant faisait peur…\nTu vas bien, toi ?
+14 Un monstre pareil, qui s'y attendait…\nQuelle surprise !
+15 Un rayon a frôlé ma queue !\nDu coup, mon beau pelage est tout grillé…
+16 Heureusement que vous étiez là à ce moment-là.
+17 Grâce à vous, on a pu évacuer les spectateurs.\nPermettez-moi de vous remercier… puissants humains.
+18 Laisser entrer un Yo-kai aussi malfaisant…
+19 C'est pas bieeeen !\nIl faut tout reprendre l'entraînement à zéro !
+20 Vous avez vaincu ce Yo-kai qui ressemblait à un soleil ?!
+21 Affronter un Yo-kai aussi effrayant,\nvous êtes trop forts !
+22 Vous m'avez donné du courage ! Merci !
+23 Qui aurait cru que les humains qui participaient au tournoi\nsauveraient le monde ?
+24 On ne sait jamais ce qui peut arriver dans la vie.\nEt c'est justement ce qui la rend intéressante.
+25 J'ai appris !\nVous avez vaincu ce méchant Yo-kai !
+26 Eh bien, grâce à vous, le monde des Yo-kai est sauvé !\nMerci infiniment !
+27 Depuis le tournoi d'Enma, je savais que vous n'étiez pas n'importe qui,\nmais vaincre ce Yo-kai malfaisant… !
+28 Gwahahaha !\nMoi non plus, je ne vais pas me laisser battre par les jeunes !
+29 Affronte-moi un de ces jours !\nÇa fait longtemps que je n'ai pas eu le sang aussi chaud !
+30 C'est pas bieeeen !!\nJ'en suis tout ému !
+31 Que vous, des humains, ayez sauvé le monde des Yo-kai,\nje vous en remercie du fond du cœur !
+
+@map/t300i401_npc_text
+0 Allez, dépêchons-nous !!\nLa cérémonie d'ouverture du tournoi d'Enma commence !
+1 On est enfin arrivés jusque-là…\nJe commence à être nerveux !
+2 Trois combats d'affilée sans pause…\nPréparons-nous bien.
+3 Enfin la phase finale…\nPour vaincre Lux, on va gagner match après match !
+4 Vous êtes mon espoir.\nLa finale… je compte sur vous !!
+5 Cette arène… une énergie Yo-kai énorme tourbillonne…\nElle est remplie de l'envie de combattre des Yo-kai.
+6 Tout le monde… bon courage !\nJe vous encourage de toutes mes forces !!
+7 Je prie pour que vous ne perdiez pas.\nNe laissez pas Lux devenir le grand roi…
+8 Vous êtes arrivés jusqu'ici, ça va sûrement aller…\nJe crois en vous !
+9 Dans ce tournoi d'Enma, je trouverai un moyen de vaincre Mavrilyos…\nCette fois, je dois être utile à la princesse.
+10 Que la princesse doive participer dès les qualifications…\nMais personne ne pourra nous battre.
+11 Impossible de perdre en qualifications.\nPas avec moi aux côtés de la princesse.
+12 En phase finale, il y a des adversaires d'un certain niveau.\nSi vous combattez, emmenez-moi.
+13 Au prochain combat, il y aura peut-être quelqu'un de coriace.\nJe vais m'amuser aussi…
+14 Princesse… Si vous affrontez Lux, emmenez-moi.\nJe vous protégerai, c'est certain.
+15 Le fils du grand roi Enma…\nHmpf, j'ai toujours voulu l'affronter.
+16 Allez, allez, la cérémonie d'ouverture va commencer !\nVa donc parler à tes amis qui t'attendent ?
+17 Coucou ♪ Bienvenue à l'accueil du tournoi d'Enma ♪\nC'est vous, les fameux « détectives Yo-kai » !
+18 Zazel m'a dit : « Vérifie le rang de leur miroir magique. »
+19 Voyons voir… ?
+20 Génial, c'est parfait !\nVous êtes bien les humains reconnus par le grand roi !!
+21 Alors, je vais tout de suite\nvous expliquer les qualifications ♪
+22 Une fois dans l'arène des qualifications,\nce sont [CR2]trois combats d'affilée[C] sans pause !
+23 À partir de là, [CR2]pas de sauvegarde[C] et [CR2]pas de soins[C] en dehors des combats !\nDétectives Yo-kai, vous êtes prêts dans vos têtes ?<SEL0001/0/1>
+24 Des humains au tournoi d'Enma, c'est du jamais vu !\nMon cœur bat la chamade.
+25 Alors, avancez jusqu'au « Vélodrome Oni ».\nJe vous souhaite bonne chance ♪
+26 … Hi hi, je suis nerveuse moi aussi.\nPréparez-vous bien ♪
+28 Oh non, catastrophe ! Vous n'avez pas augmenté\nle « rang » de votre miroir magique !!
+29 Il reste encore un peu de temps avant les qualifications,\nalors dépêchez-vous d'augmenter le rang !!
+30 La phase finale n'a pas encore commencé.\nSi vous voulez vous reposer, c'est le moment ♪
+31 Hein ? Vous avez autre chose à faire ?\nJe ne comprends pas trop… mais revenez, hein.
+32 Arriver jusqu'en phase finale…\nVous êtes vraiment forts ♪
+33 La phase finale sera encore plus intense ♪\nDétectives Yo-kai, vous êtes prêts dans vos têtes ?<SEL0001/0/1>
+34 Ah, vous y allez enfin.\nÇa faisait longtemps que je n'avais pas eu le cœur qui bat autant…
+35 Alors, avancez jusqu'au « Vélodrome Oni ».\nJe vous souhaite bonne chance…♪
+36 Pfiou, je commence à trembler aussi !\nPréparez-vous vraiment bien ♪
+37 Vous allez enfin disputer la finale !\nQuoi qu'il arrive, c'est le dernier combat du tournoi d'Enma ♪
+38 Sire Lux est très fort.\nDétectives Yo-kai, vous êtes prêts dans vos têtes ?<SEL0001/0/1>
+39 Sire Lux est le plus fort du monde des Yo-kai,\nmais beaucoup de Yo-kai ont peur de lui…
+40 Entre nous… moi aussi, peut-être\nque je vous encourage plus que sire Lux ♥
+41 Alors, avancez jusqu'au « Vélodrome Oni » ♪\nAllez, les détectives Yo-kai !!
+42 Oui, préparez-vous bien.\nJe vous attends ♪
+43 Bon courage, je vous encourage ♥
+44 Je suis contente que ça ait marché ♥\nSi vous avez encore besoin, faites-moi signe.
+45 Coucou ♪ Bienvenue au Vélodrome Oni du tournoi d'Enma ♪\nL'accueil est fermé pour l'instant.
+46 Mais merci de m'avoir parlé ♪\nSi tu as envie de me voir, viens quand tu veux.
+47 Kling-klang-klong ! C'est génial !\nBlizzaria a réuni des alliés incroyables !
+48 Avec ça, les canettes de shiruko vont sûrement se vendre !\nMoi aussi, je vais donner tout ce que j'ai !
+49 Oh, ça commence enfin…\nBlizzaria a réuni des alliés fiables !
+50 Il ne me reste plus qu'à vendre mes canettes de shiruko à fond !\nMoi, Canettrouille, j'y mettrai ma vie !
+51 Merci infiniment !\nGrâce à vous, j'ai enfin pu me libérer de mon regret !
+52 Moi aussi, je vais repartir à zéro et donner le meilleur !\nPortez-vous bien, tout le monde !
+53 Hi hi, j'ai aussi invité ces filles.\nAvec elles, ça va sûrement mettre l'ambiance.
+54 Quoi ?! Tu les as déjà réunies ?!
+55 Hein ?! Génial… Tu les as déjà réunies.
+56 C'est pas vrai… génial… ! Les réunir aussi vite.
+57 Génial… ! Les réunir aussi vite…
+58 Génial… ! Les réunir aussi vite…
+59 Génial ! Tu les as réunies aussi vite !
+60 Hi hi… merci.\nÇa valait la peine de faire des efforts.
+61 Alors, tu peux aller demander le match à l'accueil ?\nNous, on t'attend ici.
+62 Bravo à tous.\nJe suis contente que ça ait marché.
+63 Moi aussi, je vais rentrer au bar.\nVenez y faire un tour, vous aussi.
+64 J'ai entendu l'histoire. Je vais vous aider aussi ♪\nHi hi… Je vais refroidir l'arène à fond !
+65 Puisqu'on me l'a demandé, je vais bien faire mon travail…\nComptez sur moi ! Je vais rendre l'arène glaciale !
+66 C'était bien animé, je me suis amusée.\nS'il y a encore ce genre de chose, appelez-moi.
+67 C'est nous l'équipe au sommet du monde des Yo-kai.\nAttendez-vous à du spectacle !
+68 On n'a pas atteint le trône du grand roi,\nmais on n'abandonne pas nos rêves !
+69 Pour tous ceux qui souffrent de la chaleur,\nje vise le titre de reine fraîcheur du monde des Yo-kai !
+70 On refroidit l'arène pour vendre du shiruko, c'est ça ?\nJe vais aussi faire de mon mieux.
+71 Moi aussi, je vais refroidir l'arène.\nFaisons de notre mieux ensemble.
+72 Tant mieux, le shiruko s'est bien vendu…\nÇa me fait un peu plaisir.
+73 Grâce à vous, l'ambiance a été extraordinaire.\nParticipez aussi au prochain « tournoi d'Enma ».
+74 Voir à travers le temps la bravoure du roi du futur…\nQuelle chose amusante.
+75 C'est encore un jeune roi…\nmais j'ai hâte de voir le futur monde des Yo-kai guidé par ce « grand roi » remarquable.
+76 Il existe donc d'aussi puissants guerriers en dehors de cette époque.\nEn tant que bras droit du grand roi, je dois aussi m'entraîner…
+77 Oh oh… Tu viens voir le tournoi d'Enma ?\nEncourage bien notre « Armée Chaud-Froid » !
+78 Notre rêve d'unifier le pays est brisé…\nMais l'« Armée Chaud-Froid » est éternelle !
+79 Flamme ! Flamme flamme !\n(C'est enfin le moment… Ça chauffe !!)
+80 Flamme… Flamme flamme !\n(Tant que quelqu'un aura besoin de feu… je brûlerai !)
+81 La rumeur selon laquelle vous participez au tournoi\nétait donc vraie.
+82 Mais nous aussi, nous visons sérieusement la victoire…\nDonnons tous deux le meilleur de nous-mêmes !
+83 Détectives Yo-kai… Je suis fier\nd'avoir pu vous affronter !
+84 Hovernyan m'a parlé de vous.\nJ'ai hâte de vous affronter.
+85 Je ne peux pas dire que je n'ai aucun regret…\nmais je dois être reconnaissant d'avoir rencontré de grands adversaires.
+86 Hé hé… Ne vous faites pas éliminer\navant de nous affronter, d'accord ?
+87 Hé hé… Si vous gagnez,\ntout le monde va être surpris.
+88 Même si le grand roi a autorisé votre participation…\nnous ne livrerons pas un combat à perdre contre vous !
+89 Nous avons sous-estimé votre force…\nLes humains ne sont pas mauvais non plus !
+90 Nous sommes les invincibles « Gardiens de l'Enfer »…\nNous écraserons n'importe qui !
+91 Kaaah……\nNotre entraînement était encore insuffisant.
+92 Aujourd'hui, le grand roi Enma assiste à notre combat !\nJ'en ai l'énergie qui déborde, bleuuuuuu !!
+93 Nous qui nous sommes entraînés pour ce jour…\nOuin, quelle rage… !
+94 Bleuuuuuu !!\nLe hurlement de l'oni bleu !!
+95 Hein… ? Des humains au tournoi d'Enma ?\nArrête de dire des bêtises !!
+96 Oh… Vous êtes arrivés jusqu'en phase finale.\nSi on tombe contre vous, on vous écrase sans pitié…
+97 Je me disais « c'est que des humains »…\nmais faut bien reconnaître votre force.
+98 Gagnez, les détectives Yo-kai.\nMoi… je crois en vous.
+99 Si le seigneur Enma a décidé de quitter le trône,\nc'est qu'il a de profondes raisons.
+100 Aussi, nous devons reprendre ses idéaux\net préserver la paix du monde des Yo-kai…
+101 Pour devenir dignes du trône du monde des Yo-kai,\nnous relevons ce défi.
+102 Même contre vous,\nje ne pourrai pas retenir mes coups…
+103 Sire Lux recherche la puissance de façon impitoyable.\nC'est pourquoi tant de Yo-kai le craignent.
+104 Détectives Yo-kai, battez-le.\nLe destin du monde des Yo-kai est entre vos mains…
+105 On va gagner ce tournoi\net permettre au seigneur Enma de se reposer !
+106 Mais… rien que l'idée de construire l'avenir du monde des Yo-kai,\nça m'excite trop !
+107 Le grand roi est sévère, mais très bon.\nArachnus et moi, on l'admire depuis toujours.
+108 Alors… je veux gagner ce combat\net lui succéder !
+109 Voilà enfin sire Lux…\nSon énergie Yo-kai terrifiante me parvient de plein fouet.
+110 Donnez-leur tout, pour nous aussi.\nOn compte sur vous, les détectives Yo-kai !
+111 Ho ho ho… Je sais ce que tu as en tête.\nTu veux mon autographe, c'est ça ?
+112 C'est nous qui allons gagner le tournoi d'Enma.\nPour l'instant, je te serre même la main, exceptionnellement.
+113 Ho ho ho… Je sais ce que tu as en tête.\nTu veux une photo souvenir avec moi, c'est ça ?
+114 C'est nous qui allons gagner le tournoi d'Enma.\nTu peux demander la pose que tu veux.
+115 Ho ho ho… Je sais ce que tu as en tête.\nCet homme… tu comptes vaincre Lux, c'est ça ?
+116 Moi aussi, je vous confie notre destin.\nQue la Farce soit avec vous…
+117 Salut, merci pour ton soutien !\nLe monde des Yo-kai est protégé par nous, les « Nyavengers » !
+118 Vous aussi, vous participiez…\nUn adversaire comme les « Nyavengers » n'en ont jamais eu !
+119 Pour les « Nyavengers », c'est la fin de partie…\nmais pour vous, le vrai combat commence maintenant !
+120 Nouveaux héros du monde des Yo-kai !\nNous vous souhaitons bonne chance !!
+121 Pour la liberté et la paix, nous, les héros Yo-kai,\nallons conquérir le trône du grand roi !
+122 J'ai hâte de vous affronter.\nNe perdez pas bêtement, hein ?
+123 Pfff, je voulais trop être en finale !\nVous êtes beaucoup trop forts !!
+124 Puisque c'est comme ça, il n'y a plus qu'à vous encourager.\nAllez, foncez vers la victoire !!
+125 Soutenir le combat du grand bretteur Shogunyan avec notre technologie…\nVoilà vraiment le combat du futur !!
+126 Qui aurait cru que la technique de sabre combinée de Shogunyan et nous\nenfreignait le règlement du tournoi…
+127 Faire tourner à toute vitesse Shogunyan, sabre en main…\nLa technologie du futur n'a pas été acceptée.
+128 Si le samouraï légendaire et les robots du futur unissent leurs forces,\npersonne ne peut leur résister !
+129 Hm, il faut penser à une façon de combattre adaptée à l'époque !\nAu prochain tournoi, nous gagnerons, c'est sûr.
+130 Mon armée, les « Robo-Samouraïs »,\nva dominer ce tournoi !
+131 Tomber avant même de vous affronter…\nQuelle infortune, « Robo-Samouraïs »…
+132 … Ugh, j'ai la tête qui tourne, j'ai mal au cœur…
+133 Comme prévu, nous, les « Chercheurs des Ténèbres »,\nsommes les plus proches du trône…
+134 Nous, les « Chercheurs des Ténèbres »…\nnaissons des ténèbres et disparaissons dans les ténèbres…
+135 Mais… je jure de ne jamais oublier\nles compagnons des ténèbres rencontrés ici…
+136 Quand nous, la « Brigade Fatale Incognito », serons rois,\nnous organiserons une fête de la fondue à l'aveugle…
+137 Le combat de la « Brigade Fatale Incognito » est terminé…\nJe rentre chez mes parents…
+138 … Aujourd'hui, c'était amusant.\nLes amis, c'est bien…
+139 Franchement… Je vous ai dit cent fois\nque l'équipe s'appelle les « Revenants-Grenouilles » !!
+140 Oh… vous !!\nMoi non plus, je n'oublierai pas cette journée !!
+141 Les « Revenants-Grenouilles » sont immortels !!
+142 Bienvenue !\nAchète ce qui te manque !<SEL5001/0/1>
+143 Voilà, tiens !
+144 Tu n'as plus besoin d'acheter quelque chose ?<SEL5001/0/1>
+145 Si tu as besoin, reviens !
+146 Bienvenue !\nSi tu veux quelque chose, achète-le !<SEL5001/0/1>
+147 Tu as vendu toutes tes canettes de shiruko\nà Maître Nyada !
+148 Oh là là, bienvenue ♪\nBienvenue au [CR2]« Défi du Bingo »[C] ♥
+149 Ici, tu peux affronter la collection de Yo-kai\nde [CG2]Grolos[C] et des autres.
+150 Quel adversaire tu affronteras,\nça dépend de ta chance ♥
+151 Hi hi, tu as l'air très intéressé.\nAlors je t'explique en détail ♥
+152 Oh là là, bienvenue ♪\nTu veux tenter le [CG2]« Défi du Bingo »[C] ?
+153 Dans le Bingo, il y a aussi le super rare [CG2]Noko[C] ♪\nTu l'as déjà rencontré ?
+154 Si tu bats [CG2]Noko[C],\ntu gagnes plein d'argent et d'expérience ♥
+155 Oh là là, bienvenue ♪\nComment se passe ton [CR2]« Défi du Bingo »[C] ?
+156 Grolos a des Yo-kai de niveau 45 à 65,\nGrolos G, de niveau 75 à 95…
+157 et Bogos collectionne\ndes Yo-kai de niveau 100 et plus.
+158 Choisis le Bingo adapté à ton niveau\net amuse-toi bien ♥
+159 Oh là là, bienvenue ♪\nTu as l'air de bien t'amuser au [CR2]« Défi du Bingo »[C] ♥
+160 Tu te bats beaucoup,\nalors je te donne une ré-com-pense ♪
+161 Hi hi, pas besoin de me remercier.\nContinue tes efforts ♥
+162 Grooolos ! Un client ?\nVa d'abord parler à Insomnelle, à l'accueil.
+163 Grooolos ! Bienvenue !\nTu veux tenter le [CR2]Défi du Bingo (Prune)[C] ?<SEL0001/0/1>
+164 Grrolos, très bien !\nAllez, qu'est-ce qui va sortir ?
+165 Grooolos… Je vois…\nReviens faire tourner le Bingo une autre fois.
+166 Grrolos ?\nTu veux encore tenter le [CR2]Défi du Bingo (Prune)[C] ?
+167 Le service gratuit du jour est terminé,\nça coûte [CR2]3 000 ¥[C]. Tu retentes ta chance ?<SEL0001/0/1>
+168 Grrolos, c'est payé !\nAllez, qu'est-ce qui va sortir ?
+169 Grooolos, je vois, je vois.\n[CR2]Demain[C], je te laisserai tourner gratuitement.
+170 Le service gratuit du jour est terminé,\nça coûte [CR2]3 000 ¥[C]. Tu retentes ta chance ?
+171 … Oups, tu n'as pas assez d'argent.\nReviens avec [CR2]3 000 ¥[C].
+172 Grooolos G ! Un client ?\nVa d'abord parler à Insomnelle, à l'accueil.
+173 Grooolos G !\nTu veux tenter le [CR2]Défi du Bingo (Bambou)[C] ?
+174 Mais vous…\nà vous voir, vous êtes encore des oisillons.
+175 Hmm, le « rang » du miroir magique à ton bras…\n[CR2]monte-le au rang maximal[C].
+176 Quand tu auras ce niveau,\nje te montrerai ma collection.
+177 Grooolos G ! Bienvenue !\nTu veux tenter le [CR2]Défi du Bingo (Bambou)[C] ?<SEL0001/0/1>
+178 Grrolos, très bien !\nAllez, Défi du Bingo ♪
+179 Grooolos G… Je vois…\nReviens faire tourner le Bingo une autre fois.
+180 Grooolos G !\nTu veux encore tenter le [CR2]Défi du Bingo (Bambou)[C] ?
+181 Le service gratuit du jour est terminé,\nça coûte [CR2]10 000 ¥[C]. Tu retentes ta chance ?<SEL0001/0/1>
+182 Grooolos G, je vois, je vois.\nReviens [CR2]demain[C].
+183 Le service gratuit du jour est terminé,\nça coûte [CR2]10 000 ¥[C]. Tu retentes ta chance ?
+184 … Oups, tu n'as pas assez d'argent.\nReviens avec [CR2]10 000 ¥[C].
+185 Booogos ! Un client ?\nVa d'abord parler à Insomnelle, à l'accueil.
+186 Booogos !\nTu veux tenter le [CR2]Défi du Bingo (Pin)[C] ?
+187 Mais vous…\navec ce niveau, vous ne faites pas le poids.
+188 Quand vous aurez gagné en puissance\net [CR2]dépassé vos limites[C], revenez.
+189 Booogos ! Bienvenue !\nTu veux tenter le [CR2]Défi du Bingo (Pin)[C] ?<SEL0001/0/1>
+190 Très bien, ma collection est puissante.\nSurprise pour ce qui va sortir ♪
+191 Booogos… Je vois…\nMa collection… viens la voir une autre fois.
+192 Booogos ?\nTu veux encore tenter le [CR2]Défi du Bingo (Pin)[C] ?
+193 Le service gratuit du jour est terminé,\nça coûte [CR2]30 000 ¥[C]. Tu retentes ta chance ?<SEL0001/0/1>
+194 Booogos, je vois, je vois.\nReviens [CR2]demain[C].
+195 Le service gratuit du jour est terminé,\nça coûte [CR2]30 000 ¥[C]. Tu retentes ta chance ?
+196 … Oups, tu n'as pas assez d'argent.\nReviens avec [CR2]30 000 ¥[C].

@@ -1,0 +1,1146 @@
+[
+  {
+    "source": "なんだ　お[前/まえ]らはー！\nなぜ[人間/にんげん]が　[妖魔界/ようまかい]にいる！！",
+    "french": "Qu'est-ce que vous êtes, vous ?!\nQue font des humains dans le monde des Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "な　なんかすごい[怖/こわ]そうな[門番/もんばん]だよ…！",
+    "french": "C… C'est un gardien qui fait super peur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[正面突破/しょうめんとっぱ]はムリそうだな…。\nおい　どうするんだ？",
+    "french": "On ne passera pas en force…\nHé, on fait quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]ですって！\n[私/わたくし]に　おまかせくださいな！",
+    "french": "Pas de panique !\nLaissez-moi faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]ですよ！　ワ・タ・ク・シ！\n[妖怪執事/ようかいしつじ]のウィスパーでうぃっす！",
+    "french": "C'est moi ! Moi ! M-O-I !\nWhisper, le majordome Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ん～～～～？",
+    "french": "Hmmmmm ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ほ　ほらほら！　[大王/だいおう]さまの[側近/そっきん]の！\nちょっと[宮殿/きゅうでん]に　[入/い]れていただきたいな～って…。",
+    "french": "Al… Allons, voyons ! Le conseiller du grand roi !\nJ'aimerais juste entrer au palais, si possible…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]なぞ　[知/し]らんわーー！！！！",
+    "french": "Je ne te connais pas du touuuut !!!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あれーーーーー！！？？",
+    "french": "Quoiiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あやしいヤツめ！\nここを　[通/とお]すわけにはいかん！",
+    "french": "Individu suspect !\nJe ne te laisserai pas passer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなぁ…。",
+    "french": "N… Non…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ええ～……。",
+    "french": "Euh……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "やっぱ　ウソじゃん。",
+    "french": "C'était bien un mensonge.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あ～～～！！　そうでした！\nここは　ずっと[昔/むかし]の[妖魔界/ようまかい]なんでした！",
+    "french": "Aaaah ! Mais oui !\nOn est dans le monde des Yo-kai d'il y a très longtemps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうりで[話/はなし]がつうじないわけでうぃす…。",
+    "french": "Pas étonnant qu'il ne me reconnaisse pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まあ　そんなに[上手/うま]くはいかないか…\nうーん　これからどうしよっか。",
+    "french": "Bon, ça ne pouvait pas être aussi facile…\nHmm, qu'est-ce qu'on fait maintenant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]に[来/こ]られたとこまでは　よかったんだけどな～\nこうなったら　[聞/き]き[込/こ]みしまくるしか…。",
+    "french": "C'était bien d'arriver dans le monde des Yo-kai…\nMaintenant, il ne reste plus qu'à interroger tout le monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そこのお[前/まえ]たち！\nなにか[困/こま]っているのか？",
+    "french": "Hé, vous là-bas !\nVous avez un problème ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えっ　だれ？",
+    "french": "Hein, qui c'est ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "オレか？　オレはフユニャン！",
+    "french": "Moi ? Je suis Hovernyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[困/こま]っているやつは　[見過/みす]ごせないな。\nオレが　[力/ちから]になってやるぜ！",
+    "french": "Je ne peux pas laisser quelqu'un dans l'embarras.\nJe vais vous aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ええーーー！！！\nなんで　フユニャンがここに！？",
+    "french": "QUOIII ?!!\nQu'est-ce que Hovernyan fait ici ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "おおっ！　もしかして<NAME_KETA_8888>か！\nひさしぶりだな！！",
+    "french": "Oh ! Ce ne serait pas <NAME_KETA_8888> ?!\nÇa fait un bail !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それとウィスパー！\nお[前/まえ]も　[元気/げんき]そうでなによりだ！",
+    "french": "Et Whisper !\nÇa fait plaisir de te voir en forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "これはまさかの[展開/てんかい]ですねぇ…！\nアナタも　お[変/か]わりないようで！",
+    "french": "Ça, c'est un rebondissement inattendu…\nVous non plus, vous n'avez pas changé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>の　[知/し]り[合/あ]いなの？",
+    "french": "Tu le connais, <NAME_KETA_8888> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[前/まえ]にいっしょに[冒険/ぼうけん]した\nオレのともだちなんだ！",
+    "french": "Oui ! C'est un ami avec qui\nj'ai vécu une aventure autrefois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の<NAME_KETA_8888>の[仲間/なかま]か！　よろしくな！",
+    "french": "Vous êtes les amis de <NAME_KETA_8888> aujourd'hui ? Enchanté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　よろしく！",
+    "french": "Oui ! Enchanté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]の[妖魔界/ようまかい]で　[知/し]り[合/あ]いに[会/あ]うって…\nお[父/とう]さん　どんな[少年時代/しょうねんじだい]を[過/す]ごしてたの！？",
+    "french": "Retrouver une connaissance dans l'ancien monde des Yo-kai…\nPapa, c'était quoi, ton enfance ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ところで　フユニャンはここでなにしてるの？",
+    "french": "Au fait, Hovernyan, qu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]のパトロールだ！\nこの[街/まち]の　[平和/へいわ]と[秩序/ちつじょ]を[守/まも]るのもオレの[役目/やくめ]だからな！",
+    "french": "Je patrouille dans le monde des Yo-kai !\nProtéger la paix et l'ordre de cette ville, c'est aussi mon rôle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]のパトロール…！",
+    "french": "Une patrouille dans le monde des Yo-kai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "じゃ　じゃあさ！\nタマモっていう[妖怪/ようかい]のこと　[知/し]らない？",
+    "french": "A… Alors !\nTu connais un Yo-kai qui s'appelle Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "タマモだと？\nああ…　[知/し]ってはいるが…。",
+    "french": "Scolo-pendre ?\nOui… Je la connais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]になって　[人間界/にんげんかい]で[悪/わる]さをしているという[噂/うわさ]だ…\nまさか　そいつをさがしているのか？",
+    "french": "On raconte qu'elle fait des siennes dans le monde des humains, ces derniers temps…\nNe me dis pas que vous la cherchez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "うん…　オレの[大事/だいじ]なともだちが\nタマモに[連/つ]れ[去/さ]られたんだ！",
+    "french": "Si… Une amie très chère\na été enlevée par Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "なんだと！？\nまさか　そこまでの[悪事/あくじ]を[働/はたら]くヤツとは…。",
+    "french": "Quoi ?!\nJe ne savais pas qu'elle était capable d'une telle crapulerie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "オレはそのともだち…\nタエを[助/たす]けるために　ここまで[来/き]たんだ！",
+    "french": "Je suis venu jusqu'ici pour sauver\ncette amie… Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "だからお[願/ねが]いフユニャン！　[力/ちから]を[貸/か]してくれ！",
+    "french": "Alors je t'en prie, Hovernyan ! Aide-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ともだちのため…か。\nお[前/まえ]　いい[目/め]をしているな。",
+    "french": "Pour une amie, hein…\nTu as un bon regard, toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "わかった。　オレも[全力/ぜんりょく]で[手/て]を[貸/か]そう！",
+    "french": "D'accord. Je vais vous aider de toutes mes forces !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ホントに！？　ありがとう！",
+    "french": "C'est vrai ?! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "タマモがこの[妖魔界/ようまかい]に[逃/に]げたのなら　[逆/ぎゃく]に[好都合/こうつごう]だ。\nヤツのことを[知/し]っている[妖怪/ようかい]は　[多/おお]いからな。",
+    "french": "Si Scolo-pendre s'est réfugiée dans le monde des Yo-kai, ça nous arrange.\nBeaucoup de Yo-kai la connaissent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "そいつらから[話/はなし]が[聞/き]ければ　きっとたどり[着/つ]ける！\nまずは　[CR2]タマモを[知/し]る[妖怪/ようかい]たち[C]をさがすぞ！",
+    "french": "S'ils nous renseignent, on la trouvera à coup sûr !\nCommençons par chercher [CR2]les Yo-kai qui connaissent Scolo-pendre[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1150.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[手/て]がかり　けっこう[集/あつ]まったね。",
+    "french": "On a réuni pas mal d'indices sur Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヤツは[人間/にんげん]の[魂/たましい]を[集/あつ]め　だれかに[送/おく]っている。\nだが　いったい[何/なん]のために…？",
+    "french": "Elle récolte des âmes humaines et les envoie à quelqu'un.\nMais dans quel but… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あと　タマモは『[食/しょく]』に[関/かん]しては\nうるさいって[情報/じょうほう]もあったな。",
+    "french": "Et on a aussi appris qu'elle est\ntrès difficile pour la « nourriture ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "その[情報/じょうほう]は　[役/やく]に[立/た]つのかな…。",
+    "french": "Est-ce que ça va vraiment nous servir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いや　[意外/いがい]に[重要/じゅうよう]な[情報/じょうほう]かもしれないぞ。",
+    "french": "Si, ça pourrait être plus important qu'on le croit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[妖魔界/ようまかい]には　グルメ[妖怪/ようかい]もうならせる\n５つ[星/ぼし]の[名店/めいてん]が　[数多/かずおお]く[並/なら]んでいるんだ。",
+    "french": "Dans ce monde des Yo-kai, il y a plein de restaurants cinq étoiles\nqui font saliver même les Yo-kai gourmets.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　ここに[来/き]てから\nずっといいニオイがするニャン！",
+    "french": "C'est vrai que depuis qu'on est arrivés,\nça sent super bon, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　じゃあタマモが[現/あらわ]れそうな[店/みせ]で\n[待/ま]ち[伏/ぶ]せすれば！",
+    "french": "Ah ! Alors si on lui tend une embuscade\ndans un restaurant où elle pourrait venir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[向/む]こうから　やってくるかも！",
+    "french": "Elle viendra peut-être d'elle-même !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ならここは　オレっちにまかせるニャン！！\nこの[鼻/はな]で　[CR2][一番/いちばん]うまそうな[店/みせ][C]をさがしてやるニャン！",
+    "french": "Alors laissez-moi faire, miaou !\nAvec mon flair, je vais trouver [CR2]le restaurant le plus appétissant[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "よし[頼/たの]んだぞ！　ネコ！",
+    "french": "Compte sur toi, le chat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>！　この[店/みせ]から\n[超/ちょう]うまそうなニオイが　してくるニャン！",
+    "french": "<NAME_KETA_8888> ! Ça sent super bon\ndans ce restaurant, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ホントに！？　よーし！",
+    "french": "C'est vrai ?! Allez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すみませーん！",
+    "french": "Excusez-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へいらっしゃい！\n[何/なに]に　しやしょうか！",
+    "french": "Bienvenue !\nQu'est-ce que je vous sers ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あ　いや\nオレたち　ちょっと[聞/き]きたいことがあって…。",
+    "french": "Ah, non…\nOn voudrait juste vous demander un truc…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まったく　[散々/さんざん]だったね…\nジャマがなけりゃ　もっと[魂/たましい]を[集/あつ]められたってのに…",
+    "french": "Franchement, quelle galère…\nSans ces gêneurs, j'aurais pu récolter bien plus d'âmes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あのガキども　[次/つぎ]に[会/あ]ったら[地獄/じごく]を[見/み]せてやるよ…！",
+    "french": "Ces sales mioches, la prochaine fois, je leur fais voir l'enfer…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ホアッッ！？\nお[前/まえ]たちはっ！？",
+    "french": "Hein ?!\nVous… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あー！　タマモ！！\nホントにいた！",
+    "french": "Ah ! Scolo-pendre !\nElle est vraiment là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "さっそく　お[出/で]ましか！\n[情報/じょうほう]は[正/ただ]しかったようだな！",
+    "french": "La voilà déjà !\nL'information était bonne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "クソッ！　[今日/きょう]はスシとテンプラとスキヤキの\n[三種/さんしゅ][大食/おおぐ]いチャレンジを　するつもりだったのに！",
+    "french": "Bon sang ! Aujourd'hui, je comptais faire le défi\ndes trois plats : sushis, tempura et sukiyaki !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "まさか　[本当/ほんとう]に[追/お]ってきたってのかい！？\nこんなに[早/はや]い[再会/さいかい]は　[望/のぞ]んでないんだよ！",
+    "french": "Vous m'avez vraiment suivie jusqu'ici ?!\nJe ne voulais pas vous revoir si vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "タマモ　[話/はなし]は[聞/き]いたぞ！\nうばった[人間/にんげん]の[魂/たましい]を　[解放/かいほう]するんだ！",
+    "french": "Scolo-pendre, on sait tout !\nLibère les âmes humaines que tu as volées !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "チッ　やっかいなヤツもいやがる…！\nこうなったら！！",
+    "french": "Tch, il y en a un pénible avec eux… !\nTant pis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]げるが[勝/か]ちってねーーーー！！！",
+    "french": "Fuir, c'est gagner !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]がすか！\nみんな　[追/お]うぞ！",
+    "french": "Tu ne t'échapperas pas !\nPoursuivons-la, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "くっ　[見失/みうしな]ったか！",
+    "french": "Zut, on l'a perdue de vue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモ…　どこに[逃/に]げたんだ！？",
+    "french": "Scolo-pendre… Où est-ce qu'elle s'est enfuie ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]は　みんなでグルメツアーってか？\nだから　オレたちも[誘/さそ]ってくれって！",
+    "french": "Cette fois, c'est une tournée gastronomique ?\nJe te dis de nous inviter, nous aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "って　おい！　またかよ！\nお[前/まえ]たち[絶対/ぜったい]　[後/あと]をつけてきてるよな！？",
+    "french": "Hé, mais encore vous !\nVous nous suivez, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "フン…　うるさい[子豚/こぶた]め。",
+    "french": "Hmph… Silence, petit cochon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "んなぁ！？　だれが[子豚/こぶた]だー！！",
+    "french": "Quoi ?! Qui tu traites de petit cochon ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "…タマモが[逃/に]げた[場所/ばしょ]　[知/し]ってるの？",
+    "french": "… Tu sais où Scolo-pendre s'est enfuie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まあアイツは　ちょっとした[顔/かお]なじみでね。\nどこに[逃/に]げたか　だいたいの[予想/よそう]はつく。",
+    "french": "Disons que c'est une vieille connaissance.\nJe me doute à peu près de l'endroit où elle s'est enfuie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[案外/あんがい]　[簡単/かんたん]に[見/み]つけられると[思/おも]うぜ？\n[CR2]この[妖魔界/ようまかい]にふさわしくない[存在/そんざい][C]としてな。",
+    "french": "Je pense que vous la trouverez facilement.\nC'est [CR2]quelque chose qui n'a rien à faire dans le monde des Yo-kai[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][妖魔界/ようまかい]にふさわしくない[存在/そんざい][C]…？\nどういうこと？",
+    "french": "[CR2]Quelque chose qui n'a rien à faire dans le monde des Yo-kai[C]… ?\nComment ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "さてと　ヒントはこれくらいにしとくか。\n[洞潔/どうけつ]　スシでも[食/く]いにいくか。",
+    "french": "Bon, ça suffira comme indice.\nYoros, on va manger des sushis ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]？",
+    "french": "Yoros ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は…　テンプラ[派/は]です…。",
+    "french": "Moi… je préfère les tempuras…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]　[本気/まじ]で[言/い]ってるのか？",
+    "french": "Tu es sérieux, là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "で　では…！　[間/あいだ]をとってスキヤキというのは…。",
+    "french": "A… Alors… ! Pour trouver un compromis,\nque diriez-vous d'un sukiyaki…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "…ふん　[今日/きょう]はそれで[手/て]を[打/う]ってやろう。",
+    "french": "… Hmph. Va pour aujourd'hui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "いや　どうでもいいわ！！",
+    "french": "Mais on s'en fiche !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "こいつらは　ほっといて\nオレたちはタマモをさがすぞ！",
+    "french": "Laissons ces deux-là,\net cherchons Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "どこに[隠/かく]れようが　[妖怪/ようかい]ウォッチがあれば\n[見/み]つけ[出/だ]せるはずだ！",
+    "french": "Où qu'elle se cache, avec la Yo-kai Watch,\non devrait pouvoir la trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "さあ　なにか[買/か]っていくかい？\nウチは　[何/なん]でもそろえているよ。",
+    "french": "Alors, vous achetez quelque chose ?\nIci, on a de tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ん？　な　なんだい[人/ひと]の[顔/かお]ジロジロ[見/み]て…\n[冷/ひ]やかしなら　あっち[行/い]きな！",
+    "french": "Hein ? Q… Qu'est-ce que vous avez à me dévisager…\nSi vous n'achetez rien, allez voir ailleurs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "キイイィィィ！！！　なぜバレた！！\nいまいましい[連中/れんちゅう]だねえ！！",
+    "french": "Grrrraaah !!! Comment m'avez-vous trouvée ?!\nQuelle bande d'enquiquineurs !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモ！　タエの[魂/たましい]を[返/かえ]してもらうぞ！",
+    "french": "Scolo-pendre ! Tu vas nous rendre l'âme de Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おとなしくするんだな…　もしまた\n[逃/に]げる[素振/そぶ]りを[見/み]せたら　オレのパンチが[炸裂/さくれつ]するぜ。",
+    "french": "Tiens-toi tranquille… Si tu fais mine\nde t'enfuir encore, mon poing va exploser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぐうぅぅ……！！",
+    "french": "Grrrr……!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…フン！　もとより\n[逃/に]げる[必要/ひつよう]なんてないんだよ！！",
+    "french": "… Hmph ! Je n'ai jamais eu besoin\nde m'enfuir, de toute façon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]な！　お[前/まえ]たち！！",
+    "french": "Venez ! Vous autres !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "たまものまえ！！",
+    "french": "Tamamo-no-Mae !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ウィズ　ビーフ！！",
+    "french": "Wiz Beef !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "う　うわ！？　[仲間/なかま]を[呼/よ]んだ！？",
+    "french": "Qu… Quoi ?! Elle a appelé des renforts ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "くっ　こいつら…！\n[気/き]をつけろ！　[周/まわ]りのヤツも[手強/てごわ]そうだぞ！！",
+    "french": "Ngh, ceux-là… !\nAttention ! Ceux qui l'entourent ont l'air coriaces aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]をしてもムダさ！\nお[前/まえ]ら　ここでくたばっちまいな！！",
+    "french": "Vous perdez votre temps !\nVous allez tous crever ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1600.cfg.bin",
+        10
+      ]
+    ]
+  }
+]

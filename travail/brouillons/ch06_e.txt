@@ -1,0 +1,85 @@
+# Chapitre 6 — Iris sauvée, Sésame de Typ (ev06_4500 à ev06_5000)
+# ミッチー = Typ ; ミツマタノヅチ = Triptyk ; アーク = Sésame ; 大妖魔のトビラ = Porte de Boss Yo-kai
+
+@ev06_4500
+0 Iris !\nTiens bon !
+1 Iris ! Iris… !\nOn a battu Inamygal !
+2 Ouvre les yeux… Iris… !
+3 Elle a été possédée trop longtemps…\nL'âme de cette fille s'est déjà consumée.
+4 C'est pas vrai… Non…
+5 Tu n'as pas le droit de mourir ici !\nIris, tu dois vivre !
+6 Je t'en supplie… reviens !
+7 <NAME_NATSUME_8>… Ce pouvoir… ?!
+8 <NAME_AKINORI_8>… ?\nTout le monde… ?
+9 Iris… ?!
+10 Qu'est-ce que je… fais ici… ?
+11 Tout va bien, Iris…\nPlus personne ne te fera de mal…
+12 Seigneur Sodartha… Ce pouvoir… serait-ce… ?
+13 Impossible… !
+14 Tch… On se retire, Yoros !\nNous aussi, nous devons soigner nos blessures… !
+15 À vos ordres, seigneur Sodartha…
+
+@ev06_4600
+0 Alors, pour fêter la guérison d'Iris…\nFélicitationnnns !
+1 Merci à tous de m'avoir sauvée…\nEt… pardon, vraiment.
+2 Je n'aurais jamais imaginé qu'Inamygal\nm'avait possédée pendant tout ce temps…
+3 Oh, c'est mieux de ne pas s'en souvenir, croyez-moi !
+4 C'est vrai, miaou !\nTu n'as rien fait de mal, Iris, miaou !
+5 Mais moi… je ne mérite plus\nde faire partie des détectives.
+6 Même si je ne m'en souviens pas…\nça ne change rien au mal que j'ai fait.
+7 Et puis je pourrais encore être possédée\net faire des choses horribles…
+8 Alors…
+9 Alors on te sauvera encore !
+10 On te sauvera autant de fois qu'il le faudra,\net je te protégerai, Iris !
+11 Ne dis pas que tu veux quitter les détectives !
+12 <NAME_AKINORI_8>…
+13 On pense tous\ncomme <NAME_AKINORI_8>.
+14 Continuons tous ensemble\nà être les détectives Yo-kai !
+15 Tout le monde… merci…\nJe suis tellement contente d'être votre amie…
+16 Les détectives Yo-kai repartent de plus belle, on dirait.
+17 Hi hi, tout est bien qui finit bien…
+18 … Ça va, <NAME_NATSUME_8> ?
+19 Ou… Oui, ça va…
+20 (C'est quoi, cette sensation… ?)
+
+@ev06_5000
+0 Qu'est-ce qu'il y a, Typ ?\nTu as besoin de quelque chose ?
+1 Hé hé hé, bien deviné !\nJe suis venu donner un petit quelque chose à <NAME_KETA_8888> !
+2 Hé hé hé, exactement !\nJ'ai un cadeau pour <NAME_FUMI_8888> !
+3 Mais bien sûr, <NAME_NATSUME_8> !\nVotre fidèle Typ vous apporte un cadeau !
+4 Hé hé hé, bien deviné !\nJe suis venu donner un petit quelque chose à <NAME_TOUMA_888> !
+5 Hé hé hé, bien deviné !\nJe suis venu donner un petit quelque chose à <NAME_AKINORI_8> !
+6 Boss… ? C'est quoi, ce truc ?
+7 C'est un Sésame qui sert pour les « Portes de Boss Yo-kai »,\noù on peut affronter à nouveau des ennemis redoutables !
+8 C'est un Sésame qui sert pour les « Portes de Boss Yo-kai »,\noù l'on peut affronter à nouveau des ennemis redoutables !
+9 Retrouver d'anciens rivaux sur d'anciens champs de bataille…\nC'est en quelque sorte la clé des souvenirs de combat !
+10 Retrouver d'anciens rivaux sur d'anciens champs de bataille…\nC'est en quelque sorte la clé des souvenirs de combat !
+11 Oh, ça a l'air sympa !
+12 Oh, c'est trop bien !
+13 Ah, ça existe, ce genre de chose !
+14 Ah… affronter de nouveau d'anciens ennemis, hein ?
+15 Ah… affronter de nouveau d'anciens ennemis… Tiens donc.
+16 Hé, tu prends ça bien à la légère, <NAME_KETA_8888>.\nMais en vérité, ce Sésame…
+17 Hé, c'est bien ce que je pensais, <NAME_FUMI_8888>.\nEt ce n'est pas tout : ce Sésame…
+18 Vous pouvez être encore plus impressionnée, <NAME_NATSUME_8> !\nFigurez-vous que ce Sésame…
+19 Hmm, tu as l'air de penser « ils ne sont plus si redoutables » !\nMais ce n'est pas tout : ce Sésame…
+20 … permettrait aussi d'affronter des adversaires\ndevenus encore plus forts, de niveau « Super » ou « Ultra » !
+21 … permettrait aussi d'affronter des adversaires\ndevenus encore plus forts, de niveau « Super » ou « Ultra » !
+22 On peut affronter des ennemis aussi forts…\nÇa peut être bien pour s'entraîner !
+23 Des ennemis aussi forts peuvent apparaître…\nMais ça peut être bien pour s'entraîner !
+24 Des ennemis aussi forts peuvent apparaître…\nMais c'est parfait pour s'entraîner, en fait !
+25 Des ennemis aussi forts peuvent apparaître…\nC'est vrai que ça peut être bien pour s'entraîner.
+26 On peut affronter des ennemis aussi forts ?!\nAlors ça va être utile pour s'entraîner !
+27 Exactement ! Ce Sésame te permet d'affronter la bête\nà trois têtes… autrement dit, moi, Triptyk !
+28 Oui ! Ce Sésame vous permet d'affronter la bête\nà trois têtes… autrement dit, moi, Triptyk !
+29 Surmonte l'adversaire redoutable que je suis…\net repousse encore les limites de ta force !
+30 Surmontez l'adversaire redoutable que je suis…\net faites grandir encore votre force, <NAME_NATSUME_8> !
+31 (Il dit lui-même qu'il est redoutable…)
+32 Oh, à force de bavarder, il est déjà si tard !\nJe vais devoir vous laisser pour aujourd'hui !
+33 Oh, à force de bavarder, il est déjà si tard !\nJe vais prendre congé pour aujourd'hui !
+34 Oh, à force de bavarder, il est déjà si tard !\nPermettez-moi de prendre congé pour aujourd'hui !
+35 Hein ? Tu vas où ?
+36 Il y a un événement dans la rue commerçante…\nBref, on se revoit plus tard !
+37 Il y a un événement dans la rue commerçante…\nNous nous reverrons plus tard, c'est promis !
+38 Alors, fais bon usage\nde ce Sésame de Boss Yo-kai ! Adieu !
+39 Prenez bien soin de ce Sésame de Boss Yo-kai.\nSur ce, adieu !

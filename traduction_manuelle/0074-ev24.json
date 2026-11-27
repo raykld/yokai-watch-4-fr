@@ -1,0 +1,1190 @@
+[
+  {
+    "source": "うううっ　ボクのせいなんですぅ…\nごめんなさい　ごめんなさいっ！",
+    "french": "Snif… C'est ma faute…\nPardon, pardon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ど…　どうしたの？\nなにかあったの？",
+    "french": "Q… Qu'est-ce qui t'arrive ?\nIl s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はっ　[店員/てんいん]さんじゃなかった！\nごめんなさい　ごめんなさい！",
+    "french": "Ah, vous n'êtes pas du personnel !\nPardon, pardon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "じつはボク　このお[店/みせ]の[食/く]い[逃/に]げ[犯/はん]を\n[逃/に]がしちゃったんです…。",
+    "french": "En fait, j'ai laissé s'enfuir\nun client qui est parti sans payer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げ…？",
+    "french": "Parti sans payer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "はい…　となりに[座/すわ]っていたお[客/きゃく]さんが\nお[金/かね]を[払/はら]わずに　[出/で]て[行/い]っちゃいまして。",
+    "french": "Oui… Le client assis à côté de moi\nest sorti sans payer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そんなの　アンタに[謝/あやま]られても\nしょーがねーんだけどな…。",
+    "french": "Même si tu t'excuses auprès de moi,\nça ne sert pas à grand-chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "でも　ボクが[引/ひ]きとめてたら\nお[金/かね]を[払/はら]ってもらえたかもしれませんよね？",
+    "french": "Mais si je l'avais retenu,\nil aurait peut-être payé, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そりゃあまあ　そうかもしれねぇけど…。",
+    "french": "Bon, c'est peut-être vrai, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　ボクのせいですよっ！\n[役/やく]に[立/た]たなくて　ごめんなさいっ。",
+    "french": "C'est bien ma faute !\nPardon d'être bon à rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～っ！　[関係/かんけい]ないヤツのために\nなんでこんなに　ペコペコ[謝/あやま]るかねぇ…。",
+    "french": "Pfff ! S'excuser à ce point\npour quelqu'un qui n'a rien à voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なんか　かわいそうだな…。\n[助/たす]けてあげられないかな？",
+    "french": "Il me fait de la peine…\nOn ne pourrait pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　かわいそう…。\n[助/たす]けてあげられないかな？",
+    "french": "Il me fait de la peine…\nOn ne pourrait pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "なんか　かわいそう…。\n[助/たす]けてあげられないかな？",
+    "french": "Il me fait de la peine…\nOn ne pourrait pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　[気/き]の[毒/どく]だな…。\n[助/たす]けてあげられないかな？",
+    "french": "Le pauvre…\nOn ne pourrait pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんか　かわいそうなヤツ…。\n[助/たす]けてあげられないかな？",
+    "french": "Le pauvre…\nOn ne pourrait pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　その[食/く]い[逃/に]げ[犯/はん]\nオレたちが[捕/つか]まえてこようか？",
+    "french": "Dis, tu veux qu'on aille\nattraper ce resquilleur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　その[食/く]い[逃/に]げ[犯/はん]\nわたしたちが[捕/つか]まえてこようか？",
+    "french": "Dis, tu veux qu'on aille\nattraper ce resquilleur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　その[食/く]い[逃/に]げ[犯/はん]\n[私/わたし]たちが[捕/つか]まえてこよっか？",
+    "french": "Dis, tu veux qu'on aille\nattraper ce resquilleur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　その[食/く]い[逃/に]げ[犯/はん]\n[僕/ぼく]らが[捕/つか]まえてこようか？",
+    "french": "Dis, tu veux qu'on aille\nattraper ce resquilleur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "なあ　その[食/く]い[逃/に]げ[犯/はん]\nオレたちが[捕/つか]まえてこようか？",
+    "french": "Hé, tu veux qu'on aille\nattraper ce resquilleur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　いいんですか！？\nでも　ご[迷惑/めいわく]じゃあ…？",
+    "french": "Hein, c'est vrai ?!\nMais ça ne vous dérange pas… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ううん　まかせてよ！\nみんなの[悩/なや]みを[解決/かいけつ]するのが　[妖怪探偵団/ようかいたんていだん]だからね！",
+    "french": "Non, laisse-nous faire !\nRésoudre les problèmes de tout le monde, c'est le rôle des détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[迷惑/めいわく]なんかじゃないよ！\nみんなの[悩/なや]みを[解決/かいけつ]するのが　[妖怪探偵団/ようかいたんていだん]なんだから！",
+    "french": "Ça ne nous dérange pas du tout !\nRésoudre les problèmes de tout le monde, c'est le rôle des détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "だいじょーぶ　だいじょーぶ♪\nみんなの[悩/なや]みを[解決/かいけつ]するのが　[妖怪探偵団/ようかいたんていだん]だからね！",
+    "french": "T'inquiète, t'inquiète ♪\nRésoudre les problèmes de tout le monde, c'est le rôle des détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ううん　[気/き]にしなくていいよ。\nみんなの[悩/なや]みを[解決/かいけつ]するのが　[妖怪探偵団/ようかいたんていだん]だからね。",
+    "french": "Non, ne t'en fais pas.\nRésoudre les problèmes de tout le monde, c'est le rôle des détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　[気/き]にすんなって！\nみんなの[悩/なや]みを[解決/かいけつ]するのが　[妖怪探偵団/ようかいたんていだん]なんだ！",
+    "french": "Hé hé, t'en fais pas !\nRésoudre les problèmes de tout le monde, c'est le rôle des détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "そんなの　[迷惑/めいわく]なんかじゃないって！\nみんなの[悩/なや]みを[解決/かいけつ]するのが　[妖怪探偵団/ようかいたんていだん]だからね！",
+    "french": "Ça ne nous dérange pas du tout !\nRésoudre les problèmes de tout le monde, c'est le rôle des détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げしたヤツをさがして\nちゃんと[謝/あやま]ってもらわなくっちゃ！",
+    "french": "Il faut trouver le resquilleur\net qu'il vienne s'excuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げした[子/こ]を[見/み]つけて\nちゃんと[謝/あやま]ってもらわなくっちゃね！",
+    "french": "Il faut trouver le resquilleur\net qu'il vienne s'excuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げしたヤツをつかまえて\nちゃんと[謝/あやま]ってもらわなくっちゃ！",
+    "french": "Il faut attraper le resquilleur\net qu'il vienne s'excuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げした[妖怪/ようかい]をさがして\nちゃんと[謝/あやま]ってもらおう。",
+    "french": "Trouvons le Yo-kai qui est parti sans payer\net faisons-le s'excuser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げしたヤツを　とっつかまえて\nちゃんと[謝/あやま]ってもらわなくっちゃな！",
+    "french": "Il faut attraper le resquilleur\net qu'il vienne s'excuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げをしたヤツに\nちゃんと[謝/あやま]ってもらわなくっちゃ！",
+    "french": "Il faut que le resquilleur\nvienne s'excuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "わあああっ…　ありがとうございます！\nなんだか　ごめんなさいっ！！",
+    "french": "Waaah… Merci beaucoup !\nEt… pardon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "いや　[謝/あやま]んなくていいってば…。",
+    "french": "Non, pas besoin de t'excuser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ううん！　[謝/あやま]らなくて　だいじょうぶだからね。",
+    "french": "Non ! Pas besoin de t'excuser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "もう　[謝/あやま]らなくていいってば。",
+    "french": "Arrête de t'excuser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[謝/あやま]らなくって　[平気/へいき]だから…。",
+    "french": "Pas la peine de t'excuser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "だから　[謝/あやま]んなくていいっつーの！",
+    "french": "Je te dis que t'as pas à t'excuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[謝/あやま]んなくていいのに…。",
+    "french": "Pas besoin de t'excuser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "それより　[食/く]い[逃/に]げ[犯/はん]の[手/て]がかりとか\nなにかあれば　[教/おし]えてくれないかな？",
+    "french": "Plutôt, si tu as un indice sur le resquilleur,\ntu peux nous le dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "ゴメンダコ　[食/く]い[逃/に]げ[犯/はん]の[手/て]がかりって\nなにか[残/のこ]ってるの？",
+    "french": "Poulpardon, tu as un indice\nsur le resquilleur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "それより　[食/く]い[逃/に]げ[犯/はん]の[手/て]がかりよ。\nなにか[覚/おぼ]えてるコトとか　あったら[聞/き]かせて！",
+    "french": "Plutôt, un indice sur le resquilleur !\nSi tu te souviens de quelque chose, dis-le-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "それより　[食/く]い[逃/に]げ[犯/はん]の[手/て]がかりが[欲/ほ]しいな。\n[覚/おぼ]えているコトがあれば　[聞/き]かせてくれないかな？",
+    "french": "Plutôt, j'aimerais un indice sur le resquilleur.\nSi tu te souviens de quelque chose, tu peux nous le dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "それより　[食/く]い[逃/に]げ[犯/はん]の[手/て]がかりだ！\nなにか[覚/おぼ]えてるコトとか　[教/おし]えてくれよ！",
+    "french": "Plutôt, un indice sur le resquilleur !\nDis-nous si tu te souviens de quelque chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "それより　[食/く]い[逃/に]げ[犯/はん]の[手/て]がかりとかさ\nなにかあったら　[教/おし]えてくれない？",
+    "french": "Plutôt, si tu as un indice sur le resquilleur,\ntu peux nous le dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "ええっと　そうですねぇ…。",
+    "french": "Euh, voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "たしか　あの[食/く]い[逃/に]げ[妖怪/ようかい]は\n[牛/うし]みたいな　[蜘蛛/くも]みたいな[妖怪/ようかい]でした。",
+    "french": "Il me semble que ce resquilleur\nressemblait à un taureau… et à une araignée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]と　[蜘蛛/くも]って　[全然/ぜんぜん][違/ちが]う[見/み]た[目/め]だけど…。",
+    "french": "Un taureau et une araignée,\nça n'a rien à voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ごめんなさい！\nどっちにも[似/に]てたので　つい！",
+    "french": "Ah, pardon !\nIl ressemblait aux deux, alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい][C]かぁ…。\nほかにも　なにか[覚/おぼ]えてる？",
+    "french": "Un [CG2]Yo-kai qui ressemble à un taureau et à une araignée[C]…\nTu te souviens d'autre chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]げる[前/まえ]に　メチャクチャでっかい[声/こえ]で[叫/さけ]んでました。\n「[飯/めし]も[食/く]ったし　ひとっ[風呂/ぷろ][浴/あ]びてくるか！」って。",
+    "french": "Avant de s'enfuir, il a crié très, très fort :\n« J'ai bien mangé, je vais aller prendre un bain ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "…で　あっという[間/ま]に　[逃/に]げて[行/い]っちゃいました。",
+    "french": "… Et il s'est enfui en un éclair.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "あんな[大胆/だいたん]な[食/く]い[逃/に]げ　[初/はじ]めて[見/み]たから…\nボク　あっけにとられちゃって…　ううっ…。",
+    "french": "Je n'avais jamais vu quelqu'un partir sans payer aussi effrontément…\nJ'en suis resté bouche bée… Snif…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "『ひとっ[風呂/ぷろ]』　ってことは…\n[CG2]お[風呂屋/ふろや]さん[C]にでも　[行/い]ったのかな？",
+    "french": "« Prendre un bain »…\nIl est peut-être allé aux [CG2]bains publics[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "あっ　そうかもしれませんね！\nこの[街/まち]には　お[風呂屋/ふろや]さんもあったと[思/おも]います。",
+    "french": "Ah, peut-être !\nIl me semble qu'il y a des bains publics dans cette ville.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ。\nそれじゃ　すぐに[見/み]つけられるかもね！",
+    "french": "Je vois.\nAlors on va peut-être vite le trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ。\nそれじゃ　すぐに[見/み]つけられるかも！",
+    "french": "Je vois.\nAlors on va peut-être vite le trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ。\nそれじゃ　すぐに[見/み]つけられるかもね。",
+    "french": "Je vois.\nAlors on va peut-être vite le trouver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ。\nそれじゃ　すぐに[見/み]つけられるかもな！",
+    "french": "Je vois.\nAlors on va peut-être vite le trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "ご[迷惑/めいわく]を　おかけしてすみません。\nボクが　ちゃんとつかまえておけばなぁ…。",
+    "french": "Pardon pour le dérangement.\nSi seulement je l'avais bien retenu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "ゴメンダコは[悪/わる]くないよ！\n[安心/あんしん]して　[待/ま]ってていいからね。",
+    "french": "Ce n'est pas ta faute, Poulpardon !\nAttends-nous tranquillement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "ゴメンダコは[悪/わる]くないって！\n[安心/あんしん]して　[待/ま]ってていいから。",
+    "french": "Ce n'est pas ta faute, Poulpardon !\nAttends-nous tranquillement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "ゴメンダコは[悪/わる]くないから。\n[安心/あんしん]して　[待/ま]っていてよ。",
+    "french": "Ce n'est pas ta faute.\nAttends-nous tranquillement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "ゴメンダコは[悪/わる]くないって！\n[安心/あんしん]して　[待/ま]ってなよ。",
+    "french": "Ce n'est pas ta faute, Poulpardon !\nAttends-nous tranquille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます…！\nそれじゃ　よろしくおねがいします！",
+    "french": "Merci beaucoup… !\nAlors, je compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "…[今/いま]は[他/ほか]にもやる[事/こと]があるし\nまた　[後/あと]にしようかな。",
+    "french": "… Pour l'instant, j'ai autre chose à faire,\nje reviendrai plus tard.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…　なんだかごめんなさい。\nヘンな[話/はなし]　[聞/き]かせちゃいましたね…。",
+    "french": "Ah bon… Pardon.\nJe vous ai raconté une histoire bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3610.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "フゥ～～ッ　[腹/はら]いっぱい[食/く]った[後/あと]の[風呂/ふろ]は\nやっぱ　[最高/さいこう]だなァ～～っ！！",
+    "french": "Haaa ! Un bain après avoir bien mangé,\nil n'y a rien de meilleur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい]…\nゴメンダコが[言/い]ってたの　[牛鬼/ぎゅうき]だったんだ！",
+    "french": "Un Yo-kai qui ressemble à un taureau et à une araignée…\nCelui dont parlait Poulpardon, c'était Mygalnotaure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい]…\nゴメンダコが[言/い]ってたのは　[牛鬼/ぎゅうき]だったのね！",
+    "french": "Un Yo-kai qui ressemble à un taureau et à une araignée…\nCelui dont parlait Poulpardon, c'était Mygalnotaure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい]…\nゴメンダコが[言/い]ってたのって　[牛鬼/ぎゅうき]だったのね！",
+    "french": "Un Yo-kai qui ressemble à un taureau et à une araignée…\nCelui dont parlait Poulpardon, c'était Mygalnotaure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい]…\nゴメンダコが[言/い]ってたのは　[牛鬼/ぎゅうき]だったのか！",
+    "french": "Un Yo-kai qui ressemble à un taureau et à une araignée…\nCelui dont parlait Poulpardon, c'était Mygalnotaure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい]…\nゴメンダコが[言/い]ってたのは　[牛鬼/ぎゅうき]だったんだな！",
+    "french": "Un Yo-kai qui ressemble à un taureau et à une araignée…\nCelui dont parlait Poulpardon, c'était Mygalnotaure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[牛/うし]にも　[蜘蛛/くも]にも[似/に]てる[妖怪/ようかい]…\nゴメンダコが[言/い]ってたのは　[牛鬼/ぎゅうき]だったんだ！",
+    "french": "Un Yo-kai qui ressemble à un taureau et à une araignée…\nCelui dont parlait Poulpardon, c'était Mygalnotaure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[牛鬼/ぎゅうき]！　[定食屋/ていしょくや]さんで[食/く]い[逃/に]げをしたのは\nお[前/まえ]だなっ！！",
+    "french": "Mygalnotaure ! C'est toi qui es parti\nsans payer au petit restaurant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[牛鬼/ぎゅうき]！　[定食屋/ていしょくや]さんで[食/く]い[逃/に]げをしたのは\nあなたでしょっ！？",
+    "french": "Mygalnotaure ! C'est toi qui es parti\nsans payer au petit restaurant !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[牛鬼/ぎゅうき]！　[定食屋/ていしょくや]さんで[食/く]い[逃/に]げをしたのは\nアンタってワケね！！",
+    "french": "Mygalnotaure ! C'est donc toi qui es parti\nsans payer au petit restaurant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[牛鬼/ぎゅうき]…　[定食屋/ていしょくや]さんで[食/く]い[逃/に]げをしたのは　[君/きみ]だね！",
+    "french": "Mygalnotaure… C'est toi qui es parti\nsans payer au petit restaurant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[牛鬼/ぎゅうき]！　[定食屋/ていしょくや]さんで[食/く]い[逃/に]げをしたのは\nお[前/まえ]だろっ！！",
+    "french": "Mygalnotaure ! C'est toi qui es parti\nsans payer au petit restaurant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げ…？\nヘッ　そういや　そんなコトもしたなぁ！",
+    "french": "Parti sans payer… ?\nHé, c'est vrai que j'ai fait ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "で　それがどうかしたのかよ？\n[用/よう]がなきゃ　オレは[帰/かえ]るぜ。",
+    "french": "Et alors, qu'est-ce que ça peut faire ?\nSi vous voulez rien, je rentre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　[開/ひら]き[直/なお]んないでよ！\nちゃんとお[店/みせ]に[戻/もど]って　お[金/かね]を[払/はら]いなよ！",
+    "french": "Non, non, ne joue pas les innocents !\nRetourne au restaurant et paie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "わたし　あなたをつかまえにきたの！\nちゃんとお[店/みせ]に[戻/もど]って　お[金/かね]を[払/はら]って！",
+    "french": "Je suis venue t'attraper !\nRetourne au restaurant et paie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　[開/ひら]き[直/なお]んないでよ！\nちゃんとお[店/みせ]に[戻/もど]って　お[金/かね]を[払/はら]いなさい！",
+    "french": "Hé, ne joue pas les innocents !\nRetourne au restaurant et paie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "いや　[君/きみ]を[止/と]めるために[来/き]たんだ。\n[牛鬼/ぎゅうき]　お[店/みせ]に[戻/もど]って　お[金/かね]を[払/はら]いなよ。",
+    "french": "Non, je suis venu t'arrêter.\nMygalnotaure, retourne au restaurant et paie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いや　お[前/まえ]を[止/と]めるために[来/き]たんだって！\nちゃんとお[店/みせ]に[戻/もど]って　お[金/かね]を[払/はら]えよ！",
+    "french": "Non, je suis venu t'arrêter !\nRetourne au restaurant et paie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[開/ひら]き[直/なお]っても　ごまかされないぞ！\nちゃんとお[店/みせ]に[戻/もど]って　お[金/かね]を[払/はら]いなよ！",
+    "french": "Jouer les innocents ne marchera pas !\nRetourne au restaurant et paie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "なんだオメェ　[定食屋/ていしょくや]の[用心棒/ようじんぼう]ってか？\nまっ　なんでもいい　オレァ[気分/きぶん]がいいからよ！",
+    "french": "Quoi, t'es le garde du corps du restaurant ?\nBah, peu importe, je suis de bonne humeur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[風呂/ふろ]に[入/はい]って　サッパリしたところだし\nここらで[運動/うんどう]っていうのも　[悪/わる]かねぇぜ！！",
+    "french": "Je viens de prendre un bain, je suis tout propre,\nun peu d'exercice ne me ferait pas de mal !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]うんだったら　かかってこいや！\nいつでも　[相手/あいて]してやるぜぇ…！",
+    "french": "Si tu veux te battre, viens !\nJe t'affronte quand tu veux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3620.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "よう　[定食屋/ていしょくや]の[用心棒/ようじんぼう]！\nオレにやられる[準備/じゅんび]はできたみてぇだな！<SEL0001/0/1>",
+    "french": "Hé, le garde du corps du restaurant !\nT'as l'air prêt à te faire battre !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[用心棒/ようじんぼう]じゃなくて　[妖怪探偵団/ようかいたんていだん]だっ！",
+    "french": "Pas garde du corps, détective Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[用心棒/ようじんぼう]じゃなくて　[妖怪探偵団/ようかいたんていだん]っ！",
+    "french": "Pas garde du corps, détective Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[用心棒/ようじんぼう]じゃなくて　[妖怪探偵団/ようかいたんていだん]なんですけどっ！",
+    "french": "Pas garde du corps, détective Yo-kai, je te signale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[用心棒/ようじんぼう]じゃなくて　[妖怪探偵団/ようかいたんていだん]だけどね…。",
+    "french": "Pas garde du corps, détective Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[用心棒/ようじんぼう]じゃなくて　[妖怪探偵団/ようかいたんていだん]だっつーの！",
+    "french": "Pas garde du corps, détective Yo-kai, je te dis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "オレたちが[勝/か]ったら\n[食/く]い[逃/に]げのコト　[謝/あやま]りに[行/い]ってもらうからね！",
+    "french": "Si on gagne,\ntu iras t'excuser d'être parti sans payer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "わたしたちが[勝/か]ったら\n[食/く]い[逃/に]げのコト　[謝/あやま]りに[行/い]ってもらうわよ！",
+    "french": "Si on gagne,\ntu iras t'excuser d'être parti sans payer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちがアンタに[勝/か]ったら\n[食/く]い[逃/に]げのコト　[謝/あやま]りに[行/い]ってもらうから！",
+    "french": "Si on te bat,\ntu iras t'excuser d'être parti sans payer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]らが[勝/か]ったら\n[食/く]い[逃/に]げのコト　[謝/あやま]りに[行/い]ってもらうよ！",
+    "french": "Si on gagne,\ntu iras t'excuser d'être parti sans payer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "オレたちが[勝/か]ったら\n[食/く]い[逃/に]げのコト　[謝/あやま]りに[行/い]ってもらうぞ！！",
+    "french": "Si on gagne,\ntu iras t'excuser d'être parti sans payer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "オレたちが[勝/か]ったら\n[食/く]い[逃/に]げのコト　[謝/あやま]りに[行/い]ってもらうからな！！",
+    "french": "Si on gagne,\ntu iras t'excuser d'être parti sans payer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "やれるもんなら　やってみろ！\n[風呂/ふろ][上/あ]がりの[牛鬼様/ぎゅうきさま]が　[相手/あいて]になってやらあ！",
+    "french": "Essaie donc, si tu peux !\nLe grand Mygalnotaure sortant du bain va t'affronter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ケッ…　[湯冷/ゆざ]めしちまうじゃねーか。\n[戦/たたか]うなら　はやくしやがれってんだ。",
+    "french": "Pfff… Je vais attraper froid.\nSi tu veux te battre, dépêche-toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "あんなに　しょぼくれちゃって\nかわいそうなヤツだなぁ…。",
+    "french": "Il était tellement abattu…\nLe pauvre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げ[犯/はん]を[見/み]つけたら\nちょっとは[元気/げんき]になるかなぁ。",
+    "french": "Si on trouve le resquilleur,\nil retrouvera peut-être un peu le moral.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_3810.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

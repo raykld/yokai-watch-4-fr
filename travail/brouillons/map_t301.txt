@@ -1,0 +1,203 @@
+# Carte t301 (Granval du Passé) — dialogues de PNJ, cache-cache de M. Wictotum
+# タエ = Colette ; 臼田 = M. Wictotum (tic : ウッス = -ouss) ; おタマ = Tamako ; タマモ = Scolo-pendre
+# 青龍 / 蒼龍 = Dragô ; ヤミキュウビ = Obskyurbi ; キュウビ = Kyubi ; よろず屋 = bazar ; シベリア = gâteau Siberia
+
+@map/t301_npc_text
+0 Comment faire pour devenir encore\nplus ami avec les Yo-kai ?
+1 Merci beaucoup de m'avoir aidée !\nJ'attends tes conseils… !
+2 Merci de t'être entraîné avec moi !\nJ'ai l'impression d'être un peu plus forte !
+3 Dis… si tu vois <NAME_SHIN_8888>,\ntu peux lui dire que je l'appelais… ?
+4 Hé hé… J'ai un truc à lui donner…\nJe compte sur toi !
+5 Hein ? D'où il vient, ce vélo ?
+6 Hm ? D'où il vient, ce vélo ?
+7 C'est le vélo de <NAME_SHIN_8888> !\nJe me suis dit qu'il en aurait peut-être besoin !
+8 Ah, c'est un beau vélo !
+9 Ah, c'est un beau vélo.
+10 Ah, c'est un beau vélo, dis donc !
+11 Tu peux dire à <NAME_SHIN_8888>\nque je lui ai préparé son vélo ?
+12 Un antirouille pour vélo…\nJ'espère qu'on en vend au [CR2]bazar[C]…
+13 La rouille sur un vélo, c'est dur à enlever.\nIl n'y a pas un moyen facile de la retirer ?
+14 Il faut que <NAME_SHIN_8888>\nprenne plus soin de son vélo !
+15 Sinon, il faudra encore\nle faire tout gluer !
+16 Colette prépare un vélo\npour <NAME_SHIN_8888>, on dirait.
+17 Franchement… Elle est un peu trop protectrice, elle aussi.
+18 On dirait que le vélo remarche !
+19 Il faudra bien l'entretenir pour qu'il ne rouille plus.\nSinon, qui sait ce qu'on lui fera la prochaine fois…
+20 Et voilà ♪ Que le joyeux cache-cache commence, ouss !
+21 Les imposteurs, démasquez-les\ntous en faisant une [CR2]recherche[C] !
+22 Ils vous donneront peut-être\nun objet !
+23 De temps en temps, ce genre de jeu, c'est bien, non ?
+24 Un peu d'exercice, c'est bon pour la santé du corps,\nmais aussi pour celle de l'esprit.
+25 Ces temps-ci, je m'ennuie ferme au manoir…\nMoi aussi, je veux jouer à cache-cache, ouss !
+26 À rester planté là,\non va geler de froid…
+27 Je vais faire un petit jogging pour me réchauffer… !
+28 Pourquoi je peux voir les Yo-kai… ?\nHé hé hé… C'est que…
+29 Ce serait mieux de demander au vrai !\nMoi, je suis un imposteur, ouss !
+30 C'est une ville paisible et agréable, non ?
+31 Vivre en sentant le temps s'écouler tranquillement,\nça a du charme, j'adore ça, ouss.
+32 Oh, oh ?\nOn dirait que vous avez du mal.
+33 Alors, je vous donne un indice, ouss !\nRegardez la mini-carte.
+34 Il n'y a pas quelqu'un dans un endroit louche ?\nCette silhouette, ce serait peut-être… !
+35 …… Pas encore. Je ne suis pas encore démasqué.
+36 Ça alors !! Vous m'avez trouvé !!
+37 …………Je rigole. C'était un imposteur.\nDésolé d'être à un endroit aussi trompeur.
+38 Ce sanctuaire serait un haut lieu d'énergie\ntrès populaire chez les Yo-kai, ouss.
+39 … Il y aurait aussi un Yo-kai pénible\nqui emporte les offrandes sans permission…
+40 Aaah ♪ Comme le courant de la rivière ♪
+41 Eh bien, face à la nature,\non a envie de chanter, ouss !
+42 Eh bien, j'ai bien fait d'oser voyager dans le temps.\nOn ne vit pas ce genre d'expérience tous les jours.
+43 La prochaine fois, j'irai peut-être à l'époque des dinosaures.\nJe veux faire de l'art avec des os de dinosaure !
+44 Je… j'aurais voyagé dans le temps… ?\nDis… qu'est-ce que je vais faire maintenant… ?!
+45 Ah, je me rappelle que j'ai des bonbons gélifiés dans ma poche !\nCoup de bol ! J'ai une chance folle !
+46 … Hein, vous me regardez ?\nNon, non, impossible…
+47 Voici un super indice, ouss !
+48 Vous avez vérifié derrière les bâtiments\net dans les endroits étroits ?
+49 Si vous ne l'avez pas encore fait,\nvérifiez tout de suite, ouss !
+50 Ce couple de la rencontre arrangée fait plaisir à voir.\nJe suis ravi d'avoir pu les aider.
+53 Au cas où tu ne le saurais pas…\nle ginseng, ce n'est pas la même chose que la carotte, hein ?
+54 … Hein, je le dis trop tard ?\nHa ha, sorry, sorry ☆
+55 La fille du primeur… elle est plus joyeuse\net plus belle qu'avant que je l'envoûte.
+56 Mon envoûtement a peut-être plus d'effet beauté\nque le ginseng !?
+59 Je range mes canettes de shiruko\net je vous rejoins !
+60 Partez devant !
+61 Humains… Fendez les ténèbres de vos propres mains\net saisissez le rayon de lumière qui s'y glisse… !
+62 Laissons Obskyurbi de côté…\nIl faut aller à la prochaine destination…
+63 Il me semble que [CG2]Kyubi[C] est\nà [CR2]l'école élémentaire, la nuit[C], non ?
+64 Il me semble que [CG2]Kyubi[C] est\nà [CR2]l'école élémentaire, la nuit[C], non ?
+65 J'attends…\nle porteur du « Zéro » qui cherche la puissance…
+66 Notre maître nous donne du souci.\nVenir ici sur un coup de tête…
+67 Notre maître est fort, malgré les apparences.\nBien plus fort que nous.
+68 Maître, qu'est-ce qui vous arrive ?!\nVous allez faire quelque chose ici ?
+69 Ce gamin, <NAME_AKINORI_8>, n'est pas encore là ?\nJe vais le dévorer, lui et Dragô…
+70 Le pouvoir de Dragô… Montre-moi que tu l'utilises à bon escient.\nLe pouvoir de la bête mythique est lié à ton cœur.
+71 Enfant des hommes, prends soin de Dragô…
+72 Je t'ai eu !
+73 Comme tu vois, il y a des imposteurs partout en ville,\nalors fais des recherches pour le trouver !
+74 Donc, voici un lot de consolation !
+77 Magnifiiique !!\n… Je plaisante.
+78 Tiens, voilà un lot de consolation !
+79 Le vrai M. Wictotum ne se cacherait pas\ndans un endroit aussi difficile !
+80 Si vraiment tu ne le trouves pas,\nregarder la mini-carte, c'est une solution.
+81 Brrr… ! Le costume d'avant était chaud,\nmais là, je suis en pagne, il fait trop froid !!
+82 Oh là, c'est déjà fini.
+83 Ah, il m'en reste, je te le donne.
+84 Il paraît que c'est bien de manger\nune banane quand on fait du jogging.
+85 C'est une astuce de M. Wictotum.
+86 Hmm, ça m'intrigue…\nPourquoi M. Wictotum peut voir les Yo-kai ?
+87 … D'ailleurs, cet homme,\nest-ce que c'est vraiment un humain ?
+88 … On arrête de parler de ça ! Tiens, voilà !
+89 Il y a des choses en ce monde\nauxquelles il vaut mieux ne pas toucher…
+90 Elle est bien, cette ville, hein ?\nComment dire, elle a du caractère.
+91 J'ai envie de découvrir\nplus de facettes de cette ville.
+92 Par exemple, quand elle devient un champ de bataille !
+93 Eh bien, t'es fort !
+94 Ah, ce que j'ai dit tout à l'heure, c'était une blague, une blague !
+95 M. Wictotum a dit : « Mettons un peu de piment de temps en temps »,\nalors j'étais là pour m'occuper des combats.
+96 En vrai, je suis pas très doué pour les combats, moi.
+97 Ohhh, je voulais rester encore un peu sous cette forme…\nCette forme me met à l'aise, je sais pas pourquoi.
+98 Ouah ! Repéré !\nJe croyais être parfaitement caché !
+99 Bon sang ! T'es doué !\nTiens, prends ça !
+100 Me trouver là,\nt'as l'œil !
+101 Hein, c'était super louche… ?\nAïe aïe aïe……
+102 Le vrai n'est pas ici !\nTiens, voilà un lot de consolation !
+103 C'est chez quelqu'un, alors j'avais peur\nde me faire gronder à tout moment !
+104 Merci de m'avoir trouvé, ça m'a sauvé.
+105 Hé ! Il y avait ça\nen offrande dans ce sanctuaire !
+106 Tiens ! Je t'en donne aussi !\nVite, mets-le dans ta poche !
+107 Hm ? Mais en fait, c'est quoi ce truc ?\nC'est vraiment une offrande… ?
+108 Allez, allez ! On va commencer\nà chercher sérieusement !
+109 Je te donne ça, alors courage !
+110 Il n'y a pas tant de cachettes que ça dans cette ville…\nOn peut se cacher là, et là, et là…
+111 Argh ! Comment tu m'as démasqué !!
+112 Je te donne ça, alors laisse-moi tranquille !
+113 Où est M. Wictotum ?\nMoi non plus, je ne sais pas où il se cache.
+114 Arghhh ! Comment tu m'as démasqué !!
+115 Puisque c'est comme ça, place à la force !
+116 Hiii, t'es fort !\nMoi qui perds !
+117 Puisque c'est comme ça, trouve M. Wictotum\ncoûte que coûte !
+118 Oh là ! Je suis repéré !\nBon, je suis un imposteur, cela dit… !
+119 Tiens, voilà un lot de consolation !\nPrends-le !
+120 C'est drôle, je me sens bien là-dedans…
+121 Hein ? Ma façon de parler ne redevient pas normale, ouss… !
+130 … On va dans le futur, c'est ça ?\nOn saura peut-être pourquoi la Yo-kai Watch ne marche pas…
+140 Oh, tu es un ami de <NAME_SHIN_8888>.\nMerci de jouer toujours avec lui.
+141 Bonjour, <NAME_SHIN_8888>.\nPourquoi ne pas manger tranquillement des gâteaux fourrés avec tout le monde ?
+142 S'il est si joyeux tous les jours,\nc'est sûrement grâce à vous.
+143 Les gâteaux fourrés de Tamako sont délicieux.\nTes amis vont sûrement adorer.
+144 Oh, <NAME_SHIN_8888>, te voilà.\nTu es allé jouer avec tes amis ?
+145 … Qu'est-ce qu'il y a ? Tu as l'air sur le point de pleurer.\nTu t'es disputé avec quelqu'un ?
+146 Maman… !!\nTu es vraiment revenue… !
+147 Revenue ? Mais je suis là depuis toujours.\n<NAME_SHIN_8888>, tu as fait un mauvais rêve ?
+148 (Ah oui… Maman ne se souvient pas\nde quand elle était une âme…)<no_lip_sync>
+149 Allez, maman doit travailler, à tout à l'heure.\nSois gentil avec tes amis !
+150 Mais dis-moi, tu es sûr que ça va, habillé comme ça ?\nSi tu as un souci, je peux t'aider.
+151 Allez, allez, mets vite quelque chose !\nSi tu attrapes froid, il sera trop tard !
+152 Oh là là, c'est génial !\nOn regarde quoi, on regarde quoi ?!
+153 C'est vraiment comme un rêve !\nDes images en couleurs !
+154 Mon petit n'arrive plus trop à dormir ces temps-ci.\nIl a peur d'aller se coucher le soir.
+155 Le manque de sommeil, ce n'est pas bon pour la santé…\nJ'aimerais bien l'aider…
+158 Les voisins m'ont dit que les chats errants\nse faufilent souvent dans les maisons du coin.
+159 Quelqu'un a senti un poids sur sa couette la nuit…\net a entendu un chat ronfler.
+160 Le fantôme qui envoûtait mon petit,\nc'était peut-être un chat !
+161 Dis… Quand tu es dans ton lit la nuit,\nça t'arrive de sentir ton corps tout lourd… ?
+162 Moi, ça m'arrive souvent…\nC'est un coup de fantôme, tu crois…
+163 Être réveillé sans pouvoir bouger,\nje suis sûr que c'est la faute d'un fantôme.
+164 Je n'étais pas sage,\nalors un fantôme m'a envoûté… ?
+168 Mes amis racontent des histoires qui font peur…\nJe ne vais plus arriver à dormir la nuit…
+169 Mon ami s'inquiète d'être\nenvoûté par un fantôme.
+170 Les… les fan… fan-fan-fantômes,\nça n'existe pas, hein ?!
+171 Ouin, à force d'entendre parler de fantômes,\nmoi aussi, j'ai peur la nuit, je n'arrive plus à dormir.
+173 Bonjour.\nJ'attends le retour de mon adorable petit-fils.
+174 J'ai un peu froid…\nmais je m'inquiète pour mon petit-fils, alors j'attends dehors.
+175 Va voir si le Yo-kai qui vit au bord de la rivière\nne lui fait pas de misères.
+176 Ce doit être au bord de la rivière tout près,\nce n'est pas loin.
+177 Le Yo-kai dont on parle ne vivait pas au bord de la rivière ?\nAh, me voilà rassurée !
+178 Après tout, c'est mon adorable petit-fils.\nS'il vivait vraiment là, il l'aurait forcément enlevé !
+179 Euh… Le vent est agréable…\nNon, pardon… je dis des bêtises…
+180 Je… je ne sais pas du tout parler aux gens…\nUne rencontre arrangée, ce n'est pas pour moi…
+182 J'arrive peut-être un peu mieux à parler aux femmes… ?
+183 Je parle comme au travail,\nmais j'arrive à discuter de plein de choses avec elle.
+184 J'aimerais vite pouvoir parler sans être stressé.\nC'est une femme bien trop merveilleuse pour moi.
+189 Hi hi, il était juste si nerveux\nqu'il n'arrivait plus à parler.
+190 J'ai l'impression de le comprendre peu à peu…\nHi hi, ça me fait plaisir.
+191 La boutique est fermée pour l'instant…\nPour des raisons personnelles, désolé…
+192 Haa… Ma fille est une très gentille fille…\nElle ne ferait jamais une chose aussi bizarre…
+197 Oh, c'est toi !\nMerci d'avoir levé la malédiction de ma fille.
+198 Depuis, ma fille m'a dit qu'elle voulait reprendre la boutique.\nElle fait tout le travail.
+199 Elle qui était si timide devant les gens…\nJe ne savais pas qu'elle voulait reprendre la boutique…
+200 Ils sont bons, les gâteaux fourrés d'ici.\nJ'en mangerais tous les jours.
+201 M. Wictotum vient toujours ici\nacheter une montagne de pâte de haricots, rien que ça.
+203 Quelle farce je vais faire aujourd'hui ?
+204 M. Wictotum était là il y a un instant,\nmais [CR2]je l'ai perdu de vue par ici.[C]
+205 Pourtant, je le suivais bien…\nOù est passé M. Wictotum ?
+206 Ce [CG2]truc tout mou[C], là.
+207 Plein d'autres gens en ont reçu à part moi,\nmais personne ne se souvient du visage de celui qui le donnait.
+208 Mais ils disent tous qu'ils l'ont reçu\n[CR2]la nuit, dans la rue près de la laiterie[C].
+209 C'est peut-être un coup de Yo-kai.\nAllons voir [CR2]la rue près de la laiterie, la nuit[C].
+210 Haa… Qu'il est beau…
+211 Je vous attendrai toujours !
+214 Je viendrai te chercher, c'est promis.\nAu revoir, pour un temps.
+215 Pfiou, ça réchauffe jusqu'aux os.\nLe corps et le cœur, tout chaud !
+216 Ah, c'est sucré, c'est chaud, c'est bon ♪\nÇa m'a mis un peu de bonheur au cœur ♪
+217 C'est bon, ce truc ! J'en veux encore… !\nAh, mais mon argent de poche… Bon sang !
+218 C'est bon… Ça me rappelle le shiruko de ma mère.\nLa prochaine fois que je rentre, je lui en demanderai ?
+219 Hm… Pas mal du tout.\nC'est bon…
+237 Oh, un client à cette heure-ci.\nJ'allais fermer, mais tu veux acheter quelque chose ?<SEL5000/0/2>
+238 Bon, autre chose ?<SEL5000/0/2>
+239 Au fait, j'ai croisé la grand-mère de la pharmacie.\nElle veille tard aujourd'hui, paraît-il.
+240 Si tu as besoin de médicaments ou de plantes,\nva voir chez la grand-mère.
+245 Ah, c'est vous.\nBienvenue, un gâteau fourré ?<SEL5001/0/1>
+246 Voilà.\nMerci beaucoup.
+247 Il te faut autre chose… ?<SEL5001/0/1>
+248 Voilà, merci !\nPortez-vous bien !
+249 Argh, c'est… c'est vous… !\nQuoi, vous venez m'achever ?!
+250 Hein ? Ce serait… Scolo-pendre ?\nTu vises encore les âmes humaines… ?!
+251 Non, non… ! « Cet être » a disparu,\nje n'ai plus besoin de récolter d'âmes humaines…
+252 Et puis, en me faisant dévorer l'âme, j'ai compris…\nce qu'est une souffrance éternelle à laquelle on ne peut échapper.
+253 C'étaient des ordres, mais… pardon.\nJe ne compte plus prendre d'âmes humaines.
+254 Cette boutique de gâteaux fourrés, c'était juste un passe-temps.\nPassez de temps en temps, vous aussi.
+255 Ça ne compense pas grand-chose…\nmais goûtez-les si vous voulez.
+260 Bonjour ! Un bon gâteau Siberia, ça vous dit ?<SEL5001/0/1>
+
+@map/t301ark_npc_text
+0 M. Wictotum a dit qu'il [CR2]retournait au manoir[C], nari.\nSi tu y vas maintenant, tu devrais le voir, nari.

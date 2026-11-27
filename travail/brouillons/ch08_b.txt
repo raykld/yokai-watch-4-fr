@@ -1,0 +1,111 @@
+# Chapitre 8 — Mavrilyos, Sakami provoque <NATSUME>, réveil de la princesse (ev08_0500 à ev08_1000)
+# 空亡 = Mavrilyos ; ケースケ = Nolan ; おうぎ公園 = parc Ovale
+
+@ev08_0500
+0 Oh, <NAME_AKINORI_8>, te voilà revenu.\n… Alors, tu as le parchemin des Arihoshi ?
+1 Ouais, nickel !\nVoilà le parchemin qu'on nous a confié !
+2 Oh, voyons voir…\nHmm hmm hmm hmm…
+3 Ça… Ça alors… !!
+4 D'après ce parchemin, le « soleil noir » est un Yo-kai\ndont parlent les sorciers depuis des temps anciens…
+5 Ce Yo-kai se nomme [CR2]Mavrilyos[C].\nUn être maléfique né de la haine.
+6 Mavrilyos… C'est donc lui, le « soleil noir »\nqui apparaît dans mon rêve…
+7 Oui. Il profite de la rancœur et de la tristesse enfouies au fond des cœurs\npour égarer l'esprit des gens et les dominer…
+8 Égarer l'esprit…
+9 Alors c'était vraiment un Yo-kai…\nProfiter de la rancœur et de la tristesse, quel lâche !
+10 … Et autrefois, Mavrilyos aurait manipulé de nombreux Yo-kai\net mené le monde des Yo-kai au bord de la destruction…
+11 Quoi ?! Le monde des Yo-kai… ?!
+12 Oui… Mais d'après le parchemin, Mavrilyos aurait ensuite\nvu son pouvoir maléfique scellé…
+13 Ah, ouf !\nAlors maintenant, tout va bien, c'est ça ?
+14 Hmm ! Non, attendez… !\nIl semble y avoir une suite.
+15 Hé, ne me dis pas que c'est une mauvaise nouvelle… ?
+16 Si, justement… Mavrilyos pourrait bien\nressusciter dans un avenir proche…
+17 QUOIIII ?!
+18 Pourquoi ?! Il a été scellé, non ?\nEt s'il ressuscite, qu'est-ce qui va se passer ?!
+19 Le monde sera englouti par toutes les rancœurs\net toutes les haines… et par le désespoir…
+20 Non ! Qu'est-ce qu'on peut faire ?!
+21 … Hélas, ce parchemin ne dit pas\ncomment l'en empêcher.
+22 … C'est peut-être de ça que parlait\nle roi Ananta, non ?
+23 <NAME_TOUMA_888>, comment ça ?
+24 Il a dit : « Seuls les détectives Yo-kai\net les porteurs de Watch légendaires peuvent sauver le monde. »
+25 Si les porteurs de Watch ont été réunis,\nc'est peut-être parce que Mavrilyos veut ressusciter.
+26 Pour… sauver le monde.
+27 … Il est vrai qu'on dit que la Yo-kai Watch\na déjà résolu de nombreuses crises.
+28 Peut-être que là où vous mèneront vos Yo-kai Watch,\nvous trouverez le moyen d'empêcher le retour de Mavrilyos.
+29 Oh ! Là où mènera la Yo-kai Watch… !!
+30 … N'empêche…\nOn ne peut rien faire tout de suite, au final.
+31 Mais la folie des Yo-kai, ces derniers temps,\nc'est l'un des effets de Mavrilyos, c'est ça ?
+32 Oui, c'est très probable.\nPour l'instant, il faut suivre les affaires étranges et récolter des infos.
+33 Oui, c'est vrai.\nPour aujourd'hui, on se sépare.
+34 Je vais voir s'il se passe quelque chose d'anormal, moi aussi.\nBon, à demain !
+
+@ev08_0600
+0 …… Princesse ! Vous allez bien ?!
+1 Fuy… vite ! … n'est plus… !!
+2 …n…on ! …a…aque !!
+3 Je… ne peux pas fuir !
+4 Celui-là… Il faut vaincre le soleil noir !!
+
+@ev08_0650
+0 Encore… le rêve du « soleil noir »…
+
+@ev08_0670
+0 Le « soleil noir »… Mavrilyos…
+1 Ça… je crois vraiment que ce n'est pas qu'un rêve…\nEst-ce que c'est… la réalité… ?
+2 Un château en flammes… Où est-ce ?\nCet endroit… j'ai l'impression de le connaître…
+3 Tu veux savoir ? Ce que cache ton rêve…
+4 Sa… Sakami… !?\nQu'est-ce que tu fais là ?
+5 Hé hé, trouver ta maison, c'est facile.\nOn est dans la même classe, non ?
+6 Tu ne veux pas savoir ce que signifie ce rêve ?\nSi tu veux savoir, viens seule au [CR2]parc Ovale[C].
+7 Hein ? At… Attends… !
+8 Comment il est au courant pour mon rêve… ?
+9 Bon… il est parti…
+10 Il sait vraiment… ce que cache mon rêve… ?
+11 Sakami… S'il est Sodartha…\nil sait peut-être quelque chose sur Mavrilyos.
+12 Le [CR2]parc Ovale[C]… c'est ça.
+
+@ev08_0700
+0 … Tu es venue.
+1 Oui… Ça me tracassait trop…
+2 Ce que cache ce rêve… Tu le sais vraiment ?\nSi tu sais quelque chose, Sakami, dis-le-moi.
+3 À qui est cette voix… ?\nEt cet endroit, c'est où… ?
+4 … Dans ton rêve, tu combats une créature sinistre\ndans un château en flammes, n'est-ce pas ?
+5 Cet adversaire, c'est [CR2]Mavrilyos[C]…\nDans ton rêve, on l'appelle peut-être le « soleil noir ».
+6 Tu connais bien Mavrilyos… !\nComment tu sais tout ça, Sakami ?!
+7 C'est donc bien… ça.
+8 Hé hé hé…\nHAHAHAHAHA !!
+9 Sa… Sakami… ?
+10 Tu veux savoir ce que cache ton rêve, non ?
+11 Alors montre-moi ton véritable pouvoir !
+12 Je te dirai tout… !\nAllez, on commence !!
+
+@ev08_0800
+0 Ce n'est pas encore assez…
+1 Il serait temps de te battre sérieusement.
+2 Si tu ne te bats pas pour de vrai,\ntu ne pourras pas me battre, tu sais ?
+3 Je ne suis pas venue pour me battre contre toi !
+4 Je veux juste que tu me dises ce que cache ce rêve\nque je fais sans arrêt… ce que je suis.
+5 Je te l'ai dit : si tu me bats,\nje te dirai tout.
+6 Si tu ne te bats pas sérieusement, alors moi aussi…
+7 … Grande sœur ?
+8 …… ! Nolan !\nQu'est-ce que tu fais ici ?!
+9 Lui… !
+10 Puisque tu refuses de te battre sérieusement…
+
+@ev08_0900
+0 Et voilà…
+1 Alors ?!
+2 Nolan !
+3 Je le savais… !
+4 Hein… grande… sœur… ?
+
+@ev08_1000
+0 C'était donc bien vous… !
+1 Notre… princesse du clan des onis !
+2 Sodartha…\nTiens, un descendant de mon clan des onis.
+3 Oui. Pardonnez-moi toutes mes insolences.\nTout cela était pour votre éveil…
+4 … Pour m'éveiller, tu as voulu\nsacrifier ce garçon ?
+5 Princesse… Tant que vous êtes là,\nun humain de ce genre…!
+6 … Tiens donc, « un humain de ce genre » ?
+7 N… Non, ce n'est pas ce que…!
+8 Sodartha…\nTu as osé lever la main sur ce garçon…
+9 Tu vas le payer de ta personne… !

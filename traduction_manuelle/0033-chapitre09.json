@@ -1,0 +1,838 @@
+[
+  {
+    "source": "さあ[観念/かんねん]しろ　[紫炎/しえん]！！\nみんなの[魂/たましい]を[返/かえ]すんだ！！",
+    "french": "Rends-toi, Lux !!\nRends les âmes de tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ…　この[程度/ていど]で…\n[私/わたし]は[負/ま]けぬっ…！！",
+    "french": "Pas encore… Ce n'est pas assez…\npour me vaincre… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "う…　グ…　グオオオオオオッ！！",
+    "french": "Ngh… Gr… GROOOOOOAAAH !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なっ　なんなのあれ…！！",
+    "french": "Qu… Qu'est-ce que c'est que ça… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]よ…！！\nとうとう[憎/にく]しみに[飲/の]まれてしまったか…！",
+    "french": "Lux… !!\nTu as fini par être englouti par la haine… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎様/しえんさま]の[身/み]から　あふれ[出/で]ているのは\n[人間/にんげん]や[妖怪/ようかい]の　[恨/うら]みや[絶望/ぜつぼう]に[満/み]ちた[魂/たましい]…",
+    "french": "Ce qui déborde du corps du seigneur Lux,\nce sont des âmes humaines et Yo-kai pleines de rancœur et de désespoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そのようなモノを　『[力/ちから]』として[利用/りよう]したせいで\n[今度/こんど]は[紫炎様自身/しえんさまじしん]の[魂/たましい]が　[飲/の]み[込/こ]まれたのだ…。",
+    "french": "À force d'utiliser de telles choses comme « force »,\nc'est maintenant l'âme du seigneur Lux elle-même qui a été engloutie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　[母/かあ]ちゃんや\nイツキの[姉/ねえ]ちゃんの[魂/たましい]は…！！",
+    "french": "Alors l'âme de ma mère,\net celle de la sœur de Daniel… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[憎悪/ぞうお]の[渦/うず]の[中/なか]で　[他/ほか]の[霊魂/れいこん]と[入/い]り[混/ま]じり…\n[死/し]よりも[耐/た]え[難/がた]い[苦/くる]しみに　むしばまれている…。",
+    "french": "Dans ce tourbillon de haine, elles se mêlent aux autres âmes…\nrongées par une souffrance pire que la mort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　ここまで[来/き]たってのに…\nなんでこんなことに　なっちまったんだよ！？",
+    "french": "Non… On est arrivés jusqu'ici…\nPourquoi ça finit comme ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[姉/ねえ]ちゃん！　オレは　どうしたらいいんだ…！！",
+    "french": "Grande sœur ! Qu'est-ce que je dois faire… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…　そしてイツキよ…\nああなった[以上/いじょう]　[囚/とら]われた[魂/たましい]を[救/すく]う[方法/ほうほう]はひとつだけ。",
+    "french": "<NAME_SHIN_8888>… et Daniel…\nMaintenant, il n'y a qu'un moyen de sauver les âmes prisonnières.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]の[中/なか]に[眠/ねむ]る『[良/よ]き[心/こころ]』を[呼/よ]び[覚/さ]ますこと…\nそうしなくては　[他/ほか]の[者/もの]の[魂/たましい]は[解放/かいほう]されぬ。",
+    "french": "Réveiller le « bon cœur » qui dort en Lux…\nSans cela, les âmes des autres ne seront pas libérées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "しかし[大王様/だいおうさま]…　あの[憎悪/ぞうお]の[渦/うず]は\nどんな[生命/せいめい]も　[飲/の]み[込/こ]んでしまうでしょう…。",
+    "french": "Mais Votre Majesté… ce tourbillon de haine\nengloutirait n'importe quel être vivant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なあ…　それなら　[死/し]んでるオレならどうなんだ？",
+    "french": "Dites… Et moi, qui suis déjà mort ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…　この[者/もの]の[魂/たましい]は　ククリ[姫/ひめ]の[与/あた]えた[物/もの]。\n[普通/ふつう]の[生命/せいめい]が[持/も]つ[魂/たましい]とは　まったく[異質/いしつ]の[存在/そんざい]です。",
+    "french": "Je vois… L'âme de ce garçon lui a été donnée par la Princesse Clover.\nC'est une existence totalement différente de l'âme d'un être vivant ordinaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "『[人間/にんげん]』でも『[妖怪/ようかい]』でもない　[不安定/ふあんてい]な[存在/そんざい]ならば\n[憎悪/ぞうお]に[溶/と]けることなく　[動/うご]くこともできるでしょう…。",
+    "french": "Une existence instable, ni « humaine » ni « Yo-kai »,\npourrait se mouvoir sans se dissoudre dans la haine…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "だったら　オレがあの[中/なか]に[入/はい]って\n[紫炎/しえん]のヤツを　[叩/たた]き[起/お]こしてやる！！",
+    "french": "Alors je vais entrer là-dedans\net réveiller ce Lux à coups de poing !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "イツキ！　[何/なに]を[言/い]ってるんだ！\n[死/し]んでるからって　そんなこと…！！",
+    "french": "Daniel ! Qu'est-ce que tu racontes ?!\nCe n'est pas parce que tu es mort que tu peux…!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "いや…　『[神/ジン]』の[魔導鏡/まどうきょう]を[持/も]つお[前/まえ]ならば\nその[輝/かがや]きで[紫炎様/しえんさま]を　[照/て]らしだせるかもしれぬ…。",
+    "french": "Non… Toi qui portes le miroir « Jin »,\ntu pourrais peut-être illuminer le seigneur Lux de son éclat…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "しかし　イツキよ…。\n[失敗/しっぱい]すれば　お[前/まえ]は[憎悪/ぞうお]の[中/なか]に[封/ふう]じ[込/こ]められる。",
+    "french": "Mais, Daniel…\nSi tu échoues, tu seras enfermé dans la haine.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そうなれば　お[前/まえ]の[魂/たましい]は　[生/う]まれ[変/か]わることもできず\n[永遠/えいえん]に　[苦/くる]しみ[続/つづ]けるのだぞ？",
+    "french": "Ton âme ne pourra alors jamais renaître,\net tu souffriras pour l'éternité, tu le sais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "いいさ…　[覚悟/かくご]はもう[決/き]まってる。\n[大切/たいせつ]な[人/ひと]を[救/すく]うためならオレは…　[魂/たましい]だって[惜/お]しくない！",
+    "french": "C'est bon… Ma décision est prise.\nPour sauver ceux qui comptent pour moi… je donnerais même mon âme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…　タエ。\nこれはオレの[役目/やくめ]なんだ。",
+    "french": "<NAME_SHIN_8888>… Colette.\nC'est mon rôle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[安心/あんしん]しろ　タダで[消/き]えたりなんかしねえ！\n[絶対/ぜったい]に[戻/もど]ってきてやる！！",
+    "french": "Ne vous en faites pas, je ne vais pas disparaître comme ça !\nJe reviendrai, c'est promis !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　わかった。\nイツキ　[絶対/ぜったい][負/ま]けんなよ！！",
+    "french": "Oui… D'accord.\nDaniel, surtout, ne perds pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…　がんばって…！！",
+    "french": "Daniel… Courage… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　ハハハ…！！\n[今/いま]こそ　[王/おう]が[滅/ほろ]びるときだ…！！",
+    "french": "Hé hé… Hahaha… !!\nL'heure est venue pour le roi de périr… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "あの[姿/すがた]は…　もしや！！",
+    "french": "Cette apparence… ne serait-ce pas… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "『[黒/くろ]い[太陽/たいよう]』だと！？\n[伝承/でんしょう]の[悪/あ]しき[存在/そんざい]が　なぜここに！",
+    "french": "Le « soleil noir » ?!\nPourquoi l'être maléfique des légendes est-il ici ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]…！？　ウソでしょ…！\nなんで　この[世界/せかい]に…！？",
+    "french": "Mavrilyos… ?! C'est pas vrai… !\nPourquoi il est dans ce monde… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちにできることが\n[私/わたし]にできぬはずもなかろう…。",
+    "french": "Ce que vous pouvez faire,\nje le peux forcément aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　この[世/よ]の[生命/せいめい]　[全/すべ]ての[頂点/ちょうてん]に[立/た]つ[存在/そんざい]！\n[世界/せかい]を[超/こ]えることすら　[可能/かのう]なのだ。",
+    "french": "Je suis au sommet de toute vie en ce monde !\nJe peux même traverser les mondes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "そんな…！　あいつも\n[世界/せかい]を[超/こ]えられるなんて…！！",
+    "french": "Non… ! Lui aussi\npeut traverser les mondes… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ほう…　お[前/まえ]たちは　わざわざ[過去/かこ]に[戻/もど]り\nエンマを[救/すく]いに[来/き]た…　というところか？",
+    "french": "Oh… Vous êtes revenus dans le passé\npour sauver Enma… c'est cela ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ククク…　よくぞ　その[考/かんが]えに[至/いた]ったものだ…。\nだが　お[前/まえ]たちにエンマを[救/すく]うことはできん。",
+    "french": "Hé hé hé… Je dois reconnaître que vous avez bien réfléchi…\nMais vous ne pourrez pas sauver Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "なぜなら　[未来/みらい]のエンマにつながる[魂/たましい]は\n[今/いま]ここで　[私/わたし]が[消滅/しょうめつ]させるからだ！！",
+    "french": "Car l'âme qui mène à l'Enma du futur,\nje vais l'anéantir ici et maintenant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]につながる[魂/たましい]…！？",
+    "french": "L'âme qui mène au seigneur Enma… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "まさか！　[紫炎/しえん]が　エンマ[様/さま]の\n『キズナをつなぐ[者/もの]』なの！？",
+    "french": "Ne me dites pas que Lux est celui\nqui « relie les liens » du seigneur Enma ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ハハハハハ…　[分/わ]かったところで\nお[前/まえ]たちには　なにも[出来/でき]まい！！",
+    "french": "Hahahahaha… Même si vous l'avez compris,\nvous ne pouvez rien y faire !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[忌/い]まわしき[王/おう]…　[我/わ]が[絶望/ぜつぼう]に[飲/の]まれよ！",
+    "french": "Allez, roi maudit… sois englouti par mon désespoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "グ…　アアアアアァァ！！！！",
+    "french": "Ngh… AAAAAAAAH !!!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい…　[人間/にんげん]と[妖怪/ようかい]の[憎悪/ぞうお]があふれてくる！\nなんと[禍々/まがまが]しい[力/ちから]だ！！",
+    "french": "Magnifique… La haine des humains et des Yo-kai déborde !\nQuel pouvoir sinistre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "ククク…　[紫炎/しえん]の[魂/たましい]を[消/け]し[去/さ]るより[先/さき]に\nこの[力/ちから]で　お[前/まえ]たちを[滅/ほろ]ぼすのも[悪/わる]くない…。",
+    "french": "Hé hé hé… Plutôt que d'effacer l'âme de Lux tout de suite,\nje pourrais aussi vous anéantir avec ce pouvoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[来/こ]い　おろかな[人間/にんげん]ども！\n[我/わ]が[力/ちから]にひれ[伏/ふ]すがいい！！",
+    "french": "Venez, humains stupides !\nProsternez-vous devant ma puissance !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2000.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "ハハハハハ…　だから[言/い]ったではないか…\nお[前/まえ]たちには　[何/なに]も[出来/でき]やしないのだ！！",
+    "french": "Hahahahaha… Je vous l'avais bien dit…\nVous ne pouvez rien faire !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[紫炎/しえん]よ！\n[私/わたし]の[中/なか]で[朽/く]ち[果/は]てるがいい…！",
+    "french": "Allez, Lux !\nPéris en moi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "グッ…　グアアアッ！！",
+    "french": "Ngh… Graaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　なに　どうしたの！？",
+    "french": "Hein ! Quoi, qu'est-ce qui se passe ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あの[少年/しょうねん]…　イツキの[心/こころ]の[輝/かがや]きだ！",
+    "french": "L'éclat du cœur de ce garçon… de Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "イツキの…！？",
+    "french": "De Daniel… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[左様/さよう]！　あの[少年/しょうねん]も　[空亡/そらなき]の[中/なか]で[戦/たたか]っておるのだ！",
+    "french": "Exactement ! Ce garçon aussi se bat à l'intérieur de Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "こ…　こしゃくな！！\n[小僧/こぞう]の[霊/れい]ごときに　[邪魔/じゃま]はさせん！！",
+    "french": "Que… Quelle insolence !!\nJe ne laisserai pas l'esprit d'un gamin me gêner !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "イツキーーーーッ！！",
+    "french": "Danieeeeel !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[急/いそ]ぐのだ　[妖怪探偵団/ようかいたんていだん]よ！\nイツキの[心/こころ]を　その[魔導/まどう][鏡/きょう]で[導/みちび]くがよい！！",
+    "french": "Vite, détectives Yo-kai !\nGuidez le cœur de Daniel avec votre miroir magique !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ヤ…　ヤ…メ…ロオオオオッ！！",
+    "french": "Ar… rê… teeeeez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…！",
+    "french": "Daniel… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イツキ！　[何/なに]やってるんだよ！",
+    "french": "Daniel ! Qu'est-ce que tu fais ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]…　[絶対/ぜったい]にもどるって[言/い]っただろ…！",
+    "french": "Toi… tu as dit que tu reviendrais, quoi qu'il arrive… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[最後/さいご]まで…　[投/な]げんな！！",
+    "french": "Ne lâche pas… avant la fin !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あれは　イツキなの…？\nそれとも…",
+    "french": "C'est Daniel… ?\nOu alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　オレは　イツキでもあり\n[紫炎/しえん]でもある[存在/そんざい]…",
+    "french": "Hé… Je suis à la fois Daniel\net Lux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[夜叉/やしゃ]エンマだ！！",
+    "french": "Je suis Enma Yaksha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えええええっ！？　イツキがエンマ！？\nどういうコトなの！？",
+    "french": "QUOIIII ?! Daniel est Enma ?!\nQu'est-ce que ça veut dire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]の[中/なか]に[眠/ねむ]る『[良/よ]き[心/こころ]』ってヤツが\nイツキとしてのオレの[心/こころ]と　[結/むす]びついたのさ。",
+    "french": "Le « bon cœur » qui dormait en Lux\ns'est uni à mon cœur, celui de Daniel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]と[妖怪/ようかい]…　ふたつの[存在/そんざい]がひとつになった\nそれが　[今/いま]のオレだ！！",
+    "french": "Un humain et un Yo-kai… deux êtres devenus un seul :\nvoilà ce que je suis maintenant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[魔導鏡使/まどうきょうつか]いどもめ　[余計/よけい]なマネをしおって…！！",
+    "french": "Maudits porteurs de miroir, vous en avez trop fait… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "だが…　エンマの[魂/たましい]が[消滅/しょうめつ]すれば\n[貴様/きさま]らに　[未来/みらい]は[変/か]えられぬ！",
+    "french": "Mais… si l'âme d'Enma est anéantie,\nvous ne pourrez pas changer l'avenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[夜叉/やしゃ]エンマよ　ここで[消/き]えてもらうぞ！！",
+    "french": "Enma Yaksha, tu vas disparaître ici !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[空亡/そらなき]！　うばわれた[魂/たましい]も　[未来/みらい]の[平和/へいわ]も\nいっさいがっさい　[返/かえ]してもらうぜ！",
+    "french": "Allez, Mavrilyos ! Les âmes volées, la paix de l'avenir…\ntu vas absolument tout nous rendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[夜叉/やしゃ]エンマ　[参/まい]る！！",
+    "french": "Enma Yaksha, en garde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おい　いつまでそこにいる！\n[早/はや]く[逃/に]げるんだ！！",
+    "french": "Hé, qu'est-ce que vous faites encore là ?!\nFuyez, vite !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なに[言/い]ってるんだ　イツキ！\nいっしょに[戦/たたか]うに[決/き]まってるだろ！！",
+    "french": "Qu'est-ce que tu racontes, Daniel ?!\nOn se bat avec toi, évidemment !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレたちみんなで『[妖怪探偵団/ようかいたんていだん]』でしょ！\nチカラをあわせて　アイツを[倒/たお]そう！！",
+    "french": "On est tous les « détectives Yo-kai », non ?!\nUnissons nos forces pour le battre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "みんなのチカラを　[自/みずか]らのチカラに…　か。\nフッ　[閻魔大王/えんまだいおう]の[言葉/ことば][通/どお]りってわけだ。",
+    "french": "Faire de la force de tous sa propre force… hein.\nHé, exactement comme l'a dit le grand roi Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "よし　ここからは　みんなで[戦/たたか]うぞ！！\n[妖怪探偵団/ようかいたんていだん]　[行/い]くぜっ！！",
+    "french": "Bien, à partir de maintenant, on se bat tous ensemble !!\nDétectives Yo-kai, en avant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_2400.cfg.bin",
+        4
+      ]
+    ]
+  }
+]

@@ -1,0 +1,552 @@
+[
+  {
+    "source": "お[前/まえ]たち　[無事/ぶじ]に[戻/もど]ったか！",
+    "french": "Vous voilà revenus sains et saufs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はい　カイラさま\nただいま　もどりました！",
+    "french": "Oui, roi Ananta,\nnous sommes de retour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][七色/なないろ]の[羽/はね][C]は\nこちらにございます！",
+    "french": "Voici la\n[CG2]plume aux sept couleurs[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うむ　ご[苦労/くろう]であったな。",
+    "french": "Bien, merci pour votre peine.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "しかし　われらふたり…",
+    "french": "Mais nous deux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[風神/ふうじん]と[雷神/らいじん]のすがたに\nもどることはかなわず…。",
+    "french": "n'avons pas pu retrouver\nnotre forme de Ventonile et Élecrick…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ああ　それはよいのだ。\n[試練/しれん]だけでは　[戻/もど]れないとわかっていた。",
+    "french": "Ah, ce n'est pas grave.\nJe savais que l'épreuve seule ne suffirait pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[風神雷神/ふうじんらいじん]になれなくなった[原因/げんいん]…",
+    "french": "La raison pour laquelle vous ne pouvez plus devenir Ventonile et Élecrick…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それは…　[空腹/くうふく]だ！！",
+    "french": "c'est… la faim !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちは　おそらく\n『[成長期/せいちょうき]』に[入/はい]ったのだろう…。",
+    "french": "Vous êtes sans doute entrés\nen pleine « croissance »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]に…　[成長期/せいちょうき]…？",
+    "french": "Les Yo-kai… ont une croissance… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[毎日/まいにち]　[毎日/まいにち]…　[食/た]べても[食/た]べても…\n[次/つぎ]から[次/つぎ]へと[飲/の]みこむように[食/た]べ[続/つづ]け…",
+    "french": "Tous les jours, tous les jours… ils mangent et mangent encore…\nils engloutissent tout, plat après plat…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[特/とく]に　[風神雷神/ふうじんらいじん]の[姿/すがた]のときなど\nこの[世/よ]のすべてを[飲/の]みこむような[食/た]べっぷり…。",
+    "french": "Surtout sous leur forme de Ventonile et Élecrick,\nils mangent comme s'ils voulaient avaler le monde entier…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そして　ついに[先日/せんじつ]…\n[閻魔宮殿/えんまきゅうでん]の[食糧庫/しょくりょうこ]は　[空/から]になってしまったのだ。",
+    "french": "Et finalement, l'autre jour…\nle garde-manger du palais d'Enma s'est retrouvé vide.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなにすごかったんだ…。",
+    "french": "C'é… c'était à ce point…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなにすごかったんだね…。",
+    "french": "C'é… c'était à ce point…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなにすごかったのね…。",
+    "french": "C'é… c'était à ce point…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなにすごかったのか…。",
+    "french": "C'é… c'était à ce point…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "このところ　[満腹/まんぷく]になるまで[食/た]べられず\nフウもライも　ずいぶん[弱/よわ]っていた。",
+    "french": "Ces derniers temps, ils ne pouvaient plus manger à leur faim,\net Démoni comme Onirick s'étaient bien affaiblis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[空亡/そらなき]がいなくなって[気/き]がたるみ\n[力/ちから]が[入/はい]らなくなっていたのも　[一因/いちいん]ではあるがな。",
+    "french": "Bien sûr, depuis la disparition de Mavrilyos, ils se sont relâchés\net ont perdu leur énergie, c'est aussi une des raisons.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そ　それは…",
+    "french": "C'est… c'est que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "もうしわけありませぬ…！",
+    "french": "Nous sommes désolés… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "よいのだ。　お[前/まえ]たちが[試練/しれん]を[受/う]けている[間/あいだ]に\n[閻魔宮殿/えんまきゅうでん]の[食糧/しょくりょう]を　ととのえることができた。",
+    "french": "Ce n'est rien. Pendant que vous passiez l'épreuve,\nj'ai pu réapprovisionner le palais d'Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]を[達成/たっせい]したほうびに\nたっぷりと[食事/しょくじ]を[用意/ようい]しておいたからな。",
+    "french": "Pour vous récompenser d'avoir réussi l'épreuve,\nj'ai fait préparer un grand festin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "さすが　カイラさま～！",
+    "french": "Vous êtes formidable, roi Ananta~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ありがたきしあわせ～！",
+    "french": "Quel immense bonheur~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]よ　お[前/まえ]たちも[招待/しょうたい]するぞ！\nさあ　みなで[食事/しょくじ]にしよう！",
+    "french": "Détectives, vous êtes invités aussi !\nAllez, mangeons tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ふう　ごちそうさまでした！\nさすが[大王様/だいおうさま]　[豪華/ごうか]なものがいっぱいだったな～！",
+    "french": "Ouf, merci pour le repas !\nC'est bien le grand roi, il y avait plein de bonnes choses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ふふ　ごちそうさまでした！\nさすが[妖怪/ようかい]の[王様/おうさま]…　[豪華/ごうか]なものがいっぱいね！",
+    "french": "Hé hé, merci pour le repas !\nC'est bien le roi des Yo-kai… il y avait plein de bonnes choses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ふう　ごちそうさまでした！\nさすが[大王様/だいおうさま]ね　[豪華/ごうか]なものばっかりだったなぁ。",
+    "french": "Ouf, merci pour le repas !\nC'est bien le grand roi, il n'y avait que des mets de luxe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ふう　ごちそうさまでした。\nさすが[妖魔界/ようまかい]…　めずらしいものも[多/おお]かったな。",
+    "french": "Ouf, merci pour le repas.\nC'est bien le monde des Yo-kai… il y avait beaucoup de plats rares.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ふ～　ごちそうさまでした！\nさすが[大王様/だいおうさま]！　たらふく[食/た]べれて[満足/まんぞく]だぜ～！",
+    "french": "Ouf, merci pour le repas !\nC'est bien le grand roi ! J'ai mangé à m'en faire péter le ventre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ふう　ごちそうさまでした！\nあんな[豪華/ごうか]なもの　[初/はじ]めて[食/た]べたよ～！",
+    "french": "Ouf, merci pour le repas !\nC'est la première fois que je mange des plats aussi luxueux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "これ[以上/いじょう]は　[食/た]べれぬ。",
+    "french": "Je ne peux plus rien avaler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[満足/まんぞく]じゃ。",
+    "french": "Ah, je suis comblé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "みな[満足/まんぞく]したようで　[何/なに]よりだ。\nフッ　たまには[大勢/おおぜい]で[食事/しょくじ]をとるのも[悪/わる]くないな。",
+    "french": "Je suis heureux de voir tout le monde satisfait.\nHé, manger en grand nombre, de temps en temps, ce n'est pas si mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]よ　[風神/ふうじん][雷神/らいじん]もこのとおり[回復/かいふく]した。\nあらためて　[礼/れい]を[言/い]おう。",
+    "french": "Détectives, Ventonile et Élecrick sont rétablis, comme vous le voyez.\nJe vous remercie encore.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[食事/しょくじ]は　まだまだあるぞ。\nおみやげも[用意/ようい]したから　もっていくといい。",
+    "french": "Il reste encore beaucoup de nourriture.\nJ'ai aussi préparé des souvenirs, emportez-les.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "うわぁ　こんなにたくさん！？\nオレ[帰/かえ]ったら　[CG2]しもふり[特選/とくせん]すき[焼/や]き[C][食/た]べよーっと！",
+    "french": "Ouah, autant que ça ?!\nEn rentrant, je vais manger le [CG2]Sukiyaki deluxe[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "こんなにたくさん…！　ありがとうございます！\nふふ　この[CG2]ロイヤルパンケーキ[C][大好/だいす]きなの！",
+    "french": "Autant que ça… ! Merci beaucoup !\nHé hé, j'adore ces [CG2]Pancakes royaux[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "わぁ　こんなにたくさん！　うれしいっ！\nこの[CG2]もちもち[桜/さくら]あん[大福/だいふく][C]　[大好物/だいこうぶつ]なのよね～。",
+    "french": "Ouah, autant que ça ! Trop contente !\nCe [CG2]Mochi céleste[C], c'est mon plat préféré !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "こんなにたくさん…　ありがとうございます。\n[CG2][地獄/じごく]の[三郎/さぶろう]ラーメン[C]…　おいしかったな…。",
+    "french": "Autant que ça… merci beaucoup.\nLes [CG2]Ramen tradionnels[C]… c'était délicieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "こんなにくれるなんて　さすがカイラ[様/さま]だぜ～！\n[CG2][至高/しこう]のウニ[丼/どん][C]は　オレがいただきだ！",
+    "french": "Nous en donner autant, c'est bien le roi Ananta !\nLe [CG2]Bol merveilleux[C], c'est pour moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "えっ　おみやげ！？　しかもこんなに！！？\n[母/かあ]ちゃんにも　もっていってあげよう…！！",
+    "french": "Hein, des souvenirs ?! Et autant que ça ?!!\nJe vais en rapporter à ma mère… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "ちなみに　[私/わたし]は[CG2]メガトンカツカレー[C]がおすすめだ。\n[人間界/にんげんかい]で　[最高/さいこう]のごちそうだと[思/おも]わないか？",
+    "french": "D'ailleurs, moi, je recommande le [CG2]Curry crépuscule[C].\nC'est le meilleur festin du monde des humains, vous ne trouvez pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]での[恩/おん]は　[忘/わす]れぬぞ。",
+    "french": "Nous n'oublierons pas votre aide pendant l'épreuve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らも　おかげで[力/ちから]を[取/と]り[戻/もど]すことができた。",
+    "french": "Grâce à vous, nous avons retrouvé nos forces.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らは　カイラ[様/さま]の[使/つか]いゆえ\nあまりここから[動/うご]くことはできぬが…",
+    "french": "Nous sommes au service du roi Ananta,\nalors nous ne pouvons guère quitter cet endroit, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "[手合/てあ]わせならば　いつでも[歓迎/かんげい]だ。\nたらふく[食/た]べたし　[食後/しょくご]の[運動/うんどう]でもどうだ？",
+    "french": "pour un petit combat, vous êtes toujours les bienvenus.\nOn a bien mangé, alors un peu d'exercice après le repas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "ハハハ　いつでも[挑/いど]んでくるがよい！",
+    "french": "Hahaha, venez nous défier quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0700.cfg.bin",
+        49
+      ]
+    ]
+  }
+]

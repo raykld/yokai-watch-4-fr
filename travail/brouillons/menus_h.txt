@@ -1,0 +1,46 @@
+# Menus — aide (suite) : combat en mission Blasters, possession, Big Boss
+# とりつき = possession ; 昇天ゲージ = jauge d'ascension ; ぷらぷら犬 = Chien baladeur ; 極玉 = Orbe Ultra
+
+@!help_list_text
+628 Le chat marche aussi quand tu joues seul…\n… mais c'est un peu triste, non ?
+629 Comment combattre en mission Blasters
+630 Bien ! Je vais vous inculquer les bases\ndes missions Blasters depuis le début !!
+631 Cela dit, la base, c'est le [CR2]combat d'action habituel[C] !\nAttaques et techniques, utilisez-les comme d'habitude !
+632 Il n'y a pas de Watcheur, mais en mission aussi,\nappuie sur [$gaiji_key_all_s200] pour changer de Yo-kai contrôlé !
+633 Mais en mission, on patrouille dans toute la ville !\nLes [CR2]combats sur un grand terrain[C], c'est différent !
+634 En mission, surveille toujours ta position et celle des ennemis\nsur la [CR2]mini-carte[C], à droite de l'écran !
+635 Et les missions ont une [CR2]limite de temps[C] !\nSi le temps est écoulé, c'est l'[CR2]échec de la mission[C] ! Attention !
+636 En mission, appuie sur <CMD_SETTING_RETIRE> pour régler la caméra\nou abandonner la mission.
+637 En abandonnant, tu peux arrêter en cours de route…\nmais je suis sûr que vous [CR2]irez jusqu'au bout[C] !
+640 La ville grouille de [CR2]Yo-kai malfaisants[C]\nlibérés de Fou'r-naiz qui préparent de mauvais coups !
+641 Si tu trouves un de ces Yo-kai pendant la patrouille,\nattaque-le sans relâche et donne-lui une leçon !
+642 Les Yo-kai des Enfers vaincus laissent tomber des [CR2]Orboss[C] !\nLes Orboss servent un peu partout ! N'oublie pas de les ramasser !
+643 Pendant les missions, grâce à l'aide totale de l'association des Blasters,\nles humains et Yo-kai inoffensifs ont mystérieusement disparu !
+644 Compris ? Ne t'occupe pas de ce qui t'entoure,\net [CR2]bats sans pitié[C] les Yo-kai des Enfers !!
+646 Prends l'avantage en mission grâce à la possession !
+647 Pendant les missions, grâce à l'aide totale de l'association des Blasters,\nle combat devrait opposer seulement nous et les Yo-kai ennemis, mais…
+648 de temps en temps, des [CR2]humains ou Yo-kai spéciaux[C],\nsensibles à l'énergie Yo-kai, se glissent parmi eux… !
+649 Même le pouvoir de l'association a ses limites… Tant pis !\nMais si tu en croises un, emprunte-lui plutôt sa force !
+650 C'est ça, la [CR2]« possession »[C] chez les Blasters !!\nSi tu trouves un humain ou un Yo-kai spécial, possède-le avec <CMD_GHOST_NPC> !
+651 Si la possession réussit, tu peux le [CR2]contrôler[C] lui-même !\nSes [CR2]capacités spéciales[C] t'aideront dans ta mission !
+652 Mais la possession [CR2]prend fin au bout d'un moment[C]… !\nSurveille bien la [CR2]jauge autour du visage[C], en bas à gauche de l'écran !
+653 Tu peux aussi [CR2]l'arrêter toi-même[C] en maintenant <CMD_CANCEL_GHOST_NPC> !\nPour posséder quelqu'un d'autre, arrête d'abord la possession !
+654 Même les Watcheurs, qui ne partent pas en mission chez les Blasters,\npeuvent te prêter leur force grâce à la « possession » !
+655 Avec la force des Watcheurs, tu vaux cent hommes !\nSi tu trouves un humain ou un Yo-kai spécial, possède-le sans hésiter !
+659 À ce moment-là, la [CR2]« jauge d'ascension »[C] diminue !\nSi elle tombe à zéro, il monte au ciel et [CR2]ne peut plus combattre[C]… !
+660 Mais tant qu'il n'est pas complètement monté au ciel, on peut le sauver !!\nApproche-toi de celui qui est évanoui et [CR2]ranime-le[C] avec <CMD_HELP> !
+661 Tant que tu maintiens <CMD_HELP>, la jauge d'ascension se remplit !\nQuand elle est pleine, il peut [CR2]revenir au combat[C] !
+662 Si tous les membres s'évanouissent ou montent au ciel, c'est l'[CR2]échec de la mission[C] !\nRanime-les avant et [CR2]vise la réussite tous ensemble[C] !!
+665 En multijoueur, sans Yo-kai compagnon,\ntu penses ne plus rien pouvoir faire une fois monté au ciel, non ?
+666 Mais dans ce cas, même monté au ciel,\ntu peux prendre la forme d'un chien appelé [CR2]« Chien baladeur »[C].
+667 En gros, un Yo-kai qui se fait battre aussi facilement\nn'a qu'à devenir un chien, c'est ça, non ?
+668 Mais en Chien baladeur, même sans pouvoir combattre,\ntu peux te balader en ville et ramasser [CR2]des Orboss, par exemple[C].
+669 Ceux qui montent au ciel trop vite feraient peut-être mieux\nde courir après des balles en aboyant, non ?
+671 La mission où l'on peut défier pour de vrai un Big Boss…\nc'est la [CR2]« mission Big Boss »[C] !
+672 Si tu bats le boss « Normal » du premier combat,\ntu peux défier le [CR2]« mode Super »[C], encore plus fort !
+673 Mais en Normal et en mode Super, il y a une [CR2]limite de niveau[C] !\nSi ton niveau Blasters est trop élevé, il est ramené à un certain niveau !
+674 Si on est trop forts, ce n'est plus un vrai combat !\nBref, deviens assez fort pour être limité !
+675 Et… si vous arrivez aussi à battre le mode Super…\nles missions du [CR2]« mode Ultra »[C], les plus redoutables, seront enfin débloquées !
+676 Il te faudra un [CG2]« Orbe Ultra B »[C] pour les défier…\nmais c'est un vrai duel au sommet, sans limite ni pour vous ni pour le boss !!
+677 Et avec les [CR2]matériaux que laissent les boss[C], tu peux énormément renforcer\nles armes qui infligent plus de dégâts à certaines tribus !
+678 Monter à fond son niveau Blasters, c'est bien, mais battre des Big Boss\npour fabriquer plein d'armes, c'est aussi un chemin vers la toute-puissance !

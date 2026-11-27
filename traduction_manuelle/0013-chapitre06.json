@@ -1,0 +1,750 @@
+[
+  {
+    "source": "あっ！　あれが『ゲンブ[法典斧/ほうてんふ]』かな！？",
+    "french": "Ah ! C'est ça, la « Hache abîmale » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　[番人/ばんにん]がいないみたいだ…。\nどうしたんだろう？",
+    "french": "Mais on dirait qu'il n'y a pas de gardien…\nQu'est-ce qui se passe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "きっと　ここまでがんばった　ごほうびに\nタダでくれるつもりなんですよ！",
+    "french": "Il veut sûrement nous la donner gratuitement\npour nous récompenser d'être venus jusqu'ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんで～～～～っ！？",
+    "french": "Mais pourquoiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "タダなわけがあるか　アホめ…。",
+    "french": "Gratuitement ? Et puis quoi encore, imbécile…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[若/わか]き[魔導鏡使/まどうきょうつか]いに…　[鬼族/おにぞく]の[男/おとこ]か。\nちと　[変/か]わった[組/く]み[合/あ]わせだな。",
+    "french": "Un jeune porteur de Watch… et un homme du clan des onis.\nVoilà une étrange association.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』を[求/もと]める[者/もの]らよ…\nこの[剣武魔神/けんぶまじん]・[玄武/げんぶ]に　[真実/しんじつ]を[申/もう]してみせよ。",
+    "french": "Vous qui cherchez l'épée sacrée, la « Hache abîmale »…\nDites la vérité à Genbu, le dieu guerrier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[汝/なんじ]らは　[何故/なにゆえ]　[我/わ]がチカラを[求/もと]める。\n[返答次第/へんとうしだい]では　この[場/ば]で[叩/たた]き[斬/き]るぞ。",
+    "french": "Pour quelle raison cherchez-vous mon pouvoir ?\nSelon votre réponse, je vous pourfendrai sur-le-champ.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんを…　[大事/だいじ]なともだちを[助/たす]けるために\nゲンブ[法典斧/ほうてんふ]が[必要/ひつよう]なんだ！！",
+    "french": "On a besoin de la Hache abîmale pour sauver Iris…\nune amie qui compte beaucoup pour nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[友/とも]を[救/すく]うためか　[悪/わる]くない[理由/りゆう]だ。\nだが…",
+    "french": "Sauver une amie… Voilà une bonne raison.\nMais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そこの『[鬼/おに]』は\n[汝/なんじ]らと[違/ちが]う[望/のぞ]みで[来/き]たようだな？",
+    "french": "Cet « oni », là, semble être venu\npour une tout autre raison, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[鬼/おに]よ　この[地/ち]へ[何/なに]をしにきた！？\n[答/こた]えぬならば　[試練/しれん]は[受/う]けさせぬぞ！！",
+    "french": "Oni ! Qu'es-tu venu faire ici ?!\nSi tu ne réponds pas, pas d'épreuve pour vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "くっ…　[俺/おれ]は……",
+    "french": "Ngh… Je suis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]は　[私/わたし]たちが[剣武魔神/けんぶまじん]のチカラを\n[貸/か]してもらえるよう　ここまで[連/つ]れてきてくれた…",
+    "french": "Yoros nous a amenés jusqu'ici pour que\nle dieu guerrier accepte de nous prêter son pouvoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[引率/いんそつ]の[先生/せんせい]よ！！",
+    "french": "C'est notre accompagnateur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "これは[面白/おもしろ]い！！\n[鬼/おに]に[教/おし]えをうけて　ここまで[来/き]たのか！！",
+    "french": "Voilà qui est intéressant !\nVous êtes venus jusqu'ici guidés par un oni !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "よかろう…　[師弟/してい]ともども　まとめてかかってこい！\n[剣武魔神/けんぶまじん]・[玄武/げんぶ]の[試練/しれん]　[越/こ]えてみせよ！！",
+    "french": "Soit… Affrontez-moi, maître et élèves réunis !\nSurmontez l'épreuve de Genbu, le dieu guerrier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "さっ　[行/い]くわよ[洞潔先生/どうけつせんせい]！\n[妖怪探偵団/ようかいたんていだん]　[出撃/しゅつげき]よっ！！",
+    "french": "Allez, on y va, professeur Yoros !\nDétectives Yo-kai, en avant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4000.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]な[戦/たたか]いであった　[妖怪探偵団/ようかいたんていだん]。\n[汝/なんじ]らの[覚悟/かくご]のほど　しかと[受/う]け[止/と]めたぞ。",
+    "french": "Superbe combat, détectives Yo-kai.\nJ'ai bien mesuré votre détermination.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　[裁定/さいてい]はくだった。\nワシは[汝/なんじ]らを　[新/あら]たなチカラの[使/つか]い[手/て]と[認/みと]める！",
+    "french": "Mon jugement est rendu.\nJe vous reconnais comme les nouveaux porteurs de mon pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]がチカラの[封印/ふういん]を[解/と]き[放/はな]ち　[真/しん]の[使/つか]い[手/て]に[宿/やど]さん！\nいでよ『ゲンブ[法典斧/ほうてんふ]』！！",
+    "french": "Je libère le sceau de mon pouvoir pour le confier\nà son véritable porteur ! Apparais, « Hache abîmale » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ゲンブ[法典斧/ほうてんふ]…。\nどんな[邪気/じゃき]をも[断/た]ち[切/き]ることができる[斧/おの]！",
+    "french": "La Hache abîmale…\nUne hache capable de trancher tout mal !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "これで　[女郎蜘蛛/じょろうぐも]の[糸/いと]を[斬/き]ることができるはずだ。\nよくやった　[月浪/つきなみ]<NAME_TOUMA_888>。",
+    "french": "Avec ça, on devrait pouvoir couper les fils d'Inamygal.\nBien joué, <NAME_TOUMA_888> Tsukinami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そして　アニマス[天承鏡/てんじょうきょう]の[使/つか]い[手/て]よ\n[汝/なんじ]には　[幻獣/げんじゅう]としての[我/われ]のチカラを[授/さず]ける。",
+    "french": "Et toi, porteur de la Yo-kai Watch Anima,\nje te confie mon pouvoir de bête légendaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[幻獣/げんじゅう]ディスクも！？\nありがとうございます！！",
+    "french": "Un disque de bête légendaire aussi ?!\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オレにも　[新/あたら]しいチカラが…！\nこれで　アヤメさんを[助/たす]けるんだ！",
+    "french": "Moi aussi, j'ai un nouveau pouvoir… !\nAvec ça, on va sauver Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そこの[鬼/おに]も　なかなかよい[戦/たたか]いであった。\nこれからも　[彼/かれ]らを[守/まも]ってやれ。",
+    "french": "Toi aussi, l'oni, tu t'es bien battu.\nContinue à les protéger.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "…フン。",
+    "french": "… Hmph.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[急/いそ]ぐがよい　[妖怪探偵団/ようかいたんていだん]！\n[汝/なんじ]らの[友/とも]を　[救/すく]い[出/だ]すのだ！！",
+    "french": "Maintenant, dépêchez-vous, détectives Yo-kai !\nAllez sauver votre amie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[玄武/げんぶ]さん！\n[行/い]ってきます！！",
+    "french": "Merci, Genbu !\nOn y va !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』は[手/て]に[入/はい]った。\nこれで　[女郎蜘蛛/じょろうぐも]の[妖気/ようき]を[断/た]つことができるだろう。",
+    "french": "Nous avons l'épée sacrée, la « Hache abîmale ».\nAvec elle, on devrait pouvoir couper l'énergie d'Inamygal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だが　そのチカラだけで\nヤツを[倒/たお]せるわけではない。",
+    "french": "Mais ce pouvoir ne suffira pas\nà la vaincre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どういうことだ…？",
+    "french": "Comment ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ヤツは　[姫乃/ひめの]アヤメの[姿/すがた]を[使/つか]い\n[酒呑/さかみ]ハルヤに　[自/みずか]らのエサを[集/あつ]めさせていた。",
+    "french": "Sous l'apparence d'Iris Hime,\nelle a fait collecter sa nourriture par Antony Sakami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[街中/まちじゅう]のいたるところから　[大量/たいりょう]にな…。\nそれを[使/つか]って　なにか[仕掛/しか]けてくるはずだ。",
+    "french": "Il en a rapporté une énorme quantité, de partout en ville…\nElle va sûrement s'en servir contre nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なんなんだよ　ソレ…。",
+    "french": "Mais c'est quoi, ce truc… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　[妖聖剣/ようせいけん]があるというだけで\n[油断/ゆだん]はできんということだ。",
+    "french": "Bref, même avec l'épée sacrée,\nil ne faut pas baisser la garde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "さあ　ぐずぐずしてはいられん。\n[CR2][体育館/たいいくかん][C]に[戻/もど]り　[女郎蜘蛛/じょろうぐも]を[倒/たお]すぞ！！",
+    "french": "Allez, pas de temps à perdre.\nRetournons au [CR2]gymnase[C] et battons Inamygal !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]の[妖気/ようき]が　[前/まえ]よりも[強/つよ]くなってる…！\nこのままじゃ　アヤメさんが！！",
+    "french": "L'énergie d'Inamygal est encore plus forte qu'avant… !\nÀ ce rythme, Iris va… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>　[頼/たの]む！！",
+    "french": "<NAME_TOUMA_888>, à toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[僕/ぼく]にまかせて！",
+    "french": "Oui, compte sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[憑依/ひょうい]！　[剣武魔神/けんぶまじん]・[玄武/げんぶ]\n[我/われ]に[力/ちから]を！！",
+    "french": "Convesprit ! Genbu, dieu guerrier,\nprête-moi ta force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]・[玄武/げんぶ]　ここに[見参/けんざん]！",
+    "french": "Genbu, le dieu guerrier, est là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[法典断獄斬/ほうてんだんごくざん]！！",
+    "french": "Exécution liquide !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[蜘蛛/くも]の[糸/いと]が[消/き]えた！！",
+    "french": "Les fils d'araignée ont disparu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]こう　みんな！！",
+    "french": "Allons-y, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あらあらあらあら…　[私/わたし]に[食/た]べられたくって\n[戻/もど]ってきちゃったのかしら？",
+    "french": "Oh là là là là… Vous êtes revenus\nparce que vous vouliez que je vous mange ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キケンだってわかってるくせに\nほんと　イケナイ[人/ひと]たち…♥",
+    "french": "Vous savez que c'est dangereux, et vous revenez quand même…\nVous êtes vraiment vilains… ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]！　そこまでだ！！",
+    "french": "Inamygal ! Ça suffit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[少々/しょうしょう]　ハメを[外/はず]し[過/す]ぎたな…\nウチの[生徒/せいと]を　[返/かえ]してもらおうか！！",
+    "french": "Tu es un peu trop allée trop loin…\nRends-nous notre élève !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "アーーーーーハッハッハ！！\nやれるもんなら　やってごらんなさいっ♪",
+    "french": "AHAHAHAHAHA !\nEssaie donc, si tu peux ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]われずとも　そうさせてもらう！",
+    "french": "Pas besoin de me le dire deux fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]っ！？",
+    "french": "Quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん！！",
+    "french": "Sakami !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "こ　この　[女郎蜘蛛様/じょろうぐもさま]のシモベを…\nよくも[奪/うば]ったなあああああっ！！",
+    "french": "Co… Comment osez-vous voler\nle serviteur de la grande Inamygal ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[黙/だま]れ…　[無礼者/ぶれいもの]。",
+    "french": "Silence… insolente.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "このオレを　シモベ[扱/あつか]いできるのは\nこの[世/よ]にひとり…　[我/わ]が[姫/ひめ]だけであるぞ！！",
+    "french": "Une seule personne au monde peut me traiter\nen serviteur… Ma princesse, et personne d'autre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うそ…　[酒呑/さかみ]くんが　[酒呑童子/しゅてんどうじ]…！？",
+    "french": "Non… Sakami est… Sodartha… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[申/もう]し[訳/わけ]ございません　[我/わ]が[主/あるじ]。\nお[助/たす]けするために　[人間/にんげん]のチカラを[借/か]りました。",
+    "french": "Pardonnez-moi, maître.\nPour vous sauver, j'ai dû faire appel à des humains.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "フン…　[構/かま]わぬ。",
+    "french": "Hmph… Peu importe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のオレはただ　この[目/め][障/ざわ]りな[蜘蛛/くも]を\n[始末/しまつ]することしか[考/かんが]えられん。",
+    "french": "Pour l'instant, je ne pense qu'à une chose :\nme débarrasser de cette araignée gênante.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　フフ…♥　[自分/じぶん]の[状況/じょうきょう]をよくごらんなさい！\nそんなボロボロの[姿/すがた]で　[私/わたし]が[倒/たお]せるとでも！？",
+    "french": "Hmph… Hi hi… ♥ Regarde un peu dans quel état tu es !\nTu crois pouvoir me battre, aussi amoché ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[状況/じょうきょう]が[分/わ]かってないのは　そっちでしょ！",
+    "french": "C'est toi qui ne comprends pas la situation !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]の[相手/あいて]は　ひとりじゃない！\nオレたち　[妖怪探偵団/ようかいたんていだん]も[戦/たたか]うぞ！！",
+    "french": "Tu n'as pas qu'un seul adversaire !\nNous, les détectives Yo-kai, on se bat aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんの[体/からだ]　[返/かえ]してもらうぜ！！",
+    "french": "Rends-nous le corps d'Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[貴様/きさま]のような[醜悪/しゅうあく]な[者/もの]が　[姫/ひめ]になりすますなどと…\n[万死/ばんし]に[値/あたい]する！！",
+    "french": "Une créature aussi immonde, se faire passer pour la princesse…\nC'est un crime qui mérite mille morts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "どいつもこいつも　[身/み]のほど[知/し]らず…\n[飛/と]んで[火/ひ]にいる　[夏/なつ]のガキがッ！！",
+    "french": "Vous ne connaissez pas votre place, tous autant que vous êtes…\nVous foncez droit dans la gueule du loup, sales gosses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そんなに[死/し]にたきゃ　かかってきな！！\nアタシが[残/のこ]さず　[食/た]べてあげるわよっ！！！",
+    "french": "Si vous voulez tant mourir, approchez !\nJe vais tous vous dévorer jusqu'au dernier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_4400.cfg.bin",
+        21
+      ]
+    ]
+  }
+]

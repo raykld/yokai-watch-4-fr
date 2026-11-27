@@ -1,0 +1,596 @@
+[
+  {
+    "source": "えっと　おしり[大丈夫/だいじょうぶ]でしたか？\nケガとか　してませんか…？",
+    "french": "Euh, tes fesses, ça va ?\nTu ne t'es pas fait mal… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんの　おともだちですよね。\nお[兄/にい]ちゃんがいるみたいで　いいなぁ。",
+    "french": "Tu es un ami de <NAME_KETA_8888>, c'est ça ?\nC'est bien, on dirait un grand frère.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　[全然/ぜんぜん][平気/へいき]だよ！\n（お[母/かあ]さんって　[子/こ]どもの[頃/ころ]からやさしいな～）",
+    "french": "Merci ! Ça va très bien !\n(Maman était déjà gentille quand elle était petite~)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "トビラ　[閉/し]まりそうにないですね～。\nうっかり[入/はい]らないよう　[気/き]をつけないと！",
+    "french": "La Porte n'a pas l'air de vouloir se fermer.\nAttention à ne pas entrer dedans par mégarde !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あいてるトビラを　ず～っとながめていると\nウッカリ　[入/はい]ってみたくなっちゃいますなぁ～！",
+    "french": "À force de regarder une Porte ouverte,\nça donne envie d'y entrer, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あのふしぎなトビラのかがやき\n[一日中/いちにちじゅう]ながめていても　[飽/あ]きないですね～…。",
+    "french": "L'éclat de cette porte mystérieuse…\nJe pourrais la regarder toute la journée.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "トビラは　ミーたちが[見張/みは]ってるダニ！\n[早/はや]くトラブルを[解決/かいけつ]してくるダニ！",
+    "french": "La Porte, c'est nous qui la surveillons !\nVa vite régler les problèmes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[妖怪/ようかい]たち…　[来/く]るならいつでも[来/こ]いダニ！\nミーが[追/お]っ[払/ぱら]ってやるダニ～！！",
+    "french": "Les Yo-kai du futur… qu'ils viennent quand ils veulent !\nJe les chasserai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]もトビラは　[異常/いじょう]なしダニ。\nドーナツでも[食/た]べながら　のんびり[見張/みは]るダニ…。",
+    "french": "Rien à signaler à la Porte aujourd'hui.\nJe surveille tranquillement en mangeant un donut…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[申/もう]し[訳/わけ]ないが　[今/いま]は\nお[前/まえ]たちにかまっているヒマはない。",
+    "french": "Désolé, mais je n'ai pas\nle temps de m'occuper de vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　[緊急事態/きんきゅうじたい]だからな。\nこの[２人/ふたり]の[力/ちから]を[借/か]りることにしたんだ。",
+    "french": "C'est une urgence.\nJ'ai décidé d'emprunter la force de ces deux-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "まったく　とんでもないことに\nなったもんだねぇ…。",
+    "french": "Franchement, dans quelle histoire\non s'est embarqués…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[彼/かれ]らを　この[町/まち]に[呼/よ]んだのはボクたちさ。\n[今回/こんかい]は　いつにもまして[厄介/やっかい]なことになってるからね。",
+    "french": "C'est nous qui les avons fait venir dans cette ville.\nCette fois, c'est encore plus compliqué que d'habitude.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[真夜中/まよなか]の[河川敷/かせんじき]には　[近/ちか]づくなよ。\nこの[件/けん]は　[吾輩/わがはい]たちで[解決/かいけつ]する。",
+    "french": "Ne t'approche pas des berges en pleine nuit.\nNous allons régler cette affaire nous-mêmes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[相手/あいて]の[出方/でかた]によっちゃ\nこっちも　それなりの[態度/たいど]を[取/と]らないとな。",
+    "french": "Selon la façon dont l'adversaire agit,\nil faudra réagir en conséquence.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　[強/つよ]かったゲロねー\nさすが[兄/にい]つぁんの　ともだちゲロ！",
+    "french": "Quand même, vous étiez forts, croâ !\nVous êtes bien les amis du frangin, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[弟/おとうと]も　いい[経験/けいけん]ができたようだの。\nお[前/まえ]たちには　[礼/れい]を[言/い]うぞ。",
+    "french": "Mon petit frère a vécu une bonne expérience.\nJe vous remercie.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "あとは　[私/わたし]にまかせておいて…。",
+    "french": "Laissez-moi m'occuper du reste…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "カンパイに　ピッタリなのは\nやっぱり[紅茶貴族/こうちゃきぞく]よね。",
+    "french": "Pour trinquer, rien ne vaut\nun Thé Aristo.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "あなたはパーティーの[参加者/さんかしゃ]じゃないわよね。\n[迷子/まいご]かしら？　ふふっ。",
+    "french": "Tu ne fais pas partie des invités, toi.\nTu t'es perdu ? Hi hi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[手伝/てつだ]ってあげるんだから\nがんばってもらわないとね。",
+    "french": "Puisque je t'aide,\nil va falloir que tu donnes tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "あ～っと！　[今/いま]パーティー[中/ちゅう]なので！\nジャマしないようにおねがいします～！",
+    "french": "Ah, attention ! Il y a une fête en ce moment !\nMerci de ne pas déranger !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "（[楽/たの]しそうなことを　やっているな…\n[CR2][他/ほか]のだれか[C]だったら　[参加/さんか]できるのかな？）",
+    "french": "(Ils ont l'air de s'amuser…\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "（[楽/たの]しそうなことを　やっているな…\n[CR2][他/ほか]のだれか[C]だったら　[参加/さんか]できるのかな）",
+    "french": "(Ils ont l'air de s'amuser…\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "（[楽/たの]しそうなことを　やっているな！\n[CR2][他/ほか]のだれか[C]だったら　[参加/さんか]できるのかも）",
+    "french": "(Ils ont l'air de s'amuser !\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "（パーティーに[参加/さんか]している\n<NAME_KETA_8888>くんに[替/か]わってあげよう…）",
+    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "（パーティーに[参加/さんか]している\n<NAME_KETA_8888>に[替/か]わってあげよう…）",
+    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "（パーティーに[参加/さんか]している\n<NAME_KETA_8888>に[替/か]わってあげよう）",
+    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[最高/さいこう]のパーティーになりましたね～！\n<NAME_KETA_8888>くんが[来/き]てくれてよかったですよ～！",
+    "french": "C'était une fête géniale !\nHeureusement que <NAME_KETA_8888> est venu !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "カンパイはやっぱり\nラムネに[限/かぎ]るね～！",
+    "french": "Pour trinquer, rien ne vaut\nune limonade !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "まねまねキンキン～！\n[今/いま]　パーティー[中/ちゅう]なんだ！",
+    "french": "Je t'ai eu !\nLà, c'est la fête !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "まねまねキンキン～！\nまたパーティーしようね～！",
+    "french": "Je t'ai eu !\nOn refait une fête bientôt !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "カンパイはやっぱり\nドクターラッパーに[限/かぎ]るっす！",
+    "french": "Pour trinquer, rien ne vaut\nun Sodiabolo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]？　なんのことっす？\n[今/いま]は[楽/たの]しいパーティー[中/ちゅう]っす！",
+    "french": "Une épreuve ? De quoi tu parles ?\nLà, c'est la fête !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]とか　よく[分/わ]からないけれど\nなんとかなったみたいで　よかったっす！",
+    "french": "Je n'ai pas trop compris cette histoire d'épreuve,\nmais tant mieux si tout s'est bien passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "カンパイはやっぱり\n[妖緑茶/ようりょくちゃ]だモチ～！",
+    "french": "Pour trinquer, rien ne vaut\nun Thé de l'âme, moti !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "ウエェ～イ　[楽/たの]しんでるモチ～？",
+    "french": "Ouaaaiiis, tu t'amuses bien, moti ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "[体/からだ]をうごかしたら\nまたお[腹/なか]がすいてきたモチ～。",
+    "french": "D'avoir bougé,\nj'ai encore faim, moti.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "カンパイには\nヨキシマムゴッドが[欠/か]かせねぇべ～！",
+    "french": "Pour trinquer, il faut absolument\ndu VoltXtrême !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]～？　なんのことだべ～？\nそんなことより　パーティーだべ！",
+    "french": "Une épreuve ? De quoi tu parles ?\nPlutôt que ça, la fête !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]なんかこわくねぇべー！",
+    "french": "Mavrilyos ne me fait pas peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "むむむ…　そう[簡単/かんたん]に\nアタリは[出/で]ませんねぇ…。",
+    "french": "Hmmm… Ce n'est pas si facile\nde tirer le gros lot…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]はこんなモノを[引/ひ]きましたよ！　せっかくですし\n<NAME_KETA_8888>くんが　[使/つか]ってくださいな！",
+    "french": "Moi, j'ai tiré ça ! Tant qu'à faire,\nprenez-le, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "ニャーン…　いいヤツ[出/で]なかったニャン…。",
+    "french": "Nyan… J'ai rien eu de bien, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "こうなったら　もう１[回/かい][並/なら]んでリベンジするニャン！",
+    "french": "Puisque c'est comme ça, je refais la queue pour ma revanche, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]もダメでした…\n[本当/ほんとう]にアタリはあるのでしょうか…。",
+    "french": "Moi non plus, rien…\nY a-t-il vraiment des gagnants…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "あんまり[暑/あつ]いから　[涼/すず]みに[来/き]てるんだ。\nなんか　このへんだけ　とってもすずしいんだよね！",
+    "french": "Il fait tellement chaud que je viens me rafraîchir.\nC'est drôle, il fait super frais rien que par ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]さくらニュータウン[C]の[CR2]こはる[保育園/ほいくえん][C]だったよね。\n[私/わたし]たちも　[早/はや]くさがしてあげないと…。",
+    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]さくらニュータウン[C]の[CR2]こはる[保育園/ほいくえん][C]だったよね。\n[僕/ぼく]たちも　[早/はや]くさがしてあげないと…。",
+    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]さくらニュータウン[C]の[CR2]こはる[保育園/ほいくえん][C]だったよな。\nオレたちも　[早/はや]くさがしてあげないと…。",
+    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Faut vite la chercher…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "これでみんなと　[CR2]カンパイ[C]したかな…\nコンブさんに[報告/ほうこく]しよう。",
+    "french": "Avec ça, j'ai [CR2]trinqué[C] avec tout le monde…\nAllons le dire à Wakapoeira.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]　おおもり[神社/じんじゃ]。\n[行/ゆ]く[道/みち]に　[七十八/ななじゅうはち]の[階段/かいだん]あり。",
+    "french": "Plus loin : sanctuaire du Mont Sylvestre.\nSoixante-dix-huit marches sur le chemin.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "ご[神木/しんぼく]の[方/ほう]から　[禍々/まがまが]しい[妖気/ようき]が[伝/つた]わってくる…。\nこの[結界/けっかい]を[解/と]けば　もう　[後/あと]には[戻/もど]れない。",
+    "french": "Une énergie Yo-kai maléfique émane de l'arbre sacré…\nSi on brise cette barrière, il n'y aura plus de retour possible.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202last_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[結界/けっかい]を[解/と]いて　[先/さき]へ[進/すす]みますか？<SEL0001/0/1>",
+    "french": "Briser la barrière de Mavrilyos\net avancer ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t202last_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

@@ -1,0 +1,728 @@
+[
+  {
+    "source": "お[待/ま]たせ　ぬらりひょん！\nこれできっと　うまくいくはずだよ！",
+    "french": "Désolé pour l'attente, Zazel !\nAvec ça, ça devrait marcher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これを　[閻魔/えんま]レプリカに[飲/の]ませたら\nちょっとの[間/あいだ]だけ　ニセモノの[魂/たましい]が[入/はい]るんだって。",
+    "french": "Si on fait boire ça à la Réplique Enma,\nune fausse âme y entrera pour un petit moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　たしかに[強/つよ]い[妖気/ようき]がこめられた[薬/くすり]だな。\n[未来/みらい]の[技術/ぎじゅつ]は　これほどにまで[進/すす]んでいるのか。",
+    "french": "Hmm… c'est bien un remède chargé d'une forte énergie Yo-kai.\nLa technologie du futur est donc si avancée ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こんなものを[作/つく]り[出/だ]せるとは…\nいったい　どれほどの[人物/じんぶつ]なのか。",
+    "french": "Être capable de créer une chose pareille…\nquelle sorte de personne est-ce donc ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そりゃあ　うちのおばばは　[有星家/ありほしけ]の[中/なか]でも\n[歴代最高/れきだいさいこう]レベルの[妖術師/ようじゅつし]なんだからな！",
+    "french": "Ben, ma mamie est la sorcière la plus forte\nde toute l'histoire de la famille Arihoshi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お…　おばばさんって\nそんなにスゴイ[人/ひと]だったんだね…！",
+    "french": "Ta… ta mamie était quelqu'un\nd'aussi incroyable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>…\nお[前/まえ]の[祖母/そぼ]に[助/たす]けられたな　[感謝/かんしゃ]するぞ。",
+    "french": "<NAME_AKINORI_8>…\nta grand-mère nous a aidés, je l'en remercie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ピー…　ガガ…　プシュー…！\nこんにちわんこソバ…　ププ…！",
+    "french": "Biiip… Grzz… Pschhh… !\nBonjour… nal de bord… Pfff… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わんこソバ…。",
+    "french": "Journal de bord…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "では　この[薬/くすり]を[試/ため]してみるとしよう。",
+    "french": "Bien, essayons ce remède.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ゴクゴクゴク…",
+    "french": "Glou glou glou…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ごちそうサマンサ…！",
+    "french": "C'était bon-bon-bonbon… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よく[来/き]タな　[妖怪探偵団/ようかいたんていだん]よ。\n[妖魔界/ようまかい]は　お[前/まえ]たちヲ[歓迎/かんげい]しよう。",
+    "french": "Sois le bienvenU, détective Yo-kai.\nLe monde des Yo-kai t'accUeille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おお！　これは…！\nどうやら　この[薬/くすり]がうまく[効/き]いてくれたようだな。",
+    "french": "Oh ! Ça alors… !\nOn dirait que le remède a bien fonctionné.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "おお……！？\nまるで　[鏡/かがみ]を[見/み]ているようではないか…。",
+    "french": "Oh…… ?!\nC'est comme si je me regardais dans un miroir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "これで　[心置/こころお]きなく\n[私/わたし]たちも　[大相撲/おおずもう]を[見/み]に[行/ゆ]けましょう！",
+    "french": "Ainsi, nous pourrons aller voir\nles Tournois Sumo l'esprit tranquille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "すまないな　ぬらり。\n[気/き]づかい　[感謝/かんしゃ]するぞ。",
+    "french": "Merci, Zazel.\nJe te remercie de ta prévenance.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "すまナいな　ぬらり。\n[気/き]づかい　[感謝/かんしゃ]するゾ。",
+    "french": "Merci, ZazEl.\nJe te remercIe de ta prévenance.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "す…　すごい！\n[口調/くちょう]も[動/うご]きも　まったく[同/おな]じだ…！",
+    "french": "C… c'est incroyable !\nLa façon de parler et les gestes sont identiques… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[身支度/みじたく]を[整/ととの]えて\n[大相撲/おおずもう]の[会場/かいじょう]へと[向/む]かいましょう。",
+    "french": "Bien, préparons-nous\net rendons-nous au stade des Tournois Sumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うむ　[遠出/とおで]などひさしぶりだな。\nそれでは　[後/のち]ほど[向/む]かうとしよう。",
+    "french": "Oui, cela faisait longtemps que je n'étais pas sorti.\nNous nous y rendrons tout à l'heure.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そうだ。\nお[前/まえ]たちにも[来/き]てほしいと　カイラ[王/おう]から[伝言/でんごん]だ。",
+    "french": "Ah, c'est vrai.\nLe roi Ananta m'a fait dire qu'il voulait que vous veniez aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "うん！　なんか[気/き]になるし　オレたちも[行/い]ってみるよ！\nそれじゃあ　また[妖獄国技館/ようごくこくぎかん]でね！",
+    "french": "Oui ! Ça m'intrigue, on va y aller aussi !\nOn se retrouve au stade des Tournois Sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なぁなぁ　イツキもこの[試合/しあい]に[出/で]るのか？",
+    "french": "Dis, dis, Daniel, tu participes aussi à ce combat ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　カイラが[特別/とくべつ]な[取組/とりくみ]を[主催/しゅさい]するって[言/い]うんでな。\nお[前/まえ]たちと[戦/たたか]うのを　[楽/たの]しみにしてるぜ！",
+    "french": "Oui, Ananta dit qu'il organise un tournoi spécial.\nJ'ai hâte de vous affronter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　これって[特別/とくべつ]な[試合/しあい]なんだよね？\nじゃあいっしょに[出/で]ようよ　イツキ！",
+    "french": "Dis, c'est un combat spécial, non ?\nAlors participons ensemble, Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うーん…\nオレは[一応/いちおう]　[横綱/よこづな]の[立場/たちば]だしな。",
+    "french": "Hmm…\nC'est que je suis yokozuna, quand même.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]だけならいいだろ？\nオレ　イツキといっしょに[戦/たたか]いたい！",
+    "french": "Rien que pour aujourd'hui, ça va, non ?\nMoi, je veux me battre avec toi, Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ほう　それも[面白/おもしろ]そうだな。\n[今日/きょう]は[公式戦/こうしきせん]ではないし　よいのではないか？",
+    "french": "Oh, ça a l'air amusant.\nCe n'est pas un tournoi officiel aujourd'hui, pourquoi pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[主催者/しゅさいしゃ]のお[前/まえ]がそう[言/い]うなら　[問題/もんだい]ないか！",
+    "french": "Si l'organisateur le dit, pas de problème !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　[頼/たの]むぜ　<NAME_SHIN_8888>！",
+    "french": "Hé hé, je compte sur toi, <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "やったあ！\nオレたちの[力/ちから]　[見/み]せてやろうな！",
+    "french": "Super !\nOn va leur montrer notre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5305.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "にぃ～しぃ～　[妖怪探偵団部屋/ようかいたんていだんべや]～～",
+    "french": "À l'ouest~ l'écurie des Détectives Yo-kai~~",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5310.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ひがぁ～しぃ～　[河童ノ浦部屋/かっぱのうらべや]～～",
+    "french": "À l'est~ l'écurie de Kappa-no-Ura~~",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5310.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はい　[待/ま]ったなしっ！\n[手/て]をついてぇぃっ！！",
+    "french": "Allez, pas d'hésitation !\nLes mains au sol !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5310.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ひがぁ～しぃ～　[森/もり]のおともだち[部屋/べや]～～",
+    "french": "À l'est~ l'écurie des Amis de la forêt~~",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5320.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ひがぁ～しぃ～　[蛇王部屋/じゃおうべや]～～",
+    "french": "À l'est~ l'écurie du Roi serpent~~",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やはり[勝/か]ち[上/あ]がってきたか　[妖怪探偵団/ようかいたんていだん]よ！\nカイラ[武闘会/ぶとうかい]での[敗北/はいぼく]…　[返/かえ]させてもらうぞ！",
+    "french": "Comme prévu, vous avez gagné jusqu'ici, détectives Yo-kai !\nMa défaite au tournoi d'Ananta… je vais prendre ma revanche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[行/ゆ]くぞ　フウノ[丸/まる]！　ライノ[錦/にしき]！",
+    "french": "Allons-y, Démoni-maru ! Onirick-nishiki !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あいわかった　カイラ[師匠/ししょう]～！",
+    "french": "Bien compris, maître Ananta~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "がってんしょうち　カイラ[師匠/ししょう]～！",
+    "french": "À vos ordres, maître Ananta~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[決勝戦/けっしょうせん]は　カイラ[様/さま]に　フウくんとライちゃん！？\nでもオレたちだって　[負/ま]けられないもんね！",
+    "french": "En finale, c'est le roi Ananta avec Démoni et Onirick ?!\nMais nous non plus, on ne peut pas perdre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うん　こっちにはイツキだっているんだ！\nオレもがんばるぞ～！",
+    "french": "Oui, et on a Daniel avec nous !\nMoi aussi, je vais faire de mon mieux~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "カイラ…！\nお[前/まえ]と[剣/けん]を[交/まじ]えるのも　[久/ひさ]しぶりだな！",
+    "french": "Ananta… !\nÇa faisait longtemps qu'on ne s'était pas affrontés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "フン　お[前/まえ]のいない[間/あいだ]に　オレも[腕/うで]を[上/あ]げたぞ！\n[覚悟/かくご]するんだな　エンマ！",
+    "french": "Hmph, pendant ton absence, je me suis amélioré !\nPrépare-toi, Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "さぁさぁ！　[優勝/ゆうしょう]するのは　どちらの[陣営/じんえい]か！？\n[見逃/みのが]せない[取組/とりくみ]が　ついに[始/はじ]まります！",
+    "french": "Allez, allez ! Quel camp remportera le tournoi ?!\nUn combat à ne pas manquer va enfin commencer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5350.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よーし！　[勝/か]ったぞ～！\nこれで　オレたちが[優勝/ゆうしょう]だよね！？",
+    "french": "Ouais ! On a gagné~ !\nComme ça, c'est nous qui remportons le tournoi, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！\n３[戦/せん]　[勝/か]ち[抜/ぬ]いたら[優勝/ゆうしょう]だもんね！",
+    "french": "Oui !\nIl fallait gagner trois combats pour remporter le tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やったな　<NAME_SHIN_8888>！\nどすこいパワーも　[最高潮/さいこうちょう]だったぜ！",
+    "french": "Bien joué, <NAME_SHIN_8888> !\nLa puissance DoSKOI était à son comble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カイラ…　やはりお[前/まえ]は[強/つよ]いな。\nさすが　このオレが[選/えら]んだ[妖魔界/ようまかい]の[王/おう]だ。",
+    "french": "Ananta… tu es vraiment fort.\nTu es bien le roi du monde des Yo-kai que j'ai choisi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フン…　[気休/きやす]めを。",
+    "french": "Hmph… Ne me console pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "だが　[次/つぎ]は[必/かなら]ず[勝/か]つ…\n『[妖魔界/ようまかい]の[王/おう]』の[名/な]にかけてな。",
+    "french": "Mais la prochaine fois, je gagnerai…\nsur mon honneur de « roi du monde des Yo-kai ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "まだ[終/お]わりではないぞ！！",
+    "french": "Ce n'est pas encore fini !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "やはり[優勝/ゆうしょう]は　[妖怪探偵団/ようかいたんていだん]とエンマ[様/さま]でしたか！",
+    "french": "Comme prévu, ce sont les détectives Yo-kai et le seigneur Enma qui gagnent !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりが[２人/ふたり]…！？\nそうか！　[過去/かこ]のぬらりと[今/いま]の…！",
+    "french": "Deux Zazel… ?!\nJe vois ! Le Zazel du passé et celui d'aujourd'hui… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ええ　その[通/とお]りです！\n[時空/じくう]を[超/こ]えた　この[２人/ふたり]のぬらり…",
+    "french": "Oui, exactement !\nCes deux Zazel, à travers le temps et l'espace…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]のため！",
+    "french": "Pour le seigneur Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔様/えんまさま]のため！",
+    "french": "Pour le roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "この　ダブルぬらりが\n[一肌/ひとはだ]…　いえ　[二/ふた][肌/はだ][脱/ぬ]ぎましょう！",
+    "french": "Le Double Zazel va\nse retrousser les manches… non, les quatre manches !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "えええ～っ！？",
+    "french": "Quoiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんと～！！　[優勝/ゆうしょう]チームへのサプライズ！\n[２人/ふたり]のぬらりひょん[様/さま]との　スペシャルマッチだ～！！",
+    "french": "Ça alors~ !! Une surprise pour l'équipe gagnante !\nUn match spécial contre les deux Zazel~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5380.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "やった～！\nぬらりひょんたちに[勝/か]ったよ！！",
+    "french": "Ouais~ !\nOn a battu les Zazel !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　オレたちの[勝/か]ち～！\nさすが　イツキだな！",
+    "french": "Hé hé, c'est notre victoire~ !\nT'es trop fort, Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　お[前/まえ]たち　また[腕/うで]をあげたな！\nいっしょに[戦/たたか]うのも　[楽/たの]しかったぜ　<NAME_SHIN_8888>！",
+    "french": "Oui ! Vous avez encore progressé !\nC'était sympa de se battre ensemble, <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さすがですね　エンマ[様/さま]…\nその[活躍/かつやく]ぶりに『[先代/せんだい]』もお[喜/よろこ]びでしょう。",
+    "french": "Remarquable, seigneur Enma…\nVos exploits doivent réjouir votre « prédécesseur ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ん…？　じいちゃんが…？",
+    "french": "Hm… ? Grand-père… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5400.cfg.bin",
+        4
+      ]
+    ]
+  }
+]

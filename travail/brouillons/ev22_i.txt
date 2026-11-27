@@ -1,0 +1,92 @@
+# Scènes ev22 — Sumochi et le Bar Yuki-Onna
+# スナックゆきおんな = Bar Yuki-Onna (jeu de mots : bar à chips)
+
+@ev22_8610
+0 Hm ? Tu me veux quelque chose, mochi ?
+1 J'ai une question…\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?
+2 J'ai une question…\nTu saurais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?
+3 J'ai une question.\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?
+4 Scolo-pendre ? Hmm…\nIl me semble que j'ai croisé une certaine Scolo-pendre récemment…
+5 C'est vrai ?!\nTu veux bien nous parler de Scolo-pendre ?!
+6 …… !! Si ça ne te dérange pas,\ntu veux bien nous parler de Scolo-pendre ?
+7 Sérieux ?!\nHé, tu veux bien nous parler de Scolo-pendre ?!
+8 D'accord, mochi.\nJe vais te parler de Scolo-pendre, mochi.
+9 Ah ! Non…\nC'était quoi, déjà… J'ai oublié, mochi.
+10 Hein… ?! Tu as oublié… ?
+11 Hein… Tu as oublié… ?
+12 Il me semble que Scolo-pendre m'a demandé quelque chose,\nmais quoi… Je ne m'en souviens plus, mochi.
+13 Au fait, j'ai faim, mochi !\nSi je mange quelque chose, je m'en souviendrai peut-être, mochi !
+14 Quoi… Ça va vraiment t'aider à t'en souvenir ?
+15 … Ça va vraiment t'aider à t'en souvenir ?
+16 C'est quoi, ça… Ça va vraiment t'aider à t'en souvenir ?
+17 Avec le ventre plein, je m'en souviendrai, c'est sûr, mochi !\nTu m'apportes à manger, mochi ?
+18 D'accord, je t'apporte à manger…\nTu as envie de quelque chose ?
+19 D'accord, je t'apporte à manger…\nTu as envie de quelque chose ?
+20 Bon, tant pis, je t'apporte à manger…\nTu veux manger quoi ?
+21 Oh, tu comprends vite, mochi ♪
+22 Alors je veux une [CG2]Galette de riz[C], mochi !\nSi je la mange, je crois que je m'en souviendrai, mochi !
+23 Une [CG2]Galette de riz[C]…\nJe te l'apporte tout de suite.
+24 Une [CG2]Galette de riz[C]…\nJe te l'apporte tout de suite.
+25 Une [CG2]Galette de riz[C].\nJe te l'apporte tout de suite.
+26 Une [CG2]Galette de riz[C]…\nJe te l'apporte tout de suite, attends-moi.
+27 Je t'attends, mochi, je compte sur toi, mochi ♪
+28 Oh, quel dommage, mochi.\nComme ça, je ne vais pas m'en souvenir, mochi…
+29 Non, vraiment, je regrette beaucoup\nde ne pas pouvoir t'aider, mochi. Salut.
+
+@ev22_8620
+0 Si je mange une [CG2]Galette de riz[C],\nje crois que je me souviendrai de Scolo-pendre, mochi !
+1 Les galettes de riz, ça s'achète\ndans une [CR2]supérette[C], non… ?
+2 Les galettes de riz, ça s'achetait\ndans une [CR2]supérette[C], non… ?
+3 Alors je compte sur toi, mochi, je t'attends, mochi ♪
+4 Oh ! Tu m'as déjà apporté\nune [CG2]Galette de riz[C], mochi ?<SEL0001/0/1>
+5 Oh, quel dommage, mochi.
+6 Si je ne mange pas de [CG2]Galette de riz[C],\nje ne vais pas me souvenir de Scolo-pendre, mochi…
+
+@ev22_8630
+0 Si je mange un [CG2]Riz gourmand[C],\ncette fois, je me souviendrai de Scolo-pendre, mochi !
+1 Le riz gourmand, ça s'achète\ndans une boutique du [CR2]monde des Yo-kai[C], non… ?
+3 Oh oh ! Tu m'as déjà apporté\nun [CG2]Riz gourmand[C], mochi ?<SEL0001/0/1>
+5 Si je ne mange pas de [CG2]Riz gourmand[C],\nje ne vais pas me souvenir de Scolo-pendre, mochi…
+
+@ev22_8810
+0 J'ai un peu l'impression\nqu'il profite de nous…
+1 En tout cas, il ne reste plus qu'à préparer\nune [CG]Galette de riz[C]…
+2 J'en ai déjà vu dans une [CR]supérette[C] !
+
+@ev22_8820
+0 Là, il profite vraiment\nde nous, non ?!
+1 … J'espère que la prochaine fois,\nil se souviendra de Scolo-pendre…
+2 Le [CG]Riz gourmand[C], ça s'achète\ndans une boutique du monde des Yo-kai !
+3 C'est une boulette de riz énorme\nqui donne du courage quand on la finit !
+
+@ev22_9020
+0 Ça ! C'est exactement ça qu'il me fallait !
+1 Merci !\nJe suis satisfait, alors je rentre !!
+
+@ev22_9050
+0 …… !! Tu me le donnes vraiment ?! Merci !
+1 J'ai senti de l'affection…\nMon cœur est comblé, alors je rentre.
+
+@ev22_9100
+0 Ouf… Ils sont tous partis.\nMerci de m'avoir aidée.
+1 Je suis contente qu'ils aiment mon établissement,\nmais être trop apprécié, c'est embêtant aussi.
+2 Alors, madame !\nDites-nous ce que vous savez sur Scolo-pendre !
+3 Ne vous précipitez pas comme ça.\nPas besoin de vous presser, je vais vous le dire.
+4 Scolo-pendre, la Yo-kai qui vole les âmes…\nEn fait, elle…
+6 … elle est plutôt « gourmet », malgré les apparences.
+7 Comment… ?
+8 Hein… Gourmet… ?
+9 Vous ne connaissez pas ?\n« Gourmet », ça veut dire qu'elle est très difficile sur la nourriture.
+10 Si, on sait ce que ça veut dire !\nMais c'est tout ce que vous savez ?!
+11 Oh, c'est une info plutôt utile, vous verrez.\nSurtout dans le monde des Yo-kai.
+12 Comment ça…
+13 Bon, grâce à vous, je peux rouvrir !\nIl faut vite que je me prépare !
+14 Au fait, c'est quoi comme établissement, ici ?\nUn bar… avec de l'alcool… ?
+15 Hein ? Je ne sers pas d'alcool.\nRappelez-vous le nom du bar.
+16 Euh, c'était…
+17 Le « Bar Yuki-Onna ».\nComme son nom l'indique, c'est un bar à chips.
+18 Un bar… à chips ?!
+19 Alors ces clients étaient juste\nsurexcités à cause des chips…
+20 J'ai de très bonnes chips,\nalors ça les surexcite un peu.
+21 Revenez souvent, vous aussi ♪
+22 Haha… Oui…

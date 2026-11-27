@@ -1,0 +1,75 @@
+REPRISE DU PROJET YO-KAI WATCH 4 FR — 24 novembre 2026
+
+ÉTAT ACTUEL : lire ETAT_REPRISE.txt et travail/francais/avancement.json.
+Le travail porte maintenant sur l'intégralité du corpus extrait du jeu.
+Archive cumulative courante : livrables/YW4-FR-traduction-en-cours.zip.
+Les sections suivantes conservent l'historique des premiers petits lots.
+
+MISE À JOUR — 26 novembre 2026
+Deuxième lot : 29 dialogues supplémentaires du Mont Zéphyr.
+Archive cumulée : livrables/YW4-Dialogues-FR-lots01-02.zip
+Total : 82 dialogues dans cinq fichiers (53 du premier lot + 29 nouveaux).
+Le deuxième lot utilise une reconstruction des références de chaînes, ce qui
+permet des phrases plus longues que le japonais original.
+Reproduction : python -X utf8 construire_lot02.py
+Rapport : livrables/verification-lot02.json
+Relecture après reconstruction, conservation des références et des balises,
+intégrité ZIP et absence de japonais dans le fichier du lot 02 vérifiées.
+Les noms propres signalés dans le rapport restent à harmoniser ; le patch
+n'est pas installé et l'affichage en jeu n'a pas été vérifié.
+Reste dans le périmètre inventorié après les deux lots : 3 910 chaînes
+contenant du japonais. Les chiffres ci-dessous décrivent le premier lot.
+
+Le dossier contient désormais une base de travail reproductible.
+
+LIVRABLE
+livrables/YW4-Dialogues-FR-reprise.zip
+Complément de quatre fichiers au patch actuellement installé : 53 dialogues.
+Ce lot reprend 37 dialogues du travail précédent (avec deux corrections)
+et ajoute 16 dialogues de personnages dans la supérette.
+L'enseigne utilise le nom « Tout pour tous » déjà présent dans le patch.
+
+Le complément n'est PAS installé et n'a PAS été testé en jeu.
+Ce n'est pas une traduction complète du jeu.
+
+REPRODUIRE
+Depuis ce dossier : python -X utf8 reprendre.py
+Python utilise uniquement sa bibliothèque standard.
+sources/ conserve les fichiers texte du patch lors de la première exécution.
+Les exécutions suivantes utilisent cette copie pour les fichiers déjà présents.
+Le script parcourt encore le chemin du patch installé pour découvrir les fichiers.
+
+DONNÉES
+inventaire.json : chaînes contenant du japonais, fichier et adresse en octets.
+traductions.json : texte source, traduction française, adresse et capacité.
+dialogues_precedents.json : traductions récupérées de l'ancien projet.
+livrables/verification.json : résultat des vérifications automatiques.
+archives_precedentes/ : compléments antérieurs, conservés sans modification.
+
+VÉRIFICATIONS
+Décodage UTF-8 strict, limites des tables, capacité en octets, balises de
+personnages/couleurs, nombre de sauts de ligne, taille des fichiers, relecture
+des chaînes à leurs adresses originales et intégrité de l'archive ZIP.
+Les chaînes non modifiées sont également comparées aux sources.
+Les remplacements sont complétés par des octets nuls dans leur espace initial.
+Ces contrôles ne prouvent pas le bon affichage ou le fonctionnement en jeu.
+
+ÉTAT
+465 fichiers texte examinés dans le patch installé.
+3 992 chaînes contenant des caractères japonais avant ce lot ; 3 939 après.
+Ces chiffres ne mesurent PAS la couverture du jeu complet : les scripts
+d'événements, le contenu absent du patch et les DLC restent à inventorier.
+Les noms propres japonais et les éventuels textes inutilisés sont inclus.
+Le complément antérieur de 37 surnoms n'est pas fusionné avec ce lot.
+
+SUITE
+1. Tester ces quatre fichiers dans le jeu après sauvegarde du patch installé.
+2. Continuer les dialogues de carte à partir de l'inventaire.
+3. Harmoniser les noms propres avec les traductions déjà présentes.
+4. Examiner les scripts d'événements et la couverture du jeu de base/DLC.
+
+INSTALLATION MANUELLE ÉVENTUELLE
+Fermer le jeu. Sauvegarder les quatre fichiers correspondants sous
+C:\Games\YW4 Recomp\mods\contents\romfs\data\common\text\ja\map
+puis extraire l'archive dans C:\Games\YW4 Recomp\mods\contents.
+Pour annuler, remettre les quatre fichiers sauvegardés.

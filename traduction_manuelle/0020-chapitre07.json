@@ -1,0 +1,1278 @@
+[
+  {
+    "source": "よし！　[今度/こんど]こそやっつけたぞ！",
+    "french": "Bien ! Cette fois, on l'a eue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やった…！　さすが[探偵団/たんていだん]！",
+    "french": "Ouais… ! Les détectives sont trop forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "『あのお[方/かた]』のため…\nこんなところで　やられるわけにはいかないんだよ！！",
+    "french": "Pour « Lui »…\nJe ne peux pas me faire battre ici !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "こうなったら　あの[娘/むすめ]の[魂/たましい]を\n[使/つか]わせてもらうしか　ないねえ！",
+    "french": "Puisque c'est comme ça, je vais devoir\nutiliser l'âme de cette gamine !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まさかあれは…　タエの[魂/たましい]！？",
+    "french": "Ne me dites pas que c'est… l'âme de Colette ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あ　あいつ！\nタエの[魂/たましい]を　[取/と]り[込/こ]んだのか！？",
+    "french": "Qu… Elle !\nElle a absorbé l'âme de Colette ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "くっ…！　さっきの[姿/すがた]より\nはるかに　パワーアップしているぞ！",
+    "french": "Ngh… ! Elle est bien plus puissante\nqu'il y a un instant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　タエ…\nオレはどうすれば…。",
+    "french": "Non… Colette…\nQu'est-ce que je peux faire… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　いいねえ…！\n[力/ちから]がみなぎってくるよ！",
+    "french": "Ah… C'est bon, ça… !\nJe déborde de puissance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "これはあの[娘/むすめ]に[感謝/かんしゃ]しないとだねえ\nおいしい[魂/たましい]を　ありがとうってさ！",
+    "french": "Je devrais remercier cette gamine…\nMerci pour cette âme délicieuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "アーハッハッハッハ！",
+    "french": "AHAHAHAHA !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "タエを…　[返/かえ]せーーー！！",
+    "french": "Rends-nous… Colette !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "なっ　なんだ！？",
+    "french": "Qu… Qu'est-ce que c'est ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>！　お[前/まえ]　[妖怪/ようかい]ウォッチが！！",
+    "french": "<NAME_SHIN_8888> ! Ta Yo-kai Watch… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "まさか　ここにきて\n[真/しん]の[力/ちから]を　[目覚/めざ]めさせたというのか！！",
+    "french": "Ne me dis pas qu'il a éveillé\nson véritable pouvoir maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　なにも　[不思議/ふしぎ]なことじゃないさ。",
+    "french": "Hé… Il n'y a rien d'étonnant à ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>の　ともだちを[想/おも]う[気持/きも]ち！\nその[強/つよ]い[気持/きも]ちに　ウォッチが[応/こた]えたんだ！",
+    "french": "L'amitié de <NAME_SHIN_8888> pour son amie !\nLa Watch a répondu à ce sentiment si fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "なにを　わけのわからないことを…！！\nそんなモン　[私/わたし]が[食/く]ってやるよ！",
+    "french": "Qu'est-ce que c'est que ces bêtises… !\nJe vais dévorer tout ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>！　いけるか！？",
+    "french": "<NAME_SHIN_8888> ! Tu peux y aller ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　みんなは[下/さ]がっててくれ！",
+    "french": "Oui ! Reculez, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "この[戦/たたか]いは…　オレが[決着/けっちゃく]をつけてやる！",
+    "french": "Ce combat… c'est moi qui vais le terminer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "…わかった。　[絶対/ぜったい]に[負/ま]けないで！",
+    "french": "… D'accord. Surtout, ne perds pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]の[戦/たたか]いとなれば\nそれは　[拙者/せっしゃ]の[戦/たたか]いであることと[同義/どうぎ]！",
+    "french": "Le combat de messire <NAME_SHIN_8888>\nest aussi le mien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[拙者/せっしゃ]　どこまでもお[供/とも]するでござるよ！",
+    "french": "Je vous suivrai jusqu'au bout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "スーさん…\nああ！　いっしょに[戦/たたか]ってくれ！",
+    "french": "Sussan…\nOui ! Battons-nous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[長話/ながばなし]は　[終/お]わったか！\nそれじゃ　あの[小娘/こむすめ]と[同/おな]じところに[送/おく]ってやるよ！！",
+    "french": "Vous avez fini de bavarder ?!\nAlors je vais vous envoyer rejoindre cette gamine !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "タエは　[絶対/ぜったい]に[連/つ]れもどす！\nいくよ　スーさん！",
+    "french": "Je ramènerai Colette, quoi qu'il arrive !\nOn y va, Sussan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ゲ…　ゲフ～～～……。",
+    "french": "Bur… Burp……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレたちの[勝/か]ちだ！",
+    "french": "On a gagné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ま　まいりました……。",
+    "french": "J… Je me rends……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>！　やったな！",
+    "french": "<NAME_SHIN_8888> ! Bien joué !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "すごい！　ホントに[倒/たお]しちゃった…！",
+    "french": "Incroyable ! Il l'a vraiment battue… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "フッ　アイツはこれから[強/つよ]くなるぞ！",
+    "french": "Hé, ce garçon va devenir encore plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "タエ！！",
+    "french": "Colette !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "はっ！　もどってこれた！？",
+    "french": "Ah ! Je suis revenue ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]か！　タエ！",
+    "french": "Ça va, Colette ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>！　イツキ！",
+    "french": "<NAME_SHIN_8888> ! Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まったく　[心配/しんぱい]させやがって。",
+    "french": "Franchement, tu nous as fait une de ces peurs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "フフッ…　[妖怪/ようかい]ウォッチ\nちゃんと　[使/つか]えるようになったんだね。",
+    "french": "Hi hi… Tu arrives de nouveau\nà utiliser ta Yo-kai Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ああ　なんとかね。\nもう[完全復活/かんぜんふっかつ]！　…って[感/かん]じかな。",
+    "french": "Oui, plus ou moins.\nJe suis complètement remis… on va dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ったく…　あれだけ[人/ひと]を\nヒヤヒヤさせておいて　よく[言/い]うぜ。",
+    "french": "Franchement… Après nous avoir fait\npeur à ce point, tu as du culot.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　タマモの[中/なか]から[見/み]てたよ。　<NAME_SHIN_8888>が\n[私/わたし]を[助/たす]けるために　かんばってくれてるとこ…",
+    "french": "J'ai tout vu de l'intérieur de Scolo-pendre.\n<NAME_SHIN_8888>, tu t'es battu pour me sauver…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ありがと　<NAME_SHIN_8888>！\nすっごくカッコよかったよ！",
+    "french": "Merci, <NAME_SHIN_8888> !\nTu étais super classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あ…　ああ！\nと　とにかく[無事/ぶじ]でよかったよ…。",
+    "french": "Ah… Euh, oui !\nB… Bref, je suis content que tu ailles bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "フ～　[今回/こんかい]もこれで[事件解決/じけんかいけつ]だな！\n[正直/しょうじき]<NAME_SHIN_8888>には　おどろかされたな！",
+    "french": "Ouf, encore une affaire résolue !\nFranchement, <NAME_SHIN_8888> m'a épaté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "だね！　<NAME_SHIN_8888>くんの\n[強/つよ]い[想/おも]いがあったからこそ　タマモを[倒/たお]せたんだよ。",
+    "french": "C'est clair ! C'est grâce à la volonté\nde <NAME_SHIN_8888> qu'on a pu battre Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "おい　タマモ。\n[他/ほか]の[人間/にんげん]の[魂/たましい]は　どこにいったんだ？",
+    "french": "Hé, Scolo-pendre.\nOù sont passées les âmes des autres humains ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は[私/わたし]の[手元/てもと]にない…。\nうばった[魂/たましい]は　すでに『あのお[方/かた]』にお[渡/わた]しした…。",
+    "french": "Je ne les ai plus…\nJ'ai déjà remis les âmes volées à « Lui »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "『あのお[方/かた]』は　もうすぐ[開催/かいさい]される\n[閻魔武闘会/えんまぶとうかい]のために　[力/ちから]を[蓄/たくわ]えておられるのだ…。",
+    "french": "« Il » accumule des forces\npour le tournoi d'Enma, qui aura bientôt lieu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "(やはり　[姉/ねえ]ちゃんたちの[魂/たましい]はここにはなかったか…)",
+    "french": "(Je m'en doutais… Les âmes de ma sœur et des autres n'étaient pas ici…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "おい　その『あのお[方/かた]』は[誰/だれ]なんだ？\n[閻魔武闘会/えんまぶとうかい]とやらに[行/い]けば　[会/あ]えるのか？",
+    "french": "Hé, c'est qui, ce « Lui » ?\nOn peut le voir si on va à ce tournoi d'Enma ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "そ　それだけは[口/くち]が[裂/さ]けても[言/い]えない！\n[言/い]ったが[最後/さいご]　[私/わたし]が[消/け]されてしまう！",
+    "french": "Ç… Ça, je ne le dirai jamais, même sous la torture !\nSi je parle, je serai effacée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[命/いのち]が[惜/お]しけりゃ　『あのお[方/かた]』に\n[会/あ]おうなんて[考/かんが]えないことだね…！",
+    "french": "Si tu tiens à la vie,\nne pense même pas à « Le » rencontrer… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "チッ…　まだ[逃/に]げる[力/ちから]を[残/のこ]していたか。",
+    "french": "Tch… Elle avait encore la force de s'enfuir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "（だが　ヤツの[怖/こわ]がりようはなんだ？\n『あのお[方/かた]』ってのは[味方/みかた]じゃないのか…　それとも…）",
+    "french": "(Mais pourquoi avait-elle aussi peur ?\n« Lui », ce n'est pas son allié… ou alors…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "やれやれ…　まだ[先/さき]は[長/なが]そうだ。",
+    "french": "Pfff… On n'est pas encore au bout de nos peines.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "あ～もう　[私/わたし]おなかペコペコ！\n[魂/たましい]とられても　お[腹/なか]ってへるんだね！",
+    "french": "Aaah, je meurs de faim !\nMême quand on te vole ton âme, tu as faim, en fait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "タエ…　たくましすぎるって。",
+    "french": "Colette… Tu es vraiment trop solide.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "よし！　[事件/じけん]も[解決/かいけつ]したし\nここは　みんなでスシでも[食/た]べにいくか！！",
+    "french": "Bon ! L'affaire est réglée,\nalors allons tous manger des sushis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "おお　いいね！\nオレ　[実/じつ]は[気/き]になってたんだよ！",
+    "french": "Oh, bonne idée !\nEn fait, ça me faisait envie depuis tout à l'heure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[今回/こんかい]は　[力/ちから]を[見/み]せることはありませんでしたね。\n[本当/ほんとう]に[我々/われわれ]が[求/もと]める[力/ちから]を　[持/も]っているのでしょうか？",
+    "french": "Cette fois, elle n'a pas montré son pouvoir.\nPossède-t-elle vraiment le pouvoir que nous cherchons ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "…いずれ　わかるさ。",
+    "french": "… On le saura bien assez tôt.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[天野/あまの]<NAME_NATSUME_8>…\nお[前/まえ]の[本性/ほんしょう]を[見/み]せてもらうぞ。",
+    "french": "<NAME_NATSUME_8> Adams…\nTu vas devoir nous montrer ta vraie nature.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1800.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]にいいの？　これから[先/さき]も\n[危険/きけん]なことが　あるかもしれないよ？",
+    "french": "Tu es vraiment sûr ? À l'avenir aussi,\nça risque d'être dangereux, tu sais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　オレ[決/き]めたんだ。",
+    "french": "Oui, c'est décidé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "タマモに　[魂/たましい]を[集/あつ]めさせていたヤツ…\n[母/かあ]ちゃんたちの[魂/たましい]を[持/も]っているのも　きっとそいつだ。",
+    "french": "Celui qui faisait récolter des âmes à Scolo-pendre…\nC'est sûrement lui qui a aussi les âmes de ma mère et des autres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あのタマモを[従/したが]わせるってことは\n[相当/そうとう]　[強/つよ]い[妖怪/ようかい]ってことだよね…。",
+    "french": "S'il arrive à se faire obéir de Scolo-pendre,\nc'est qu'il doit être drôlement fort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どこの[誰/だれ]か[知/し]らないが　そいつは[妖魔界/ようまかい]で[行/おこな]われる\n『[閻魔武闘会/えんまぶとうかい]』という[大会/たいかい]に[現/あらわ]れるらしい…。",
+    "french": "Je ne sais pas qui c'est, mais il paraît qu'il va apparaître\nau « tournoi d'Enma », dans le monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[魂/たましい]を[取/と]り[返/かえ]すチャンスは　そのときしかない…！\nそれまでオレは　もっと[強/つよ]くならなきゃ！",
+    "french": "C'est notre seule chance de récupérer les âmes… !\nD'ici là, il faut que je devienne plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "だから　[探偵団/たんていだん]に[入/はい]って\nみんなみたいに　[強/つよ]くなりたいんだ！",
+    "french": "Alors je veux entrer chez les détectives\net devenir aussi fort que vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[意志/いし]は[固/かた]まってるみたいだね。",
+    "french": "On dirait que ta décision est prise.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あ　あと…\n[未来/みらい]にも　ちょっと[行/い]ってみたいし…。",
+    "french": "Et a… aussi…\nJ'aimerais bien voir à quoi ressemble le futur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[妖魔界/ようまかい]もすごかったけど\n[未来/みらい]の[世界/せかい]も　きっとおどろくと[思/おも]うよ！",
+    "french": "Hi hi, le monde des Yo-kai était incroyable,\nmais le futur aussi va sûrement t'épater !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[大歓迎/だいかんげい]だぜ　<NAME_SHIN_8888>！\nこれでまた[仲間/なかま]が[増/ふ]えたな！",
+    "french": "Bienvenue, <NAME_SHIN_8888> !\nUn nouveau membre dans l'équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "……！　ありがとう！\nみんな　これからよろしく！",
+    "french": "……! Merci !\nTout le monde, à partir de maintenant, je compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]！\n[拙者/せっしゃ]　どこまでもお[供/とも]するでござるよ！！",
+    "french": "Messire <NAME_SHIN_8888> !\nJe vous suivrai jusqu'au bout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]　さっきはカッコよかったぜ。\nあっちでも<NAME_SHIN_8888>のこと　[頼/たの]んだぞ。",
+    "french": "Toi, tu étais classe tout à l'heure.\nLà-bas aussi, veille bien sur <NAME_SHIN_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "みんな　あらためて\n[助/たす]けてくれて[本当/ほんとう]にありがとう。",
+    "french": "Tout le monde, encore une fois,\nmerci beaucoup de m'avoir sauvée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "もともとは『[黒/くろ]い[太陽/たいよう]』っていうのを[調/しら]べるために\nこの[時代/じだい]の　[巻物/まきもの]をさがしに[来/き]たんだったよね！",
+    "french": "Au départ, vous étiez venus à cette époque chercher des parchemins\npour enquêter sur ce fameux « soleil noir », c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "だったら　そのことは[私/わたし]にまかせて！\n『[黒/くろ]い[太陽/たいよう]』について　しっかり[調/しら]べてみせるから！",
+    "french": "Alors laissez-moi m'en occuper !\nJe vais faire des recherches sérieuses sur le « soleil noir » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うん　ありがとう！\nよろしくね　タエちゃん！",
+    "french": "Oui, merci !\nJe compte sur toi, Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　そろそろ[行/い]くか！",
+    "french": "Bon, il est temps d'y aller !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…　お[前/まえ]ならやれるはずだ。\n[未来/みらい]でも　がんばれよ。",
+    "french": "<NAME_SHIN_8888>… Je sais que tu vas y arriver.\nBon courage dans le futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の<NAME_SHIN_8888>なら\nもう　[心配/しんぱい]はしてないけどね！",
+    "french": "Maintenant, je ne m'inquiète plus\npour le <NAME_SHIN_8888> d'aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[２人/ふたり]とも…",
+    "french": "Vous deux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　オレ\nもっともっと[強/つよ]くなってくるから！",
+    "french": "Oui ! Je vais devenir\nencore beaucoup plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "フッ　<NAME_SHIN_8888>…\n[言/い]ったからには…",
+    "french": "Hé, <NAME_SHIN_8888>…\nMaintenant que tu l'as dit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "『[最後/さいご]まで[投/な]げんな！』　…でしょ？",
+    "french": "« Ne lâche pas avant la fin ! »… C'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "お　おい…！　オレのセリフ…！",
+    "french": "H… Hé… ! C'est ma réplique… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]！　もう[何/なに]があったとしても\nあきらめたりしないよ！",
+    "french": "Ne t'en fais pas ! Quoi qu'il arrive,\nje n'abandonnerai plus jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "オレは　[最後/さいご]まで[投/な]げない！\n…それじゃ　[行/い]ってくる！",
+    "french": "Je ne lâcherai pas avant la fin !\n… Bon, j'y vais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>たちは\n[元気/げんき]にしてるかな？",
+    "french": "Je me demande si <NAME_SHIN_8888>\net les autres vont bien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そりゃ　[相変/あいか]わらず[元気/げんき]に\n[雪/ゆき]の[中/なか]を[走/はし]ってんだろ～。",
+    "french": "Ils doivent courir dans la neige,\ntoujours aussi pleins d'énergie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みんなは　イツキの[屋敷/やしき]かな？\n[巻物/まきもの]　[見/み]つかるといいけど…。",
+    "french": "Les autres sont au manoir de Daniel ?\nJ'espère qu'on trouvera les parchemins…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]たちは\n[CR][街/まち]の[東側/ひがしがわ][C]にいるでござる！",
+    "french": "Messire <NAME_SHIN_8888> et les autres\nsont [CR]à l'est de la ville[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　すぐ[行/い]く！\n[待/ま]ってて　みんな！",
+    "french": "Oui, on arrive tout de suite !\nAttendez-nous, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれが[玉藻前/たまものまえ]…\nすごくイヤな[感/かん]じがした…。",
+    "french": "C'était donc ça, Tamamo-no-Mae…\nElle m'a fait une très mauvaise impression…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くう…　[自分/じぶん]の[力不足/ちからぶそく]が\nふがいないで　ござる…。",
+    "french": "Ngh… Mon manque de force\nme fait honte…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[私/わたくし]って　マジで\n[大王/だいおう]さまの[側近/そっきん]なんです…？\n",
+    "french": "Dans le futur, je suis vraiment\nle conseiller du grand roi… ?\n",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふふふ…　それはご[自分/じぶん]の[目/め]で\n[確/たし]かめるのが　いいでしょう。",
+    "french": "Hé hé hé… Le mieux, c'est que vous\nle constatiez de vos propres yeux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うまそうなニオイがしそうな\n[場所/ばしょ]に　[行/い]ってみるニャンよ！",
+    "french": "Allons voir les endroits\nqui sentent bon, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレっちが　[一番/いちばん]の[名店/めいてん]を\nかぎ[当/あ]ててやるニャン！",
+    "french": "Je vais flairer\nle meilleur restaurant, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]て！　タマモ！",
+    "french": "Attends ! Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くっ！　あのデカさのわりに\n[逃/に]げ[足/あし]は[速/はや]いな…！",
+    "french": "Ngh ! Pour sa taille,\nelle court drôlement vite… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖魔界/ようまかい]にふさわしくない[存在/そんざい]…[C]\nそう[言/い]ってたな。",
+    "french": "[CR]Quelque chose qui n'a rien à faire dans le monde des Yo-kai…[C]\nC'est ce qu'il a dit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "つまり　この[世界/せかい]に\nいるはずないものってことか？",
+    "french": "Autrement dit, une chose qui ne devrait\npas se trouver dans ce monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あそこにいるのは…！\nキツネの[妖怪/ようかい]　[CG]キュウビ[C]か！",
+    "french": "Là-bas, c'est… !\nLe Yo-kai renard, [CG]Kyubi[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まさか　[同/おな]じキツネの[妖怪/ようかい]に\n[化/ば]けてたり　しないよな…？",
+    "french": "Elle ne se serait pas déguisée\nen un autre Yo-kai renard, quand même… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "タマモが[化/ば]けてたワケじゃ\nなさそうだな…。",
+    "french": "On dirait que ce n'était pas\nScolo-pendre déguisée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]をとり[直/なお]して\n[他/ほか]の[場所/ばしょ]をさがしにいくぞ！",
+    "french": "On se reprend, et on va chercher\nailleurs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あそこにいるのは\n[CG]コンたん[C]だな。",
+    "french": "Là-bas, c'est\n[CG]Jeniflair[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモと[同/おな]じ　キツネ[妖怪/ようかい]だ。\n…[油断/ゆだん]するなよ。",
+    "french": "Un Yo-kai renard, comme Scolo-pendre.\n… Restez sur vos gardes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ここには\n[逃/に]げてなかったようだな…。",
+    "french": "On dirait qu'elle ne s'est pas\nenfuie par ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモめ…\nどこに　[姿/すがた]を[隠/かく]したんだ？",
+    "french": "Scolo-pendre…\nOù est-ce qu'elle s'est cachée ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いけ！　<NAME_SHIN_8888>！\nお[前/まえ]なら　やれるはずだ！",
+    "french": "Vas-y, <NAME_SHIN_8888> !\nJe sais que tu peux y arriver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[見/み]ててくれ！\nタエは[絶対/ぜったい]に[助/たす]ける！",
+    "french": "Oui ! Regarde-moi bien !\nJe vais sauver Colette, quoi qu'il arrive !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev07_7900.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

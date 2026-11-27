@@ -1,0 +1,3907 @@
+[
+  {
+    "source": "ふぅ…　ご[覧/らん]の[通/とお]り　いま　ランニング[中/ちゅう]なんだ。\n[脱/だつ]・[運動不足/うんどうぶそく]　が　[今年/ことし]の[夏/なつ]の[目標/もくひょう]！",
+    "french": "Pfiou… Comme tu vois, je fais mon jogging.\nEn finir avec le manque d'exercice, c'est mon objectif de l'été !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[坂/さか]が[多/おお]くて　いい[運動/うんどう]になるから\nわざわざ　こっちの[方/ほう]まで　[走/はし]りに[来/き]てるんだ。",
+    "french": "Il y a plein de côtes, c'est un bon exercice,\nalors je viens exprès courir par ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[脱/だつ]・[運動不足/うんどうぶそく]の[目標/もくひょう]は　ぜひ[達成/たっせい]したいね。\nでも　どこまで[運動/うんどう]すれば　[脱/だつ]なんだろう…。",
+    "french": "Je veux vraiment en finir avec le manque d'exercice.\nMais à partir de combien d'exercice, c'est fini ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "……いや　[考/かんが]えてもしかたないか。\n[今/いま]はただ　[無心/むしん]で[走/はし]るのみ……。",
+    "french": "…… Non, inutile d'y réfléchir.\nPour l'instant, je cours, l'esprit vide……",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[夏/なつ]のあいだ[中/じゅう]　ずーっと[走/はし]ったかいあって\nずいぶんと　[筋肉/きんにく]がついてきたよ。  ",
+    "french": "À force de courir tout l'été,\nj'ai pris pas mal de muscles.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おかげで[脚/あし]だけムキムキさ。\n…そう　[脚/あし]だけね。",
+    "french": "Grâce à ça, j'ai des jambes de bodybuilder.\n… Oui, juste les jambes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "キミも　[運動/うんどう]をするときは　[疲/つか]れすぎる[前/まえ]に\n[体/からだ]を[休/やす]めるのがオススメだよ。",
+    "french": "Toi aussi, quand tu fais du sport, je te conseille\nde te reposer avant d'être trop fatigué.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]は　もう[少/すこ]ししたら　[休憩/きゅうけい]するつもり…。\nでもまだ　[走/はし]れそうな[気/き]がするんだ…。",
+    "french": "Moi, je compte faire une pause bientôt…\nMais j'ai l'impression de pouvoir encore courir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[大学/だいがく]に[通/かよ]うために　[遠/とお]くの[町/まち]で[暮/く]らしてるんだが\n[向/む]こうの[町/まち]には　[銭湯/せんとう]がないんだよな。",
+    "french": "Pour mes études, je vis dans une ville lointaine,\nmais là-bas, il n'y a pas de bains publics.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[久々/ひさびさ]に[帰/かえ]ってきても　やっぱり[思/おも]うぞ。\n[銭湯/せんとう]は　[最高/さいこう]だってな！  ",
+    "french": "En revenant après tout ce temps, je le pense encore.\nLes bains publics, c'est le top !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]に[浴/あ]びる　ひとっ[風呂/ぷろ]も[最高/さいこう]だなぁ。",
+    "french": "Un bon bain le soir, c'est le top aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[湯/ゆ]あがりに[外/そと]に[出/で]てきて　[眺/なが]める[空/そら]が\nすごく[気持/きも]ちいいんだよなぁ。　",
+    "french": "Sortir après le bain et regarder le ciel,\nc'est tellement agréable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[大学/だいがく]に[通/かよ]うために　[遠/とお]くの[町/まち]に[暮/く]らしてるんだが\n[向/む]こうに[帰/かえ]っても　[銭湯/せんとう]がないと[思/おも]うとユウウツだ…。",
+    "french": "Pour mes études, je vis dans une ville lointaine,\net y retourner sans bains publics, ça me déprime…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うぅ～　[帰/かえ]りたくなくなってきた…\n[夏休/なつやす]みが[終/お]わるまで　[通/かよ]い[詰/つ]めるしかないか…。",
+    "french": "Ugh… J'ai plus envie de repartir…\nIl va falloir y aller tous les jours jusqu'à la fin des vacances…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[大学/だいがく]に[通/かよ]うために　[遠/とお]くの[町/まち]に[暮/く]らしてるんだが\n[向/む]こうには　[銭湯/せんとう]がないから　[今/いま]のうちに[楽/たの]しむよ。",
+    "french": "Pour mes études, je vis dans une ville lointaine,\net comme il n'y a pas de bains là-bas, j'en profite maintenant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[熱/あつ]いお[湯/ゆ]が[体/からだ]にしみる　あの[感覚/かんかく]を\n[肌/はだ]になじませて　[忘/わす]れないようにな！",
+    "french": "Cette sensation de l'eau chaude qui pénètre le corps,\nje veux la graver dans ma peau pour ne pas l'oublier !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[学校/がっこう]へ[行/い]くときは　[下/くだ]り[坂/ざか]で　ラクラク！\nでも[帰/かえ]り[道/みち]は　[上/のぼ]り[坂/ざか]で　ヒザがガクガク…。",
+    "french": "Pour aller à l'école, c'est la descente, trop facile !\nMais au retour, la montée, j'ai les genoux qui tremblent…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "だから　[教室/きょうしつ]に[教科書/きょうかしょ]を[置/お]いて　[帰/かえ]るんだ。\nホントはダメだから　みんなにはナイショね！ ",
+    "french": "Alors je laisse mes manuels en classe.\nEn vrai, c'est interdit, alors c'est un secret !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[宿題/しゅくだい]しようと[思/おも]ったら　[教科書/きょうかしょ]がないんだ！\n[学校/がっこう]に[置/お]きっぱなしにしてきちゃったみたい…。",
+    "french": "Je voulais faire mes devoirs, mais je n'ai pas mes manuels !\nJe les ai laissés à l'école…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[夏休/なつやす]み[中/ちゅう]って　[教室/きょうしつ]のカギ[開/あ]いているかなぁ。\n[開/あ]けてもらうってなると　[怒/おこ]られるだろうなぁ。",
+    "french": "Pendant les vacances, la classe est ouverte ?\nSi je dois demander qu'on m'ouvre, je vais me faire gronder…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "…[教科書/きょうかしょ]　[持/も]って[帰/かえ]らないの　ルール[違反/いはん]だもん。\n[重/おも]くても　[持/も]って[帰/かえ]っとけばよかったよ…。",
+    "french": "… Ne pas rapporter ses manuels, c'est contre les règles.\nMême s'ils étaient lourds, j'aurais dû les rapporter…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[小/ちい]さいころは　[不便/ふべん]って[思/おも]ってたけど\n[今/いま]　[見/み]ると　ここって[自然/しぜん]が[多/おお]くて[魅力的/みりょくてき]なの。",
+    "french": "Petite, je trouvais ça peu pratique,\nmais maintenant, je trouve ce coin plein de nature et charmant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[車通/くるまどお]りも[少/すく]ないし　[空気/くうき]もおいしいし\n[便利/べんり]…とは[言/い]えないけど　[私/わたし]は[好/す]きだな。",
+    "french": "Peu de voitures, de l'air pur…\nCe n'est pas vraiment pratique, mais moi, j'aime bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "この[辺/あた]りを[散歩/さんぽ]するのって　[楽/たの]しいの。\n[昔/むかし]の[空気感/くうきかん]が[感/かん]じられて　[雰囲気/ふんいき]もいいし。  ",
+    "french": "C'est agréable de se promener par ici.\nOn sent l'ambiance d'autrefois, c'est sympa.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…３０[年/ねん]ぐらい[経/た]てば　どうなってるかしら？\nできるだけ　そのまま[残/のこ]ってたらいいなぁ。  ",
+    "french": "… Dans trente ans, ça ressemblera à quoi ?\nJ'aimerais que ça reste le plus possible comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "このところ　[暑/あつ]い[日/ひ]が[続/つづ]くわねぇ。\nこんな[日/ひ]は　[家/いえ]でゆっくりしてたいとこだけど…",
+    "french": "Il fait chaud tous les jours ces temps-ci.\nPar un temps pareil, je resterais bien tranquille à la maison, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[夕飯/ゆうはん]の[食材/しょくざい]を　[買/か]いに[行/い]かなきゃなのよぉ。\n[主婦/しゅふ]はやることが[多/おお]くて　[大変/たいへん]だわぁ。",
+    "french": "il faut que j'aille acheter de quoi faire le dîner.\nUne femme au foyer a tant à faire, c'est épuisant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]は　[夫/おっと]が[夕飯/ゆうはん]を[作/つく]ってくれることが[多/おお]くてね。\n「ふだんのお[礼/れい]」なーんて　[言/い]われちゃって！",
+    "french": "Ces derniers temps, c'est souvent mon mari qui fait le dîner.\nIl dit que c'est « pour me remercier », figure-toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "お[言葉/ことば]に[甘/あま]えて　[家/いえ]でくつろぐつもりが\nなんだか[落/お]ち[着/つ]かなくて　[散歩/さんぽ]してるのよ～　うふふ！",
+    "french": "J'en ai profité pour me détendre à la maison,\nmais je tenais pas en place, alors je me promène, hi hi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "なんの　[駄菓子/だがし][買/か]ったの？",
+    "french": "Tu as acheté quels bonbons ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　ねりあめ　キャラメル…\nそれから　ドロップ[缶/かん]！",
+    "french": "Moi, des bonbons poisseux, des caramels…\net une boîte de bonbons aux fruits !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ドロップ[缶/かん]を[買/か]った？\nあれだけ[悩/なや]んで　[私/わたし]といっしょのやつ[買/か]ったのー！？",
+    "french": "Hein ? Tu as pris les bonbons aux fruits ?\nAprès avoir autant hésité, tu as pris les mêmes que moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "…いっぱい[入/はい]ってるから　[分/わ]けてあげるのに。",
+    "french": "… Il y en a plein, je t'en aurais donné.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "まだ　なにを[買/か]うか[決/き]めてないの…。",
+    "french": "Je n'ai pas encore choisi ce que j'achète…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "もうちょっと　なやんでから\n[買/か]いにいってくるね…！",
+    "french": "Je vais hésiter encore un peu\navant d'aller acheter… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "えへへ　おそろいがよかったの。\nいっしょに　[食/た]べようね！",
+    "french": "Hé hé, je voulais qu'on ait les mêmes.\nOn les mange ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "さくらの[湯/ゆ]には　[毎日/まいにち][通/かよ]っておりましてな。\n[日々/ひび]のちょいとした　[楽/たの]しみですわ。",
+    "french": "Je vais aux bains Sakura tous les jours.\nC'est mon petit plaisir quotidien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "ほどよい[温度/おんど]の[湯/ゆ]が　[老体/ろうたい]に[染/し]み[入/い]りますわい。",
+    "french": "Une eau juste à bonne température, ça fait du bien à mes vieux os.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[湯/ゆ]あがりの[体/からだ]に[吹/ふ]き[付/つ]ける\n[夜風/よかぜ]が[気持/きも]ち[良/い]いですなぁ！",
+    "french": "Le vent du soir sur le corps\naprès le bain, quel délice !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]が[降/ふ]った[夏/なつ]の[夜/よる]は　じめっとしますな。",
+    "french": "Les soirs d'été où il a plu, c'est humide.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "こんなときは　[銭湯/せんとう]で[汗/あせ]を[流/なが]すに[限/かぎ]りますなぁ！",
+    "french": "Dans ces cas-là, rien de tel que de suer aux bains publics !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[湯/ゆ]あがりに[飲/の]む\nキンキンに[冷/ひ]えた[牛乳/ぎゅうにゅう]の[美味/うま]さたるや！",
+    "french": "Un lait bien glacé après le bain,\nc'est un délice incomparable !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[町並/まちな]みや　[人/ひと]の[顔/かお]ぶれが[変/か]わっても\nこの[味/あじ]だけは　[昔/むかし]から[変/か]わりませんなぁ…。",
+    "french": "Même si les rues et les visages changent,\nce goût-là reste le même depuis toujours…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[一日/いちにち]の[〆/しめ]に　[銭湯/せんとう]で[疲/つか]れを[落/お]とす…\n[我/われ]ながら　[最高/さいこう]の[日課/にっか]ですなぁ。",
+    "french": "Pour finir la journée, effacer sa fatigue aux bains…\nC'est la meilleure des routines, si je puis dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[気持/きも]ちよく[今日/きょう]を[終/お]えられれば\n[明日/あす]の[朝日/あさひ]を[拝/おが]むのも　[楽/たの]しみに[思/おも]えますな。",
+    "french": "Quand on finit la journée en beauté,\non a hâte de voir le soleil se lever le lendemain.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[晴/は]れの[日/ひ]も[雨/あめ]の[日/ひ]も　[変/か]わりなく\n[銭湯/せんとう]というものは　いいものですなぁ。",
+    "french": "Qu'il fasse beau ou qu'il pleuve, c'est toujours pareil :\nles bains publics, c'est formidable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[疲/つか]れた[体/からだ]に[染/し]み[入/い]る　アツアツのお[湯/ゆ]は\n[生/い]きている！　ってことを[実感/じっかん]させてくれますな！",
+    "french": "L'eau brûlante qui pénètre le corps fatigué\nvous fait sentir que vous êtes vivant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[階段/かいだん]や[坂/さか]を　[上/のぼ]ったり[下/くだ]ったり…\nそれだけで　すぐに[疲/つか]れるようになったわ。",
+    "french": "Monter et descendre les escaliers et les côtes…\nrien que ça, je suis vite fatiguée maintenant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ[若/わか]いと[思/おも]っていたけれど…\nいつの[間/ま]にか　[私/わたし]も[年/とし]をとったのかしらね。",
+    "french": "Je me croyais encore jeune…\nmais j'ai vieilli sans m'en rendre compte, peut-être.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[年/とし]をとって　[体力/たいりょく]こそ[落/お]ちてきたけれど…\nやっぱり　まだまだ[元気/げんき]でいたいのよ。",
+    "french": "Avec l'âge, j'ai moins d'endurance…\nmais je veux quand même rester en forme.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "そのためには　[体/からだ]を[健康/けんこう]に[保/たも]つこと！\nだから[今日/きょう]も[坂/さか]や[階段/かいだん]を　[上/のぼ]り[下/お]り…。",
+    "french": "Pour ça, il faut garder la santé !\nAlors aujourd'hui encore, je monte et descends les côtes et les escaliers…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "ネコとは　なにゆえ　こうも[愛/あい]くるしいのか…\nネコ…　ネコ…　[見/み]ているだけで[幸/しあわ]せになれる…。",
+    "french": "Pourquoi les chats sont-ils aussi adorables…\nLes chats… Les chats… Rien que de les regarder, je suis heureux…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "ホントは　[見/み]るだけで[満足/まんぞく]したくないんだよ？\nできるなら　ナデナデしたいさ！",
+    "french": "En vrai, je ne veux pas me contenter de regarder.\nSi je pouvais, je les caresserais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "でも　[引/ひ]っかかれるのが[怖/こわ]くて\n[近付/ちかづ]くに[近付/ちかづ]けないのだ…　むむむ…。",
+    "french": "Mais j'ai peur de me faire griffer,\nalors je n'ose pas m'approcher… hmm…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "いつもはここにいるネコも　[雨/あめ]になると[姿/すがた]を[隠/かく]す…\nどこかで[雨宿/あまやど]りをしているんだろうか…。",
+    "french": "Le chat qui est toujours ici se cache quand il pleut…\nIl doit s'abriter quelque part…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "あぁ…　[雨/あめ]が[過/す]ぎ[去/さ]るのを[待/ま]つネコの[姿/すがた]…\n[想像/そうぞう]するだけで　なんと[愛/あい]らしいこと…。",
+    "french": "Ah… Un chat qui attend que la pluie passe…\nRien que de l'imaginer, c'est adorable…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[引/ひ]っかかれるのが　[怖/こわ]くなければ\nネコを　ナデナデできるのに…！",
+    "french": "Si je n'avais pas peur de me faire griffer,\nje pourrais caresser les chats… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "いつも　こうして[離/はな]れた[位置/いち]から[見/み]るしかない…\nだが　それでも[愛/あい]らしい…　それがネコなのさ…。",
+    "french": "Je ne peux que les regarder de loin comme ça…\nmais ils restent adorables… C'est ça, les chats…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "ふだんは[外/そと]にいるネコたちも\n[雨/あめ]になれば　[姿/すがた]を[消/け]してしまう…",
+    "french": "Les chats qui sont dehors d'habitude\ndisparaissent quand il pleut…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]のあいだ　[姿/すがた]を[見/み]られないのは[残念/ざんねん]だが…\n[寒/さむ]い[思/おも]いをせずに[済/す]むなら　[問題/もんだい]はない…。",
+    "french": "C'est dommage de ne pas les voir pendant la pluie…\nmais s'ils n'ont pas froid, c'est l'essentiel…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "[小学生/しょうがくせい]のときも　[夏休/なつやす]みの[宿題/しゅくだい]には[悩/なや]まされたけど\nまさか[中学生/ちゅうがくせい]になっても　[同/おな]じ[目/め]にあうとは…！",
+    "french": "En primaire, les devoirs de vacances me torturaient déjà,\nmais au collège, c'est pareil… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "ようやく[解放/かいほう]されたと[思/おも]ったのに…！\nだらだら[過/す]ごしたいよぉ～～～！！",
+    "french": "Moi qui croyais en être enfin libérée… !\nJe veux paresser !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "[家/いえ]に[帰/かえ]ったら　[山積/やまづ]みの[宿題/しゅくだい]があるんだ…\nあ～　[帰/かえ]りたくない！　[帰/かえ]りたくない！",
+    "french": "À la maison, j'ai une montagne de devoirs…\nAaah ! Je veux pas rentrer ! Je veux pas rentrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "だれか　[答/こた]え[写/うつ]させてくれないかなぁ～？\nジュース　おごってあげるからさぁ…。",
+    "french": "Quelqu'un ne voudrait pas me laisser copier les réponses ?\nJe lui paie un jus…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "[優/やさ]しくて　[頼/たよ]りになる\n[幼馴染/おさななじみ]の[誰/だれ]かさん…　とかさ…。",
+    "french": "Une amie d'enfance gentille\net fiable… par exemple…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "あなたってば　[計画性/けいかくせい]がなさすぎるのよ。\nきちんと[計画/けいかく][立/た]ててやれば　すぐ[終/お]わるのに。",
+    "french": "Toi, tu n'as aucun sens de l'organisation.\nSi tu planifiais bien, tu finirais vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[最初/さいしょ]っから　なまけてるから　ダメなのよ？\nホンット　[学/まな]ばないわねー。",
+    "french": "C'est parce que tu paresses dès le début que ça va mal.\nTu n'apprends vraiment jamais.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　こっち[見/み]ないでよ。\nジュース１[本/ぽん]で　[私/わたし]の[苦労/くろう]が[買/か]えるわけないでしょ。",
+    "french": "Hé, me regarde pas comme ça.\nUn jus, ça ne paie pas tous mes efforts.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "ダメよ　そんな[子犬/こいぬ]のような[目/め]で[見/み]たって。\n…ダメだからね！　ホントに！",
+    "french": "Non, même avec tes yeux de chiot.\n… C'est non ! Vraiment !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　なんでせっかく[旅行/りょこう]に[来/き]たのに\nこんな[坂/さか]だらけのとこに[来/こ]なアカンのぉ？",
+    "french": "Dis, pourquoi on vient dans un endroit plein de côtes\nalors qu'on est en vacances ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "お[寺/てら]とか[見/み]てんと\nもっと[涼/すず]しいとこ[行/い]こうやぁ～　なぁ～。",
+    "french": "Au lieu de regarder des temples,\nallons dans un endroit plus frais, allez !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　もう[雨/あめ][降/ふ]ってきたで！\n[暗/くら]くなる[前/まえ]に　[早/は]よ[帰/かえ]ろうやぁ～。",
+    "french": "Dis, il s'est mis à pleuvoir !\nRentrons vite avant qu'il fasse noir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "なんや　[滞在/たいざい]してるうちに[居心地/いごこち]よくなってきたなぁ。\nお[寺/てら]も[立派/りっぱ]やったし　[思/おも]ってたより[悪/わる]なかったわ。",
+    "french": "Tiens, à force de rester, je commence à m'y plaire.\nLe temple était magnifique, c'était moins nul que prévu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "ここら[辺/へん]の[景色/けしき]も　[昔/むかし]ながらって[感/かん]じでええな。\n…もうちょっと[見/み]て[回/まわ]ろうや！　なぁ！",
+    "french": "Le paysage d'ici a un côté à l'ancienne, c'est sympa.\n… On fait encore un petit tour ! Dis !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "なんや　[雨/あめ]の[景色/けしき]も[風情/ふぜい]があるやん…。\nやっぱここら[辺/へん]のこと　[気/き]に[入/い]ってきたわ！",
+    "french": "Tiens, le paysage sous la pluie a du charme…\nFinalement, ce coin me plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[寺/てら]の[写真/しゃしん]も[撮/と]っとこうや！　なぁ！",
+    "french": "Prenons aussi des photos du temple sous la pluie ! Dis !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "まぁまぁ　そんなこと[言/い]わんと。\nそんな[長居/ながい]はせぇへんから　ちょっと[我慢/がまん]してて。",
+    "french": "Allez, allez, dis pas ça.\nOn reste pas longtemps, patiente un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "めっちゃ[暑/あつ]いのは　[確/たし]かにそうやけど\nせっかくの[旅行/りょこう]なんやし　[楽/たの]しもうや！",
+    "french": "C'est vrai qu'il fait super chaud,\nmais c'est les vacances, profitons-en !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "まぁまぁ　そんなこと[言/い]わんと。\nあともうちょっとだけやから　[我慢/がまん]しててや。",
+    "french": "Allez, allez, dis pas ça.\nC'est juste encore un petit moment, patiente.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "なかなか[来/こ]られる[距離/きょり]の[場所/ばしょ]ちゃうんやから\n[雨/あめ][降/ふ]ったぐらいで[帰/かえ]るの　もったいないって！",
+    "french": "C'est pas un endroit où on vient facilement,\nrentrer juste parce qu'il pleut, ce serait dommage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "え　そんなに　ここ[気/き]に[入/い]ったん？\n[連/つ]れてきた[分/ぶん]には　[嬉/うれ]しいけどなぁ…。",
+    "french": "Hein, ça te plaît tant que ça ?\nÇa me fait plaisir de t'avoir emmenée, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "…もう[十分/じゅうぶん][見/み]たから　そろそろ[次/つぎ][行/い]きたいねんけどな…",
+    "french": "… J'en ai assez vu, je voudrais passer à la suite…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "もうここら[辺/へん]はいいんちゃう？\n…って[言/い]いだされへんなぁ　これ…。",
+    "french": "« Et si on laissait ce coin ? »…\nJe peux pas le dire, là…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "あら　お[参/まい]りかい？\n[若/わか]いのに[感心/かんしん]だねぇ…。",
+    "french": "Oh, tu viens prier ?\nC'est bien, si jeune…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "こんなところまで[登/のぼ]って[来/き]て　[疲/つか]れていないかい？\nなにごとも　[無理/むり]をしすぎちゃいけないよ。",
+    "french": "Tu n'es pas fatigué d'être monté jusqu'ici ?\nIl ne faut jamais trop forcer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "あら　こんな[雨/あめ]の[中/なか]　お[参/まい]りかい？\n[若/わか]いのに　[感心/かんしん]だねぇ…。",
+    "french": "Oh, tu viens prier sous cette pluie ?\nC'est bien, si jeune…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]で[足元/あしもと]が　[滑/すべ]りやすいからね。\n[気/き]を[付/つ]けて　[歩/ある]くんだよ。",
+    "french": "Le sol est glissant avec la pluie.\nFais attention en marchant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "あら　こんな[時間/じかん]にお[参/まい]りかい？",
+    "french": "Oh, tu viens prier à cette heure-ci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "[夜通/よどお]し　[起/お]きてたりしちゃ　[体/からだ]に[毒/どく]だからね。\n[若/わか]いんだから　[自分/じぶん]を[大切/たいせつ]になさいよ。",
+    "french": "Veiller toute la nuit, c'est mauvais pour la santé.\nTu es jeune, prends soin de toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "[夜雨/よさめ]は[視界/しかい]が[悪/わる]くなるねぇ…。",
+    "french": "La pluie de nuit gêne la vue…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]を[付/つ]けて　[早/はや]くお[帰/かえ]り。\n[帰/かえ]りを[待/ま]つ[人/ひと]が　いるんだろ？",
+    "french": "Fais attention et rentre vite.\nQuelqu'un attend ton retour, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "[新/あたら]しいものも[良/い]いが　[古/ふる]いものにも[良/よ]さがある。\nこうしたお[寺/てら]を[見/み]ると　そうは[思/おも]わないかい？",
+    "french": "Le neuf a du bon, mais l'ancien aussi.\nEn voyant un temple comme celui-ci, tu ne trouves pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]ってのは　どうにも[冷/つめ]たい[感/かん]じがするね。\n[風情/ふぜい]もあるが　アタシは[少/すこ]し　[苦手/にがて]だよ。",
+    "french": "Les jours de pluie ont quelque chose de froid.\nIls ont du charme, mais moi, je n'aime pas trop.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "[気持/きも]ちよく[起/お]きるため　[早/はや]く[眠/ねむ]るのも[大事/だいじ]だよ。\n[用事/ようじ]を[終/お]えたら　[早/はや]くお[帰/かえ]りなさいね。",
+    "french": "Se coucher tôt pour bien se réveiller, c'est important aussi.\nQuand tu as fini, rentre vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "あんたがいなくなって\nそろそろ　さみしくなってきたよ…。",
+    "french": "Depuis que tu es parti,\nje commence à me sentir seule…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "[歩/ある]く[速/はや]さで　そっちに[行/い]くからね。\n[急/いそ]ぎやしないから…　[見守/みまも]ってておくれ…。",
+    "french": "Je viendrai te rejoindre à mon rythme.\nJe ne me presse pas… veille sur moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "[小/ちい]さい[子/こ]たちの[面倒/めんどう]を[見/み]てるんだ。\nこの[子/こ]たちのお[母/かあ]さんに　[任/まか]せられちゃってさ…。",
+    "french": "Je m'occupe des petits.\nLeur maman me les a confiés…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]より[小/ちい]さい[子/こ]を[見/み]てると\n[自分/じぶん]がオトナになったように[思/おも]えるね。",
+    "french": "Quand je vois des plus petits que moi,\nj'ai l'impression d'être devenu grand.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]っていいよね。\n[人/ひと]の[数/かず]が[少/すく]なくて　[静/しず]かで。",
+    "french": "Les jours de pluie, c'est bien.\nIl y a moins de monde, c'est calme.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "でもちょっとだけ　さみしくもあるんだよね。",
+    "french": "Mais c'est un petit peu triste aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "[面倒/めんどう]を[見/み]てただけのはずなのに\nいつの[間/ま]にか　ボクも[隊員/たいいん]に[任命/にんめい]されている…。",
+    "french": "Je devais juste les surveiller,\net me voilà nommé membre de leur escouade…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "そのうえ　[野菜/やさい]ぎらいって[思/おも]われてる！\nボクは[野菜/やさい]　[大好/だいす]きなのになぁ…。",
+    "french": "Et en plus, ils croient que je déteste les légumes !\nAlors que j'adore ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "[遠出/とおで]のときの[雨/あめ]は　[困/こま]るけど\n[何/なん]の[用事/ようじ]もないときの[雨/あめ]って　[好/す]きだな。",
+    "french": "La pluie quand on part en excursion, c'est embêtant,\nmais la pluie quand on n'a rien à faire, j'aime bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[中/なか]　つっ[立/た]っているだけでも\nそれが[特別/とくべつ]な[時間/じかん]みたいに[感/かん]じるんだ。",
+    "french": "Rien que rester planté sous la pluie,\nça me paraît être un moment spécial.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "きょうも　まちはへいわであ～る！",
+    "french": "aujourd'hui aussi, la ville est en paix !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "ひきつづき　かんしをつづける！",
+    "french": "on continue la surveillance !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "おいキミ！　へんじのこえが　ちいさいぞ～！\nちゃんと　やさいをたべているのか～！？",
+    "french": "hé, toi ! tu ne réponds pas assez fort !\ntu manges bien tes légumes ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "そんなことでは　まちの　へいわを　まもれないぞ～！",
+    "french": "comme ça, tu ne pourras pas protéger la paix de la ville !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "いえっさー！\nりょうかいでありま～す！",
+    "french": "oui, chef !\nbien reçu !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "すききらいは　ダメだ～！",
+    "french": "pas de caprices avec la nourriture !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "がんばれ～！　おうえんしてあげるぞ～！",
+    "french": "courage ! on t'encourage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "[定期的/ていきてき]に[洗車/せんしゃ]するクセをつけたんだ。\nこれで　[愛車/あいしゃ]が[汚/よご]れずにすむってワケ。",
+    "french": "J'ai pris l'habitude de laver ma voiture régulièrement.\nComme ça, ma chère voiture reste propre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "だって　せっかく[買/か]った[車/くるま]なんだしなぁ。\n[大事/だいじ]にしないと　かわいそうだろ？",
+    "french": "Après tout, je l'ai achetée.\nIl faut en prendre soin, sinon c'est triste, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "[車/くるま]の[下/した]に[何/なに]か[落/お]ちてるかも　って[思/おも]っても\n[覗/のぞ]き[込/こ]んだりしちゃ　ダメだぞ。",
+    "french": "Même si tu crois qu'il y a un truc sous une voiture,\nne regarde jamais en dessous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "[急/きゅう]に[車/くるま]が[動/うご]き[出/だ]すと　[危/あぶ]ないからな！\n[車/くるま]の[運転席/うんてんせき]って　[死角/しかく]が[多/おお]いんだぜ。　[気/き]をつけろよ！",
+    "french": "Si la voiture démarre d'un coup, c'est dangereux !\nLe conducteur a plein d'angles morts. Fais attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "きみ！　わたしの[愛犬/あいけん]である\n[小次郎/こじろう]に[会/あ]いにきてくれたのかな？",
+    "french": "Toi ! Tu es venu voir mon chien adoré,\nKojiro ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "わたしに[似/に]て　[人付/ひとづ]き[合/あ]いがうまいヤツだ。\n[好/す]きなだけ　かわいがっていってくれ。",
+    "french": "Comme moi, il est très sociable.\nCaresse-le autant que tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だが　[雨/あめ]のときは　[家/いえ]に[入/い]れてるんだ。\nわたしに[似/に]て　[低気圧/ていきあつ]に[弱/よわ]いヤツでね。",
+    "french": "Dommage, quand il pleut, je le rentre.\nComme moi, il supporte mal les dépressions.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "ふだんは　そこの[犬小屋/いぬごや]にいるから\nそのときは　[好/す]きなだけ　かわいがっていってくれ。",
+    "french": "D'habitude, il est dans la niche, là,\nalors tu pourras le caresser autant que tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "わたしに[似/に]て　[男前/おとこまえ]で[優/やさ]しいヤツだ。\n[好/す]きなだけ　かわいがっていってくれ。",
+    "french": "Comme moi, il est beau et gentil.\nCaresse-le autant que tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だが　[雨/あめ]のときは　[家/いえ]に[入/い]れてるんだ。\nわたしに[似/に]て　[雨/あめ]に[濡/ぬ]れるのを[嫌/いや]がるヤツでね。",
+    "french": "Dommage, quand il pleut, je le rentre.\nComme moi, il déteste être mouillé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "なにして　あそぶー！？",
+    "french": "On joue à quoiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "そろそろ　なにしてあそぶか　きめないと\nなつやつみ　おわっちゃうよぉ！",
+    "french": "Faut vite décider à quoi on joue,\nsinon les vacances vont être finies !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "かくれんぼ？　オニごっこ？",
+    "french": "Cache-cache ? Le loup ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "かんけりでも　だるまさんがころんだ　でもいいし…。",
+    "french": "Ou le jeu de la boîte, ou un, deux, trois, soleil…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "うちでゲームするのはどう？\nあたらしいゲーム　かってもらったんだけど…。",
+    "french": "Et si on jouait aux jeux vidéo chez moi ?\nOn m'a acheté un nouveau jeu…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "かくれんぼも　オニごっこも　かんけりも\nアブないからダメ　っておかーさんがいってた！",
+    "french": "Cache-cache, le loup, le jeu de la boîte,\nmaman a dit que c'était dangereux, alors non !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "だるまさんがころんだは　あきたから　ヤだ！",
+    "french": "Un, deux, trois, soleil, j'en ai marre, alors non !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "こどもは　おそとであそびなさい！　って\nおかーさんがいってたから　ダメ！",
+    "french": "Maman a dit que les enfants jouent dehors,\nalors non !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "さっきから　あの[子/こ]どもらの[話/はなし]を[聞/き]いておるが\nなかなか　[話/はなし]が[進/すす]まないようじゃのう。",
+    "french": "Ça fait un moment que j'écoute ces enfants,\nmais ils n'avancent guère.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "[早/はや]くしないと　[遊/あそ]ぶ[時間/じかん]がなくなるのではないか？\nあー　やきもきするわい！",
+    "french": "S'ils ne se dépêchent pas, ils n'auront plus le temps de jouer, non ?\nAh, ça m'énerve !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "さっきから　あの[子/こ]どもらの[話/はなし]を[聞/き]いておるが\nまだまだ[話/はなし]が　まとまらんようじゃのう。",
+    "french": "Ça fait un moment que j'écoute ces enfants,\nmais ils ne se mettent toujours pas d'accord.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]も　[何/なに]も[決/き]まらずに　[帰/かえ]るんじゃろうか…。\n[遊/あそ]びを[決/き]めるのも　[遊/あそ]びってことなのかのう…。",
+    "french": "Ils vont encore rentrer sans avoir rien décidé…\nChoisir le jeu, c'est peut-être un jeu aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        132
+      ]
+    ]
+  },
+  {
+    "source": "[自由研究/じゆうけんきゅう]で\n[自動販売機/じどうはんばいき]の[数/かず]を[調/しら]べてるんだ。",
+    "french": "Pour mon exposé de vacances,\nje compte les distributeurs automatiques.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "どんな[意図/いと]で[置/お]かれたか　[考/かんが]えてまとめれば\nいい[研究/けんきゅう]になりそうだと[思/おも]わない？",
+    "french": "Si je réfléchis à pourquoi ils ont été placés là,\nça peut faire un bon exposé, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "…でも　[見/み]てるとノドがかわいちゃって\nついジュースを[買/か]っちゃうんだよなぁ…。",
+    "french": "… Mais à force de les regarder, j'ai soif,\net je finis par acheter des jus…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "[自由研究/じゆうけんきゅう]で　[自動販売機/じどうはんばいき]の[数/かず]を[調/しら]べてたけど\n[思/おも]ってたよりも[早/はや]く　[数/かぞ]え[終/お]わっちゃってさ。",
+    "french": "Pour mon exposé, je comptais les distributeurs,\nmais j'ai fini plus vite que prévu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]は　[販売機/はんばいき]ごとの　[商品/しょうひん]を[調/しら]べてるんだ。\nこうしてみると　いろんな[商品/しょうひん]があるんだね。",
+    "french": "Maintenant, j'étudie les produits de chaque distributeur.\nIl y en a vraiment de toutes sortes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "[話/はな]してたら　またノドがかわいてきた…。\n[研究/けんきゅう]って　お[金/かね]がかかるんだね…！",
+    "french": "À force de parler, j'ai encore soif…\nLa recherche, ça coûte cher… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "ん？　なにしてるのかって？\n[暑/あつ]いから[休憩/きゅうけい]しているのさ。",
+    "french": "Hm ? Ce que je fais ?\nIl fait chaud, je fais une pause.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "スーツで[歩/ある]き[回/まわ]ると　チョー[暑/あつ]いんだよな。\n[早/はや]く[涼/すず]しくならないかな～　ホント…。",
+    "french": "Se balader en costume, il fait super chaud.\nVivement qu'il fasse plus frais, vraiment…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]もがんばったなぁ～！",
+    "french": "J'ai bien bossé aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "どこかで[食/た]べて[帰/かえ]ろうかと[思/おも]ったけど\nけっきょく　コンビニ[弁当/べんとう]になりそうだ…。",
+    "french": "Je voulais manger quelque part en rentrant,\nmais ce sera sûrement un bento de supérette…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "ネクタイ[外/はず]しちゃいたいけど　ダメなんだよね。\n[誰/だれ]が[見/み]てるかわからないから…　って[規則/きそく]でね…。",
+    "french": "J'aimerais enlever ma cravate, mais c'est interdit.\n« On ne sait jamais qui regarde », dit le règlement…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "お[菓子/かし]いっぱい　[買/か]いこんで\n[家/いえ]でじっくり　くつろぐとしますか…！",
+    "french": "Je vais acheter plein de gâteaux\net me détendre à fond à la maison… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "なんのために　[外/そと]に[出/で]てきたか[忘/わす]れちゃってさ…。",
+    "french": "J'ai oublié pourquoi je suis sorti…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "うろうろしてれば　[思/おも]い[出/だ]しそうな[気/き]がして…。\nあともう[少/すこ]しで　[思/おも]い[出/だ]しそうなんだけど…。",
+    "french": "Si je tourne en rond, j'ai l'impression que ça va me revenir…\nJ'y suis presque…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "[妻/つま]とケンカしちゃってさ…。\n[機嫌/きげん]が[直/なお]るまで　[外/そと]　うろうろしてるんだ…。",
+    "french": "Je me suis disputé avec ma femme…\nJe traîne dehors en attendant qu'elle se calme…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "ケンカなんてするもんじゃないな。\n…とくに[雨/あめ]の[日/ひ]は。",
+    "french": "Se disputer, c'est vraiment pas une bonne idée.\n… Surtout les jours de pluie.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "なんのために　[外/そと]に[出/で]てきたか[忘/わす]れちゃってさ…",
+    "french": "J'ai oublié pourquoi je suis sorti…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "あと１[往復/おうふく]すれば…[思/おも]い[出/だ]しそう…\nって[思/おも]いながら　ずっとうろうろしてるんだ…。",
+    "french": "Encore un aller-retour, et ça va me revenir…\nC'est ce que je me dis depuis tout à l'heure…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "そろそろ[結婚/けっこん][記念日/きねんび]なんだけど\n[妻/つま]になにをあげようか　かんがえてるんだ。",
+    "french": "Notre anniversaire de mariage approche,\nje réfléchis à ce que je vais offrir à ma femme.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "なにをあげたら　[喜/よろこ]ぶだろう…。\nうろうろしてれば　[思/おも]いつくかなぁ…。",
+    "french": "Qu'est-ce qui lui ferait plaisir…\nSi je tourne en rond, l'idée va peut-être venir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "おばあちゃん[家/ち]に[泊/と]まりに[来/き]てるの！\nなかなか[会/あ]えないから　[楽/たの]しみだったんだ！",
+    "french": "Je suis venue dormir chez ma grand-mère !\nOn se voit rarement, alors j'avais hâte !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "この[前/まえ]は　おばあちゃんと[映画/えいが]を[観/み]てきたよ！\nおばあちゃんは[途中/とちゅう]で　[寝/ね]ちゃったんだけどね！",
+    "french": "L'autre jour, on est allées au cinéma avec mamie !\nElle s'est endormie au milieu, cela dit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "おばあちゃん[家/ち]に[泊/と]まりに[来/き]たんだけど\nもうすぐ[帰/かえ]らなくちゃいけないんだよね…。",
+    "french": "Je suis venue dormir chez ma grand-mère,\nmais je dois bientôt rentrer…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "[学校/がっこう]のともだちに[会/あ]えないのも　さみしいけど\nおばあちゃんと[会/あ]えなくなるのも　さみしいな…。",
+    "french": "Mes amis d'école me manquent,\nmais ma grand-mère va me manquer aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "さくらの[湯/ゆ]で　[気持/きも]ちよく[汗/あせ]を[流/なが]すために\nせっせと[運動/うんどう]している[最中/さいちゅう]なのだよ。",
+    "french": "Je fais du sport avec ardeur\npour bien suer avant d'aller aux bains Sakura.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]かいている　この[汗/あせ]を　[銭湯/せんとう]で[流/なが]す…。\nその[瞬間/しゅんかん]のために　[走/はし]り[続/つづ]けるのだよ！",
+    "french": "Cette sueur que je verse, je la rincerai aux bains…\nC'est pour ce moment-là que je cours !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "[必死/ひっし]かいた[汗/あせ]を　[銭湯/せんとう]でざばっと[流/なが]す…！\n[想像/そうぞう]するだけで　[気持/きも]ちよさそうだろう！？ ",
+    "french": "Rincer d'un coup aux bains la sueur durement gagnée… !\nRien que de l'imaginer, ça fait du bien, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "[仕事/しごと]を[終/お]えてから　[銭湯/せんとう]でお[風呂/ふろ]に[入/はい]って…。\nクタクタだけど　[充実/じゅうじつ]してるカンジ！　",
+    "french": "Après le travail, je prends un bain aux bains publics…\nJe suis épuisée, mais je me sens bien remplie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "これで[明日/あした]も　がんばれるわ！",
+    "french": "Avec ça, je tiendrai le coup demain aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "[仕事/しごと]を[終/お]えてから　[銭湯/せんとう]でお[風呂/ふろ]に[入/はい]って…。\n[雨/あめ]の[中/なか]を　ゆっくり[帰/かえ]るの。",
+    "french": "Après le travail, je prends un bain aux bains publics…\nPuis je rentre tranquillement sous la pluie.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "[帰/かえ]ったら　なにをしようかしら？\nなんて[考/かんが]えてる[時間/じかん]が　[一番/いちばん]たのしいのよね～。",
+    "french": "Qu'est-ce que je ferai en rentrant ?\nC'est le moment où j'y pense qui est le plus agréable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "ここから　[家/いえ]まで[帰/かえ]るのは\nちょっと[大変/たいへん]なんだけどね…！",
+    "french": "Rentrer chez moi d'ici,\nc'est un peu long, cela dit… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "[帰/かえ]ったら　なにをしようかしら？\n[音楽/おんがく]でも[聴/き]いて　くつろごうかなぁ。",
+    "french": "Qu'est-ce que je ferai en rentrant ?\nJe vais peut-être écouter de la musique et me détendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "おばーちゃん！",
+    "french": "Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "はやく　おふろ　はいりにいこー！",
+    "french": "Vite, on va au bain !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "おふろ　きもちよかったねー！",
+    "french": "C'était trop bien, le bain !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]にお[風呂/ふろ]が[好/す]きだねぇ。\n[毎日/まいにち][来/き]ても　[飽/あ]きないもんねぇ。",
+    "french": "Tu aimes vraiment le bain.\nTu ne t'en lasses pas, même en venant tous les jours.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]にお[風呂/ふろ]が[好/す]きだねぇ。\n[明日/あした]もまた[来/こ]ようねぇ。",
+    "french": "Tu aimes vraiment le bain.\nOn reviendra demain.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[駄菓子屋/だがしや]さんに[行/い]ってみない？",
+    "french": "Dis, on va à la confiserie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "[久々/ひさびさ]に　ラムネ　[飲/の]んでみたいな。\n[子/こ]どものころ　よくいっしょに[飲/の]んだよね。",
+    "french": "Ça me dirait de boire une limonade, ça fait longtemps.\nPetits, on en buvait souvent ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[駄菓子屋/だがしや]さんに[行/い]かない？",
+    "french": "Dis, on va à la confiserie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "１０[円/えん]ガム　カゴいっぱいに[入/い]れて\nぜいたくに[大人買/おとなが]いしようよ！",
+    "french": "On remplit un panier de chewing-gums à 10 yens\net on fait des achats d'adultes !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "おっ　いいね！",
+    "french": "Oh, bonne idée !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "しょっちゅう　ラムネ[飲/の]んでたよな。\n[腹壊/はらこわ]して　「[飲/の]みすぎだ！」って[怒/おこ]られたっけ…。",
+    "french": "On buvait tout le temps de la limonade.\nOn s'était fait gronder « T'en bois trop ! » quand j'ai eu mal au ventre…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        176
+      ]
+    ]
+  },
+  {
+    "source": "カゴいっぱいに　[駄菓子/だがし]を[大人買/おとなが]い…。\n[昔/むかし]は　あこがれてたよなぁ～。",
+    "french": "Remplir un panier entier de bonbons…\nPetits, on en rêvait.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "そこのチョーシ[堂/どう]の[店主/てんしゅ]…\n[昔/むかし]から[変/か]わらないわよねぇ。",
+    "french": "Le patron de l'Horlogerie Chōshi, là…\nil ne change pas depuis toujours.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "どんな　あんちえいじんぐ　してるのかしら…。\nちょっと　[聞/き]いてみたいわねぇ…。",
+    "french": "Quel est son secret anti-âge…\nJ'aimerais bien lui demander…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "[団々坂/だんだんざか]を[上/のぼ]った[先/さき]の　[正天寺/しょうてんじ]の[和尚/おしょう]さん…\nいつもニコニコ[笑顔/えがお]で　ステキよねぇ。",
+    "french": "Le moine du Temple de la Voie, en haut du Coteau Fleuri…\nil a toujours le sourire, il est charmant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "アタシも　[見習/みなら]わなくちゃね！　にこにこ！",
+    "french": "Je dois prendre exemple sur lui ! Sourire !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "お[散歩日和/さんぽびより]だと[思/おも]わな～い？",
+    "french": "Tu ne trouves pas que c'est un temps idéal pour se promener ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "こんな[日/ひ]は　[意味/いみ]もなく\n[外/そと]に[出/で]たくなるのよ～。",
+    "french": "Les jours comme ça,\non a envie de sortir sans raison.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "…めちゃくちゃ　[暑/あつ]いけど！",
+    "french": "… Même s'il fait une chaleur terrible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        184
+      ]
+    ]
+  },
+  {
+    "source": "こんな[日/ひ]は　[目的/もくてき]なく\n[買/か]い[物/もの]に[出/で]かけたくなるのよ～。",
+    "french": "Les jours comme ça,\non a envie d'aller faire du shopping sans but.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        185
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[夏休/なつやす]みの[宿題/しゅくだい][終/お]わった？",
+    "french": "Dis, tu as fini tes devoirs de vacances ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        186
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]　[最初/さいしょ]の[一週間/いっしゅうかん]で　[半分/はんぶん][終/お]わらせちゃったよ。",
+    "french": "Moi, j'en ai fait la moitié dès la première semaine.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        187
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]　キャンプに[行/い]くんだ！",
+    "french": "Je vais bientôt camper !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        188
+      ]
+    ]
+  },
+  {
+    "source": "でも[天気予報/てんきよほう]だと　[当日/とうじつ]は[雨/あめ]なんだよね…。\n[中止/ちゅうし]になっちゃ　ヤダなぁ…。",
+    "french": "Mais la météo annonce de la pluie ce jour-là…\nJ'espère que ce ne sera pas annulé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "え？　[夏休/なつやす]みの[宿題/しゅくだい][終/お]わったの？",
+    "french": "Hein ? Tu as fini tes devoirs de vacances ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]まだ　[半分/はんぶん]は[残/のこ]ってるなぁ…。\n[最初/さいしょ]にがんばりすぎて　[息切/いきぎ]れしちゃった…。",
+    "french": "Moi, il m'en reste encore la moitié…\nJ'en ai trop fait au début, je suis essoufflé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "この[前/まえ]　キャンプに[行/い]ってきたよ！",
+    "french": "L'autre jour, je suis allé camper !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[予報/よほう]だったけど　[晴/は]れてよかった～！\nカブトムシ　いっぱい[捕/つか]まえたんだ！",
+    "french": "La météo annonçait de la pluie, mais il a fait beau !\nJ'ai attrapé plein de scarabées !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "え？　[夏休/なつやす]みの[宿題/しゅくだい]？\nまだ[半分/はんぶん]も　やってないなぁ～。",
+    "french": "Hein ? Les devoirs de vacances ?\nJe n'en ai même pas fait la moitié.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        194
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も[早/はや]く[終/お]わらせなきゃなぁ。\nギリギリになって　[宿題/しゅくだい]だらけはヤダもんね。",
+    "french": "Je dois aussi vite les finir.\nÊtre noyée sous les devoirs à la dernière minute, non merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        195
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　[遊園地/ゆうえんち]につれてってもらう[予定/よてい]だけど…。",
+    "french": "Moi, on doit m'emmener au parc d'attractions…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        196
+      ]
+    ]
+  },
+  {
+    "source": "[天気/てんき][予報/よほう]も　[外/はず]れることはあるよね。\n[晴/は]れるように　カミサマにお[祈/いの]りしとこっか…。",
+    "french": "La météo se trompe parfois, non ?\nPrions les dieux pour qu'il fasse beau…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        197
+      ]
+    ]
+  },
+  {
+    "source": "[夏休/なつやす]みの[宿題/しゅくだい]　ぜんぶ[終/お]わったよ～。",
+    "french": "J'ai fini tous mes devoirs de vacances.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        198
+      ]
+    ]
+  },
+  {
+    "source": "[終/お]わらせちゃうと　スッキリするね。\nあとは　のんびり[過/す]ごそ～っと。",
+    "french": "Quand c'est fini, on se sent libérée.\nMaintenant, je vais me la couler douce.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        199
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[遊園地/ゆうえんち]につれていってもらったよ！",
+    "french": "Moi aussi, on m'a emmenée au parc d'attractions !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        200
+      ]
+    ]
+  },
+  {
+    "source": "てるてるぼうず　つくって\nお[祈/いの]りしたかいが　あったね！",
+    "french": "Ça valait le coup de faire\nun teru teru bōzu et de prier !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        201
+      ]
+    ]
+  },
+  {
+    "source": "ワンちゃんって　すごいね！\nこんなに　はしっても　ずっとげんき！",
+    "french": "Les toutous, c'est trop fort !\nIls courent autant et ils sont toujours en forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        202
+      ]
+    ]
+  },
+  {
+    "source": "ワンちゃん　ってすごいね！\nこんなに　はしっても　ずっとげんき！",
+    "french": "Les toutous, c'est trop fort !\nIls courent autant et ils sont toujours en forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        203
+      ]
+    ]
+  },
+  {
+    "source": "…ボク　しょーらいは　ワンちゃんになりたい！",
+    "french": "… Moi, plus tard, je veux être un toutou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        204
+      ]
+    ]
+  },
+  {
+    "source": "うおおおおーっ！　[走/はし]れ[走/はし]れ～！",
+    "french": "Ouaaaais ! Cours, cours !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        205
+      ]
+    ]
+  },
+  {
+    "source": "……でも　そろそろ[疲/つか]れないのか？",
+    "french": "…… Mais il ne se fatigue jamais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        206
+      ]
+    ]
+  },
+  {
+    "source": "オレもなんだか　[走/はし]りたくなってきたぞ！\nうおお～～～～！！",
+    "french": "Ça me donne envie de courir aussi !\nOuaaaaaais !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        207
+      ]
+    ]
+  },
+  {
+    "source": "へぇ　お[店/みせ]のお[手伝/てつだ]いしてるのね！",
+    "french": "Ah, tu aides au magasin !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        208
+      ]
+    ]
+  },
+  {
+    "source": "それなら　オススメ[教/おし]えてくれない？\n[自転車/じてんしゃ]を[買/か]い[替/か]えたいんだけど…",
+    "french": "Alors, tu me conseilles quoi ?\nJe voudrais changer de vélo…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        209
+      ]
+    ]
+  },
+  {
+    "source": "[安/やす]いものを[買/か]って　すぐ[壊/こわ]れたらヤダし…\n[高/たか]いもの[買/か]うほど　こだわりもないのよね。",
+    "french": "Un truc pas cher qui casse tout de suite, non merci…\nmais je ne tiens pas non plus à un truc cher.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        210
+      ]
+    ]
+  },
+  {
+    "source": "[赤/あか]も[黄色/きいろ]も[好/す]きだけど　ちょっとハデかな…。\nでもシルバーだと[無骨/ぶこつ]すぎるかしら…？",
+    "french": "J'aime le rouge et le jaune, mais c'est un peu voyant…\nMais l'argent, c'est trop austère, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        211
+      ]
+    ]
+  },
+  {
+    "source": "お[風呂/ふろ]　ホントにすごかった～～！",
+    "french": "Le bain, c'était trop génial !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        212
+      ]
+    ]
+  },
+  {
+    "source": "[中/なか]のお[風呂/ふろ]も[広/ひろ]いのに　\n[外/そと]のお[風呂/ふろ]も　すっごく[広/ひろ]いんだね！",
+    "french": "Le bain intérieur est grand,\nmais le bain dehors est super grand aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        213
+      ]
+    ]
+  },
+  {
+    "source": "[外/そと]にあった　[洞窟/どうくつ]みたいなお[風呂/ふろ]！\n[探検/たんけん]してるみたいで[楽/たの]しかった！",
+    "french": "Le bain dehors en forme de grotte !\nC'était comme une exploration, trop bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        214
+      ]
+    ]
+  },
+  {
+    "source": "うふふ…　[楽/たの]しめたようでよかったわ！",
+    "french": "Hi hi… Je suis contente que vous vous soyez amusés !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        215
+      ]
+    ]
+  },
+  {
+    "source": "でも　あんまりはしゃぎすぎて\nお[風呂場/ふろば]で　[走/はし]り[回/まわ]っちゃダメよ～。",
+    "french": "Mais ne vous excitez pas trop,\nil ne faut pas courir dans les bains.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        216
+      ]
+    ]
+  },
+  {
+    "source": "あはは！\n[２人/ふたり]とも　[銭湯大好/せんとうだいす]きになっちゃったわね！",
+    "french": "Ha ha !\nVous êtes devenus fans des bains publics, tous les deux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        217
+      ]
+    ]
+  },
+  {
+    "source": "はっはっは！　[楽/たの]しかっただろ！",
+    "french": "Ha ha ha ! C'était chouette, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        218
+      ]
+    ]
+  },
+  {
+    "source": "…こりゃ　[連/つ]れてきて[正解/せいかい]だったな！",
+    "french": "… J'ai bien fait de les amener !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        219
+      ]
+    ]
+  },
+  {
+    "source": "はっはっは！　また[来/こ]ような！",
+    "french": "Ha ha ha ! On reviendra !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        220
+      ]
+    ]
+  },
+  {
+    "source": "[家族/かぞく]そろって　みんなで[銭湯/せんとう]…。\n[自分/じぶん]の[子/こ]どものころの[思/おも]い[出/で]が　[蘇/よみがえ]るようだなぁ。",
+    "french": "Toute la famille aux bains publics…\nÇa me rappelle mes souvenirs d'enfance…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        221
+      ]
+    ]
+  },
+  {
+    "source": "おふろ　ひろくて　たのしかった～！\nみんなで　またこようね～！",
+    "french": "Le bain était grand, c'était trop bien !\nOn revient tous ensemble, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        222
+      ]
+    ]
+  },
+  {
+    "source": "フルーツぎゅーにゅー　おいしかった～！",
+    "french": "Le lait aux fruits, c'était trop bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        223
+      ]
+    ]
+  },
+  {
+    "source": "ね　おとーさん！",
+    "french": "Hein, papa !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        224
+      ]
+    ]
+  },
+  {
+    "source": "[出前/でまえ]が[来/く]るのを[待/ま]っているの。",
+    "french": "J'attends la livraison de mon repas.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        225
+      ]
+    ]
+  },
+  {
+    "source": "たくさんチラシが[届/とど]くから\nいつもどれ[頼/たの]もうか　[迷/まよ]っちゃうのよねぇ。",
+    "french": "Je reçois tellement de prospectus\nque j'hésite toujours sur quoi commander.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        226
+      ]
+    ]
+  },
+  {
+    "source": "[出前/でまえ]を[頼/たの]んじゃったんだけどねぇ…。",
+    "french": "J'ai commandé un repas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        227
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]に　[頼/たの]むんじゃなかったわぁ。\n[配達員/はいたついん]さんに　[気/き]の[毒/どく]だったかしらねぇ…。",
+    "french": "Je n'aurais pas dû commander un jour de pluie.\nPauvre livreur…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        228
+      ]
+    ]
+  },
+  {
+    "source": "この[前/まえ]は　ご[近所/きんじょ]さん[招/まね]いて　ピザを[頼/たの]んだの。\n[年甲斐/としがい]もなく　はしゃいじゃったわ～！",
+    "french": "L'autre jour, j'ai invité les voisins et commandé des pizzas.\nJe me suis amusée comme une gamine !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        229
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]に　[頼/たの]むんじゃなかったわぁ。\n[配達員/はいたついん]さん　[雨/あめ]の[中/なか]　[大丈夫/だいじょうぶ]かしら…。",
+    "french": "Je n'aurais pas dû commander un jour de pluie.\nLe livreur va bien, sous cette pluie… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        230
+      ]
+    ]
+  },
+  {
+    "source": "[犬/いぬ]を[飼/か]いだしたはいいが　[散歩/さんぽ]は[大変/たいへん]だなぁ…。",
+    "french": "J'ai pris un chien, mais les promenades, c'est dur…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        231
+      ]
+    ]
+  },
+  {
+    "source": "だが　おかげで[運動不足/うんどうぶそく]　すっかり[解消/かいしょう]！\n[今日/きょう]もたくさん[歩/ある]き[回/まわ]るぞ！",
+    "french": "Mais grâce à lui, fini le manque d'exercice !\nAujourd'hui encore, on va beaucoup marcher !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        232
+      ]
+    ]
+  },
+  {
+    "source": "[犬/いぬ]を[飼/か]いだしてから　[毎日/まいにち]が[楽/たの]しくてなぁ…。",
+    "french": "Depuis que j'ai un chien, je m'amuse tous les jours…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        233
+      ]
+    ]
+  },
+  {
+    "source": "[老後/ろうご]はおとなしく[過/す]ごそうと[思/おも]っていたが…\nコイツのためにも　[元気/げんき]でいなきゃな！",
+    "french": "Je pensais passer une retraite tranquille…\nmais pour lui, je dois rester en forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        234
+      ]
+    ]
+  },
+  {
+    "source": "ここの[辺/あた]りで　ネコを[見/み]かけんかったか？",
+    "french": "Vous n'avez pas vu un chat par ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        235
+      ]
+    ]
+  },
+  {
+    "source": "[少/すこ]し[前/まえ]　うちから[逃/に]げ[出/だ]したネコに[似/に]てるって[話/はなし]を\n[近所/きんじょ]の[人/ひと]に[聞/き]いたもんでな…　[探/さが]しとるんだ…。",
+    "french": "Un voisin m'a dit en avoir vu un qui ressemble\nau chat qui s'est enfui de chez moi… Je le cherche…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        236
+      ]
+    ]
+  },
+  {
+    "source": "[少/すこ]し[前/まえ]　うちから[逃/に]げ[出/だ]したネコがいたんだが\nそいつがこの[前/まえ]　ひょっこり[帰/かえ]ってきてな",
+    "french": "Il y a quelque temps, un chat s'était enfui de chez moi,\net l'autre jour, il est revenu tout seul.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        237
+      ]
+    ]
+  },
+  {
+    "source": "ずいぶんと　[心配/しんぱい]をかけさせられたが\nいやはや　[帰/かえ]ってきたことがなにより[嬉/うれ]しいのう…。",
+    "french": "Il m'a bien fait m'inquiéter,\nmais je suis surtout heureux qu'il soit revenu…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        238
+      ]
+    ]
+  },
+  {
+    "source": "[少/すこ]し[前/まえ]まで　そこの[家/いえ]に[住/す]んでいた[男/おとこ]は\n[正天寺/しょうてんじ]の[近/ちか]くへと[引/ひ]っ[越/こ]していったという。",
+    "french": "L'homme qui habitait cette maison il y a peu\ns'est installé près du Temple de la Voie, paraît-il.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        239
+      ]
+    ]
+  },
+  {
+    "source": "[犬/いぬ][好/す]きな[男/おとこ]でな。ここよりも[表/おもて]に[面/めん]した[道/みち]へ[出/で]て\n[愛犬/あいけん]を[自慢/じまん]しようという[考/かんが]えらしい。",
+    "french": "Il adore les chiens. Il voulait une rue plus passante\npour pouvoir montrer son chien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        240
+      ]
+    ]
+  },
+  {
+    "source": "ま　あの[小次郎/こじろう]とかいう[犬/いぬ]が\nとびきりにかわいいことは[確/たし]かだと[思/おも]うがね。",
+    "french": "Bah, ce Kojiro est un chien\nvraiment adorable, c'est sûr.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        241
+      ]
+    ]
+  },
+  {
+    "source": "[正天寺/しょうてんじ]の[近/ちか]くに[住/す]んでいる[男/おとこ]…\nヤツは[無類/むるい]の[愛犬家/あいけんか]として　この[辺/あた]りじゃ[有名/ゆうめい]だ。",
+    "french": "L'homme qui habite près du Temple de la Voie…\nest connu dans le coin pour son amour sans bornes des chiens.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        242
+      ]
+    ]
+  },
+  {
+    "source": "[道行/みちゆ]く[人/ひと]に[愛犬/あいけん]を[自慢/じまん]するために[引/ひ]っ[越/こ]すほど\n[飼/か]い[犬/いぬ]のことをかわいがっているそうだぞ。",
+    "french": "Il adore tellement son chien\nqu'il a déménagé pour le montrer aux passants.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        243
+      ]
+    ]
+  },
+  {
+    "source": "お[恥/は]ずかしい[話/はなし]ですが　[車/くるま]が[来/く]るかもと[思/おも]うと\nこの[子/こ]をつれて　[道路/どうろ]を[歩/ある]くのが[怖/こわ]くて[怖/こわ]くて…",
+    "french": "C'est gênant à dire, mais rien qu'à l'idée qu'une voiture arrive,\nj'ai trop peur de marcher dans la rue avec lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        244
+      ]
+    ]
+  },
+  {
+    "source": "いつまでたっても　ここから[出/で]られんのです…。",
+    "french": "Je n'arrive jamais à sortir d'ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        245
+      ]
+    ]
+  },
+  {
+    "source": "[車/くるま]の[通/とお]りそうな[道/みち]を[散歩/さんぽ]するのが[怖/こわ]くてですね…\nずっと　ここから[動/うご]けんのですよ…。",
+    "french": "J'ai peur de promener le chien dans une rue où passent des voitures…\nJe ne bouge plus d'ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        246
+      ]
+    ]
+  },
+  {
+    "source": "もう[抱/だ]っこして[行/い]こうかなぁ…。\nでもそれって　[散歩/さんぽ]といえるのですかねぇ…。",
+    "french": "Je vais peut-être le porter…\nMais est-ce que ça compte comme une promenade ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        247
+      ]
+    ]
+  },
+  {
+    "source": "ここに[住/す]んでるコと\n[待/ま]ち[合/あ]わせしてるんだけど…。",
+    "french": "J'ai rendez-vous\navec quelqu'un qui habite ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        248
+      ]
+    ]
+  },
+  {
+    "source": "……[待/ま]ち[合/あ]わせの[時間/じかん]をすぎても\n[全/ぜん]っ[然/ぜん]　[出/で]てきてくれないんだよねー…。",
+    "french": "…… L'heure du rendez-vous est passée,\nmais elle ne sort toujours pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        249
+      ]
+    ]
+  },
+  {
+    "source": "ヨロズマートで\nジュースでも[買/か]ってこようかなー…。",
+    "french": "Je vais peut-être aller acheter\nun jus chez Tout pour Tous…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        250
+      ]
+    ]
+  },
+  {
+    "source": "[一日/いちにち]の[用事/ようじ]を[済/す]ませたあとって\n[肩/かた]の[荷/に]が[下/お]りたみたいで　スッキリするよね。",
+    "french": "Après avoir fait tout ce qu'on avait à faire dans la journée,\non se sent soulagé, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        251
+      ]
+    ]
+  },
+  {
+    "source": "どれだけ[楽/たの]しい[用事/ようじ]でも\n『[終/お]わった[感/かん]』って[気持/きも]ちよくない？",
+    "french": "Même quand c'est une chose agréable,\ncette sensation d'« avoir fini », c'est bon, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        252
+      ]
+    ]
+  },
+  {
+    "source": "「もうすぐ[準備/じゅんび]できる」って[言/い]ってから\n[全/ぜん]っ[然/ぜん]　[出/で]てきてくれないんだよねー…。",
+    "french": "Elle a dit « je suis presque prête »,\nmais elle ne sort toujours pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        253
+      ]
+    ]
+  },
+  {
+    "source": "でもまぁ　いつも[待/ま]たせてるし…\nちょっとの[遅刻/ちこく]ぐらい　[笑/わら]って[許/ゆる]してあげなきゃね。",
+    "french": "Bah, je la fais souvent attendre…\nUn petit retard, il faut le pardonner en souriant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        254
+      ]
+    ]
+  },
+  {
+    "source": "[出/で]かけなきゃいけない　[用事/ようじ]がなくても\n[雨/あめ]の[日/ひ]に　[外/そと]に[出/で]たくなることってない？",
+    "french": "Même sans avoir de raison de sortir,\nça ne vous arrive pas d'avoir envie de sortir sous la pluie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        255
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[中/なか]の[空気/くうき]を[感/かん]じていたいというか…\n[意味/いみ]もなく　じっとしていたいというか…",
+    "french": "Sentir l'air sous la pluie…\nrester immobile sans raison…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        256
+      ]
+    ]
+  },
+  {
+    "source": "みんなも[雨/あめ]を[好/す]きになれば\nこの[気持/きも]ちもわかってもらえるのかな。",
+    "french": "Si tout le monde aimait la pluie,\ntout le monde comprendrait ce sentiment.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        257
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[夜/よる]は　[人影/ひとかげ]が[少/すく]ないの。\nいつもはにぎやかな　この[辺/あた]りでもね。",
+    "french": "Les nuits de pluie, il y a peu de monde.\nMême dans ce coin d'habitude animé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        258
+      ]
+    ]
+  },
+  {
+    "source": "だから[考/かんが]え[事/ごと]をするのに　ぴったりで…\nすごく[静/しず]かで　[気持/きも]ちがいいと[思/おも]わない？",
+    "french": "Alors c'est parfait pour réfléchir…\nC'est si calme, c'est agréable, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        259
+      ]
+    ]
+  },
+  {
+    "source": "おねーさん！　[悩/なや]んでるならボクに[任/まか]せて！\nお[父/とう]さんが　いつも[言/い]ってること[教/おし]えてあげる！",
+    "french": "Madame ! Si vous hésitez, laissez-moi faire !\nJe vais vous dire ce que mon père dit toujours !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        260
+      ]
+    ]
+  },
+  {
+    "source": "[安/やす]いものでも[頑丈/がんじょう]で　[高/たか]いものにも[価値/かち]がある！\nそれが[当店/とうてん]　オパール[号自転車/ごうじてんしゃ]！",
+    "french": "Même pas chers, ils sont solides, et les chers valent leur prix !\nVoilà notre boutique, Vélos Opale !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        261
+      ]
+    ]
+  },
+  {
+    "source": "あはは～。\nいま　[夏休/なつやす]みで　お[手伝/てつだ]い[中/ちゅう]なんだ～。",
+    "french": "Ha ha.\nC'est les vacances, j'aide au magasin.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        262
+      ]
+    ]
+  },
+  {
+    "source": "カラフルな[自転車/じてんしゃ]は　[乗/の]るだけで[楽/たの]しいし\nシンプルな[自転車/じてんしゃ]も　[飽/あ]きがこない！",
+    "french": "Un vélo coloré, c'est amusant rien que de rouler,\net un vélo simple, on ne s'en lasse pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        263
+      ]
+    ]
+  },
+  {
+    "source": "ここの[漢方屋/かんぽうや]さん　[身体/からだ]わるくしちゃって\n[最近/さいきん]ずっと　お[休/やす]み[中/ちゅう]みたいなの。",
+    "french": "L'herboriste d'ici est tombé malade,\nil est fermé depuis un moment, paraît-il.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        264
+      ]
+    ]
+  },
+  {
+    "source": "どんな[漢方/かんぽう]を[売/う]ってたのかなぁ～。\nネットで[調/しら]べたら[出/で]てくるかな…。",
+    "french": "Qu'est-ce qu'il vendait comme plantes…\nJe trouverais sur Internet, tu crois ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        265
+      ]
+    ]
+  },
+  {
+    "source": "ここの[漢方屋/かんぽうや]さん　[身体/からだ]わるくして\nお[休/やす]みしてると[思/おも]ってたんだけど…。",
+    "french": "Je croyais que l'herboriste d'ici\nétait fermé parce qu'il était malade…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        266
+      ]
+    ]
+  },
+  {
+    "source": "この[前/まえ]　[店主/てんしゅ]さんの　[ＳＮＳ/エスエヌエス][見/み]つけたの。\nいま　[海外旅行中/かいがいりょこうちゅう]で　しばらく[帰/かえ]ってこないんだって！",
+    "french": "L'autre jour, j'ai trouvé le compte du patron sur les réseaux.\nIl est en voyage à l'étranger, il ne reviendra pas avant un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        267
+      ]
+    ]
+  },
+  {
+    "source": "[夏休/なつやす]みといえば　[虫/むし]とりですよね！\n[今日/きょう]はどんな　[虫/むし]がとれるかな～！",
+    "french": "Les vacances, c'est la chasse aux insectes !\nQuels insectes vais-je attraper aujourd'hui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        268
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]　ともだちと　[虫/むし]の[見/み]せ[合/あ]いっこするので\nおっきくて　つよそうなのを　[捕/つか]まえたいところです！",
+    "french": "Je vais bientôt comparer nos insectes avec des amis,\nalors je veux en attraper un gros qui a l'air fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        269
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]も　[虫/むし]とりに　はげんでおります！\nでもなかなか　お[目当/めあ]ての[虫/むし]が[見/み]つかりません…。",
+    "french": "Aujourd'hui encore, je chasse les insectes !\nMais je ne trouve pas celui que je veux…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        270
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]　ともだちと　[虫/むし]の[見/み]せ[合/あ]いっこするんです。\nそのためにも　いい[虫/むし]を[見/み]つけなきゃなのです…！",
+    "french": "Je vais bientôt comparer nos insectes avec des amis.\nPour ça, je dois trouver un bel insecte… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        271
+      ]
+    ]
+  },
+  {
+    "source": "ええやないか　ええやないか～！\n[踊/おど]っとったって　ええやないか～！",
+    "french": "Et pourquoi pas, et pourquoi pas !\nDanser, et pourquoi pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        272
+      ]
+    ]
+  },
+  {
+    "source": "はふっはふっはふっ…！",
+    "french": "Hah hah hah… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        273
+      ]
+    ]
+  },
+  {
+    "source": "みゃぁー？",
+    "french": "Miaou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        274
+      ]
+    ]
+  },
+  {
+    "source": "わふわふっ！　ヘッヘッヘッ…。",
+    "french": "Waf waf ! Heh heh heh…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        275
+      ]
+    ]
+  },
+  {
+    "source": "みゃー。",
+    "french": "Miaou.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        276
+      ]
+    ]
+  },
+  {
+    "source": "むにゃ～～。",
+    "french": "Mmmm…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        277
+      ]
+    ]
+  },
+  {
+    "source": "みぃ～…。",
+    "french": "Mii…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        278
+      ]
+    ]
+  },
+  {
+    "source": "……ニャ？",
+    "french": "…… Nya ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        279
+      ]
+    ]
+  },
+  {
+    "source": "みゅ～～…。",
+    "french": "Myuu…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        280
+      ]
+    ]
+  },
+  {
+    "source": "にゃあ～。",
+    "french": "Miaou.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_mob_npc_text.cfg.bin",
+        281
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチの[力/ちから]を[解放/かいほう]してくれる[神様/かみさま]は　[昔/むかし]\n[CR2][妖魔界/ようまかい]の[地獄/じごく][C]によく[君臨/くんりん]してたらしい。",
+    "french": "Le dieu qui peut libérer le pouvoir de la Watch régnait autrefois\nsouvent sur [CR2]l'Enfer du monde des Yo-kai[C], paraît-il.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]に[行/い]くなんて　[無理/むり]な[話/はなし]かもしれんが…\nワシが[知/し]ってるのは　そのくらいだな。",
+    "french": "Aller dans le passé, c'est peut-être impossible…\nmais c'est tout ce que je sais.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ほう　いい[時計/とけい]を[持/も]ってるな。\nそいつは　ちゃんと[大事/だいじ]するんだぞ。",
+    "french": "Oh, tu as une belle montre.\nPrends-en bien soin.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうじゃ　[薬草/やくそう]は[見/み]つかったかね？",
+    "french": "Alors, tu as trouvé les herbes médicinales ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ほっほ…　[昔/むかし]はケガをしたら\nよく[薬草/やくそう]を[煎/せん]じて　[飲/の]んだものじゃったのう。",
+    "french": "Ho ho… Autrefois, quand on se blessait,\non buvait souvent des infusions d'herbes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ほっほっほっ\n[君/きみ]たち　お[寺/てら]になにか[用/よう]かね。",
+    "french": "Ho ho ho…\nVous avez affaire au temple, les enfants ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ぜんぶで　[CR2]３[種類/しゅるい]の[薬草/やくそう][C]が[必要/ひつよう]なの！\n[CR2][正天寺/しょうてんじ][C]っていうお[寺/てら]に　くわしい[人/ひと]がいるみたいなの！",
+    "french": "Il faut [CR2]trois sortes d'herbes médicinales[C] !\nAu temple appelé [CR2]Temple de la Voie[C], quelqu'un s'y connaît, paraît-il !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "みんな　ありがとうなの！\nあたしだけじゃ　[閻魔宮殿/えんまきゅうでん]には[入/い]れてもらえないの！",
+    "french": "Merci, tout le monde !\nToute seule, on ne m'aurait pas laissée entrer au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]はぜったい　ちゃんと[自分/じぶん]で\nフクロウ[様/さま]に　お[薬/くすり]をわたすの！",
+    "french": "Cette fois, je donnerai le remède à maître Owl\nmoi-même, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちも　[用意/ようい]ができたら\n[過去/かこ]の[妖魔界/ようまかい]の　[CR2][釜/かま]ゆで[地獄/じごく][C]に　[集/あつ]まってくれ！",
+    "french": "Vous aussi, quand vous serez prêts,\nretrouvez-nous à [CR2]Fou'r-naiz[C], dans le monde des Yo-kai du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[新生/しんせい]バスターズの[始動/しどう]だーー！！",
+    "french": "C'est le lancement des nouveaux Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "いつか　<NAME_KETA_8888>やカンチとも\nキャンプに　[行/い]ってみてぇな～！",
+    "french": "Un jour, j'aimerais bien\naller camper avec <NAME_KETA_8888> et Matt !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんって　[最近/さいきん]\n<NAME_KETA_8888>と　よく[遊/あそ]んでるよな！",
+    "french": "<NAME_FUMI_8888> joue souvent\navec <NAME_KETA_8888> ces temps-ci, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]さ～　ヘンな[夢/ゆめ]を[見/み]るんだよな。\n[未来/みらい]の　ともだちが[出/で]る[夢/ゆめ]でさ…",
+    "french": "Ces temps-ci, je fais des rêves bizarres.\nDes rêves où apparaissent des amis du futur…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[大人/おとな]になったらさ\nいろんなところ　[遊/あそ]びにいこうぜ！",
+    "french": "Quand on sera grands,\non ira s'amuser partout !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>って　フツーだけど\nいっしょにいると　[楽/たの]しいだろ？",
+    "french": "<NAME_KETA_8888>, il est banal,\nmais on s'amuse bien avec lui, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[夢/ゆめ]の[中/なか]の　<NAME_KETA_8888>は\nしっかりした[大人/おとな]って[感/かん]じだったな～。",
+    "french": "Dans mon rêve, <NAME_KETA_8888>\navait l'air d'un adulte sérieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "クマと　[話/はな]してたんだけどさ…\nいつか　ボクたちで[旅行/りょこう]したいね。",
+    "french": "J'en parlais avec Balaise…\nUn jour, on devrait voyager ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あっ　<NAME_FUMI_8888>ちゃんって\n[ＳＮＳ/エスエヌエス]は　やってないっけ？",
+    "french": "Ah, <NAME_FUMI_8888>,\ntu n'es pas sur les réseaux sociaux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[宿題/しゅくだい]の[作文/さくぶん]のテーマに\n『[将来/しょうらい]の[自分/じぶん]』っていうのがあったんだ。",
+    "french": "Pour la rédaction des devoirs, il y avait le sujet\n« Moi plus tard ».",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]はまだ　パパとママが[心配/しんぱい]するし…\n[大人/おとな]になったら　いろいろ[遊/あそ]ぼうよ！",
+    "french": "Pour l'instant, papa et maman s'inquiéteraient…\nQuand on sera grands, on s'amusera plein !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "もし[始/はじ]めたらさ…　ボクをフォローしてよ！\nキレイな[写真/しゃしん]　いっぱいアップしてるんだ。",
+    "french": "Si tu t'y mets… abonne-toi à moi !\nJe poste plein de belles photos.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のともだちとは　[大人/おとな]になっても\nいっしょに　[遊/あそ]んでる[気/き]がするな～。",
+    "french": "J'ai l'impression que je jouerai encore\navec mes amis actuels quand on sera grands.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　おやつを[食/た]べたくなって[買/か]いにきたの。\n<NAME_FUMI_8888>は　ほしいものある？",
+    "french": "Hi hi, j'avais envie d'un goûter, alors je suis venue en acheter.\n<NAME_FUMI_8888>, tu veux quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[子/こ]どもの[頃/ころ]から　[駄菓子屋/だがしや]さんによく[行/い]ってるの。\nおやつを[買/か]うのが　[毎日/まいにち]の[楽/たの]しみだったわねぇ。",
+    "french": "Depuis petite, je vais souvent à la confiserie.\nAcheter mon goûter, c'était mon plaisir quotidien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "やあ　<NAME_FUMI_8888>！\nお[父/とう]さん　[仕事/しごと]がんばってきたよ！",
+    "french": "Salut, <NAME_FUMI_8888> !\nPapa a bien travaillé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[仕事/しごと]から[帰/かえ]るたびに[思/おも]うんだけど…\n[家/いえ]に[帰/かえ]ると[家族/かぞく]がいるって　[安心/あんしん]するなぁ。",
+    "french": "Chaque fois que je rentre du travail, je me dis…\nqu'avoir sa famille à la maison, c'est rassurant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]は…\nこんな[時間/じかん]に　どうしたんだ？",
+    "french": "Toi…\nQu'est-ce que tu fais à cette heure-ci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "…ん？\n[私/わたし]がここにいるのが[解/げ]せぬようだな。",
+    "french": "… Hm ?\nTu ne comprends pas ce que je fais ici, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ここには　ある[者/もの]が[眠/ねむ]っているのだ。\n[私/わたし]にとって　[大事/だいじ]な[者/もの]がな。",
+    "french": "Ici repose quelqu'un.\nQuelqu'un d'important pour moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "…つい[口/くち]がすべったな。\n[夜/よ]も[更/ふ]けてきた。　[早/はや]く[家/いえ]に[戻/もど]るのだぞ。",
+    "french": "… J'en ai trop dit.\nIl se fait tard. Rentre vite chez toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "はい　いらっしゃい。\nよく[来/き]たねえ。<SEL5001/0/1>",
+    "french": "Bonjour.\nSois le bienvenu.<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "はい　ありがとうねえ。",
+    "french": "Voilà, merci bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "まだ[他/ほか]にも　あるかしら？<SEL5001/0/1>",
+    "french": "Il te faut autre chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうねえ。\nまた　いつでもおいでね。",
+    "french": "Merci bien.\nReviens quand tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "ちょいと　ゴメンくださ～い。\nそこのアナタ　[聞/き]いてくださる～？",
+    "french": "Excusez-moi~.\nVous, là, vous voulez bien m'écouter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "いやぁね　[私/わたし]としたことが\nつうこんのミスをしちゃってね～。",
+    "french": "Figurez-vous que moi,\nj'ai fait une gaffe énorme.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "エコバッグを[持/も]ってないのに\nレジ[袋/ぶくろ]いらない　って[言/い]っちゃったのよ～。",
+    "french": "Je n'avais pas de sac réutilisable,\net j'ai dit que je ne voulais pas de sac plastique.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "おかげで　いろんなお[野菜/やさい]を[抱/かか]えたまま\n[家/いえ]まで[帰/かえ]ることになっちゃったわ～。",
+    "french": "Du coup, j'ai dû rentrer à la maison\nles bras chargés de légumes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[財布/さいふ]をどこかに[置/お]き[忘/わす]れちゃって\nそこら[中/じゅう]　さがし[回/まわ]ったのよ～。",
+    "french": "J'avais oublié mon portefeuille quelque part,\nje l'ai cherché partout.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　[電子/でんし]レンジの[中/なか]から[出/で]てきたの～。\n[危/あや]うくチンしちゃうところだったわ～。",
+    "french": "Et il est sorti du micro-ondes !\nJ'ai failli le faire chauffer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[一日中/いちにちじゅう]　お[出/で]かけして[家/いえ]に[帰/かえ]ってきたら\nやけに[部屋/へや]の[気温/きおん]が[高/たか]かったのよ～。",
+    "french": "En rentrant après une journée dehors,\nil faisait drôlement chaud dans la pièce.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[夏/なつ]なのに[暖房/だんぼう]をつけてたうえに\n[消/け]し[忘/わす]れて　[家/いえ]を[出/で]てっちゃうんだから　[驚/おどろ]きよね～。",
+    "french": "J'avais allumé le chauffage en plein été\net j'étais partie en oubliant de l'éteindre, incroyable, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "お[皿/さら]を　うっかり[落/お]として　[割/わ]っちゃったのよ～。\nお[気/き]に[入/い]りだったから　すっごくショックだったの～。",
+    "french": "J'ai fait tomber une assiette, elle s'est cassée.\nC'était ma préférée, quel choc.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "でも　[割/わ]れ[方/かた]が　すっごく[芸術的/げいじゅつてき]だったから\nそのまま　オブジェとして[飾/かざ]ってあるのよ～。",
+    "french": "Mais elle s'est cassée de façon si artistique\nque je l'ai exposée comme sculpture.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[子/こ]どもが[読/よ]みたがっていたから\nネットで[絵本/えほん]を[注文/ちゅうもん]してみたのよ～。",
+    "french": "Mon enfant voulait lire un livre d'images,\nalors je l'ai commandé sur Internet.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "でも　[冊数/さっすう]を[間違/まちが]えていたみたいで\n10[冊/さつ]も[届/とど]いちゃったの～。　[困/こま]ったわ～。",
+    "french": "Mais je me suis trompée de quantité,\net j'en ai reçu dix ! Quelle galère.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "お[店/みせ]で　[一目/ひとめ]ぼれしちゃった\n[新/あたら]しいお[洋服/ようふく]を　[買/か]ってみたのよ～。",
+    "french": "J'ai eu un coup de foudre en magasin\npour un nouveau vêtement, et je l'ai acheté.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "でも　[家/いえ]に[帰/かえ]ったら[同/おな]じ[服/ふく]が３[着/ちゃく]もあったの～。\n[持/も]ってるのに　うっかりしてたわ～。",
+    "french": "Mais à la maison, j'avais déjà trois fois le même !\nJe l'avais déjà, quelle tête en l'air.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[汚/よご]れが[目立/めだ]っていたから\n[玄関/げんかん]を[掃除機/そうじき]かけていたのよ～。",
+    "french": "L'entrée était un peu sale,\nalors je passais l'aspirateur.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "そのまま　お[掃除/そうじ]に[熱中/ねっちゅう]しちゃって\n[気/き]づいたら　お[庭/にわ]にも[掃除機/そうじき]かけちゃってたの～。",
+    "french": "Je me suis tellement prise au ménage\nque j'ai fini par passer l'aspirateur dans le jardin.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "ははっ！　せっしゃを[見/み]つけるとはお[見事/みごと]！\nこれは　せっしゃからのごほうびでござるよ。",
+    "french": "Ha ha ! M'avoir trouvé, bravo !\nVoici ma récompense.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "ぬう…　[見/み]つかったからには[仕方/しかた]なし…。\nいざ！　せっしゃとバトルするでござる！",
+    "french": "Hmm… Puisque je suis découvert, tant pis…\nEn garde ! Affrontez-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "あらぁ～　[見/み]つかっちゃたわぁ～！\nじゃあ　ごほうびに　これあげる～。",
+    "french": "Oh là là, je suis découverte !\nAlors, en récompense, je te donne ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "あらあら…　わたしとバトルしたいの～？\nいいわよぉ～　[相手/あいて]してあげる～。",
+    "french": "Oh là là… Tu veux m'affronter ?\nD'accord, je vais m'occuper de toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけるのがうめぇじゃねぇか！\nへへっ！　これでもやるよ！",
+    "french": "T'es doué pour trouver les gens !\nHé hé ! Tiens, prends ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "ああん？　なに[見/み]つけてやがんだ？\nオレとバトルしやがれ！",
+    "french": "Hein ? Qu'est-ce que tu viens me trouver ?\nBats-toi avec moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "オホッ！　[見/み]つかっちゃいましたか！\nでは　いいものをあげましょう！",
+    "french": "Oh ! Vous m'avez trouvé !\nAlors, je vais vous donner un truc sympa !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "むむ…　[見/み]つかっちゃいましたか…。\nでは　バトルで[忘/わす]れさせましょう！",
+    "french": "Hmm… Vous m'avez trouvé…\nAlors je vais vous le faire oublier par un combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "おう　やっぱり[見/み]つけられたか～。\n[記念/きねん]にこれでも　もらっといてくれ…。",
+    "french": "Ah, tu m'as trouvé, évidemment.\nEn souvenir, prends ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～…　[見/み]つかったからには\nやっぱり　バトルするしかねぇか…。",
+    "french": "Pfff… Puisque je suis découvert,\nil n'y a plus qu'à se battre…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけてくれて　うれしいな！\nこれ　あげるね！",
+    "french": "Je suis content que tu m'aies trouvé !\nTiens, c'est pour toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "うう…　[寒/さむ]くなってきた…。\nバトルして　あったかくなりたいな。",
+    "french": "Brrr… Je commence à avoir froid…\nJe veux me réchauffer en me battant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "ほんと　[最近/さいきん]あっついよね～。\nジュースでも[飲/の]まなきゃ　やってられないわ！",
+    "french": "Il fait vraiment trop chaud ces temps-ci.\nSans un jus, je tiens pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どれを[買/か]おうか[迷/まよ]ってるんだ～。\nノドかわいたから　[早/はや]く[決/き]めちゃいたいんだけどね！",
+    "french": "J'hésite sur ce que j'achète.\nJ'ai soif, je voudrais vite me décider !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[広告/こうこく]で[見/み]た　アイスを[探/さが]しとるんだが…\nこの[店/みせ]には　[売/う]っとらんのかな…。",
+    "french": "Je cherche une glace que j'ai vue dans une pub…\nCe magasin n'en vend pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ばあさんに　アイスを[買/か]ってこいと[言/い]われてな…\nいったい　[何/なに]を[買/か]えばいいのか…　[迷/まよ]っとるんだ…。",
+    "french": "Ma femme m'a dit d'acheter une glace…\nMais laquelle acheter… J'hésite…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ヘンなもの　[買/か]って[帰/かえ]ると　しかられるし\n[慎重/しんちょう]に[決/き]めねば…　うぅむ…。",
+    "french": "Si je rapporte un truc bizarre, je vais me faire gronder.\nIl faut bien choisir… Hmm…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[新発売/しんはつばい]の[未知/みち]の[味/あじ]に[挑戦/ちょうせん]するか…\nお[気/き]に[入/い]りの　[食/た]べ[馴染/なじ]んだものにしておくか…。",
+    "french": "Tenter un nouveau goût inconnu…\nou prendre mon préféré, celui que je connais bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[悩/なや]むわ…　でも[妥協/だきょう]しちゃダメ…\nここで[考/かんが]えるのをやめたら　ダメよ…　[私/わたし]…。",
+    "french": "Quel dilemme… Mais je ne dois pas céder…\nSi j'arrête de réfléchir maintenant, c'est perdu… Allez…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃいませー！\nなんでもアリの　ヨロズマートです！<SEL5000/0/2>",
+    "french": "Bienvenue !\nChez Tout pour Tous, on a de tout !<SEL5000/0/2>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]に　ご[用/よう]はありますか？<SEL5000/0/2>",
+    "french": "Autre chose ?<SEL5000/0/2>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "またのおこしを\nお[待/ま]ちしておりまーす！",
+    "french": "Au plaisir\nde vous revoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t203i051_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

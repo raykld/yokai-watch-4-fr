@@ -1,0 +1,552 @@
+[
+  {
+    "source": "[中学校/ちゅうがっこう]かあ…　[楽/たの]しみだねっ\n<NAME_KETA_8888>くん♪",
+    "french": "Le collège, hein… J'ai hâte,\n<NAME_KETA_8888> ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "う　うん！　[楽/たの]しみだねっ\n<NAME_FUMI_8888>ちゃん！！",
+    "french": "Ou… Oui ! Moi aussi, j'ai hâte,\n<NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[部活/ぶかつ]も　お[休/やす]みの[日/ひ]だし\n[今日/きょう]はちょっと[静/しず]かかもね～。",
+    "french": "Les clubs sont fermés aujourd'hui,\ndonc ça va peut-être être un peu calme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[中学校/ちゅうがっこう]　つ～いたっ！\nプールにゴーゴー♪",
+    "french": "On est arrivés au collège !\nEn route pour la piscine ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イエ～イ！！\nゴーゴー♪",
+    "french": "Ouaiiis !\nEn route ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん\nテンション[高/たか]いなぁ…。",
+    "french": "<NAME_KETA_8888> est\nsurexcité…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7150.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　こっちに[来/き]てから\n[商店街/しょうてんがい]ってはじめてかも！",
+    "french": "Au fait, depuis que je suis arrivée ici,\nc'est la première fois que je viens à la rue commerçante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[商店街/しょうてんがい]って\nなにが　あるのかな～？",
+    "french": "Qu'est-ce qu'il peut bien y avoir\ndans la rue commerçante du futur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　<NAME_FUMI_8888>ちゃんと\nいっしょに　[商店街/しょうてんがい]にいる…！",
+    "french": "Je suis dans la rue commerçante\navec <NAME_FUMI_8888>… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これってもう　デートって\n[呼/よ]べるよね　ウィスパー！？",
+    "french": "On peut carrément appeler ça\nun rendez-vous, pas vrai, Whisper ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　そ　そうですねっ！！\n（ポジティブな[人/ひと]ですこと…）",
+    "french": "Hein ! Ou… Oui, tout à fait !\n(Quel optimiste, celui-là…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あっ　あれがイベント[会場/かいじょう]ね！\n[人/ひと]がたくさん[集/あつ]まってる～！",
+    "french": "Ah, c'est là que se passe l'événement !\nIl y a plein de monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なにが[始/はじ]まるんだろうね？\nはやく[行/い]ってみよう！",
+    "french": "Qu'est-ce qui va se passer, à ton avis ?\nAllons voir, vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんの[一票/いっぴょう]は\n[当然/とうぜん]　[決/き]まってますよね～。",
+    "french": "Pour qui <NAME_KETA_8888> va voter,\nc'est évident, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　みんなの[話/はなし][聞/き]いたら\nちょっと[迷/まよ]ってきたかも…。",
+    "french": "Haha… À force d'écouter tout le monde,\nje commence à hésiter…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？　アナタちょっと\n[意志/いし][弱/よわ]すぎじゃないですか！？",
+    "french": "Quoi ?! Vous n'auriez pas un peu\ntrop peu de volonté, vous ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]のみんなは　この[街/まち]の\nどういう[場所/ばしょ]を[調査/ちょうさ]してるの？",
+    "french": "Quels genres d'endroits de la ville\nles détectives inspectent-ils ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7510.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さくら[元町/もとまち]だけじゃなくて\n[謎/なぞ]ある[場所/ばしょ]なら　どこでもさ！",
+    "french": "Pas seulement Sakura Motomachi :\npartout où il y a un mystère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7510.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "たとえば…　こことは[違/ちが]う\n[別/べつ]の[世界/せかい]とかね！！",
+    "french": "Par exemple… un autre monde\nque celui-ci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7510.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　ここはどこだろう？\nはじめて[見/み]る[場所/ばしょ]だけど…。",
+    "french": "Euh… Où est-ce qu'on est ?\nJe n'ai jamais vu cet endroit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7520.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "３０[年前/ねんまえ]の[世界/せかい]へようこそ！\nここはさくらニュータウンだ！",
+    "french": "Bienvenue dans le monde d'il y a 30 ans !\nIci, ce sont les Hauts de Granval !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7520.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "３０[年前/ねんまえ]って…　ええっ！？\nホントに　[過去/かこ]の[世界/せかい]なの…？",
+    "french": "Il y a 30 ans… Quoi ?!\nOn est vraiment dans le passé… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7520.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "わっ！　さむ～い！！\nここは　いったいどこなの…？",
+    "french": "Brrr ! Qu'est-ce qu'il fait froid !\nMais où est-ce qu'on est… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7530.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここはね…　むか～しむかしの\n[冬/ふゆ]の　さくら[元町/もとまち]さ！",
+    "french": "Ici… c'est Sakura Motomachi\nen hiver, il y a très, très longtemps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7530.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ここが　さくら[元町/もとまち]…？\nなんだか[夢/ゆめ]を[見/み]てるみたい…。",
+    "french": "C'est ça, Sakura Motomachi… ?\nOn dirait que je rêve…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7530.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うわぁ…　なんだか\n[不思議/ふしぎ]なトコロに[来/き]ちゃった。",
+    "french": "Waouh… On est arrivés\ndans un drôle d'endroit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7540.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[変/か]わった[場所/ばしょ]だよね。\nはぐれないよう　[気/き]を[付/つ]けて！",
+    "french": "C'est un endroit un peu spécial.\nFais attention à ne pas te perdre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7540.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うんっ　ありがとう\n<NAME_AKINORI_8>くん！",
+    "french": "Oui, merci,\n<NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7540.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん　みんな　おこす！\n[学校/がっこう]　つれてく！！",
+    "french": "Junyor réveille tout le monde !\nJunyor les emmène au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "サンキュー　ジュニア！\n[学校/がっこう]で[合流/ごうりゅう]するぞ！！",
+    "french": "Merci, Junyor !\nOn se retrouve au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "たのむ　アヤメさん！\n[無事/ぶじ]でいてくれ…！！",
+    "french": "Iris, je t'en prie…\nPourvu que tu ailles bien… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　[学校/がっこう]のどこかに\n[連/つ]れ[去/さ]られちゃったのかも…！",
+    "french": "Elle a peut-être été emmenée\nquelque part dans le collège… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カギのかかってそうなトコロも\nひとつひとつ　[調/しら]べよう！！",
+    "french": "Fouillons un par un\ntous les endroits qui ont l'air fermés à clé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[扉/とびら]が[開/あ]けっ[放/ぱな]しなんて…\nもしかして　[人/ひと]がいるのかも！",
+    "french": "La porte est grande ouverte…\nIl y a peut-être quelqu'un !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7750.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[今日/きょう]は[酒呑童子/しゅてんどうじ]と\nいっしょじゃないんだ…。",
+    "french": "Au fait, tu n'es pas avec\nSodartha aujourd'hui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フン…　お[前/まえ]たちには\n[関係/かんけい]のないことだ。",
+    "french": "Hmph… Ça ne vous regarde pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "またそれかよ…。\nま　いない[方/ほう]がいいけどな…。",
+    "french": "Encore cette réponse…\nRemarque, c'est mieux sans lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]が　[宝剣殿/ほうけんでん]…。\nよし　[行/い]こうみんな！！",
+    "french": "Le pavillon de l'épée est juste devant…\nAllez, on y va, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[洞潔/どうけつ]って　なんで\nウチの[学校/がっこう]の[先生/せんせい]になったの？",
+    "french": "Au fait, Yoros, pourquoi tu es devenu\nprof dans notre collège ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]だし　[先生/せんせい]の[免許/めんきょ]とか\n[持/も]ってなさそうなんですけど。",
+    "french": "T'es un Yo-kai, tu ne dois pas avoir\nde diplôme de prof, si ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちには\n[関係/かんけい]のないことだ…。",
+    "french": "Ça ne vous regarde pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "（[生徒/せいと]だし　いちおう\n[関係/かんけい]あるんだけどな…）",
+    "french": "(On est ses élèves, alors ça nous regarde\nun peu, quand même…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ねえ！　[今/いま]　どっかで\n[音/おと]がしたよね！？",
+    "french": "Hé ! Vous avez entendu\nun bruit, là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[封印/ふういん]が　とけたようだな…\n[行/い]ってみるか。",
+    "french": "Le sceau semble s'être brisé…\nAllons voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　また[音/おと]が[聞/き]こえたね！\n[封印/ふういん]　とけたのかな？",
+    "french": "Ah, encore un bruit !\nUn sceau s'est brisé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よし　エレベーターに\n[行/い]ってみようぜ！",
+    "french": "Bon, allons voir\nà l'ascenseur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんか　すごい[音/おと]した！！\n[今/いま]のも　[封印/ふういん]がとけた[音/おと]…！？",
+    "french": "Il y a eu un bruit énorme !\nC'était encore un sceau qui se brisait… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]までとは　[雰囲気/ふんいき]が[違/ちが]う…。\nみんな　[注意/ちゅうい]していこう。",
+    "french": "L'ambiance n'est plus du tout la même…\nFaites attention, tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いよいよ[女郎蜘蛛/じょろうぐも]と[戦/たたか]うんだ…\n[頼/たの]むぞ　ゲンブ[法典斧/ほうてんふ]！",
+    "french": "On va enfin affronter Inamygal…\nCompte sur toi, Hache abîmale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[絶対/ぜったい]に　アヤメさんを[助/たす]ける！\n[待/ま]っててくれ…！！",
+    "french": "Je vais sauver Iris, quoi qu'il arrive !\nAttends-moi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_8600.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

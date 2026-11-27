@@ -1,0 +1,860 @@
+[
+  {
+    "source": "[薬草/やくそう]をさがしにいこう！",
+    "french": "Va chercher des herbes médicinales !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        226
+      ]
+    ]
+  },
+  {
+    "source": "キュンシーに[薬草/やくそう]をわたそう！",
+    "french": "Donne les herbes à Pâquerette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        227
+      ]
+    ]
+  },
+  {
+    "source": "フクロウに[薬/くすり]をとどけよう！",
+    "french": "Apporte le remède à Owl !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        228
+      ]
+    ]
+  },
+  {
+    "source": "フクロウの[修行/しゅぎょう]を[手伝/てつだ]おう！",
+    "french": "Aide Owl à s'entraîner !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        229
+      ]
+    ]
+  },
+  {
+    "source": "カイラの[様子/ようす]を[見/み]に[行/い]こう！",
+    "french": "Va voir comment va Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        230
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]で　カイラを[尾行/びこう]してみよう！",
+    "french": "Suis Ananta au Mont Zéphyr !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        231
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]で　[朱夏/しゅか]を[祀/まつ]った[像/ぞう]をさがそう！",
+    "french": "Cherche la statue de Kaïa au Mont Zéphyr !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        232
+      ]
+    ]
+  },
+  {
+    "source": "[宝剣殿/ほうけんでん]で　[玄冬/げんとう]を[祀/まつ]った[像/ぞう]をさがそう！",
+    "french": "Cherche la statue de Cyanta au pavillon de l'épée !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        233
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]で　[白秋/はくしゅう]を[祀/まつ]った[像/ぞう]をさがそう！",
+    "french": "Cherche la statue d'Ombrun dans la forêt Raphiakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        234
+      ]
+    ]
+  },
+  {
+    "source": "[記憶/きおく]の[世界/せかい]の[閻魔宮殿/えんまきゅうでん]に[行/い]こう！",
+    "french": "Va au palais d'Enma du monde des souvenirs !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        235
+      ]
+    ]
+  },
+  {
+    "source": "この[怪奇案件/かいきあんけん]を[調査/ちょうさ]しよう！",
+    "french": "Enquête sur cette affaire mystérieuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        236
+      ]
+    ]
+  },
+  {
+    "source": "[郵便局/ゆうびんきょく]に[行/い]ってみよう！",
+    "french": "Va au bureau de poste !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        239
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川端/たつみかわばた]・[北/きた]の[路地裏/ろじうら]に[行/い]こう！",
+    "french": "Va dans la ruelle d'Émerade nord !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        242
+      ]
+    ]
+  },
+  {
+    "source": "ふしぎなトビラに[入/はい]ってみよう！",
+    "french": "Entre dans la porte mystérieuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        243
+      ]
+    ]
+  },
+  {
+    "source": "[声/こえ]の[主/ぬし]をさがそう！",
+    "french": "Cherche à qui appartient la voix !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        244
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川端/たつみかわばた]・[南/みなみ]の[河川敷/かせんじき]でサーチしよう！",
+    "french": "Fais une recherche sur les berges d'Émerade sud !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        245
+      ]
+    ]
+  },
+  {
+    "source": "ブシニャンの[行/い]き[先/さき]をさがそう！",
+    "french": "Cherche où est parti Shogunyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        246
+      ]
+    ]
+  },
+  {
+    "source": "（[奥山/おくやま]の　[神/かみ]が[宿/やど]りし　かえる[像/ぞう]）",
+    "french": "(Statue de grenouille habitée par un dieu, au fond des montagnes)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        247
+      ]
+    ]
+  },
+  {
+    "source": "（[白銀/はくぎん]に　[染/そ]まる[街並/まちな]み　[雪/ゆき]だるま）",
+    "french": "(Rues teintées d'argent, bonhomme de neige)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        248
+      ]
+    ]
+  },
+  {
+    "source": "（[満月/まんげつ]に　[穴/あな]を[開/あ]けしもの　[甘美/かんび]かな）",
+    "french": "(Celui qui a percé la pleine lune, quel délice)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        249
+      ]
+    ]
+  },
+  {
+    "source": "[商店街/しょうてんがい]に[行/い]ってみよう！",
+    "french": "Va à la rue commerçante !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        250
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔/ようま]レーダーの[反応/はんのう]を[追/お]ってみよう！",
+    "french": "Suis le signal du Détecteur Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        251
+      ]
+    ]
+  },
+  {
+    "source": "キュンシーの[好/す]きな[人/ひと]をさがそう！",
+    "french": "Cherche la personne qu'aime Pâquerette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        252
+      ]
+    ]
+  },
+  {
+    "source": "（さくら[元町第一小学校/もとまちだいいちしょうがっこう]を[調査/ちょうさ]）",
+    "french": "(Enquête à l'école primaire n° 1 de Granval du Passé)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        253
+      ]
+    ]
+  },
+  {
+    "source": "（[霧立神社/きりたちじんじゃ]を[調査/ちょうさ]）",
+    "french": "(Enquête au sanctuaire Kiritachi)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        254
+      ]
+    ]
+  },
+  {
+    "source": "（さくら[第一小学校/だいいちしょうがっこう]を[調査/ちょうさ]）",
+    "french": "(Enquête à l'école élémentaire)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        255
+      ]
+    ]
+  },
+  {
+    "source": "[書/か]き[込/こ]んだ[店員/てんいん]に[話/はなし]を[聞/き]こう！",
+    "french": "Interroge l'employé qui a écrit le message !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        256
+      ]
+    ]
+  },
+  {
+    "source": "[街/まち]に[聞/き]きこみ[調査/ちょうさ]に[行/い]こう！",
+    "french": "Va enquêter auprès des gens de la ville !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        257
+      ]
+    ]
+  },
+  {
+    "source": "１８[時/じ][以降/いこう]に[駄菓子屋/だがしや]に[行/い]こう！",
+    "french": "Va à la confiserie après 18 h !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        258
+      ]
+    ]
+  },
+  {
+    "source": "[被害/ひがい]にあった[子/こ]に[話/はなし]を[聞/き]こう！",
+    "french": "Interroge l'enfant qui a été victime !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        259
+      ]
+    ]
+  },
+  {
+    "source": "マナミちゃんに[話/はなし]を[聞/き]こう！",
+    "french": "Interroge Maud !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        260
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]に[行/い]ってみよう！",
+    "french": "Va au Sentier d'Encens !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        261
+      ]
+    ]
+  },
+  {
+    "source": "（[夕方/ゆうがた]のあいだだけ）",
+    "french": "(Seulement en fin de journée)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        262
+      ]
+    ]
+  },
+  {
+    "source": "ラーメン[屋/や]の[店主/てんしゅ]に[会/あ]ってみよう！",
+    "french": "Va voir le patron du restaurant de ramen !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        263
+      ]
+    ]
+  },
+  {
+    "source": "アッカンベーカリーに[行/い]こう！",
+    "french": "Va à la boulangerie La Malice !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        264
+      ]
+    ]
+  },
+  {
+    "source": "[花屋/はなや]に[行/い]こう！",
+    "french": "Va chez le fleuriste !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        265
+      ]
+    ]
+  },
+  {
+    "source": "ラーメン[屋/や]に[戻/もど]ってみよう！",
+    "french": "Retourne au restaurant de ramen !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        266
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]の[河川敷/かせんじき]に[行/い]こう！",
+    "french": "Va sur les berges du Sentier d'Encens !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        267
+      ]
+    ]
+  },
+  {
+    "source": "タプタプ[池/いけ]に[行/い]こう！",
+    "french": "Va au Lac Tap-Tap !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        268
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]に[行/い]ってみよう！",
+    "french": "Va au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        269
+      ]
+    ]
+  },
+  {
+    "source": "[中学校/ちゅうがっこう]に[残/のこ]っている[子/こ]をさがそう！",
+    "french": "Cherche l'élève resté au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        270
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]の[正門/せいもん]に[行/い]こう！",
+    "french": "Va à l'entrée principale du collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        271
+      ]
+    ]
+  },
+  {
+    "source": "[部室棟/ぶしつとう]でサーチしてみよう！",
+    "french": "Fais une recherche dans le bâtiment des clubs !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        272
+      ]
+    ]
+  },
+  {
+    "source": "ジンタのハートをさがそう！",
+    "french": "Cherche le cœur de Morgan'ique !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        273
+      ]
+    ]
+  },
+  {
+    "source": "ジンタにハートを[返/かえ]そう！",
+    "french": "Rends son cœur à Morgan'ique !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        274
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川端/たつみかわばた]でウワサを[調査/ちょうさ]しよう！",
+    "french": "Enquête sur la rumeur à Émerade !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        275
+      ]
+    ]
+  },
+  {
+    "source": "あやしい[自動販売機/じどうはんばいき]を[調/しら]べよう！",
+    "french": "Examine le distributeur louche !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        276
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]でおしるこ[缶/かん]を[売/う]ろう！",
+    "french": "Vends des canettes de shiruko dans le monde du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        277
+      ]
+    ]
+  },
+  {
+    "source": "ふぶき[姫/ひめ]に[協力/きょうりょく]をお[願/ねが]いしよう！",
+    "french": "Demande de l'aide à Blizzaria !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        278
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[会場/かいじょう]の[受付/うけつけ]に[行/い]こう！",
+    "french": "Va à l'accueil du lieu du tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        279
+      ]
+    ]
+  },
+  {
+    "source": "ふぶき[姫/ひめ]たちに[話/はな]しかけよう！",
+    "french": "Parle à Blizzaria et aux autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        280
+      ]
+    ]
+  },
+  {
+    "source": "どんどろを[作/つく]ろう！",
+    "french": "Prépare un Potofeu !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        281
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]で[聞/き]き[込/こ]みをしよう！",
+    "french": "Va interroger les gens du Quartier d'Excellence !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        282
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団事務所/たんていだんじむしょ]に[行/い]こう！",
+    "french": "Va à l'agence des détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        283
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川端/たつみかわばた]・[南/みなみ]の[河川敷/かせんじき]に[行/い]こう！",
+    "french": "Va sur les berges d'Émerade sud !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        284
+      ]
+    ]
+  },
+  {
+    "source": "[日ノ神/ひのしん]に[話/はな]しかけよう！",
+    "french": "Parle à Domniscian !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        285
+      ]
+    ]
+  },
+  {
+    "source": "[稲荷神社/いなりじんじゃ]を[調/しら]べよう！",
+    "french": "Examine le sanctuaire Inari !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        286
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[稲荷神社/いなりじんじゃ]を[調/しら]べよう！",
+    "french": "Examine le sanctuaire Inari du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        287
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第一小学校/だいいちしょうがっこう]のキュウビと[話/はな]そう！",
+    "french": "Parle à Kyubi à l'école élémentaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        288
+      ]
+    ]
+  },
+  {
+    "source": "[目的/もくてき]の[妖怪/ようかい]を[連/つ]れてこよう！",
+    "french": "Amène le Yo-kai demandé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        289
+      ]
+    ]
+  },
+  {
+    "source": "たのみごとクエスト[詳細/しょうさい]　[受注/じゅちゅう][前/まえ]テキスト",
+    "french": "Détails de la demande (avant acceptation)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        290
+      ]
+    ]
+  },
+  {
+    "source": "たのみごとクエスト詳細　[引/ひ]き[受/う]け[中/ちゅう]テキスト",
+    "french": "Détails de la demande (en cours)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        291
+      ]
+    ]
+  },
+  {
+    "source": "たのみごとクエスト[詳細/しょうさい]　クリア[後/ご]テキスト",
+    "french": "Détails de la demande (après réussite)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        292
+      ]
+    ]
+  },
+  {
+    "source": "そろそろウォッチも　[強化/きょうか]したい[頃/ころ]だし\nおばばの[元/もと]に　[話/はなし]を[聞/き]きに[行/い]ってみよう。",
+    "french": "Il est temps d'améliorer la Watch,\nalors va voir Mamie pour en parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        348
+      ]
+    ]
+  },
+  {
+    "source": "イナホと[ＵＳＡ/うさ]ピョン　[今/いま]どうしてるかな？\nさくらニュータウンに[行/い]って　[再会/さいかい]しよう！",
+    "french": "Que deviennent Ariane et Usapyon ?\nVa aux Hauts de Granval pour les retrouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        363
+      ]
+    ]
+  },
+  {
+    "source": "そろそろウォッチも　[強化/きょうか]したい[頃/ころ]だし　\nおばばの[元/もと]に　[話/はなし]を[聞/き]きに[行/い]ってみよう。",
+    "french": "Il est temps d'améliorer la Watch, \nalors va voir Mamie pour en parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        371
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[情報/じょうほう]をもつ[妖怪/ようかい]をさがそう！\n[街/まち]の[西側/にしがわ]に　[行/い]ってみよう！",
+    "french": "Cherche un Yo-kai qui sait où est Scolo-pendre !\nVa à l'ouest de la ville !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        382
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[情報/じょうほう]をもつ[妖怪/ようかい]をさがそう！\n[街/まち]の[中央/ちゅうおう]に　[行/い]ってみよう！",
+    "french": "Cherche un Yo-kai qui sait où est Scolo-pendre !\nVa au centre de la ville !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        385
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[情報/じょうほう]をもつ[妖怪/ようかい]をさがそう！\n『スナックゆきおんな』に　[行/い]ってみよう！",
+    "french": "Cherche un Yo-kai qui sait où est Scolo-pendre !\nVa au « Bar d'Angélik » !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        388
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]で　[困/こま]っている[人/ひと]がいるようだ。\n[話/はなし]を[聞/き]きに　[公園/こうえん]へ[行/い]ってみよう！",
+    "french": "Quelqu'un semble avoir un problème au Sentier d'Encens.\nVa au parc pour l'écouter !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        395
+      ]
+    ]
+  },
+  {
+    "source": "そろそろウォッチも　[強化/きょうか]したい[頃/ころ]だし　　\nおばばの[元/もと]に　[話/はなし]を[聞/き]きに[行/い]ってみよう。",
+    "french": "Il est temps d'améliorer la Watch,  \nalors va voir Mamie pour en parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        402
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]に　[困/こま]っている[妖怪/ようかい]がいるようだ。\nもののけストリートに[行/い]ってみよう！",
+    "french": "Un Yo-kai semble avoir un problème dans le monde des Yo-kai.\nVa à la Rue Omnisciente !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        406
+      ]
+    ]
+  },
+  {
+    "source": "カイラから　なにか[話/はなし]があるみたいだ。\n[閻魔宮殿/えんまきゅうでん]に[行/い]ってみよう！",
+    "french": "On dirait qu'Ananta a quelque chose à te dire.\nVa au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        432
+      ]
+    ]
+  },
+  {
+    "source": "カイラが　[何/なに]やら[忙/いそが]しくしているらしい。\n[閻魔宮殿/えんまきゅうでん]に　[様子/ようす]を[見/み]にいってみよう！",
+    "french": "Ananta semble très occupé.\nVa voir comment il va au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        447
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンの[木霊家/こだまけ]で\nある[妖怪/ようかい]に[話/はなし]を[聞/き]きに[行/い]ってみよう！",
+    "french": "Va interroger un certain Yo-kai\nà la maison Forester, aux Hauts de Granval !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        484
+      ]
+    ]
+  },
+  {
+    "source": "キュンシーが　[何/なに]やら[困/こま]っているようだ。\n[話/はなし]を[聞/き]きに　[団々坂/だんだんざか]へ[行/い]ってみよう！",
+    "french": "Pâquerette semble avoir un problème.\nVa l'écouter au Coteau Fleuri !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        489
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]ゆで[地獄/じごく]に　[話/はなし]をしたい[人/ひと]がいるようだ。\nどんな[話/はなし]なのか　[会/あ]って[確/たし]かめよう！",
+    "french": "Quelqu'un veut te parler à Fou'r-naiz.\nVa le voir pour savoir de quoi il s'agit !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        507
+      ]
+    ]
+  },
+  {
+    "source": "ストーリークエスト[詳細/しょうさい]テキスト",
+    "french": "Détails de la quête d'histoire",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        543
+      ]
+    ]
+  }
+]

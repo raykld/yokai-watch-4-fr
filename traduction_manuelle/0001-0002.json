@@ -1,0 +1,412 @@
+[
+  {
+    "source": "おかえり　<NAME_NATSUME_8>！\nふふっ　なんだかソワソワしてない？",
+    "french": "Te revoilà, <NAME_NATSUME_8> !\nHé hé, tu as l'air de trépigner !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[明日/あした]　なにか[良/い]いことでもあるのかな？\n[遊/あそ]びにいくなら　[楽/たの]しんでらっしゃいね。",
+    "french": "Tu attends quelque chose de chouette demain ?\nSi tu sors, amuse-toi bien !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "その[点/てん]で[言/い]うと　[商店街/しょうてんがい]がオススメかな。\nおいしい[食/た]べ[物/もの][屋/や]さん　いっぱいあるし。",
+    "french": "Pour ça, je te conseille la rue commerçante.\nIl y a plein de bonnes choses à manger !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ヨロズマートは　フツーのコンビニだから\nお[薬/くすり]は[売/う]ってないのよねぇ。",
+    "french": "Le Tout pour tous est une simple supérette.\nOn n'y vend pas de médicaments.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "お[薬/くすり]が[必要/ひつよう]なら　[薬局/やっきょく]に[行/い]くといいわよ。",
+    "french": "Si tu as besoin de médicaments, va à la pharmacie.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[知/し]ってる？　ヨロズマートの[店員/てんいん]さんって\nそっくりのご[姉妹/しまい]が　いっぱいいるんですって。",
+    "french": "Tu savais ? La vendeuse du Tout pour tous\na plein de sœurs qui lui ressemblent comme deux gouttes d'eau !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "この[街/まち]だけでも４[人/にん]いるらしいわ。",
+    "french": "Il paraît qu'elles sont quatre rien que dans cette ville.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "２４[時間/じかん]　いつでも[営業/えいぎょう]しているお[店/みせ]は\nヨロズマートくらいのものだね。",
+    "french": "Le Tout pour tous est l'un des rares magasins\nouverts 24 heures sur 24.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[帰/かえ]り[際/ぎわ]に　[突然/とつぜん]お[腹/なか]が[痛/いた]くなっても\nトイレに[駆/か]け[込/こ]めるし…　ホントありがたいよ。",
+    "french": "Même si j'ai soudain mal au ventre en rentrant,\nje peux y trouver des toilettes… Quel soulagement !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[雨/あめ]が[降/ふ]ってるから　コンビニで[雨宿/あまやど]りしてるのさ。\nしばらくしたら　やむといいんだけど…。",
+    "french": "Je m'abrite de la pluie dans la supérette.\nJ'espère qu'elle va bientôt s'arrêter…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[帰/かえ]り[道/みち]に　ここをよく[通/とお]るんだけどさ\nもちふわベーカリーのパンは　[食/た]べたことがないんだ。",
+    "french": "Je passe souvent ici en rentrant,\nmais je n'ai jamais goûté le pain de cette boulangerie.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "あそこ　[夜/よる]になると　しまっちゃうだろう？\n[休/やす]みの[日/ひ]にでも　[買/か]いに[行/い]こうかな…。",
+    "french": "Elle ferme le soir, tu vois ?\nJ'irai peut-être en acheter un jour de congé…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "うどん[之助/のすけ]とか　そば[左衛門/ざえもん]の[会社/かいしゃ]の[創業者/そうぎょうしゃ]って\nさくら[元町/もとまち]の[出身/しゅっしん]らしいよ。",
+    "french": "Le fondateur de la société qui fait Udon-nosuke\net Soba-zaemon serait originaire de Sakura Motomachi.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[子/こ]どものころから　なかなか[商才/しょうさい]がある[少年/しょうねん]だと\n[評判/ひょうばん]だったみたいだね。",
+    "french": "Il paraît que, déjà enfant,\nil avait la réputation d'avoir le sens des affaires.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[今日/きょう]は　イイ[事/こと]があったから\nお[寿司/すし]パックを　[買/か]って[帰/かえ]るんだ。",
+    "french": "Il m'est arrivé une bonne chose aujourd'hui,\nalors je m'offre une barquette de sushis !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ホントは　ちゃんとした\nお[寿司屋/すしや]さんで[食/た]べたいけどね。",
+    "french": "J'aimerais bien manger\ndans un vrai restaurant de sushis, cela dit.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "この[間/あいだ]　きれいなママさんのいる\nスナックに[行/い]く[夢/ゆめ]を[見/み]たんだ。",
+    "french": "L'autre jour, j'ai rêvé d'un petit bar\ntenu par une jolie patronne.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "スナックだけに　スナック[菓子/がし]がおいしかったな。\nまた[食/た]べてみたいよ…　[雪/ゆき]かきピー。",
+    "french": "Les biscuits apéritifs y étaient délicieux.\nJ'en reprendrais bien… ces cacahuètes enneigées.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "うん　ありがとう　<NAME_AKINORI_8>。\n[今日/きょう]はお[言葉/ことば]に[甘/あま]えて　[先/さき]に[帰/かえ]るね。",
+    "french": "Merci, <NAME_AKINORI_8>.\nAlors je vais rentrer avant toi.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "バクが　なにをしてくれるかって？\nそれは　[見/み]てのお[楽/たの]しみ！",
+    "french": "Tu veux savoir ce que Baku va faire ?\nSurprise !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "どうしよう…　オレも[姉/ねえ]ちゃんも\nオバケになっちゃうのかな…。",
+    "french": "Oh non… Ma sœur et moi,\non va devenir des fantômes… ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "おっと　[外/そと]に[出/で]る[前/まえ]に\n[私/わたし]の[話/はなし]を[聞/き]いていきたまえ！",
+    "french": "Un instant ! Avant de sortir,\nécoute ce que j'ai à te dire !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん！　[外/そと]に[出/で]る[前/まえ]に\n[私/わたし]の[話/はなし]を[聞/き]いていってください！",
+    "french": "<NAME_NATSUME_8> ! Avant de sortir,\nécoutez-moi un instant !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]に[入/い]れてくれて　ありがとう♪\nえっと…　[怪奇案件/かいきあんけん]の[調査/ちょうさ]に[行/い]くんだよね？",
+    "french": "Merci de m'accueillir parmi les détectives Yo-kai ♪\nAlors, on part enquêter sur un phénomène étrange ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[探偵団/たんていだん]の[活動/かつどう]って　[楽/たの]しいね♪\nねっ　[早/はや]く[調査/ちょうさ]に[行/い]こうよっ！",
+    "french": "C'est chouette, la vie de détective ♪\nAllez, on part enquêter ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "<NAME_AKINORI_8>くんが　[団長/だんちょう]さんなの？\nいろんな[怪奇案件/かいきあんけん]を[解決/かいけつ]してきたなんて　すごいな♪",
+    "french": "C'est toi le chef, <NAME_AKINORI_8> ?\nTu as résolu tant d'affaires étranges ! Bravo ♪",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[今日/きょう]も　[怪奇案件/かいきあんけん]の[調査/ちょうさ]だよね？\n[次/つぎ]は　どんな[妖怪/ようかい]さんに[会/あ]えるのかなぁ♪",
+    "french": "On repart enquêter aujourd'hui ?\nQuel Yo-kai va-t-on rencontrer cette fois ♪",
+    "review": "manual_previous"
+  },
+  {
+    "source": "<NAME_AKINORI_8>くんは　[妖術/ようじゅつ]が[使/つか]えるんだね！\n[私/わたし]も　みんなみたいに　[何/なに]かできたらいいのにな。",
+    "french": "<NAME_AKINORI_8>, tu sais utiliser la magie Yo-kai !\nJ'aimerais avoir un talent comme vous.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "うーん…　[空手/からて]なら[得意/とくい]なんだけどな。\n[私/わたし]も　おばばさんに　[妖術/ようじゅつ]おしえてもらいたいなぁ。",
+    "french": "Je me débrouille bien au karaté…\nSi Mamie pouvait m'apprendre la magie Yo-kai !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ケースケは　ワシが[見守/みまも]っておいてやる。\nさあ　おぬしのいた[世界/せかい]へ[急/いそ]ぐがよい！",
+    "french": "Je veillerai sur Keisuke.\nVite, retourne dans ton monde !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "『キズナをつなぐ[者/もの]』をさがすのじゃ。\nおぬしにとっても　かけがえのない[相手/あいて]のはずだ。",
+    "french": "Cherche « la personne qui unit les liens ».\nElle doit compter énormément pour toi aussi.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[怪奇案件/かいきあんけん]の[調査/ちょうさ]とやらに\n[行/い]くのでござるか？",
+    "french": "Vous partez enquêter\nsur cet étrange phénomène ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[拙者/せっしゃ]も　[探偵団/たんていだん]のお[役/やく]に[立/た]てるよう\nウデを[磨/みが]いて　がんばるでござる！",
+    "french": "Je vais parfaire ma technique\npour servir les détectives avec honneur !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "よぉ！　[見/み]ただけでわかったぜ。\nお[前/まえ]たち　だいぶ[強/つよ]くなったみたいだな。",
+    "french": "Salut ! Ça se voit au premier coup d'œil.\nVous êtes devenus bien plus forts !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "…<NAME_TOUMA_888>に[伝/つた]えておいてくれ。\nここでオレ[様/さま]が　[待/ま]っているってな！",
+    "french": "Dis à <NAME_TOUMA_888>…\nque je l'attends ici !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "がんばってるから　ごほうびよ。\nバスターズ[本部/ほんぶ]から　[応援物資/おうえんぶっし]を[取/と]り[寄/よ]せたの。",
+    "french": "Tu l'as bien mérité.\nLe QG des Blasters m'a envoyé du ravitaillement.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ああ　なに？　ミッションの[記録/きろく]が[見/み]たいの？\nだったら　そこの[白/しろ]い[雑用/ざつよう]がしてるわよ。",
+    "french": "Tu veux voir le bilan des missions ?\nDemande au larbin tout blanc, là-bas.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "あたしは　ただのバイトなんで～。\nミッションには　[出動/しゅつどう]しないわよ。",
+    "french": "Moi, je bosse juste à temps partiel.\nLes sorties en mission, très peu pour moi !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "はあ…　バイトもヒマじゃないのよね～。\n[新/あたら]しいバイトでも　[雇/やと]ってくれないかしら～。",
+    "french": "Pff… Même à temps partiel, je déborde de boulot.\nIls pourraient embaucher quelqu'un !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "え？　[伝説/でんせつ]のバスターズ？\nそういえば　そう[呼/よ]ばれた[頃/ころ]もあったわね。",
+    "french": "Les Blasters légendaires ?\nTiens, ça fait un bail qu'on nous a pas appelés comme ça.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "たまに　ミッションに[出動/しゅつどう]してると\n[大/おお]きくて　[変/へん]な[名前/なまえ]がついた[妖怪/ようかい]が[目撃/もくげき]されるみたい。",
+    "french": "En mission, il paraît qu'on croise parfois\nd'immenses Yo-kai aux noms bizarres.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ふつうの[妖怪/ようかい]より　イイモノを[落/お]とすみたいだし\nぜったい[逃/に]がさないで　[倒/たお]してきてよね。",
+    "french": "Ils lâchent de plus beaux objets que les autres.\nBats-les avant qu'ils filent !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "な～に？\nあたし　[今/いま]　いそがしいのよねぇ…。",
+    "french": "Quoi ?\nTu vois bien que je suis occupée…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "（[最新/さいしん]のスマホゲームで　[遊/あそ]んでいるみたい。\nものすごい[速/はや]さで　ブロックを[消/け]していく…。）<no_lip_sync>",
+    "french": "(Elle joue au dernier jeu sur smartphone.\nElle élimine les blocs à toute vitesse…)<no_lip_sync>",
+    "review": "manual_previous"
+  },
+  {
+    "source": "あら　[可愛/かわい]いじゃない。\nあたしと[同/おな]じ　ポニーテールね。",
+    "french": "Oh, comme c'est mignon !\nTu as la même queue de cheval que moi.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ふ～　[地獄/じごく]なだけあって[熱/あつ]いわね～。\n[温泉/おんせん]ばっかりで　[氷風呂/こおりぶろ]とかないのかしら？",
+    "french": "Pfiou, quelle chaleur en enfer !\nÀ quand un bain glacé parmi ces sources chaudes ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "このソファ　お[気/き]に[入/い]りだから[持/も]ってきたの。\nとなり[空/あ]いてるし　[座/すわ]ってみてもいいわよ。",
+    "french": "J'adore ce canapé, alors je l'ai apporté.\nAssieds-toi si tu veux, il y a de la place.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "そこにいる[CG2]ホノボーノさん[C]に\nくわしい[話/はなし]を[聞/き]くんだ！",
+    "french": "Va voir [CG2]Jojojoyeux[C], juste là.\nIl t'expliquera tout !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[編成/へんせい]しおわるまで\nバスターズは　[出動/しゅつどう]できないぞっ！",
+    "french": "Les Blasters pourront partir\ndès que l'équipe sera prête !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ハッハッハ！　[魔王/まおう]と[呼/よ]ばれた[激/げき]ヤバな[妖怪/ようかい]も\nともだちにしちまうとは　[大/たい]したヤツらだ！！",
+    "french": "Ha ha ha ! Vous avez réussi à vous lier d'amitié\navec ce terrible roi démon ! Quel talent !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "それはそうと　さっき[CG2]エンマ[様/さま][C]がお[見/み]えになったぞ。\nお[前/まえ]たちをさがしていたが…　[何/なに]かやらかしたか！？",
+    "french": "Au fait, [CG2]Sire Enma[C] est passé vous chercher.\nQu'est-ce que vous avez encore fait !?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "お[前/まえ]たちの[帰還/きかん]まで　[CR2][釜/かま]ゆで[地獄/じごく][C]を[観光/かんこう]されるそうだ。\nせっかく[来/こ]られたんだ！　ぜひお[会/あ]いしてこい！",
+    "french": "Il visite [CR2]l'Enfer des chaudrons[C] en vous attendant.\nAllez le saluer, il a fait le déplacement !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "おいおい　バスターズメンバーが　[１人/ひとり]もいないぞ！\nメンバーを[CR2][編成/へんせい][C]してから　[来/く]るんだな！",
+    "french": "Hé ! Il n'y a aucun Blaster dans ton équipe !\nReviens après avoir [CR2]formé ton équipe[C] !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "どうして　[宝剣殿/ほうけんでん]から[双剣山/そうけんざん]に…？\n[時空/じくう]がゆがんでいるのか…　それとも…。",
+    "french": "Comment sommes-nous passés du pavillon de l'épée au Mont Zéphyr… ?\nL'espace-temps serait-il déformé… ? À moins que…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[酒呑/さかみ]くん…　あれって[洞潔先生/どうけつせんせい]だよね？\nでも　[私/わたし]たちには[気/き]づいていないみたい…。",
+    "french": "Sakami… C'est bien le professeur Yoros, là-bas ?\nMais on dirait qu'il ne nous a pas remarqués…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "おいおい…　いったいどうなってるんだ？\nここ　[本当/ほんとう]に[双剣山/そうけんざん]なのか？　",
+    "french": "Hé… Qu'est-ce qui se passe ici ?\nOn est vraiment au Mont Zéphyr ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱夏様/しゅかさま]の[像/ぞう]は　[人目/ひとめ]につかぬよう\n[隠/かく]された[場所/ばしょ]に　[建/た]てられている。",
+    "french": "La statue de Kaïa a été érigée\ndans un lieu caché, à l'abri des regards.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[鬼/おに]の[力/ちから]をもつお[前/まえ]たちであれば　[見/み]つけられるだろうが\n[気/き]をつけて[行/い]くんじゃぞ。",
+    "french": "Avec vos pouvoirs d'Oni, vous devriez pouvoir la trouver.\nMais soyez prudents en chemin.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱夏/しゅか]の[像/ぞう]だ。\nなんだか　[見守/みまも]られてるような[気/き]がするなぁ…。",
+    "french": "C'est la statue de Kaïa.\nJ'ai l'impression qu'elle veille sur nous…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱夏/しゅか]の[像/ぞう]ね。\nなんだか　[見守/みまも]られてるような[気/き]がするなぁ…。",
+    "french": "Voilà la statue de Kaïa.\nJ'ai l'impression qu'elle veille sur nous…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱夏/しゅか]の[像/ぞう]だわ。　やさしくて　[凛/りん]とした[顔/かお]ね…。\n…[私/わたし]もあなたみたいに　なれるかしら？",
+    "french": "C'est la statue de Kaïa. Son visage est doux et digne…\nEst-ce que je pourrai un jour être comme toi ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱夏/しゅか]の[像/ぞう]だ…。　どことなく\n<NAME_NATSUME_8>にも　[面影/おもかげ]がある[気/き]がする…。",
+    "french": "C'est la statue de Kaïa… Je trouve\nqu'elle a un petit air de <NAME_NATSUME_8>…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱夏/しゅか]の[像/ぞう]だ。　へへっ！\nなんか　[幸/しあわ]せそうな[顔/かお]してる[気/き]がするぜ…！",
+    "french": "C'est la statue de Kaïa. Hé hé !\nJe trouve qu'elle a l'air heureuse… !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "『フドウ[雷鳴/らいめい][剣/けん]』を[持/も]つ[小僧/こぞう]…\nいったい　[何者/なにもの]だ…？",
+    "french": "Ce gamin qui porte l'épée de foudre de Fudo…\nQui est-il donc… ?",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[双剣山/そうけんざん]に[住/す]まう　[気高/けだか]き[剣武魔神/けんぶまじん]・[朱雀/すざく]…。\nよもや[人間/にんげん]などに　[押/お]し[負/ま]けるとはな…。",
+    "french": "Suzaku, le noble dieu guerrier du Mont Zéphyr…\nQui aurait cru qu'un simple humain puisse le surpasser…",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[朱雀様/すざくさま]の[東/ひがし]の[山/やま]は \n[今/いま]は　[立/た]ち[入/い]ることはできぬ。",
+    "french": "La montagne de l'est, où réside Suzaku,\nest inaccessible pour le moment.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[麒麟様/きりんさま]の[西/にし]の[山/やま]ならば　[乗/の]せていってやろう。\n[我/われ]の[背/せ]に[乗/の]って　[西/にし]へと[向/む]かうか？<SEL0001/0/1>",
+    "french": "Je peux vous porter jusqu'à la montagne de l'ouest, celle de Kyryn.\nVoulez-vous monter sur mon dos pour vous y rendre ?<SEL0001/0/1>",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[西/にし]の[山/やま]だな…　[承知/しょうち]した。\nでは[参/まい]ろうか。",
+    "french": "La montagne de l'ouest… Entendu.\nAllons-y.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "そうか…　[西/にし]の[山/やま]に[行/い]きたくなったら\n[声/こえ]をかけるがいい。",
+    "french": "Bien… Si vous voulez aller à la montagne de l'ouest,\nvenez me parler.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[双剣山/そうけんざん]の[試練/しれん]を[乗/の]り[越/こ]えし[者/もの]たちよ…\n[麒麟様/きりんさま]の[西/にし]の[山/やま]と　[朱雀様/すざくさま]の[東/ひがし]の[山/やま]　どちらへ[向/む]かう？<SEL1001/0/2>",
+    "french": "Vous qui avez surmonté les épreuves du Mont Zéphyr…\nIrez-vous à l'ouest, chez Kyryn, ou à l'est, chez Suzaku ?<SEL1001/0/2>",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[東/ひがし]の[山/やま]だな…　[承知/しょうち]した。\nでは[参/まい]ろうか。",
+    "french": "La montagne de l'est… Entendu.\nAllons-y.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "そうか…　[上/うえ]に[行/い]きたくなったら\n[声/こえ]をかけるがいい。",
+    "french": "Bien… Si vous voulez monter,\nvenez me parler.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "[我/われ]の[背/せ]に[乗/の]って　[少/すこ]し[下/した]の[方/ほう]へ[降/お]りるか？<SEL0001/0/1>",
+    "french": "Voulez-vous monter sur mon dos pour redescendre un peu ?<SEL0001/0/1>",
+    "review": "manual_previous"
+  },
+  {
+    "source": "わかった。\n[降/お]りたくなったら　[声/こえ]をかけろ。",
+    "french": "Entendu.\nVenez me parler quand vous voudrez descendre.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ここの[景色/けしき]は　[素晴/すば]らしいからな…。\nでは　しばし[待/ま]っていよう。",
+    "french": "La vue est magnifique, ici…\nJe vais donc vous attendre un moment.",
+    "review": "manual_previous"
+  },
+  {
+    "source": "フウくんとライちゃんに\n[食/た]べものをあげますか？<SEL0001/0/1>",
+    "french": "Donner à manger\nà Démoni et Onirick ?<SEL0001/0/1>",
+    "review": "manual_previous"
+  },
+  {
+    "source": "フウくんとライちゃんに\n[CG2][極上/ごくじょう]にぎり[C]を[CR2]２[個/こ][C]あげますか？<SEL0001/0/1>",
+    "french": "Donner à Démoni et Onirick\n[CR2]2[C] [CG2]boulettes de riz de luxe[C] ?<SEL0001/0/1>",
+    "review": "manual_previous"
+  },
+  {
+    "source": "フウくんに[CG2]シャケおにぎり[C]をあげた！",
+    "french": "Vous donnez du [CG2]Riz au saumon[C] à Démoni !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ライちゃんに[CG2]いくらおにぎり[C]をあげた！",
+    "french": "Vous donnez du [CG2]Riz aux œufs[C] à Onirick !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "フウくんに[CG2][鴨/かも]せいろそば[C]をあげた！",
+    "french": "Vous donnez des [CG2]Nouilles au canard[C] à Démoni !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "ライちゃんに[CG2][大海老天/おおえびてん]うどん[C]をあげた！",
+    "french": "Vous donnez des [CG2]udon à la grosse crevette frite[C] à Onirick !",
+    "review": "manual_previous"
+  },
+  {
+    "source": "フウくんとライちゃんに\n[CG2][極上/ごくじょう]にぎり[C]を[CR2]２[個/こ][C]あげた！",
+    "french": "Vous donnez à Démoni et Onirick\n[CR2]2[C] [CG2]boulettes de riz de luxe[C] !",
+    "review": "manual_previous"
+  }
+]

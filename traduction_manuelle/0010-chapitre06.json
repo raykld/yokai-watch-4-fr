@@ -1,0 +1,1366 @@
+[
+  {
+    "source": "がんばってね　<NAME_FUMI_8888>ちゃん！",
+    "french": "Bonne chance, <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん　[応援/おうえん]はまかせてください！！",
+    "french": "<NAME_NATSUME_8>, comptez sur moi\npour vous encourager !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おい　なんかスッゲーカワイイ[子/こ]がいるぞ！\nあの[子/こ]も　プリ★コンに[出/で]るのかな？",
+    "french": "Hé, t'as vu cette fille ? Elle est trop mignonne !\nTu crois qu'elle participe au concours ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うわっ　ホントだ！\nオレ　あの[子/こ]に[投票/とうひょう]しちゃおうっと！！",
+    "french": "Waouh, c'est vrai !\nJe vais voter pour elle, c'est décidé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…どうやら　[手/て]ごわいライバルもいるようだな！",
+    "french": "… On dirait qu'il y a\nde sérieuses concurrentes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]！　<NAME_FUMI_8888>ちゃんなら\n[絶対/ぜったい][優勝/ゆうしょう]できるよ！！",
+    "french": "T'inquiète ! <NAME_FUMI_8888>,\ntu vas gagner, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　<NAME_KETA_8888>くん！\nそれじゃ　がんばってくるね！",
+    "french": "Merci, <NAME_KETA_8888> !\nBon, j'y vais. Je vais faire de mon mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]　このようなくだらぬ[見世物/みせもの]に\n[本当/ほんとう]の[姫/ひめ]が[現/あらわ]れるのですか？",
+    "french": "Seigneur Sodartha, la véritable princesse va-t-elle\nvraiment se montrer à un spectacle aussi ridicule ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "くどいぞ　[洞潔/どうけつ]！！",
+    "french": "Tu te répètes, Yoros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[鬼桜/おにざくら]が　[満開/まんかい]に！？\nでは　やはり[姫/ひめ]は　この[街/まち]に…！！",
+    "french": "Le cerisier Oni… est en pleine floraison ?!\nAlors la princesse est bien dans cette ville… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "フン…　ようやく[理解/りかい]したか。",
+    "french": "Hmph… Tu as enfin compris.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[鬼桜/おにざくら]が　これほどの[輝/かがや]きを[放/はな]っているのだ。\nすでに[姫/ひめ]は　ご[自身/じしん]のチカラにお[気/き]づきかもしれん。",
+    "french": "Le cerisier Oni brille d'un tel éclat…\nLa princesse a peut-être déjà pris conscience de son pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…　[自/みずか]らを『[姫/ひめ]』だと[思/おも]っているのなら\nプリンセス★コンテストにも[出/で]るだろう　と…？",
+    "french": "Je vois… Si elle se considère comme une « princesse »,\nelle participera forcément au concours, c'est cela ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "さあ　お[姿/すがた]をお[見/み]せください　[姫/ひめ]…！！",
+    "french": "Allez, montrez-vous à nous… princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0600.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[始/はじ]まりました！\n[新元町/しんもとまち]　さくらプリンセス★コンテスト！",
+    "french": "Et c'est parti ! Voici le concours\nPrincesse Sakura★ de Shin-Motomachi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]を　[元気/げんき]に[盛/も]り[上/あ]げるため\nこんなにプリンセス[候補/こうほ]が　[集/あつ]まってくれました！",
+    "french": "Pour donner de l'énergie à la rue commerçante,\nnous avons réuni toutes ces candidates !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それでは[最初/さいしょ]は　プリンセス★スピーチ！\n[参加者/さんかしゃ]のみなさん　[自己/じこ]アピールをおねがいします！",
+    "french": "On commence avec le discours des princesses !\nMesdemoiselles, à vous de vous présenter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[小/ちい]さい[頃/ころ]から　この[商店街/しょうてんがい]でお[買/か]い[物/もの]してました！\nいつも[元気/げんき]をくれるこの[場所/ばしょ]が　[大好/だいす]きで～す♪",
+    "french": "Depuis toute petite, je fais mes courses ici !\nCet endroit me remonte le moral, je l'adore ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[商店街/しょうてんがい]の[常連/じょうれん]さんが　プリンセスに[立候補/りっこうほ]！\n[元気/げんき]なマスコットガールになってくれそうですね！",
+    "french": "Une habituée de la rue commerçante se présente !\nElle ferait une mascotte pleine d'énergie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[次/つぎ]は　モグモグバーガーのお[姉/ねえ]さん！\nはりきってどうぞ～！",
+    "french": "Au tour de la serveuse de Miam Burger !\nÀ vous de jouer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[優勝/ゆうしょう]したら　バーガー[全品半額/ぜんぴんはんがく]にしちゃいま～す！\nモグモグバーガーを　よろしくお[願/ねが]いしまーす♪",
+    "french": "Si je gagne, tous les burgers seront à moitié prix !\nMiam Burger compte sur vous ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんと！　これは[魅力的/みりょくてき]なアピールですっ！\n[突然/とつぜん]の[半額宣言/はんがくせんげん]に　[観客/かんきゃく]もヒートア～～ップ！",
+    "french": "Incroyable ! Voilà un argument de poids !\nAvec ces burgers à moitié prix, le public s'enflamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "お[次/つぎ]は　なかよくふたりで[参加/さんか]の[女/おんな]の[子/こ]！\nはりきってどうぞ～！",
+    "french": "Ensuite, deux amies qui participent ensemble !\nÀ vous de jouer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[夏休/なつやす]みの[思/おも]い[出/で]に　ともだちと[参加/さんか]しました！\n[応援/おうえん]　よろしくおねがいしますっ！",
+    "french": "On participe entre amies pour se faire\nde beaux souvenirs de vacances ! Votez pour nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あ　え　えっと…　<NAME_FUMI_8888>ちゃんと\n<NAME_NATSUME_8>です！　よ　よろしく～！",
+    "french": "Euh… Je, euh… Moi, c'est <NAME_NATSUME_8>,\net elle, c'est <NAME_FUMI_8888> ! Ra… Ravie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～　<NAME_FUMI_8888>ちゃんってば\nやっぱりカワイイ…！！",
+    "french": "Haaa… <NAME_FUMI_8888>…\nElle est vraiment trop mignonne… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん　ステキッ！！\nこっち[見/み]てーーー！！",
+    "french": "<NAME_NATSUME_8>, vous êtes magnifique !\nRegardez par ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんに　[商店街/しょうてんがい]を[案内/あんない]してもらって\n[今日/きょう]は[一日/いちにち]　めいっぱい[遊/あそ]んじゃうつもりです！",
+    "french": "Aujourd'hui, <NAME_NATSUME_8> me fait visiter\nla rue commerçante et on va s'amuser toute la journée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ゲームセンターとか　ドーナツ[屋/や]さんとか\nいろいろ[行/い]ってみようね～♪",
+    "french": "On ira à la salle d'arcade, au magasin de donuts…\nOn va faire plein de trucs ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "まさにフレッシュ！　[楽/たの]しんでいってくださいね！",
+    "french": "Quelle fraîcheur ! Amusez-vous bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そしてお[次/つぎ]は…！？",
+    "french": "Et maintenant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメといいますっ。\nよろしくお[願/ねが]いしますね！",
+    "french": "Je m'appelle Iris Hime.\nEnchantée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]　この[街/まち]に[引/ひ]っ[越/こ]してきたんですけど…\nとってもにぎやかな[商店街/しょうてんがい]で　ワクワクしてます♪",
+    "french": "Je viens d'emménager dans cette ville…\nCette rue commerçante si animée me fait rêver ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "こんなステキな[街/まち]で　[暮/く]らせるなんて…\nこれからの[毎日/まいにち]が　とっても[楽/たの]しみです！",
+    "french": "Vivre dans une ville aussi chouette…\nJ'ai hâte de découvrir mon nouveau quotidien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ん～っ　ワンダフルっ！　まるで[私/わたし]たちの[毎日/まいにち]まで\nキラキラ[輝/かがや]いちゃいそうなスピーチですねっ！",
+    "french": "Mmmh, merveilleux ! Un discours si pétillant\nqu'il illuminerait presque notre quotidien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "カッ…！",
+    "french": "Qu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カッ…　カワイイ…！！\n[姫乃/ひめの]アヤメさん！！",
+    "french": "Qu… Qu'elle est mignonne… !\nIris Hime… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あんなに　キラキラした[女/おんな]の[子/こ]が\nこの[世/よ]にいるなんて…！",
+    "french": "Une fille aussi rayonnante…\nJe ne savais pas que ça existait… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[彼女/かのじょ]こそ　[百年/ひゃくねん]に[一度/いちど]…\nいや　[千年/せんねん]に[一度/いちど]の[美少女/びしょうじょ]だっ！！",
+    "french": "C'est la plus belle fille du siècle…\nNon, du millénaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くん　ヒメアヤさんに\nひとめぼれ　ってやつですね！",
+    "french": "<NAME_AKINORI_8>, c'est le coup de foudre\npour Hime-Iris, on dirait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "『ヒメアヤ』さん！？\nなんてステキな[響/ひび]きなんだ…！！",
+    "french": "« Hime-Iris » ?!\nQuel nom magnifique… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なんか　アイドルみたいでグッとくる！\n[姫乃/ひめの]さん…　ヒメアヤさん…　アヤメさん…　フフ…。",
+    "french": "Ça fait idole, ça me plaît trop !\nMademoiselle Hime… Hime-Iris… Iris… Hé hé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…はい　ありがとうございました！\nどのプリンセス[候補/こうほ]も　ステキでしたね～。",
+    "french": "… Merci beaucoup !\nToutes nos candidates étaient superbes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それではこれより　[投票/とうひょう]タイムに[入/はい]りま～す！\n「[彼女/かのじょ]こそプリンセス！」という[女性/じょせい]に　[清/きよ]き[一票/いっぴょう]を！",
+    "french": "Place maintenant au vote !\nDonnez votre voix à celle qui mérite d'être princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "よし！　ここは[全員/ぜんいん]で　もっとも[輝/かがや]いていた\n<NAME_NATSUME_8>さんに[投票/とうひょう]しようじゃないか！",
+    "french": "Bon ! Votons tous pour celle qui a brillé\nle plus fort : <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それを[言/い]うなら　ヒメアヤさんでしょ！\nあれほど　プリンセスにふさわしい[子/こ]はいないよ！！",
+    "french": "N'importe quoi, c'est Hime-Iris !\nPersonne ne mérite plus qu'elle d'être princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "モグモグバーガー　[優勝/ゆうしょう]したら[半額/はんがく]か…。",
+    "french": "Si elle gagne, les burgers de Miam Burger\nseront à moitié prix…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>くん　もしかして…\nモグモグバーガーのお[姉/ねえ]さんに　[投票/とうひょう]を…？",
+    "french": "<NAME_TOUMA_888>… Ne me dis pas que tu vas voter\npour la serveuse de Miam Burger… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　みんなバラバラだね。",
+    "french": "Haha… Chacun a sa favorite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん！　[大事/だいじ]な[一票/いっぴょう]ですから\n[心/こころ]を[込/こ]めて　お[名前/なまえ]を[書/か]きましょうねっ！！",
+    "french": "<NAME_KETA_8888> ! Chaque voix compte,\nalors écris le nom avec tout ton cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うん　そうだね。\n[投票/とうひょう]　[行/い]ってみよう！",
+    "french": "Oui, d'accord.\nAllons voter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0750.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　お[待/ま]たせいたしました！\nそれでは　これより[投票結果/とうひょうけっか]をお[知/し]らせします！！",
+    "french": "Merci de votre patience !\nVoici maintenant les résultats du vote !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[第/だい]１[回/かい]　[新元町/しんもとまち]　さくらプリンセス★コンテスト\n[栄光/えいこう]の　プリンセスに[選/えら]ばれたのは…",
+    "french": "Pour le premier concours Princesse Sakura★\nde Shin-Motomachi, la princesse élue est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメさんです！！",
+    "french": "Iris Hime !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ　みなさん　[大/おお]きな[拍手/はくしゅ]で\n[商店街/しょうてんがい]のプリンセスをお[迎/むか]えくださ～い！！",
+    "french": "Mesdames et messieurs, applaudissez bien fort\nla princesse de notre rue commerçante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わたしが　プリンセス…？",
+    "french": "Moi… princesse ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "はーい　おめでとうございまーす！！\nそれではさっそく　[優勝賞品/ゆうしょうしょうひん]の[贈呈/ぞうてい]です！！",
+    "french": "Félicitations !\nPassons tout de suite à la remise du prix !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "おお！　うるわしのプリンセス！\nよくぞ　コンテストに[優勝/ゆうしょう]なさいました！！",
+    "french": "Ô ravissante princesse !\nVous avez remporté ce concours avec brio !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あれって　[酒呑/さかみ]くん！？\n[何/なに]やってんの　こんなところで！！",
+    "french": "C'est… Sakami ?!\nQu'est-ce qu'il fait là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "アイツ　なんてオイシイ[役/やく]を…！！\nオレだってアヤメさんに　[優勝賞品/ゆうしょうしょうひん]わたした～いっ！！",
+    "french": "Il a le meilleur rôle, ce traître… !\nMoi aussi, je veux remettre le prix à Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "こちらが　[優勝賞品/ゆうしょうしょうひん]の\n[南/みなみ]の[島/しま]のリゾート[行/ゆ]き　ペアチケットです！！",
+    "french": "Voici le premier prix : un séjour pour deux\ndans un complexe de vacances sur une île tropicale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "わぁ　ありがとうございますっ。",
+    "french": "Oh, merci beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さらにあなた[様/さま]には　こちらの[賞品/しょうひん]も！！",
+    "french": "Et pour vous, voici également ces présents !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっとキミ！\nそれ[全部/ぜんぶ]　[他/ほか]の[人/ひと]に[渡/わた]す[参加賞/さんかしょう]だよ！！",
+    "french": "Hé, attends un peu, toi !\nCe sont les lots de participation des autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ええい　このお[方/かた]を　どなたと[心得/こころえ]る！\n[新元町商店街/しんもとまちしょうてんがい]のプリンセス　[姫乃/ひめの]アヤメ[様/さま]だぞ！！",
+    "french": "Silence ! Savez-vous à qui vous parlez ?\nÀ Iris Hime, princesse de Shin-Motomachi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いや　それはそうなんだけどね！\nええ～っ　まいったなコレ…。",
+    "french": "Oui, enfin, ça, on le sait bien !\nMais enfin… Qu'est-ce que je fais, moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あなたこそ　[真/しん]の[姫/ひめ]！　[商店街/しょうてんがい]にとどまらず\n[全/すべ]ての[世界/せかい]の[頂点/ちょうてん]に[立/た]つべき[姫/ひめ]です！！",
+    "french": "C'est vous, la véritable princesse ! Vous devez régner\nnon pas sur cette rue, mais sur tous les mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "えっと　[姫/ひめ]じゃなくて　[姫乃/ひめの]なんですけど…。",
+    "french": "Euh… Je ne suis pas une princesse,\nje m'appelle juste Hime…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん　なにやってんだろ…。",
+    "french": "Mais qu'est-ce qu'il fabrique, Sakami… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[変/か]わった[演出/えんしゅつ]　なのかな…？",
+    "french": "C'est peut-être… un numéro original ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンに[参加/さんか]していただいた　みなさんには\nちゃんと　[参加賞/さんかしょう]をお[渡/わた]ししますので！！",
+    "french": "Toutes les participantes recevront\nbien leur lot de participation !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "それでは『[新元町/しんもとまち]　さくらプリンセス★コンテスト』\nこれにて　お[開/ひら]きとさせていただきま～す！！",
+    "french": "Le concours Princesse Sakura★ de Shin-Motomachi\nest maintenant terminé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0800.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "あー　[楽/たの]しかった！\n[今日/きょう]はありがとうね　みんな！！",
+    "french": "Ah, qu'est-ce que je me suis amusée !\nMerci pour aujourd'hui, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレも　すっごく[楽/たの]しかった～！\nまた[遊/あそ]ぼうよ！！",
+    "french": "Moi aussi, je me suis trop amusé !\nOn rejoue ensemble bientôt !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[怪奇案件/かいきあんけん]が[落/お]ち[着/つ]いたら\nもっといろんなトコロに　[遊/あそ]びに[行/い]ってみよう。",
+    "french": "Quand les affaires étranges se seront calmées,\non ira s'amuser dans plein d'autres endroits.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おや　<NAME_AKINORI_8>くん？\nなにやら　ボーっとしてますけど…。",
+    "french": "Tiens, <NAME_AKINORI_8> ?\nVous avez l'air complètement ailleurs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンの[後/あと]から　ずっとこんな[調子/ちょうし]ニャン！\nどうしちゃったニャン？",
+    "french": "Il est comme ça depuis le concours, miaou !\nQu'est-ce qui lui arrive ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "は～っ　アヤメさん　かわいかったなあ…。\nまたどこかで　[会/あ]えるといいなあ。",
+    "french": "Haaa… Qu'est-ce qu'elle était mignonne, Iris…\nJ'espère que je la reverrai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ははぁ　あのプリンセスに[選/えら]ばれた[女/おんな]の[子/こ]が\n[気/き]になってるんですねぇ。",
+    "french": "Ah, je vois ! C'est la fille élue princesse\nqui vous trotte dans la tête !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "むぅ　たしかに[可憐/かれん]ではあったな。\nもちろん[私/わたし]は　<NAME_NATSUME_8>さん[一筋/ひとすじ]だがな！",
+    "french": "Hmm, elle était charmante, c'est vrai.\nMais mon cœur n'appartient qu'à <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[同/おな]じ[街/まち]に[住/す]んでるって[言/い]ってたし\nきっと　すぐに[会/あ]えるって。",
+    "french": "Elle a dit qu'elle habitait dans la même ville.\nTu vas la revoir très vite, c'est sûr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　そうだよな！",
+    "french": "Ah oui… T'as raison !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　なんか[元気/げんき][出/で]てきたぜ！\n[明日/あした]からまた　[探偵団/たんていだん]がんばるぞ～！",
+    "french": "Hé hé, ça me redonne la pêche !\nDès demain, les détectives repartent en mission !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_0900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "え…",
+    "french": "Hein…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええ～～～っ！？",
+    "french": "QUOIII ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっと　[姫乃/ひめの]アヤメです。\n[昨日/きのう]　プリ★コンでお[会/あ]いしました…　よね？",
+    "french": "Euh, je suis Iris Hime.\nOn s'est vus hier au concours… non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "な　なんで！？　ヒメアヤさん！？　[本物/ほんもの]！？",
+    "french": "Qu… Quoi ?! Hime-Iris ?!\nLa vraie ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんに　[案内/あんない]していただいたんですが\nやっぱり　ご[迷惑/めいわく]だったでしょうか…？",
+    "french": "C'est Mamie qui m'a montré le chemin…\nJe vous dérange peut-être… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いえ　[全然/ぜんぜん][迷惑/めいわく]なんかじゃありません！\nむしろ　お[会/あ]いできて[光栄/こうえい]です！！",
+    "french": "Non, pas du tout, vous ne dérangez pas !\nAu contraire, c'est un honneur de vous voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>　[態度/たいど]かわりすぎ…。",
+    "french": "<NAME_AKINORI_8> a complètement\nchangé d'attitude…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>も　<NAME_FUMI_8888>ちゃんの[前/まえ]だと\nあんな[感/かん]じニャ～ン♪",
+    "french": "<NAME_KETA_8888> est pareil\ndevant <NAME_FUMI_8888>, miaou ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "えっ　オレもっ！？\nなんか　はずかしいな…。",
+    "french": "Hein ? Moi aussi ?!\nC'est un peu gênant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それで　[妖怪探偵団/ようかいたんていだん]に　どんなご[用/よう]で！？",
+    "french": "Et donc, qu'est-ce qui vous amène\nchez les détectives Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は[私/わたし]…",
+    "french": "En fait, je…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]えるんです！！",
+    "french": "Je les vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "み　[見/み]えるというと…？",
+    "french": "Vous… Vous voyez quoi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "この[子/こ]たちがっ！",
+    "french": "Eux, là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]えちゃうんですっ！",
+    "french": "Je les vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "えええ～～～っ！！",
+    "french": "QUOIII ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[昨日/きのう]　[商店街/しょうてんがい]で　みなさんを[見/み]かけたとき\nこの[子/こ]たちと　おしゃべりしてるのに[気付/きづ]いちゃって…",
+    "french": "Hier, quand je vous ai croisés dans la rue commerçante,\nj'ai remarqué que vous leur parliez…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[仲良/なかよ]くなりたいって[思/おも]ったら\nたまらずに　[押/お]しかけてしまったんです！！",
+    "french": "Je voulais devenir amie avec eux aussi,\nalors je suis venue sans prévenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いいニャン　いいニャン　[仲良/なかよ]くするニャ～ン♪\nオレっちは　ジバニャンだニャン！！",
+    "french": "Bien sûr, miaou, soyons amis ♪\nMoi, c'est Jibanyan, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ぜひとも　おともだちになりましょう～♪\n[私/わたくし]は　ウィスパーと[申/もう]しますっ。",
+    "french": "Devenons amis sans hésiter ♪\nJe me présente : Whisper.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うふふっ　うれしい♥\nありがとうね　ジバニャン　ウィスパー！",
+    "french": "Hi hi, je suis trop contente ♥\nMerci, Jibanyan, Whisper !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　アヤメさんがあんなに[近/ちか]くに…！\nジバニャンたち　うらやましすぎるっ！！",
+    "french": "Ah ! Iris est si près d'eux… !\nJibanyan et Whisper ont trop de chance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "あの　それで…　もしよかったら[私/わたし]も…\nみなさんの[妖怪探偵団/ようかいたんていだん]に　[入/い]れてくれませんか！？",
+    "french": "Et donc… si ça ne vous dérange pas…\nEst-ce que je peux rejoindre les détectives Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "もっちろん　[歓迎/かんげい]しちゃうよ！\nねっ　いいよね　<NAME_AKINORI_8>？",
+    "french": "Bien sûr, avec plaisir !\nHein, <NAME_AKINORI_8>, t'es d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "うっ　うん！　はい！　イエスイエスッ！！\n[有星/ありほし]<NAME_AKINORI_8>です！　[大歓迎/だいかんげい]します！！！",
+    "french": "Euh… Oui ! Oui ! Yes, yes !\nJe suis <NAME_AKINORI_8> Arihoshi ! Bienvenue !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "わあっ　ありがとうございます！\n[改/あらた]めまして　[私/わたし]　[姫乃/ひめの]アヤメと[申/もう]します。",
+    "french": "Oh, merci beaucoup !\nJe me présente à nouveau : Iris Hime.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "９[月/がつ]から　さくら[第二中学校/だいにちゅうがっこう]に[通/かよ]う\n[中学/ちゅうがく]２[年生/ねんせい]です。　よろしくね。",
+    "french": "À la rentrée, j'irai au collège Sakura\nen 4e. Ravie de vous connaître !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[私/わたし]たちと[同/おな]じ[学校/がっこう]！\nそれに[中/ちゅう]２って　[同級生/どうきゅうせい]じゃん！",
+    "french": "Quoi, dans notre collège !\nEt en 4e, en plus ? On est dans la même année !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "あっ　[私/わたし]は　[天野/あまの]<NAME_NATSUME_8>！\nよろしくね！！",
+    "french": "Ah, moi, c'est <NAME_NATSUME_8> Adams !\nEnchantée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "うん　おぼえてる♪\n[昨日/きのう]　プリ★コンに[出/で]てたもんねっ。",
+    "french": "Oui, je me souviens ♪\nTu étais au concours hier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>ちゃんに　<NAME_FUMI_8888>ちゃん！\nこれから　よろしくねっ！",
+    "french": "<NAME_NATSUME_8> et <NAME_FUMI_8888> !\nJ'espère qu'on va bien s'entendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさん　よろしくっ♪",
+    "french": "Bienvenue, Iris ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "こっちの　<NAME_TOUMA_888>も　[同/おな]じ[学校/がっこう]だよ。",
+    "french": "Et lui, c'est <NAME_TOUMA_888>,\nil va aussi dans notre collège.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "よろしく。　[夏休/なつやす]みのあいだに\n[街/まち]のコト　[覚/おぼ]えていけるといいね。",
+    "french": "Salut. J'espère que tu auras le temps\nde découvrir la ville pendant les vacances.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "オレの[名前/なまえ]は　<NAME_KETA_8888>！\nよろしく　アヤメさんっ！",
+    "french": "Moi, c'est <NAME_KETA_8888> !\nSalut, Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "うふふ　みんな　ありがとうっ♪\n[妖怪探偵団/ようかいたんていだん]の[一員/いちいん]として　がんばりま～す！",
+    "french": "Hi hi, merci à tous ♪\nJe vais faire de mon mieux comme détective Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "そういえば…　もしかして　アヤメさんも\n[妖怪/ようかい]ウォッチを[持/も]ってるの？",
+    "french": "Au fait… Iris, est-ce que tu aurais\nune Yo-kai Watch, toi aussi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]…　ウォッチ…？\nううん　[時計/とけい]は[持/も]ってないけど…。",
+    "french": "Une Yo-kai… Watch… ?\nNon, je n'ai pas de montre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチを[持/も]ってなくても『[見/み]える』タイプ…\nオレといっしょですねぇ！！",
+    "french": "Elle les voit sans avoir de Watch…\nComme moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　まだまだ[妖怪/ようかい]のコト　よく[知/し]らないけれど\n[探偵団/たんていだん]の[役/やく]に[立/た]てるように　[努力/どりょく]するねっ。",
+    "french": "Je ne connais pas encore bien les Yo-kai,\nmais je ferai tout pour aider les détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　アヤメさん！！\nそれじゃ　さっそく[怪奇案件/かいきあんけん]の[調査/ちょうさ]に[行/い]くぞーっ！！",
+    "french": "Merci, Iris !\nAllez, on part tout de suite enquêter sur une affaire étrange !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev06_1050.cfg.bin",
+        40
+      ]
+    ]
+  }
+]

@@ -1,0 +1,816 @@
+[
+  {
+    "source": "あ～　びっくりした！\nお[前/まえ]が　[本当/ほんとう]の[番人/ばんにん]だったんだな！",
+    "french": "Ah~, ça m'a fait peur !\nC'était toi, le vrai gardien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ワイを[見/み]てビビる[顔/かお]が　おもろいからな！\n[普段/ふだん]は　ムリカベに[立/た]ってもらってるんや！",
+    "french": "Vos têtes quand vous avez peur de moi, c'est trop drôle !\nD'habitude, je laisse Nanpart monter la garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "けどお[前/まえ]ら　ほんま[強/つよ]いな～！\nその[実力/じつりょく]やったら　この[先/さき]に[行/い]ってもええでぇ！",
+    "french": "Mais vous êtes vraiment forts, vous~ !\nAvec un niveau pareil, vous pouvez passer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やった…！！",
+    "french": "Ouais… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "しかし　この[先/さき]は[荒/あら]くれものだらけの\n『[釜/かま]ゆで[地獄/じごく]』やでぇ？",
+    "french": "Mais plus loin, c'est Fou'r-naiz,\nrempli de brutes, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "わざわざ　そこに[行/い]きたがるとは\nお[前/まえ]ら　[相当/そうとう][変/か]わっとるのぉ！",
+    "french": "Vouloir aller là-bas exprès,\nvous êtes vraiment bizarres, vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えぇ～！？",
+    "french": "Quoiii~ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]にあるのって　[地獄/じごく]だったんですか！？",
+    "french": "C'est les Enfers, plus loin ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なんや　[知/し]らんかったんか？\nまぁええわ。",
+    "french": "Quoi, vous ne le saviez pas ?\nBah, peu importe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ほな　[行/い]くなら[気/き]ぃつけや！\nボーッとしとったら　[食/く]われてまうでぇ！",
+    "french": "Bon, si vous y allez, faites gaffe !\nSi vous rêvassez, vous allez vous faire dévorer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "じ…　[地獄/じごく]はカンベンしてほしいなぁ…。",
+    "french": "L… les Enfers, je m'en passerais bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[鬼食/おにく]いみたいな[強/つよ]い[妖怪/ようかい]が\nたくさんいるのかな…？",
+    "french": "Il y a plein de Yo-kai puissants\ncomme Démophage… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[名前/なまえ]だけ[聞/き]くと[怖/こわ]いけど…\nちょっとだけ　ドキドキするかも…！",
+    "french": "Rien que le nom fait peur, mais…\nça me fait un peu frissonner d'excitation… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃん！？",
+    "french": "<NAME_FUMI_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "おお！\nこの[先/さき]に[通/とお]れるようになったのか…！",
+    "french": "Oh !\nOn peut enfin passer… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "さすが　[妖怪探偵団/ようかいたんていだん]だな！",
+    "french": "Les détectives Yo-kai, quand même !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "フユニャンも　[釜/かま]ゆで[地獄/じごく]に\n[行/い]こうとしてたの？",
+    "french": "Hovernyan, toi aussi,\ntu voulais aller à Fou'r-naiz ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　[最近/さいきん]…　[地獄/じごく]にいる[無法者妖怪/むほうものようかい]たちが\n[各地/かくち]で[事件/じけん]を[起/お]こしているってウワサでな。",
+    "french": "Oui ! Ces derniers temps… on raconte que des Yo-kai hors-la-loi des Enfers\nprovoquent des incidents un peu partout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "パトロールしたいと[思/おも]ってたんだが…\n[入/はい]ろうとしても[止/と]められて　[困/こま]っていたんだ。",
+    "french": "Je voulais patrouiller…\nmais on m'arrêtait chaque fois que j'essayais d'entrer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "え！　それって\n[大変/たいへん]なことなんじゃないの…！？",
+    "french": "Hein ! Mais c'est grave,\nça… !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　かなりマズい！\nだが　[妖怪探偵団/ようかいたんていだん]がいっしょなら[安心/あんしん]だ！",
+    "french": "Oui, c'est très mauvais !\nMais avec les détectives Yo-kai, je suis rassuré !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "まずは　[事件/じけん]の[手/て]がかりがないか\n[聞/き]き[込/こ]みをして　[情報収集/じょうほうしゅうしゅう]だ！",
+    "french": "D'abord, interrogeons les gens pour trouver\ndes indices sur ces incidents !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ちょっ…！　フユニャン！？",
+    "french": "Hé… ! Hovernyan ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "いざ　[行/ゆ]かん！\n『[釜/かま]ゆで[地獄/じごく]』へ！！",
+    "french": "En route !\nPour « Fou'r-naiz » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "なんか…　いつの[間/ま]にか\n[手伝/てつだ]うことになってる…？",
+    "french": "On dirait… qu'on va l'aider\nsans s'en rendre compte… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "えぇ～…。\nやっぱり　[行/い]かなきゃダメ～？",
+    "french": "Quoiii~…\nOn est vraiment obligés d'y aller~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "どの[妖怪/ようかい]の[話/はなし]にも『[地獄/じごく]の[釜/かま]』が[出/で]てきたけど…。\nそれって…　ここの[事/こと]だよね？",
+    "french": "Tous les Yo-kai ont parlé de la « marmite des Enfers »…\nC'est ici, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]が[集/あつ]まってて…　[悪/わる]だくみをしてて…\nそれから…。",
+    "french": "Des Yo-kai se rassemblent… ils manigancent quelque chose…\net puis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "「いろんな[世界/せかい]に[行/い]けるようになった」\nと[言/い]っていたらしいね…。",
+    "french": "Ils auraient dit : « On peut maintenant\naller dans plein de mondes »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふつうに[考/かんが]えたら　[世界/せかい]のトビラが\n[悪用/あくよう]されてる　ってことになるけど…。",
+    "french": "Logiquement, ça voudrait dire\nqu'on se sert de la Porte des mondes pour faire le mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ですが　そんなものは[見当/みあ]たりませんよ～？",
+    "french": "Mais on ne voit rien de tel~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ねえ[見/み]て！\n[反対側/はんたいがわ]に[誰/だれ]かいる！",
+    "french": "Regardez !\nIl y a quelqu'un de l'autre côté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なに！？",
+    "french": "Quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "い　[今/いま]の[見/み]た！？",
+    "french": "V… vous avez vu ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "この[釜/かま]が　[世界/せかい]のトビラみたいに\nいろんなところと[繋/つな]がっちゃったってこと？",
+    "french": "Cette marmite serait reliée à plein d'endroits\ncomme la Porte des mondes ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "おそらく[間違/まちが]いないだろうな。",
+    "french": "C'est sans doute ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そして　それに[気/き]づいた[無法者妖怪/むほうものようかい]たちが\n[悪/わる]さをしようと[企/たくら]んでるってことか…。",
+    "french": "Et les Yo-kai hors-la-loi qui s'en sont aperçus\ncomplotent pour faire des mauvais coups…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そんな…！　このままじゃ\nみんなの[世界/せかい]が　[大変/たいへん]なことになっちゃう！",
+    "french": "Non… ! À ce rythme,\nles mondes de tout le monde vont être en danger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[放/ほう]っておくなんて　できないよ！\nそうでしょ？　<NAME_KETA_8888>くん！",
+    "french": "On ne peut pas laisser faire !\nPas vrai, <NAME_KETA_8888> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "え　えぇ！？",
+    "french": "Hein, quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "も　もも　もちろんだよ！\n<NAME_FUMI_8888>ちゃん！！",
+    "french": "B… b… bien sûr !\n<NAME_FUMI_8888> !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うぃす～～～っ！？\n[私/わたし]たちがやるんですか！？",
+    "french": "Ouisss~~~ ?!\nC'est nous qui devons nous en charger ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だって[地獄/じごく]の[妖怪/ようかい]ですよ！？\nふつうの[妖怪/ようかい]じゃなくて　[地獄/じごく]の！！",
+    "french": "Mais ce sont des Yo-kai des Enfers !\nPas des Yo-kai ordinaires, des Enfers !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[山/やま]を[一飲/ひとの]みしたり　[街/まち]を[地面/じめん]ごとひっくり[返/かえ]したり…！\nそんなやつがいたら　どうするんですかー！！",
+    "french": "Ils avalent des montagnes d'une bouchée, retournent des villes avec le sol… !\nEt s'il y en avait un comme ça, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "そこまで　すごかったら\nちょっと[会/あ]ってみたいかな…。",
+    "french": "S'ils sont aussi incroyables,\nj'aimerais bien en rencontrer un…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "こ　こんなときだからこそ\n[妖怪探偵団/ようかいたんていだん]の　[出番/でばん]でしょ！？",
+    "french": "C… c'est justement dans ces moments-là\nque les détectives Yo-kai entrent en scène, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんの[前/まえ]だからって\nカッコつけすぎニャン…。",
+    "french": "Tu frimes trop parce que\n<NAME_FUMI_8888> est là, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "でも　いろんな[世界/せかい]に[飛/と]んでった[無法者妖怪/むほうものようかい]を\nどうやって　オレっちたちで　さがすニャン？",
+    "french": "Mais comment on va trouver, nous,\nles Yo-kai hors-la-loi partis dans tous ces mondes, nyan ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]の[妖怪/ようかい]たちを　[探/さが]し[出/だ]して[撃退/げきたい]する…。\nなかなか　[困難/こんなん]なミッションだね。",
+    "french": "Trouver les Yo-kai des Enfers et les repousser…\nC'est une mission difficile.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ミッション！？\nおおっ！　[懐/なつ]かしい[響/ひび]きですねぇ～！",
+    "french": "Une mission ?!\nOh ! Voilà un mot qui me rappelle des souvenirs~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ニャニャ！？　そうニャン！\nこういうときこそ　アレの[出番/でばん]だニャン！",
+    "french": "Nyanya ?! C'est ça, nyan !\nC'est le moment de sortir ce truc-là, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[鬼時間/おにじかん]に[現/あらわ]れる　[巨大/きょだい]な[悪/あく]を[倒/たお]すため\n[日夜/にちや]　[人々/ひとびと]のために[戦/たたか]った[正義/せいぎ]の[組織/そしき]…。",
+    "french": "L'organisation de justice qui se battait jour et nuit pour les gens,\npour vaincre les grands maux apparus pendant l'Heure des Onis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "バスターズ！！",
+    "french": "Les Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "バスターズ…？\nそんな　すごい[組織/そしき]があるの？",
+    "french": "Les Blasters… ?\nIl existe une organisation aussi incroyable ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "たしかに　バスターズ[協会/きょうかい]に[頼/たの]めば\n[無法者妖怪/むほうものようかい]の[情報/じょうほう]が　[集/あつ]まるかもしれないな…。",
+    "french": "C'est vrai, si on demande à l'association des Blasters,\non pourrait réunir des infos sur les Yo-kai hors-la-loi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[世界/せかい]のバスターズ[協会/きょうかい]に\n[力/ちから]を[借/か]りることができれば…！",
+    "french": "Si on peut obtenir l'aide de l'association des Blasters\nde votre monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "そういうことでうぃす～！",
+    "french": "Exactement, ouiss~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "では　ここは[協会本部/きょうかいほんぶ]にも[顔/かお]が[利/き]く　[優秀/ゆうしゅう]な[私/わたくし]が\nブリー[隊長/たいちょう]に[連絡/れんらく]を[取/と]ってみましょう！",
+    "french": "Alors, moi, l'excellent Whisper, qui ai mes entrées au siège de l'association,\nje vais contacter le Coach Antonic !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[優秀/ゆうしゅう]って…。\nまた[自分/じぶん]で[言/い]ってるし…。",
+    "french": "Excellent…\nIl se le dit encore tout seul…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "あ　ブリー[隊長/たいちょう]から[返信/へんしん]が[来/き]ましたよ！\nえ～っと　なになに？",
+    "french": "Ah, le Coach Antonic a répondu !\nVoyons, voyons ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]から[CR2][団々坂/だんだんざか][C]で　２４[時間耐久訓練/じかんたいきゅうくんれん]をはじめるから\nお[前/まえ]らも[来/こ]い　ビクトリア～ン……ですって。",
+    "french": "« Je commence un entraînement d'endurance de 24 heures au [CR2]Coteau Fleuri[C],\nvenez aussi, victoriaaan… » qu'il dit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ですって…　じゃないニャン！\nなにトチ[狂/くる]ったこと[言/い]ってるニャン！？",
+    "french": "« Qu'il dit »… n'importe quoi, nyan !\nQu'est-ce qu'il raconte comme folie, nyan ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "フッ　おもしろそうじゃないか！\n[燃/も]えてきたぜ！",
+    "french": "Hmph, ça a l'air amusant !\nÇa m'enflamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "そこっ！　[勝手/かって]に[燃/も]えない！！\nていうか　そもそもそんな[時間/じかん]はないでうぃす！",
+    "french": "Toi, là ! Ne t'enflamme pas tout seul !!\nEt de toute façon, on n'a pas le temps pour ça, ouiss !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "あ　[今度/こんど]は[受付/うけつけ]の\nふぶきちゃんからですね　え～っと…",
+    "french": "Ah, cette fois, c'est Blizzie\nde l'accueil, voyons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　４０[秒以内/びょういない]に\nこひなた[駅前/えきまえ]に[集合/しゅうごう]ね　はーと…。",
+    "french": "« Alors, rendez-vous à la Station du soleil\ndans les 40 secondes, cœur… »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "かわいく[言/い]っても　[内容/ないよう]が[鬼/おに]ニャン！！",
+    "french": "Même dit gentiment, c'est diabolique, nyan !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[直接/ちょくせつ]　[事情/じじょう]を[話/はな]しに[行/い]ったらどうかな？",
+    "french": "Et si on allait directement\nleur expliquer la situation ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "もう！　さっきから\n[置/お]いてけぼりなんですけど！",
+    "french": "Oh ! Depuis tout à l'heure,\nvous me laissez complètement de côté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "バスターズって[何/なに]？　[団々坂/だんだんざか]ってどこ？\nもっと　ちゃんと[教/おし]えてよ！",
+    "french": "C'est quoi, les Blasters ? C'est où, le Coteau Fleuri ?\nExpliquez-moi mieux que ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "え～っと　[団々坂/だんだんざか]は<NAME_KETA_8888>くんの[世界/せかい]の\n[CR2]さくらニュータウンから[行/い]ける[C]んですが　その～…",
+    "french": "Euh~, le Coteau Fleuri, dans le monde de <NAME_KETA_8888>,\n[CR2]on peut y aller depuis les Hauts de Granval[C], mais euh~…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[説明/せつめい]はあとでいいニャン！　もう　やけくそニャン！\nこうなったら[CR2][団々坂/だんだんさか][C]に　レッツ[ＧＯ/ゴー]ニャン！",
+    "french": "Les explications, ce sera plus tard, nyan ! Tant pis, nyan !\nPuisque c'est comme ça, direction le [CR2]Coteau Fleuri[C], let's go, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "だ　だいじょうぶかな…？",
+    "french": "Ç… ça va aller… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "あ　あはは…。",
+    "french": "Ha… haha…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7200.cfg.bin",
+        47
+      ]
+    ]
+  }
+]

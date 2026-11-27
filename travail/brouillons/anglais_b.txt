@@ -1,0 +1,152 @@
+# Remplacement de l'anglais laissé par l'autre équipe — boutiques, système, aide, divers
+
+@!shop_serif_text
+40 Combien en voulez-vous ?
+41 Désolée, c'est épuisé !
+45 Tout est délicieux.
+46 Oui, combien en voulez-vous ?
+47 Oh… il n'y en a plus.
+52 C'est épuisé, ça…
+57 Il t'en faut combien ?
+58 Ah, c'est épuisé…
+59 Il te manque de l'argent.
+75 Voilà, combien de portions ?
+76 Désolé, rupture de stock.
+77 Il te manque un peu d'argent.
+79 Voilà, c'est prêt !
+82 Combien en voulez-vous ?
+84 Désolé, c'est épuisé !
+85 Il vous manque un peu d'argent…
+143 Alors, combien de portions ?
+144 Désolé… rupture de stock !
+147 Voilà ! C'est servi !
+148 Alors, qu'est-ce qui te ferait plaisir ?
+149 Il t'en faut combien ?
+150 Là, j'en ai plus…
+151 Non, non, non… il manque des sous !
+153 Merci bien !!
+156 Combien t'en veux ?
+158 C'est épuisé, là…
+159 Hmm, il te manque de l'argent…
+160 T'en as pas un peu trop sur toi ?
+165 Ah, discrètement, c'est épuisé…
+169 Babaaa !\n(Choisis ce qui te plaît !)
+171 Ba… babababam…\n(Désolée, j'en ai plus…)
+174 Babaaa ♪\n(Voilà, merci bien !)
+177 Flamme… flamme flamme…\n(Désolé… c'est épuisé…)
+178 Flamme… ?\n(Il te manque de l'argent… ?)
+180 Flamme flammeee !\n(Merci !)
+183 C'est épuisé, là ! Dommage !
+184 Pas de money ! Reviens plus tard !
+189 Oh… ? J'en préparerai d'autres ♪
+190 Il te manque un peu d'argent…
+193 Oui, regarde tranquillement-nou !
+196 Il te manque de l'argent-nou…
+197 T'en as trop sur toi-nou ! Je ne vends pas-nou !
+208 Combien, bono ?
+209 Rupture de stock, bono… Pardon, bono…
+210 Il te manque de l'argent, bono.
+211 Tu ne peux pas en porter plus, bono.
+221 Oh, rupture de stock…
+222 Il te manque des points, on dirait.
+227 Il te manque de l'argent-nou !
+231 Il t'en faut combien ?
+232 Désolée, c'est épuisé…
+233 Oh là là… il te manque de l'argent.
+235 Voilà, merci bien.
+236 Hé, hé…\nIl te manque des sous !
+237 Hein ?\nTu peux pas en porter plus !
+240 Combien en veux-tu ?
+241 Désolé…\nc'est épuisé pour l'instant.
+242 Hmm…\nil te manque de l'argent.
+244 Oh… Un bon achat.
+245 J'ai de la bonne marchandise.
+247 Alors, t'en veux combien ?
+249 Ah, j'en ai plus pour l'instant.
+250 Hé, hé, hé !\nIl te manque de l'argent !
+255 Sp… combien ?
+256 Splouf… épuisé, là…
+257 Sp… pas assez d'argent…
+
+@!system_text
+15 [CG2]Hyper-transformation[C] réussie !
+179 5 morceaux de langue de bœuf
+246 Allons au quartier commerçant\ndu monde de <NAME_NATSUME_8> !
+247 École élémentaire des Hauts de Granval
+249 Clan des oni
+250 Clan Mikado
+251 Clan Izana
+252 Bol d'oursins suprême
+254 Udon aux grosses crevettes en tempura
+260 Ouais, ouais~ !
+261 Laissez-moi me préparer !
+271 Je demanderai plus tard…
+273 C'est quoi, au juste,\n[CR2]« l'Histoire de l'Ombre »[C] ?
+274 C'est quoi, au juste,\n« l'Histoire de l'Ombre » ?
+277 À propos du « recul »
+278 À propos de l'état « étourdi »
+279 À propos du « Tiens bon ! »
+280 Pas besoin de savoir
+281 À propos du « grand champion légendaire »
+284 2 Jusqu'à 12 caractères x2 lignes
+288 2 Jusqu'à 12 caractères x2 lignes !
+291 2 Jusqu'à 12 caractères x2 lignes.
+307 Les PS de <CHARA_NICKNAME> sont déjà au max. !
+335 Le garçon a remis\nune lettre d'amour toute neuve !
+340 Tu as remis le remède qui libère l'énergie Yo-kai,\nle [CG2]Yo-lixir Fujiraren[C] !
+341 Tu as remis le plat préféré du grand roi Enma,\nla [CG2]fondue sukiyaki de bœuf persillé de premier choix[C] !
+342 Tu as remis ce que le grand roi Enma porte souvent,\nle [CG2]pagne de combat du grand roi Enma[C] !
+345 Tu as remis à Pâquerette\nles [CG2]trois herbes médicinales[C] !
+353 Tu peux maintenant utiliser les [CR]raccourcis[C] en maintenant [$gaiji_bt05_s000] !\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000] : [CG]changer de Watcheur[C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000] : [CG]changer équipement et techniques[C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000] : [CG]changer de Yo-kai compagnon[C]
+389 [CG]<CHARA_NAME>[C]\nne peut pas être remplacé pour l'instant !
+438 Impossible d'obtenir [CG2]<ITEM_NAME>[C] :\ntu ne peux plus en porter.
+732 Pavillon de l'épée – Entrée
+1013 <CHARA_NAME> peut maintenant utiliser son nouvel Amultime\n[CR2]« <SKILL_NAME> »[C] !
+1067 Le Fuji céleste
+1268 Test de débogage
+1280 Forêt des épées spirituelles
+1303 Rue nord d'Émerade
+1308 Rue de l'Ombre
+1309 Rue du Savoir
+1315 Espace vert des berges de Kasumi
+1316 Rue Kiritachi
+1317 Sanctuaire Inari de Sakura
+1320 Rue Kawabata
+1321 Parc des berges de Tatsumi
+1322 Rue du Tofu frit
+1323 Rue du collège de Sakura
+1339 Rue des Vapeurs
+1360 Sanctuaire Inari de Motomachi
+1362 Rue du Bazar
+1365 Rue des Manoirs
+1390 Maison de Balaise
+1406 Hauts de Granval (Âmulette requise)
+1407 Monde des Yo-kai (passé) (Âmulette requise)
+
+@!help_list_text
+549 Combat brûlant sur le dohyo : le combat de sumo !
+585 Composition des Blasters et équipement des Yo-kai
+603 Fais tourner le Bingo-kai Oni avec des pièces oni !
+608 Tous ensemble, Blasters PuraPura !
+639 Bats des Yo-kai et gagne des Orboss !
+645 Aide : Yo-kai ennemis et Orboss
+656 Aide : envoûtement
+657 Sauve tes alliés avant qu'ils montent au ciel !
+663 Aide : montée au ciel et résurrection
+664 Même monté au ciel, ramasse des Orboss en Chien baladeur !
+670 Duel sérieux dans les missions Big Boss !
+
+@!skill_tree_text
+355 Méta. générale (ATQ)
+372 Méta. générale (SOIN)
+393 Super-forme générale
+
+@!trophy_text
+271 Marathon complet !
+355 Camp d'entraînement
+
+@!mitchy_mark_text
+134 Marque de Typ sous la piscine
+
+@!mission/mission_text
+4 (Test) Carte du monde des Yo-kai (passé)

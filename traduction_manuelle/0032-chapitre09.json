@@ -1,0 +1,1003 @@
+[
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]も　ついに[本戦/ほんせん]に[突入/とつにゅう]しました！\nこれより[始/はじ]まる　[準々決勝/じゅんじゅんけっしょう]は　こちらの[組/く]み[合/あ]わせ！！",
+    "french": "Le tournoi d'Enma entre enfin dans sa phase finale !\nVoici l'affiche des quarts de finale !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]からやってきた　[閻魔大王候補/えんまだいおうこうほ]！？\n[魔導鏡/まどうきょう]の[使/つか]い[手/て]たち　『[妖怪探偵団/ようかいたんていだん]』と…",
+    "french": "Venus du monde humain, des candidats au trône d'Enma ?!\nLes porteurs de miroir magique, les « détectives Yo-kai » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔/えんま]の[意志/いし]を[継/つ]ぐものは　[我/われ]ら[元祖/がんそ]と[本家/ほんけ]なり！！\n『[元祖本家大連合/がんそほんけだいれんごう]』の[戦/たたか]いです！！",
+    "french": "Ceux qui héritent de la volonté d'Enma, ce sont les Originaux et les Authentiques !!\nLa « Grande alliance des Originaux et des Authentiques » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[主/ぬし]らにも　[事情/じじょう]があっての[事/こと]であろう…。\nしかし[吾輩/わがはい]たちにも　[妖魔界/ようまかい]を[守/まも]る[責任/せきにん]がある！",
+    "french": "Vous avez sans doute vos raisons…\nMais nous aussi, nous devons protéger le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そういうワケだ！　お[前/まえ]らには[悪/わる]いが\nオレたちに　[王/おう]への[道/みち]を[譲/ゆず]ってもらうぜ！！",
+    "french": "Voilà ! Désolé pour vous,\nmais vous allez nous céder la route vers le trône !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]が[閻魔/えんま]になぞ　なれるわけがねえ！\nここで　オレたちが[止/と]めてやらあ！！",
+    "french": "Des humains ne peuvent pas devenir Enma !\nOn va vous arrêter ici !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "では　[参/まい]ります…\n[準々決勝/じゅんじゅんけっしょう]　スタートですっ！！",
+    "french": "Allons-y…\nQue les quarts de finale commencent !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なんとぉ～～！！\n[準々決勝/じゅんじゅんけっしょう]を[制/せい]したのは　『[妖怪探偵団/ようかいたんていだん]』だぁ～っ！！",
+    "french": "Incroyable !!\nLes quarts de finale sont remportés par les « détectives Yo-kai » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]と[妖怪/ようかい]の[連合/れんごう]チームが　ここまで[見事/みごと]に\n[戦/たたか]うとは　[奇跡/きせき]としか[言/い]いようがないっ！！",
+    "french": "Une équipe mêlant humains et Yo-kai qui se bat aussi bien…\nOn ne peut parler que de miracle !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そして…　ついに[準決勝/じゅんけっしょう]で[待/ま]ち[受/う]ける\nあのチームと　ぶつかり[合/あ]うときが[来/き]ましたっ！！",
+    "french": "Et maintenant… voici venu le moment d'affronter\nl'équipe qui les attend en demi-finale !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の　[自由/じゆう]と[正義/せいぎ]を[司/つかさど]るスーパーヒーローたち！\nマスターニャーダ[率/ひき]いる『ニャベンジャーズ』！！",
+    "french": "Les super-héros de la liberté et de la justice du monde des Yo-kai !\nLes « Nyavengers », menés par Maître Nyada !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]は　われわれ[妖怪/ようかい]ヒーローが[守/まも]る！\n[新/あら]たな[大王/だいおう]となられる　マスターとともにな！",
+    "french": "La paix du monde des Yo-kai, c'est nous, les héros Yo-kai, qui la protégeons !\nAvec le Maître, qui deviendra le nouveau grand roi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "アタシたちが　もっと[自由/じゆう]に[活躍/かつやく]するために…！\nこの[戦/たたか]い　[勝/か]たせてもらうね！！",
+    "french": "Pour qu'on puisse agir encore plus librement… !\nOn va gagner ce combat !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ワシらとおぬしら　どちらが[大王/だいおう]にふさわしいか…\nその[実力/じつりょく]　[見定/みさだ]めてやろう！！",
+    "french": "Qui de vous ou de nous mérite d'être grand roi…\nNous allons évaluer votre force !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それでは～っ　[試合開始/しあいかいし]！！",
+    "french": "Que le match commence !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ついに[決勝/けっしょう]…　いよいよ　[紫炎/しえん]に[挑/いど]むときが[来/き]たな。",
+    "french": "Enfin la finale… Le moment d'affronter Lux est arrivé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[言/い]ってた『[次/つぎ]のエンマ』を[救/すく]う[手/て]がかりも\nはやく　[見/み]つけられるといいんだが…。",
+    "french": "J'espère qu'on trouvera vite un indice\npour sauver le « prochain Enma » dont vous parliez…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　でも[今/いま]は　[紫炎/しえん]を[倒/たお]すことに[集中/しゅうちゅう]しよう。\nこの[一戦/いっせん]は　お[前/まえ]たちのためにあるんだからさ。",
+    "french": "Oui… Mais pour l'instant, concentrons-nous sur Lux.\nCe combat, c'est pour vous qu'il compte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうな　お[前/まえ]たち…。\n[紫炎/しえん]を[倒/たお]して　みんなの[魂/たましい]を[取/と]り[戻/もど]そう！！",
+    "french": "Merci, vous tous…\nBattons Lux et récupérons les âmes de tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あの～　ちょっとよろしいでしょうか？",
+    "french": "Euh… Je peux dire quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[戦/たたか]い　みなさんが[無事/ぶじ]に[優勝/ゆうしょう]したとして…\n[誰/だれ]かひとりは　[妖魔界/ようまかい]に[留/とど]まる[必要/ひつよう]があるのでは？",
+    "french": "Si vous remportez ce combat…\nil faudra que l'un de vous reste dans le monde des Yo-kai, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "だってコレ　[閻魔武闘会/えんまぶとうかい]ですからね！？\n[優勝/ゆうしょう]したら　[大王様/だいおうさま]にならなきゃダメなんですよ！！",
+    "french": "C'est le tournoi d'Enma, je vous rappelle !\nSi on gagne, il faut devenir grand roi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　そういう[大会/たいかい]だった…！\nえっ　でも　[誰/だれ]が[閻魔/えんま]になるの？",
+    "french": "C'est vrai, c'est ce genre de tournoi… !\nHein ? Mais qui va devenir Enma ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "みなさんは　[世界/せかい]を[救/すく]うのに　おいそがしいコトですし…\nここはひとつ　[私/わたくし]が[閻魔/えんま]になりましょう！！",
+    "french": "Vous êtes tous très occupés à sauver le monde…\nAlors c'est moi qui deviendrai Enma !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　そりゃないだろ～！\nだってウィスパー　<NAME_KETA_8888>の[執事/しつじ]じゃん！",
+    "french": "Non non non, sûrement pas !\nWhisper, t'es le majordome de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えっ　それはそうですけど…！\nこんなときに[限/かぎ]って　その[話/はなし]します！？",
+    "french": "Hein ? Oui, c'est vrai, mais… !\nIl fallait que vous en parliez justement maintenant ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]　ウチの[臼田/うすた]によく[似/に]てるもんな…。\n[大王/だいおう]っていうより　[執事/しつじ]の[方/ほう]が[似合/にあ]ってるぜ。",
+    "french": "Tu ressembles beaucoup à notre M. Wictotum…\nMajordome, ça te va mieux que grand roi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よし[決/き]めた　オレが[閻魔/えんま]になってやる！",
+    "french": "C'est décidé, c'est moi qui deviendrai Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "えっ　イツキ…　[本気/ほんき]なの！？",
+    "french": "Hein, Daniel… Tu es sérieux ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "オレが[閻魔/えんま]になって　[紫炎/しえん]や[空亡/そらなき]みてーな\n[悪/わる]い[妖怪/ようかい]を　きっちり[成敗/せいばい]してやる！！",
+    "french": "Je deviendrai Enma, et je punirai comme il faut\nles méchants Yo-kai comme Lux et Mavrilyos !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それに　[未来/みらい]で[消/き]えちまったエンマを[救/すく]う[方法/ほうほう]も…\nきっと[見/み]つけ[出/だ]してやるさ！",
+    "french": "Et puis je trouverai sûrement un moyen\nde sauver l'Enma qui a disparu dans le futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "イツキくん…。",
+    "french": "Daniel…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…　がんばってくれよ。\nお[前/まえ]たちは　オレの[希望/きぼう]だ。",
+    "french": "<NAME_SHIN_8888>… Courage.\nVous êtes mon espoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　せいいっぱい[応援/おうえん]するからね！",
+    "french": "Je vais vous encourager de toutes mes forces, moi aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "まかせてよ　イツキ　タエ。\n[閻魔武闘会/えんまぶとうかい]…　[絶対/ぜったい]に[優勝/ゆうしょう]してみせる！",
+    "french": "Comptez sur moi, Daniel, Colette.\nLe tournoi d'Enma… je vais le gagner, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ついに[決勝戦/けっしょうせん]がはじまります　[閻魔武闘会/えんまぶとうかい]！\n[今日/きょう]この[日/ひ]　[新/あら]たな[閻魔大王/えんまだいおう]が[決/き]まります！！",
+    "french": "La finale du tournoi d'Enma commence enfin !\nAujourd'hui, le nouveau grand roi Enma sera désigné !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[大一番/おおいちばん]に[挑/いど]むのは\n[魔導鏡/まどうきょう]の[使/つか]い[手/て]たち　『[妖怪探偵団/ようかいたんていだん]』と…",
+    "french": "Pour ce grand combat, d'un côté,\nles porteurs de miroir magique, les « détectives Yo-kai »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界最強/ようまかいさいきょう]の[名/な]を　ほしいままにする\n[閻魔一族/えんまいちぞく]の[若/わか]き[豪傑/ごうけつ]…　[紫炎様/しえんさま]！！",
+    "french": "Et de l'autre, celui qui porte fièrement le titre de plus fort du monde des Yo-kai,\nle jeune héros de la famille Enma… le seigneur Lux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]の[座/ざ]につくのは　[果/は]たしてどちらなのか！！\nいよいよ　[運命/うんめい]の[一戦/いっせん]が[始/はじ]まります！！",
+    "french": "Qui montera sur le trône du grand roi Enma ?!\nLe combat du destin va commencer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]！！\nお[前/まえ]を[倒/たお]して　[絶対/ぜったい]に[母/かあ]ちゃんを[取/と]り[戻/もど]す！",
+    "french": "Lux !!\nJe vais te battre et récupérer ma mère, quoi qu'il arrive !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ぞろぞろと　[頭数/あたまかず]ばかり[多/おお]いヤツらめ。\nよほど　[私/わたし]に[魂/たましい]をうばわれたいらしいな。",
+    "french": "Vous êtes bien nombreux…\nVous tenez tant que ça à ce que je vole vos âmes ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]のチカラとやらで　[勝/か]ち[残/のこ]ったのかもしれんが…\n[私/わたし]の[前/まえ]では　そんなものは[無力/むりょく]だ。",
+    "french": "Vous êtes peut-être arrivés jusqu'ici grâce à la force de vos amis…\nmais devant moi, ça ne sert à rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]となる[者/もの]は　この[世/よ]でただひとり！\nそれは　この[私/わたし]だ！！",
+    "french": "Il n'y a qu'un seul grand roi Enma en ce monde !\nEt c'est moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まったく　[口/くち]ほどにもない[連中/れんちゅう]だ…\nなぜ[私/わたし]を[倒/たお]せると[思/おも]ったのか　[理解/りかい]に[苦/くる]しむぞ。",
+    "french": "Franchement, vous n'étiez pas à la hauteur…\nJe ne comprends pas comment vous avez cru pouvoir me battre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[家族/かぞく]の[魂/たましい]を　[取/と]り[返/かえ]しにきたのだったな？\nさぞ[悔/くや]しかろう　[無念/むねん]であろう…。",
+    "french": "Vous étiez venus récupérer les âmes de votre famille, c'est ça ?\nVous devez être frustrés… et pleins de regrets…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だが　[安心/あんしん]するがいい。\nお[前/まえ]たちの[魂/たましい]も　[我/わ]が[身/み]に[取/と]り[込/こ]んやる。",
+    "french": "Mais rassurez-vous.\nJ'absorberai vos âmes aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[泣/な]くがいい　[叫/さけ]ぶがいい！！\nその[失意/しつい]の[心/こころ]が　[私/わたし]をより[強/つよ]くする…！！",
+    "french": "Allez, pleurez, criez !!\nVotre désespoir me rendra encore plus fort… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もうよせ　[紫炎/しえん]！！",
+    "french": "Assez, Lux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[邪魔/じゃま]をするな　[閻魔/えんま]！！\n[私/わたし]は　この[武闘会/ぶとうかい]の[勝者/しょうしゃ]だ！！",
+    "french": "Ne te mêle pas de ça, Enma !!\nJe suis le vainqueur de ce tournoi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[大王/だいおう]の[座/ざ]にふさわしき[力/ちから]も　[野心/やしん]も[持/も]たぬ\nこの[人間/にんげん]どもを[殺/ころ]すことの　[何/なに]が[悪/わる]いのだ！！",
+    "french": "Ces humains n'ont ni la force ni l'ambition dignes du trône…\nQuel mal y a-t-il à les tuer ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]はまだ　[自分/じぶん]のおろかさに[気付/きづ]かぬのか！！\nこの[閻魔武闘会/えんまぶとうかい]で　[何/なに]を[見/み]てきたのだ！！",
+    "french": "Tu ne vois toujours pas ta propre bêtise ?!\nQu'as-tu donc vu pendant ce tournoi d'Enma ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[他者/たしゃ]からうばった[魂/たましい]が　[自/みずか]らの[力/ちから]だと！？\nそのような[考/かんが]えでは　[真/しん]の[王/おう]にはなれぬ！！",
+    "french": "Des âmes volées aux autres, ta propre force ?!\nAvec une telle idée, tu ne seras jamais un vrai roi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[王/おう]の[資格/しかく]がないのは　[貴様/きさま]のほうだ！\n[大王/だいおう]の[座/ざ]にしがみつく　[老/お]いぼれめ！！",
+    "french": "C'est toi qui n'es pas digne d'être roi !\nVieillard qui s'accroche à son trône !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]よ　[力/ちから]で[民/たみ]を[支配/しはい]するものは\n[新/あら]たな『[力/ちから]』によって　[倒/たお]される…。",
+    "french": "Lux, celui qui domine son peuple par la force\nsera renversé par une nouvelle « force »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[王/おう]とは　[皆/みな]の『[力/ちから]』を\n[自/みずか]らの[力/ちから]にできる[者/もの]なのだ。",
+    "french": "Le vrai roi est celui qui sait faire\nde la « force » de tous sa propre force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "だから　[私/わたし]は[奴/やつ]らの[力/ちから]を[集/あつ]めた！\n[最強/さいきょう]の[存在/そんざい]となり　[王/おう]の[座/ざ]を[得/え]るために！！",
+    "french": "C'est pour ça que j'ai rassemblé leur force !\nPour devenir l'être suprême et obtenir le trône !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[笑/わら]わせるな！　[今/いま]のお[前/まえ]は…\n[血塗/ちぬ]られた[力/ちから]におぼれた　[愚/おろ]か[者/もの]だ！",
+    "french": "Ne me fais pas rire ! Tu n'es qu'un imbécile\nnoyé dans une force couverte de sang !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[息子/むすこ]よ…　『[真/しん]の[王/おう]』とはなんであるか\n[再/ふたた]び　その[答/こた]えを[求/もと]めよ！！",
+    "french": "Mon fils… Ce qu'est un « vrai roi »,\ncherche à nouveau la réponse !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "だまれ！　この[期/ご]に[及/およ]んで　[私/わたし]を[認/みと]めぬか！\n[口/くち]の[減/へ]らない　[年寄/としよ]りがあああっ！！",
+    "french": "Tais-toi ! Même maintenant, tu refuses de me reconnaître !\nVieux radoteur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　[大王様/だいおうさま]が！！",
+    "french": "Non… Votre Majesté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]！　[自分/じぶん]が[何/なに]をしたのか\n[分/わ]かっているのか！？",
+    "french": "Lux ! Tu te rends compte\nde ce que tu viens de faire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]とか　[妖怪/ようかい]とか[関係/かんけい]ない…\nお[前/まえ]が[王/おう]になるなんて　このオレが[認/みと]めねえっ！！",
+    "french": "Humain ou Yo-kai, peu importe…\nToi, devenir roi, je ne l'accepterai jamais !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[王/おう]とは　[私/わたし]のことだ…！\n[閻魔/えんま]のことでも…　お[前/まえ]たちのことでもない！！",
+    "french": "Le vrai roi, c'est moi… !\nPas Enma… et pas vous non plus !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[消/き]えうせろーーーーーっ！！",
+    "french": "Disparaissez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "なんだと…",
+    "french": "Comment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "イ　イツキ…！？",
+    "french": "Da… Daniel… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そっか…　[思/おも]い[出/だ]しちまった…。",
+    "french": "Ah, c'est vrai… Ça m'est revenu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "オレ…　もう[死/し]んでたんだ…。",
+    "french": "Moi… j'étais déjà mort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[姉/ねえ]ちゃんが[死/し]んだあの[日/ひ]…　オレは\nビルから[飛/と]び[降/お]りた[姉/ねえ]ちゃんを　[助/たす]けようとして…",
+    "french": "Le jour où ma sœur est morte… j'ai voulu la rattraper\nquand elle est tombée de l'immeuble…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "そのままいっしょに[落/お]ちて　[死/し]んじまったんだ。",
+    "french": "Et je suis tombé avec elle. Je suis mort.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[姉/ねえ]ちゃんは　[玉藻前/たまものまえ]に[魂/たましい]をうばわれたけど\nオレは　[連/つ]れていかれず　そのまま[死/し]んでいった。",
+    "french": "Scolo-pendre a volé l'âme de ma sœur,\nmais moi, elle ne m'a pas emmené, et je suis mort.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "でも　イツキは[今/いま]まで\nピンピンしてたじゃないか！",
+    "french": "Mais Daniel, tu étais\nen pleine forme jusqu'ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "…オレは[死/し]んだあと　ククリ[姫/ひめ]っていう\n[縁結/えんむす]びの[妖怪/ようかい]に[会/あ]って　[命/いのち]を[貸/か]してもらったのさ。",
+    "french": "… Après ma mort, j'ai rencontré la Princesse Clover,\nun Yo-kai des liens du destin, qui m'a prêté une vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[命/いのち]を…？",
+    "french": "Une vie… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "そう　この[世/よ]にいる[間/あいだ]に　オレが『[運命/うんめい]の[相手/あいて]』に\n[出会/であ]うことを[条件/じょうけん]にして…",
+    "french": "Oui. À condition que je rencontre mon « âme sœur »\npendant mon séjour dans ce monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "この[世/よ]にとどまることを　[許/ゆる]してもらったんだ。",
+    "french": "elle m'a permis de rester dans ce monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "オレは　[不思議/ふしぎ]なチカラに[守/まも]られてる…\n[似/に]たようなヤツらに　[出会/であ]うかもしれないって。",
+    "french": "Elle m'a dit que j'étais protégé par un pouvoir mystérieux…\net que je rencontrerais peut-être des gens comme moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "すっかり[忘/わす]れちまってたけど\nあれは　お[前/まえ]たちのことだったんだな。",
+    "french": "Je l'avais complètement oublié,\nmais c'était de vous qu'elle parlait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　そんなことが…\nイツキが[死/し]んでたなんて…！",
+    "french": "Non… Ce n'est pas possible…\nDaniel était mort… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ハハッ　そうだな　[驚/おどろ]かせちまったな…。",
+    "french": "Haha, oui, je vous ai fait peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "けどさ　こんな[姿/すがた]になったおかげか\n[不思議/ふしぎ]と　チカラがみなぎってくるんだ…。",
+    "french": "Mais peut-être grâce à cette apparence,\nje déborde étrangement de force…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]に[命/いのち]を[貸/か]し[与/あた]えるなどと…\nくだらぬことをする[妖怪/ようかい]もいたものだ。",
+    "french": "Prêter une vie à un humain…\nCertains Yo-kai font vraiment des choses absurdes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "だが　[貴様/きさま]はしょせん　ちっぽけな[人間/にんげん]の[霊/れい]にすぎん！",
+    "french": "Mais tu n'es qu'un minuscule esprit humain !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "それはどうかな！？",
+    "french": "On va voir ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "イツキの[腕/うで]に…　[妖怪/ようかい]ウォッチ！？",
+    "french": "Au bras de Daniel… une Yo-kai Watch ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチエルダ[神/ジン]だ！！",
+    "french": "C'est la Yo-kai Watch Arcane Jin !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "イツキくんが　[新/あたら]しいウォッチ[使/つか]い…！！",
+    "french": "Daniel est un nouveau porteur de Watch… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "そういうコトみたいだぜ！\nみんな…　[待/ま]たせちまったな！！",
+    "french": "On dirait bien !\nTout le monde… désolé de vous avoir fait attendre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]と[共/とも]に　[戦/たたか]うチカラを！\n[降臨/こうりん]！　ゴッドサイド！！",
+    "french": "Donne-moi la force de combattre à mes côtés !\nApparais ! Divinisation !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "ニャニャニャ…！\nなっ　なんニャン！？",
+    "french": "Nya nya nya… !\nQu… Qu'est-ce qui se passe, miaou ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[反撃/はんげき]のときってコトだ！\nさあ　[頼/たの]んだぜ　[妖怪探偵団/ようかいたんていだん]！！",
+    "french": "C'est l'heure de la riposte !\nAllez, on compte sur vous, détectives Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_1900.cfg.bin",
+        47
+      ]
+    ]
+  }
+]

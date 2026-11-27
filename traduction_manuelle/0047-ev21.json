@@ -1,0 +1,1277 @@
+[
+  {
+    "source": "ペロ～ン…　すみません…\nいきなり[襲/おそ]いかかるような　マネをしてしまって…。",
+    "french": "Pfiou… Pardon…\nJe vous ai attaqués comme ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あまりの　いそがしさで…\nちょっと　[無我夢中/むがむちゅう]になってしまいまして。",
+    "french": "J'étais tellement débordé…\nque j'ai un peu perdu la tête.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あなた　うんがい[鏡/きょう]ですよね？\nまたずいぶんイメージ[変/か]わりましたね～！",
+    "french": "Vous êtes un Télémir, non ?\nVous avez drôlement changé de look !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ひょっとして…　[未来/みらい]のうんがい[鏡/きょう]なの！？",
+    "french": "Ne me dis pas… que tu es le Télémir du futur ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そのとおりですペロ～ン！",
+    "french": "Exactement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "わたくし　この[鏡/かがみ]の[体/からだ]をとおして\n[人/ひと]やモノを[遠/とお]くへ[転送/てんそう]できる[妖怪/ようかい]なんです。",
+    "french": "Je suis un Yo-kai qui peut téléporter loin\nles gens et les objets à travers mon corps de miroir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～　すごい[妖怪/ようかい]だね！",
+    "french": "Oh, c'est un Yo-kai incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "こういったことができるのは　わたくしたち\nうんがい[鏡/きょう]だけかと[思/おも]っていたのですが…",
+    "french": "Je croyais que nous, les Télémir,\nétions les seuls à pouvoir faire ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[似/に]たような[力/ちから]を[持/も]つトビラなるものが\nあるという[情報/じょうほう]を　[聞/き]きつけまして！",
+    "french": "Mais j'ai entendu dire qu'il existait\ndes portes qui ont un pouvoir semblable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それで　トビラをくぐって\nこの[世界/せかい]に[遊/あそ]びに[来/き]たんです！",
+    "french": "Alors j'ai passé une porte\npour venir m'amuser dans ce monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "も～…　[百歩/ひゃっぽ]ゆずって　トビラをくぐるのはいいけど\n[騒/さわ]ぎを[起/お]こすのは　やめてほしいわね。",
+    "french": "Bon… Passer une porte, à la rigueur,\nmais j'aimerais que vous évitiez de semer la pagaille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "でもなんで　[未来/みらい]のうんがい[鏡/きょう]が\nじんめん[犬/けん]を[転送/てんそう]してたの？",
+    "french": "Mais pourquoi le Télémir du futur\ntéléportait-il Corniot ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あまりの[忙/いそが]しさで　[手違/てちが]いで[送/おく]ってしまいまして…。\nまたもどってきたときは　ちょっと[驚/おどろ]きましたよ！",
+    "french": "J'étais tellement débordé que je l'ai envoyé par erreur…\nQuand il est revenu, j'ai été un peu surpris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "わたくしは　この[世界/せかい]からいなくなったうんがい[鏡/きょう]の\n[代/か]わりをしていただけなんです！",
+    "french": "Je ne faisais que remplacer les Télémir\nqui ont disparu de ce monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いなくなったうんがい[鏡/きょう]？",
+    "french": "Les Télémir disparus ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "はい　この[時代/じだい]にいるはずのうんがい[鏡/きょう]たちです。\nだから[代/か]わりに　[転送/てんそう]をしていたんです！",
+    "french": "Oui, les Télémir qui devraient être à cette époque.\nAlors je faisais les téléportations à leur place !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　オシラセッターに[更新/こうしん]が！\nなんとこの[世界/せかい]のうんがい[鏡/きょう]たちは…",
+    "french": "Ah ! Il y a du nouveau sur le fil d'infos !\nIncroyable, les Télémir de ce monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]に！　いるようです！！",
+    "french": "sont dans le monde du passé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？　[過去/かこ]って\n<NAME_SHIN_8888>たちのいた[世界/せかい]だよね？",
+    "french": "Hein ?! Le passé, c'est le monde\nde <NAME_SHIN_8888> et des autres, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "トビラをくぐっちゃったのかしら。\nだったら[早/はや]くさがしに[行/い]かないとね。",
+    "french": "Ils ont dû passer une porte.\nAlors il faut vite aller les chercher.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ペロ～ン！？　さがしに[行/い]ってくれるのですか！？\nありがとうございます！",
+    "french": "Hein ?! Vous allez les chercher ?!\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "いなくなったうんがい[鏡/きょう]は　[全部/ぜんぶ]で６[体/たい]です。\nどうかよろしくお[願/ねが]いします。",
+    "french": "Il y a six Télémir disparus en tout.\nJe compte sur vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "それまでわたくしは　ここで[転送/てんそう]を…。",
+    "french": "En attendant, je vais continuer les téléportations ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あ～　またトラブルになるといけないから\nしばらくおとなしくしてて！",
+    "french": "Ah, comme ça risque encore de causer des problèmes,\nreste tranquille un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…\nわかりましたペロ～ン！",
+    "french": "Ah bon…\nD'accord !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "トビラの[向/む]こうが　[気/き]になるからって…\n[仕事/しごと]をサボっちゃうのは　だめだペロ～ン！",
+    "french": "Vous étiez curieux de ce qu'il y avait derrière la porte…\nmais ce n'est pas une raison pour sécher le travail !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "わたくしだって　[仲間/なかま]に[仕事/しごと]をお[願/ねが]いしてから\nこっちの[世界/せかい]に　[遊/あそ]びにきたんですから！",
+    "french": "Moi, j'avais demandé à un collègue de faire mon travail\navant de venir m'amuser dans ce monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みんなで[一斉/いっせい]に[行/い]かなくても…\n[順番/じゅんばん]に[行/い]くとか　できたはずです！",
+    "french": "Vous n'étiez pas obligés d'y aller tous en même temps…\nVous auriez pu y aller chacun votre tour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん　ごめんなさいです～。",
+    "french": "Pardon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん　すみませんでした～。",
+    "french": "Excusez-nous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…フツーに　[怒/おこ]られてるね。",
+    "french": "… Ils se font gronder pour de vrai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]のうんがい[鏡/きょう]って\nとってもマジメなんですね～。",
+    "french": "Le Télémir du futur\nest vraiment sérieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "わたくしたちの[分/ぶん]の[仕事/しごと]を　[１人/ひとり]でこなすなんて\n[未来/みらい]のうんがい[鏡/きょう]さんは　すごいです～！",
+    "french": "Faire tout seul notre travail à tous…\nle Télémir du futur est incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[仕事/しごと]ができる　[優秀/ゆうしゅう]な[鏡/かがみ]ぺろ～ん！",
+    "french": "Un miroir travailleur et compétent !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あなたみたいに　なりたいですね～。",
+    "french": "J'aimerais être comme vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あこがれちゃいます～。",
+    "french": "Je vous admire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！？",
+    "french": "Hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうですかぁ…\nなんだか　[悪/わる]い[気/き]はしませんね～…。",
+    "french": "Ah bon…\nÇa ne me déplaît pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[丸/まる]め[込/こ]まれてない？",
+    "french": "Ils ne seraient pas en train de l'amadouer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　これからは　[気/き]をつけてくださいね！\nわたくしは　[未来/みらい]へと[帰/かえ]りますので！",
+    "french": "En tout cas, faites attention à l'avenir !\nMoi, je retourne dans le futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん　ありがとうございました～！",
+    "french": "Merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ぺろろ～ん\n[本当/ほんとう]にたすかりました～！",
+    "french": "Vous nous avez vraiment\nbien aidés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ばんざ～い！\n[未来/みらい]のうんがい[鏡/きょう]さん　ばんざ～い！",
+    "french": "Hourra !\nVive le Télémir du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ではわたくしたちも　[持/も]ち[場/ば]にもどって\n[転送/てんそう]のお[仕事/しごと]を　[再開/さいかい]します～。",
+    "french": "Alors nous aussi, retournons à nos postes\net reprenons les téléportations.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "みなさんも　[本当/ほんとう]にありがとうございました。\nこちら　[迷惑/めいわく]をおかけしたおわびです～。",
+    "french": "Merci beaucoup à vous aussi.\nVoici pour nous faire pardonner le dérangement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいの！？　ありがとう！",
+    "french": "Hein, c'est vrai ?! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "うんがい[鏡/きょう]の[力/ちから]を[借/か]りれば\nあっという[間/ま]に　[場所/ばしょ]を[移動/いどう]できますね！",
+    "french": "Avec le pouvoir des Télémir,\non peut se déplacer en un instant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん　そのとおりです～！\nついでに　こちらもお[渡/わた]ししておきます～。",
+    "french": "Exactement !\nEt tant qu'on y est, je vous donne aussi ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "これを[使/つか]えば　いつでもわたくしたち\nうんがい[鏡/きょう]の[力/ちから]が　[借/か]りられますから～。",
+    "french": "Avec ça, vous pourrez emprunter\nle pouvoir des Télémir quand vous voudrez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ただし　いちど[見/み]つけた　うんがい[鏡/きょう]の[元/もと]にしか\nワープできないので　[気/き]をつけてください。",
+    "french": "Mais vous ne pouvez vous téléporter que vers\nles Télémir que vous avez déjà trouvés, attention.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　みんな\nお[仕事/しごと]に　もどりましょ～！",
+    "french": "Allez, tout le monde,\nau travail !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[了解/りょうかい]です～！",
+    "french": "Bien compris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん　さよならです～！",
+    "french": "Au revoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "むにゃむにゃ…　またどこかで～。",
+    "french": "Zzz… À la prochaine…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "よかった…　これで[一件落着/いっけんらくちゃく]だね！",
+    "french": "Ouf… L'affaire est réglée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "まったく　トビラが[開/ひら]いたことで\nこんなトラブルが[起/お]きるなんて　[困/こま]ったものです！",
+    "french": "Franchement, que l'ouverture des portes\ncause ce genre de problèmes, c'est embêtant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　[早/はや]く　[落/お]ち[着/つ]くといいね。",
+    "french": "Haha… J'espère que ça va vite se calmer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "チクショー！！\nこんなとこに[出/で]るなんて　サイアクですよ…！",
+    "french": "Bon sang !!\nAtterrir dans un endroit pareil, c'est la pire chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]かあったの？",
+    "french": "Il s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どうしたんだ？",
+    "french": "Qu'est-ce qui t'arrive ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なっ…　[話/はなし]を[聞/き]いてくれるんですか！？\n[私/わたし]　めちゃくちゃ[凶悪/きょうあく]な[妖怪/ようかい]に[会/あ]ったんですよ！",
+    "french": "Qu… Vous voulez bien m'écouter ?!\nJ'ai croisé un Yo-kai super méchant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そこら[辺/へん]にある　モノや[人/ひと]を\nかたっぱしから[飲/の]み[込/こ]む　やばいヤツなんです！",
+    "french": "Un dangereux qui avale tout ce qui traîne,\nles objets comme les gens !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も[気/き]がついたら　こんなところに\n[飛/と]ばされてたってわけですよ…　トホホ…。",
+    "french": "Moi aussi, quand je m'en suis rendu compte,\nj'avais été envoyé ici… Misère…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あんな[凶悪/きょうあく]で　[見/み]た[目/め]もおっかない[妖怪/ようかい]…\nどうにかしないと　おちおち[散歩/さんぽ]もできません！",
+    "french": "Un Yo-kai aussi méchant, et qui fait aussi peur…\nSi on ne fait rien, je ne pourrai plus me promener tranquille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "おっかない[妖怪/ようかい]ってことは　ひょっとして\n[未来/みらい]からきた[妖怪/ようかい]のしわざかな…？",
+    "french": "Un Yo-kai qui fait peur…\nCe serait un coup d'un Yo-kai du futur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あなた　[妖怪/ようかい]ウォッチをもってるみたいだし\nちょっと　こらしめてくれませんかね～？",
+    "french": "Vous avez une Yo-kai Watch, on dirait…\nVous pourriez lui donner une petite leçon ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "やってくれますか！　\n[事件現場/じけんげんば]まで　さっそく[行/い]きましょう！",
+    "french": "Vous voulez bien ?!\nAllons tout de suite sur les lieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あいつ　[姿/すがた]をかくしているみたいで\n[不意打/ふいう]ちで　[転送/てんそう]しやがるんですよ！",
+    "french": "Il se cache, on dirait,\net il vous téléporte par surprise !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "では[CR2][花屋/はなや]の[近/ちか]くにあるマンションの[駐車場/ちゅうしゃじょう][C]で\n[合流/ごうりゅう]しましょう！",
+    "french": "Alors retrouvons-nous au [CR2]parking de l'immeuble près du fleuriste[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "…ぜったい　[来/き]てくださいね！\nぜったいですよ！",
+    "french": "… Venez, hein ! Surtout !\nC'est promis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "チクショー！\n[断/ことわ]られるなんて　[想定外/そうていがい]ですよ！！",
+    "french": "Bon sang !\nJe ne m'attendais pas à ce que vous refusiez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "やっと[来/き]ましたか！\nあの[妖怪/ようかい]　まだこの[辺/あた]りにいるはずですよ！",
+    "french": "Vous voilà enfin !\nCe Yo-kai doit encore être dans le coin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]サーチ[C]とかで[見/み]つけちゃってください！\nそれで　こらしめてやってください！！",
+    "french": "Trouvez-le avec votre [CR2]recherche[C] !\nEt donnez-lui une bonne leçon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　また[転送/てんそう]されるとかなわないので…\nこれにて[失礼/しつれい]します。",
+    "french": "Moi, je n'ai pas envie d'être encore téléporté…\nalors je vous laisse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうか　さくらニュータウンの[平穏/へいおん]を\n[取/と]りもどしてくださいねー！",
+    "french": "Rendez la paix\naux Hauts de Granval, s'il vous plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なんなんだペロ～ン？\nおまえたちも　[転送/てんそう]されたいペロ～！？",
+    "french": "Qu'est-ce que vous voulez ?\nVous voulez être téléportés, vous aussi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[勝手/かって]に[転送/てんそう]するの　やめてくれないかな？\nみんなが　[困/こま]ってるんだよね。",
+    "french": "Tu pourrais arrêter de téléporter les gens sans leur demander ?\nÇa embête tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[勝手/かって]に　[転送/てんそう]しているのはあなた？\nみんなが[困/こま]っているみたいなんだけど…。",
+    "french": "C'est toi qui téléportes les gens sans leur demander ?\nÇa embête tout le monde, on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[勝手/かって]に[転送/てんそう]するの　やめてくれないかな…。\nみんなが　[困/こま]ってるんだよね。",
+    "french": "Tu pourrais arrêter de téléporter les gens sans leur demander…\nÇa embête tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]！　[勝手/かって]に[転送/てんそう]するの　やめろよな！\nみんなが　[困/こま]ってるんだぞ！",
+    "french": "Toi ! Arrête de téléporter les gens sans leur demander !\nÇa embête tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "むむっ！　まさかお[前/まえ]\n[転送/てんそう]されたいヤツじゃないペロ～！？",
+    "french": "Hmm ! Ne me dis pas que toi,\ntu veux être téléporté ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "こちらだって　やりたくてやってるワケじゃない！\nだけど　[邪魔/じゃま]するつもりだったら…",
+    "french": "Je ne le fais pas parce que j'en ai envie !\nMais si vous comptez me gêner…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　おとなしくしてもらうペロ！！",
+    "french": "vous allez devoir vous tenir tranquilles !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いや～　すごい　[雪景色/ゆきげしき]ですね～。\nトビラの[先/さき]に　こんな[風景/ふうけい]があるとは[驚/おどろ]きです～。",
+    "french": "Oh, quel magnifique paysage de neige !\nJe ne pensais pas trouver un tel décor derrière la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[降/ふ]り[続/つづ]ける[雪/ゆき]に　[雰囲気/ふんいき]バツグンのレトロな[町並/まちな]み…\nああ　なんて　すばらしい[風景/ふうけい]でしょうか～。",
+    "french": "La neige qui tombe sans cesse, ces rues rétro pleines de charme…\nAh, quel paysage merveilleux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わたくしたちが　いなくなったから\n[未来/みらい]のうんがい[鏡/きょう]が　[代/か]わりに[転送/てんそう]をしている…！？",
+    "french": "Comme nous avons disparu,\nle Télémir du futur fait les téléportations à notre place… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9640.cfg.bin",
+        3
+      ],
+      [
+        "event/ev21_9650.cfg.bin",
+        3
+      ],
+      [
+        "event/ev21_9660.cfg.bin",
+        2
+      ],
+      [
+        "event/ev21_9670.cfg.bin",
+        3
+      ],
+      [
+        "event/ev21_9680.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！？　ちょっとだけお[散歩/さんぽ]するはずが\nついつい　[時間/じかん]を[忘/わす]れてしまいました～。",
+    "french": "Oh ?! Je devais juste me promener un peu,\net j'ai complètement oublié l'heure.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[知/し]らせ　ありがとうございます～。\n[急/いそ]いで　トビラにもどりますね～。",
+    "french": "Merci de m'avoir prévenu.\nJe retourne vite à la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9640.cfg.bin",
+        5
+      ],
+      [
+        "event/ev21_9650.cfg.bin",
+        6
+      ],
+      [
+        "event/ev21_9680.cfg.bin",
+        4
+      ],
+      [
+        "event/ev21_9690.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん。\nみんなと　はぐれてしまいました…。",
+    "french": "Oh…\nJ'ai perdu les autres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ほんのちょっとだけ　トビラの[向/む]こうを\n[探検/たんけん]するって[話/はなし]だったんですよ～。",
+    "french": "On devait seulement explorer\nun tout petit peu derrière la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…ええ！？",
+    "french": "… Hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！\nはやくもとの[世界/せかい]に　もどらないと～！",
+    "french": "Oh !\nIl faut vite retourner dans notre monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　トビラで[待/ま]ち[合/あ]わせしようって\nみんなと[約束/やくそく]していた[気/き]がしますね～。",
+    "french": "D'ailleurs, il me semble qu'on s'était promis\nde se retrouver à la porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "たんけんたんけん♪　たのしいな～♪\nおつぎは♪　どこへ　いこうかな～♪",
+    "french": "J'explore, j'explore ♪ Quel plaisir ♪\nEt maintenant ♪ Où vais-je aller ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9660.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いや～　まいりましたぺろ～ん！\n[探検/たんけん]にすっかり[夢中/むちゅう]になってしまいました～。",
+    "french": "Oh là là, quelle histoire !\nJ'étais complètement absorbé par l'exploration.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9660.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[正直/しょうじき]…\nもうちょっとここで[遊/あそ]んでいたい…。",
+    "french": "Franchement…\nJ'aimerais bien jouer encore un peu ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9660.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！　じょうだんですよ～！\n[急/いそ]いで　トビラにもどります～！",
+    "french": "Mais non, je plaisante !\nJe retourne vite à la porte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9660.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ええ～ん　みんな　どこ～！？\nはぐれちゃいました～！",
+    "french": "Ouin, où êtes-vous tous ?!\nJe me suis perdu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9670.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そして　アナタは　だれでしょう～？",
+    "french": "Et vous, qui êtes-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9670.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…え！？　[伝言/でんごん]！？",
+    "french": "… Hein ?! Un message ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9670.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これは　いけないですね～。\n[急/いそ]いで　トビラにもどります～！",
+    "french": "Ça ne va pas du tout.\nJe retourne vite à la porte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9670.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん…\nまた　うたた[寝/ね]をしていました～。",
+    "french": "Oh…\nJ'ai encore fait une petite sieste.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9680.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "え？",
+    "french": "Hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9680.cfg.bin",
+        1
+      ],
+      [
+        "event/ev21_9690.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！　うたた[寝/ね]してるあいだに\nそんなに[時間/じかん]がすぎていたとは～！",
+    "french": "Oh ! Tout ce temps s'est écoulé\npendant ma petite sieste !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9680.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おなかすきました～…\nおうどん　たべたい…。",
+    "french": "J'ai faim…\nJe voudrais des udon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9690.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…わたくしたちが　いなくなったから\n[未来/みらい]のうんがい[鏡/きょう]が　[代/か]わりに[転送/てんそう]をしている！？",
+    "french": "… Comme nous avons disparu,\nle Télémir du futur fait les téléportations à notre place ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9690.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そんなに[時間/じかん]が　たっていたんですね～\nおなかもすくわけです～。",
+    "french": "Il s'est écoulé tant de temps ?\nPas étonnant que j'aie faim.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9690.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[転送/てんそう]する[妖怪/ようかい]っていったら\nやっぱり　あの[妖怪/ようかい]ですよね？",
+    "french": "Un Yo-kai qui téléporte,\nc'est forcément ce Yo-kai-là, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん…\nサーチしてみよう！",
+    "french": "Oui…\nFaisons une recherche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さっそく　うんがい[鏡/きょう]たちを\n[過去/かこ]の[世界/せかい]でさがしましょう！",
+    "french": "Allons tout de suite chercher\nles Télémir dans le monde du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぜんぶで[CR]６[体/たい][C]ですからね～！",
+    "french": "Il y en a [CR]six[C] en tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すべてのうんがい[鏡/きょう]を\n[見/み]つけ[出/だ]せましたね！",
+    "french": "On a retrouvé\ntous les Télémir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さ～て　[私/わたくし]たちの[世界/せかい]に\nもどってみましょう！",
+    "french": "Bon, retournons\ndans notre monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_9830.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

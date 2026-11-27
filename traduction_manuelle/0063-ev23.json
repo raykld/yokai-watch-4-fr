@@ -1,0 +1,1223 @@
+[
+  {
+    "source": "おばば…\nハイこれ　[頼/たの]まれてた[妖緑茶/ようりょくちゃ]…。",
+    "french": "Mamie…\nTiens, le Thé de l'âme que tu voulais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ん？　おお　[買/か]ってきたか！\n[待/ま]っていたぞい。",
+    "french": "Hm ? Oh, tu l'as acheté !\nJe t'attendais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "じゃが[見/み]たところ…　おぬしたち　[疲/つか]れておるな？\nこの[妖緑茶/ようりょくちゃ]は　おぬしたちに[返/かえ]すぞい。",
+    "french": "Mais à ce que je vois… vous êtes fatigués, les enfants ?\nCe Thé de l'âme, je vous le rends.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えーっ　ジハン[鬼/き]と[戦/たたか]ってまで\n[手/て]に[入/い]れたのに…！",
+    "french": "Quoi ! On a même dû se battre contre Distri-buteur\npour l'avoir… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…もしかして　あそこの[自販機/じはんき]に[妖怪/ようかい]がいるのを\n[知/し]ってて　[僕/ぼく]たちに[向/む]かわせたんですか？",
+    "french": "… Vous saviez qu'il y avait un Yo-kai dans ce distributeur,\net vous nous y avez envoyés exprès ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "マジ！？　ちょっと　[危/あぶ]ないだろー！？\nまさか[妖怪/ようかい]がいるなんて[思/おも]わな…。",
+    "french": "Sérieux ?! C'est dangereux, quand même !\nOn ne s'attendait pas du tout à un Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…たるんどるわーっ！！！",
+    "french": "… Vous vous êtes relâchés !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "たしかに　おぬしらは\nともだち[妖怪/ようかい]も[増/ふ]え　[強/つよ]うなった。",
+    "french": "C'est vrai, vous avez de plus en plus\nd'amis Yo-kai, et vous êtes devenus forts.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "しかし　しかしじゃ！\nすべての[妖怪/ようかい]は　[必/かなら]ずしも[友好的/ゆうこうてき]ではない！",
+    "french": "Mais, mais ! Les Yo-kai\nne sont pas tous amicaux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いつ[空亡/そらなき]がおそってくるかも　わからんのじゃ。\n[油断/ゆだん]をしておると　[足元/あしもと]をすくわれるぞい！",
+    "french": "Mavrilyos peut attaquer à tout moment.\nSi vous baissez la garde, vous allez trébucher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…わしは　ランクアップの[作業/さぎょう]にとりかかる。\nしばらく　そこで[待/ま]っておれ。",
+    "french": "… Je me mets au travail pour le passage de rang.\nAttendez là un moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ほれ　ウォッチランク[Ａ/エー]にしたぞい。",
+    "french": "Tenez, j'ai fait passer votre Watch au rang A.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あの　おばばさん　わたしたち…。",
+    "french": "Euh, Mamie, nous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "えっと　その…。",
+    "french": "Euh, c'est que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…[言/い]わんでもよい。\nわしの[言葉/ことば]が　おぬしたちに[届/とど]いたようじゃな。",
+    "french": "… Pas besoin de le dire.\nOn dirait que mes paroles vous ont touchés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]ほどは　[厳/きび]しい[言/い]い[方/かた]をしてしまったが\nおぬしたちの[強/つよ]さは　わしも[認/みと]めておる。",
+    "french": "Tout à l'heure, j'ai été sévère,\nmais je reconnais votre force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "おぬしたちが[努力/どりょく]して　[強/つよ]くなったこと…\nずっと　[見守/みまも]ってきたのじゃからな。",
+    "french": "Je vous ai toujours observés\ntravailler dur et devenir plus forts.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん…。",
+    "french": "Mamie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ゆえに　[強/つよ]くなったからと[気/き]を[緩/ゆる]めてはならん。\nそれは[自信/じしん]ではなく　[甘/あま]えじゃ。",
+    "french": "C'est pourquoi il ne faut pas vous relâcher parce que vous êtes forts.\nCe n'est pas de la confiance, c'est de la facilité.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そうだよな…　ゴメン　おばば。\nオレ　[気/き]がゆるんでたよ。",
+    "french": "C'est vrai… Désolé, Mamie.\nJe m'étais relâché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]も　[剣武魔神/けんぶまじん]の[力/ちから]をつかえるようになって\nちょっと[浮/う]かれてたかも…。",
+    "french": "Moi aussi, depuis que je peux utiliser le pouvoir des dieux guerriers,\nje me suis peut-être un peu emballé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "…ありがとうございます　おばばさん。\n[私/わたし]たち　[目/め]が[覚/さ]めました！",
+    "french": "… Merci beaucoup, Mamie.\nÇa nous a remis les idées en place !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "うむうむ。\nおぬしたちなら　きっと[大丈夫/だいじょうぶ]じゃ。",
+    "french": "Hmm hmm.\nVous, ça ira sûrement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なんといったって　わしの[自慢/じまん]の[孫/まご]と…\nその[孫/まご]の　[自慢/じまん]のともだちなのじゃからな！",
+    "french": "Après tout, c'est mon petit-fils, dont je suis si fière…\net les amis dont mon petit-fils est si fier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あ…　お[金/かね]いれてないけど　もらえちゃったな。\n[戦利品/せんりひん]ってことでいいのか？",
+    "french": "Ah… J'ai eu la boisson sans mettre d'argent.\nOn peut dire que c'est un butin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "っていうか　さっきの[妖怪/ようかい]！\nもしかして[Ａ/エー]ランク[妖怪/ようかい]の　[CG2]ジハン[鬼/き][C]！？",
+    "french": "D'ailleurs, ce Yo-kai !\nC'était [CG2]Distri-buteur[C], un Yo-kai de rang A ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…なんとか[勝/か]てて　よかったなぁ～。\nすっごく　[疲/つか]れたけどさ…。",
+    "french": "… Heureusement qu'on a réussi à gagner.\nMême si je suis super crevé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さて　おばばの[所/ところ]にもどって\n[妖緑茶/ようりょくちゃ]をわたさないとな。",
+    "french": "Bon, retournons chez Mamie\nlui donner le Thé de l'âme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふ…　\nそろそろ　[話/はな]しかけてくるころだと[思/おも]ったわい。",
+    "french": "Hé hé hé…\nJe me doutais que vous viendriez bientôt me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "「ウォッチランクを[Ａ/エー]にしてもらいたい」\n…というような[顔/かお]を　しておるぞ！",
+    "french": "Vous avez une tête à dire :\n« Je voudrais passer ma Watch au rang A » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　\nオレ　そんな[顔/かお]してました！？",
+    "french": "Hein ! J'ai\nune tête pareille ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "わっ　わたし…　そんな[顔/かお]してました？",
+    "french": "M… Moi… j'ai une tête pareille ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？\n[私/わたし]　そんな[顔/かお]してました？",
+    "french": "Hein ?!\nJ'ai une tête pareille ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]…　そんな[顔/かお]してました？",
+    "french": "Moi… j'ai une tête pareille ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "へへへっ…　バレた？\nさっすが　おばばだぜ！",
+    "french": "Hé hé hé… Grillé ?\nT'es trop forte, Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "すごい！\nおばばさんって　[心/こころ]が[読/よ]めるの！？",
+    "french": "Incroyable !\nMamie, vous lisez dans les pensées ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わぁっはっはっはっは！\nわしには　バッチリお[見通/みとお]しじゃからのう！",
+    "french": "Wahahahaha !\nJe vois parfaitement clair dans votre jeu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "では　[妖怪/ようかい]ウォッチランク[Ａ/エー]の[試練/しれん]…\n[受/う]ける[覚悟/かくご]は　あるか？",
+    "french": "Alors, l'épreuve du rang A de la Yo-kai Watch…\nêtes-vous prêts à la relever ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はい！　お[願/ねが]いします！",
+    "french": "Oui ! S'il vous plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "はいっ！",
+    "french": "Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もちろんです！",
+    "french": "Bien sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "はい　[受/う]けます。",
+    "french": "Oui, je la relève.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "もちろんだよ！\nどんな[試練/しれん]でも　こなしてみせるぜ！",
+    "french": "Évidemment !\nN'importe quelle épreuve, je la réussirai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "はい　がんばります！",
+    "french": "Oui, je vais faire de mon mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うむうむ　よい[返事/へんじ]じゃ！\n[意気込/いきご]みを　[感/かん]じられるわい。",
+    "french": "Hmm hmm, bonne réponse !\nJe sens votre motivation.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "では　わしが[今/いま]からいう[妖怪/ようかい]　３[体/たい]に[勝利/しょうり]したら\n[妖怪/ようかい]ウォッチの[改良/かいりょう]をしてやろう。",
+    "french": "Alors, si vous battez les trois Yo-kai que je vais vous nommer,\nj'améliorerai votre Yo-kai Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　[妖怪/ようかい]をたおす[流/なが]れに…。\nそれで　その３[体/たい]ってどんな[妖怪/ようかい]なんですか？",
+    "french": "Encore des Yo-kai à battre…\nEt alors, ces trois-là, ce sont quels Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "３[体/たい]…　どんな[妖怪/ようかい]なんですか？",
+    "french": "Trois… Quels Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]を３[体/たい]　たおせばいいんですね。",
+    "french": "Il faut battre trois Yo-kai, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "どんな[妖怪/ようかい]かにもよるけど　３[体/たい]か…。",
+    "french": "Ça dépend lesquels, mais trois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[強/つよ]さの[証明/しょうめい]のために　[妖怪/ようかい][退治/たいじ]ってことだな？\nへっへへーん　お[安/やす]いご[用/よう]だぜ！",
+    "french": "Pour prouver notre force, on doit battre des Yo-kai, c'est ça ?\nHé hé, les doigts dans le nez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　[妖怪/ようかい]を３[体/たい]も？",
+    "french": "Quoi, trois Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "わしの[見立/みた]てでは　ちょうどいい[強/つよ]さじゃろう。\n[相手/あいて]にとって　[不足/ふそく]ナシというやつじゃ！",
+    "french": "D'après moi, ils sont exactement au bon niveau.\nDes adversaires à votre mesure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "まず１[体/たい][目/め]の[妖怪/ようかい]は\n[新元町商店街/しんもとまちしょうてんがい]におる　[CG2][雨女/あめおんな][C]じゃ。",
+    "french": "Le premier Yo-kai, c'est [CG2]Sabruine[C],\nau Quartier d'Excellence.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][雨/あめ][C]のときにしか　[姿/すがた]を[現/あらわ]さぬ[妖怪/ようかい]でのう…。\n[CR2]ヨロズマート[近/ちか]くの[路地/ろじ][C]で[見/み]かけたぞい。",
+    "french": "C'est un Yo-kai qui n'apparaît que quand il [CR2]pleut[C]…\nJe l'ai vue dans [CR2]la ruelle près du Tout pour Tous[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[天気/てんき]が[変/か]わるまで　ベッドやベンチで\n[休/やす]んでみると　よいかもしれんのう。",
+    "french": "Ce serait peut-être une bonne idée de vous reposer\nsur un lit ou un banc en attendant que le temps change.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そして２[体/たい][目/め]は　[龍見川端/たつみかわばた]の[北側/きたがわ]…\n[CR2]モグモグバーガー[C]の[近/ちか]くにおる　[CG2]メラメライオン[C]！",
+    "french": "Le deuxième est au nord d'Émerade…\n[CG2]Feulion[C], près du [CR2]Miam Burger[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "３[体/たい][目/め]は　[CR2]さくら[第/だい]２[中学校/ちゅうがっこう]の[体育館裏/たいいくかんうら][C]におる\n[CG2][亡霊番長/ぼうれいばんちょう][C]じゃ！！",
+    "french": "Le troisième, c'est [CG2]Légendarme[C],\n[CR2]derrière le gymnase du collège Sakura[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "その３[体/たい]なら　なんとかいけるかも。\n[頼/たよ]りになる　ともだち[妖怪/ようかい]が　いるからね！",
+    "french": "Ces trois-là, on devrait y arriver.\nOn a des amis Yo-kai sur qui compter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[不安/ふあん]だけど…\nともだち[妖怪/ようかい]もいるし　[大丈夫/だいじょうぶ]かな？",
+    "french": "Je suis un peu inquiète…\nmais avec nos amis Yo-kai, ça devrait aller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "んー…　それなら　いけそうかも。\n[心強/こころづよ]い[味方/みかた]もいるし！",
+    "french": "Hmm… Ces trois-là, ça devrait aller.\nOn a des alliés solides !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "うん　その３[体/たい]なら　ちょうどいいかな。\n[僕/ぼく]たちには　[頼/たの]もしい[味方/みかた]がいるし。",
+    "french": "Oui, ces trois-là, c'est le bon niveau.\nOn a des alliés fiables.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]の[妖怪/ようかい]たちもいるし　ラクショーだぜ！",
+    "french": "Avec nos Yo-kai, ce sera du gâteau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]もいるし　[大丈夫/だいじょうぶ]かな…。\nその３[体/たい]を　たおしてみせるよ！",
+    "french": "Avec nos compagnons, ça devrait aller…\nOn va battre ces trois-là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "そうじゃな　[力/ちから]を[合/あ]わせれば[勝/か]てるであろう。",
+    "french": "Oui, en unissant vos forces, vous devriez gagner.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "…じゃが　[気/き]をつけるんじゃぞ！\n[油断大敵/ゆだんたいてき]というからのう　しっかり[準備/じゅんび]するのじゃ。",
+    "french": "… Mais faites attention !\nIl ne faut jamais sous-estimer l'ennemi, préparez-vous bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "３[体/たい]に[勝利/しょうり]したら　ワシに[報告/ほうこく]しにくるんじゃぞ。",
+    "french": "Quand vous aurez battu les trois, venez me faire votre rapport.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "…あっ！\n[準備/じゅんび]してからでも　いいですか？",
+    "french": "… Ah !\nJe peux d'abord me préparer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ちょっと[待/ま]ってください。\n[準備/じゅんび]しておかないと　ちょっと[不安/ふあん]で…。",
+    "french": "Ah, attendez un peu.\nSi je ne me prépare pas, je suis un peu inquiète…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "うーん…　ちょっと[不安/ふあん]かも。\n[準備/じゅんび]できたらでも　いいですか？",
+    "french": "Hmm… Je suis un peu inquiète.\nJe peux le faire quand je serai prête ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "いや　やっぱり[準備/じゅんび]してからにします。",
+    "french": "Non, finalement, je vais d'abord me préparer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ちょっと[待/ま]って！\n[準備/じゅんび]してからでもいいかな！？",
+    "french": "Ah, attends !\nJe peux d'abord me préparer ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "あ　やっぱり…　\nちょっと　[準備/じゅんび]してからでもいいですか？",
+    "french": "Ah, finalement…\nJe peux d'abord me préparer un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "よかろう！　[慎重/しんちょう]なことは[大事/だいじ]なことじゃ。",
+    "french": "D'accord ! La prudence, c'est important.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "では　[準備/じゅんび]ができたら　\nわしに　[話/はな]しかけるんじゃぞ！",
+    "french": "Alors, quand tu seras prêt,\nviens me parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4610.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "シクシク…\nかなしい　かなしいわ…。",
+    "french": "Snif snif…\nQue c'est triste, que c'est triste…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんな　[私/わたし]に[何/なに]か[用/よう]…？",
+    "french": "Tu me veux quelque chose, à moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[雨女/あめおんな]だよね？\nオレと　[勝負/しょうぶ]してほしいんだ。",
+    "french": "Tu es Sabruine, non ?\nJe veux t'affronter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[雨女/あめおんな]さんに　お[願/ねが]いがあるの。\nわたしたちと　[勝負/しょうぶ]してくれない？",
+    "french": "Sabruine, j'ai une faveur à te demander.\nTu veux bien nous affronter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あなた　[雨女/あめおんな]だよね。\n[私/わたし]たちと　[勝負/しょうぶ]してくれない？",
+    "french": "Tu es Sabruine, non ?\nTu veux bien nous affronter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "キミは　[雨女/あめおんな]だね。\n[僕/ぼく]たちと　[勝負/しょうぶ]してほしい。",
+    "french": "Tu es Sabruine.\nJe voudrais que tu nous affrontes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[雨女/あめおんな]だよな。\nオレたちと　[勝負/しょうぶ]してくれよ！",
+    "french": "T'es Sabruine, non ?\nAffronte-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "きみが　[雨女/あめおんな]だよね。\nオレと　[勝負/しょうぶ]してほしいんだ！",
+    "french": "C'est toi, Sabruine ?\nJe veux t'affronter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そう…　[私/わたし]と[戦/たたか]いたいのね。\nかなしいけど　いいわよ…。",
+    "french": "Je vois… Tu veux te battre contre moi.\nC'est triste, mais d'accord…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]いなんて　かなしいことをするんだから…\nあなたが[泣/な]いても　やめてあげないわ！",
+    "french": "Puisque tu fais une chose aussi triste qu'un combat…\nmême si tu pleures, je n'arrêterai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…メラ？　メラメラ？\n（…ん？　[何/なに]か[用/よう]か　[人間/にんげん]？）",
+    "french": "… Feu ? Feuu ?\n(… Hein ? Tu me veux quelque chose, humain ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "メラメライオン。\nオレたちと　[勝負/しょうぶ]して！",
+    "french": "Feulion.\nAffronte-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "メラメライオンさん。\nわたしたちと　[勝負/しょうぶ]してくれないかな？",
+    "french": "Feulion,\ntu veux bien nous affronter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　メラメライオン。\n[私/わたし]たちと　[勝負/しょうぶ]してくれないかな。",
+    "french": "Dis, Feulion.\nTu veux bien nous affronter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "メラメライオン。\n[僕/ぼく]たちと　[勝負/しょうぶ]だ…！",
+    "french": "Feulion.\nAffronte-nous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "メラメライオン！\nオレたちと　[勝負/しょうぶ]してくれ～！",
+    "french": "Feulion !\nAffronte-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "メラメライオン。\nオレと　[勝負/しょうぶ]してよ！",
+    "french": "Feulion.\nAffronte-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "メラァ？　メラッ　メラメェラァッ！！\n（[勝負/しょうぶ]だぁ？　よし　[相手/あいて]してやるぜッ！）",
+    "french": "Feuu ? Feu, feuuuh !!\n(Un combat ? D'accord, je relève le défi !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "…なんだ　お[前/まえ]ら。\nオレと　ケンカしにきたのか？",
+    "french": "… C'est qui, vous ?\nVous venez vous battre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　オレたち\n[亡霊番長/ぼうれいばんちょう]と　[勝負/しょうぶ]しにきたんだ！",
+    "french": "Oui, on est venus\naffronter Légendarme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっと　ケンカじゃなくて…\nわたしたちと　[勝負/しょうぶ]してほしいの。",
+    "french": "Euh, pas vraiment se battre…\nOn voudrait que tu nous affrontes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ケンカっていうか　[勝負/しょうぶ]しにきたんだけど…。",
+    "french": "Pas vraiment se battre, on vient t'affronter, plutôt…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たちは　ケンカしにきたんじゃない。\nキミと　[勝負/しょうぶ]をしにきたんだ。",
+    "french": "Nous ne sommes pas venus nous bagarrer.\nNous sommes venus t'affronter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[押忍/おす]ッ！\nオレたちの[勝負/しょうぶ]　[受/う]けてくれ！",
+    "french": "Osu !\nAccepte notre défi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[勝負/しょうぶ]か…　いいだろう。\n[受/う]けてたつぜ！",
+    "french": "Un défi… D'accord.\nJe relève le défi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "よーしっ！\nパパッと　[終/お]わらせよ～！",
+    "french": "Bon !\nOn règle ça vite fait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おー！　[今/いま]のオレたちなら\nラクショーだもんな！",
+    "french": "Ouais ! Maintenant,\npour nous, c'est du gâteau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ん～　おばばさん[急/きゅう]すぎない？\n[買/か]い[物/もの]なら　[後/あと]にしても…。",
+    "french": "Mmh, Mamie est un peu brusque, non ?\nLes courses, ça peut attendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すぐに[済/す]むことなんだから\n[後回/あとまわ]しにしちゃ　だめよ。",
+    "french": "C'est vite fait,\nil ne faut pas remettre à plus tard.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（ふふっ　[小学生/しょうがくせい]のときでも\n[同/おな]じやりとりしてる…！）",
+    "french": "(Hi hi, même petits,\nils avaient déjà la même conversation… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "な　なにコレ！？\nどうなってんの～！？",
+    "french": "Qu… Qu'est-ce que c'est ?!\nQu'est-ce qui se passe ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[自販機/じはんき]の[妖怪/ようかい]！？",
+    "french": "Un Yo-kai distributeur ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]うしか　なさそうだね…。\n[相手/あいて]の[動/うご]きに　[注意/ちゅうい]しよう！",
+    "french": "On dirait qu'on n'a pas le choix, il faut se battre…\nFaisons attention à ses mouvements !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さっきの[妖怪/ようかい]…　もしかして\n[Ａ/エー]ランク[妖怪/ようかい]の　[CG]ジハン[鬼/き][C]！？",
+    "french": "Ce Yo-kai… ne serait-ce pas\n[CG]Distri-buteur[C], un Yo-kai de rang A ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんとか[勝/か]てて　よかった…。\nどうして　あんなところに？",
+    "french": "Heureusement qu'on a réussi à gagner…\nPourquoi il était là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖緑茶/ようりょくちゃ]は　[買/か]えたけど\nなんだか[疲/つか]れたね…。",
+    "french": "On a eu le Thé de l'âme,\nmais je suis fatiguée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_4840.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

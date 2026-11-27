@@ -1,0 +1,143 @@
+# Scènes ev41 — Potofeu, la marmite des âmes
+# どんどろ = Potofeu ; おばば = Mamie ; こけし = poupée ; 説明書 = mode d'emploi
+
+@ev41_4100
+0 C'est un Potofeu.
+1 Mamie, tu connais ?
+2 Oui, bien sûr que je connais.\nLe Potofeu est un Yo-kai de marmite géante, connu depuis des temps anciens.
+3 On dit qu'il naît lors des grandes batailles,\nquand se rassemblent les âmes des Yo-kai tombés au combat.
+4 Mais le Potofeu est un Yo-kai d'autrefois…\nIl semble perdre peu à peu ses forces avec le temps…
+5 Il a dû échouer dans ce manoir\npour reposer son corps affaibli.
+6 Non ! Le pauvre…\nOn ne peut rien faire ?
+7 Hmm… Il y a bien un moyen…\nTant pis, je vais vous donner ceci.
+8 C'est quoi, ce bout de papier tout abîmé ?
+9 C'est un vieux grimoire qui explique comment fabriquer un Potofeu.\nEn gros, c'est une sorte de mode d'emploi.
+10 Si on met dans la marmite ce qui est écrit dessus et qu'on fait mijoter…\nle Potofeu pourrait bien revenir à la vie.
+11 Ben voilà !\nIl existe, ce genre de truc !
+12 Mais manipule-le avec beaucoup de précautions.
+13 Le Potofeu est un être instable\noù se mêlent de nombreuses âmes…
+14 Y ajouter encore quelque chose…\nmême moi, je ne sais pas ce qui pourrait arriver.
+15 Et surtout, [CR2]ignorer le mode d'emploi et y mettre n'importe quoi[C],\nil ne faut absolument pas le faire !
+16 Compris ! [CR2]Il faut absolument suivre le mode d'emploi à la lettre ![C]
+
+@ev41_4200
+1 … Dorop !
+2 Doro-doro-doro-dorop !
+3 Pop !
+4 Quelque chose est sorti de la marmite !\nTant qu'à faire, je le prends !
+5 Quelque chose est sorti de la marmite…\nTant qu'à faire, je le prends…
+6 Quelque chose est sorti de la marmite !\nTant qu'à faire, je le garde !
+7 Bon, qu'est-ce qu'il faut faire ensuite…
+
+@ev41_4300
+2 Doro-doro-doro-dorop ! Doro-doro-doro-dorop !
+3 Pop-pop-pooop !
+4 Plein de trucs sont sortis de la marmite !\nQuelle chance !
+5 Plein de trucs sont sortis de la marmite…\nGénial… !
+6 Plein de trucs sont sortis de la marmite !\nQuelle chance !
+
+@ev41_4400
+1 … Kof !
+2 Kof kof ! Keuf keuf keuf !
+3 Ah, pardon !\nJ'ai mis un truc bizarre dans la marmite !
+4 Ah, pardon…\nJ'ai peut-être mis un truc bizarre dans la marmite.
+5 Ah, pardon !\nJ'ai mis un truc bizarre dans la marmite !
+6 … Hm ?\nOn dirait que quelque chose bouge dans la marmite…
+7 Pooop !
+
+@ev41_4500
+0 Dorooon ♪ Dorooon ♪
+1 Vous êtes doués, dites donc.\nRedonner la forme à un Potofeu…
+2 C'était bien plus dur que je l'imaginais…\nS'occuper d'un Potofeu, j'en ai ma claque.
+3 Je te l'avais bien dit dès le début.\nQu'on ne savait pas ce qui pouvait arriver.
+4 Mais tant mieux s'il a retrouvé la forme !
+5 Dorooon ♪ Potofeu-dorooon ♪
+6 Oh… On dirait que le Potofeu\nvous a pris en affection.
+7 Quoi ?!\nIl compte encore nous faire faire du baby-sitting ?
+8 Ne dis pas ça, sois gentil avec lui.\nAllez, regarde-le bien, il a une bouille adorable, non ?
+9 Le Potofeu va rester un moment dans ce manoir.\nPasse de temps en temps jouer avec lui.
+10 Si tu t'en occupes patiemment, un jour peut-être,\n[CR2]tu pourras l'invoquer avec l'application des âmes.[C]
+11 Dorooooon ♪♪♪
+
+@ev41_4600
+1 Ha ha, il est content !
+2 Oui, il a l'air content.
+3 Oh ! Il a l'air content !
+4 Dorooooooon ♪♪♪
+5 Après avoir mangé, tu veux jouer ?\nBon, d'accord, on joue ensemble !
+6 Après avoir mangé, tu veux jouer ?\nAlors jouons ensemble !
+7 Après avoir mangé, tu veux jouer ?\nBon, d'accord, jouons ensemble.
+8 Après avoir mangé, tu veux jouer ?\nBon, d'accord, on joue !
+9 Doroooooooooooooon ♪♪♪
+
+@ev41_4610
+0 Doron…
+1 Qu'est-ce qu'il a, ce Yo-kai… ?\nIl n'a pas l'air en forme…
+2 Qu'est-ce qu'il a, ce Yo-kai… ?\nIl n'a pas l'air en forme…
+3 Demandons à Mamie…\nElle sait peut-être quelque chose.
+4 Je vais demander à Mamie…\nElle sait peut-être quelque chose.
+
+@ev41_4620
+1 Bon, regardons tout de suite le mode d'emploi.\nVoyons voir… La première chose à faire…
+2 « À la place d'âmes de Yo-kai, donner [CG2]trois[C] poupées.\nDe préférence [CG2]en argent[C]. »
+4 Qu'est-ce que je lui donne ?<SEL1510/0/3>
+5 Désolé…\nJe t'en donnerai une autre fois…
+6 Désolé…\nJe t'en donnerai une autre fois…
+7 … C'est ce que je pensais faire,\nmais je n'ai rien à lui donner…
+8 Ce sera pour une autre fois…
+9 Ce sera pour une autre fois…
+
+@ev41_4630
+0 Doron ! Doron !
+1 Il a repris un peu de forces !\nBon, la suite… Voyons voir…
+2 Il a repris un peu de forces.\nBon, la suite… Voyons voir…
+3 Oh, il a repris un peu de forces !\nBon, la suite… Voyons voir…
+4 « En offrande aux âmes,\ndonner [CG2]trois[C] [CG2]pâtisseries sucrées[C]. »
+6 Qu'est-ce que je lui donne ?<SEL1511/0/3>
+
+@ev41_4640
+0 Dorooon ! Dorooon !
+1 Il est de plus en plus en forme !\nBon, la suite… Voyons voir…
+2 On dirait qu'il est de plus en plus en forme.\nBon, la suite… Voyons voir…
+3 Il est de plus en plus en forme !\nBon, la suite… Voyons voir…
+4 « Donner [CG2]une montagne[C]\nde [CG2]viande de premier choix[C]. »
+6 Qu'est-ce que je lui donne ?<SEL1512/0/3>
+
+@ev41_4650
+1 Ha ha, il pète la forme !\nOn arrive bientôt à la fin ?
+2 Ha ha, il pète la forme.\nOn arrive bientôt à la fin ?
+3 Ha ha, il pète la forme !\nOn arrive bientôt à la fin ?
+4 Bon, la dernière chose à faire… Voyons voir… ?
+5 « Jouer au péril de sa vie avec le Potofeu revigoré. »
+7 … Au péril de sa vie ?
+8 Dorooon ♪ Dorooon ♪ Dorooon ♪
+
+@ev41_4660
+0 Salut, Potofeu !
+1 Dorooon… Dorooon…
+2 Qu'est-ce qu'il y a ? Tu as faim ?
+3 Qu'est-ce qu'il y a ? T'as faim ?
+5 Qu'est-ce que je lui donne ?<SEL1513/0/3>
+
+@ev41_4680
+0 … C'est ce que je pensais faire,\nmais je n'ai aucun objet !
+1 … C'est ce que je pensais faire,\nmais j'ai pas d'objet !
+
+@ev41_4700
+0 Allez, c'est bientôt fini !
+1 Allez, c'est bientôt fini.
+6 Tu me le donnes pour me remercier ? Merci !
+
+@ev41_4800
+0 C'était moins une… !\nUn Yo-kai qui sort de la marmite, je n'aurais jamais cru…
+1 C'était moins une… !\nUn Yo-kai qui sort de la marmite, j'en reviens pas… !
+
+@ev41_4810
+0 Cette rumeur…\nmais c'est chez moi !
+1 C'est ce qu'on appelle ne pas voir\nce qu'on a sous le nez…
+2 Faisons une [CR]recherche[C]\ndans le manoir.
+
+@ev41_4820
+0 Quand on te dit de ne pas faire un truc,\nça donne encore plus envie…
+1 Juste après avoir été prévenu,\nquelle idée !
+2 En tout cas, examinons encore\nune fois le Potofeu.

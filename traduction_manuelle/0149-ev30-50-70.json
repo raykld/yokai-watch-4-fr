@@ -1,0 +1,541 @@
+[
+  {
+    "source": "ま　まぁ～どちらも[優秀/ゆうしゅう]なのは[間違/まちが]いないですが\nどちらかというと『ワタクシ』…　でしょうね…。",
+    "french": "Eh bien, nous sommes indéniablement compétents tous les deux,\nmais s'il fallait choisir… ce serait « moi », je suppose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev30_0100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さあ[始/はじ]まりました！　[第/だい][一回/いっかい]！\nどっちの[執事/しつじ]が[好/す]っきやねん[選手権/せんしゅけん]～～～！！",
+    "french": "Et c'est parti ! Le premier grand championnat\n« Quel majordome préférez-vous ? » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev30_0100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ん？　なんか[落/お]ちてるぞ？",
+    "french": "Hm ? Il y a un truc par terre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やや！　これは…！？\nあれですよ！　[CR2][馬/うま]のマスク[C]です！！",
+    "french": "Oh ! Mais c'est… ?!\nC'est ça ! Un [CR2]masque de cheval[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "え～！？　[馬/うま]のマスクが\nなんで　こんなところに[落/お]ちてるのよ…。",
+    "french": "Quoi ?! Un masque de cheval ?\nQu'est-ce que ça fait par terre ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　[誰/だれ]かが　[置/お]いていったのか…？",
+    "french": "Hmm, quelqu'un l'a laissé là… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "このマスク…　[本物/ほんもの]の[馬/うま]の[毛/け]を[使/つか]ってる…？\nすごく[精巧/せいこう]な[作/つく]りになっているんだけど…。",
+    "french": "Ce masque… il est fait avec de vrais crins de cheval… ?\nIl est drôlement bien fabriqué…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "つ…　[作/つく]りの[問題/もんだい]なのか？",
+    "french": "C'est… c'est la fabrication, le problème ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…なぁなぁ\n<NAME_TOUMA_888>　ちょっと[被/かぶ]ってみろよ！",
+    "french": "… Dis, dis,\n<NAME_TOUMA_888>, essaie-le pour voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "え…　なんで[僕/ぼく]？",
+    "french": "Hein… Pourquoi moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>きゅんに[馬/うま]マスク！？\nお[似合/にあ]いだと[思/おも]いますよー！",
+    "french": "<NAME_TOUMA_888> avec un masque de cheval ?!\nÇa vous irait à merveille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "え～　やめときなさいよ！\nこんな[場所/ばしょ]に[落/お]ちてるモノなんて　[怪/あや]しすぎるわよ…。",
+    "french": "Ah non, arrêtez !\nUn truc qui traîne par terre dans un endroit pareil, c'est bien trop louche…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まぁまぁ！　\nちょっと[被/かぶ]ってみるだけだって！　ほらっ！",
+    "french": "Allez, allez !\nC'est juste pour essayer ! Tiens !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ちょっと…！",
+    "french": "Ah, attends… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "…ヒヒーーン！！",
+    "french": "… Hiiiiiii !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？　<NAME_TOUMA_888>…！？",
+    "french": "Hein ?! <NAME_TOUMA_888>… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ヒヒーーン！！　あ…　[足/あし]が[勝手/かって]に！！",
+    "french": "Hiiiiiii !! Mes… mes jambes bougent toutes seules !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ヒヒーーン！！",
+    "french": "Hiiiiiii !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>～　[止/と]まれ～！",
+    "french": "<NAME_TOUMA_888> !\nArrête-toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ハア…　ハア…。\nオグたち…　[止/と]めてくれて　ありがとう…。",
+    "french": "Haa… Haa…\nOg et les autres… Merci de m'avoir arrêté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うぃす～～～！\nやっと[追/お]いつきましたよ～！",
+    "french": "Yo ! Enfin, on vous a rattrapés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どうしたんですか　<NAME_TOUMA_888>くん。\n[急/きゅう]に[走/はし]り[出/だ]して　ビックリしちゃいましたよ！",
+    "french": "Qu'est-ce qui vous a pris, <NAME_TOUMA_888> ?\nVous vous êtes mis à courir d'un coup, quelle surprise !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いや…　あのマスクを[被/かぶ]ったとたん　[体/からだ]が[急/きゅう]に…。\nいったい　なんだったんだろう…。",
+    "french": "Non… Dès que j'ai mis ce masque, mon corps s'est…\nQu'est-ce que c'était, au juste…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　[謎/なぞ]のマスクですねぇ～。\nでも　おかげで　こんなに[奥/おく]まで[来/こ]れちゃいましたね。",
+    "french": "Hmmm, c'est un masque mystérieux…\nMais grâce à lui, on est arrivés jusqu'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "しかも　そのマスク…　<NAME_TOUMA_888>くんに\nジャストフィットしてましたね～。",
+    "french": "Et puis, ce masque…\nil vous allait comme un gant, <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "また[見/み]つけたら　[被/かぶ]ってみてはいかがでうぃす？",
+    "french": "Si vous en retrouvez un,\npourquoi ne pas l'essayer encore, yo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ウィスパー…　これ[結構疲/けっこうつか]れるんだよ…。",
+    "french": "Whisper…\nC'est super fatigant, tu sais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev50_4200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なるほど。\nなかなかの[実力/じつりょく]を　[持/も]っているようじゃなイカ…。",
+    "french": "Je vois.\nTu as une force non négligeable, ma parole…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]と[戦/たたか]いたくなったら　いつでも[来/く]るがいい。\nお[前/まえ]の[挑戦/ちょうせん]を[待/ま]っているぞ。",
+    "french": "Si tu as envie de m'affronter, viens quand tu veux.\nJ'attends ton défi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イカーッカッカッカ！！",
+    "french": "Ika-ka-ka-ka !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "イカにも！　[私/わたし]が\n[魔界議長/まかいぎちょう]イカカモネ・ソウカモネ。",
+    "french": "En effet ! Je suis le président du Monde Démoniaque,\nMcKraken en personne.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まさか[人間/にんげん]ごときが　[私/わたし]の[手形/てがた]を[持/も]っているとは…。\nこれは　イカんともしがたい[事態/じたい]である！",
+    "french": "Un simple humain en possession de mon Âmulette…\nVoilà une situation qui ne m'enchante guère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "その[手形/てがた]をもつ[者/もの]は　[私/わたし]と[戦/たたか]う[権利/けんり]を[得/え]るのだ。\nどうした？　[恐怖/きょうふ]で[声/こえ]も[出/で]なイカ？",
+    "french": "Quiconque possède cette Âmulette gagne le droit de m'affronter.\nEh bien ? La peur te coupe la parole ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "だが[戦/たたか]って　[私/わたし]の[魂/こん]を[集/あつ]めれば\n[魂/こん]カツで[出会/であ]うことも[夢/ゆめ]ではないぞ。",
+    "french": "Mais si tu m'affrontes et collectes mes âmes, me rencontrer\ndans l'application des âmes ne sera plus un rêve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そう[簡単/かんたん]に　[集/あつ]められるとは[思/おも]えんがな！\nイカーッカッカッカ！！",
+    "french": "Ne crois pas pour autant que tu les collecteras si facilement !\nIka-ka-ka-ka !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それでどうするのだ？　[人間/にんげん]の[子/こ]どもよ。\n[私/わたし]に[挑/いど]む[勇気/ゆうき]はあるかね？<SEL0001/0/1>",
+    "french": "Alors, que fais-tu, petit humain ?\nAs-tu le courage de me défier ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よかろう。　では[直々/じきじき]に\n[相手/あいて]をしてやろうじゃなイカ！",
+    "french": "Fort bien. Je vais donc t'affronter\nen personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[来/き]て[怖気/おじけ]づくとは　イカがなものかと…。\nふん！　まあいいだろう。",
+    "french": "Se dégonfler après être venu jusqu'ici,\nvoilà qui laisse à désirer… Hmpf ! Soit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "この[私/わたし]の[魂/こん]がほしければ　また[挑/いど]んで[来/く]るがいい。\nそれまで[桜/さくら]でも[眺/なが]めておるわ。",
+    "french": "Si tu veux mon âme, reviens me défier.\nD'ici là, je contemplerai les cerisiers.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[魂/こん]を[集/あつ]めれば\n[魂/こん]カツで[出会/であ]うことも[夢/ゆめ]ではないぞ？",
+    "french": "Si tu collectes mes âmes, me rencontrer\ndans l'application des âmes ne sera plus un rêve, tu sais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうするのだ？　[人間/にんげん]の[子/こ]どもよ。\n[私/わたし]に[挑/いど]む[勇気/ゆうき]はあるかね？<SEL0001/0/1>",
+    "french": "Alors, que fais-tu, petit humain ?\nAs-tu le courage de me défier ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]よ　よく[聞/き]くがいい。　どうやらお[前/まえ]は\n[私/わたし]と[戦/たたか]う[権利/けんり]を[持/も]っていないようだぞ？",
+    "french": "Écoute bien, humain. Il semblerait que tu\nne possèdes pas le droit de m'affronter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イカにしてこうなったのか…\n[仕方/しかた]がないから[説明/せつめい]してやろう。",
+    "french": "Comment en est-on arrivé là…\nSoit, je vais t'expliquer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[本体/ほんたい]から\n『いつもあそぶ[本体/ほんたい]』の[登録/とうろく]を[解除/かいじょ]したり…",
+    "french": "Si tu as annulé l'enregistrement de cette console\ncomme « console principale »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[権利/けんり]を[持/も]つニンテンドーアカウントを\n[削除/さくじょ]してしまうと　[権利/けんり]を[確認/かくにん]できないのだ。",
+    "french": "ou si tu as supprimé le compte Nintendo qui possède ce droit,\nil est impossible de vérifier le droit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そして　この[本体/ほんたい]が\n『いつもあそぶ[本体/ほんたい]』じゃない[場合/ばあい]…",
+    "french": "Et si cette console\nn'est pas ta « console principale »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[権利/けんり]を[持/も]つニンテンドーアカウントなら\n[権利/けんり]を[確認/かくにん]できるはずだ。",
+    "french": "le droit peut être vérifié avec\nle compte Nintendo qui le possède.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[権利/けんり]は　こやぎ[郵便/ゆうびん]アプリの\n『お[届/とど]けもの[受取/うけと]り』で[確認/かくにん]できる。　[理解/りかい]したかね？",
+    "french": "Ce droit se vérifie dans l'application Mail,\nrubrique « Cadeaux ». As-tu compris ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[権利/けんり]を[確認/かくにん]できる[状態/じょうたい]にしてから　[来/く]るがいい。\nそれまではお[預/あず]けということだ。　イカーッカッカ！",
+    "french": "Reviens quand ton droit pourra être vérifié.\nJusque-là, l'affaire est en suspens. Ika-ka-ka !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev70_4630.cfg.bin",
+        7
+      ]
+    ]
+  }
+]

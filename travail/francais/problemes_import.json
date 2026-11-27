@@ -1,0 +1,12 @@
+[
+  {
+    "file": "event/ev01_7500.cfg.bin",
+    "kind": "patch_rejected",
+    "error": "corpus_fr.py: warning: file corrupted (got string offset outside strings block) [\"C:\\Users\\rayan\\Documents\\ChatGPT\\traduction yokaiwatch 4 fr\\sources\\romfs\\data\\common\\text\\ja\\event\\ev01_7500.cfg.bin\"]\n"
+  },
+  {
+    "file": "event/ev20_4810.cfg.bin",
+    "kind": "patch_rejected",
+    "error": "corpus_fr.py: warning: file corrupted (got string offset outside strings block) [\"C:\\Users\\rayan\\Documents\\ChatGPT\\traduction yokaiwatch 4 fr\\sources\\romfs\\data\\common\\text\\ja\\event\\ev20_4810.cfg.bin\"]\n"
+  }
+]

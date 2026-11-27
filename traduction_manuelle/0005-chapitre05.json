@@ -1,0 +1,1348 @@
+[
+  {
+    "source": "なに　このトビラ…？\nこんなのあったっけ。",
+    "french": "C'est quoi, cette porte… ?\nElle était déjà là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くんくん…。",
+    "french": "Snif, snif…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　[間違/まちが]いないダニ！\nイナホは[絶対/ぜったい]に　この[中/なか]にいるダニ！！",
+    "french": "Oui, aucun doute !\nAriane est forcément là-dedans !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "くんくん…？",
+    "french": "Snif, snif… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "オレっちには　ぜんぜん[分/わ]からないニャン。\n[ＵＳＡ/うさ]ピョン　なかなかやるニャンね～。",
+    "french": "Moi, je ne sens rien du tout, miaou.\nTu te débrouilles drôlement bien, Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えっへんダニ！\nイナホのことなら　だいたい[分/わ]かるダニ！",
+    "french": "Hé hé !\nQuand il s'agit d'Ariane, je sais presque tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "このトビラの[先/さき]に…\nあいつらのアジトが　あるのかな。",
+    "french": "Leur repaire se trouve peut-être…\nde l'autre côté de cette porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "わからないけど…　[気/き]を[引/ひ]きしめて[進/すす]みましょ！\n[早/はや]く　イナホちゃんを[助/たす]けださなくちゃ…！",
+    "french": "On ne sait pas… Mais restons sur nos gardes !\nIl faut vite délivrer Ariane… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]！\n[姫/ひめ]をお[連/つ]れしました。",
+    "french": "Seigneur Sodartha !\nJe vous ai amené la princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うへっ！？\nこ…　ここドコ…！？",
+    "french": "Hein ?!\nOù… Où suis-je… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はっ…！　この[展開/てんかい]は！！",
+    "french": "Ah… ! Ce rebondissement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "とらわれのプリンセスが\n[悪/わる]い[魔法使/まほうつか]いのアジトに[連/つ]れ[去/さ]られた[的/てき]な…！？",
+    "french": "La princesse captive, emmenée\ndans le repaire d'un sorcier maléfique… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "これは　[魔法使/まほうつか]いというより　[魔族/まぞく]…！",
+    "french": "Enfin, plutôt un démon qu'un sorcier… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…　[闇/やみ]の[魔族/まぞく]も\nプリンセスの『チカラ』をねらってるのね…！",
+    "french": "Je comprends… Les démons des ténèbres convoitent eux aussi\nle « pouvoir » de la princesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…フクロウ。",
+    "french": "… Owl.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "はい！　この[少女/しょうじょ]は[妖怪/ようかい]を[従/したが]え\n[手足/てあし]のように　[自由自在/じゆうじざい]に[操/あやつ]っておりました！",
+    "french": "Oui ! Cette jeune fille commandait aux Yo-kai\net les dirigeait à sa guise !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あの[連中/れんちゅう]のように　[妖怪/ようかい]ウォッチを\n[持/も]っていないにもかかわらず…！",
+    "french": "Alors qu'elle ne porte même pas de Yo-kai Watch,\ncontrairement aux autres… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "まさに　その[力/ちから]こそ！\n[姫/ひめ]であることの[証明/しょうめい]となるでしょう！",
+    "french": "Ce pouvoir constitue justement\nla preuve qu'elle est bien la princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…その[女/おんな]が[従/したが]えていた[妖怪/ようかい]とやらは　どこにいる？",
+    "french": "… Et où sont donc les Yo-kai qui lui obéissaient ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "えっ？",
+    "french": "Hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        11
+      ],
+      [
+        "event/ev25_6600.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "いなければ　[証明/しょうめい]にならない。\nお[前/まえ]の[見間違/みまちが]いという[可能性/かのうせい]だってあるだろう？",
+    "french": "Sans eux, cela ne prouve rien.\nTu as très bien pu te tromper, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]…　あなたという[人/ひと]は\nいつも[私/わたし]のことを[見/み]くびって…！",
+    "french": "Yoros… Vous passez votre temps\nà me prendre de haut… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　そいつが[本物/ほんもの]かどうかは\nこれが[証明/しょうめい]してくれるだろう。",
+    "french": "Enfin, nous saurons bien\nsi c'est elle grâce à ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それは…　[古/いにしえ]の[世界樹/せかいじゅ]の[枝/えだ]…？\nまさか…！　あなたたちが[奪/うば]ったのね…！！",
+    "french": "C'est… Une branche de l'Arbre-Monde ancestral… ?\nNe me dites pas… Que c'est vous qui l'avez volée… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[違/ちが]う。",
+    "french": "Ce n'est pas elle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "そんな…！\n[反応/はんのう]が…　ない…！？",
+    "french": "Non… !\nIl ne… réagit pas… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "はぁ…　[世界/せかい]を[超/こ]えてまで[追/お]ってきて\nとんだハズレを[引/ひ]いたもんだな　フクロウ？",
+    "french": "Pfff… Tu m'as suivi jusque dans un autre monde\npour me ramener la mauvaise personne, Owl ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "まっ　[待/ま]ってください！\nこんなはずは…！！",
+    "french": "At… Attendez !\nCe n'est pas possible… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "くどいぞ。",
+    "french": "Assez insisté.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "この[状況/じょうきょう]は　[悪/あく]のイケメン[幹部/かんぶ]たちが\nワタシをめぐって…！？",
+    "french": "Serait-ce… De beaux lieutenants maléfiques\nqui se disputent pour moi… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "やーーめーーてーー！\nワタシのためにあらそわないでーー！！",
+    "french": "Arrêteeeez !\nNe vous battez pas pour moiii !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ…\nこんな[奇天烈/きてれつ]な[女/おんな]が　[姫/ひめ]だと[思/おも]うのか？",
+    "french": "Owl… Tu crois vraiment\nqu'une fille aussi extravagante pourrait être la princesse ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ぐっ…　おっしゃる[通/とお]り…　です…。",
+    "french": "Gnh… Vous avez… raison…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[最初/さいしょ]から　お[前/まえ]には[何/なに]も[期待/きたい]していなかったよ。\nわざわざお[前/まえ]を　この[手/て]で[消/け]すのも　わずらわしい…。",
+    "french": "Je n'ai jamais rien attendu de toi.\nMême t'éliminer de mes mains serait une corvée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[勝手/かって]に[消/き]えろ。\nそしてもう[二度/にど]と　オレの[目/め]の[前/まえ]に[現/あらわ]れるな。",
+    "french": "Disparais de toi-même.\nEt ne te montre plus jamais devant moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "…ほへ？　[行/い]っちゃった？？",
+    "french": "… Hein ? Il est parti ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "え～…　もっとワタシのために\nあらそってくれていいのに…。",
+    "french": "Oh… Vous pouviez continuer\nà vous battre pour moi, pourtant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]…　[私/わたし]は…　[今度/こんど]こそはと…。",
+    "french": "Seigneur Sodartha… Moi… Je pensais que, cette fois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "どうして…　こんな……。",
+    "french": "Pourquoi… Comment est-ce possible… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "まだ……\n……きでは……ない……。",
+    "french": "Pas encore…\n… le moment… pas encore…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "ひえぇぇ～～～！！\nな　なんか[出/で]たっ！！？",
+    "french": "Aaaah !\nUn… Un truc est apparu ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "まだ…　[終/お]わる…\nときでは…　ない…。",
+    "french": "Ce n'est pas encore…\nle moment… d'en finir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[終/お]わり…　いや…　[終/お]わりでしょう…　もう…。",
+    "french": "En finir… Mais… C'est déjà fini… Tout est fini…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "こんな…　ところでは…　[終/お]われない…\n[黒/くろ]い[怨念/おんねん]と…　なろうとも…　なすべき…　ことを…。",
+    "french": "Cela ne peut… s'arrêter ici…\nMême changé… en sombre rancœur… accomplir… mon devoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "なすべき…　こと…！\n[姫/ひめ]っ…　[姫/ひめ]を……！　[我/わ]が[主/あるじ]にっ……！！",
+    "french": "Mon… devoir… !\nLa princesse… La princesse… ! Pour mon maître… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！　なになになに！？\n[何/なに]が[起/お]きちゃってるんです！？",
+    "french": "Hein ?! Quoi, quoi, quoi ?!\nQu'est-ce qui se passe ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は……ッ！",
+    "french": "Je… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "イナホがいたダニ！！\nやっとイナホ[発見/はっけん]ダニ～～！！",
+    "french": "Ariane est là !\nOn l'a enfin retrouvée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "あっ　[ＵＳＡ/うさ]ピョン！　みんな！\nやっほ～！！",
+    "french": "Oh, Usapyon ! Tout le monde !\nCoucou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　[助/たす]けるダニーーーーー！",
+    "french": "J'arrive à ta rescousse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "イナホさんから[離/はな]れろ！",
+    "french": "Éloigne-toi d'Ariane !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]さえ…　いれば……　[私/わたし]は……　[主/あるじ]に……！",
+    "french": "Si j'ai… la princesse… alors… mon maître… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョン！？",
+    "french": "Usapyon ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "なにするダニ！　[離/はな]せダニ！\nミーは[姫/ひめ]じゃないダニー！",
+    "french": "Qu'est-ce que tu fais ?! Lâche-moi !\nJe suis pas la princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[隠/かく]しているのでしょう……　[本当/ほんとう]の[姫/ひめ]を……！\n[居場所/いばしょ]を……　[教/おし]えなさい……！",
+    "french": "Vous la cachez… La véritable princesse… !\nDites-moi… où elle est… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]はまだ…　あの[世界/せかい]に……　いるはず…！\n[戻/もど]らねば……　[今度/こんど]こそ…　[姫/ひめ]をッ！",
+    "french": "La princesse doit encore… être dans cet autre monde… !\nIl faut y retourner… Cette fois… Je la trouverai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョーーーン！？",
+    "french": "USAPYOOON ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "な…　なんということでしょう！？\n[今度/こんど]は　[ＵＳＡ/うさ]ピョンがさらわれてしまうとは！！",
+    "french": "Mais… Quelle catastrophe !\nC'est maintenant Usapyon qui se fait enlever !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "なるほど　なるほど…\nだいたい[分/わ]かりました。",
+    "french": "Je vois, je vois…\nJ'ai compris l'essentiel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "つまりワタシは　とらわれヒロイン[枠/わく]から\n[救出/きゅうしゅつ]ヒーロー[枠/わく]に　クラスチェンジですね！",
+    "french": "Je passe donc de la classe « héroïne captive »\nà la classe « héroïne à la rescousse » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョンはゼッタイに　ワタシが[助/たす]けます！！\nフクロウっていう[妖怪/ようかい]を　[追/お]いかけましょう！",
+    "french": "C'est moi qui sauverai Usapyon, c'est décidé !\nPoursuivons ce Yo-kai, Owl !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "でも　イナホちゃんには[危/あぶ]ないよ…！\nせっかく[助/たす]かったんだし　ここは[私/わたし]たちにまかせ…",
+    "french": "Mais c'est dangereux, Ariane… !\nOn vient à peine de te délivrer. Laisse-nous nous en…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "フッフッフ…　[実/じつ]はですね！\nつかまっている[間/あいだ]に　ひらめいた[案/あん]があるんです！",
+    "french": "Hé hé hé… Justement !\nJ'ai eu une idée pendant ma captivité !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "ヨカネット[通販/つうはん]を[使/つか]った　スペシャルサポートです！\nこれなら　ウォッチがなくてもお[手伝/てつだ]いできますよっ！",
+    "french": "Je peux vous aider grâce aux achats sur YokaNet !\nMême sans Watch, je pourrai vous donner un coup de main !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "ヨカネット[通販/つうはん]…！？",
+    "french": "Les achats sur YokaNet… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "バトル[中/ちゅう]に　いろんな[妖怪/ようかい]アイテムを[注文/ちゅうもん]するんです！\nそしたら『どろ～ん』で[届/とど]けてくれるハズですよっ！",
+    "french": "Je commanderai des objets Yo-kai pendant les combats !\nEt un « drone » devrait nous les livrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "すごい！！\nそういうのができるなら　[助/たす]かるかも！",
+    "french": "Génial !\nSi ça marche, ça nous sera vraiment utile !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "ですです！　ウォッチがなくても　お[役/やく]に[立/た]てます！\nワタシをぜひぜひ　お[仲間/なかま]にっ！！",
+    "french": "Exactement ! Même sans Watch, je peux vous aider !\nAlors prenez-moi avec vous, s'il vous plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "うん　[分/わ]かった！\nみんなで[ＵＳＡ/うさ]ピョンを[助/たす]けよう！",
+    "french": "D'accord !\nOn va tous sauver Usapyon ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "さっすが<NAME_KETA_8888>さん　[話/はなし]が[早/はや]い～！\nってことで…！",
+    "french": "Je savais que tu comprendrais, <NAME_KETA_8888> !\nAlors… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0141_01]\n[未空/みそら]イナホが　[仲間/なかま]になった！！",
+    "french": "[$gaiji_c0141_01]\nAriane Célestin rejoint votre équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "あははっ。\nあらためてよろしくね　イナホちゃん。",
+    "french": "Ah ah !\nBienvenue parmi nous, Ariane.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "みなさん！　フクロウは[CR2]<NAME_KETA_8888>くんの[世界/せかい][C]に\n[戻/もど]ったみたいですよ！　[急/いそ]ぎましょう！",
+    "french": "Tout le monde ! Owl semble être retourné dans\n[CR2]le monde de <NAME_KETA_8888>[C] ! Dépêchons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ってろ　[悪魔妖怪/あくまようかい]フクロウ…！\n[絶対/ぜったい]に[ＵＳＡ/うさ]ピョンを　[取/と]り[返/かえ]してやる～～！",
+    "french": "Attends un peu, Owl, démon maléfique… !\nJe récupérerai Usapyon, quoi qu'il arrive !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1500.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "ほ～！　トビラを[通/とお]るってこんなカンジですか～！\nムズがゆいというか　コソばゆいというか…！\n",
+    "french": "Ooooh ! Voilà ce que ça fait de traverser la porte !\nÇa démange un peu… Ou plutôt, ça chatouille… !\n",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれ？　なんか…\n[神社/じんじゃ]のほう　さわがしくない？",
+    "french": "Tiens…\nIl n'y a pas de l'agitation du côté du sanctuaire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　もしかしてフクロウが…！？",
+    "french": "Hein ?! Ce serait encore Owl… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あああっ！　あれはっ…！\n[土蜘蛛/つちぐも]と[大/おお]ガマの　おふたりじゃないですか！",
+    "french": "Oh ! Mais ce sont…\nArachnus et Crapop en personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "オロチとキュウビもいる…。\n[何/なに]かあったのかな？",
+    "french": "Octorgone et Kyubi sont là aussi…\nIl s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あれ？　みんな[知/し]ってるの？",
+    "french": "Ah bon ? Vous les connaissez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ええ　[妖魔界/ようまかい]の[大物妖怪/おおものようかい]たちですから！\nかつて　[私/わたくし]たちとも[一緒/いっしょ]に[戦/たたか]った[仲/なか]でうぃっす！",
+    "french": "Bien sûr ! Ce sont de grands noms du monde des Yo-kai !\nNous avons même combattu à leurs côtés autrefois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "でも　[元祖/がんそ]と[本家/ほんけ]の　おエライさんが[集/あつ]まるなんて\nタダゴトじゃない[雰囲気/ふんいき]を[感/かん]じますよ～！！",
+    "french": "Mais si les chefs des Esprits farceurs et des Fantômes bouffis\nse réunissent, c'est que la situation doit être sérieuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "やはり　フクロウが[事件/じけん]を[起/お]こしてしまったのかも…！\nお[話/はなし]を[聞/き]いてみましょう！",
+    "french": "Owl a peut-être déjà provoqué un nouvel incident… !\nAllons leur parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "む…？　お[主/ぬし]たちは…！",
+    "french": "Hmm… ? Vous voilà… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よう　<NAME_KETA_8888>\nおまえらも　この[異常事態/いじょうじたい]に[気/き]づいたのか？",
+    "french": "Salut, <NAME_KETA_8888>.\nVous aussi, vous avez remarqué ce qui se passe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[異常事態/いじょうじたい]…！？\nもしかして　フクロウに[会/あ]ったの！？",
+    "french": "Ce qui se passe… ?!\nVous avez croisé Owl ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たち　[顔/かお]にお[面/めん]をつけてる　[背/せ]の[高/たか]い[妖怪/ようかい]を\nさがしているんですけれど…！",
+    "french": "Nous cherchons un grand Yo-kai\nqui porte un masque sur le visage… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そのような[妖怪/ようかい]には　[心当/こころあ]たりがないな。",
+    "french": "Je ne vois pas de quel Yo-kai il s'agit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…。",
+    "french": "Ah, d'accord…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[吾輩/わがはい]たちが[集/あつ]まっているのは\n[未来/みらい]からきたという[妖怪/ようかい]についてだ。",
+    "french": "Nous sommes réunis pour parler\ndes Yo-kai qui seraient venus du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あちこちで[騒/さわ]ぎをおこしやがって！\nオレたちでもいくつか　[手/て]を[回/まわ]したんだけどよ。",
+    "french": "Ils sèment la pagaille partout !\nOn a essayé d'intervenir de notre côté, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "このままじゃ　ラチがあかねぇってことで\n[CR2][妖怪集会/ようかいしゅうかい][C]をひらくことになったんだ！",
+    "french": "Comme ça ne menait à rien,\non a décidé d'organiser une [CR2]assemblée des Yo-kai[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]…[集会/しゅうかい]…？",
+    "french": "Une assemblée… des Yo-kai… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[妖怪側/ようかいがわ]からも　[提案/ていあん]があったのだ。\n[今回/こんかい]の[件/けん]は　[話/はな]し[合/あ]いで[解決/かいけつ]しよう　とな。",
+    "french": "Les Yo-kai du futur nous l'ont aussi proposé.\nIls souhaitent régler cette affaire par la discussion.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　トビラを[開/ひら]きっぱなしにした[犯人/はんにん]かな…。\nでも　[話/はな]し[合/あ]いで[解決/かいけつ]できるの？",
+    "french": "Ce sont peut-être eux qui ont laissé la porte ouverte…\nMais vous pensez vraiment régler ça en discutant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ　オレだって[本家/ほんけ]の[大将/たいしょう]だ。\n[戦/たたか]うだけが　[取/と]り[柄/え]じゃないんだぜ？",
+    "french": "Hé, je suis quand même le chef des Fantômes bouffis !\nJe ne sais pas seulement me battre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "とはいえ　[相手/あいて]の[出方/でかた]によっては\nこちらも　それなりの[対応/たいおう]をさせてもらう。",
+    "french": "Cela dit, selon l'attitude de nos interlocuteurs,\nnous saurons prendre les mesures qui s'imposent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]　あばれてねぇからな～！\n[体/からだ]がなまっちまってなぁ～！",
+    "french": "Ça fait un bail que je me suis pas défoulé !\nJe commence à rouiller !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "これだから　ケンカ[好/ず]きの[輩/やから]は…。",
+    "french": "Voilà bien un raisonnement de bagarreur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　[最初/さいしょ]はおまえの[方/ほう]が\nなぐりこみに[行/い]く[気/き]マンマンだったじゃねぇか！",
+    "french": "Hé ! Au début, c'est toi qui voulais\nleur rentrer dedans sans discuter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとちょっと！\nふたりがケンカしないでよ！",
+    "french": "Oh, une seconde !\nNe vous disputez pas tous les deux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "フン　この[程度/ていど]　ケンカに[入/はい]らん。",
+    "french": "Hmpf. Tu appelles ça une dispute ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[騒/さわ]ぎがおさまるまで　\nオレとこいつは　[協力関係/きょうりょくかんけい]ってやつだからな。",
+    "french": "Lui et moi, on coopère\njusqu'à ce que cette histoire soit réglée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あくまで　[一時的/いちじてき]に　だ。",
+    "french": "Une alliance strictement temporaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "フンッ！",
+    "french": "Hmpf !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　[先/さき]にこっちが\nケンカになりそうね…。",
+    "french": "J'ai quand même l'impression qu'ils vont\nse battre avant même de rencontrer les autres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "おまえらは　[首/くび]をつっこまなくていいからな。\n[CR2][真夜中/まよなか]の[河川敷/かせんじき][C]には　[近/ちか]づくんじゃねぇぞ！",
+    "french": "Vous, ne vous mêlez pas de ça.\nN'approchez pas des [CR2]berges à minuit[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "うむ。\n[吾輩/わがはい]たちにまかせて　[帰/かえ]るがいい。",
+    "french": "Exactement.\nLaissez-nous faire et rentrez chez vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　あのおふたりが[出/で]たとしても\nさらなるトラブルの[予感/よかん]しかないですねぇ～。",
+    "french": "Hmm… Même avec ces deux-là,\nje sens surtout venir de nouveaux ennuis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "それに　フクロウのことも\n[見/み]かけていないみたいだったし…。",
+    "french": "Et ils ne semblent pas\navoir aperçu Owl non plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　[夜/よる]の[集会/しゅうかい]にくる[妖怪/ようかい]のだれかが\nフクロウを[見/み]てるかも…！",
+    "french": "Oh ! Un des Yo-kai qui viendront ce soir\na peut-être vu Owl… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[首/くび]をつっこむなって[言/い]われたけれど…\n[様子/ようす]を[見/み]てみるのはアリかもね。",
+    "french": "Ils nous ont dit de ne pas nous en mêler…\nMais on pourrait peut-être jeter un coup d'œil.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "え～！？　そんなの[待/ま]ってられませんよ！\nこうしている[間/あいだ]にも　[ＵＳＡ/うさ]ピョンが～…！",
+    "french": "Quoi ?! On ne peut pas attendre jusque-là !\nPendant ce temps, Usapyon risque de… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "…とはいえ　[未来/みらい]のエージェントとしては\nさらなるトラブル[発生/はっせい]は[見/み]のがせない！　ですよね！？",
+    "french": "… Mais en tant qu'agents du futur,\nvous ne pouvez pas laisser d'autres ennuis éclater ! Pas vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "え！？　そ　そうね…。",
+    "french": "Hein ?! Euh… Oui, c'est vrai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ではっ！\nこういうときは　[別行動/べつこうどう]で[任務/にんむ]を[進/すす]めましょう！",
+    "french": "Alors !\nSéparons-nous pour mener nos missions !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョン[捜索任務/そうさくにんむ]は　このワタシが！\nみなさんは　[妖怪/ようかい]の[集会/しゅうかい]とやらの[潜入任務/せんにゅうにんむ]を！",
+    "french": "Je me charge de retrouver Usapyon !\nEt vous, infiltrez cette assemblée des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "わかった…　でも[無茶/むちゃ]はしないでね。",
+    "french": "D'accord… Mais ne prends pas de risques inutiles.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "はい！　[ＵＳＡ/うさ]ピョンのことなら　おまかせを！\nゼッタイに[見/み]つけ[出/だ]しますから！",
+    "french": "Oui ! Pour Usapyon, vous pouvez compter sur moi !\nJe le retrouverai, c'est certain !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ゼッタイに！！！",
+    "french": "C'est certain !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[我々/われわれ]は\n[妖怪/ようかい][集会/しゅうかい]のほうへ　[向/む]かうとしましょうか！",
+    "french": "Quant à nous,\npréparons-nous à rejoindre l'assemblée des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][真夜中/まよなか]の[河川敷/かせんじき][C]です！\nバレないように　そ～っとのぞきましょう！",
+    "french": "Rendez-vous sur les [CR2]berges à minuit[C] !\nNous observerons discrètement, sans nous faire repérer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_1650.cfg.bin",
+        38
+      ]
+    ]
+  }
+]

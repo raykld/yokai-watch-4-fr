@@ -1,0 +1,442 @@
+[
+  {
+    "source": "おっきい[土俵/どひょう]ー！　ねえ\n[外/そと]に[出/で]ちゃったらどうなるの？",
+    "french": "Il est énorme, ce ring ! Dis,\nqu'est-ce qui se passe si on en sort ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]ちるよ！\n[真/ま]っ[逆/さか]さまに！",
+    "french": "On tombe !\nLa tête la première !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6860.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら…　アイツも\n[苦/くる]しんでたのかもな。",
+    "french": "Peut-être que… elle aussi,\nelle souffrait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6870.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん…\nでもこれで[解決/かいけつ]だね！",
+    "french": "Oui…\nmais maintenant, c'est réglé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6870.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さーて！　[他/ほか]のとこも\n[見/み]にいこう！",
+    "french": "Bon ! Allons voir\nailleurs aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6870.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うっ…！　こっちにまで\nにおってきた…！",
+    "french": "Beurk… ! Ça sent\njusqu'ici… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6880.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イツキ！　[妖術/ようじゅつ]でニオイを\nふきとばして！",
+    "french": "Daniel ! Chasse l'odeur\navec ta magie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6880.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレの[技/わざ]を　そんなことに\n[使/つか]わせるなよ…。",
+    "french": "Ne me fais pas utiliser\nmes techniques pour ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6880.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "まさか　あのときの[山姥/やまんば]と\n[会/あ]うなんてな。",
+    "french": "Je ne pensais pas revoir\nla Babouchka de ce jour-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6885.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あのときの…　\nあれは　[怖/こわ]すぎたかな…。",
+    "french": "Ce jour-là…\nc'était peut-être trop effrayant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6885.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あのときか…\nオレ　たまに[夢/ゆめ]に[見/み]るよ…。",
+    "french": "Ce jour-là…\nil m'arrive d'en rêver…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6885.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ここで<NAME_SHIN_8888>と\nイツキが　[相撲/すもう]を[取/と]ったんだね！",
+    "french": "C'est ici que <NAME_SHIN_8888>\net Daniel ont fait du sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6890.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうだよ！　あの[大一番/おおいちばん]\n[見/み]せてやりたかったな～！",
+    "french": "Oui ! J'aurais voulu te montrer\nce grand combat~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6890.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ　あの[一戦/いっせん]は\n[特/とく]にアツい　[名勝負/めいしょうぶ]だったぜ。",
+    "french": "Oui, ce combat était\nun duel particulièrement brûlant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6890.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～　[遠/とお]い[未来/みらい]は\nこんな[風/ふう]になるんだね～。",
+    "french": "Waouh~, le futur lointain\nva ressembler à ça~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレたちの[町/まち]がこうなるなんて\nちょっと　[信/しん]じられないよね。",
+    "french": "Notre ville va devenir comme ça,\nc'est un peu dur à croire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]のみんなも\n[今日/きょう]は　お[休/やす]みなんだね！",
+    "french": "Les détectives aussi\nsont en congé aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6910.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[休/やす]みの[日/ひ]も　いっしょなんて\n[本当/ほんとう]に　[仲/なか]がいいんだな～。",
+    "french": "Rester ensemble même les jours de congé,\nils s'entendent vraiment bien~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6910.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まあ　[今/いま]のオレたちも\nそんな[感/かん]じだけどな。",
+    "french": "Bah, nous aussi,\non est un peu comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6910.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "え～　なにこの[子/こ]　カワイイ！\n[持/も]って[帰/かえ]りたーい！",
+    "french": "Oh~, il est trop mignon, lui !\nJe veux le ramener à la maison !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6920.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　オレって[古/ふる]くさいの…？",
+    "french": "Dis, je suis démodé… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6920.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まあ　<NAME_SHIN_8888>…\n[子/こ]どもの[言/い]うことだからな…。",
+    "french": "Bah, <NAME_SHIN_8888>…\nc'est ce que disent les enfants…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6920.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オレ　おじさんなの…？",
+    "french": "Je suis un vieux… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6920.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん…　ありがとう！\n[私/わたし]　もっとがんばる！",
+    "french": "Mamie… merci !\nJe vais faire encore plus d'efforts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6925.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうだね。　あの[修行/しゅぎょう]は\nもうイヤだけど…！",
+    "french": "C'est vrai. Même si cet entraînement,\nje n'en veux plus jamais… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6925.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あの[修行/しゅぎょう]ってなんだ…？",
+    "french": "C'était quoi, cet entraînement… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6925.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]たことないものばっかり！\n[私/わたし]たちの[町/まち]が　こうなるんだ！",
+    "french": "Il n'y a que des choses que je n'ai jamais vues !\nNotre ville va devenir comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6930.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！　なんか\nすっげー[楽/たの]しみだよなぁ！",
+    "french": "Ouais ! J'ai\ntrop hâte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6930.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　こうなる[頃/ころ]には\nお[前/まえ]たちも　[立派/りっぱ]な[大人/おとな]だな。",
+    "french": "Hmph… quand ce sera comme ça,\nvous serez de vrais adultes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6930.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こっちには[用/よう]はないかな。\n[他/ほか]の[場所/ばしょ]を　まわってみよう。",
+    "french": "Je n'ai rien à faire par ici.\nAllons voir d'autres endroits.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6940.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タエたちもいるし\n[今/いま]は　[休/やす]む[必要/ひつよう]はないかな。",
+    "french": "Colette et les autres sont là,\npas besoin de se reposer pour l'instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[戻/もど]ったか。　よろこべ！\nお[前/まえ]らにベリーグッドな　ニュースが[届/とど]いたぞ！",
+    "french": "Oh, vous voilà. Réjouissez-vous !\nUne nouvelle very good est arrivée pour vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "メインミッションを　ひと[通/とお]りクリアしたことで\nバスターズ[協会/きょうかい]が　お[前/まえ]らの[実力/じつりょく]を[認/みと]めたらしい！",
+    "french": "Maintenant que vous avez terminé toutes les missions principales,\nl'association des Blasters a reconnu votre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんと！　[今/いま]までとは　ひと[味/あじ]もふた[味/あじ]もちがう\n[新/あら]たなミッションを　[受/う]けられるようになったぞ！！",
+    "french": "Et figurez-vous ! Vous pouvez désormais accepter de nouvelles missions\nqui n'ont rien à voir avec celles d'avant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "とりあえず　おめでと。\nま　こっからが[本番/ほんばん]だけどね。",
+    "french": "Bon, félicitations.\nMais c'est maintenant que ça commence vraiment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "しかも！　これからはメインだけじゃなく　どんな\nミッションでも　バスターズランクは[上/あ]がっていくぞ！",
+    "french": "Et en plus ! Désormais, pas seulement les missions principales :\nn'importe quelle mission fera monter votre rang de Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ミッションを[何度/なんど]もクリアして\nガンガン　バスターズランクを[上/あ]げてこい！",
+    "french": "Terminez les missions encore et encore\net faites grimper votre rang de Blasters à toute vitesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "じゃ　これからもよろしくね。\nがんばったら　[何/なに]かごほうびもあるかもだし。",
+    "french": "Bref, on compte sur vous.\nSi vous faites des efforts, il y aura peut-être une récompense.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]から[解/と]き[放/はな]たれた　[無法者/むほうもの][妖怪/ようかい]たちは\nいつまた[各地/かくち]で　[悪/わる]さをはじめるかわからん！",
+    "french": "Les Yo-kai hors-la-loi libérés des Enfers\npeuvent recommencer leurs méfaits n'importe où, à tout moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[力/ちから]を[磨/みが]いて　お[前/まえ]らが[町/まち]の[平和/へいわ]を[守/まも]るんだ！\nいくぞ！　[ＧＯ/ゴー]！　バスターズ！",
+    "french": "Perfectionnez votre force et protégez la paix de la ville !\nC'est parti ! GO ! Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7000.cfg.bin",
+        8
+      ]
+    ]
+  }
+]

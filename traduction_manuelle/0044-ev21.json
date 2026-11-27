@@ -1,0 +1,1322 @@
+[
+  {
+    "source": "いらっしゃい。\nよく[来/き]たねぇ。",
+    "french": "Bienvenue.\nC'est gentil de passer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いきなり　すみません…\n[駄菓子屋/だがしや]さんの[昔/むかし]の[恋/こい]バナを[聞/き]かせてください！",
+    "french": "Pardon de débarquer comme ça…\nVous voulez bien nous raconter votre histoire d'amour d'autrefois ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いきなり　すみません…\n[駄菓子屋/だがしや]さんの[昔/むかし]の[恋/こい]バナを[聞/き]かせてください。",
+    "french": "Pardon de débarquer comme ça…\nVous voulez bien nous raconter votre histoire d'amour d'autrefois ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[恋/こい]バナ？　ああ　[恋/こい]のお[話/はなし]ってことかい？\nうふふ　[若/わか]い[子/こ]は[元気/げんき]ねぇ。",
+    "french": "Mon histoire d'amour ? Ah, une histoire romantique, c'est ça ?\nHi hi, les jeunes sont pleins d'énergie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　[私/わたし]とじいさまの\n[出会/であ]いの[話/はなし]でもしようかね。",
+    "french": "Alors je vais vous raconter\ncomment j'ai rencontré mon mari.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…[私/わたし]が[子/こ]どものころ　[片思/かたおも]いをしていた\n[年上/としうえ]の[男/おとこ]の[人/ひと]がいてね。",
+    "french": "… Quand j'étais petite, j'étais amoureuse\nd'un garçon plus âgé que moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "その[人/ひと]が　[遠/とお]くの[町/まち]に[引/ひ]っ[越/こ]すことになって。\n[私/わたし]　[勢/いきお]いで[告白/こくはく]をしてしまったのよ。",
+    "french": "Il devait déménager dans une ville lointaine.\nSur un coup de tête, je lui ai avoué mes sentiments.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "その[時/とき]のお[返事/へんじ]がねぇ…",
+    "french": "Et sa réponse, ce jour-là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "「オレは[必/かなら]ず[戻/もど]ってくる　その[時/とき]に\nお[前/まえ]の[気持/きも]ちが[変/か]わっていなかったら[結婚/けっこん]だ」って。",
+    "french": "« Je reviendrai, c'est sûr. Si à ce moment-là\ntes sentiments n'ont pas changé, on se mariera. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "１０[年/ねん][後/ご]に　[本当/ほんとう]に[戻/もど]ってきてくれてねぇ。\nじいさまとは　それからの[付/つ]き[合/あ]いなの。",
+    "french": "Dix ans plus tard, il est vraiment revenu.\nEt depuis, nous ne nous sommes plus quittés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "よかった…　ちゃんと[約束/やくそく]を[守/まも]ってくれたんだね…！",
+    "french": "Ouf… Il a bien tenu sa promesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よかった…　ちゃんと[約束/やくそく]を[守/まも]ってくれたんだ…！",
+    "french": "Ouf… Il a bien tenu sa promesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よかった…　ちゃんと[約束/やくそく]を[守/まも]ってくれたんだな…！",
+    "french": "Ouf… Il a bien tenu sa promesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おや　そういえば…。",
+    "french": "Oh, au fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が　じいさまに[告白/こくはく]する[時/とき]\n[応援/おうえん]してくれた[人/ひと]がいたんだけれど…",
+    "french": "Quand j'ai avoué mes sentiments à mon mari,\nquelqu'un m'avait encouragée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]さん\nその[人/ひと]の[顔/かお]に[似/に]ているわねぇ。",
+    "french": "Tu ressembles beaucoup\nà cette personne, toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？\nひ　[人違/ひとちが]いじゃないかな～？",
+    "french": "Hein ?!\nV… Vous devez confondre, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？\nひ　[人違/ひとちが]いだと[思/おも]います…！",
+    "french": "Hein ?!\nV… Vous devez confondre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？\nひ　[人違/ひとちが]いじゃないかな…？",
+    "french": "Hein ?!\nV… Vous devez confondre, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うふふ　そりゃそうよね。\nすまないねぇ。",
+    "french": "Hi hi, bien sûr.\nExcuse-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_0650.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うぜーし！　カンチ マジありえねーよ！\n[大人/おとな]の[味/あじ]ってやつが　わかんねーのか？",
+    "french": "T'es lourd ! Matt, c'est n'importe quoi !\nTu comprends rien au goût des grands, ou quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふんっ！　なにムキになってるの？\nワサビ[食/た]べすぎて　ピリピリしてるんじゃない？",
+    "french": "Pfff ! Pourquoi tu t'énerves ?\nT'as mangé trop de wasabi, ça te pique ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっ…　ケンカ！？\nクマとカンチ　[一体/いったい]どうしたの…！？",
+    "french": "Hé… Une dispute ?!\nBalaise, Matt, qu'est-ce qui se passe… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん　これはアレですよ！\nケンカするほど　[仲/なか]が[良/い]いってやつでうぃす！",
+    "french": "<NAME_KETA_8888>, c'est ce qu'on appelle\n« qui aime bien châtie bien » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも…　[２人/ふたり]が　こんなに[怒/おこ]ってるの\nあんまり　[見/み]たことないんだけどな…。",
+    "french": "Mais… je ne les ai presque jamais vus\naussi en colère…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うっせーし！！\n『ぴりっとワサビーナ』を　バカにすんな！",
+    "french": "La ferme !!\nTouche pas aux « Wasabinas piquants » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "だってさぁ！　どう[考/かんが]えたって…\n『とろ～りピザチップ』のが　おいしいし！",
+    "french": "Mais enfin ! C'est évident…\nles « Pizzachips fondantes », c'est meilleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ワサビーナ…　ピザチップ…。\nそれって　お[菓子/かし]の[名前/なまえ]だよね…？",
+    "french": "Wasabinas… Pizzachips…\nCe sont des noms de friandises, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　<NAME_KETA_8888>なら…\nきっと　ボクと[同/おな]じ[意見/いけん]のはず…！",
+    "french": "Ah ! <NAME_KETA_8888>…\nil sera forcément d'accord avec moi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いんや　ありえねーよ！\nオレと[同/おな]じに　[決/き]まってるし！",
+    "french": "N'importe quoi !\nIl pense comme moi, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なぁ！　<NAME_KETA_8888>！\n[聞/き]きたいことがあるんだけど　いいか？",
+    "french": "Hé ! <NAME_KETA_8888> !\nJe peux te demander un truc ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おう！　じゃあ　ちょっと[聞/き]いてくれよ！\nぴりっとワサビーナって　ウマいよな！？",
+    "french": "Ouais ! Alors écoute-moi bien !\nLes Wasabinas piquants, c'est trop bon, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ワサビ[味/あじ]のお[菓子/かし]なんて　ありえないし！\nとろ～りピザチップのが　おいしいよね！？",
+    "french": "Des friandises au wasabi, c'est n'importe quoi !\nLes Pizzachips fondantes, c'est meilleur, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うっせーし！\nゼッタイ　ぴりワサがウマいだろ！",
+    "french": "La ferme !\nLes Wasabinas, c'est meilleur, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　なに[言/い]ってるの！\nどう[考/かんが]えても　とろピザ[一択/いったく]だし！",
+    "french": "Non non, qu'est-ce que tu racontes !\nLes Pizzachips, il n'y a pas photo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　どっちのお[菓子/かし]がおいしいかで\nケンカしちゃってるみたいですねぇ～。",
+    "french": "On dirait qu'ils se disputent\npour savoir quelle friandise est la meilleure.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "『ぴりっとワサビーナ』と『とろ～りピザチップ』…。\nう～ん…　どっちかって[言/い]ったら…。<TALK_SEL1506>",
+    "french": "Les « Wasabinas piquants » et les « Pizzachips fondantes »…\nHmm… S'il faut choisir…<TALK_SEL1506>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ぴりっとワサビーナ！",
+    "french": "Les Wasabinas piquants !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ほ～らよ！　やっぱり　ぴりワサだよな！\n[鼻/はな]にツーーーンってくるのが　たまんねぇ！",
+    "french": "Tu vois ! Ce sont les Wasabinas !\nCe truc qui te monte au nez, c'est trop bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そのツーンってくるのが　ありえないし！\n[泣/な]きそうになるくらい　[辛/から]かったよ！",
+    "french": "Ce truc qui monte au nez, c'est horrible !\nC'était tellement fort que j'ai failli pleurer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "とろ～りピザチップ！",
+    "french": "Les Pizzachips fondantes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ほらほら！　やっぱり　とろピザでしょ！\n[本物/ほんもの]のピザみたいな[味/あじ]で　おいしいんだよね！",
+    "french": "Tu vois, tu vois ! Ce sont les Pizzachips !\nÇa a le goût d'une vraie pizza, c'est trop bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "うっせーし！　アレは[食/た]べすぎたら\nのどがカラカラになっちまうんだよ！",
+    "french": "La ferme ! Si t'en manges trop,\nt'as la gorge toute sèche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　<NAME_KETA_8888>くん～！\nヒートアップしちゃいましたよ～！？",
+    "french": "Hé, <NAME_KETA_8888> !\nVous les avez encore plus énervés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ　そんなこと[言/い]われても！\n[聞/き]かれたから　[答/こた]えただけだよ…！",
+    "french": "Hein, mais je n'y suis pour rien !\nOn m'a demandé, j'ai répondu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "こうなったら…　どっちが[本当/ほんとう]においしいか\n[食/た]べ[比/くら]べて　[決/き]めようじゃねえか！",
+    "french": "Bon, puisque c'est comme ça… on va goûter les deux\net décider lequel est vraiment le meilleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "フン！　[受/う]けて[立/た]つよ！\nじゃあ　ボクが[買/か]ってくるから！",
+    "french": "Hmph ! J'accepte le défi !\nAlors c'est moi qui vais les acheter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]った！　カンチが[持/も]ってきたら\n[大量/たいりょう]のカラシとか　[混/ま]ぜてくるかもしれねぇ！",
+    "french": "Minute ! Si c'est Matt qui les rapporte,\nil va peut-être y mettre plein de moutarde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そんなことしないよ！\nズルするのは　クマのほうじゃないの？",
+    "french": "Je ne ferais jamais ça !\nC'est plutôt toi qui tricherais, Balaise !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ま…　まあまあ…！\n[２人/ふたり]とも　[落/お]ち[着/つ]いてよ…！",
+    "french": "A… Allons, allons… !\nCalmez-vous, tous les deux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！　こうなったら…\n<NAME_KETA_8888>　[頼/たの]むよ！",
+    "french": "J'ai une idée ! Puisque c'est comme ça…\n<NAME_KETA_8888>, on compte sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ！？　それって…\nオレが　[持/も]ってくるってこと！？",
+    "french": "Hein ?! Ça veut dire…\nque c'est moi qui dois les rapporter ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "おう！　いいか　[持/も]ってくるのは\n[CG2]ぴりっとワサビーナ[C]と…。",
+    "french": "Ouais ! Écoute bien, tu dois rapporter\ndes [CG2]Wasabinas piquants[C] et…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]とろ～りピザチップ[C]だよ！\n[買/か]ってきてくれないかな…！？",
+    "french": "des [CG2]Pizzachips fondantes[C] !\nTu veux bien les acheter… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "う…　うん　わかった…。\nじゃあ　２つとも[買/か]ってくるよ。",
+    "french": "O… Oui, d'accord…\nJe vais acheter les deux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[巻/ま]き[込/こ]まれちゃいましたねぇ～…。\nそれにしても　トゲトゲしすぎでうぃす…。",
+    "french": "Vous voilà embarqué là-dedans…\nQuand même, ils sont bien piquants, ces deux-là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "なんでだよ！？　[聞/き]いてくれよ！\nじゃないと　この[戦/たたか]いは[終/お]わらねぇんだよ…！",
+    "french": "Pourquoi ?! Écoute-moi !\nSinon ce combat ne finira jamais… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "これだけは　どうしても…\n[決着/けっちゃく]を　つけないといけない…！",
+    "french": "Ça, il faut absolument…\nqu'on règle ça… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "いやぁ～…　おふたりとも\nえら～～く　[切実/せつじつ]でうぃす…。",
+    "french": "Eh bien… Ils ont l'air\ndrôlement sérieux, tous les deux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5100.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ハリー！　クマとカンチを[元/もと]に[戻/もど]して！\nじゃないと　ケンカが[終/お]わらないよ！",
+    "french": "Harrisson ! Rends son état normal à Balaise et Matt !\nSinon, leur dispute ne finira jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "う…　うっせーし！　オイラに[命令/めいれい]すんなし！\nちょっと[強/つよ]いくらいで　イキがんじゃねーし！",
+    "french": "L… La ferme ! Me donne pas d'ordres !\nT'es un peu fort, ça te donne pas le droit de frimer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もぉ～　ツンツンしちゃってぇ～！\n[負/ま]けたのに　[強/つよ]がっちゃうんですねぇ～。",
+    "french": "Oh, il fait son piquant !\nIl a perdu, et il joue encore les durs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うぜーし！　バカにすんなし！！\nオマエなんか　ツルツルしててキモいし！",
+    "french": "T'es lourd ! Te moque pas de moi !!\nToi, t'es tout lisse, c'est dégoûtant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だ…　だれがキモいですと～！？\nアナタこそ　うっせーし～～！！",
+    "french": "Qu… Qui est dégoûtant ?!\nC'est toi, la ferme !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うわっ！　もしかしてウィスパーまで\nツンケンモードになっちゃった…！？",
+    "french": "Oh non ! Même Whisper\nest passé en mode piquant… !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "な～～んて…　[冗談/じょうだん]でうぃす♪",
+    "french": "Mais non… Je plaisantais ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]　こう[見/み]えてもイジられキャラでして…\n「キモい」[程度/ていど]じゃ　もうキレませんよ！",
+    "french": "Voyez-vous, je suis le genre qu'on taquine…\nCe n'est pas un « dégoûtant » qui va me faire craquer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "イジられキャラって　[自分/じぶん]で[言/い]ってるし…。\nまあ　たしかにそうなんだけど…。",
+    "french": "Il le dit lui-même…\nBon, c'est vrai, remarque…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　ハリーさん！　[私/わたくし]をイジるなら…\nもっとキレッキレに　お[願/ねが]いしますよ！",
+    "french": "Allez, Harrisson ! Si vous voulez me taquiner…\nfaites-le avec plus de mordant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なに[言/い]ってんだし！　うぜーし！\nこの[白/しろ]いの　ワケ[分/わ]かんないし…！",
+    "french": "Qu'est-ce que tu racontes ! T'es lourd !\nIl est bizarre, ce truc blanc… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ダメです！　まったく[足/た]りませんよ！\nもっと[私/わたくし]を　なじりまくってください！",
+    "french": "Non ! Ce n'est pas du tout assez !\nInsultez-moi encore plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　うっせーし！\nもう[知/し]らねーし！　[勝手/かって]にしろし！",
+    "french": "Ugh… La ferme !\nJ'en ai marre ! Fais ce que tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "まったく　お[子/こ]ちゃまですねぇ～！\nまだまだ[根性/こんじょう]が　[足/た]りないでうぃす！",
+    "french": "Franchement, quel gamin !\nIl manque encore de cran !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ウィスパーこそ　[大人/おとな]げないでしょ！\nあの[子/こ]　めっちゃ[引/ひ]いてたじゃん！",
+    "french": "C'est toi qui n'es pas raisonnable, Whisper !\nIl était complètement refroidi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "まぁまぁ　<NAME_KETA_8888>くん！\nそれより　おふたりの[様子/ようす]はどうです？",
+    "french": "Allons, allons, <NAME_KETA_8888> !\nPlutôt, comment vont les deux autres ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうだった…！　これでクマたちも\nツンケンしなくなってるはず…！",
+    "french": "C'est vrai… ! Balaise et les autres\nne devraient plus être aussi piquants… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "おう　<NAME_KETA_8888>…。\nひでぇこと[言/い]っちまって　[悪/わる]かったな…。",
+    "french": "Hé, <NAME_KETA_8888>…\nDésolé de t'avoir dit des trucs méchants…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ごめん…　せっかくボクたちが[頼/たの]んだ\nお[菓子/かし]を　[持/も]ってきてくれたのに…。",
+    "french": "Pardon… Tu nous as apporté\nles friandises qu'on t'avait demandées…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいよいいよ！\nオレは　[別/べつ]に[気/き]にしてないし！",
+    "french": "Hein, c'est rien, c'est rien !\nJe ne vous en veux pas du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "クマも　キレちゃってごめん！\nなんでこんなことで　ケンカしたんだろ…。",
+    "french": "Balaise, pardon de m'être énervé !\nPourquoi on s'est disputés pour un truc pareil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "オレのほうこそ　つっかかってすまねぇ！\n[好/す]きな[味/あじ]なんて　[人/ひと]それぞれだよな…。",
+    "french": "C'est moi qui m'excuse de t'avoir cherché !\nLes goûts, ça dépend de chacun…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]ち[着/つ]いたみたいですねぇ～。\nいつも[通/どお]りの　おふたりでうぃす！",
+    "french": "Ils ont l'air calmés.\nIls sont redevenus comme d'habitude !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "オレは　どっちもおいしいと[思/おも]うよ！\nぴりワサも　とろピザも！",
+    "french": "Moi, je trouve que les deux sont bons !\nLes Wasabinas comme les Pizzachips !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "たしかに…　とろ～りピザチップって\nチーズの[味/あじ]が[濃/こ]いのは　マジでいいよな！",
+    "french": "C'est vrai… Les Pizzachips fondantes,\nle goût de fromage bien fort, c'est vraiment top !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そうそう！　ひとくち[食/た]べただけで\nチーズの[味/あじ]が　ふわって[広/ひろ]がるんだ！",
+    "french": "Oui ! Dès la première bouchée,\nle goût du fromage se répand dans la bouche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ぴりっとワサビーナが　すごいのはさ…\nワサビが[苦手/にがて]でも　[食/た]べやすいトコだよね！",
+    "french": "Ce qui est génial avec les Wasabinas piquants…\nc'est que même ceux qui n'aiment pas le wasabi peuvent en manger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "オレが　ワサビ[食/く]えるようになったの\nぴりワサの　おかげなんだよな～！",
+    "french": "Si j'arrive à manger du wasabi maintenant,\nc'est grâce aux Wasabinas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "スナックといえば…　あれも[好/す]きだよ！\nラッキービーンってやつ！",
+    "french": "En parlant de chips… j'aime bien ça aussi !\nLes Jelly beans !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あー！　うんうん　[分/わ]かる！\nかかってる[甘/あま]い[粉/こな]が　クセになるよね！",
+    "french": "Ah ! Oui, oui, je vois !\nLa poudre sucrée dessus, on en devient accro !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！　[町/まち]で[売/う]ってるスナックを…\nゼンブ[買/か]い[占/し]めて　[食/た]べ[比/くら]べようぜ！",
+    "french": "J'ai une idée ! On achète toutes les chips\nvendues en ville et on les compare !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ！　スナック[買/か]い[占/し]め！？\nいやいや　なに[言/い]ってるの！？",
+    "french": "Quoi ?! Acheter toutes les chips ?!\nNon non, qu'est-ce que tu racontes ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ヒュ～ッ！　ナイスアイディア～！\n[買/か]っちゃお　[買/か]っちゃお～！！",
+    "french": "Youhou ! Super idée !\nOn achète, on achète !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "イェ～イ！　お[菓子/かし]サイコ～！\nスナック　どんどん[食/た]べちゃうぜ～！",
+    "french": "Ouais ! Vive les friandises !\nOn va manger plein de chips !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "この[感/かん]じ…　な～んかアヤシイでうぃす！\nもしかして　[妖怪/ようかい]にとりつかれてるのでは！？",
+    "french": "Ça… Ça me paraît louche !\nIls ne seraient pas possédés par un Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えぇっ！　またぁ～？\nたしかに　[言/い]ってること[変/へん]だけどさ…。",
+    "french": "Hein ! Encore ?\nC'est vrai que ce qu'ils disent est bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]…　いないみたいだけど…。\nホントに　とりつかれてないんだ…。",
+    "french": "Pas de Yo-kai, on dirait…\nIls ne sont vraiment pas possédés…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "おふたりとも　ただ[単/たん]に…\nテンション[高/たか]いだけみたいですねぇ。",
+    "french": "Ils sont juste\nsurexcités, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "よ～し！　じゃあ[買/か]いにいくぜ～！\nスナック[買/か]い[占/し]めだ～！！",
+    "french": "Allez ! On va acheter !\nOn rafle toutes les chips !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "おー！　レッツゴー！！\nボクたちはもう　[止/と]まらない～！",
+    "french": "Ouais ! C'est parti !!\nPlus rien ne nous arrête !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[小学生/しょうがくせい]のノリって…\nおそろしいでうぃす…。",
+    "french": "L'enthousiasme des écoliers…\nC'est effrayant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ふんっ！\n[持/も]ってくるのが[遅/おそ]いぞ！",
+    "french": "Hmph !\nT'en as mis du temps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうせ　イヤイヤだったんだろ！\nめんどくせーって[思/おも]ってたんだろっ！",
+    "french": "T'avais pas envie, c'est ça !\nTu trouvais ça pénible, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もう[知/し]らねーし！　[帰/かえ]れよっ！\n[渡/わた]されても　[受/う]けとらねーからなっ！",
+    "french": "J'en ai marre ! Va-t'en !\nMême si tu me les donnes, je les prendrai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "（トゲトゲしすぎて　[様子/ようす]がヘンだよ…！\nもしかして　[妖怪/ようかい]にとりつかれてるのかも…！？）",
+    "french": "(Il est tellement piquant, il est bizarre… !\nIl serait possédé par un Yo-kai… ?!)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "（トゲトゲしすぎて　[様子/ようす]がヘンね…！\nもしかして　[妖怪/ようかい]にとりつかれてるのかも…！？）",
+    "french": "(Il est tellement piquant, il est bizarre… !\nIl serait possédé par un Yo-kai… ?!)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "（このトゲトゲしさ…　[様子/ようす]がおかしい…！\nもしかして　[妖怪/ようかい]にとりつかれてるのかな…？）",
+    "french": "(Tant d'agressivité… C'est bizarre… !\nIl serait possédé par un Yo-kai… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "（トゲトゲしすぎて　[様子/ようす]がヘンだ…！\nもしかして　[妖怪/ようかい]にとりつかれてるのか…！？）",
+    "french": "(Il est tellement piquant, il est bizarre… !\nIl serait possédé par un Yo-kai… ?!)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うぜーし！　こっち[見/み]んなし！",
+    "french": "T'es lourd ! Me regarde pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ハリネズミの[妖怪/ようかい]…？\n[見/み]た[目/め]は　かわいい…！",
+    "french": "Hein, un Yo-kai hérisson… ?\nIl est mignon… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ハリネズミの[妖怪/ようかい]…？\n[見/み]た[目/め]は　かわいいじゃない…！",
+    "french": "Hein, un Yo-kai hérisson… ?\nIl est plutôt mignon… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ハリネズミの[妖怪/ようかい]…？\nかわいい…。",
+    "french": "Hein, un Yo-kai hérisson… ?\nMignon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ハリネズミの[妖怪/ようかい]…？\n[見/み]た[目/め]は　かわいいじゃん…！",
+    "french": "Hein, un Yo-kai hérisson… ?\nIl est plutôt mignon, non… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "オイラは　ハリーだし！\nあと　かわいい[言/い]うなし！！",
+    "french": "Moi, c'est Harrisson !\nEt dis pas que je suis mignon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　ハリー！\nとりつくのをやめてくれる？",
+    "french": "Alors, Harrisson !\nTu veux bien arrêter de les posséder ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　ハリー。\nとりつくのをやめてほしいな。",
+    "french": "Alors, Harrisson.\nJ'aimerais que tu arrêtes de les posséder.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　ハリー！\nとりつくのをやめてくれよ！",
+    "french": "Alors, Harrisson !\nArrête de les posséder !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うっせーし！\nなにしようが　オイラの[勝手/かって]だし！",
+    "french": "La ferme !\nJe fais ce que je veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "このトゲトゲの[針/はり]で\nオマエも　ツンケンさせてやるし！",
+    "french": "Avec mes piquants,\nje vais te rendre agressif, toi aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "クマもカンチも[変/へん]だよ…！\nきっと　[妖怪/ようかい]のしわざだ…！",
+    "french": "Balaise et Matt sont bizarres… !\nC'est sûrement un coup d'un Yo-kai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうですね～…\n[周/まわ]りをサーチしてみましょう！",
+    "french": "C'est vrai…\nFaisons une recherche dans les environs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_5810.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

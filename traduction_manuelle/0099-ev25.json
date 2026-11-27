@@ -1,0 +1,629 @@
+[
+  {
+    "source": "あれ？　みんないっしょに　どうしたの？",
+    "french": "Tiens ? Qu'est-ce que vous faites tous ensemble ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>！　[実/じつ]はみんなで[遊/あそ]びにきたんだ。\nいろいろなトコを　[見/み]てまわりたくてさ。",
+    "french": "<NAME_KETA_8888> ! En fait, on est venus se promener tous ensemble.\nOn voulait voir plein d'endroits.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ！\nなにか[面白/おもしろ]いものはあった？",
+    "french": "Ah bon !\nVous avez vu des trucs intéressants ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うん　やっぱりこの[学校/がっこう]は　[大/おお]きくてすごいね！\nタエもびっくりしてるよ！",
+    "french": "Oui, cette école est vraiment grande et impressionnante !\nColette aussi est épatée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あ～　そういえば<NAME_SHIN_8888>の[町/まち]に\n[大/おお]きい[小学校/しょうがっこう]ってないよね。",
+    "french": "Ah~, c'est vrai que dans ta ville, <NAME_SHIN_8888>,\nil n'y a pas de grande école primaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "でも[他/ほか]の[家/いえ]は　けっこう[普通/ふつう]だね。\nみんな　イツキの[家/いえ]よりは[小/ちい]さいや。",
+    "french": "Mais les autres maisons sont plutôt normales.\nElles sont toutes plus petites que celle de Daniel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いや　あのレベルは[特別/とくべつ]だって！",
+    "french": "Non, celle-là, c'est un cas à part !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>こそ　なにしてるの？\n<NAME_FUMI_8888>ちゃんと　[２人/ふたり]っきりで…。",
+    "french": "Et toi, <NAME_KETA_8888>, qu'est-ce que tu fais ?\nTout seul avec <NAME_FUMI_8888>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？　え～っと…\nちょ　ちょっとね～…！",
+    "french": "Hein ?! Euh~…\nC… c'est un peu~… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ん？　ちょっと…？",
+    "french": "Hm ? Un peu… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あ　あはは…！　じゃあそういうことだから！\nみんな　[楽/たの]しんでね…！",
+    "french": "Ha… haha… ! Bon, c'est comme ça !\nAmusez-vous bien… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "え？　どういうこと…？",
+    "french": "Hein ? Comment ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あ　あはは…！　[今日/きょう]はいい[天気/てんき]だね～…！",
+    "french": "Ha… haha… ! Il fait beau aujourd'hui~… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あ　<NAME_SHIN_8888>くん。\nみんなで[遊/あそ]びにきたんだね！",
+    "french": "Ah, <NAME_SHIN_8888>.\nVous êtes venus vous promener tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　そうなんだ！",
+    "french": "Oui, c'est ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　<NAME_SHIN_8888>くんも\n[学校/がっこう]の[宿題/しゅくだい]は　[早/はや]めにやらないとダメだよ？",
+    "french": "Au fait, <NAME_SHIN_8888>, toi aussi,\nil faut faire tes devoirs à l'avance, d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんったら　もじもじしながら\nわたしに[話/はな]しかけてきたの。",
+    "french": "<NAME_KETA_8888> est venu me parler\nen se tortillant dans tous les sens.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "きっと[夏休/なつやす]みの[宿題/しゅくだい]を[写/うつ]させてほしいって\nお[願/ねが]いしてくるつもりなんだから！",
+    "french": "Il va sûrement me demander de lui laisser\ncopier mes devoirs de vacances !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　それって………",
+    "french": "Hmm~, je crois plutôt que………",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よくないよね！　[宿題/しゅくだい]は[自分/じぶん]でやらなきゃ！",
+    "french": "Que ce n'est pas bien ! Les devoirs, il faut les faire soi-même !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "でしょ！　だからわたし\nバシッと[断/ことわ]ってやるんだから！",
+    "french": "Exactement ! Alors moi,\nje vais lui dire non, et franchement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6622.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おお！　<NAME_SHIN_8888>じゃないか！",
+    "french": "Oh ! Mais c'est <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フユニャン！\nこんなところでどうしたの？",
+    "french": "Hovernyan !\nQu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　ただのパトロールだ。",
+    "french": "Hmph… une simple patrouille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[姿/すがた]をかくしながら　コッソリと\n[街/まち]を[見/み]まわっているんだ。",
+    "french": "Je surveille la ville en cachette,\nsans me montrer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>は　どうしたんだ？\nあのとき　タマモから[助/たす]けた[子/こ]もいっしょじゃないか。",
+    "french": "Et toi, <NAME_SHIN_8888>, qu'est-ce qui t'amène ?\nTu es avec la fille qu'on a sauvée de Scolo-pendre, ce jour-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それに　その[後/うし]ろのお[方/かた]はまさか…\nいったい　なにが[起/お]きるっていうんだ？",
+    "french": "Et celui qui est derrière vous, ce ne serait pas…\nQu'est-ce qui va donc se passer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ああ　みんなで[遊/あそ]びに[出/で]かけてるんだ。\nタエが　どうしてもって[言/い]うからさ。",
+    "french": "Ah, on se promène tous ensemble.\nColette y tenait absolument.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そのメンバーで[遊/あそ]びにだと！？\n<NAME_SHIN_8888>…　お[前/まえ]　[実/じつ]は[大物/おおもの]だったんだな…。",
+    "french": "Une promenade avec cette équipe ?!\n<NAME_SHIN_8888>… tu es un gros bonnet, en fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "…ところで<NAME_SHIN_8888>。\nあのときより　ずいぶん[強/つよ]くなっているな。",
+    "french": "… Au fait, <NAME_SHIN_8888>.\nTu es devenu bien plus fort que la dernière fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[本当/ほんとう]？",
+    "french": "Hein, c'est vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[見/み]ちがえるようだぞ。\n[前/まえ]よりも　いい[目/め]になった。",
+    "french": "Oui, je ne t'aurais pas reconnu.\nTon regard s'est affermi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　いいものをやろう。\nもっともっと　[強/つよ]い[男/おとこ]になれるようにな！",
+    "french": "Tiens, je vais te donner un petit quelque chose.\nPour que tu deviennes un homme encore plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "……！！　ありがとうフユニャン！",
+    "french": "…… !! Merci, Hovernyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　[楽/たの]しんでな。\nオレも　パトロールにもどるぜ。",
+    "french": "Bon, amusez-vous bien.\nMoi, je retourne à ma patrouille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…すごいメンバーで[遊/あそ]んでるんだな。\nこれは　[気/き]が[抜/ぬ]けなさそうだ…。",
+    "french": "… Il se promène avec une sacrée équipe.\nIl ne faut pas relâcher sa vigilance…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6630.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ちわっち！",
+    "french": "Salut-salut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おやおやっ！　アナタはたしか\nはるか[古来/こらい]のウォッチ[使/つか]い　<NAME_SHIN_8888>くん！",
+    "french": "Oh oh ! Toi, tu es bien\n<NAME_SHIN_8888>, le porteur de Watch d'une époque très lointaine !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イナホさん！　こんにちは！",
+    "french": "Ariane ! Bonjour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "……！！　なななんと！！　いっしょにいるのは\nあのエンマ[様/さま]ではないですかー！？",
+    "french": "…… !! Ma-ma-mais ! Celui qui est avec toi,\nce ne serait pas le seigneur Enma en personne ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ハッ！　たしか　[聞/き]いた[話/はなし]によれば\nエンマ[様/さま]は<NAME_SHIN_8888>くんの[旧友/きゅうゆう]…",
+    "french": "Ah ! Si j'ai bien compris ce qu'on m'a raconté,\nle seigneur Enma est un vieil ami de <NAME_SHIN_8888>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "はっ…！　もしかして[妖魔界/ようまかい]の[最強/さいきょう]キャラに\nとんでもない[裏設定/うらせってい]が…！？　ぐっふっふ…。",
+    "french": "Ah… ! Le personnage le plus fort du monde des Yo-kai\naurait-il un passé secret incroyable… ?! Gnéhéhé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あ　あの～　イナホさん…？",
+    "french": "Euh, dis~, Ariane… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "おっとと…　ゴメンゴメン！",
+    "french": "Oups… pardon, pardon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "しかし　エンマ[様/さま]といっしょとは…\nまさか　この[学校/がっこう]で[一大事件/いちだいじけん]が…！？",
+    "french": "Mais avec le seigneur Enma…\nne me dis pas qu'une grosse affaire va se produire dans cette école… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　ちがうよイナホさん。\nみんなで　この[時代/じだい]のものを[見/み]てまわってるんだ。",
+    "french": "Haha… mais non, Ariane.\nOn visite les choses de cette époque, tous ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うは～！　それは[青春/せいしゅん]ですなぁ！",
+    "french": "Ouaaah ! Ça, c'est la jeunesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "タイムトラベルは　ロマンの[旅/たび]！\n[時代/じだい]の[移/うつ]り[変/か]わりを[肌/はだ]で[感/かん]じ　[感慨/かんがい]にひたる…。",
+    "french": "Le voyage dans le temps, c'est un voyage romantique !\nSentir l'époque changer sur sa peau et se laisser émouvoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "くぅ～　タギってきたーー！\n<NAME_SHIN_8888>くんも　わかってる～♪",
+    "french": "Ah~, ça m'enflamme~ !\nToi aussi, <NAME_SHIN_8888>, tu as tout compris~ ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "はは…　[元気/げんき]いっぱいだね…。",
+    "french": "Haha… tu es pleine d'énergie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "この[時代/じだい]のことなら　このワタシ\n[未空/みそら]イナホに　ドーンとおまかせあれ！",
+    "french": "Pour tout ce qui concerne cette époque, faites confiance\nà moi, Ariane Misora !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんでも[答/こた]えてあげますとも！\nウォッチ[使/つか]いの[大/だい]センパイとして！！",
+    "french": "Je réponds à toutes vos questions !\nEn tant que grande aînée des porteurs de Watch !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うん　ありがとう！",
+    "french": "Oui, merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…そういえば　イナホさんの[妖怪/ようかい]ウォッチって\nいつもどってくるの？",
+    "french": "… Au fait, Ariane, ta Yo-kai Watch,\nelle revient quand ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あ…　あ～！　そういえば[今日/きょう]はセラピアーズの\nコミック[新刊/しんかん]が…！　[早/はや]くアオバに[行/い]かないと～…！",
+    "french": "Ah… ah~ ! D'ailleurs, aujourd'hui, c'est la sortie du nouveau tome\ndes Thérapears… ! Il faut vite que j'aille chez Aoba~… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ええ～…！　[今/いま]なんでも[答/こた]えるって[言/い]ったのに…！",
+    "french": "Quoiii~… ! Tu viens de dire que tu répondais à toutes nos questions… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そ…　そんな[目/め]しないで～！\n<NAME_SHIN_8888>くんにも　[読/よ]ませてあげるから～！",
+    "french": "N… ne me regarde pas comme ça~ !\nJe te le prêterai aussi, <NAME_SHIN_8888>~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        21
+      ]
+    ]
+  }
+]

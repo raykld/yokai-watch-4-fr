@@ -1,0 +1,1201 @@
+[
+  {
+    "source": "あっ　<NAME_KETA_8888>くん。\nふふふ　[今日/きょう]はみんな　[夜/よ]ふかしだね。",
+    "french": "Ah, <NAME_KETA_8888>.\nHi hi, tout le monde veille tard ce soir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうだね　なんか[眠/ねむ]れなくって…。",
+    "french": "Oui, je n'arrive pas à dormir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こんな[時間/じかん]まで[起/お]きてるなんて\nお[父/とう]さんたちに[見/み]つかったら　どうしよ～っ！",
+    "french": "Si papa et maman me voient debout\nà une heure pareille, qu'est-ce que je vais prendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こらっ　<NAME_NATSUME_8>！\nはやく　[自分/じぶん]の[部屋/へや]で[寝/ね]なさ～いっ！！",
+    "french": "Hé, <NAME_NATSUME_8> !\nVa vite te coucher dans ta chambre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ホント　お[父/とう]さんといっしょに[冒険/ぼうけん]するなんて\n[夢/ゆめ]にも[思/おも]わなかったよ。",
+    "french": "Franchement, je n'aurais jamais imaginé\nvivre une aventure avec mon père.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "オレも　まさか[未来/みらい]の[子/こ]どもに[会/あ]うなんて\n[考/かんが]えたこともなかったし！",
+    "french": "Moi non plus, je n'avais jamais pensé\nrencontrer ma future fille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ま　オレとしては　いまだに<NAME_NATSUME_8>さんは\nオレのお[姉/ねえ]さんって[感/かん]じなんだけどね。",
+    "french": "Bon, pour moi, <NAME_NATSUME_8>,\ntu fais toujours plus grande sœur, en fait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あのね…　<NAME_KETA_8888>くんは\n[自分/じぶん]で[思/おも]ってるより　ずっと[頼/たの]もしいよ。",
+    "french": "Tu sais… <NAME_KETA_8888>, tu es bien plus\nfiable que tu ne le crois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "『[立派/りっぱ]なお[父/とう]さん』っていうイメージとは\nちょっとちがうけど…",
+    "french": "C'est un peu différent de l'image\nd'un « père modèle », mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんは　[誰/だれ]よりもカッコイイ\n[私/わたし]の[自慢/じまん]のともだちだから！",
+    "french": "<NAME_KETA_8888>, tu es l'ami le plus classe de tous,\net j'en suis fière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん…　ありがとう。",
+    "french": "<NAME_NATSUME_8>… Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なんかオレ　[大人/おとな]になるの\n[楽/たの]しみになってきた！",
+    "french": "Du coup, j'ai hâte\nde devenir adulte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "こらっ　<NAME_KETA_8888>！\n[大人/おとな]になりたいなら　はやく[寝/ね]ちゃいなさ～い！",
+    "french": "Hé, <NAME_KETA_8888> !\nSi tu veux devenir adulte, va vite te coucher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あははっ！　やっぱりお[姉/ねえ]さんみたい！",
+    "french": "Haha ! Tu vois, tu fais vraiment grande sœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なんかホッとしたし　[今日/きょう]はよく[眠/ねむ]れそう。\nありがとね　<NAME_KETA_8888>くん。",
+    "french": "Ça m'a rassurée, je crois que je vais bien dormir.\nMerci, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんも　ちゃんと[休/やす]んでね。\n[明日/あした]はフルパワーで　がんばりましょ！",
+    "french": "Toi aussi, repose-toi bien, <NAME_KETA_8888>.\nDemain, on donne tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うん　がんばろうね！",
+    "french": "Oui, on va tout donner !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "やあ　<NAME_KETA_8888>。\n[試練/しれん]　うまくいってよかったね。",
+    "french": "Salut, <NAME_KETA_8888>.\nJe suis content que ton épreuve se soit bien passée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>もね！\n[不動明王/ふどうみょうおう]　[戻/もど]ってきたんでしょ？",
+    "french": "Toi aussi, <NAME_TOUMA_888> !\nFudo Myou est revenu, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん…　[剣武魔神/けんぶまじん]のみんなのためにも…\n[空亡/そらなき]と　[決着/けっちゃく]を[付/つ]けないとね。",
+    "french": "Oui… Pour tous les dieux guerriers…\nil faut en finir avec Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "けど　[空亡/そらなき]のことを[考/かんが]えてると…\nなんだか　[辛/つら]い[気持/きも]ちになってくるんだ。",
+    "french": "Mais quand je pense à Mavrilyos…\nj'ai le cœur lourd.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>も　こわいの…？",
+    "french": "Toi aussi, tu as peur, <NAME_TOUMA_888>… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それもあるけど…　なんていうのかな…。",
+    "french": "Il y a de ça, mais… comment dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]が[結成/けっせい]される　[少/すこ]し[前/まえ]…\n[僕/ぼく]は　[決/けっ]して[許/ゆる]されない[罪/つみ]をおかしたんだ。",
+    "french": "Peu avant la création des détectives…\nj'ai commis une faute impardonnable.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "えっ…　[罪/つみ]って…？",
+    "french": "Hein… Une faute… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "さくら[元町/もとまち]のみんなを　[心/こころ]の[闇/やみ]で[支配/しはい]して…\nなにもかも　[自分/じぶん]の[思/おも]い[通/どお]りにしようとした。",
+    "french": "J'ai dominé tous les habitants de Sakura Motomachi avec les ténèbres de mon cœur…\npour que tout se passe comme je le voulais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そんなことが　あったんだ…。",
+    "french": "Il s'est passé ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "だから[僕/ぼく]は　[空亡/そらなき]のしていることと\nかつて[自分/じぶん]がしてきたことを　[重/かさ]ねてしまうんだ。",
+    "french": "C'est pour ça que je compare ce que fait Mavrilyos\navec ce que j'ai fait autrefois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "でも…　[今/いま]は[探偵団/たんていだん]の[仲間/なかま]でしょ？\n<NAME_TOUMA_888>は　[空亡/そらなき]みたいな[悪者/わるもの]じゃないよ！",
+    "french": "Mais… maintenant, tu fais partie des détectives, non ?\nToi, <NAME_TOUMA_888>, tu n'es pas un méchant comme Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "それは　<NAME_NATSUME_8>と<NAME_AKINORI_8>が\nいてくれたからさ…。",
+    "french": "C'est parce que <NAME_NATSUME_8> et <NAME_AKINORI_8>\nétaient là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]も[信/しん]じられずにいた　[僕/ぼく]の[心/こころ]を[救/すく]い[出/だ]して…\n[正/ただ]しいことに[力/ちから]を[使/つか]おうって　[呼/よ]びかけてくれた。",
+    "french": "Ils ont sauvé mon cœur, qui ne faisait plus confiance à personne…\net m'ont poussé à utiliser mon pouvoir pour le bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ふたりがいたから　[僕/ぼく]は[立/た]ち[直/なお]れたんだよ。",
+    "french": "C'est grâce à eux deux que j'ai pu me relever.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]は[確/たし]かに　[悪者/わるもの]だ。\nどんな[事情/じじょう]があっても　[罪/つみ]は[消/き]えない。",
+    "french": "Mavrilyos est un méchant, c'est vrai.\nQuelles que soient ses raisons, sa faute ne disparaîtra pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "でもそれは　[僕/ぼく]もいっしょなんだ！",
+    "french": "Mais c'est pareil pour moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]が[仲間/なかま]に[救/すく]われたのに\nあいつが[救/すく]われないなんて…そんなの…",
+    "french": "Moi, mes amis m'ont sauvé…\net lui ne serait pas sauvé ? Ce serait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "もし[空亡/そらなき]に　まだ[誰/だれ]かを[信/しん]じる[心/こころ]があるのなら…\n[僕/ぼく]は…　あいつを[助/たす]けてやりたい…。",
+    "french": "Si Mavrilyos peut encore faire confiance à quelqu'un…\nmoi… j'aimerais l'aider…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "…わかった。",
+    "french": "… D'accord.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]がもし　オレたちの[言葉/ことば]を[聞/き]いてくれたら\nそのときは　<NAME_TOUMA_888>にまかせるよ。",
+    "french": "Si Mavrilyos accepte d'écouter ce qu'on dit,\nà ce moment-là, je te laisserai faire, <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　<NAME_KETA_8888>…。\nなんだか　[気持/きも]ちが[楽/らく]になったよ。",
+    "french": "Merci, <NAME_KETA_8888>…\nÇa m'a soulagé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "そっか　よかった…。",
+    "french": "Tant mieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "…ごめん　ホッとしたら\n[急/きゅう]に[疲/つか]れが[出/で]てきたみたいだ。",
+    "french": "… Désolé, maintenant que je suis soulagé,\nla fatigue me tombe dessus d'un coup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]　もう[少/すこ]し[風/かぜ]に[当/あ]たってから[寝/ね]るよ。\n<NAME_KETA_8888>も　おやすみ。",
+    "french": "Je vais prendre un peu l'air avant d'aller me coucher.\nBonne nuit, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "うん　おやすみ…。\n（さっきの[光/ひかり]　なんだったのかな…？）",
+    "french": "Oui, bonne nuit…\n(C'était quoi, cette lumière, tout à l'heure… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "おう　<NAME_KETA_8888>。\nいよいよ　[決戦/けっせん]が[近/ちか]づいてきたな。",
+    "french": "Hé, <NAME_KETA_8888>.\nLe combat final approche.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　もうすぐだね。",
+    "french": "Oui, c'est bientôt.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]…　<NAME_FUMI_8888>ちゃんに\nなんか[言/い]わなくていいのかよ？",
+    "french": "Tu ne veux rien dire\nà <NAME_FUMI_8888> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "「<NAME_FUMI_8888>ちゃんは[僕/ぼく]が[守/まも]る！」とか\n「この[戦/たたか]いが[終/お]わったら　[結婚/けっこん]しよう！」とかさ！",
+    "french": "Genre « <NAME_FUMI_8888>, c'est moi qui te protégerai ! »,\nou « Quand ce combat sera fini, marions-nous ! »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "け…　ケッコン～！？",
+    "french": "Ma… Marions-nous ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "な～んだよ　はずかしがっちゃって！\n[大事/だいじ]なコト[言/い]うなら　こういうときがチャンスだろ～？",
+    "french": "Oh, ça va, fais pas ton timide !\nSi tu as un truc important à dire, c'est le moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そういう<NAME_AKINORI_8>だって！\nアヤメさんに　なんか[言/い]わなくていいの！？",
+    "french": "Et toi, <NAME_AKINORI_8> ?!\nTu ne veux rien dire à Iris ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オレ！？　そりゃあ　もちろん[考/かんが]えてるけど…\nでも　その…　[今日/きょう]はちょっと…　まだ…。",
+    "french": "Moi ?! Ben, bien sûr, j'y pense, mais…\nmais, euh… aujourd'hui… pas encore…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ズルいんですけど～！\nこういうときがチャンスだって　[自分/じぶん]で[言/い]ったじゃん！",
+    "french": "Ah, c'est pas juste !\nC'est toi qui as dit que c'était le moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[手本/てほん][見/み]せてよ　お[手本/てほん]！！\nリハーサルってことでさ！！",
+    "french": "Montre-moi l'exemple !!\nOn n'a qu'à dire que c'est une répétition !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "しょうがないな…。\nじゃあ　よく[見/み]とけよ<NAME_KETA_8888>！",
+    "french": "Bon, d'accord…\nAlors regarde bien, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさん　いよいよ[明日/あした]\n[妖魔界/ようまかい]に[行/い]ってくるよ…。",
+    "french": "Iris, demain, on part enfin\npour le monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "しばらく　[戻/もど]って[来/こ]れないかもしれないけど\nオレたちは[気/き]にしないで　[楽/たの]しい[夏休/なつやす]みを[過/す]ごしてね。",
+    "french": "On ne reviendra peut-être pas avant un moment,\nmais ne t'en fais pas et passe de bonnes vacances.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]の[団長/だんちょう]として　[約束/やくそく]するよ。\nきっと[全員/ぜんいん]　[元気/げんき]で[戻/もど]ってくるから。",
+    "french": "En tant que chef des détectives Yo-kai, je te le promets.\nOn reviendra tous sains et saufs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ともだちのことは　[絶対/ぜったい]に[守/まも]る…。\nなにがあっても　[助/たす]けてみせるよ。",
+    "french": "Je protégerai mes amis, quoi qu'il arrive…\nJe les sauverai, quoi qu'il se passe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "えっ　なんだよ！\nせっかく　[気持/きも]ちが[盛/も]り[上/あ]がってきたのに。",
+    "french": "Hein, quoi ?\nJuste quand j'étais bien lancé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ごめん…！",
+    "french": "Ah, pardon… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "それと…",
+    "french": "Et aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それとね…　アヤメさん！\nこの[戦/たたか]いが[終/お]わったら　オレと…！",
+    "french": "Et aussi… Iris !\nQuand ce combat sera fini, avec moi…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "オレと…！！",
+    "french": "Avec moi… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "…やっぱ　なんでもないや。\n[必/かなら]ず[帰/かえ]ってくるから　[待/ま]ってて。",
+    "french": "… Non, laisse tomber.\nJe reviendrai, c'est sûr. Attends-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "うん　[約束/やくそく]ね。\nきっと　[無事/ぶじ]で[戻/もど]ってきてちょうだい。",
+    "french": "Oui, c'est promis.\nReviens sain et sauf, surtout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あっ　アヤメさん！？",
+    "french": "Ah, Iris ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くんの[声/こえ]が[聞/き]こえたから\n[起/お]きてきちゃった。",
+    "french": "J'ai entendu ta voix, <NAME_AKINORI_8>,\nalors je me suis levée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くんがいないと　さみしいよ。\n[戻/もど]ってきたら　またみんなで[遊/あそ]ぼうね。",
+    "french": "Sans toi, <NAME_AKINORI_8>, je vais m'ennuyer.\nQuand tu reviendras, on rejouera tous ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "あ…　うん！\nそうだね　みんなで[遊/あそ]ぼうね…。",
+    "french": "Ah… Oui !\nC'est ça, on jouera tous ensemble…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "それと……",
+    "french": "Et aussi……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "この[戦/たたか]いが[終/お]わったら\nさっきの[話/はなし]　[続/つづ]きを[聞/き]かせてね♪",
+    "french": "Quand ce combat sera fini,\ndis-moi la suite de ce que tu disais ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "じゃ　おやすみ　<NAME_AKINORI_8>くん！\n<NAME_KETA_8888>くんも　はやく[休/やす]んでねっ。",
+    "french": "Bon, bonne nuit, <NAME_AKINORI_8> !\n<NAME_KETA_8888>, va vite te coucher, toi aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "お　おやすみ　アヤメさん！！",
+    "french": "B… Bonne nuit, Iris !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "おやすみ～っ！！",
+    "french": "Bonne nuiiit !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "え～～っ　<NAME_KETA_8888>\nオレ　どうしよう～～～！？",
+    "french": "Quoiii, <NAME_KETA_8888>,\nqu'est-ce que je fais maintenant ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　ぜったい[戻/もど]ってこようね\n<NAME_AKINORI_8>！",
+    "french": "Haha… On reviendra, c'est sûr,\n<NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "あっ　<NAME_KETA_8888>。\nへへへ　やっぱり[眠/ねむ]れないよね。",
+    "french": "Ah, <NAME_KETA_8888>.\nHé hé, toi non plus, tu n'arrives pas à dormir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…　お[母/かあ]さんを[助/たす]けたあとも\nオレたちについてきてくれて　ありがとう。",
+    "french": "<NAME_SHIN_8888>… Merci d'être resté avec nous,\nmême après avoir sauvé ta mère.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[母/かあ]ちゃんといっしょにいるのも[大事/だいじ]だけど…\nみんなの[力/ちから]になりたいからさ！！",
+    "french": "Être avec ma mère, c'est important, mais…\nje veux aussi aider tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オレね　<NAME_KETA_8888>には\nすっごく[感謝/かんしゃ]してるんだ。",
+    "french": "Tu sais, <NAME_KETA_8888>,\nje te suis super reconnaissant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ　なんか[特別/とくべつ]なコト　したっけ…？",
+    "french": "Hein ? J'ai fait un truc spécial… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もちろん！　<NAME_KETA_8888>に[会/あ]えたから\nオレは　いろんなものに[出会/であ]えたんだよ！！",
+    "french": "Bien sûr ! C'est parce que je t'ai rencontré, <NAME_KETA_8888>,\nque j'ai pu découvrir plein de choses !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[新/あたら]しいともだちや　[知/し]らない[世界/せかい]…\n[不思議/ふしぎ]で[楽/たの]しいコトも　いっぱいあった！",
+    "french": "De nouveaux amis, des mondes inconnus…\nIl y a eu plein de choses étranges et amusantes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>のおかげで\n[妖怪/ようかい]のともだちも　いっぱいできたしね！",
+    "french": "Grâce à toi, <NAME_KETA_8888>,\nj'ai aussi plein d'amis Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　<NAME_SHIN_8888>の[冒険/ぼうけん]は\nお[母/かあ]さんを　[取/と]り[返/かえ]すだけじゃなかったんだね。",
+    "french": "Je vois… Ton aventure, <NAME_SHIN_8888>,\nce n'était pas seulement pour récupérer ta mère.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うん…　もし　みんなと[会/あ]えなかったら\nオレ　ずっと[妖怪/ようかい]を[恨/うら]んでいたと[思/おも]う。",
+    "french": "Oui… Si je ne vous avais pas rencontrés,\nje pense que j'aurais toujours détesté les Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "でも　そうならなくて　ホントによかった！\nきっと　イツキも[同/おな]じように[思/おも]ってるよ。",
+    "french": "Mais ça ne s'est pas passé comme ça, et tant mieux !\nDaniel pense sûrement la même chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "「[妖怪/ようかい]なんか[信用/しんよう]できない！」って[言/い]ってたのに\n[妖怪/ようかい]の[王様/おうさま]になっちゃうんだもんね！！",
+    "french": "Lui qui disait « On ne peut pas faire confiance aux Yo-kai ! »,\nil est devenu le roi des Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "エンマは　オレのいる[世界/せかい]でも[元気/げんき]にしてるよ。\n[人間界/にんげんかい]にも　しょっちゅう[来/き]てたっけな～。",
+    "french": "Dans mon monde, Enma est en pleine forme.\nIl venait souvent dans le monde des humains, d'ailleurs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>の[世界/せかい]のイツキかぁ。\nいつか　[会/あ]ってみたいな！",
+    "french": "Le Daniel de ton monde, <NAME_KETA_8888>…\nJ'aimerais bien le rencontrer un jour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうだね　この[戦/たたか]いが[終/お]わったら\n[会/あ]いに[行/い]ってみようか！",
+    "french": "Oui, quand ce combat sera fini,\non ira le voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]は　オレがイツキの[力/ちから]にならなくっちゃ。\n[空亡/そらなき]を[倒/たお]して　[妖魔界/ようまかい]を[助/たす]けるんだ！",
+    "french": "Cette fois, c'est moi qui dois aider Daniel.\nOn va battre Mavrilyos et sauver le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうだね　<NAME_SHIN_8888>！\n[明日/あした]…　がんばろうね。",
+    "french": "Oui, <NAME_SHIN_8888> !\nDemain… on donne tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "うん　がんばろう！",
+    "french": "Oui, on donne tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "みんな　よく[眠/ねむ]れたようだな。",
+    "french": "On dirait que tout le monde a bien dormi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[破邪/はじゃ]の[力/ちから]も　[体/からだ]になじんだ[様子/ようす]…。\nこれなら　[妖魔界/ようまかい]に[立/た]ち[入/い]っても　[問題/もんだい]なかろう。",
+    "french": "Le pouvoir de purification semble bien installé dans vos corps…\nVous pourrez entrer dans le monde des Yo-kai sans problème.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[準備/じゅんび]は[万端/ばんたん]ってワケだ。\nそれじゃ　コイツを[渡/わた]しておくぜ。",
+    "french": "Tout est prêt, alors.\nTenez, je vous confie ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　イツキ！",
+    "french": "Merci, Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "みんな　[行/い]きましょう…\n[妖魔界/ようまかい]に！！",
+    "french": "Allons-y, tout le monde…\ndans le monde des Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[行/い]こう！！",
+    "french": "Oui ! Allons-y !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うわっ…！！\nなにここ…　ホントに[妖魔界/ようまかい]なの！？",
+    "french": "Waouh… !!\nC'est quoi, ici… C'est vraiment le monde des Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[信/しん]じたくないけど…\nどうやらそうみたいだね。",
+    "french": "Je n'ai pas envie d'y croire…\nmais on dirait bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そんな　ひどい…！！",
+    "french": "Non, c'est horrible… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カイラたちは　[空亡/そらなき]を[討/う]つために[突入/とつにゅう]していった。\n[無事/ぶじ]でいるといいが…。",
+    "french": "Ananta et les autres sont partis à l'assaut pour abattre Mavrilyos.\nJ'espère qu'ils vont bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[結界/けっかい]が[破/やぶ]られたか！",
+    "french": "La barrière a cédé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]　[市街地/しがいち]へは[私/わたし]が[向/む]かいます。\nあなたは[探偵団/たんていだん]と[共/とも]に　[空亡/そらなき]を[討/う]ってください。",
+    "french": "Seigneur Enma, je m'occupe de la ville.\nVous, abattez Mavrilyos avec les détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…よし　まかせたぞ　ぬらり。",
+    "french": "… Bien, je compte sur toi, Zazel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]…　この[世界/せかい]の[何/なに]もかも\nあなたの[思/おも]い[通/どお]りになんて　させない！！",
+    "french": "Mavrilyos… Je ne te laisserai pas faire\ntout ce que tu veux de ce monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]こう　みんな…！",
+    "french": "Allons-y, tout le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_1200.cfg.bin",
+        8
+      ]
+    ]
+  }
+]

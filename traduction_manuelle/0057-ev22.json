@@ -1,0 +1,992 @@
+[
+  {
+    "source": "すみませーん\nちょっと[聞/き]きたいことが　あるんですが…。",
+    "french": "Excusez-moi\nj'aurais une question…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すみません\nちょっと[聞/き]きたいことが　あるのですが…。",
+    "french": "Excusez-moi,\nj'aurais une question à vous poser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すみませーん！\nちょっと[聞/き]きたいことが　あるんですが…。",
+    "french": "Excusez-moi !\nJ'aurais une question…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あら　めずらしいお[客/きゃく]さんね。\nどうしたのかしら？",
+    "french": "Oh, de drôles de clients.\nQu'est-ce qui vous amène ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ある[妖怪/ようかい]の[情報/じょうほう]を[集/あつ]めてまして…\nタマモっていう[名前/なまえ]なんですけど。",
+    "french": "On cherche des informations sur un Yo-kai…\nIl s'appelle Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ある[妖怪/ようかい]の[情報/じょうほう]を[集/あつ]めてて…\nタマモっていう[名前/なまえ]なんですけど。",
+    "french": "On cherche des infos sur un Yo-kai…\nIl s'appelle Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "タマモ？　それなら[知/し]ってるわよ。",
+    "french": "Scolo-pendre ? Je la connais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ホントですか！？\nあのっ　お[話/はなし]を[聞/き]いてもいいですか！？",
+    "french": "C'est vrai ?!\nEuh, on peut vous poser des questions ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]ですか！\nくわしく　お[話/はなし]を[聞/き]いてもいいですか？",
+    "french": "C'est vrai !\nOn peut vous poser des questions plus précises ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　[話/はな]してあげたいんだけどね\n[今/いま]　ちょっとお[店/みせ]が[大変/たいへん]なのよ～。",
+    "french": "Hmm, j'aimerais bien vous en parler,\nmais là, mon établissement est débordé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんたちが　なかなか[帰/かえ]ってくれなくてね\nお[店/みせ]の[準備/じゅんび]が　できないの。",
+    "french": "Les clients ne veulent pas partir,\nje ne peux pas préparer l'ouverture.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "もし　お[客/きゃく]さんを[帰/かえ]す[手伝/てつだ]いをしてくれたら\n[話/はな]してあげられるけど…　[力/ちから]を[貸/か]してくれないかしら？",
+    "french": "Si vous m'aidez à faire partir les clients,\nje pourrai vous en parler… Vous voulez bien m'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "はい！　お[客/きゃく]さんを[帰/かえ]してあげればいいんですね。\nオレ　[手伝/てつだ]います！",
+    "french": "Oui ! Il faut faire partir les clients, c'est ça ?\nJe vais vous aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "はい！　お[客/きゃく]さんを[帰/かえ]してあげればいいんですね。\nわたし　[手伝/てつだ]います！",
+    "french": "Oui ! Il faut faire partir les clients, c'est ça ?\nJe vais vous aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "はい！　お[客/きゃく]さんを[帰/かえ]してあげればいいんですね。\n[私/わたし]　[手伝/てつだ]います！",
+    "french": "Oui ! Il faut faire partir les clients, c'est ça ?\nJe vais vous aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんを[帰/かえ]してあげればいいんですね。\n[僕/ぼく]が[手伝/てつだ]いますよ。",
+    "french": "Il faut faire partir les clients, c'est ça ?\nJe vais vous aider.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "はい！　お[客/きゃく]さんを[帰/かえ]してあげればいいんですね！？\nオレ　[手伝/てつだ]いますよ！",
+    "french": "Oui ! Il faut faire partir les clients, c'est ça ?!\nJe vais vous aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[頼/たの]もしいのね。\nそれじゃあ　お[願/ねが]いしちゃおうかしら♪",
+    "french": "Hi hi, tu es bien serviable.\nAlors je compte sur toi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんは　きっと[帰/かえ]らない[理由/りゆう]があるはずよ。\nまずは　[話/はなし]を[聞/き]いてみてちょうだい。",
+    "french": "Les clients ont sûrement une raison de ne pas partir.\nCommence par leur parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "あら　[残念/ざんねん]…。　それじゃあ[悪/わる]いけど\nお[客/きゃく]さんが[帰/かえ]るまで　[待/ま]っててくれるかしら。",
+    "french": "Oh, dommage… Alors désolée,\nmais attends que les clients soient partis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "でも　このままだと[帰/かえ]ってくれないと[思/おも]うのよね…\n[困/こま]ったわねぇ…。",
+    "french": "Mais comme ça, je crois qu'ils ne partiront jamais…\nQuel embarras…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ダーハッハッハ！　[今日/きょう]はゴキゲンだぜ～！",
+    "french": "Wahaha ! Je suis de super bonne humeur aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんだぁ？　[帰/かえ]ってほしいだと！？\nナマ[言/い]ってんじゃねぇぞ　[新顔/しんがお]が！！　オルァッ！",
+    "french": "Quoi ? Tu veux que je parte ?!\nNe fais pas le malin, le nouveau !! Hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレはここの[常連/じょうれん]だぞ！\n[追/お]い[出/だ]そうってなら　[相手/あいて]になるぞ～！！<SEL0001/0/1>",
+    "french": "Je suis un habitué, ici !\nSi tu veux me mettre dehors, je vais te montrer !!<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へぇ…　[言/い]うじゃないの。\n[度胸/どきょう]だけは　[並/な]みの[妖怪/ようかい]とは[違/ちが]うってわけかい。",
+    "french": "Tiens… T'as du culot.\nTu n'es pas un Yo-kai ordinaire, question cran.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だが　オレもこう[見/み]えて　[昔/むかし]は[相当/そうとう]ヤンチャしててな…\nそれはもう　[並/な]みのヤンチャじゃねぇわけよ。",
+    "french": "Mais vois-tu, moi aussi, j'ai été un sacré voyou, autrefois…\nEt pas un voyou ordinaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]の[骨/ほね]の[何本/なんぼん]かは　オレのおしゃぶり[用/よう]の[骨/ほね]となるが\nそれでもやるってんだな！？<SEL0001/0/1>",
+    "french": "Quelques-uns de tes os vont me servir d'os à ronger,\ntu veux quand même te battre ?!<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ふっ　オレの[殺気/さっき]に[恐/おそ]れをなしたようだな。\nまあ　[正/ただ]しい[選択/せんたく]だと[思/おも]うぜ。",
+    "french": "Hé, mon aura meurtrière te fait peur.\nBon, c'est le bon choix.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "んじゃ　[宴/うたげ]を[再開/さいかい]するぜ！\nまた[絡/から]んでくるんじゃねーぞ！",
+    "french": "Bon, je reprends la fête !\nNe reviens pas m'embêter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "…お　おいおい　まさか[本気/ほんき]か？\n[本気/ほんき]で[戦/たたか]おうってわけじゃないよな…？",
+    "french": "… H… Hé, hé, tu n'es pas sérieux ?\nTu ne veux pas vraiment te battre… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]…　アレだぜ？\nオレと[戦/たたか]ったらお[前/まえ]の[体/からだ]　バラバラになるんだぜ…？",
+    "french": "Tu sais… Si tu te bats contre moi,\nton corps va finir en morceaux… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]のためを[思/おも]って[言/い]うけどな！\nあ　あきらめろ…！！　なっ！？<SEL0001/0/1>",
+    "french": "Je te dis ça pour ton bien !\nA… Abandonne… !! D'accord ?!<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "…………ホッ。",
+    "french": "………… Ouf.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ふ　ふん…！　オレの[殺気/さっき]に[恐/おそ]れをなしたようだな。\nまあ　[正/ただ]しい[選択/せんたく]だと[思/おも]うぜ。",
+    "french": "H… Hmph… ! Mon aura meurtrière te fait peur.\nBon, c'est le bon choix.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "……！！　そうか！　あきらめてくれるか！",
+    "french": "…… !! Ah bon ! Tu abandonnes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いやー！　よかった　よかった！\nやっぱり　[平和/へいわ]が[一番/いちばん]だよな！　うん！",
+    "french": "Ah, tant mieux, tant mieux !\nLa paix, c'est ce qu'il y a de mieux ! Hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "もう[絡/から]んでくるんじゃねーぞ！！！",
+    "french": "Ne reviens plus m'embêter !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "すみませぇぇぇん！！\n[調子/ちょうし]のってました…。",
+    "french": "Pardonnez-moiiii !!\nJe me suis cru plus fort que je ne suis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いい[気分/きぶん]になって　ちょっと[気/き]が[大/おお]きくなったんです…\n[本当/ほんとう]の[私/わたし]は　すごく[小心者/しょうしんもの]なんです…。",
+    "french": "J'étais de bonne humeur, je me suis un peu emporté…\nEn vrai, je suis super trouillard…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ヤンチャなんてしてないです…\n[昔/むかし]から　マーキングだけが[日課/にっか]のただの[妖怪/ようかい]です…。",
+    "french": "Je n'ai jamais été un voyou…\nDepuis toujours, je suis juste un Yo-kai qui marque son territoire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "……なんだか　[本当/ほんとう]の[自分/じぶん]をさらけ[出/だ]したら\nスッキリしました。",
+    "french": "…… Je ne sais pas pourquoi, mais montrer qui je suis vraiment,\nça m'a fait du bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます…\nこれで[気持/きも]ちよく　[帰/かえ]れます！",
+    "french": "Merci beaucoup…\nComme ça, je peux rentrer le cœur léger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "やっぱ　この[店/みせ]は[最高/さいこう]でちゅねー！！\nオレちゃま　[今日/きょう]からここに[住/す]むでちゅ！！",
+    "french": "Cet endroit, c'est vraiment le meilleur !!\nÀ partir d'aujourd'hui, ze vais habiter ici !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[帰/かえ]ってほしい？\nママが[言/い]ってたでちゅか…？",
+    "french": "Hein, tu veux que ze parte ?\nC'est la patronne qui l'a dit… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなぁ～～…。",
+    "french": "N… Noooon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…わかったでちゅ。　でもそのかわり\n[CR2]シメのフルーツ[牛乳/ぎゅうにゅう][C]を[持/も]ってくるでちゅ！",
+    "french": "… D'accord. Mais en échange,\napporte-moi un [CR2]lait aux fruits pour finir[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "アレがないと　[帰/かえ]れるもんも[帰/かえ]れないでちゅ！\nさあ！　[CR2]フルーツ[牛乳/ぎゅうにゅう][C]を[渡/わた]すでちゅー！",
+    "french": "Sans ça, ze peux pas rentrer !\nAllez ! Donne-moi un [CR2]lait aux fruits[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "アレがないと　[帰/かえ]れるもんも[帰/かえ]れないでちゅ！\nさあ！　[CR2]フルーツ[牛乳/ぎゅうにゅう][C]を[渡/わた]すでちゅー！<SEL0001/0/1>",
+    "french": "Sans ça, ze peux pas rentrer !\nAllez ! Donne-moi un [CR2]lait aux fruits[C] !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ホントに[持/も]ってきたでちゅ！？\nキチャマ　なかなかやるでちゅね…！",
+    "french": "Tu l'as vraiment apporté ?!\nT'es plutôt fort, toi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　[帰/かえ]ることはできないでちゅねー！！\n[今日/きょう]から　ここはオレちゃまの[家/いえ]となるのでちゅ！！",
+    "french": "Alors ze ne peux pas rentrer !!\nÀ partir d'aujourd'hui, c'est ma maison ici !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺ！　ぬっぺ　ぬっぺ～♪",
+    "french": "Nuppé ! Nuppé, nuppé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　なに…？",
+    "french": "Hein ! Quoi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　なにかな…？",
+    "french": "Euh… Qu'est-ce qu'il y a… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　なんだ…？",
+    "french": "Hein ! Quoi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぬぬぬ！　ぬぬっぺ！　ぬっぺぬっぺ♪",
+    "french": "Nunu ! Nunuppé ! Nuppé nuppé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺ　ぬぬぬぺ　ぬっぺ　ぬぺ？<TALK_SEL1517>",
+    "french": "Nupé, nunupé, nuppé, nupé ?<TALK_SEL1517>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ぬ………",
+    "french": "Nu………",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺ！！　ぬっぺぬっぺ！！　ぺっ！！",
+    "french": "Nuppé !! Nuppé nuppé !! Pé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うわああ！　なんか[怒/おこ]ってるんだけど！",
+    "french": "Waaah ! Il a l'air en colère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "きゃっ！　なんかすごく[怒/おこ]ってる！？",
+    "french": "Ah ! Il a l'air très en colère ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "な…　なんかすごく[怒/おこ]っているような…",
+    "french": "Il… Il a l'air très en colère…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うおぉぉ！　なんだ！？\nすげー[怒/おこ]りはじめたんだけど！？",
+    "french": "Wouah ! Quoi ?!\nIl s'est mis super en colère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なんか[変/へん]なこと[言/い]っちゃったかな…\nひとまず　[出直/でなお]そう！",
+    "french": "J'ai dit un truc bizarre ?…\nRevenons plus tard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "なんか[変/へん]なこと[言/い]っちゃったかな…\nとりあえず　[出直/でなお]そう。",
+    "french": "J'ai dit un truc bizarre ?…\nRevenons plus tard.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なんか[変/へん]なこと[言/い]っちゃったのか…！？\nと　とりあえず　[出直/でなお]すか！",
+    "french": "J'ai dit un truc bizarre ?!\nB… Bon, on revient plus tard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺ　ぬぺ～～♪",
+    "french": "Nupé, nupééé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺぬぬっぺ　ぬぺ♪　ぬぬっぺ？<TALK_SEL1518>",
+    "french": "Nuppé nunuppé, nupé ♪ Nunuppé ?<TALK_SEL1518>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺ♪　ぬぺぬぺ～～♪♪",
+    "french": "Nupé ♪ Nupé nupééé ♪♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺ　ぬぬぬぺ　ぺっぺ♪　\nぬぺっほ　ぬぺ　ぬぺ？<TALK_SEL1519>",
+    "french": "Nupé, nunupé, péppé ♪\nNupého, nupé, nupé ?<TALK_SEL1519>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺ！！　ぬっぺぬっぺ！！　ぺっぺっ！！",
+    "french": "Nuppé !! Nuppé nuppé !! Pépé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺ！！　ぬっぺぬっぺ！！　ぺっぺっぺっ！！",
+    "french": "Nuppé !! Nuppé nuppé !! Pépépé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺ♪　ぬぺぬぺぬぺ～～♪♪",
+    "french": "Nupé ♪ Nupé nupé nupééé ♪♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺぬぺ♪\nぬっぺほ　ぬっぺほ～♪",
+    "french": "Nupé nupé ♪\nNuppého, nuppéhooo ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "よかった…！　なんとかゴキゲンになってくれた！\nこれで[帰/かえ]ってくれるはず……。",
+    "french": "Ouf… ! Il a retrouvé sa bonne humeur !\nComme ça, il devrait partir……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "よかった…！　なんとかゴキゲンになってくれた。\nこれで[帰/かえ]ってくれるはず……。",
+    "french": "Ouf… ! Il a retrouvé sa bonne humeur.\nComme ça, il devrait partir……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "よかった…！　なんとかゴキゲンになってくれたぜ！\nこれで[帰/かえ]ってくれるはず……。",
+    "french": "Ouf… ! Il a retrouvé sa bonne humeur !\nComme ça, il devrait partir……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ぬぺぬぺ～～♪",
+    "french": "Nupé nupééé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9640.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "うぅ…　[失恋/しつれん]しちゃいました…\nボクが[地味/じみ]すぎるって…",
+    "french": "Snif… Je me suis fait larguer…\nIl paraît que je suis trop banal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　この[店/みせ]でキズついた[心/こころ]をいやしてるんです…！",
+    "french": "Là, je soigne mon cœur brisé dans ce bar… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[帰/かえ]ってほしいっていうなら\n[CR2]あいじょうを[感/かん]じるような[食/た]べ[物/もの][C]　くれませんか…？",
+    "french": "Si vous voulez que je parte,\nvous me donnez [CR2]quelque chose à manger où on sent de l'amour[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[帰/かえ]ってほしいっていうなら\n[CR2]あいじょうを[感/かん]じるような[食/た]べ[物/もの][C]　くれませんか…？<SEL0001/0/1>",
+    "french": "Si vous voulez que je parte,\nvous me donnez [CR2]quelque chose à manger où on sent de l'amour[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "コレはどうかな？",
+    "french": "Et ça, ça te va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "コレなんてどうだ？",
+    "french": "Et ça, ça te va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そうですよね　タダでくれるわけないですよね…\nボクなんて　ボクなんて　ボクなんて…。",
+    "french": "Évidemment, personne ne me donnerait rien gratuitement…\nMoi, je ne suis rien, rien, rien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9650.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "よし！　まずはお[客/きゃく]さんから\n[話/はなし]を[聞/き]いてみるぞ！",
+    "french": "Bon ! D'abord, on va parler\naux clients !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "って　ちょっとー！！\nなんでバトルになるの！？",
+    "french": "Hé, attends !!\nPourquoi ça finit en combat ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "わ　わからん…！！\nとにかく[戦/たたか]うしかない…！",
+    "french": "J… Je ne sais pas… !!\nEn tout cas, il faut se battre… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぬっぺ♪\nぬっぺ　ぬっぺ～♪",
+    "french": "Nuppé ♪\nNuppé, nuppééé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よかった…\nやっと[帰/かえ]ってくれた…。",
+    "french": "Ouf…\nIl est enfin parti…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[満足/まんぞく]したってことか…\nふぅ　[一件落着/いっけんらくちゃく]だな。",
+    "french": "Il était satisfait, alors…\nOuf, affaire réglée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_9830.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

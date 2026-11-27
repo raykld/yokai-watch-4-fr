@@ -1,0 +1,59 @@
+# Scènes ev71 — visites, Savantard du sumo
+# すもうんちく魔 = Savantard du sumo (tic : クマ = -nours) ; 雷電龍 = Bossumo ; のこった = « Tiens bon ! »
+
+@ev71_2100
+0 Ça me rappelle des souvenirs…\nGrande sœur… Elle a l'air d'aller bien.
+1 Si seulement ta sœur pouvait voir\nà quoi tu ressembles maintenant, Daniel…
+2 Non, ça va.\nSi elle va bien, ça me suffit.
+3 Revenons de temps en temps\nvoir ta grande sœur comme ça !
+4 <NAME_SHIN_8888>…\nOui, merci.
+
+@ev71_2200
+0 Euh…\nE… excusez-moi de déranger !!
+1 Venir chez <NAME_FUMI_8888>\nsans me cacher… ♥
+2 On est amis, c'est normal, non ?\nT'es bizarre, <NAME_KETA_8888>.
+3 A… ah oui ! C'est normal, bien sûr !\nHé… hé hé hé…
+4 Franchement, papa…
+
+@ev71_3000
+0 Salut ! Vous vous amusez bien, nours ?\nMoi, c'est le [CG2]Savantard du sumo[C], nours.
+1 Pour tout ce qui touche aux Tournois Sumo Yo-kai, compte sur moi, nours !\nAlors, nours ? Tu veux me poser des questions ??<SEL6600/0/3>
+2 Pour tout ce qui touche aux Tournois Sumo Yo-kai, compte sur moi, nours !\nAlors, nours ? Tu veux me poser des questions ??<SEL6610/0/4>
+3 Oh… T'es pas drôle, nours…\nBon, reviens quand tu veux me poser des questions, nours !
+4 Alors je vais t'expliquer\nle [CR2]« recul »[C], nours ♪
+5 Quand on prend un coup sur le dohyo et qu'on [CR2]glisse en arrière[C]\ncomme ça, vzzzzz !, ça s'appelle le recul, nours.
+6 En fait, [CR2]moins l'adversaire a de PV[C],\nplus il glisse loin, nours !
+7 Toi qui es malin,\ntu l'avais sans doute deviné, mais…
+8 Pour le recul, les [CR2]techniques[C] <CMD_SKILL> font [CR2]reculer\nbeaucoup plus[C] que les attaques normales <CMD_NORMAL_ATTACK>, nours.
+9 Évidemment, plus la technique est puissante, plus l'effet est fort,\nmais les techniques [CR2]d'altération d'état[C] ont [CR2]peu de recul[C], nours.
+10 Alors, privilégier la force du recul\nou l'effet de la technique, c'est à toi de voir, nours !
+11 Bref ! Changer avec <CMD_SKILL_SELECT> et enchaîner les techniques,\nc'est le secret pour envoyer valser l'ennemi, nours.
+12 Selon les combinaisons de techniques, tu trouveras\npeut-être une stratégie de folie, nours !
+13 Voilà pour mon savoir\nsur le « recul », nours.
+14 Alors je vais t'expliquer\nl'état [CR2]« étourdi »[C], nours ♪
+15 Comme son nom l'indique, c'est quand on est tout étourdi, nours.\nÇa arrive surtout quand on [CR2]encaisse des dégâts sans arrêt[C], nours.
+16 Alors quand il y a beaucoup d'ennemis,\n[CR2]viser toujours le même[C], ça peut être une bonne idée, nours.
+17 En plus, si tu attaques avec un [CR2]élément faible[C],\nl'ennemi sera bien plus facilement étourdi, nours !
+18 Quand il est étourdi, envoie-lui\naussitôt une technique puissante, nours !
+19 Bon, passons au niveau avancé, nours.\nQuand tu n'arrives vraiment pas à gagner, tu revois ton équipement, nours ?
+20 Rien qu'en t'adaptant à [CR2]l'élément faible de l'adversaire[C]\nou en prenant [CR2]une arme qui frappe souvent[C], ça aide, nours.
+21 Selon ta façon de combattre, ton impression des combats\nde sumo pourrait changer du tout au tout, nours.
+22 Voilà pour mon savoir\nsur l'état « étourdi », nours.
+23 Alors je vais t'expliquer\nle [CR2]« Tiens bon ! »[C], nours ♪
+24 Aux Tournois Sumo, quand une attaque puissante touche, il arrive parfois\nque l'adversaire [CR2]résiste au bord du dohyo[C], nours.
+25 La victoire semble acquise, mais non… !\nC'est un moment où tout le stade frissonne, nours !
+26 Un fan des Tournois Sumo Yo-kai qui ne connaît pas le « Tiens bon ! »,\non le traite d'imposteur, nours.
+27 Mais ce « Tiens bon ! »\nn'arrive pas à tous les coups, nours.
+28 Ça arrive surtout quand tu le fais beaucoup reculer avec des attaques\nen rafale et qu'il est [CR2]acculé au bord du dohyo[C], nours !
+29 Si un ennemi résiste au bord du dohyo,\nachève-le d'un grand coup avec <CMD_RESERVE_CHANGE>, nours !
+30 Le cri du commentateur, « Il n'a pas tenuuu ! »,\nc'est si bon qu'on ne s'en lasse jamais, nours ♪
+31 Voilà pour mon savoir\nsur le « Tiens bon ! », nours.
+32 Alors je vais t'expliquer\nle [CR2]« grand champion légendaire »[C], nours ♪
+33 Hé hé hé… Le moment est enfin venu\nde t'apprendre « ça », nours…
+34 « Ça », c'est tout simplement… l'astuce pour\nprovoquer [CR2]une faille chez le grand champion légendaire[C], nours !!
+35 Puissance, vitesse, endurance…\nIl est vraiment le plus fort en tout…
+36 Et quand il se donne à fond, l'énergie qui jaillit\nde tout son corps, c'est impressionnant, nours !
+37 Mais en fait, c'est justement là\nla [CR2]seule chance de l'étourdir[C], nours !
+38 Autrement dit, quand Bossumo est [CR2]couvert d'éclairs[C],\nattaque-le sans hésiter avec des [CR2]techniques puissantes[C], nours !
+39 Bien sûr, ce n'est pas facile,\nmais ça vaut largement le coup d'essayer, nours !
+40 Pour ton grand combat contre le grand champion légendaire,\nje croise les doigts pour toi, nours !

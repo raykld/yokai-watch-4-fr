@@ -1,0 +1,1124 @@
+[
+  {
+    "source": "アンタかい！？　[修行/しゅぎょう]して[強/つよ]くなりたいってのは！？",
+    "french": "C'est toi ?! Celle qui veut s'entraîner pour devenir forte ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "は　はい…　[有星/ありほし]タエと[言/い]います…。",
+    "french": "O… Oui… Je m'appelle Colette Arihoshi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そんな[声/こえ]じゃ　ぜんぜん[聞/き]こえないよ！！\n[少/すこ]しは[年寄/としよ]りの[耳/みみ]を　[労/いた]わったらどうだい！！",
+    "french": "Avec cette petite voix, je n'entends rien du tout !!\nAie un peu pitié des oreilles des vieux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ひいっ！\nは　はいいぃ！",
+    "french": "Hiii !\nO… Ouiiii !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お　おい…　あれ[元/もと]にもどんのか…？\nあんな[海賊/かいぞく]みたいなおばば　[正直/しょうじき]キツイって…。",
+    "french": "H… Hé… Elle va redevenir normale, hein… ?\nUne Mamie pirate comme ça, franchement, c'est dur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "だれが　キツイって！？",
+    "french": "Qui est-ce qui trouve ça dur ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[耳/みみ]　めちゃめちゃ[聞/き]こえてるじゃないか！！",
+    "french": "Elle entend super bien, en fait !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…で　アンタは　なんのために[修行/しゅぎょう]するんだい！？",
+    "french": "… Et toi, pourquoi tu veux t'entraîner ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わ　[私/わたし]は…　[強/つよ]くなって\nともだちの[力/ちから]になりたいんです…！",
+    "french": "M… Moi… je veux devenir forte\npour aider mes amis… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いつも[助/たす]けてもらってばかりだから！\n[今度/こんど]は　[私/わたし]が[助/たす]ける[番/ばん]になるんです！",
+    "french": "On m'aide toujours !\nCette fois, c'est à mon tour d'aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "よく[言/い]った！　アンタならこの[修行/しゅぎょう]も\n[乗/の]りこえられるかもしれないねぇ。",
+    "french": "Bien dit ! Toi, tu pourrais peut-être\nsurmonter cet entraînement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "やっとくれ！！　モノマネキン！！",
+    "french": "Vas-y !! Humainequin !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　わし[達/たち]がビシバシしごいてやるからねぇ！\n[修行開始/しゅぎょうかいし]だよ！！",
+    "french": "Allez ! On va vous mener à la baguette !\nQue l'entraînement commence !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ひ　ひぃぃ！",
+    "french": "H… Hiii !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんが　[２人/ふたり]！？",
+    "french": "Deux Mamies ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！　この[画/え]はパンチ[効/き]きすぎだろ！",
+    "french": "Hé ! Cette image est beaucoup trop violente !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "なにボサっとしてんだい！？\nアンタたちもやるんだよ！！",
+    "french": "Qu'est-ce que vous faites plantés là ?!\nVous aussi, vous y passez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ええーーーーーー！？",
+    "french": "Quoiiiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うわっ！　うわーーーーー！！！",
+    "french": "Waah ! Waaaaah !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]げるんじゃないよ！\nおばば[流/りゅう]スクワット　２００[回追加/かいついか]だね！",
+    "french": "Pas de fuite ! Deux cents squats\nà la façon de Mamie en plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "お　お[助/たす]けーーーーーー！！！",
+    "french": "Au secouuuurs !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "さあさあ！　４５[秒/びょう]だけ[休憩/きゅうけい]したら\n[今/いま]までのを　もう１セットいくよ！！",
+    "french": "Allez, allez ! Quarante-cinq secondes de pause,\net on refait une série de tout ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "な　なんで　オレたちがーーーーー！！！",
+    "french": "Pou… Pourquoi nouuus !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "はぁ…！　はぁ…！　はぁ…！\nイツキ…　オレもそっちに[行/い]くかもしれない……。",
+    "french": "Haaa… ! Haaa… ! Haaa… !\nDaniel… je vais peut-être te rejoindre……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "う～ん………\nおばばが[１人/ひとり]…　おばばが[２人/ふたり]…　おばばが[３人/さんにん]…。",
+    "french": "Hmm………\nUne Mamie… deux Mamies… trois Mamies…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "なんだい　[情/なさ]けないねえ！\n[男/おとこ]が　[簡単/かんたん]に[音/ね]をあげるんじゃないよ！",
+    "french": "Quelle mollesse !\nUn garçon, ça ne se plaint pas si facilement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "それに[比/くら]べ　アンタはいい[度胸/どきょう]してるねえ！\nアンタは[強/つよ]くなるよ！",
+    "french": "Toi, en revanche, tu as du cran !\nTu vas devenir forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ハイ！　ありがとうございます！",
+    "french": "Oui ! Merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "アッハッハ！　アンタ　わしの[若/わか]い[頃/ころ]にそっくりだよ！\nこのまま[修行/しゅぎょう]すれば　わしみたいになれるさね！！",
+    "french": "Ahaha ! Tu es tout mon portrait quand j'étais jeune !\nSi tu continues à t'entraîner, tu deviendras comme moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "……！！　それだけは…　させない…！！\nイツキ…！　オレ　まだそっちには[行/い]けない…！！",
+    "french": "…… !! Ça… jamais… !!\nDaniel… ! Je ne peux pas encore te rejoindre… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>！　ありがとう！\n[私/わたし]　なんだか[自信/じしん]ついたよ！",
+    "french": "<NAME_SHIN_8888> ! Merci !\nJ'ai gagné confiance en moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よかった！　それならオレも\n[手伝/てつだ]ったかいがあったよ！",
+    "french": "Tant mieux ! Alors ça valait\nle coup de t'aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[正直/しょうじき]　もうあの[修行/しゅぎょう]はやりたくないけど…。",
+    "french": "Franchement, je ne veux plus jamais refaire cet entraînement, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これから　もっともっと[修行/しゅぎょう]して\nおばばさんみたいに　なってみせるから！",
+    "french": "Je vais continuer à m'entraîner encore et encore\npour devenir comme Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あー…　それは…\nあまり[無理/むり]しないようにね…。",
+    "french": "Ah… Euh, ça…\nne te force pas trop, d'accord…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　<NAME_SHIN_8888>…\nこれからも…　つき[合/あ]ってくれる？",
+    "french": "Dis, <NAME_SHIN_8888>…\ntu continueras à m'accompagner ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[当/あ]たり[前/まえ]だろ？　これからもつき[合/あ]うよ。",
+    "french": "Évidemment ! Je continuerai à t'accompagner.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…へへへ。　ありがとっ　<NAME_SHIN_8888>！",
+    "french": "… Hé hé hé. Merci, <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　これは…？",
+    "french": "Hein ! C'est… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えっと～　[今回/こんかい]のお[礼/れい]…　みたいなもの！",
+    "french": "Euh… c'est un genre\nde remerciement pour cette fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あったかそうなマフラー！\nもしかしてタエの[手作/てづく]り？",
+    "french": "Une écharpe qui a l'air bien chaude !\nC'est toi qui l'as faite, Colette ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>ってば　いつも[寒/さむ]そうなんだもん！\n[私/わたし]の[妖術/ようじゅつ]が[込/こ]めてあるから　ちょっとポカポカするよ！",
+    "french": "Tu as toujours l'air d'avoir froid, <NAME_SHIN_8888> !\nJ'y ai mis ma sorcellerie, alors elle tient un peu chaud !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ほんとだ！　ポカポカする！",
+    "french": "Ah, c'est vrai ! Elle tient chaud !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…[上手/うま]く[作/つく]れたか　わからないけど\nよかったら[使/つか]ってほしいな。",
+    "french": "… Je ne sais pas si elle est réussie,\nmais si tu veux, j'aimerais que tu la portes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[使/つか]う！　もちろん[使/つか]うよ！\nオレ　ずっと[大事/だいじ]にする！",
+    "french": "Je vais la porter ! Bien sûr que je vais la porter !\nJ'en prendrai toujours soin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　タエ！",
+    "french": "Merci, Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "……！！　うん！",
+    "french": "…… !! Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "マフラーに[穴/あな]とか[開/あ]いちゃったら　[持/も]ってきてね！\n[何回/なんかい]でも　[直/なお]してあげるから！",
+    "french": "Si ton écharpe a un trou, apporte-la-moi !\nJe la réparerai autant de fois qu'il faudra !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　わかった！\nあ…　でも[悪/わる]いし　それくらいはオレが…。",
+    "french": "Oui ! D'accord !\nAh… mais ça m'embête, ça, je peux le faire moi-même…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "いやいやいや！　[私/わたし]が[直/なお]すから！　ねっ？\nえんりょは　いらないから！",
+    "french": "Non, non, non ! C'est moi qui la répare ! Hein ?\nPas besoin de te gêner !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "う…　うん　わかったよ。\nじゃあその[時/とき]は　お[願/ねが]いするよ。",
+    "french": "B… Bon, d'accord.\nAlors à ce moment-là, je compterai sur toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "うんっ♪\nじゃあ　がんばってきて！",
+    "french": "Oui ♪\nAllez, bon courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ちょうどよかった！\nねえ！　[力/ちから]を[貸/か]してほしいの！",
+    "french": "Ah, tu tombes bien !\nDis ! J'ai besoin de ton aide !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうしたの？\nなんか[張/は]り[切/き]ってるみたいだけど…。",
+    "french": "Qu'est-ce qu'il y a ?\nTu as l'air drôlement motivée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どうしたの？\nなんだか[張/は]り[切/き]ってるね。",
+    "french": "Qu'est-ce qu'il y a ?\nTu as l'air drôlement motivée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうしたんだ？\nなんか[張/は]り[切/き]ってるみたいだけど…。",
+    "french": "Qu'est-ce qu'il y a ?\nTu as l'air drôlement motivée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…この[間/あいだ]の[妖魔界/ようまかい]での<NAME_SHIN_8888>　すごかった。\n[私/わたし]のなんか[知/し]らない[間/あいだ]に　どんどん[強/つよ]くなってて…",
+    "french": "… L'autre jour, dans le monde des Yo-kai, <NAME_SHIN_8888> était incroyable.\nSans que je m'en rende compte, il est devenu de plus en plus fort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]のみんなも　なんか[前/まえ]より\n[遠/とお]い[存在/そんざい]になっちゃった[気/き]がして…。",
+    "french": "Et j'ai l'impression que tous les détectives\nsont devenus plus lointains qu'avant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "タエちゃん…　そんなことを…。",
+    "french": "Colette… tu penses ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "タエ…　そんなことを…。",
+    "french": "Colette… tu penses ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "だから[決/き]めたの！　もっともっと[修行/しゅぎょう]して\n[妖術師/ようじゅつし]として　みんなと[肩/かた]を[並/なら]べるんだって！",
+    "french": "Alors j'ai décidé ! Je vais m'entraîner encore plus\npour être à la hauteur de tout le monde en tant que sorcière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そういうことだから　お[願/ねが]い！\n[私/わたし]の[修行/しゅぎょう]につき[合/あ]ってほしいの！",
+    "french": "Alors, s'il te plaît !\nAccompagne-moi dans mon entraînement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うん！　オレにできることがあれば\n[喜/よろこ]んで　つき[合/あ]うよ！",
+    "french": "Oui ! Si je peux faire quelque chose,\nje t'accompagnerai avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[私/わたし]にできることがあれば\n[喜/よろこ]んで　つき[合/あ]うよ！",
+    "french": "Oui ! Si je peux faire quelque chose,\nje t'accompagnerai avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うん　ボクにできることがあれば[喜/よろこ]んで！\nいっしょに　がんばろう！",
+    "french": "Oui, avec plaisir, si je peux faire quelque chose !\nFaisons de notre mieux ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おう！　[妖術/ようじゅつ]のことなら\n[先輩/せんぱい]のオレに[任/まか]せておけって！",
+    "french": "Ouais ! Pour la sorcellerie,\nfais confiance à ton aîné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　オレにできることがあれば\n[喜/よろこ]んで　つき[合/あ]うよ！",
+    "french": "Ouais ! Si je peux faire quelque chose,\nje t'accompagnerai avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "…でも　[強/つよ]い[妖術師/ようじゅつし]になるための[修行/しゅぎょう]って\n[具体的/ぐたいてき]に　なにをすればいいのかな？",
+    "french": "… Mais pour devenir une sorcière forte,\nconcrètement, il faut faire quel entraînement ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "う～～～ん…　そうだなあ…。",
+    "french": "Hmmm… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　なんだろうね…。",
+    "french": "Hmm… Je me demande…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うーん…　なにか[方法/ほうほう]はないかな…。",
+    "french": "Hmm… Il n'y a pas un moyen…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "う～～～ん…　そこだよなあ…。",
+    "french": "Hmmm… C'est bien là le problème…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　こういう[時/とき]はおばばさんに[聞/き]くのが[一番/いちばん]だよ！\nオレ　[未来/みらい]に[行/い]ってアドバイスを[聞/き]いてくる！",
+    "french": "Ah ! Dans ces cas-là, le mieux, c'est de demander à Mamie !\nJe vais aller dans le futur lui demander conseil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　こういう[時/とき]はおばばさんに[聞/き]くのが[一番/いちばん]だよ！\n[私/わたし]　[未来/みらい]に[行/い]ってアドバイスを[聞/き]いてくるね！",
+    "french": "Ah ! Dans ces cas-là, le mieux, c'est de demander à Mamie !\nJe vais aller dans le futur lui demander conseil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！　こういう[時/とき]はおばばさんに[聞/き]いてみよう。\nボクが　[未来/みらい]に[行/い]ってアドバイスを[聞/き]いてくるよ。",
+    "french": "Ah oui ! Dans ces cas-là, demandons à Mamie.\nJe vais aller dans le futur lui demander conseil.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　こういう[時/とき]はおばばに[聞/き]くのが[一番/いちばん]だな！\nオレ　[未来/みらい]に[行/い]ってアドバイスを[聞/き]いてくるよ！",
+    "french": "Ah ! Dans ces cas-là, le mieux, c'est de demander à Mamie !\nJe vais aller dans le futur lui demander conseil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "……！\nありがとう！　お[願/ねが]いします！",
+    "french": "…… !\nMerci ! Je compte sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ごめん！　ちょっと[今/いま]\nやらなきゃいけないことがあって…。",
+    "french": "Désolé ! J'ai quelque chose\nà faire en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね！　ちょっと[今/いま]\nやらなきゃいけないことがあって…。",
+    "french": "Désolée ! J'ai quelque chose\nà faire en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ごめん…　ちょっと[今/いま]\nやらなきゃいけないことがあって…。",
+    "french": "Désolé… J'ai quelque chose\nà faire en ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　ううん！　[気/き]にしないで！\nもし[大丈夫/だいじょうぶ]になったら　その[時/とき]はお[願/ねが]いね！",
+    "french": "Ah bon… Non, ne t'en fais pas !\nQuand tu seras disponible, je compterai sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん！　ちょっと[聞/き]きたいことが…",
+    "french": "Mamie ! J'ai une question…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん　ちょっと[聞/き]きたいことが…",
+    "french": "Mamie, j'ai une question…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おばば！　ちょっと[聞/き]きたいことがあるんだけど…",
+    "french": "Mamie ! J'ai une question à te poser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "って　なんか[顔色/かおいろ]わるいですけど[大丈夫/だいじょうぶ]ですか！？",
+    "french": "Hé, vous avez mauvaise mine, ça va ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "って　なんか[顔色/かおいろ]わるいけど[大丈夫/だいじょうぶ]か！？",
+    "french": "Hé, t'as mauvaise mine, ça va ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "むう…　なんだか[体/からだ]がおかしくてのう…\n[冬/ふゆ]みたいに　[寒/さむ]くて[寒/さむ]くてたまらないんじゃ…。",
+    "french": "Hmm… Je me sens bizarre…\nJ'ai froid, froid comme en hiver…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！？　この[暑/あつ]い[真夏/まなつ]に…？\nもしかして　[妖怪/ようかい]のしわざじゃ…。",
+    "french": "Quoi ?! En plein été, avec cette chaleur… ?\nCe ne serait pas un coup d'un Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "この[暑/あつ]い[真夏/まなつ]に…？\nまさか　[妖怪/ようかい]のしわざじゃ…。",
+    "french": "En plein été, avec cette chaleur… ?\nCe ne serait pas un coup d'un Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ううむ…　そうかもしれん。\nわしとしたことが[油断/ゆだん]したのう…。",
+    "french": "Hmm… Peut-être bien.\nMoi qui suis si prudente, j'ai baissé la garde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　なんとかしないと！\n[周/まわ]りを[CR2]サーチ[C]して　[妖怪/ようかい]をさがそう！",
+    "french": "En tout cas, il faut faire quelque chose !\nFaisons une [CR2]recherche[C] autour pour trouver le Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　なんとかしないと…\n[周/まわ]りを[CR2]サーチ[C]して　[妖怪/ようかい]をさがそう…！",
+    "french": "En tout cas, il faut faire quelque chose…\nFaisons une [CR2]recherche[C] autour pour trouver le Yo-kai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2615.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　[CG2]ゆきおんな[C]！\nキミが　おばばさんにとり[憑/つ]いていたんだな！",
+    "french": "Ah ! [CG2]Angélik[C] !\nC'est toi qui possédais Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　[CG2]ゆきおんな[C]！\nおばばさんに　とり[憑/つ]いていたのはアナタね！",
+    "french": "Ah ! [CG2]Angélik[C] !\nC'est toi qui possédais Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]ゆきおんな[C]！\nおばばさんに　とり[憑/つ]いていたのはキミか…！",
+    "french": "[CG2]Angélik[C] !\nC'est toi qui possédais Mamie… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　[CG2]ゆきおんな[C]！\nおばばに　とり[憑/つ]いていたのはお[前/まえ]だな！",
+    "french": "Ah ! [CG2]Angélik[C] !\nC'est toi qui possédais Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あら　[見/み]つかっちゃったのね。\nヒマつぶしで　おばあさんにとり[憑/つ]いてたのに。",
+    "french": "Oh, tu m'as trouvée.\nJe possédais la grand-mère pour passer le temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]すぐ　おばばさんに\nとり[憑/つ]くのをやめるんだ！",
+    "french": "Arrête tout de suite\nde posséder Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]すぐ　おばばさんに\nとり[憑/つ]くのをやめて！",
+    "french": "Arrête tout de suite\nde posséder Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]すぐ　おばばに\nとり[憑/つ]くのをやめるんだ！",
+    "french": "Arrête tout de suite\nde posséder Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ふーん　そんな[態度/たいど]でくるの…。",
+    "french": "Hmm, c'est comme ça que tu le prends…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　あなた[達/たち]が[遊/あそ]んでよ！",
+    "french": "Alors c'est vous qui allez jouer avec moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2618.cfg.bin",
+        9
+      ]
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "complete_trous": 868,
+  "identique": 1,
+  "remplace_equipe": 9,
+  "details": [
+    {
+      "fichier": "event/ev01_0900.cfg.bin",
+      "ligne": 15,
+      "japonais": "えっ？",
+      "equipe": "Derrière moi ?",
+      "nous": "Hein ?"
+    },
+    {
+      "fichier": "event/ev01_1750.cfg.bin",
+      "ligne": 13,
+      "japonais": "あ　ちょっと[待/ま]って！",
+      "equipe": "Hé ! Attends !",
+      "nous": "Oh, attends-moi !"
+    },
+    {
+      "fichier": "event/ev03_2000.cfg.bin",
+      "ligne": 12,
+      "japonais": "えっ！？",
+      "equipe": "?!",
+      "nous": "Hein ?!"
+    },
+    {
+      "fichier": "event/ev03_4300.cfg.bin",
+      "ligne": 5,
+      "japonais": "えっ？",
+      "equipe": "!?",
+      "nous": "Hein ?"
+    },
+    {
+      "fichier": "event/ev03_4300.cfg.bin",
+      "ligne": 6,
+      "japonais": "えっ…！？",
+      "equipe": "Euh... !?",
+      "nous": "Hein… ?!"
+    },
+    {
+      "fichier": "event/ev20_3550.cfg.bin",
+      "ligne": 28,
+      "japonais": "えっ…！？",
+      "equipe": "Quoi ?",
+      "nous": "Hein… ?!"
+    },
+    {
+      "fichier": "event/ev21_0100.cfg.bin",
+      "ligne": 5,
+      "japonais": "そうですか…。",
+      "equipe": "C'est ainsi...",
+      "nous": "Ah, d'accord…"
+    },
+    {
+      "fichier": "event/ev40_1100.cfg.bin",
+      "ligne": 6,
+      "japonais": "どうしたの　<NAME_TOUMA_888>？",
+      "equipe": "Qu'est-ce qu'il y a <NAME_TOUMA_888> ?",
+      "nous": "Qu'est-ce qu'il y a, <NAME_TOUMA_888> ?"
+    },
+    {
+      "fichier": "event/ev40_3300.cfg.bin",
+      "ligne": 19,
+      "japonais": "…え？",
+      "equipe": "Uh ?",
+      "nous": "… Pardon ?"
+    }
+  ]
+}

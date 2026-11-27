@@ -1,0 +1,1421 @@
+[
+  {
+    "source": "ねえ　もしかして[落/お]とし[物/もの]しちゃったの？\nよかったら　[私/わたし]もさがすの[手伝/てつだ]うよ！",
+    "french": "Dis, tu as perdu quelque chose ?\nSi tu veux, je peux t'aider à chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あ　いや…\n[別/べつ]にそういうのじゃ…。",
+    "french": "Ah, non…\nCe n'est pas ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…[妖怪/ようかい]！？",
+    "french": "… Des Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]と　いっしょに[行動/こうどう]しているなんて…\nキミたち　いったい[何者/なにもの]だ？",
+    "french": "Vous vous déplacez avec des Yo-kai…\nQui êtes-vous, au juste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　キミも[妖怪/ようかい]が[見/み]えるの！？\n[妖怪/ようかい]ウォッチ　[持/も]ってなさそうだけど…。",
+    "french": "Hein ! Tu vois les Yo-kai, toi aussi ?!\nPourtant, tu n'as pas l'air d'avoir de Yo-kai Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "『[妖怪/ようかい]ウォッチ』…？",
+    "french": "Une « Yo-kai Watch »… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なるほど　そういう[道具/どうぐ]を[使/つか]って\nキミたちは[妖怪/ようかい]の[姿/すがた]を[見/み]ることができるのか。",
+    "french": "Je vois, c'est grâce à ce genre d'outil\nque vous pouvez voir les Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]は[鬼太郎/きたろう]。\n[妖怪/ようかい]に[近/ちか]い[存在/そんざい]…　くらいに[思/おも]ってくれていい。",
+    "french": "Je suis Kitaro.\nConsidère-moi comme un être proche des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なるほど。\nそれなら[妖怪/ようかい]も[見/み]…",
+    "french": "Je vois.\nAlors il peut voir les Yo-ka…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ゲッ…　ゲゲゲ～～～～！？",
+    "french": "Gé… Gégégééé ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　ウィスパー！\n[変/か]わったおどろき[方/かた]しないでくれる！？",
+    "french": "Hé, Whisper !\nNe t'étonne pas d'une façon aussi bizarre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]に　[最/もっと]も[古/ふる]くから[存在/そんざい]するといわれている\n『[幽霊族/ゆうれいぞく]』　[最後/さいご]のひとりで…",
+    "french": "Le dernier membre de la « tribu des fantômes »,\nqui existerait depuis la nuit des temps dans le monde des humains…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ポストを[通/つう]じて　[人々/ひとびと]の[悩/なや]みを[聞/き]き\n[助/たす]けを[必要/ひつよう]としている[者/もの]に　[手/て]を[差/さ]し[伸/の]べるという…",
+    "french": "Celui qui écoute les soucis des gens grâce à la boîte aux lettres Yo-kai\net tend la main à ceux qui ont besoin d'aide…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あの　[鬼太郎/きたろう]さん　でうぃすか～～～～！？",
+    "french": "C'est le grand Kitaro ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ！　\nちょっと　[私/わたし]たちと[似/に]てるね。",
+    "french": "C'est vrai ?!\nTu nous ressembles un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[似/に]ている…？",
+    "french": "Je vous ressemble… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "オレたちも　[妖怪探偵団/ようかいたんていだん]として\n[妖怪/ようかい]が[関係/かんけい]している[怪奇案件/かいきあんけん]を　[調/しら]べてるんだ！",
+    "french": "Nous aussi, en tant que détectives Yo-kai,\non enquête sur des affaires étranges liées aux Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "そうか…\nそれなら　[父/とう]さんを[見/み]たかもしれないな。",
+    "french": "Je vois…\nAlors vous avez peut-être vu mon père.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんって…　[鬼太郎/きたろう]さんの？",
+    "french": "Ton père… celui de Kitaro ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[父/とう]さんをさがしていて…\nこの[街/まち]に[住/す]んでる[人/ひと]からの[情報/じょうほう]がほしかったんだ。",
+    "french": "Oui, je cherche mon père…\nJ'avais besoin d'infos des gens qui habitent dans cette ville.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[少/すこ]し　[話/はなし]をきいてもいいかい？",
+    "french": "Je peux vous poser quelques questions ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "もちろん！\nオレたちが[知/し]ってることなら　[何/なん]でも[答/こた]えるよ！",
+    "french": "Bien sûr !\nOn répondra à tout ce qu'on sait !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう。",
+    "french": "Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんをさがしているって[言/い]ってたけど\nこの[街/まち]に[今/いま]いるってことだよね？",
+    "french": "Tu dis que tu cherches ton père,\nça veut dire qu'il est dans cette ville en ce moment ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[父/とう]さんの[妖気/ようき]の[反応/はんのう]があったんだ。",
+    "french": "Oui, j'ai détecté l'énergie Yo-kai de mon père.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あちこち[移動/いどう]しているみたいで…\n[多分/たぶん]　まだこの[街/まち]のどこかにいるはず。",
+    "french": "Il a l'air de se déplacer un peu partout…\nIl doit encore être quelque part dans cette ville.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "それで　キミたちに[聞/き]きたいんだけど\n[父/とう]さんを[見/み]てないだろうか？",
+    "french": "Alors je voulais vous demander :\nvous n'auriez pas vu mon père ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[鬼太郎/きたろう]のお[父/とう]さんって…\nどんな[姿/すがた]なの？",
+    "french": "Le père de Kitaro…\nIl ressemble à quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "それは　[私/わたくし]にお[任/まか]せを！",
+    "french": "Laissez-moi faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[以前/いぜん]　[妖怪/ようかい]ネットニュースの[記事/きじ]で\n[特集/とくしゅう]を[組/く]まれていまして…　あっ　これです！",
+    "french": "Il a fait l'objet d'un reportage\ndans les infos du Yo-kai Net… Ah, le voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "こちらが[鬼太郎/きたろう]さんのお[父様/とうさま]…\n『[目玉/めだま]おやじ』さんでございまぁす！",
+    "french": "Voici le père du grand Kitaro…\nle grand « Medama-Oyaji » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "えっ…\nええ～～～～～！？",
+    "french": "Hein…\nQuoiiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "め…　[目玉/めだま]…！",
+    "french": "Un… Un œil… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "…そんなに[驚/おどろ]くことか？",
+    "french": "… C'est si étonnant que ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "でも　その[反応/はんのう]だと\n[父/とう]さんを[見/み]かけたことはないみたいだな。",
+    "french": "Mais à votre réaction,\nvous n'avez jamais vu mon père.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "うん…　[見/み]かけたら\n[忘/わす]れられない[見/み]た[目/め]してるし…。",
+    "french": "Oui… On n'oublierait pas\nquelqu'un avec une tête pareille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね　[鬼太郎/きたろう]。\nでも　[私/わたし]たちもさがすの[手伝/てつだ]うから！",
+    "french": "Désolée, Kitaro.\nMais on va t'aider à chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "キミたちは　[怪奇案件/かいきあんけん]というやつを\n[調/しら]べているんだろう？",
+    "french": "Vous enquêtez sur ce que vous appelez\ndes affaires étranges, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "この[街/まち]のひとたちが[困/こま]っているなら\nそっちを[優先/ゆうせん]するべきだと[思/おも]う。",
+    "french": "Si les gens de cette ville ont des ennuis,\nje pense que vous devriez vous en occuper en priorité.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "これは　[僕/ぼく]の[問題/もんだい]だから\n[気/き]にしなくていい。",
+    "french": "C'est mon problème,\nne vous en faites pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[確/たし]かに　[怪奇案件/かいきあんけん]も[気/き]になるけど…",
+    "french": "C'est vrai que les affaires étranges m'intriguent…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[目/め]の[前/まえ]で[困/こま]っている[人/ひと]を\n[放/ほう]っておくなんて　できないよ！",
+    "french": "Mais je ne peux pas laisser\nquelqu'un en difficulté juste devant moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "そうそう！　[困/こま]ってる[人/ひと]を[助/たす]ける…\nそれがオレたち　[妖怪探偵団/ようかいたんていだん]なんだ！",
+    "french": "C'est clair ! Aider ceux qui ont des problèmes…\nc'est ça, les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "…ありがとう。\nキミたちは　いい[人間/にんげん]なんだな。",
+    "french": "… Merci.\nVous êtes de bons humains.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "へへっ…！\nそういわれると　[照/て]れるな～。",
+    "french": "Hé hé… !\nQuand on me dit ça, je suis tout gêné.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]おやじさん　この[公園/こうえん]にいないなら\nどこにいるんだろう…。",
+    "french": "Si Medama-Oyaji n'est pas dans ce parc,\noù peut-il bien être…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "この[町/まち]で[他/ほか]に２か[所/しょ]ほど　[強/つよ]い[反応/はんのう]があったんだ。\n[小学校/しょうがっこう]の[近/ちか]くと　にぎやかな[商店街/しょうてんがい]のようだ。",
+    "french": "J'ai détecté deux autres fortes réactions dans cette ville.\nPrès de l'école primaire, et dans une rue commerçante animée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "それなら　[CR2][龍見川端/たつみかわばた]の[北/きた][C]と\n[CR2][新元町商店街/しんもとまちしょうてんがい][C]だな！",
+    "french": "Alors ce sont [CR2]Émerade Nord[C]\net le [CR2]Quartier d'Excellence[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "よしっ！　それじゃあ\nその２か[所/しょ]で[捜索開始/そうさくかいし]だ～！",
+    "french": "Bien ! Alors on commence les recherches\naux deux endroits !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "そうか。\nそれじゃあ　[都合/つごう]のいいときに[声/こえ]をかけてくれ。",
+    "french": "Je vois.\nAlors parle-moi quand ça t'arrangera.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "ちょっ…　マジですかぁ！？\n[鬼太郎/きたろう]さんの[頼/たの]みを　[聞/き]かないなんて！！",
+    "french": "Hé… Sérieux ?!\nVous refusez une demande du grand Kitaro ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "…まあ　[心/こころ]の[準備/じゅんび]ってのがあるでしょうけど…\n[次/つぎ]は　[絶対/ぜったい]うけるんですよぉ！",
+    "french": "… Bon, il faut peut-être vous préparer…\nmais la prochaine fois, acceptez, c'est obligé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1100.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]おやじさん　いなかったね…。",
+    "french": "Medama-Oyaji n'était pas là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　でも[目撃情報/もくげきじょうほう]は[聞/き]けたし\n[収穫/しゅうかく]はあったよ。",
+    "french": "Oui, mais on a eu des témoignages,\ndonc ce n'est pas pour rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "でも　[反応/はんのう]があった[場所/ばしょ]は\nもう[移動/いどう]した[後/あと]だったわけだし…",
+    "french": "Mais il était déjà reparti\ndes endroits où on l'avait détecté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]おやじさんが　[今/いま]も[移動/いどう]しているなら\nこの[街/まち]にはもう　いないかもしれないんじゃ…？",
+    "french": "Si Medama-Oyaji continue de se déplacer,\nil n'est peut-être plus dans cette ville… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あの　ちょっといいかな。",
+    "french": "Euh… Je peux dire quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "オグたちや　ホンマグロ[大将/たいしょう]の[目撃情報/もくげきじょうほう]から\n[目玉/めだま]おやじさんの[行/い]き[先/さき]を　[推測/すいそく]できると[思/おも]う。",
+    "french": "D'après ce que nous ont dit Perfœil et Poisseux,\non peut deviner où Medama-Oyaji est allé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？　どういうこと？",
+    "french": "Hein ?! Comment ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "トグが[言/い]ってたこと　[覚/おぼ]えてる？\n『[何/なに]かをさがしていたみたいだった』って。",
+    "french": "Vous vous souvenez de ce qu'a dit Tog ?\n« Il avait l'air de chercher quelque chose. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[多分/たぶん]　ドラッグストアに[売/う]ってるような\n『[何/なに]か』を　さがしてるんじゃないかな…。",
+    "french": "À mon avis, il cherche « quelque chose »\nqu'on vend en pharmacie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "…『[目薬/めぐすり]』かもしれない。",
+    "french": "… Peut-être « du collyre ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[目薬/めぐすり]…　そうか！",
+    "french": "Du collyre… Mais oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ホンマグロ[大将/たいしょう]の[言/い]ってた\n『[目/め]の[疲/つか]れにいい』って[話/はなし]ね！",
+    "french": "Poisseux a parlé de quelque chose\nde « bon pour les yeux fatigués » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]おやじさんが　さがしてる[目薬/めぐすり]っていっても\nどんなのか　[全/まった]くわからないしなぁ…。",
+    "french": "Mais le collyre que cherche Medama-Oyaji,\non n'a aucune idée de ce que c'est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "フッフッフ…　[有能執事/ゆうのうしつじ]である\nこの[私/わたくし]に　[心当/こころあ]たりがあります！",
+    "french": "Hé hé hé… Moi, le majordome compétent,\nj'ai une petite idée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]で　[効能/こうのう]がスゴイと[評判/ひょうばん]の\n[CG2]『メガパチクリーン』[C]という[目薬/めぐすり]があるそうでうぃす。",
+    "french": "Dans le monde des Yo-kai, il paraît qu'il y a un collyre réputé super efficace :\nle [CG2]« Mégapachi Clean »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[潤/うるお]い[効果/こうか]に[関/かん]しては　ひとさしするだけで\n１０[年/ねん]まばたきしなくても　ヘッチャラとか！",
+    "french": "Côté hydratation, une seule goutte suffit\npour tenir dix ans sans cligner des yeux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "…ただ　[目玉/めだま]がチャームポイントの[妖怪/ようかい]によって\n[買/か]い[占/し]められることが　[多/おお]いそうでして。",
+    "french": "… Seulement, il est souvent acheté en masse\npar des Yo-kai dont les yeux sont le point fort.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "この[時代/じだい]では　[市場/しじょう]に[出回/でまわ]る[数/かず]が[少/すく]なく\n[激/げき]レアな[目薬/めぐすり]になっているみたいですよ。",
+    "french": "À notre époque, il en circule très peu sur le marché,\nc'est devenu un collyre ultra-rare.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "…もしかして！\n[目玉/めだま]おやじさん　[過去/かこ]の[妖魔界/ようまかい]に[行/い]ったんじゃない？",
+    "french": "… Ça y est ! Medama-Oyaji\nest peut-être allé dans le monde des Yo-kai du passé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ほほ～う　なるほど！\nそれでしたら　[足/あし]どりがつかめないのも[納得/なっとく]です！",
+    "french": "Oh oh, je vois !\nPas étonnant qu'on n'arrive pas à suivre sa trace !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]のって…\n[時代/じだい]を[超/こ]えることなんてできるのか？",
+    "french": "Du passé… ?\nOn peut traverser les époques ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "うん。\n[時代/じだい]を[超/こ]える　[不思議/ふしぎ]なトビラがあるんだ。",
+    "french": "Oui.\nIl existe des portes mystérieuses qui traversent le temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "まあ　オレたちにも\n[原理/げんり]はよくわかってないんだけど…。",
+    "french": "Bon, nous non plus,\non ne comprend pas bien comment ça marche…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そんなものが　ここにはあるのか…。",
+    "french": "Il existe des choses pareilles ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　その[妖魔界/ようまかい]に[行/い]ってみよう。\nまた[道案内/みちあんない]を　[頼/たの]んだよ。",
+    "french": "Alors allons dans ce monde des Yo-kai.\nJe compte encore sur vous pour me guider.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "うん　[任/まか]せて！",
+    "french": "Oui, compte sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]って　<NAME_NATSUME_8>。",
+    "french": "Attends, <NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[鬼太郎/きたろう]さんには　ここで[待/ま]ってもらったほうが\n[目玉/めだま]おやじさんと[行/い]き[違/ちが]わずに[済/す]むかもしれない。",
+    "french": "Si Kitaro nous attend ici,\non risque moins de rater Medama-Oyaji.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そうか　もし[父/とう]さんが[妖魔界/ようまかい]にいるとしたら\n[行/い]き[違/ちが]いが[起/お]きるかもしれないしな…。",
+    "french": "C'est vrai, si mon père est dans le monde des Yo-kai,\non pourrait se croiser sans se voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "…わかった　その[世界/せかい]のことも\nキミたちのほうが[詳/くわ]しそうだし　[任/まか]せていいかい？",
+    "french": "… D'accord, vous semblez mieux connaître ce monde que moi,\nje peux compter sur vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[任/まか]せて。\n[目玉/めだま]おやじさんの[手/て]がかり　[見/み]つけてくる！",
+    "french": "Oui ! Compte sur nous.\nOn va trouver un indice sur Medama-Oyaji !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "…ふぅ～！\nいい[汗/あせ]かいたわぁ～。",
+    "french": "… Ouf !\nQu'est-ce que j'ai transpiré !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1250.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんな[燃/も]えるバトル　[久/ひさ]しぶりだわぁ～\nあなたって　けっこう[強/つよ]いのねぇ。",
+    "french": "Ça faisait longtemps que je n'avais pas eu un combat aussi brûlant !\nTu es plutôt fort, toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1250.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　コレ…\n[楽/たの]しいバトルをしてくれた　お[礼/れい]の[目薬/めぐすり]よぉ～。",
+    "french": "Alors, tiens…\nUn collyre pour te remercier de ce combat amusant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1250.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うふふ…\n[目玉/めだま]の[妖怪/ようかい]さがし　がんばってねぇ♥",
+    "french": "Hi hi…\nBonne chance pour retrouver le Yo-kai œil ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1250.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[父/とう]さん！！",
+    "french": "Père !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おお　[鬼太郎/きたろう]！",
+    "french": "Oh, Kitaro !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ずいぶん　さがしましたよ。\n[無事/ぶじ]でよかったです。",
+    "french": "Je vous ai cherché partout.\nJe suis content que vous alliez bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[心配/しんぱい]かけたようじゃな。\nすまんかったのう。",
+    "french": "Je t'ai inquiété, on dirait.\nPardon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも　[無事/ぶじ]に[会/あ]えたんだし！\n[鬼太郎/きたろう]さん　よかったね！",
+    "french": "Mais vous vous êtes retrouvés !\nKitaro, je suis contente pour toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]のみんなも\n[手伝/てつだ]ってくれてありがとう。",
+    "french": "Merci à vous aussi de m'avoir aidé,\ndétectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…この[集/あつ]まりって　[結局/けっきょく]なんなんだろ？\n[目力/めぢから]が[強/つよ]そうな[妖怪/ようかい]ばっかりだけど。",
+    "french": "… Mais c'est quoi, au juste, ce rassemblement ?\nIl n'y a que des Yo-kai au regard perçant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それはのう　[妖怪/ようかい]の[間/あいだ]でウワサになっておる\n[目薬/めぐすり]について　[情報/じょうほう]を[聞/き]いていたのじゃ。",
+    "french": "Eh bien, j'échangeais des informations\nsur un collyre dont on parle beaucoup chez les Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "『１[滴/てき]たらすだけで　パチッとクリーンに。\nピントコーンな[瞳/ひとみ]と　さよならグッバーイ！』",
+    "french": "« Une seule goutte, et c'est net et clair.\nAdieu les yeux qui ne voient pas net, bye-bye ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "…というフレコミで[有名/ゆうめい]な[目薬/めぐすり]\n[CG2]『メガパチクリーン』[C]じゃ！",
+    "french": "… c'est le célèbre slogan du collyre\n[CG2]« Mégapachi Clean »[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "しかし　メガパチクリーンは[人気/にんき]の[目薬/めぐすり]ゆえ\n[入手困難/にゅうしゅこんなん]らしくてのう。",
+    "french": "Mais le Mégapachi Clean est si populaire\nqu'il est très difficile à obtenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "いくらさがしても　どこにも[売/う]っとらんかった。\nこれは　[諦/あきら]めるしかなさそうじゃ…。",
+    "french": "J'ai eu beau chercher, il n'y en avait nulle part.\nJe crois qu'il va falloir abandonner…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[父/とう]さん…。",
+    "french": "Père…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[鬼太郎/きたろう]　[心配/しんぱい]かけてすまんかったのう。\nゲゲゲの[森/もり]へ　[帰/かえ]るぞい…。",
+    "french": "Kitaro, pardon de t'avoir inquiété.\nRentrons à la forêt de Gégégé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ちょっ…\nちょっと[待/ま]ったぁ！",
+    "french": "At…\nAttendez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あのっ　メガパチクリーンなら\n[私/わたし]たち　もらってきました！",
+    "french": "Le Mégapachi Clean,\non vous en a ramené !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "な　なんじゃと～～～～！？",
+    "french": "Qu… Quoiiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "はい　どうぞ！",
+    "french": "Tenez, voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うふふ♪\nこの[妖怪/ようかい]が　[目薬/めぐすり]をさがしてたのねぇ～。",
+    "french": "Hi hi ♪\nC'était donc ce Yo-kai qui cherchait du collyre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うわっ　フゥミン！？",
+    "french": "Waouh, Insomnelle ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～い。\n[気/き]になって　こっそりついてきちゃったぁ～♪",
+    "french": "Coucou !\nJ'étais curieuse, alors je vous ai suivis en douce ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]おやじさん。\n[目薬/めぐすり]は　この[妖怪/ようかい]が[分/わ]けてくれたんです。",
+    "french": "Medama-Oyaji.\nC'est ce Yo-kai qui nous a donné le collyre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "おお…　なんと[心/こころ]のあたたかい[妖怪/ようかい]…。",
+    "french": "Oh… Quel Yo-kai au grand cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なっ　なんとぉ！？\nこれは…　これは…！",
+    "french": "Qu… Quoi ?!\nMais c'est… c'est… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]メガパチクリーン[Ｚ/ゼット][C]ではないかぁ！",
+    "french": "Du [CG2]Mégapachi Clean Z[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ゲッ　ゲゲゲのゲ～～～ッ！\nあのマボロシの　[CG2]メガパチクリーン[Ｚ/ゼット][C]！？",
+    "french": "Gé… Gégégé !\nLe légendaire [CG2]Mégapachi Clean Z[C] ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "メガパチクリーン[Ｚ/ゼット]っていやぁ…\n１００[年/ねん]に１つしか[作/つく]られない　[目薬/めぐすり]じゃねえか！",
+    "french": "Le Mégapachi Clean Z…\nC'est un collyre fabriqué à un seul exemplaire tous les cent ans !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "こっ　こんな[高価/こうか]なものをわけてくれるとは…っ\nわしは　[感無量/かんむりょう]じゃあ…！",
+    "french": "Me… M'offrir quelque chose d'aussi précieux…\nJe suis bouleversé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "もぉ～　[目薬/めぐすり]をさしてから[感動/かんどう]しなさいよぉ。\n[一滴/いってき]パチッと…　クリーンな[瞳/ひとみ]にな～れ♪",
+    "french": "Enfin, mets ton collyre avant de t'émouvoir.\nUne goutte, et tes yeux seront tout clairs ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "えっ　ええ！？\n[目玉/めだま]おやじさんが…。",
+    "french": "Hein… Hein ?!\nMedama-Oyaji…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[光/ひか]ってる…！",
+    "french": "Il brille… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "す　すげえ…\nこれが　メガパチクリーン[Ｚ/ゼット]の[効果/こうか]か！",
+    "french": "In… Incroyable…\nC'est donc ça, l'effet du Mégapachi Clean Z !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "そんな[目/め]が[光/ひか]る[効果/こうか]なんてあるの！？",
+    "french": "Ça fait briller les yeux, ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "メガパチクリーン[Ｚ/ゼット]をさしたことで　\n[目/め]が[潤/うるお]いすぎて　[光/ひか]り[輝/かがや]いてるんだぜ！",
+    "french": "Avec le Mégapachi Clean Z,\nses yeux sont tellement hydratés qu'ils brillent !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　メガパチクリーン[Ｚ/ゼット]の[効果/こうか]だ！",
+    "french": "Oui, c'est l'effet du Mégapachi Clean Z !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "メガパチクリーン…　ゼ～ット…！",
+    "french": "Mégapachi Clean… Zeeed… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[潤/うるお]う…　[目/め]が[潤/うるお]っておる！\nこんなウルウルな[感覚/かんかく]は　[初/はじ]めてじゃ～！",
+    "french": "Hydraté… Mon œil est hydraté !\nC'est la première fois que je ressens une telle fraîcheur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "おれたちとは　[目玉/めだま]の[格/かく]が[違/ちが]うぜ！",
+    "french": "C'est pas le même niveau d'œil que nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　[格/かく]が[違/ちが]う！",
+    "french": "Oui, pas le même niveau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[選/えら]ばれし[目玉/めだま]…　いえーい。",
+    "french": "Un œil élu… Ouais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[白/しろ][目/め]の[部分/ぶぶん]が　しらたま[団子/だんご]みたいに\nツヤッツヤのぷるっぷるで　キレ～イ♪",
+    "french": "Le blanc de l'œil est tout brillant et tout moelleux,\ncomme une boulette de mochi, trop beau ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]のダンナ！\n[眼球/がんきゅう]　[仕上/しあ]がってんぜぇ～！！",
+    "french": "Patron l'œil !\nVotre globe est au top !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_1300.cfg.bin",
+        42
+      ]
+    ]
+  }
+]

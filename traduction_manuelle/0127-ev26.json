@@ -1,0 +1,871 @@
+[
+  {
+    "source": "[朱夏様/しゅかさま]…　みんな…！",
+    "french": "Dame Kaïa… vous tous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]て…　くれたのか…？",
+    "french": "Vous êtes… venus… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あったり[前/まえ]だろ？",
+    "french": "Évidemment, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]は[僕/ぼく]たちの　[大切/たいせつ]なともだちなんだから。",
+    "french": "Tu es notre ami précieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "とんでもない[過/あやま]ちを…\n[許/ゆる]されざる[罪/つみ]を[犯/おか]したというのに…。",
+    "french": "Alors que j'ai commis une faute terrible…\nun crime impardonnable…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "それでも　[私/わたし]との[縁/えん]を\n[求/もと]めてくれるというのか…。",
+    "french": "vous cherchez encore\nà renouer le lien avec moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]…。",
+    "french": "Ilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ。\nどうして[迷/まよ]ってるの？",
+    "french": "Dis.\nPourquoi tu hésites ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちのところに\n[帰/かえ]ってくるって　[約束/やくそく]したじゃない…。",
+    "french": "Tu avais promis\nde revenir auprès de nous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "……[申/もう]し[訳/わけ]ありません。",
+    "french": "…… Je suis désolé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]か[事情/じじょう]があるみたいだね。",
+    "french": "On dirait qu'il y a une raison.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[黙/だま]ってるなんて　[水/みず]くさいぞ。\nオレたちには　[話/はな]してくれてもいいだろ？",
+    "french": "Garder le silence, c'est pas sympa.\nÀ nous, tu peux bien le dire, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "…[聞/き]かせて　[空天/くうてん]。\nお[願/ねが]い。",
+    "french": "… Raconte-nous, Ilyos.\nS'il te plaît.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[一度/いちど]は[天/てん]の[導/みちび]きに　この[身/み]を[委/ゆだ]ねました。",
+    "french": "Une fois, je me suis remis entre les mains du destin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ですが…　[私/わたし]は[気/き]づいてしまった…。",
+    "french": "Mais… je me suis rendu compte…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]づいたって　[何/なに]に？",
+    "french": "Rendu compte de quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あのおぞましい[姿/すがた]から[解放/かいほう]されても　まだ[心/こころ]の[奥底/おくそこ]には\n[深/ふか]く…　[闇/やみ]の[力/ちから]が[残/のこ]ってしまっていることに…。",
+    "french": "Que même libéré de cette forme abominable, au plus profond de mon cœur,\nle pouvoir des ténèbres est resté… profondément ancré…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "このまま[生/う]まれ[変/か]わったら\n[私/わたし]の[心/こころ]は　また[闇/やみ]に[支配/しはい]されてしまうかもしれない…。",
+    "french": "Si je me réincarne ainsi,\nmon cœur sera peut-être de nouveau dominé par les ténèbres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏様/しゅかさま]を　[傷/きず]つけてしまうかもしれない…。",
+    "french": "Je risque de blesser dame Kaïa…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "もう[二度/にど]と…\n[同/おな]じ[過/あやま]ちを[繰/く]り[返/かえ]すわけには　いかないんだ…！",
+    "french": "Je ne peux plus jamais…\nrépéter la même erreur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[来世/らいせ]に　[闇/やみ]の[力/ちから]など[必要/ひつよう]ない！",
+    "french": "Ma vie future n'a nul besoin du pouvoir des ténèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そうか…。\n[怖/こわ]かったんだね　[空天/くうてん]。",
+    "french": "Je vois…\nTu avais peur, Ilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…すまない。",
+    "french": "… Pardon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]。\nあなた…　わかってない！",
+    "french": "Ilyos.\nTu n'as rien compris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[構/かま]えなさい！",
+    "french": "Allez, en garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "え…　えぇ！？",
+    "french": "Q… quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のあなたは　[闇/やみ]なんかに[負/ま]けない！\n[負/ま]けるはずがない！",
+    "french": "Aujourd'hui, tu ne perdras pas face aux ténèbres !\nTu ne peux pas perdre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "だって…　[戻/もど]って[来/き]たじゃない…！",
+    "french": "Parce que… tu es revenu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "あなたは　[闇/やみ]に[打/う]ち[勝/か]ったの！",
+    "french": "Tu as vaincu les ténèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "それを　[私/わたし]たちに[証明/しょうめい]して！！",
+    "french": "Prouve-le-nous !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "…わかりました。",
+    "french": "… Entendu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]には…　こんなにも[信頼/しんらい]できる[仲間/なかま]がいる…。",
+    "french": "J'ai… des compagnons en qui j'ai tant confiance…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "いまだ[心/こころ]に[巣/す]くう[闇/やみ]を…",
+    "french": "Les ténèbres qui hantent encore mon cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[必/かなら]ず…！\n[乗/の]り[越/こ]えてみせるっ！！",
+    "french": "je vais… les surmonter, je le jure !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[来/こ]い　[空天/くうてん]！",
+    "french": "Viens, Ilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]の[力/ちから]を[信/しん]じるんだ！",
+    "french": "Crois en ta propre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちが　[受/う]け[止/と]めるから！！",
+    "french": "On va encaisser !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "うぉぉおおおおお！！",
+    "french": "Ouooooooh !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　そうだったのか…。",
+    "french": "Je vois… c'était donc ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もう[君/きみ]は　[闇/やみ]を[恐/おそ]れる[必要/ひつよう]はないよ。",
+    "french": "Tu n'as plus besoin d'avoir peur des ténèbres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[心/こころ]は　[闇/やみ]に[染/そ]まっていたわけでは…\nなかったんだな…。",
+    "french": "Mon cœur n'était pas…\nteinté par les ténèbres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あぁ。　オレには　ちゃ～んと\nその[力/ちから]を　コントロールできてるように[見/み]えたぜ！",
+    "french": "Ouais. Moi, j'ai bien vu\nque tu contrôlais parfaitement ce pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だから[言/い]ったでしょ？",
+    "french": "Je te l'avais bien dit, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あなたが　[闇/やみ]に[負/ま]けるはずないって…！",
+    "french": "Que tu ne pouvais pas perdre face aux ténèbres… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]いを[通/とお]して　そなた[自身/じしん]が[感/かん]じたはずだ。",
+    "french": "En combattant, tu as dû le sentir par toi-même.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そなたは　すでに[闇/やみ]を[祓/はら]った…",
+    "french": "Tu as déjà chassé les ténèbres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いや　ちがう。\n[闇/やみ]を『[乗/の]り[越/こ]えた』ということを…！",
+    "french": "non, pas tout à fait.\nTu les as « surmontées »… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あぁ…　[朱夏様/しゅかさま]…。",
+    "french": "Ah… dame Kaïa…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　[今考/いまかんが]えてみれば[当然/とうぜん]だけどな！",
+    "french": "Bah, quand on y pense, c'est évident !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らの[友/とも]が　そう[何度/なんど]も\n[闇/やみ]に[飲/の]まれるわけがない。",
+    "french": "Notre ami ne pouvait pas se faire engloutir\npar les ténèbres encore et encore.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]…　[玄冬/げんとう]…。",
+    "french": "Ombrun… Cyanta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ようやく　あの[頃/ころ]の[顔/かお]に[戻/もど]ったな。",
+    "french": "Tu as enfin retrouvé le visage d'autrefois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[心配/しんぱい]させおって…　この[愚/おろ]か[者/もの]。",
+    "french": "Nous faire autant de souci… espèce d'idiot.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "も　[申/もう]し[訳/わけ]ありません！",
+    "french": "J… je suis désolé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だが　これで[大手/おおで]を[振/ふ]って\n[生/う]まれ[変/か]われるってわけだな！",
+    "french": "Mais comme ça, tu peux te réincarner\nla tête haute !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あぁ。\nみんなのおかげだ…！",
+    "french": "Oui.\nGrâce à vous tous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "どうかしたのか？",
+    "french": "Qu'est-ce qu'il y a ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]？",
+    "french": "Ilyos ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏様/しゅかさま]…　みんな…。",
+    "french": "Dame Kaïa… vous tous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[図々/ずうずう]しいのは[百/ひゃく]も[承知/しょうち]です。\nしかし…。",
+    "french": "Je sais parfaitement que c'est effronté.\nMais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "この[空天/くうてん]の　[最後/さいご]の[願/ねが]いと[思/おも]って\n[聞/き]いていただきたい…！",
+    "french": "je voudrais que vous écoutiez\nce dernier vœu d'Ilyos… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…よかろう。　[話/はな]してみよ。",
+    "french": "… Soit. Parle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[生/う]まれ[変/か]わる…　といっても\nその[瞬間/しゅんかん]が　いつ[訪/おとず]れるかはわかりません。",
+    "french": "Me réincarner… certes, mais je ne sais pas\nquand ce moment arrivera.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "たしかに…　こればかりは\n[天/てん]の[采配/さいはい][次第/しだい]だろうな…。",
+    "french": "C'est vrai… ça, ça dépend\nuniquement du destin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は[不思議/ふしぎ]な[縁/えん]で　とどまれてはいるが\nこの[状態/じょうたい]が　いつまでも[続/つづ]くとも[思/おも]えない…。",
+    "french": "Pour l'instant, un lien étrange me permet de rester,\nmais je ne pense pas que cela durera toujours…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "だが　どんなに[短/みじか]くてもいい！",
+    "french": "Mais même si c'est très court !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[生/う]まれ[変/か]わる　その[時/とき]が[来/く]るまで\nあなたのそばに…",
+    "french": "Jusqu'au moment de ma réincarnation,\npourrais-je rester à vos côtés…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "みんなのそばにいても　いいだろうか？",
+    "french": "aux côtés de tout le monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]さら　そんな[水/みず]くさいこと[言/い]うかねぇ～！",
+    "french": "Tu nous sors encore un truc aussi distant~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[断/ことわ]る[理由/りゆう]なんて　あるわけがないだろう？",
+    "french": "Comme s'il y avait une raison de refuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]…。\nまた　わらわのそばにいておくれ。",
+    "french": "Ilyos…\nReste de nouveau à mes côtés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "あ…　あぁ…。",
+    "french": "Ah… ah…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "…ありがとう…！\nありがとうございます…！！",
+    "french": "… Merci… !\nMerci infiniment… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "やったな　<NAME_NATSUME_8>！",
+    "french": "Bien joué, <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "これでやっと　[全員/ぜんいん]そろったね。",
+    "french": "Enfin, tout le monde est réuni.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "それがあれば　いつでも[空天/くうてん]に[会/あ]えるな！",
+    "french": "Avec ça, on pourra voir Ilyos quand on veut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "うん！",
+    "french": "Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "おかえりなさい…。",
+    "french": "Bon retour…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "これからも　よろしくね！\n[空天/くうてん]！",
+    "french": "On compte sur toi, à l'avenir aussi !\nIlyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_4200.cfg.bin",
+        42
+      ]
+    ]
+  }
+]

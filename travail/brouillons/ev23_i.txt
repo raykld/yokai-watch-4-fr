@@ -1,0 +1,88 @@
+# Scènes ev23 — fête des Yo-kai (fin), épreuve de <FUMI> avec Kyubi
+# ひっさつゲージ = jauge de pouvoir ; ビクトリアーン = cri du coach « Victoriaaan »
+
+@ev23_7640
+0 [CR2]Santé ![C]\n… Tiens, on ne se serait pas déjà vus, mochi ?
+1 Hmm, il me semble qu'on s'est vus dans le monde des Yo-kai,\nou alors jamais…
+2 Si tu me donnes un [CG2]Riz gourmand[C],\nje crois que je m'en souviendrai, mochi !<SEL1522/0/2>
+3 Tiens, un [CG2]Riz gourmand[C].
+4 Hein ?!\nJe l'ai déjà fait, et ça marche encore, mochi ?
+5 Ben, tu en voulais un.
+6 <NAME_KETA_8888>, tu es trop gentil, mochi !\nJe ne peux pas que recevoir, alors on échange contre ça, mochi !
+7 (Hein, je n'ai pas\nde [CG2]Riz gourmand[C]…)
+8 … Tu ne m'en donnes pas, mochi ?\nTu ne veux pas que je me souvienne, mochi ?
+9 … Bon, comme la dernière fois,\nje vais te rafraîchir la mémoire en combat !
+10 Quoiii ! Attends, mochi !\nTu te décides encore plus vite que la dernière fois, mochi !
+11 Hmm, pas besoin…
+12 Quoiii ! Alors j'annule\nle « santé » de tout à l'heure, mochi !!
+
+@ev23_7650
+0 Bonjour, Blizzaria !
+1 Oh, tu es venu, toi aussi.
+2 Débarquer dans une fête de Yo-kai…\nTu deviens de moins en moins humain.
+3 Laisse-moi tranquille !\nAu fait, comment va le fan-club ?
+4 On s'entend tous bien et on s'amuse.\nC'est peut-être grâce à toi.
+5 Tant mieux ! Passe le bonjour aux Loubarbare !\nAllez, [CR2]santé[C] !
+
+@ev23_7670
+0 Toi, là ! T'es <NAME_KETA_8888>,\nle porteur de Yo-kai Watch, pardi !
+1 J'ai entendu les rumeurs ! Il paraît que t'es fort ?\nEh ben, moi aussi, je suis fort, pardi !
+2 Cette façon de m'aborder…\nJe sens que ça va finir en combat… !
+3 T'as tout compris,\nporteur de Yo-kai Watch, pardi !
+4 On se mesure l'un à l'autre ?!<SEL0001/0/1>
+5 Bonne réponse !\nAlors, c'est parti !
+6 T'as peur de perdre ?\nJe trinque pas avec les trouillards, pardi !
+
+@ev23_7680
+0 Fouuuuh !\nÇa va, l'ambiance ?!
+1 (Il faut que je [CR2]trinque[C]\navec tous les invités de la fête !)
+2 T'es trop fort, <NAME_KETA_8888> !
+3 Je n'ai jamais vu un humain s'intégrer\naussi bien à une fête pleine de Yo-kai !
+4 C'est un compliment, ça… ?
+5 Ah, oui, <NAME_KETA_8888> !
+6 Puisque tu es notre invité spécial,\ntu veux bien faire un petit discours ?!<SEL0001/0/1>
+7 Bon, d'accord…!
+8 Youhou ! C'est ce que je voulais entendre !
+9 Quoi, t'as pas envie ?
+10 Mais… quand même, puisque t'es là…\nj'aimerais bien un discours de <NAME_KETA_8888>… !
+
+@ev23_7810
+0 L'épreuve du « pouvoir de purification »,\nelle va être difficile à quel point ?
+1 Arrivés là, aussi dure soit-elle,\nil n'y a plus qu'à la réussir !
+
+@ev23_7820
+0 Exceptionnellement, j'ai rempli\nta [CR]jauge de pouvoir[C] à fond !
+1 Entraîne-toi sans retenue !\nOuaiiis !
+
+@ev23_8100
+0 Dis, Kyubi.\nPourquoi nous as-tu appelés ?
+1 Tu as dit que c'était une urgence,\nalors nous sommes accourus.
+2 Allons, allons, peu importe.
+3 Bien, tous les acteurs sont là.\nNous allons commencer l'entraînement qui libérera ton pouvoir caché.
+4 Mon pouvoir caché… C'est quoi ?!
+5 C'est…
+6 Le pouvoir de faire chavirer le cœur des autres !
+7 Chavirer… ?
+8 Nous, la famille Kyubi, tirons notre pouvoir\nde notre capacité à attirer le cœur des autres et à les fasciner.
+9 C'est pour ça que je le sais :\ntu as le même talent endormi en toi…
+10 Si tu fais éclore ce talent,\ntu pourras peut-être même faire naître le « pouvoir de purification ».
+11 Autrement dit, c'est un entraînement\npour faire chavirer le cœur des Yo-kai…
+12 Son nom : la grande opération\n« Coup de cœur » de <NAME_FUMI_8888> !!!
+13 Coup de cœur ?!\nMais c'est trop gênant… !
+14 Je t'avais dit que mon entraînement serait dur…\nMais pour sauver le monde des Yo-kai, c'est nécessaire.
+15 Parle à [CG2]Octorgone[C], [CG2]Robonyan[C] et moi, [CG2]Kyubi[C],\net fais chavirer le cœur de tous, [CR2]rien qu'en parlant.[C]
+16 Voilà en quoi consiste l'entraînement.\nAllez, montre-moi ton pouvoir !
+
+@ev23_8200
+0 Merci à tous de m'aider !
+1 Si cet entraînement réussit,\nje vous…
+2 Je vous…
+3 Je n'en peux plus ! C'est vraiment trop gênant !
+4 Hmm… Il devrait bientôt arriver…
+5 Désolé pour l'attente, <NAME_FUMI_8888> !\nVictoriaaan !!!
+6 Ouaaaaah !!!
+7 Hé, vous tous ! À partir de maintenant, avec moi,\nc'est l'entraînement infernal !
+8 Ceux qui ne suivent pas,\nje les traiterai de mauviettes !
+9 L'effet n'est pas un peu trop fort… ?
+10 Anomalie détectée par le capteur de température ! Quelle énergie !
+11 Je vais tous vous faire chavirer !\nWatch, un, deux, trois, pôôôô !!

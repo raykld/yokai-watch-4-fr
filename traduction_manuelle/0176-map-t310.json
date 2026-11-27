@@ -1,0 +1,1267 @@
+[
+  {
+    "source": "…いくら[平穏/へいおん]を[望/のぞ]んでいようが\nときに　[刃/やいば]を[抜/ぬ]かねばならぬこともある。",
+    "french": "… On a beau aspirer à la paix,\nil faut parfois dégainer son sabre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[平穏/へいおん]を[手/て]に[入/い]れるために　[戦/たたか]いに[身/み]を[投/とう]じる…。\nそれもまた　やむを[得/え]んことなのだろう。",
+    "french": "Se jeter dans la bataille pour obtenir la paix…\nC'est sans doute inévitable, cela aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…[平和/へいわ]が[訪/おとず]れたように[思/おも]えても\n[平和/へいわ]を[乱/みだ]す　[悪/あく]の[芽/め]は[必/かなら]ずどこかにある。",
+    "french": "… Même quand la paix semble revenue,\nles germes du mal sont toujours quelque part.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[光/ひかり]がある[限/かぎ]り　いずれ[新/あら]たな[影/かげ]が[生/う]まれるのだ。\nだがそれもまた　やむを[得/え]んことなのだろう。",
+    "french": "Tant qu'il y aura de la lumière, de nouvelles ombres naîtront.\nMais c'est sans doute inévitable, cela aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ねぇアンタ。　アタシに[負/ま]けず[劣/おと]らず\nなかなかの[剣技/けんぎ]を　[持/も]ってそうじゃない。",
+    "french": "Dis donc, toi. On dirait que tu manies\nle sabre presque aussi bien que moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "どうだい　[一太刀/ひとたち][交/まじ]えるってのは？\n[互/たが]いの[腕自慢/うでじまん]といこうじゃないか。",
+    "french": "Que dirais-tu d'un petit échange de lames ?\nComparons nos talents !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "お[相手/あいて]どうも！　[楽/たの]しい[試合/しあい]だったよ。\nアンタのおかげで　いい[稽古/けいこ]になった！",
+    "french": "Merci pour le duel ! C'était un match amusant.\nGrâce à toi, je me suis bien entraînée !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…それにしても　[体/からだ]を[動/うご]かしてたら\nなんだか[米/こめ]を[食/た]べたくなってきたわね……。",
+    "french": "… Quand même, à force de bouger,\nj'ai envie de manger du riz……",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[未確認物体/みかくにんぶったい]を[発見/はっけん]！　[解析/かいせき]を[開始/かいし]！",
+    "french": "Objet non identifié détecté ! Début de l'analyse !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "む…　むむ…？\n[最新/さいしん]データベースにも　[登録/とうろく]されていない…！？",
+    "french": "Hm… hmm… ?\nIl n'est même pas enregistré dans la dernière base de données… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "データ[収集/しゅうしゅう]のため　[監視/かんし]を[開始/かいし]する！",
+    "french": "Début de la surveillance pour collecter des données !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]のセンサーが　この[物体/ぶったい]に[反応/はんのう]している！\n[怪/あや]しいものに　[違/ちが]いない…！",
+    "french": "Mes capteurs réagissent à cet objet !\nIl est forcément suspect… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "このヘンテコな[物体/ぶったい]たちが　[突如/とつじょ][動/うご]き[出/だ]し\n[道行/みちゆ]く[者/もの]を　[襲/おそ]いはじめる[可能性/かのうせい]アリだ！",
+    "french": "Ces objets bizarres pourraient se mettre à bouger\net attaquer les passants !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうはさせるものか！\nこの[物体/ぶったい]の[監視/かんし]を[続/つづ]けるぞ！",
+    "french": "Pas question !\nJe poursuis la surveillance de cet objet !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ほぉう？　[人間/にんげん]でありながら　[地獄観光/じごくかんこう]と[来/き]たか。\nなかなか[見/み]どころのあるヤツらだな！",
+    "french": "Ohoh ? Des humains en visite touristique en Enfer ?\nVous avez du potentiel, vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "どうだ？　[名前/なまえ]のわりに　[楽/たの]しげなところだろう？\n[気/き]のすむまで　[楽/たの]しんでいくがよい！　グハハハ！",
+    "french": "Alors ? C'est plus sympa que son nom ne le laisse croire, non ?\nProfitez-en autant que vous voulez ! Gwahaha !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]でありながら　[地獄観光/じごくかんこう]とは\n[貴様/きさま]ら　いい[根性/こんじょう]をしておるな！",
+    "french": "Des humains en visite en Enfer…\nVous avez du cran, vous autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]に[来/き]た[感想/かんそう]は　どうだ？　\nちとアツいが　[悪/わる]い[場所/ばしょ]じゃなかろう？",
+    "french": "Alors, que pensez-vous de l'Enfer ?\nIl y fait un peu chaud, mais ce n'est pas un mauvais endroit, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[地獄/じごく]で[人間/にんげん]を[見/み]かけるとは…\nこいつは　いい[自慢話/じまんばなし]になるな！　グハハハ！",
+    "french": "Mais croiser des humains en Enfer…\nVoilà une belle histoire à raconter ! Gwahaha !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ガリッ　ゴリッ！",
+    "french": "Crac ! Croc !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]…　[削/けず]りがいのありそうな　[骨/ほね]ゴリ…。\n[頼/たの]まれさえすれば　いつでも[削/けず]ってやるゴリ！",
+    "french": "Toi… t'as des os qui valent le coup d'être rabotés, gorille…\nSi on me le demande, je te les rabote quand tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[頼/たの]まない　って[顔/かお]してるゴリね…。\n[残念/ざんねん]ガリィ…。",
+    "french": "T'as l'air de dire « pas question », gorille…\nDommage, crac…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]…　[削/けず]りがいのありそうな　[骨/ほね]ゴリ…。\n[削/けず]っちゃってもいいガリィ…？",
+    "french": "Toi… t'as des os qui valent le coup d'être rabotés, gorille…\nJe peux les raboter, crac… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ダメ　って[顔/かお]してるゴリね…。\nダメだゴリャ…　ってやつガリィ…。",
+    "french": "T'as l'air de dire « non », gorille…\nC'est raté, comme on dit, crac…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[来/き]よったな！　ようこそ[釜/かま]ゆで[地獄/じごく]！\nどや？　オモロそうなところやろ？",
+    "french": "Oh, te v'là ! Bienvenue à Fou'r-naiz !\nAlors ? Ça a l'air marrant, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ワイを[倒/たお]せる[実力/じつりょく]があるから　[平気/へいき]やろが\n[気/き]ぃ[抜/ぬ]いてたら　[食/く]われてまうでぇ！　カッカッカ！",
+    "french": "T'as la force de me battre, alors ça devrait aller,\nmais si tu baisses ta garde, tu vas te faire bouffer ! Ha ha ha !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "むむっ！　かく[言/い]うお[主/ぬし]も\nかなりの[腕前/うでまえ]の[持/も]ち[主/ぬし]と　お[見受/みう]けする…！",
+    "french": "Hmm ! Vous aussi, vous semblez\nposséder un talent considérable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ぜひぜひお[相手/あいて]　[願/ねが]いたいでござる！",
+    "french": "Je souhaiterais vivement vous affronter !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "こちらも　[良/よ]い[修練/しゅうれん]になったでござる。\nまた[手合/てあ]わせ　[願/ねが]いたいでござる！",
+    "french": "Ce fut un bon entraînement pour moi aussi.\nJ'aimerais recroiser le fer avec vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "……って　お[腹/なか]が[空/す]いたからって\nせっしゃを[見/み]るのを　やめるでござる！",
+    "french": "…… Hé, ce n'est pas parce que vous avez faim\nqu'il faut me regarder comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ふふ…　[観光/かんこう]ついでに　[足湯/あしゆ]に[来/き]たのだ。\nどうだ？　そなたもいっしょに[浸/つ]かっていかんか？",
+    "french": "Hé hé… Je suis venu prendre un bain de pieds en faisant du tourisme.\nAlors ? Tu veux tremper tes pieds avec moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "…なに？\nマグマに[足/あし]を[浸/つ]けるなんて[危/あぶ]ない…　だと？",
+    "french": "… Quoi ?\nTremper ses pieds dans le magma, c'est dangereux… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ふぅむ…　この[程度/ていど]なら　[適温/てきおん]だと[思/おも]うが…。\nふふっ　[人間/にんげん]には　ちと[熱/あつ]すぎるか？",
+    "french": "Hmm… À mon avis, c'est la bonne température.\nHé hé, c'est un peu trop chaud pour un humain ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "あーん？　なにか[用/よう]ヂウ？\nオレ[様/さま]に　[妖気/ようき]を[吸/す]い[取/と]られたいヂウ？",
+    "french": "Hein ? Tu veux quoi ?\nTu veux que j'aspire ton énergie Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ジャハハ！　[冗談/じょうだん]ヂウ！\n[吸/す]うならもっと　[美味/うま]そうなヤツから[吸/す]うヂウ！",
+    "french": "Jahaha ! Je plaisante !\nSi j'aspire, ce sera quelqu'un de plus appétissant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "あーん？　なにジロジロ[見/み]てるヂウ？\nオレ[様/さま]の[顔/かお]に　なにかついてるヂウ？",
+    "french": "Hein ? Qu'est-ce que t'as à me fixer ?\nJ'ai un truc sur la figure ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "あんまり　ジロジロ[見/み]るなヂウ！\n……て　[照/て]れちゃうヂウ……。",
+    "french": "Me fixe pas comme ça !\n…… Ça me gêne, à la fin……",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[汗/あせ]かいちゃったから　お[風呂/ふろ]に[来/き]たのよ～。\nべたついちゃって　やんなっちゃうわ～。",
+    "french": "J'ai transpiré, alors je suis venue au bain.\nJe colle de partout, c'est pénible.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]の[世界/せかい]にも　[銭湯/せんとう]があるんでしょ～？\nいつか[人間/にんげん]のお[風呂/ふろ]にも　[挑戦/ちょうせん]したいわね～。",
+    "french": "Il y a aussi des bains publics dans le monde des humains, non ?\nUn jour, j'aimerais essayer leurs bains.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "この[前/まえ]　[人間界/にんげんかい]のお[風呂/ふろ]に　[行/い]ってみたのよ～。",
+    "french": "L'autre jour, je suis allée dans un bain du monde humain.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[団々坂/だんだんざか]の　さくらの[湯/ゆ]　ってところ！\nうんと[広/ひろ]くて　[気持/きも]ちがよかったわ～。",
+    "french": "Un endroit qui s'appelle « bains Sakura », au Coteau Fleuri !\nC'était immense et vraiment agréable.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "なぁアンタ…　この[溶岩/ようがん]で[小豆/あずき]を[洗/あら]えると[思/おも]うかい？\nあっしは　[平気/へいき]だと[思/おも]うんだけどねぇ…。",
+    "french": "Dis donc, toi… Tu crois qu'on peut laver des haricots rouges dans la lave ?\nMoi, je pense que ça irait…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "さぁて…　あっちで[洗/あら]おうか　こっちで[洗/あら]おうか…\nへっへっへ…。",
+    "french": "Voyons… Je les lave par là ou par ici…\nHé hé hé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "なぁアンタ…。\nいいこと[教/おし]えてやろうか。",
+    "french": "Dis donc, toi…\nJe vais te dire un truc.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[小豆/あずき]はな…　[溶岩/ようがん]で[洗/あら]うことはできねぇ…。\n[興味本位/きょうみほんい]でも　[試/ため]さねぇこったな…。",
+    "french": "Les haricots rouges… on peut pas les laver dans la lave…\nMême par curiosité, essaie pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "あっしは　ちょっぴりヤケドしちまったよ。\nへっへっへ…。",
+    "french": "Moi, je me suis un peu brûlé.\nHé hé hé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "くろ～ん！　なんだぁ　お[前/まえ]たちはぁ！？\n[人間/にんげん]が[地獄/じごく]まで[来/き]て　[一体/いったい]なんの[用事/ようじ]じゃ！",
+    "french": "Noiiir ! Qu'est-ce que vous êtes, vous ?!\nQu'est-ce que des humains viennent faire en Enfer ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[面白半分/おもしろはんぶん]で　うろついたら　[痛/いた]い[目/め]を[見/み]るぞ！\nガーハッハッハ！",
+    "french": "Si vous traînez ici pour rigoler, vous allez le regretter !\nGwahahaha !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "くろ～ん！　なぁんだぁ　お[前/まえ]たちはぁ！？",
+    "french": "Noiiir ! Qu'est-ce que vous êtes, vous ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]たちから　[地獄/じごく]へ[来/こ]る[人間/にんげん]がいるとは！\nガーッハッハ！　おかしなヤツらもいたもんだ！",
+    "french": "Des humains qui viennent d'eux-mêmes en Enfer !\nGwahaha ! Il y a de drôles de gens !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "そんなことはない…！\nキミといるだけで　ボクは[幸/しあわ]せなのさ！",
+    "french": "Ce n'est pas vrai… !\nRien que d'être avec toi, je suis heureux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "だから　ボクらを[見守/みまも]る　[神様/かみさま]に[願/ねが]うよ！",
+    "french": "Alors je prie le dieu qui veille sur nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "これ[以上/いじょう]　ボクらには　なにも[足/た]さず\nボクらから　なにも[引/ひ]かないでおくれ！",
+    "french": "N'ajoute rien de plus\net ne nous enlève rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "だいじょうぶ！\n[天気/てんき]なんて[狂/くる]ったままでいいんだ！",
+    "french": "Ça va aller !\nTant pis si la météo est détraquée !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "ボクには　キミがいればじゅうぶんなのさ！\nだから…　さあ　[顔/かお]を[晴/は]らせてごらん！",
+    "french": "Toi, ça me suffit !\nAlors… allez, fais-moi un grand sourire ensoleillé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "[晴/は]れ[男/おとこ]さん…\nどうして[私/わたし]といっしょに　いてくれるの？",
+    "french": "Sabrille…\nPourquoi restes-tu avec moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "わたしと　いっしょにいたら\n[雨/あめ]で　[暗/くら]い[気分/きぶん]に　なるかもしれないのに…。",
+    "french": "Si tu restes avec moi,\nla pluie risque de te rendre triste…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "いっしょにいると　[言/い]ってくれるのはうれしいけど…",
+    "french": "Ça me fait plaisir que tu dises vouloir rester avec moi, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]を[降/ふ]らせるわたしと　[晴/は]れを[呼/よ]ぶあなた…\nいっしょにいたら　[天気/てんき]が[狂/くる]ってしまわないかしら…？",
+    "french": "Moi qui fais pleuvoir et toi qui fais venir le beau temps…\nEnsemble, la météo ne va pas se détraquer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_mob_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[前世/ぜんせ]の[子/こ]たちと　[特別/とくべつ]な[絆/きずな]を[結/むす]んだようね。",
+    "french": "Vous avez noué un lien spécial avec vos vies antérieures.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[大事/だいじ]な[話/はなし]があるから\n『[鬼姫/おにひめ]』の[生/う]まれ[変/か]わりさんに[代/か]わってくれる？",
+    "french": "J'ai à parler de quelque chose d'important.\nTu peux laisser la place à la réincarnation de la « princesse oni » ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]が　[生/う]まれ[変/か]わらないのには\n[何/なに]か[理由/りゆう]があるのかもね。",
+    "french": "Si Ilyos ne se réincarne pas,\nil y a peut-être une raison.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "かつての[想/おも]いを[宿/やど]す　[CR2][記憶/きおく]の[世界/せかい]の[閻魔宮殿/えんまきゅうでん][C]…。\n[心当/こころあ]たりがあるなら　[行/い]ってみなさい。",
+    "french": "Le [CR2]palais d'Enma du monde des souvenirs[C], qui garde les sentiments d'autrefois…\nSi ça te dit quelque chose, vas-y.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "もしたどり[着/つ]くことができれば　[彼/かれ]との[縁/えん]をつないで\n[呼/よ]び[寄/よ]せることが　できるかもしれないわ。",
+    "french": "Si vous parvenez à y arriver, vous pourrez peut-être\nnouer le lien avec lui et le faire venir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　[足湯/あしゆ]と[言/い]えば\n[釜/かま]ゆで[地獄/じごく]よね～！",
+    "french": "Pour un bain de pieds,\nrien ne vaut Fou'r-naiz !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここの[効能/こうのう]を[知/し]ってしまったら\n[他/ほか]のところなんて[行/い]けないわ！",
+    "french": "Une fois qu'on connaît ses vertus,\nimpossible d'aller ailleurs !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][地獄/じごく]の[釜/かま][C]の[近/ちか]くで　[物騒/ぶっそう]な[連中/れんちゅう]が\nこそこそと　[悪/わる]だくみをしているようだったぞ。",
+    "french": "Près de la [CR2]marmite de l'Enfer[C], des types louches\nmanigançaient quelque chose en douce.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[面倒事/めんどうごと]が[起/お]こらなければよいがのぉ…。",
+    "french": "Pourvu qu'il n'y ait pas d'ennuis…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ふぅ…。\nちと　のぼせてしまったかのぅ…？",
+    "french": "Pfiou…\nJ'ai un peu trop chaud, peut-être… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あまりに　いい[湯/ゆ]だったのでな。\n[浸/つ]かりすぎてしまったわい。",
+    "french": "Le bain était si bon\nque j'y suis resté trop longtemps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あ？　[何度/なんど]も[話/はな]しかけるなでござる。\n[CR2][地獄/じごく]の[釜/かま][C]あたりで　[集/あつ]まった[妖怪/ようかい]が[消/き]えたでござるよ。",
+    "french": "Hein ? Arrêtez de me parler sans arrêt.\nLes Yo-kai réunis près de la [CR2]marmite de l'Enfer[C] ont disparu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[刀/かたな]のサビにしてやろうと[思/おも]ったのに\n[残念/ざんねん]でござる…。",
+    "french": "Moi qui voulais en faire la rouille de mon sabre…\nDommage.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あのマグロ…　[脂/あぶら]が[乗/の]ってて\nうまそうでござるな…。",
+    "french": "Ce thon… il est bien gras,\nil a l'air délicieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[刺身/さしみ]もいいが　[丼物/どんもの]も[捨/す]てがたい…。\nう～ん　[悩/なや]みどころでござる…。",
+    "french": "Le sashimi, c'est bien, mais un bol de riz garni, c'est tentant aussi…\nHmmm, quel dilemme…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][地獄/じごく]の[釜/かま][C]のあたりで　[妙/みょう]なことを[口走/くちばし]る[輩/やから]を[見/み]たぞ。\n「いろんな[世界/せかい]に[行/い]けるようになった」とかなんとか。",
+    "french": "Près de la [CR2]marmite de l'Enfer[C], j'ai vu des gens dire des choses bizarres.\n« On peut aller dans plein de mondes », ou quelque chose comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "そんな[方法/ほうほう]があるなら　ワシが[知/し]りたいわい。\nあほらしい…。",
+    "french": "S'il y avait un moyen pareil, je voudrais bien le connaître.\nN'importe quoi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "クックック…。\nよい[道具/どうぐ]が　そろっとるじゃないか。",
+    "french": "Hé hé hé…\nVoilà de bons outils.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…。　コレはアレに[使/つか]えそうじゃの。\nヒッヒッヒ！　[想像/そうぞう]がふくらむわい…！",
+    "french": "Hmm… Ça, ça pourrait servir pour ce truc-là.\nHi hi hi ! Mon imagination s'emballe… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[炎極/えんごく]の[大妖魔/だいようま]と[戦/たたか]い　[己/おのれ]を[磨/みが]くといい。\nお[前/まえ]たちならば[限界/げんかい]を[超/こ]えられる。",
+    "french": "Affrontez le grand démon d'Ardent pour vous perfectionner.\nVous, vous pouvez dépasser vos limites.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ここの[温泉/おんせん]は　[炎/ほのお]を[浴/あ]びるがごとき[熱/あつ]さだが\nそれに[耐/た]えることで　[己/おのれ]を[高/たか]められる。",
+    "french": "Les sources chaudes d'ici sont brûlantes comme des flammes,\nmais les endurer permet de s'élever.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そして[温泉/おんせん]の[後/あと]は　ヒンヤリようかんを[食/た]べる。\nふふ…　これがまた[至高/しこう]の[時間/じかん]なのだ…！",
+    "french": "Et après le bain, on mange un yôkan glacé.\nHé hé… C'est un moment divin… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "また　ネタバレが[聞/き]きたいリーナ？",
+    "french": "Tu veux encore entendre un spoiler, rina ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]…　まさか　お[前/まえ]たちが\nエンマ[様/さま]の『もうひとつの[心/こころ]』をも[救/すく]うとはな…。",
+    "french": "Détectives Yo-kai… Vous avez même sauvé\n« l'autre cœur » de sire Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "…[以前/いぜん]　エンマ[様/さま]が[空亡/そらなき]に[消/け]されたとき　[私/わたし]の[記憶/きおく]から\nエンマ[様/さま]の[出生/しゅっせい]と　[紫炎様/しえんさま]の[存在/そんざい]も　[消/け]されていた…。",
+    "french": "… Autrefois, quand sire Enma a été effacé par Mavrilyos, ma mémoire avait perdu\nla naissance de sire Enma et l'existence de sire Lux…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "そのときは　[空亡/そらなき]の[妖術/ようじゅつ]によるものと[疑/うたが]っていたが…\nどうやら　[王族/おうぞく]に[伝/つた]わる[秘術/ひじゅつ]が[関係/かんけい]していたらしい。",
+    "french": "À l'époque, je soupçonnais la magie de Mavrilyos…\nmais un art secret transmis dans la famille royale serait en cause.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "すべては　エンマ[様/さま]がお[伝/つた]えになられるだろう。\n[王族/おうぞく]の[真実/しんじつ]…　お[前/まえ]たちには　[知/し]る[権利/けんり]があるからな。",
+    "french": "Sire Enma vous dira tout.\nLa vérité sur la famille royale… vous avez le droit de la connaître.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "へい　らっしゃい！\n『[獄楽亭/ごくらくてい]』の[獄上/ごくじょう]グルメ　[食/く]っていきなぁ！<SEL5001/0/1>",
+    "french": "Bienvenue !\nGoûtez à la cuisine infernale d'Enfer-Délices !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さん　まだ[何/なに]かあるか？<SEL5001/0/1>",
+    "french": "Autre chose, mon client ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございやした！\nまた[来/き]てくれよっ！",
+    "french": "Merci bien !\nRevenez nous voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　いらっしゃい。\n[私/わたし]のお[気/き]に[入/い]りの[甘味/かんみ]だ…　[見/み]ていくといい。<SEL5001/0/1>",
+    "french": "Hé hé… Bienvenue.\nCe sont mes douceurs préférées… Regarde donc.<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "ほう…　いい[買/か]い[物/もの]をしたな。",
+    "french": "Oh… Un bon achat.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "もう[少/すこ]し[見/み]ていかぬか？<SEL5001/0/1>",
+    "french": "Tu ne veux pas regarder encore un peu ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[甘味/かんみ]がほしくなったら\nまた[来/く]るといい。",
+    "french": "Je vois… Si tu as envie de douceurs,\nreviens quand tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "よう…　ちょっと[寄/よ]ってく？\nボクちゃんのコレクション　[特別/とくべつ]に[見/み]せちゃうよ～。<SEL5000/0/2>",
+    "french": "Salut… Tu passes un moment ?\nJe te montre ma collection, rien que pour toi.<SEL5000/0/2>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "へへっ…　まいどあり！",
+    "french": "Hé hé… Merci bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]は　なに[見/み]たい？<SEL5000/0/2>",
+    "french": "Tu veux voir quoi, maintenant ?<SEL5000/0/2>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "へっへっへ　ありがとよ！",
+    "french": "Hé hé hé, merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "べちゃ…　いらっしゃい…。\n<SEL5001/0/1>",
+    "french": "Splotch… Bienvenue…\n<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "ありがと…　べちゃあ～♪",
+    "french": "Merci… splotch ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "べ…　ほかにも[見/み]る？<SEL5001/0/1>",
+    "french": "Sp… Tu veux voir autre chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "べっちゃあ～　また[見/み]に[来/き]てね…。",
+    "french": "Splotch… Reviens voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "なんじゃ　[見/み]つかってしまったか。\nそれでは　これをあげるとしよう。",
+    "french": "Quoi, je suis découvert ?\nAlors, je vais te donner ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "むっ　ジャマをするでない。\nおぬしの[夢/ゆめ]を　[食/た]べてやるぞ！",
+    "french": "Hm, ne me dérange pas.\nJe vais manger tes rêves !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "ウフフ♪　[見/み]ちゅけてくれた♥\nごほーびを　あげゆ！",
+    "french": "Hi hi ♪ Tu m'as twouvée ♥\nJe te donne une técompense !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "ねぇね？　あたちと\n[楽/たの]ちいバトルちよ？",
+    "french": "Dis, dis ? On fait\nun combat rigolo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "どうも　こんにちは！\nこちら　[差/さ]し[上/あ]げます！",
+    "french": "Bonjour !\nVoici pour vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "バトルを　お[望/のぞ]みですか？\nでは　[戦/たたか]いましょう！",
+    "french": "Vous voulez un combat ?\nAlors, battons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "ボクを[見/み]つけるなんて　すご～い！\nキュンっとしたから　これあげる！",
+    "french": "Me trouver, c'est trop fort !\nT'as fait craquer mon cœur, tiens, c'est pour toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "こんな[簡単/かんたん]に　[見/み]つけちゃうなんて…\nぷんぷんっ！　ゆるさないぞっ！",
+    "french": "Me trouver si facilement…\nGrr ! Je ne te le pardonnerai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "これ　[差/さ]し[上/あ]げます！\nもらわないと　ルール[違反/いはん]になります！",
+    "french": "Voici pour vous !\nSi vous ne le prenez pas, c'est contraire au règlement !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つかったのでバトルします！\n[規則/きそく]なので　[断/ことわ]っちゃダメですよ！",
+    "french": "Vous m'avez trouvé, alors on se bat !\nC'est le règlement, vous ne pouvez pas refuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけるとは　やるじゃねぇか！\nこれをもらわなきゃ　[絶対/ぜったい]ダメだ！",
+    "french": "Me trouver, pas mal !\nTu dois absolument prendre ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つかったからには　バトルだ！\n[逃/に]げたら　[絶対/ぜったい]ダメェ～！",
+    "french": "Tu m'as trouvé, alors on se bat !\nSurtout, ne t'enfuis paaas !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "あら～　[見/み]つかっちゃった！\nよかったら　これどうぞ♥",
+    "french": "Oh, je suis découverte !\nTiens, si tu veux ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "も～　ビックリしちゃった！\nねぇ　[私/わたし]と[遊/あそ]びましょ～？",
+    "french": "Oh, tu m'as fait peur !\nDis, on joue ensemble ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t310_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  }
+]

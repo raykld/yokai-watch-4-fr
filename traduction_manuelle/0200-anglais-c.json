@@ -1,0 +1,62 @@
+[
+  {
+    "source": "[未来妖魔界/みらいようまかい]",
+    "french": "Monde des Yo-kai (futur)",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        978
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖魔界/ようまかい]",
+    "french": "Monde des Yo-kai",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1269
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[有星家/ありほしけ]",
+    "french": "Maison Arihoshi",
+    "review": "manual",
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        1312
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖魔界/ようまかい]でございまぁす♪ -4-",
+    "french": "Bienvenue au monde des Yo-kai ♪ -4-",
+    "review": "manual",
+    "locations": [
+      [
+        "music_name_text.cfg.bin",
+        76
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]たちが[住/す]む[世界/せかい]",
+    "french": "Le monde où vivent les Yo-kai",
+    "review": "manual",
+    "locations": [
+      [
+        "trophy_text.cfg.bin",
+        246
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

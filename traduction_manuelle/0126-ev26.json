@@ -1,0 +1,585 @@
+[
+  {
+    "source": "コラコラ　ここは[人/ひと]の[子/こ]が[来/く]るところではない！\n[妖怪/ようかい]に[食/く]われても[知/し]らんぞ？",
+    "french": "Hé, hé, ce n'est pas un endroit pour les enfants humains !\nSi un Yo-kai te dévore, tant pis pour toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もしや[迷子/まいご]か？　であれば[後/うし]ろのトビラから…\n[何/なん]だ　ちがうのか。",
+    "french": "Tu t'es perdu ? Dans ce cas, par la porte derrière toi…\nQuoi, ce n'est pas ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]は　ワシらにとっての[聖地/せいち]。\n[荒/あ]らすようなマネは　ゆるさんからな。",
+    "french": "Plus loin, c'est notre lieu sacré.\nJe ne tolérerai aucun saccage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[鬼/おに]の[聖地/せいち]…？\n[何/なに]があるの？",
+    "french": "Le lieu sacré des onis… ?\nQu'est-ce qu'il y a ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[鬼/おに]の[聖地/せいち]…？\n[何/なに]があるんですか？",
+    "french": "Le lieu sacré des onis… ?\nQu'est-ce qu'il y a ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[鬼/おに]の[聖地/せいち]…？\n[何/なに]があるんだ？",
+    "french": "Le lieu sacré des onis… ?\nQu'est-ce qu'il y a ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "まさか　[何/なに]も[知/し]らんで[来/き]たのか？\nここは　[鬼族/おにぞく]の[英雄/えいゆう]『[白秋様/はくしゅうさま]の[像/ぞう]』がある[場所/ばしょ]じゃ！",
+    "french": "Ne me dis pas que tu es venu sans rien savoir ?\nC'est ici que se trouve la « statue du seigneur Ombrun », le héros du clan des onis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[白秋様/はくしゅうさま]はな　[朱夏様/しゅかさま]の[近衛騎士/このえきし]であると[同時/どうじ]に\n[数々/かずかず]の[武功/ぶこう]を[挙/あ]げた[名将/めいしょう]でもあった。",
+    "french": "Le seigneur Ombrun était le chevalier de la garde de dame Kaïa,\nmais aussi un grand général aux nombreux faits d'armes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏様/しゅかさま]のお[父上/ちちうえ]が　[永/なが]く[妖魔界/ようまかい]を[治/おさ]められたのも\n[白秋様/はくしゅうさま]の[働/はたら]きによるところが　[大/おお]きいと[言/い]われておる。",
+    "french": "On dit que si le père de dame Kaïa a pu gouverner si longtemps le monde des Yo-kai,\nc'est en grande partie grâce au seigneur Ombrun.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そんな[白秋様/はくしゅうさま]を[称/たた]えて\n[像/ぞう]が[建/た]てられたというわけじゃ。",
+    "french": "C'est pour honorer le seigneur Ombrun\nqu'on a érigé cette statue.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ちなみに　[像/ぞう]を[守/まも]るためだが\n[像/ぞう]は[鬼族/おにぞく]にしか　[見/み]えないようになっておる。",
+    "french": "D'ailleurs, pour la protéger,\nla statue n'est visible que par les onis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "その[像/ぞう]　[見/み]に[行/い]ってもいい？",
+    "french": "Je peux aller voir cette statue ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "その[像/ぞう]　[見/み]に[行/い]ってもいいですか？",
+    "french": "Je peux aller voir cette statue ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]…　ずっと[朱夏/しゅか]のお[父/とう]さんを[支/ささ]えてたのね…。\nねえ　その[像/ぞう]　[見/み]に[行/い]ってもいい？",
+    "french": "Ombrun… il a toujours soutenu le père de Kaïa…\nDis, je peux aller voir cette statue ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[一国/いっこく]の[歴史/れきし]の[柱/はしら]だったなんて　すごいな…。\nその[像/ぞう]　[見/み]に[行/い]ってもいい？",
+    "french": "Avoir été un pilier de l'histoire d'un pays, c'est incroyable…\nJe peux aller voir cette statue ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なんか[自分/じぶん]が[褒/ほ]められてるようで　ムズムズするなぁ。\nその[像/ぞう]　[見/み]に[行/い]ってもいいか？",
+    "french": "J'ai l'impression qu'on me fait des compliments, ça me gratte un peu.\nJe peux aller voir cette statue ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なに！？　ここは[妖魔界/ようまかい]の[中/なか]でも\n[相当/そうとう]に[危険/きけん]なところなんじゃぞ？",
+    "french": "Quoi ?! Cet endroit est l'un des plus dangereux\ndu monde des Yo-kai, tu sais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "……。\n[本当/ほんとう]に[行/い]く[気/き]か？",
+    "french": "……\nTu comptes vraiment y aller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "むむっ　よく[見/み]ればお[前/まえ]たち\n[強/つよ]き[鬼/おに]の[加護/かご]を　[受/う]けているではないか！",
+    "french": "Hmm, à bien y regarder, vous êtes\nsous la protection d'un oni puissant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そういうことは[早/はや]く[言/い]え！\nふむ　であれば[像/ぞう]も[見/み]つけられるかもしれんな…。",
+    "french": "Fallait le dire plus tôt !\nHmm, dans ce cas, vous pourriez trouver la statue…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　とにかく[進/すす]んでみろ。\n[言/い]っておくが[像/ぞう]は　かなり[奥/おく]の[方/ほう]にあるぞ。",
+    "french": "Bref, avancez donc.\nJe vous préviens, la statue est tout au fond.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[途中/とちゅう]で[力尽/ちからつ]きて\nそこらの[妖怪/ようかい]に　[食/く]われないようにな。",
+    "french": "Ne vous épuisez pas en chemin\njusqu'à vous faire dévorer par un Yo-kai du coin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\n[気/き]をつけるよ！",
+    "french": "Merci !\nOn fera attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます！\n[気/き]をつけます！",
+    "french": "Merci beaucoup !\nOn fera attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\n[気/き]をつけるわ！",
+    "french": "Merci !\nOn fera attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう。\n[気/き]をつけるよ。",
+    "french": "Merci.\nOn fera attention.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]が[見/み]つかったら\n<NAME_AKINORI_8>に[代/か]わろう！",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]が[見/み]つかったら\n<NAME_AKINORI_8>くんに[代/か]わろう！",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]が[見/み]つかったら\n<NAME_AKINORI_8>に[代/か]わろう。",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "オレが　[白秋/はくしゅう]の[像/ぞう]に[触/ふ]れたら\nなんか[分/わ]かるかな…？",
+    "french": "Si je touche la statue d'Ombrun,\nje comprendrai peut-être quelque chose… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "なんじゃ　[行/い]かんのか。\nもしや　ワシをからかっておるのか？",
+    "french": "Quoi, vous n'y allez pas ?\nVous vous moqueriez de moi, par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "いたずらが[過/す]ぎるようなら\n[地獄/じごく]に[叩/たた]き[落/おと]してやるぞっ！",
+    "french": "Si vous allez trop loin dans vos farces,\nje vous expédie aux Enfers !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "これだよね？\n[白秋/はくしゅう]の[像/ぞう]って…。",
+    "french": "C'est ça, non ?\nLa statue d'Ombrun…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これよね？\n[白秋/はくしゅう]の[像/ぞう]って…。",
+    "french": "C'est bien ça, non ?\nLa statue d'Ombrun…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれ…？\nなんだか　[懐/なつ]かしい[感/かん]じがするな…。",
+    "french": "Tiens… ?\nJ'ai une drôle d'impression de déjà-vu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>に[代/か]わろう。\nきっと　[何/なに]かわかるはず…！",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement comprendre quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くんに[代/か]わろう。\nきっと　[何/なに]かわかるはず…！",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement comprendre quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>に[代/か]わろう。\nきっと　[何/なに]かを[感/かん]じるはずよ…！",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement ressentir quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>に[代/か]わろう。\nきっと　[何/なに]かを[感/かん]じるはずだ…。",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement ressentir quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[温/あたた]かいような　うれしいような\n[不思議/ふしぎ]な[気分/きぶん]だな…。　てことは…",
+    "french": "Une impression étrange, chaleureuse,\ncomme de la joie… Ça veut dire que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここに[白秋/はくしゅう]の[像/ぞう]が\nあったなんてな…。",
+    "french": "Je ne savais pas qu'il y avait\nune statue d'Ombrun ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[前/まえ]に[来/き]たときは\n[全然/ぜんぜん]　[気/き]がつかなかったね。",
+    "french": "La dernière fois qu'on est venus,\non ne l'avait pas du tout remarquée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "でも　[自然/しぜん]がいっぱいだから\n[白秋/はくしゅう]も[気/き]に[入/い]ってそうね！",
+    "french": "Mais il y a plein de nature,\nça doit plaire à Ombrun !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[遠慮/えんりょ]なんかするなよ！？\nこっちは[加減/かげん]とかできねぇぞ！",
+    "french": "Ne te retiens surtout pas, hein ?!\nMoi, je ne sais pas y aller doucement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "わかってるさ！\nあんたは　オレなんだから！",
+    "french": "Je sais bien !\nT'es moi, après tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　だったな！",
+    "french": "Hmph… c'est vrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よ　よっしゃ！\nオレたちの[勝/か]ちーー！",
+    "french": "O… ouais !\nOn a gagné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はっはっ！\nやるじゃないか！",
+    "french": "Hahaha !\nPas mal du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だ…だてに[修羅場/しゅらば]は\nくぐっちゃいないぜ…！",
+    "french": "J'ai… pas traversé tous ces combats\npour rien… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　[白秋/はくしゅう]は\nあんなにムキムキなのになー。",
+    "french": "Hmm… Ombrun est\ntellement musclé, lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[体型/たいけい]は…　まぁアレだけど\n[人柄/ひとがら]は　[似/に]てると[思/おも]うわよ。",
+    "french": "Côté silhouette… bon, c'est autre chose,\nmais côté caractère, je trouve que vous vous ressemblez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]の[心/こころ]が[分/わ]かるところとかね。\n[体型/たいけい]は…　まぁ　ね。",
+    "french": "Votre façon de comprendre les autres, par exemple.\nCôté silhouette… bon, voilà.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう…　いや[待/ま]て！\nなんか　うれしくないぞ！",
+    "french": "Merci… non, attends !\nÇa me fait pas plaisir du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3840.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

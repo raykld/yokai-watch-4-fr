@@ -1,0 +1,739 @@
+[
+  {
+    "source": "よくぞ　[我/われ]の[試練/しれん]に[打/う]ち[勝/か]った…。",
+    "french": "Tu as triomphé de mon épreuve…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]こそ[我/われ]は　お[主/ぬし]の[力/ちから]を[認/みと]めよう。",
+    "french": "Je reconnais à présent ta force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[力/ちから]の[封印/ふういん]を[解/と]き[放/はな]ち　[真/しん]の[使/つか]い[手/て]に[宿/やど]さん…",
+    "french": "Je libère le sceau de mon pouvoir pour le confier à son véritable porteur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いでよ『フドウ[雷鳴剣/らいめいけん]』！！",
+    "french": "Apparais, « Lame foudroyante » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フドウ[雷鳴剣/らいめいけん]…！！",
+    "french": "La Lame foudroyante… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[不動明王/ふどうみょうおう]。\nそれに　[朱雀/すざく]　[玄武/げんぶ]　[白虎/びゃっこ]　[阿修羅/あしゅら]…。",
+    "french": "Merci, Fudo Myou.\nEt merci, Suzaku, Genbu, Byakko, Azura…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[礼/れい]を[言/い]うのは　[我/われ]のほうだ。\nこの[力/ちから]は　[他/ほか]ならぬ　お[主/ぬし]が[引/ひ]き[出/だ]したのだからな。",
+    "french": "C'est moi qui dois te remercier.\nCe pouvoir, c'est toi et nul autre qui l'as fait ressortir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "よくやったな　<NAME_TOUMA_888>。",
+    "french": "Bien joué, <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]ここに　[全/すべ]ての[剣武魔神/けんぶまじん]が\nお[主/ぬし]を　[真/しん]の[力/ちから]の[使/つか]い[手/て]と[認/みと]めた。",
+    "french": "À présent, tous les dieux guerriers\nte reconnaissent comme le véritable porteur de leur pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[月浪/つきなみ]<NAME_TOUMA_888>よ…\n[我/われ]らは　お[主/ぬし]に[語/かた]らねばならぬことがある。",
+    "french": "<NAME_TOUMA_888> Tsukinami…\nnous devons te raconter quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]ら[剣武魔神/けんぶまじん]が　なぜ[妖聖剣/ようせいけん]を[守護/しゅご]していたのか\n[我/われ]らがなぜ　[空亡/そらなき]を[解放/かいほう]させたのか…。",
+    "french": "Pourquoi nous, les dieux guerriers, protégions les épées sacrées,\net pourquoi nous avons laissé Mavrilyos se libérer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]の　[真実/しんじつ]…。\n[教/おし]えてくれ　[不動明王/ふどうみょうおう]。",
+    "french": "La vérité sur les dieux guerriers…\nDis-la-moi, Fudo Myou.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "はるか[昔/むかし]…　[五本/ごほん]の[妖聖剣/ようせいけん]は\n[空亡/そらなき]によって[呪/のろ]われた　おそろしき[魔剣/まけん]であった。",
+    "french": "Il y a très longtemps… les cinq épées sacrées\nétaient de terribles lames maudites par Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]が…　[呪/のろ]われていた…？",
+    "french": "Les épées sacrées… étaient maudites… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[左様/さよう]。　かつて[空亡/そらなき]の[手/て]によって　[呪/のろ]われた[妖聖剣/ようせいけん]…。\n[我/われ]らはそれに[宿/やど]り　[空亡/そらなき]を[封/ふう]じたのだ。",
+    "french": "Exactement. Ces épées maudites jadis par Mavrilyos…\nnous sommes venus les habiter pour sceller Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そして　[数/すう][千年/せんねん]のもの[間/あいだ]　[妖聖剣/ようせいけん]を[守護/しゅご]してきた。\nそれが[我々/われわれ]『[剣武魔神/けんぶまじん]』なのだ。",
+    "french": "Et pendant des milliers d'années, nous avons protégé les épées sacrées.\nVoilà ce que nous sommes, nous, les « dieux guerriers ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "でも　[妖/よう][聖/せい][剣/けん]がそろったことで\n[空亡/そらなき]が[復活/ふっかつ]してしまった…　[一体/いったい]どうして…？　　",
+    "french": "Mais quand les épées sacrées ont été réunies,\nMavrilyos est ressuscité… Pourquoi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ああ　それこそが\n[空亡/そらなき]を[討/う]ち[滅/ほろ]ぼす　[唯一/ゆいいつ]の[手段/しゅだん]だったからな。",
+    "french": "Oui, car c'était là\nle seul moyen d'anéantir Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えっ…！\n[空亡/そらなき]を…　[復活/ふっかつ]させることが…？",
+    "french": "Hein… !\nFaire ressusciter… Mavrilyos… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "かつての[我々/われわれ]は　[空亡/そらなき]のおぞましい[怨念/おんねん]を\nただ　[封/ふう]じることしかできなかったが…",
+    "french": "Autrefois, nous ne pouvions que sceller\nl'abominable rancœur de Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[五本/ごほん]の[妖聖剣/ようせいけん]を[操/あやつ]る　[魔導鏡使/まどうきょうつか]いが[現/あらわ]れれば\n[奴/やつ]の[怨念/おんねん]を[打/う]ち[払/はら]うこともできたのだ。",
+    "french": "Mais si un porteur de miroir capable de manier les cinq épées sacrées apparaissait,\nil pourrait dissiper sa rancœur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "だから　オレたちは[待/ま]ち[続/つづ]けたのさ。\n<NAME_TOUMA_888>　お[前/まえ]が[目覚/めざ]める　その[時/とき]をよ。",
+    "french": "Alors on a attendu.\nLe moment où toi, <NAME_TOUMA_888>, tu t'éveillerais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[魔導鏡使/まどうきょうつか]いと[妖聖剣/ようせいけん]を[集/つど]わせ　[空亡/そらなき]を[打/う]ち[倒/たお]す…\nそれが[我/われ]らの[宿命/しゅくめい]だったのだ。",
+    "french": "Réunir le porteur de miroir et les épées sacrées, et terrasser Mavrilyos…\ntel était notre destin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]が…　[空亡/そらなき]を[倒/たお]す　カギだったのか…。",
+    "french": "J'étais… la clé pour vaincre Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[本来/ほんらい]であれば　[汝/なんじ]の[目覚/めざ]めを[待/ま]ってから\n[空亡/そらなき]を[解放/かいほう]すべきであった。",
+    "french": "Normalement, nous aurions dû attendre ton éveil\navant de libérer Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "だが…　[長/なが]き[時間/じかん]で[力/ちから]を[増/ま]した　[空亡/そらなき]の[怨念/おんねん]は\n[封印/ふういん]から[抜/ぬ]け[出/だ]す[力/ちから]を[得/え]てしまった。",
+    "french": "Mais… renforcée par le temps, la rancœur de Mavrilyos\na acquis le pouvoir de s'échapper du sceau.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "そしてその[怨念/おんねん]で　[悪/あ]しき『[真/しん][魔/ま]』をあやつり…\n[自/みずか]らを[復活/ふっかつ]させる[手段/しゅだん]をも　[知/し]ることとなったのだ。",
+    "french": "Par cette rancœur, il a manipulé les maléfiques « Milyos »…\net a même découvert le moyen de se ressusciter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "あとは　お[前/まえ]さんも[知/し]ってのとおりさ。\n[空亡/そらなき]はウソの[伝承/でんしょう]で　[妖聖剣/ようせいけん]を[鬼族/おにぞく]に[集/あつ]めさせ…",
+    "french": "La suite, tu la connais.\nAvec une fausse légende, Mavrilyos a fait réunir les épées sacrées par le clan des onis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[五本/ごほん]の[妖/よう][聖/せい][剣/けん]を[使/つか]って　[自/みずか]らを[解放/かいほう]するに[至/いた]った…\nってワケよ。",
+    "french": "et il s'est libéré grâce aux cinq épées sacrées…\nVoilà toute l'histoire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "みんなの[封印/ふういん]は\n[空亡/そらなき]に　[利用/りよう]されてしまったんだね…。",
+    "french": "Vos sceaux ont été utilisés\npar Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[汝/なんじ]の[目覚/めざ]めは[不完全/ふかんぜん]ではあったが　この[機/き]は[逃/のが]せぬ。\n[我々/われわれ]も　[空亡/そらなき]の[思惑/おもわく]に[乗/の]るしかなかったのだ。",
+    "french": "Ton éveil était incomplet, mais nous ne pouvions pas laisser passer cette occasion.\nNous n'avions pas d'autre choix que de suivre le plan de Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "しかし…　[想定/そうてい]よりも[早/はや]い　[空亡/そらなき]の[解放/かいほう]は\n[妖魔界/ようまかい]に　[大/おお]いなる[脅威/きょうい]をもたらしてしまった…。",
+    "french": "Mais… la libération plus précoce que prévu de Mavrilyos\na fait peser une grande menace sur le monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]こそ[空亡/そらなき]をブッ[倒/たお]す！\nそれが　オレたちにできる　せめてもの[償/つぐな]いだ…。",
+    "french": "Cette fois, on va écraser Mavrilyos !\nC'est la moindre des choses qu'on puisse faire pour réparer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "…わかった。　[僕/ぼく]らの[手/て]で　[必/かなら]ずみんなを[助/たす]けよう。",
+    "french": "… J'ai compris. On sauvera tout le monde de nos propres mains, c'est promis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "でも…　[剣武魔神/けんぶまじん]の[宿命/しゅくめい]…\nなぜ　[今/いま]まで[話/はな]してくれなかったの？",
+    "french": "Mais… le destin des dieux guerriers…\npourquoi ne me l'avez-vous pas dit plus tôt ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "…[空亡/そらなき]の[怨念/おんねん]を　[世界/せかい]から[完全/かんぜん]に[消/け]し[去/さ]るには\n[奴/やつ]の[心/こころ]に[渦巻/うずま]く　[憎/にく]しみを[清/きよ]めねばならぬ。",
+    "french": "… Pour effacer complètement la rancœur de Mavrilyos du monde,\nil faut purifier la haine qui tourbillonne dans son cœur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "だが…　[魔導鏡使/まどうきょうつか]いの[力/ちから]で　[空亡/そらなき]を[討/う]つという\n[我/われ]らの[目的/もくてき]まで　[気付/きづ]かれるわけにはいかなかった。",
+    "french": "Mais… il ne fallait pas qu'il découvre notre but :\nl'abattre par le pouvoir d'un porteur de miroir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]がそれを[知/し]りゃ…　どんな[手段/しゅだん]を[使/つか]っても\nお[前/まえ]さんの[命/いのち]を　[狙/ねら]いに[来/く]るからよ。",
+    "french": "Si Mavrilyos l'avait su… il aurait utilisé tous les moyens\npour s'en prendre à ta vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "そなたは[我/われ]らの[希望/きぼう]…　どうしても[守/まも]りたかったのだ。\n[今/いま]まで[黙/だま]っていて　すまなかった。",
+    "french": "Tu es notre espoir… Nous voulions te protéger à tout prix.\nPardonne-nous de nous être tus jusqu'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]を　[守/まも]るために…。",
+    "french": "Pour me protéger…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "つらい[思/おも]いをさせちまったな…。\nだから[今/いま]こそ…　お[前/まえ]にすべての[力/ちから]を[捧/ささ]げるぜ。",
+    "french": "On t'a fait souffrir…\nAlors maintenant… on t'offre tout notre pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らの[力/ちから]　お[主/ぬし]の[信/しん]じるままに[使/つか]ってみよ。\nその[心/こころ]の[輝/かがや]きに　[我/われ]らは[応/こた]えてみせる。",
+    "french": "Utilise notre pouvoir selon ce que tu crois juste.\nNous répondrons à l'éclat de ton cœur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "わかったよ　みんな…。\n[僕/ぼく]　きっと　[空亡/そらなき]を[止/と]めてみせる。",
+    "french": "D'accord, tout le monde…\nJe vais arrêter Mavrilyos, c'est promis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]のことは　[小僧/こぞう]の[姿/すがた]でも[呼/よ]び[出/だ]すがよい。\nまた　お[主/ぬし]の[力/ちから]になろう。",
+    "french": "Appelle-moi, même sous ma forme d'enfant.\nJe serai de nouveau ta force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "お[主/ぬし]と[共/とも]に[剣/けん]を[振/ふ]るえば　[我/われ]も[心強/こころづよ]い。\nそれに…",
+    "french": "Manier l'épée à tes côtés me rassure aussi.\nEt puis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[腹/はら]いっぱいチョコボー[食/く]って　[強/つよ]くならなきゃな！\nなんたってオレ[様/さま]は　[最強/さいきょう]を[越/こ]えるんだからよ！！",
+    "french": "Faut que je mange plein de barres chocolat pour devenir fort !\nAprès tout, le grand moi va dépasser le plus fort !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "チョコボー　たくさん[用意/ようい]しておくよ。\nこれからもよろしくね　ボーイ。",
+    "french": "Je te préparerai plein de barres chocolat.\nEncore merci pour tout, Jr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9400.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "どうした…　[不動明王/ふどうみょうおう]は[戦/たたか]わぬのか？\n[戦/たたか]いの[準備/じゅんび]が　[出来/でき]ておらぬようだが。",
+    "french": "Qu'y a-t-il… Fudo Myou ne combat pas ?\nVous ne semblez pas prêts pour le combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "しまった…　[CG2][不動明王/ふどうみょうおう]ボーイ[C]を　[CR2]バトルメンバー[C]に\n[入/い]れておかなくちゃ。",
+    "french": "Zut… Il faut que je mette [CG2]Fudo-Myou Jr[C]\ndans mon [CR2]équipe de combat[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]の[真/しん]の[力/ちから]を[引/ひ]き[出/だ]すため\n[我/われ]らと[戦/たたか]う　[覚悟/かくご]はできたか…？<SEL0001/0/1>",
+    "french": "Pour faire ressortir le vrai pouvoir de Fudo Myou,\nêtes-vous prêts à nous affronter… ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　もちろん！\n[僕/ぼく]もボーイも　[本気/ほんき]で[行/い]くよ！！",
+    "french": "Oui… Bien sûr !\nJr et moi, on va y aller à fond !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "よい[目/め]だ…　ではゆくぞ\n[月浪/つきなみ]<NAME_TOUMA_888>！！",
+    "french": "Bon regard… Alors, en garde,\n<NAME_TOUMA_888> Tsukinami !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らに[挑/いど]むには　まだ[力/ちから]が[足/た]りぬか？\n[急/いそ]ぐがよい　[月浪/つきなみ]<NAME_TOUMA_888>…。",
+    "french": "Tu n'as pas encore assez de force pour nous défier ?\nDépêche-toi, <NAME_TOUMA_888> Tsukinami…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　このオレ[様/さま]を[相手/あいて]に[戦/たたか]うってのに\nなんで[CR2]メインメンバー[C]に[入/い]れてんだよ？",
+    "french": "Hé, hé, tu vas te battre contre le grand moi,\npourquoi tu m'as mis dans l'[CR2]équipe principale[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[CG2][不動明王/ふどうみょうおう]ボーイ[C]は\n[CR2]メインメンバー[C]から[外/はず]しておかなくちゃな。",
+    "french": "C'est vrai… Il faut que je retire\n[CG2]Fudo-Myou Jr[C] de l'[CR2]équipe principale[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よう　<NAME_TOUMA_888>。\nオレ[様/さま]の[本気/ほんき]を[見/み]る　[覚悟/かくご]はできたか？<SEL0001/0/1>",
+    "french": "Salut, <NAME_TOUMA_888>.\nT'es prêt à voir le grand moi se battre pour de vrai ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おっし　じゃあ[始/はじ]めるか…！",
+    "french": "Bon, on commence… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[覚悟/かくご]ができたら　[知/し]らせてくれ。",
+    "french": "Bon, quand tu seras prêt, dis-le-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]！　[汝/なんじ]とこうして\n[剣/けん]を[交/まじ]えるのは　[久々/ひさびさ]よのう！！",
+    "french": "Fudo Myou ! Cela faisait longtemps\nque nous n'avions pas croisé le fer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おう！　この[血/ち]の[騒/さわ]ぎ…\n[昔/むかし]のケンカを　[思/おも]い[出/だ]すぜ！！",
+    "french": "Ouais ! Ce sang qui bouillonne…\nça me rappelle nos vieilles bagarres !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おーーっし！　お[前/まえ]ら[全員/ぜんいん]\nぶっ[飛/と]ばしてやるからなっ！！",
+    "french": "C'est parti !\nJe vais tous vous envoyer valser !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[汝/なんじ]らの[力/ちから]…　しかと[受/う]け[止/と]めた…！",
+    "french": "Votre force… nous l'avons bien reçue… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]だ…！\n[月浪/つきなみ]<NAME_TOUMA_888>…！",
+    "french": "Superbe… !\n<NAME_TOUMA_888> Tsukinami… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぐあっ　マジかよ…！\nお[前/まえ]ら…　[強/つよ]すぎんだろ…！！",
+    "french": "Argh, sérieux… !\nVous êtes… beaucoup trop forts… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ヘッ　また[強/つよ]くなりやがって！\nさすがだぜ　<NAME_TOUMA_888>…！",
+    "french": "Hé, t'es encore devenu plus fort !\nBien joué, <NAME_TOUMA_888>… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うぉっしゃああああっ！\n[勝/か]ったぜ　<NAME_TOUMA_888>！！",
+    "french": "Ouaaaais !\nOn a gagné, <NAME_TOUMA_888> !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]だ　<NAME_TOUMA_888>…\nそして　[不動明王/ふどうみょうおう]…！",
+    "french": "Superbe, <NAME_TOUMA_888>…\net Fudo Myou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_9860.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

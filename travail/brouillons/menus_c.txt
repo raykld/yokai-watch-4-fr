@@ -1,0 +1,132 @@
+# Menus — objectifs des missions Blasters et titres de quêtes
+# (une phrase identique n'a besoin d'être traduite qu'une fois : elle s'applique à tous les fichiers)
+
+@mission/mi080100_mission_text
+0 Bats un maximum de Yo-kai ennemis !
+1 Bats Shogunyan, forme Crépuscule !
+
+@mission/mi080200_mission_text
+1 Bats Rugis !
+
+@mission/mi080300_mission_text
+1 Bats Damona, forme Crépuscule !
+
+@mission/mi090100_mission_text
+0 Bats tous les Yo-kai déchaînés !
+1 Bats Orqanos !
+
+@mission/mi090200_mission_text
+0 Bats toute la mystérieuse armée de Yo-kai robots !
+1 Bats Robonyan 00 et ses alliés !
+
+@mission/mi100100_mission_text
+0 Bats Porcinator !
+1 Poursuis Porcinator !
+2 Suis Porcinator jusqu'aux bains publics !
+3 Bats Porcinator !
+
+@mission/mi100200_mission_text
+0 Bats tous les assassins des dieux !
+1 Bats le roi Solis et la reine Lunam !
+2 Bats tous les dieux Yo-kai !
+
+@mission/mi100300_mission_text
+0 Bats tous les dieux guerriers !
+
+@mission/mi100400_mission_text
+0 Bats les Yo-kai engloutis par les ténèbres !
+1 Bats Lux !
+
+@mission/mi100500_mission_text
+0 Bats les Jibanyan B !
+1 Bats les Jibanyan B à l'école primaire !
+
+@mission/mi210100_mission_text
+0 Bats Crocho !
+1 Poursuis Crocho !
+2 Suis Crocho jusqu'aux bains publics !
+3 Bats Crocho !
+
+@mission/mi220100_mission_text
+0 Bats Gargaros, Ogralos et Orqanos !
+
+@mission/mi240100_mission_text
+0 Bats Babouchka !
+
+@mission/mi250100_mission_text
+0 Bats tous les sbires de Scolo-pendre !
+1 Bats Scolo-pendre et ses alliés !
+2 Bats Scolo-pendre !
+
+@mission/mi260100_mission_text
+0 Bats tous les sbires de Démophage !
+1 Bats Démophage !
+2 Bats tous les sbires de McKraken !
+3 Bats McKraken !
+4 Bats McKraken et Démophage !
+
+@mission/mi270100_mission_text
+0 Bats Potofeu et ses alliés !
+1 Bats Domniscian et ses alliés !
+2 Bats Domniscian et Potofeu !
+
+@mission/mi280100_mission_text
+0 Bats Bossumo !
+
+@quest_title_text
+0 Titre de quête d'histoire
+25 Piquant × fondant ! Un combat sans merci !
+27 Terreur ! Un Yo-kai Monge~ apparaît !
+28 Menace ! Le miroir maléfique qui avale tout !
+29 Quelle plaie ! Le fan-club de Blizzaria !
+30 Un nouveau membre à l'Agence Mystère ?!
+31 Combat acharné ! Le Grand Prix H-1 !
+32 Les matériaux pour le rang B !
+33 Naissance d'un héros des temps nouveaux ?!
+34 Tourisme sans prise de tête au monde des Yo-kai
+35 À la recherche de Scolo-pendre ~ Insomnelle ~
+36 À la recherche de Scolo-pendre ~ Sumochi ~
+37 À la recherche de Scolo-pendre ~ Blizzaria ~
+38 Le défi de Wictotum ~ Adieu, majordome modèle ~
+39 Je cherche mon père
+40 Le vélo rouillé
+41 Combat acharné pour le rang A !
+42 Poursuite ! Le Yo-kai recherché !
+43 Tous ensemble ☆ Les super épreuves ♪
+44 Libère ton talent caché !
+45 Éveille-toi ! Lame foudroyante
+46 Un dieu déchaîné et un cœur pur
+47 Au-delà des limites ! L'éveil du Tuyau
+48 La détermination d'une apprentie sorcière
+49 Repens-toi, resquilleur !
+50 La porte d'entrée vers le rang S !
+51 Dans l'ombre des flammes noires
+52 Le secret inconnu de M. Wictotum
+53 Le pouvoir « céleste » libéré
+54 L'étoffe d'un grand roi
+55 Courage ! L'épreuve de Démoni et Onirick !
+56 Un visiteur de l'Académie Y
+57 Tournois Sumo Yo-kai ~ Direction le stade ! ~
+58 Tournois Sumo Yo-kai ~ Ouverture du tournoi d'été ! ~
+59 Tournois Sumo Yo-kai ~ Le retour du grand yokozuna ! ~
+60 L'ordre secret de Zazel
+61 Tous les trois, pour toujours
+62 Du fond des Enfers, GO GO GO !
+63 Le Seigneur du dépassement des limites
+64 Un cadeau pour lui
+65 Lumière et ténèbres des rois
+66 Des fleurs de cerisier dansent au crépuscule
+67 L'épée vive de la garde
+68 Le bouclier puissant de la garde
+69 Le soleil au-delà de la nuit
+73 La rumeur du samouraï errant
+74 Coup de cœur ♥ L'affaire des cœurs foudroyés en masse ?!
+75 La fée de Granval du Passé
+76 Attention ! Rencontre avec l'homme-marmite
+77 Le dieu de l'eau adore les sushis
+78 L'homme-grenouille qui attire vers l'étang
+79 L'étrange question du mannequin d'anatomie
+80 L'enfer du shiruko en plein été
+81 Le bruit du mijotage, glouglou, glouglou
+82 L'affaire du Y-Tubeur disparu
+83 La lumière qui éclaire le sanctuaire Inari

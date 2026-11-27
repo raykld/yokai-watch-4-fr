@@ -1,0 +1,860 @@
+[
+  {
+    "source": "[朱夏/しゅか]。　[会/あ]いに[来/き]たよ。",
+    "french": "Kaïa. Je suis venue te voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よく[来/き]たな　<NAME_NATSUME_8>。",
+    "french": "Sois la bienvenue, <NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まさか　こうして[面/めん]と[向/む]かって\nお[前/まえ]と[話/はな]すことになろうとは　[思/おも]わなかったな…。",
+    "french": "Je n'aurais jamais pensé un jour\nparler avec toi face à face…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　そうだね。\n[私/わたし]も　なんだか[不思議/ふしぎ]な[気分/きぶん]。",
+    "french": "Hé hé, c'est vrai.\nMoi aussi, ça me fait une drôle d'impression.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>よ…。",
+    "french": "<NAME_NATSUME_8>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]に　[伝/つた]えておきたいことがあるのだが\n[聞/き]いてくれぬか？",
+    "french": "Il y a quelque chose que je voudrais te dire,\nveux-tu bien m'écouter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいよ。",
+    "french": "Oui, d'accord.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わらわたちの　[業/ごう]を[背負/せお]わせてしまったこと。\n[本当/ほんとう]に　すまなかったと[思/おも]っている。",
+    "french": "Je regrette sincèrement de t'avoir fait porter\nle poids de notre destin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[元/もと]はと[言/い]えば\nわらわの　[心/こころ]の[弱/よわ]さが[招/まね]いたこと…。",
+    "french": "À l'origine, tout cela est venu\nde la faiblesse de mon cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[安易/あんい]なウソに[惑/まど]わされ　[大切/たいせつ]な[者/もの]の[言葉/ことば]さえ[疑/うたが]い\n[信/しん]じようともしなかった。",
+    "french": "Je me suis laissé tromper par un mensonge facile, j'ai douté même des paroles\nde ceux qui m'étaient chers, sans chercher à les croire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま][思/おも]えば　わらわの[心/こころ]は　あのときより\n[闇/やみ]に　[囚/とら]われてしまっていたのかもしれんな…。",
+    "french": "Quand j'y repense, depuis ce jour-là, mon cœur\nétait peut-être déjà prisonnier des ténèbres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]…。",
+    "french": "Kaïa…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "だが　お[前/まえ]たちのおかげで[救/すく]われた…！",
+    "french": "Mais grâce à vous, j'ai été sauvée… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]と[白秋/はくしゅう]の[言葉/ことば]を…　[思/おも]いを…\nそして　だどり[着/つ]いた[真実/しんじつ]を　[届/とど]けてくれた！",
+    "french": "Les paroles de Cyanta et d'Ombrun… leurs sentiments…\net la vérité à laquelle vous êtes parvenus, vous me les avez transmis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]とも　[再/ふたた]び[心/こころ]を[通/かよ]わせることができた…。",
+    "french": "J'ai pu de nouveau communier avec Ilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "まことに…　[心/こころ]から[感謝/かんしゃ]している…。",
+    "french": "Vraiment… je vous en suis reconnaissante du fond du cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "よかったね　[朱夏/しゅか]。",
+    "french": "Tant mieux, Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "でも　せっかく[分/わ]かり[合/あ]えたのに\nまた[離/はな]れ[離/ばな]れになっちゃったね…。",
+    "french": "Mais alors que vous vous étiez enfin compris,\nvous voilà de nouveau séparés…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "なぁに　[空天/くうてん]が[生/う]まれ[変/か]わってくるまでの[辛抱/しんぼう]だ。",
+    "french": "Bah, il me suffit de patienter jusqu'à ce qu'Ilyos renaisse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[信/しん]じて[待/ま]つのも…　[悪/わる]くない。",
+    "french": "Attendre en ayant confiance… ce n'est pas si mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そんなこと[言/い]って　ほんとは[今/いま]すぐにでも\n[空天/くうてん]のところに　[飛/と]んでいきたいんじゃないの～？",
+    "french": "Tu dis ça, mais en vrai,\ntu voudrais filer tout de suite rejoindre Ilyos, non~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "なっ…！\nか　からかうでない！",
+    "french": "Qu… !\nN… ne te moque pas de moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "うふふふっ！",
+    "french": "Hihihi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[話/はなし]は　まだ[終/お]わってはおらんぞ！",
+    "french": "Je n'ai pas encore fini !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "せっかく　こうして\n<NAME_NATSUME_8>が[縁/えん]を[紡/つむ]いでくれたのだ。",
+    "french": "<NAME_NATSUME_8> a pris la peine\nde tisser ce lien entre nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[礼/れい]も[兼/か]ねて　お[前/まえ]たちの[力/ちから]に\nなりたいと[思/おも]っておる。",
+    "french": "Pour te remercier, j'aimerais\nmettre ma force à ton service.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ほ　ほんと！？",
+    "french": "C… c'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "だが　これでもかつての\n[妖魔界/ようまかい]を[支配/しはい]した[妖魔王/ようまおう]。",
+    "french": "Mais je suis tout de même la reine des Yo-kai\nqui a autrefois régné sur le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "そう[易々/やすやす]とはいかぬことくらい\nわかるだろう？",
+    "french": "Tu comprends que cela ne se fera\npas si facilement, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…。\nいいわよ　[全力/ぜんりょく]でやろっ！",
+    "french": "Je vois…\nD'accord, donnons tout ce qu'on a !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "さすが　わらわの[生/う]まれ[変/か]わりなだけはあるな。\n[話/はなし]が[早/はや]い。",
+    "french": "Tu es bien ma réincarnation.\nTu comprends vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]と[謳/うた]われた[妖魔王/ようまおう]の[力/ちから]を[見/み]せてやろう！\nさあ[来/こ]い！！",
+    "french": "Je vais te montrer la force de la reine des Yo-kai qu'on disait la plus forte !\nAllez, viens !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[素晴/すば]らしい[戦/たたか]いだったぞ　<NAME_NATSUME_8>。",
+    "french": "C'était un combat magnifique, <NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だって[私/わたし]　[最強/さいきょう]の[妖魔王/ようまおう]の[生/う]まれ[変/か]わりだから！",
+    "french": "Normal, je suis la réincarnation de la reine des Yo-kai la plus forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　あはははははっ！\nそうだったな！",
+    "french": "Hmph… ahahahaha !\nC'est vrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　どうして[双剣山/そうけんざん]に\n[朱夏/しゅか]の[像/ぞう]が　[建/た]てられることになったの？",
+    "french": "D'ailleurs, pourquoi a-t-on construit\nune statue de Kaïa au Mont Zéphyr ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おそらく[継承/けいしょう]の[議/ぎ]を\n[執/と]り[行/おこな]った[場所/ばしょ]だからだろう。",
+    "french": "Sans doute parce que c'est là\nqu'a eu lieu la cérémonie de succession.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[朱夏/しゅか]は　ここで[妖魔王/ようまおう]に？",
+    "french": "Alors c'est ici que tu es devenue reine des Yo-kai, Kaïa ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あぁ。　[父/ちち][亡/な]き[後/あと]この[山/やま]の[頂/いただき]にある[祭壇/さいだん]で\n[正式/せいしき]に[妖魔王/ようまおう]として[即位/そくい]したのだ。",
+    "french": "Oui. Après la mort de mon père, sur l'autel au sommet de cette montagne,\nje suis officiellement montée sur le trône des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "だからであろうな。",
+    "french": "C'est sans doute pour ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "この[山/やま]に[来/く]ると　[厳/きび]しくもやさしかった[父/ちち]のことを\nよく[思/おも]い[出/だ]すのだ。",
+    "french": "Quand je viens sur cette montagne, je repense souvent\nà mon père, sévère mais tendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ところで　[今世/こんせ]の[玄冬/げんとう]と[白秋/はくしゅう]はどうだ？\nうまくやっておるか？",
+    "french": "Au fait, comment vont le Cyanta et l'Ombrun de cette vie ?\nTout se passe bien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>と<NAME_AKINORI_8>のこと？",
+    "french": "Tu parles de <NAME_TOUMA_888> et <NAME_AKINORI_8> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "え～…。　[今/いま]さら　ふたりのことを[話/はな]すのは\nちょっと[照/て]れくさいなぁ…。",
+    "french": "Hein~… Parler d'eux deux maintenant,\nça me gêne un peu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よいではないか。\nどういった[者/もの]たちなのか　わらわに[教/おし]えておくれ。",
+    "french": "Allons, allons.\nDis-moi quel genre de garçons ce sont.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うーん　<NAME_TOUMA_888>はねー…",
+    "french": "Hmm, <NAME_TOUMA_888>, il est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いつも[冷静/れいせい]だし　いろんなこと[知/し]ってて\nけっこう[頼/たよ]りになるんだけど…",
+    "french": "toujours calme, il sait plein de choses,\non peut vraiment compter sur lui, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そうか。\n[玄冬/げんとう]も[知略/ちりゃく]に[長/た]けていたぞ。",
+    "french": "Je vois.\nCyanta aussi excellait en stratégie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "でも　たまに[熱中/ねっちゅう]しすぎたり\nひとりで[突/つ]っ[走/ぱし]っちゃうところもあったり…。",
+    "french": "Parfois, il se passionne trop,\nou il fonce tout seul…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ははっ　そんなところまで\n[玄冬/げんとう]にそっくりとはな！",
+    "french": "Haha, jusque-là,\nil ressemble trait pour trait à Cyanta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>は…\nしょっちゅう　カッコつけてるかな～。",
+    "french": "<NAME_AKINORI_8>…\nil joue souvent les gros durs~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "でもね　[本当/ほんとう]は[誰/だれ]よりも\nみんなのことを　[気/き]にかけてるの。",
+    "french": "Mais en vrai, plus que n'importe qui,\nil se soucie de tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[多/おお]くの[者/もの]から[慕/した]われておるのも　うなずける…。\n[実/じつ]に　[白秋/はくしゅう]らしい。",
+    "french": "Je comprends que beaucoup l'apprécient…\nC'est tout à fait Ombrun.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[困/こま]ってる[人/ひと]に[会/あ]うと　[一番熱心/いちばんねっしん]に[話/はなし]を[聞/き]いてるのは\n<NAME_AKINORI_8>だしねっ！",
+    "french": "Quand il croise quelqu'un en difficulté, c'est toujours\n<NAME_AKINORI_8> qui l'écoute avec le plus d'attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[放/ほう]っておけぬのだろうな。\n[白秋/はくしゅう]も　[面倒見/めんどうみ]のいい[男/おとこ]であった…。",
+    "french": "Il ne peut pas laisser les gens comme ça.\nOmbrun aussi prenait soin des autres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ほんと　そっくりだね！",
+    "french": "Ils se ressemblent vraiment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ふふふっ…　そうか。\n[生/う]まれ[変/か]わっても　ふたりは[変/か]わらぬのだなぁ。",
+    "french": "Hé hé… je vois.\nMême réincarnés, ils n'ont pas changé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[前世/ぜんせ]からの[縁/えん]　か…。",
+    "french": "Un lien venu d'une vie antérieure…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちが　[妖怪探偵団/ようかいたんていだん]を[結成/けっせい]したのも\nそういう[縁/えん]の[深/ふか]さが　あったからなんだろうね。",
+    "french": "Si on a fondé les détectives Yo-kai,\nc'est sans doute grâce à ce lien profond.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ふたりには[本当/ほんとう]に[感謝/かんしゃ]してる。\n[頼/たよ]りっぱなしで[申/もう]し[訳/わけ]ないくらい…。",
+    "french": "Je leur suis vraiment reconnaissante.\nJe compte tellement sur eux que j'en suis presque gênée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そうなのか？",
+    "french": "Vraiment ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "だが　そういうお[前/まえ]も　[仲間/なかま]たちのことを\nよく[見/み]ているではないか。",
+    "french": "Mais toi aussi,\ntu fais bien attention à tes amis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "あの[者/もの]たちのことが　[好/す]きなのだな。",
+    "french": "Tu les aimes beaucoup, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "え～？　そ　そうかなぁ…。",
+    "french": "Hein~ ? T… tu crois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>　これを…。",
+    "french": "<NAME_NATSUME_8>, tiens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "わらわとまた　[縁/えん]を[紡/つむ]いでくれたこと\n[本当/ほんとう]にうれしく[思/おも]うぞ。",
+    "french": "Je suis vraiment heureuse que tu aies\nde nouveau tissé un lien avec moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>という[少女/しょうじょ]に[生/う]まれ[変/か]わったことは\nわらわの[誇/ほこ]りだ。",
+    "french": "M'être réincarnée en une fille nommée <NAME_NATSUME_8>\nest une fierté pour moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]とも　よろしく[頼/たの]むな。\n<NAME_NATSUME_8>。",
+    "french": "Je compte sur toi, à l'avenir aussi.\n<NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "…うん！",
+    "french": "… Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]には[会/あ]えた？",
+    "french": "Tu as pu voir Kaïa ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "もうバッチリ！",
+    "french": "Oui, parfaitement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>と<NAME_AKINORI_8>の[話/はなし]で\nすっごく[盛/も]り[上/あ]がっちゃった！",
+    "french": "On s'est trop amusées à parler\nde <NAME_TOUMA_888> et <NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "えぇ～！？\n[変/へん]なこと[言/い]ってないだろうなぁ！",
+    "french": "Quoiii~ ?!\nT'as pas raconté des trucs bizarres, j'espère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "どんな[話/はなし]をしたの？",
+    "french": "Vous avez parlé de quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[内緒/ないしょ]だよ！\nふたりは[最高/さいこう]！って[話/はなし]をしただけー。",
+    "french": "Hé hé, c'est un secret !\nJuste que vous êtes géniaux, tous les deux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ　それ～！\n[余計/よけい]に　[気/き]になってくるだろ～！",
+    "french": "C'est quoi, ça~ !\nÇa m'intrigue encore plus~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "あはははっ！",
+    "french": "Ahahaha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "これからもよろしくね　[朱夏/しゅか]。",
+    "french": "Je compte sur toi, Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1200.cfg.bin",
+        45
+      ]
+    ]
+  }
+]

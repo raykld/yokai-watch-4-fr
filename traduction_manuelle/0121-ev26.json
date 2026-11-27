@@ -1,0 +1,607 @@
+[
+  {
+    "source": "あら？　[変/か]わった[前世/ぜんせ]の[子/こ]がいるわね。",
+    "french": "Oh ? Il y a des enfants avec de drôles de vies antérieures.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　あ　もしかして\n<NAME_NATSUME_8>さんたちのことかな？",
+    "french": "Hein ! Ah, vous parlez peut-être\nde <NAME_NATSUME_8> et des autres ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ！\nあ　もしかして[私/わたし]…？",
+    "french": "Hein !\nAh, vous parlez peut-être de moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ！\nあ　もしかして[僕/ぼく]のこと…？",
+    "french": "Hein !\nAh, vous parlez peut-être de moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ！\nあ　もしかしてオレのこと…？",
+    "french": "Hein !\nAh, tu parles peut-être de moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　あ　もしかして\n<NAME_NATSUME_8>たちのことかな？",
+    "french": "Hein ! Ah, vous parlez peut-être\nde <NAME_NATSUME_8> et des autres ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うふっ　[心当/こころあ]たりがあるみたいね。",
+    "french": "Hihi, on dirait que ça vous dit quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]はククリ[姫/ひめ]。\n[縁結/えんむす]びの[神様/かみさま]ってところね。",
+    "french": "Je suis la princesse Clover.\nDisons que je suis la déesse des liens du destin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "これまでも　いろんな[人/ひと]の\n[縁/えん]を[見/み]てきたんだけど…",
+    "french": "J'ai observé les liens de bien des gens\njusqu'ici, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "アナタたち　[特別/とくべつ][変/か]わってるわね。",
+    "french": "vous êtes particulièrement singuliers.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "いいわ！　おもしろい[縁/えん]を　[見/み]せてくれたお[礼/れい]に\n[前世/ぜんせ]の[魂/たましい]との[縁/えん]を　[結/むす]んであげる！",
+    "french": "Très bien ! Pour vous remercier de m'avoir montré des liens si intéressants,\nje vais nouer un lien avec les âmes de vos vies antérieures !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[出血/しゅっけつ]　[大/だい]サービスよ！",
+    "french": "C'est une offre exceptionnelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "どういうこと？",
+    "french": "Comment ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "どういうことですか？",
+    "french": "Comment ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "どういうことだ？",
+    "french": "Comment ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][未来/みらい]の[妖魔界/ようまかい]の　いろんな[場所/ばしょ][C]に\n[行/い]ってごらんなさい。",
+    "french": "Allez donc dans [CR2]différents endroits\ndu monde des Yo-kai du futur[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[前世/ぜんせ]との[特別/とくべつ]な[縁/えん]が\n[結/むす]べるかもしれないわよ？",
+    "french": "Vous pourriez peut-être nouer un lien spécial\navec vos vies antérieures, qui sait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ほぉ　こんなところに[人間/にんげん]とは\nめずらしい。",
+    "french": "Oh, un humain ici,\nvoilà qui est rare.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ワシか？　ワシは『[朱夏様/しゅかさま]の[像/ぞう]』に\n[祈/いの]りを[捧/ささ]げに[来/き]たのじゃ…。",
+    "french": "Moi ? Je suis venu prier\ndevant la « statue de dame Kaïa »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "え？　[朱夏/しゅか]の[像/ぞう]があるの？",
+    "french": "Hein ? Il existe une statue de Kaïa ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "え？　[朱夏/しゅか]の[像/ぞう]があるの？\n[自分/じぶん]のじゃないけど…　ちょっと[恥/は]ずかしいわね…。",
+    "french": "Hein ? Il existe une statue de Kaïa ?\nCe n'est pas la mienne, mais… c'est un peu gênant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "え？　[朱夏/しゅか]の[像/ぞう]があるの？\nディティールが[気/き]になるね…。",
+    "french": "Hein ? Il existe une statue de Kaïa ?\nJe suis curieux de voir les détails…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "え？　[朱夏/しゅか]の[像/ぞう]があるのか？\nさすが　オレたちの[姫様/ひめさま]だな！",
+    "french": "Hein ? Il existe une statue de Kaïa ?\nC'est bien notre princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　[知/し]らんのも[無理/むり]はない。",
+    "french": "Bah, normal que vous ne le sachiez pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "かつて　[妖魔界最強/ようまかいさいきょう]の[王/おう]として\n[君臨/くんりん]された[鬼族/おにぞく]の[姫/ひめ]　[朱夏様/しゅかさま]はな…",
+    "french": "Dame Kaïa, la princesse oni qui régna autrefois\nen tant que reine la plus forte du monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ワシらのあいだでは\n『[伝説/でんせつ]の[鬼/おに]』として[語/かた]り[継/つ]がれておるのだ。",
+    "french": "est transmise chez nous comme\nla légende de la « Oni légendaire ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "その[功績/こうせき]も　[実/じつ]に[数多/かずおお]く[遺/のこ]された。\n[挙/あ]げればキリがないほどじゃ。",
+    "french": "Elle a laissé de nombreux exploits.\nOn n'en finirait pas de les énumérer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そんな[朱夏様/しゅかさま]を[称/たた]え　[鬼族/おにぞく]はここ[双剣山/そうけんざん]に\n[朱夏様/しゅかさま]を[祀/まつ]った[像/ぞう]を[建/た]てたというわけだ。",
+    "french": "Pour honorer dame Kaïa, le clan des onis\na érigé une statue à son effigie ici, au Mont Zéphyr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]を[守/まも]るため　[鬼族/おにぞく]にしか[見/み]えない[術/じゅつ]をかけてな。",
+    "french": "Pour la protéger, ils lui ont jeté un sort\nqui la rend visible aux seuls onis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうだったんだ…。\nなんだか　くすぐったいわね。",
+    "french": "C'était donc ça…\nÇa me chatouille un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうだったのか…。\nたくさんの[人/ひと]が　[朱夏/しゅか]に[惹/ひ]かれていたんだね。",
+    "french": "C'était donc ça…\nBeaucoup de gens étaient attirés par Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そうだったのか…。\nでも　[最強/さいきょう]の[妖魔王/ようまおう]なら[当然/とうぜん]かもな。",
+    "french": "C'était donc ça…\nMais pour la reine la plus forte, c'est normal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ふむ。",
+    "french": "Hmm.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちからは\nなぜか　[強/つよ]き[鬼/おに]の[力/ちから]を[感/かん]じる。",
+    "french": "Je ne sais pas pourquoi,\nmais je sens en vous la force d'un oni puissant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちなら　[朱夏様/しゅかさま]を[祀/まつ]った[像/ぞう]を\n[見/み]つけられるかもしれんな。",
+    "french": "Vous pourriez peut-être trouver\nla statue de dame Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "どうだ　さがしてみる[気/き]はあるか？",
+    "french": "Alors, ça vous dit de la chercher ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ほぉ　[興味/きょうみ]があるか。",
+    "french": "Oh, ça vous intéresse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "はい　ありがとうございます！",
+    "french": "Oui, merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "うん　ありがとう。",
+    "french": "Oui, merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "おう　ありがとな！",
+    "french": "Ouais, merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]を[見/み]つけたら\n<NAME_NATSUME_8>さんに[代/か]わろう！",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]の[像/ぞう]…。\n[私/わたし]なら　[何/なに]か[感/かん]じるかもしれないわね…。",
+    "french": "La statue de Kaïa…\nmoi, je pourrais peut-être ressentir quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]を[見/み]つけたら\n<NAME_NATSUME_8>に[代/か]わろう。",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]を[見/み]つけたら\n<NAME_NATSUME_8>に[代/か]わろう！",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "そうか。\nまぁ　[気/き]が[向/む]いたらまた[来/こ]い。",
+    "french": "Je vois.\nBah, reviens si l'envie t'en prend.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ワシは　しばらくここで\n[美/うつく]しい[景色/けしき]でも　[眺/なが]めておるからな。",
+    "french": "Moi, je vais rester ici un moment\nà contempler ce beau paysage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1620.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "これが　[朱夏/しゅか]の[像/ぞう]なのかな？",
+    "french": "C'est ça, la statue de Kaïa ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[感/かん]じる…。",
+    "french": "Je la sens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これが　[朱夏/しゅか]の[像/ぞう]…だよね。",
+    "french": "C'est ça… la statue de Kaïa, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これが　[朱夏/しゅか]の[像/ぞう]…だよな？",
+    "french": "C'est ça… la statue de Kaïa, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんなら\n[何/なに]かわかるかも…！",
+    "french": "<NAME_NATSUME_8> pourra peut-être\ncomprendre quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "きっとこれが　[朱夏/しゅか]の[像/ぞう]なんだわ…！",
+    "french": "C'est sûrement ça, la statue de Kaïa… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>なら\n[何/なに]か[感/かん]じるかも…。",
+    "french": "<NAME_NATSUME_8> pourra peut-être\nressentir quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>なら\n[何/なに]か[感/かん]じるかも…！",
+    "french": "<NAME_NATSUME_8> pourra peut-être\nressentir quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>なら\n[何/なに]かわかるかも…！",
+    "french": "<NAME_NATSUME_8> pourra peut-être\ncomprendre quelque chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1630.cfg.bin",
+        8
+      ]
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+# Chapitre 10 — pouvoir de purification, veille du combat final (ev10_0100 à ev10_0600)
+# 破邪の力 = pouvoir de purification ; 真魔化 = transformer en Milyos ; 妖魔兵 = soldats Yo-kai
+
+@ev10_0100
+0 Merci d'être venus, Zazel, Ananta.
+1 Allons droit au but : je veux connaître la situation du monde des Yo-kai.\nFaites-moi votre rapport sur les combats contre Mavrilyos.
+2 Mavrilyos, qui avait épuisé ses forces au tournoi d'Enma du passé,\na de nouveau traversé le temps et est apparu dans le monde des Yo-kai de cette époque.
+3 Après avoir changé de nombreux Yo-kai en Milyos\navec le virus Mavrilyos et semé le chaos en ville…
+4 il s'est déplacé au-dessus du palais d'Enma.\nIl affronte en ce moment les soldats Yo-kai que nous avons réunis.
+5 J'ai confié le commandement à Ventonile et Élecrick.\nMais il reste en ville des habitants incapables de se battre.
+6 J'ai chargé Owl de maintenir une barrière protectrice,\nmais avec son pouvoir, je ne sais pas combien de temps elle tiendra…
+7 Il faut aider tout le monde tout de suite !!\nRoi Ananta, emmenez-nous dans le monde des Yo-kai !!
+8 Non, c'est absolument hors de question.
+9 Hein, pourquoi ?!\nNous aussi, on peut se battre !!
+10 Le monde des Yo-kai est devenu un monde dangereux,\nrempli du virus Mavrilyos.
+11 Pour vous, humains, c'est un poison mortel.\nVous ne pourriez jamais y résister.
+12 Mais… on ne peut pas rester\nsans rien faire dans le monde des humains !
+13 Hmm… As-tu un plan, Ananta ?
+14 Évidemment. Nous ne sommes pas venus ici\npour nous plaindre devant vous.
+15 Vous, les « porteurs de Watch légendaires »\ndont parle le livre des prophéties du fléau…
+16 L'heure est venue d'obtenir un nouveau pouvoir !!
+
+@ev10_0200
+0 Un nouveau pouvoir… !\nRoi Ananta, de quoi s'agit-il ?
+1 Le vrai pouvoir qui réside en chacun de vous,\nles « porteurs de Watch légendaires »…
+2 Le « pouvoir de purification », qui repousse les fléaux\net dissipe les malédictions.
+3 Avec ce pouvoir, vous ne subirez pas\nles effets du virus Mavrilyos.
+4 Je vois… Une sorte de vaccin\ncontre le virus Mavrilyos, quoi !
+5 C'est à peu près l'idée.
+6 Le pouvoir de purification naît de la résonance\ndes pouvoirs de chacun de vous, les porteurs de Watch.
+7 <NAME_NATSUME_8>, qui s'est éveillée une fois en princesse oni,\nsemble déjà commencer à porter ce pouvoir…
+8 Mais les cinq autres devront chacun surmonter\nune « épreuve » pour l'obtenir.
+9 Mais j'ai vraiment un pouvoir aussi incroyable ?\nJe suis juste un écolier normal, moi…
+10 Normal ou spécial, peu importe !\nMoi, je veux aider tout le monde !
+12 Bon, je vais faire de mon mieux aussi !\nObtenons ce pouvoir tous ensemble !!
+13 Vous semblez décidés.\nAlors passez les épreuves du « pouvoir de purification ».
+14 Seigneur Enma, veillez sur eux, je vous prie.\nNous retournons dans le monde des Yo-kai.
+15 Non, c'est moi qui y vais cette fois.\nLa crise du monde des Yo-kai… en tant qu'ancien grand roi, je ne peux pas l'ignorer.
+16 Je vais renforcer la barrière de la ville.\nZazel, repose-toi un moment.
+17 … Bien compris, seigneur Enma.\nJe les amènerai dans le monde des Yo-kai, c'est promis.
+18 On se sépare pour l'instant.\nJe pars devant dans le monde des Yo-kai.
+19 Courage, Enma, Roi Ananta !\nOn va vite obtenir ce pouvoir !!
+20 Pour les épreuves, il y a quelqu'un\npour guider chaque porteur de Watch…
+21 Retournez chacun dans [CR2]votre monde d'origine[C].\nVotre guide vous y attend.
+22 Les cinq épreuves… Vous saurez les surmonter, j'en suis sûr.\nJe crois en vous, détectives Yo-kai !
+
+@ev10_0250
+0 Avec nos nouveaux pouvoirs, on est devenus plus forts !\nOn est vraiment trop forts !!
+1 Il ne reste plus qu'à éveiller tous ensemble\nle « pouvoir de purification » !
+2 Hein… ?\nÇa ne marche pas… ?
+3 Vous avez tous surmonté les épreuves, mais pour libérer ce pouvoir,\nil semble manquer encore quelque chose.
+4 <NAME_NATSUME_8>, ça va… ?\nTu as mauvaise mine.
+5 Oui… merci, <NAME_KETA_8888>.\nÇa va, ça va.
+6 … Ton énergie Yo-kai est agitée.\nLes souvenirs de Kaïa doivent troubler ton cœur.
+7 Si j'étais en forme,\nle pouvoir de purification se serait peut-être éveillé…
+8 T'en fais pas !\nDans ces cas-là, le plus important, c'est de ne pas se forcer.
+9 Si le pouvoir ne s'éveille pas, il y a peut-être une autre raison.\nNe t'en soucie pas et repose-toi.
+
+@ev10_0300
+0 Les souvenirs de Kaïa…
+1 Je suis presque sur le point de m'en souvenir…\nIl manque encore quelque chose… ?
+
+@ev10_0400
+0 Seigneur Enma !\n… La barrière de la ville semble bien en place.
+1 Oui, j'ai confié la garde de la barrière à Owl.\nIl ne reste plus qu'à acculer Mavrilyos au palais d'Enma…
+2 Vous aussi, vous avez brillamment réussi les épreuves.
+3 Oui… mais on n'a toujours pas\nle « pouvoir de purification ».
+4 <NAME_NATSUME_8> ! Tu vas mieux ?
+5 Les souvenirs de Kaïa ne sont pas encore bien revenus…\nmais je ne peux pas rester à hésiter.
+6 Et puis si je compte seulement sur le pouvoir de Kaïa\net que je reste faible, ça ne sert à rien !
+7 J'ai décidé de me battre par ma propre volonté.\nJe ne vais plus vous inquiéter !
+8 Voilà qui est digne d'une porteuse de Watch légendaire.\nTu t'es bien reprise, <NAME_NATSUME_8>.
+9 Hé, il n'y avait pas de quoi s'inquiéter.\nAlors, on commence…
+10 On commence quoi ?
+11 Évidemment :\nl'éveil du « pouvoir de purification » !
+12 Vous qui êtes guidés par le miroir magique…\néveillez-vous maintenant au pouvoir de purification !!
+13 Waaaaaah !
+14 C'est… une résonance des pouvoirs… ?!
+15 Je vois… L'âme de Daniel qui réside dans le seigneur Enma\nest celle d'un « porteur de Watch légendaire », comme nous !
+16 Le seigneur Enma aussi était un compagnon\nnécessaire à l'éveil du pouvoir de purification !!
+17 C'est ça… le pouvoir de purification… ?
+18 Je me sens tout chaud à l'intérieur…
+19 Les Yo-kai avec qui vous avez voyagé jusqu'ici…\nC'est la force de ces liens qui est devenue ce pouvoir.
+20 Génial… ! Avec ça, on peut\ntenir tête au virus Mavrilyos !!
+21 Ça va, vous autres ?!
+22 Haaa… Haaa… !\nÇ… Ça va… enfin, peut-être pas…
+23 Vous venez d'éveiller un pouvoir aussi immense.\nC'est normal…
+24 Aller tout de suite dans le monde des Yo-kai serait trop dangereux.\nOn partira demain… quand tout le monde aura repris des forces.
+25 La bataille décisive contre Mavrilyos approche…\nConsidérez ceci comme votre dernier repos et préparez votre corps et votre esprit.
+
+@ev10_0500
+0 Le combat final contre Mavrilyos approche.\n<NAME_KETA_8888>, vous êtes prêt ?
+1 Haha… Je suis tellement stressé\nque je n'ai pas du tout sommeil.
+2 Même moi, je suis tout agité, miaou !\nÀ ce rythme, je ne vais pas dormir de la nuit, miaou !
+3 Après tout, l'adversaire, c'est le « soleil noir ».\nC'est difficile de se détendre…
+4 Tiens, pourquoi ne pas aller vous promener\net discuter avec les autres ?
+5 En bavardant, vous penserez sûrement\nà autre chose !
+6 Whisper, pour une fois, tu dis un truc bien, miaou !\n<NAME_KETA_8888>, c'est une bonne idée, miaou ♪
+7 « Pour une fois », c'est de trop !
+8 Merci, Whisper.\nJe vais faire un tour.
+9 Quand tu seras calmé, retourne chez la grand-mère\npour qu'elle te laisse entrer, miaou !!
+
+@ev10_0600
+0 <NAME_FUMI_8888> !\nEuh… Quelle coïncidence de te croiser ici !
+1 « Coïncidence »… Ce soir, on dort tous\nchez <NAME_AKINORI_8>, non ?
+2 Enfin, <NAME_KETA_8888>, t'es bizarre.
+3 Haha… C'est vrai, hein ?\nQu'est-ce que je raconte…
+4 Hi hi, ça me rassure.\nTu es bien le <NAME_KETA_8888> de d'habitude.
+5 Oh non, c'est pas très classe…
+6 Tu sais, <NAME_KETA_8888>,\nje t'ai toujours trouvé mystérieux.
+7 « Pourquoi il parle autant tout seul ? »,\n« Pourquoi il sourit tout seul ? »…
+8 Et tous ces mystères, c'était\n« à cause des Yo-kai » ♪
+9 Quoiii ! Tu voyais tout ça ?!\nTu devais me trouver bizarre…
+10 Oui ! Super bizarre !\nPas normal du tout !!
+11 Mais toi, <NAME_KETA_8888>, tu avais l'air de t'amuser…\net ça me rendait un peu jalouse.
+12 Je vois…\nEt maintenant, ça fait quoi de voir les Yo-kai ?
+13 Hi hi, eh bien…
+14 C'est super, super amusant !!
+15 Avec des amis aussi drôles,\nc'est normal de devenir un peu bizarre !
+16 Je ne sais pas pourquoi\nla Yo-kai Watch nous a choisis…
+17 Mais ressentir la même chose que toi, <NAME_KETA_8888>,\nça me rend vraiment heureuse.
+18 La même chose que moi… ?!
+19 <NAME_KETA_8888>, nos amis…\ntous ceux du monde des Yo-kai, protégeons-les de toutes nos forces.
+20 Oui… On va les sauver !

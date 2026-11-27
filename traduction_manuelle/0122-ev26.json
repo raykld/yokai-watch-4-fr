@@ -1,0 +1,398 @@
+[
+  {
+    "source": "[像/ぞう]が[建/た]てられるなんて\nさすが[朱夏/しゅか]だな！",
+    "french": "Avoir sa propre statue,\nc'est bien Kaïa !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[一/いち][時代/じだい]を[築/きず]いた[王/おう]だからね。\nきっと[立派/りっぱ]だと[思/おも]うよ。",
+    "french": "Elle a marqué toute une époque en tant que reine.\nElle doit être magnifique.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]の[事/こと]いわれてるはずなのに\nなんでか　[照/て]れるのよね～。",
+    "french": "C'est de Kaïa qu'on parle,\nmais je ne sais pas pourquoi, ça me gêne~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族最強/おにぞくさいきょう]たる[所以/ゆえん]…\n[今/いま]こそ　[教/おし]えてやろう！",
+    "french": "La raison pour laquelle je suis la plus forte du clan des onis…\nje vais te l'apprendre maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]だって　みんなといっしょに\nたくさん[強/つよ]くなったんだもの！",
+    "french": "Moi aussi, avec tout le monde,\nje suis devenue beaucoup plus forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぜ～ったい　[負/ま]けないわよ！！",
+    "french": "Je ne vais ab-so-lu-ment pas perdre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[友/とも]との[絆/きずな]を　[力/ちから]に[変/か]えるか…。\nそれでこそ<NAME_NATSUME_8>だ！",
+    "french": "Tu changes les liens avec tes amis en force…\nC'est bien toi, <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1820.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…[勝/か]った…？\n[私/わたし]　[朱夏/しゅか]に[勝/か]ったの？",
+    "french": "… J'ai gagné… ?\nJ'ai battu Kaïa ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くっ…　まさかこれほどとは…。\n[本当/ほんとう]に[強/つよ]くなったのだな…。",
+    "french": "Ngh… je ne pensais pas à ce point…\nTu es vraiment devenue forte…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "で？　けっきょく[朱夏/しゅか]とは\n[何/なん]の[話/はなし]をしたんだよ～！？",
+    "french": "Alors ? Finalement, de quoi\ntu as parlé avec Kaïa~ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もう～　まだ[言/い]ってるー！",
+    "french": "Oh~, tu en parles encore~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]も[気/き]になる…かな。",
+    "french": "Moi aussi… ça m'intrigue un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　そのうちね。",
+    "french": "Hé hé, un de ces jours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_1840.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "これが…　[玄冬/げんとう]の…。",
+    "french": "Voici donc… celle de Cyanta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よくここまで[来/き]てくれた。\n[月浪/つきなみ]<NAME_TOUMA_888>。",
+    "french": "Merci d'être venu jusqu'ici,\n<NAME_TOUMA_888> Tsukinami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]とは[一度/いちど]\n[言葉/ことば]を[交/か]わしてみたいと[思/おも]っていた。",
+    "french": "Je voulais échanger quelques mots\navec toi au moins une fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]もだよ。　[自分/じぶん]の[前世/ぜんせ]のこと\nもっと[知/し]りたかったからね。",
+    "french": "Moi aussi. Je voulais en savoir plus\nsur ma vie antérieure.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　それで？\n[実際/じっさい]に[会/あ]ってみてどうだ？",
+    "french": "Hmm… alors ?\nQu'en penses-tu, maintenant qu'on se rencontre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[記憶/きおく]を[思/おも]い[出/だ]したときも　[感/かん]じたんだけど\nやっぱり[僕/ぼく]らって　[似/に]てるのかなって…。",
+    "french": "Je l'ai déjà ressenti quand mes souvenirs sont revenus,\nmais on se ressemble vraiment, je crois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[大事/だいじ]なものの[基準/きじゅん]だったり　[考/かんが]え[方/かた]だったり。",
+    "french": "Ce qui compte pour nous, notre façon de penser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ふっ　そうだな。\nそれは[私/わたし]も[感/かん]じていた。",
+    "french": "Hmph, c'est vrai.\nJe le ressentais aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "やはり[私/わたし]の…\nこの[玄冬/げんとう]の[生/う]まれ[変/か]わりなのだなと。",
+    "french": "Tu es bien la réincarnation…\nde moi, Cyanta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>よ。",
+    "french": "<NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なに？",
+    "french": "Oui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さっそくだが　[確/たし]かめたいことがある。\n[私/わたし]と[剣/けん]を[交/まじ]えてはもらえないだろうか？",
+    "french": "Sans attendre, il y a quelque chose que je veux vérifier.\nAccepterais-tu de croiser le fer avec moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "え？　[戦/たたか]うの？",
+    "french": "Hein ? On se bat ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]の[戦/たたか]いでお[前/まえ]たちは　およそ[人間/にんげん]が\n[持/も]ち[得/え]ないであろう[力/ちから]を　[手/て]にしていた。",
+    "french": "Lors du dernier combat, vous aviez obtenu un pouvoir\nqu'aucun humain ne devrait pouvoir posséder.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏様/しゅかさま]の[覚醒/かくせい]や　[破邪/はじゃ]の[力/ちから]によるところも\nあったのは[承知/しょうち]している。",
+    "french": "Je sais que l'éveil de dame Kaïa\net le pouvoir de purification y étaient pour quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "だが　お[前/まえ]たちから[感/かん]じる[力/ちから]は\nそれだけではない[気/き]がするんだ。",
+    "french": "Mais j'ai l'impression que la force que je sens en vous\nne se limite pas à ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たちの…　[力/ちから]…。",
+    "french": "Notre… force…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "これはあくまで[私/わたし]の[予見/よけん]だが\nその[未知/みち]なる[力/ちから]の[源/みなもと]は　お[前/まえ]たちの[繋/つな]がりの[深/ふか]さ…",
+    "french": "Ce n'est qu'une intuition de ma part, mais je pense que la source\nde ce pouvoir inconnu est la profondeur de ce qui vous unit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[互/たが]いを[真/しん]に[思/おも]いあう[心/こころ]\n『[絆/きずな]』によるものではないかと[考/かんが]えている。",
+    "french": "ce cœur qui pense sincèrement aux autres,\nle « lien » qui vous unit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それを　[確/たし]かめさせてほしい。",
+    "french": "Laisse-moi le vérifier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "…わかった。\n[言/い]っておくけど　[手/て]は[抜/ぬ]かないよ！",
+    "french": "… D'accord.\nMais je te préviens, je ne retiendrai pas mes coups !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ふっ　[望/のぞ]むところだ！",
+    "french": "Hmph, c'est ce que je souhaite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[絆/きずな]の[力/ちから]…　[見/み]せてみよ！",
+    "french": "La force de votre lien… montre-la-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2100.cfg.bin",
+        22
+      ]
+    ]
+  }
+]

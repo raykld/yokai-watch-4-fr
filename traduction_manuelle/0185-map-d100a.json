@@ -1,0 +1,1718 @@
+[
+  {
+    "source": "カイラさまに　[勝/か]たねば\nランク[Ｓ/エス]には　なれないぞ！",
+    "french": "Sans battre dame Ananta,\nvous ne pourrez pas atteindre le rang S !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]うカクゴを　きめるのだ！\nわれら[風神/ふうじん]　[雷神/らいじん]が　あいてになろう！",
+    "french": "Préparez-vous au combat !\nNous, Ventonile et Élecrick, serons vos adversaires !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "われらに　[勝/か]てたのだから…\nうんが　よければ　[勝/か]てるかもな！",
+    "french": "Puisque vous nous avez vaincus…\navec de la chance, vous pourriez gagner !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[白虎/びゃっこ]に[食/た]べられないように\nみんな　[気/き]をつけてねなの！",
+    "french": "Faites attention à ne pas vous faire\nmanger par Byakko-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あたしは　このへんで　フクロウ[様/さま]にあげる\nお[薬/くすり]の[材料/ざいりょう]を　い～っぱい[集/あつ]めるの！",
+    "french": "Moi, je reste par ici pour rassembler plein d'ingrédients\npour les remèdes de maître Owl-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おかえりなのー！\nえっ　[白虎/びゃっこ]をたおしたのー！？",
+    "french": "Bon retour-nou !\nQuoi, vous avez vaincu Byakko-nou ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[白虎/びゃっこ]は[霊剣林/れいけんりん]の[守/まも]り[神/がみ]なの　すっごく[強/つよ]いの！\nそれをたおしちゃうなんて　みんなすごいのー！！",
+    "french": "Byakko est le dieu protecteur de la forêt des épées spirituelles, il est super fort-nou !\nLe vaincre, vous êtes trop forts-nou !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "とにかく[進/すす]んでみろ。\n[言/い]っておくが[像/ぞう]は　かなり[奥/おく]の[方/ほう]にあるぞ。",
+    "french": "Avance, en tout cas.\nJe te préviens, la statue est très loin au fond.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]の[像/ぞう]だ。\n[迫力/はくりょく]があって　すごく[強/つよ]そう！",
+    "french": "La statue d'Ombrun.\nElle a l'air impressionnante et super forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]の[像/ぞう]ね。\n[迫力/はくりょく]があって　とっても[強/つよ]そう！",
+    "french": "La statue d'Ombrun.\nElle a l'air impressionnante et très forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]の[像/ぞう]だわ。　ムキムキだけどシュッとしてる…。\n<NAME_AKINORI_8>が[気/き]にするはずだわ。　ふふふっ。",
+    "french": "La statue d'Ombrun. Tout en muscles, mais élancé…\nPas étonnant que <NAME_AKINORI_8> s'y intéresse. Hi hi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]の[像/ぞう]だ…。　[玄冬/げんとう]と[稽古/けいこ]してたらしいけど\nどっちが[強/つよ]かったんだろう…？",
+    "french": "La statue d'Ombrun… Il s'entraînait avec Cyanta, paraît-il,\nmais lequel était le plus fort… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]の[像/ぞう]だな！　[男/おとこ]と[男/おとこ]の[約束/やくそく]…\n[必/かなら]ず[守/まも]ってみせるぜ！",
+    "french": "La statue d'Ombrun ! Une promesse entre hommes…\nJe la tiendrai, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[光/ひか]る[竹/たけ]の[力/ちから]で　この[場所/ばしょ]からやり[直/なお]せるようになった！\nデンジャーゲージが　グッと[下/さ]がった！",
+    "french": "Grâce au pouvoir du bambou lumineux, tu peux reprendre d'ici !\nLa jauge de danger a bien baissé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[光/ひか]る[竹/たけ]の[力/ちから]で　この[場所/ばしょ]からやり[直/なお]せるようになった！",
+    "french": "Grâce au pouvoir du bambou lumineux, tu peux reprendre d'ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[封剣/ふうけん]のトビラを[開/ひら]いて　[新元町商店街/しんもとまちしょうてんがい]に[戻/もど]りますか？<SEL0001/0/1>",
+    "french": "Ouvrir la porte de l'épée scellée\net retourner au Quartier d'Excellence ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g003_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[玄武/げんぶ]のコレクション…\n[CG2][封印/ふういん]されし[幻水/げんすい]の[神器/じんぎ][C]か…。",
+    "french": "La collection de Genbu…\nLa [CG2]relique scellée de l'eau des illusions[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[阿修羅/あしゅら]によると　かくされている[場所/ばしょ]は\n[CR2][二匹/にひき]の[蛇/へび]を[越/こ]えた　[玄武/げんぶ]の[大岩/おおいわ]のあたり[C]だったな…。",
+    "french": "D'après Azura, elle est cachée\n[CR2]près du grand rocher de Genbu, après les deux serpents[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[阿修羅/あしゅら]によると　かくされている[場所/ばしょ]は\n[CR2][二匹/にひき]の[蛇/へび]を[越/こ]えた　[玄武/げんぶ]の[大岩/おおいわ]のあたり[C]でしたね…。",
+    "french": "D'après Azura, elle est cachée\n[CR2]près du grand rocher de Genbu, après les deux serpents[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]がお[望/のぞ]みならば　[仕方/しかた]ないか。",
+    "french": "Si la princesse le souhaite, tant pis.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]がお[望/のぞ]みならば　[仕方/しかた]ありませんね。",
+    "french": "Si la princesse le souhaite, soit.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "だが[洞潔/どうけつ]は　あのとき[空亡/そらなき]に…。\nさっきのは…　[幻/まぼろし]ではないのか…？",
+    "french": "Mais Yoros, à ce moment-là, Mavrilyos…\nCe que j'ai vu… ce n'était pas une illusion… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "しかし[洞潔/どうけつ]は　あのとき[空亡/そらなき]に…。\nさっきのは…　[幻/まぼろし]では…？",
+    "french": "Pourtant, Yoros, à ce moment-là, Mavrilyos…\nCe que j'ai vu… n'était-ce pas une illusion… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]が[見/み]せた　まやかしかと[思/おも]ったが…\nまさか　[洞潔/どうけつ]が[戻/もど]ってくるとはな…。",
+    "french": "Je pensais à une illusion de Mavrilyos…\nmais Yoros est vraiment revenu…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "せいぜい　オレの[手駒/てごま]として\nめいっぱい[使/つか]ってやるさ…　これからもな。",
+    "french": "Je vais bien me servir de toi\ncomme pion… à l'avenir aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あのとき…　[私/わたし]が[完全/かんぜん]に[真魔/しんま]となる[前/まえ]に\n[我/わ]が[主/あるじ]が　[空亡/そらなき]ウイルスを[討/う]ち[払/はら]ってくださった。",
+    "french": "À ce moment-là… avant que je devienne complètement un démon suprême,\nmon maître a chassé le virus de Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[炎/ほのお]に[包/つつ]まれて　[私/わたし]の[体/からだ]は[消滅/しょうめつ]したが\n[魂/たましい]が　[空亡/そらなき]ウイルスに[飲/の]みこまれることはなかった。",
+    "french": "Mon corps a disparu dans les flammes,\nmais mon âme n'a pas été engloutie par le virus de Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "このまま[消/き]えるのも[悪/わる]くないと[思/おも]ったが…\nそのとき　[阿修羅/あしゅら]の[声/こえ]が[聞/き]こえたのだ。",
+    "french": "Disparaître ainsi ne me déplaisait pas…\nmais à ce moment-là, j'ai entendu la voix d'Azura.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そして　[気/き]づくと[私/わたし]の[意識/いしき]はアシュラ[豪炎丸/ごうえんまる]にあった。\nおそらく　[阿修羅/あしゅら]に[守/まも]られたのだろうな。",
+    "french": "Et quand j'ai repris conscience, j'étais dans le Gōenmaru d'Azura.\nAzura m'a sans doute protégé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ぼんやりとだが　アシュラ[豪炎丸/ごうえんまる]を[通/とお]して\n[世界/せかい]が[動/うご]いていく[様/さま]を[見/み]ていた。",
+    "french": "Vaguement, à travers le Gōenmaru d'Azura,\nje voyais le monde avancer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]をすべてそろえ　[復活/ふっかつ]した[空亡/そらなき]を[討/う]ったのか。\nフ…　お[前/まえ]たちが　まさかここまでやるとはな。",
+    "french": "Vous avez réuni toutes les épées sacrées et abattu Mavrilyos ressuscité.\nHé… Je n'aurais jamais cru que vous iriez jusque-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "よぉ～く[目/め]を[凝/こ]らして\nさがしてみることだ。",
+    "french": "Ouvre bien les yeux\net cherche.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]だ。\nすごくキレイで　なんだかカッコイイ！",
+    "french": "La statue de Cyanta.\nElle est très belle, elle a la classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]ね。\nすごくキレイで　なんだかカッコイイなぁ！",
+    "french": "La statue de Cyanta.\nElle est très belle, elle a la classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]だわ。　[難/むずか]しそうな[顔/かお]してるところが\n<NAME_TOUMA_888>そっくりかも…　ふふっ。",
+    "french": "La statue de Cyanta. Son air sérieux\nressemble trop à <NAME_TOUMA_888>… hi hi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]だ。　[妖魔界/ようまかい]の[学/まな]びの[父/ちち]　か…。\n[彼/かれ]のような　[偉大/いだい]な[人/ひと]になれるかな…？",
+    "french": "La statue de Cyanta. Le père du savoir du monde des Yo-kai…\nPourrai-je devenir quelqu'un d'aussi grand… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]だ。　オレと<NAME_TOUMA_888>みたいに\n[白秋/はくしゅう]とも[親友同士/しんゆうどうし]だったんだろうなぁ。",
+    "french": "La statue de Cyanta. Comme <NAME_TOUMA_888> et moi,\nil devait être le meilleur ami d'Ombrun.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\nどの[階層/かいそう]に[行/い]きますか？<SEL1003/0/1>",
+    "french": "On peut se déplacer avec l'ascenseur.\nÀ quel niveau aller ?<SEL1003/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\nどの[階層/かいそう]に[行/い]きますか？<SEL1004/0/2>",
+    "french": "On peut se déplacer avec l'ascenseur.\nÀ quel niveau aller ?<SEL1004/0/2>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\n[第/だい]３[層/そう]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "On peut se déplacer avec l'ascenseur.\nAller au niveau 3 ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\n[第/だい]１[層/そう]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "On peut se déplacer avec l'ascenseur.\nAller au niveau 1 ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\nどの[階層/かいそう]に[行/い]きますか？<SEL1005/0/2>",
+    "french": "On peut se déplacer avec l'ascenseur.\nÀ quel niveau aller ?<SEL1005/0/2>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\n[玄武/げんぶ]の[間/ま]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "On peut se déplacer avec l'ascenseur.\nAller à la salle de Genbu ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[不思議/ふしぎ]な[力/ちから]で　[封印/ふういん]されているようだ…。",
+    "french": "C'est scellé par une force mystérieuse…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "エレベーターに[乗/の]って　[移動/いどう]できるようだ。\n[第/だい]２[層/そう]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "On peut se déplacer avec l'ascenseur.\nAller au niveau 2 ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[不思議/ふしぎ]な[妖気/ようき]を[宿/やど]した　カメの[像/ぞう]がある。\nカメの[像/ぞう]に　さわってみますか？<SEL0001/0/1>",
+    "french": "Une statue de tortue habitée d'une énergie Yo-kai étrange.\nToucher la statue de tortue ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[封剣/ふうけん]のトビラを[開/ひら]いて　[龍見川端/たつみかわばた]・[南/みなみ]に[戻/もど]りますか？<SEL0001/0/1>",
+    "french": "Ouvrir la porte de l'épée scellée\net retourner à Émerade sud ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g006_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち…　カイラさまを　たのむ…。",
+    "french": "Vous… je vous confie dame Ananta…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g011_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カイラさま…。",
+    "french": "Dame Ananta…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g011_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラさま…　おやくに[立/た]てず　めんぼくない…。",
+    "french": "Dame Ananta… Pardon de ne pas avoir été utile…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g011_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "われらの　[力/ちから]がおよばず…。\nなんと[無力/むりょく]な…。",
+    "french": "Notre force n'a pas suffi…\nQuelle impuissance…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g011_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "とてつもない[気配/けはい]が　[鏡/かがみ]の[奥/おく]から[感/かん]じられる…\n[先/さき]に[進/すす]む[覚悟/かくご]を　[問/と]いかけてくるようだ。",
+    "french": "Une présence immense émane du fond du miroir…\nComme si elle demandait si l'on est prêt à avancer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g011_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][閻魔宮殿/えんまきゅうでん]の[大王/だいおう]の[間/ま][C]へ　[向/む]かいますか？<SEL0001/0/1>",
+    "french": "Aller à la [CG2]salle du roi du palais d'Enma[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g011_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ようこそ　[妖怪探偵団/ようかいたんていだん]のみなさま！\nこちらは　[妖怪大相撲/ようかいおおずもう]の[受付/うけつけ]でございます。<SEL5600/0/3>",
+    "french": "Bienvenue, chers détectives Yo-kai !\nVoici l'accueil des Tournois Sumo Yo-kai.<SEL5600/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みなさまの[出場/しゅつじょう]　たしかに[登録/とうろく]いたしました！\nではでは　[土俵/どひょう]にお[進/すす]みください！",
+    "french": "Votre participation est bien enregistrée !\nVeuillez avancer sur le dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おめでとうございます！　すごい[盛/も]り[上/あ]がりでした！\nまたのご[参加/さんか]　お[待/ま]ちしておりますよ。",
+    "french": "Félicitations ! Quelle ambiance !\nAu plaisir de vous revoir participer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いや～　[手/て]に[汗/あせ]にぎる　[白熱/はくねつ]した[取組/とりくみ]でした！\nまたのご[参加/さんか]　お[待/ま]ちしておりますよ。",
+    "french": "Eh bien, quels combats palpitants !\nAu plaisir de vous revoir participer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[疲/つか]れさまでした！\n[本場所/ほんばしょ]を[再開/さいかい]するときは　また[私/わたし]に[声/こえ]をかけてください。",
+    "french": "Merci pour votre participation !\nPour reprendre le tournoi, revenez me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　[取組/とりくみ]が[途中/とちゅう]で[中断/ちゅうだん]されたようですね！\n[本場所/ほんばしょ]の[再開/さいかい]は　チェックポイントからとなりますよ。",
+    "french": "On dirait que les combats ont été interrompus !\nLe tournoi reprendra au dernier point de contrôle.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[本場所/ほんばしょ]を[再開/さいかい]いたします！\n[現時点/げんじてん]での[取組結果/とりくみけっか]は　[次/つぎ]のようになっております！",
+    "french": "Le tournoi reprend donc !\nVoici les résultats actuels des combats !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[勝敗/しょうはい]に[応/おう]じた[参加賞/さんかしょう]をお[渡/わた]しします！\nまたのご[参加/さんか]　お[待/ま]ちしておりますよ。",
+    "french": "Voici donc votre prix de participation selon vos résultats !\nAu plaisir de vous revoir participer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう]の[受付/うけつけ]は　あの[階段/かいだん]をのぼった[先/さき]だ。\nオレも　[開会/かいかい]のあいさつの[準備/じゅんび]をしないとな。",
+    "french": "L'accueil des Tournois Sumo est en haut de cet escalier.\nMoi aussi, je dois préparer mon discours d'ouverture.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "どうだ　オレをコキ[使/つか]いたくなったか？\nそれなら　[強/つよ]くなって[勝/か]ちあがってこい！",
+    "french": "Alors, tu as envie de me faire trimer ?\nAlors, deviens plus fort et grimpe dans le classement !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[番付/ばんづけ]が『[大関/おおぜき]』まで[昇進/しょうしん]すれば　[勝負/しょうぶ]を[受/う]けてやる。\n[妖怪探偵団/ようかいたんていだん]との[取組/とりくみ]…　[待/ま]っているからな！",
+    "french": "Quand tu seras promu au rang d'« ōzeki », j'accepterai ton défi.\nUn combat contre les détectives Yo-kai… je l'attends !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]…　やっと[帰/かえ]ってきたか。\nヤツが[何者/なにもの]か　あとでちゃんと[話/はな]してやるよ。",
+    "french": "Bossumo… Il est enfin revenu.\nJe vous dirai plus tard qui il est vraiment.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[集/あつ]まった『どすこいパワー』のエネルギーを\nどこに[使/つか]うか　カイラと[相談/そうだん]しないとな。",
+    "french": "Il faut que je décide avec Ananta\nà quoi servira l'énergie de la puissance DoSKOI récoltée.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "オレが　[妖怪大相撲/ようかいおおずもう]の[主催/しゅさい]をはじめ…\n[妖怪探偵団/ようかいたんていだん]を[誘/さそ]ったのも　[運命/うんめい]なのかもな。",
+    "french": "Que j'aie lancé les Tournois Sumo Yo-kai…\net invité les détectives Yo-kai, c'était peut-être le destin.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "オレも　いにしえの[鬼族/おにぞく]と[同/おな]じ[思/おも]いだ。\nこの[妖魔界/ようまかい]の[平和/へいわ]を　[未来/みらい]まで[守/まも]り[続/つづ]けよう。",
+    "french": "Je partage les sentiments des anciens oni.\nProtégeons la paix du monde des Yo-kai jusque dans l'avenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "おう　お[前/まえ]たちも[来/き]たか！\nカイラと[楽/たの]しみに[待/ま]ってたんだぜ！",
+    "french": "Oh, vous voilà aussi !\nAnanta et moi, on avait hâte !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ん？　[何/なに]が[楽/たの]しみかって？\nまぁ[詳/くわ]しくはカイラから[聞/き]いてくれ！",
+    "french": "Hm ? Hâte de quoi ?\nBah, demandez les détails à Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　どの[取組/とりくみ]も[盛/も]り[上/あ]がったな！\nオレも　お[前/まえ]たちといっしょに[戦/たたか]えて[楽/たの]しかったぜ！",
+    "french": "Hé hé, tous les combats étaient géniaux !\nMoi aussi, je me suis bien amusé à me battre avec vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "しかし　まさか　じいちゃんにまで[会/あ]えるとはな。\nまったく　カイラもやってくれるぜ…。",
+    "french": "Mais je n'aurais jamais cru revoir grand-père.\nFranchement, Ananta, quel coup…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大横綱/だいよこづな]　[雷電龍/らいでんりゅう]も[戻/もど]ってきたし\n[妖怪大相撲/ようかいおおずもう]は　[大盛況/だいせいきょう]だ！",
+    "french": "Le grand champion légendaire Bossumo est revenu,\net les Tournois Sumo Yo-kai font un tabac !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　[妖怪探偵団/ようかいたんていだん]のおかげだな。\nこれからも　どんどん[盛/も]り[上/あ]げてくれよ！",
+    "french": "C'est grâce à vous, les détectives Yo-kai.\nContinuez à mettre l'ambiance !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…　お[前/まえ]たちのおかげだな。\nこれからも　どんどん[盛/も]り[上/あ]げてくれよ！",
+    "french": "<NAME_SHIN_8888>… c'est grâce à vous.\nContinuez à mettre l'ambiance !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[王/おう]には[会/あ]えたか？\nお[前/まえ]たちを　さがしていたようだ。",
+    "french": "Vous avez vu la reine Ananta ?\nElle vous cherchait.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　いいモノを[見/み]れたな。",
+    "french": "Hé hé… Un beau spectacle.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[若/わか]き[王/おう]たちが　こうして[良/よ]き[時代/じだい]を[築/きず]いている…\n[私/わたし]も[王/おう]として　[我/わ]が[民/たみ]のためにより[力/ちから]を[尽/つ]くそう。",
+    "french": "Les jeunes rois du futur bâtissent ainsi une belle époque…\nMoi aussi, en tant que roi, je vais me dévouer davantage à mon peuple.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]は　[妖怪大相撲/ようかいおおずもう]を[盛/も]り[上/あ]げるため…\n[特別/とくべつ]な『あるもの』を　[賞品/しょうひん]にするそうだ。",
+    "french": "Pour animer les Tournois Sumo Yo-kai, sire Enma\nva offrir « quelque chose » de spécial en prix.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "その[内容/ないよう]までは[聞/き]いていないのだが…\nエンマ[様/さま]のことだ　なにを[言/い]いだすやら…。",
+    "french": "On ne m'a pas dit quoi…\nmais connaissant sire Enma, qui sait ce qu'il va sortir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ご[自身/じしん]のアークを　[賞品/しょうひん]にするとは…\nまったく　エンマ[様/さま]は[大胆/だいたん]なことをされる。",
+    "french": "Offrir son propre Sésame en prix…\nSire Enma fait vraiment des choses audacieuses.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "しかしこれで　[力士/りきし]たちのやる[気/き]はあがる。\nどすこいパワーも　[集/あつ]まりやすくなるだろう。",
+    "french": "Mais ça motive les lutteurs.\nLa puissance DoSKOI sera plus facile à récolter.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]の[登場/とうじょう]も　エンマ[様/さま]の[想定内/そうていない]だったようだ。\nそこまで[考/かんが]えておられたとは…　さすがだ…！",
+    "french": "L'arrivée de Bossumo était aussi prévue par sire Enma.\nIl avait pensé jusque-là… quel homme… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "まさか　あの[伝説/でんせつ]にお[目/め]にかかれるとは…。\n[先代/せんだい]の[閻魔大王/えんまだいおう]が　[雷電龍/らいでんりゅう]の[大/だい]ファンだったのだ。",
+    "french": "Voir cette légende de mes propres yeux…\nLe précédent grand roi Enma était un grand fan de Bossumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]　これからも[相撲/すもう]に[励/はげ]みたまえ。\nどすこいパワーは　いくらあっても[助/たす]かるからな。",
+    "french": "Détectives Yo-kai, continuez à vous appliquer au sumo.\nOn n'a jamais trop de puissance DoSKOI.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たな[取組/とりくみ]も[用意/ようい]するから　[挑戦/ちょうせん]するといい。\nだれもがお[前/まえ]たちの[活躍/かつやく]を　[楽/たの]しみにしている。",
+    "french": "Je préparerai de nouveaux combats, relevez-les.\nTout le monde a hâte de voir vos exploits.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[長年/ながねん]お[仕/つか]えした　[先代/せんだい]の[閻魔大王様/えんまだいおうさま]が…\nこうして[目/め]の[前/まえ]にいらっしゃるとは…。",
+    "french": "Le précédent grand roi Enma, que j'ai servi tant d'années…\nqui se tient ainsi devant moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "もう[二度/にど]と…\n[会/あ]えることはないと[思/おも]っていたが…",
+    "french": "Je pensais que je ne pourrais…\njamais plus le revoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "まさか　こんな[日/ひ]が[来/く]るとはな…。",
+    "french": "Je n'aurais jamais cru qu'un tel jour viendrait…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　[四股/しこ]はふんでいるか？",
+    "french": "Vous faites bien vos shiko ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[復興/ふっこう]のため\nどんどん　どすこいパワーを[集/あつ]めてくれ。",
+    "french": "Pour la reconstruction du monde des Yo-kai,\nrécoltez plein de puissance DoSKOI.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "そして　[多/おお]くのエネルギーと[予算/よさん]をためて…\n[妖魔界/ようまかい]に　エンマ[記念館/きねんかん]を…　ヌフフフフ…！",
+    "french": "Et en accumulant beaucoup d'énergie et de budget…\nun mémorial d'Enma dans le monde des Yo-kai… Gnark gnark !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "ああ　お[前/まえ]たちも[到着/とうちゃく]したか。\nまさか　[大王様/だいおうさま]とこのような[遠出/とおで]ができるとはな。",
+    "french": "Ah, vous voilà aussi.\nJe n'aurais jamais cru faire une sortie pareille avec le grand roi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]のレプリカが[作/つく]れないとすると…\nいったい[私/わたし]の[代/か]わりは　[誰/だれ]に[任/まか]せればいいのだ…？",
+    "french": "Si on ne peut pas faire de réplique de moi…\nqui pourra donc me remplacer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "フム…　[私/わたし]にも[補佐/ほさ]となるような\n[側近/そっきん]が[必要/ひつよう]なのかもしれんな…。",
+    "french": "Hm… J'ai peut-être moi aussi besoin\nd'un bras droit pour m'assister…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[大相撲/おおずもう]　[優勝/ゆうしょう]おめでとう。\nやはり[妖怪探偵団/ようかいたんていだん]の[実力/じつりょく]…　さすがだな。",
+    "french": "Félicitations pour votre victoire au tournoi d'Ananta.\nLe talent des détectives Yo-kai est vraiment impressionnant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[王/おう]として[負/ま]けてはいられん！\nよし　フウノ[丸/まる]　ライノ[錦/にしき]とぶつかり[稽古/げいこ]だ！",
+    "french": "En tant que roi, je ne peux pas me laisser distancer !\nBien, entraînement au choc avec Démoni-maru et Onirick-nishiki !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　しかし　フウとライには\nちゃんこ[鍋/なべ]を　たくさん[作/つく]らねばな…。",
+    "french": "Ah… mais il va falloir préparer\nplein de chanko pour Démoni et Onirick…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "フン　[妖魔界復興/ようまかいふっこう]のために　[大相撲/おおずもう]をやるたぁ…\nエンマも　[面白/おもしろ]いことを[言/い]いだすじゃねぇか。",
+    "french": "Hmpf, organiser des Tournois Sumo pour reconstruire le monde des Yo-kai…\nEnma a des idées amusantes.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "ニャ？　オレ[様/さま]は[観戦専門/かんせんせんもん]だ。\nアツ[苦/くる]しいバトルは　ごめんだぜ。",
+    "french": "Nya ? Moi, je ne fais que regarder.\nLes combats étouffants, très peu pour moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "この[妖獄国技館/ようごくこくぎかん]といえば！\n[妖魔界最大/ようまかいさいだい]の[相撲場/すもうじょう]なんでうぃっす！",
+    "french": "Le stade des Tournois Sumo, c'est\nla plus grande arène de sumo du monde des Yo-kai, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[大昔/おおむかし]に[作/つく]られたと[言/い]われる　[歴史/れきし]ある[相撲場/すもうじょう]を\nエンマ[様/さま]の[時代/じだい]に　ハイパーリニューアルしたんです！",
+    "french": "Cette arène historique, construite il y a très longtemps,\na été hyper rénovée à l'époque de sire Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]はワタクシも　エンマ[様/さま]にお[仕/つか]えしていたころ\nリニューアルに[関/かか]わっていたんですよ！　エッヘン！",
+    "french": "En fait, quand je servais sire Enma,\nj'ai participé à la rénovation ! Hé hé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "どうだ！　[私/わたし]のようなヒーローにふさわしい\n[立派/りっぱ]な[相撲場/すもうじょう]だとは[思/おも]わんか！？",
+    "french": "Alors ! N'est-ce pas une arène magnifique,\ndigne d'un héros comme moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "[立派/りっぱ]な[相撲場/すもうじょう]に　[胸/むね]が[高/たか]まりますなァ！！\n[相撲/すもう]バトルの[際/さい]は　ぜひ[私/わたし]をお[呼/よ]びくださいね！",
+    "french": "Une arène magnifique, ça me fait battre le cœur !\nPour les combats de sumo, appelez-moi absolument !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[横綱/よこづな]ミッチーに　ファンが[押/お]し[寄/よ]せてしまうな！\nハ～ッハッハッハッハ！！",
+    "french": "Les fans vont se ruer sur le yokozuna Typ !\nHa ha ha ha ha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんの[横綱/ナイト]として\nこのミッチー　いつでも[土俵/どひょう]に[上/あ]がりましょうッ！！",
+    "french": "En tant que yokozuna de <NAME_NATSUME_8>,\nmoi, Typ, je monterai sur le dohyo quand il le faudra !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "へえ　[大相撲/おおずもう]ねぇ…\nこうみえても　オレも[相撲/すもう]は[得意/とくい]なんだ。",
+    "french": "Tiens, des Tournois Sumo…\nMalgré les apparences, je suis doué au sumo.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]！　あなたも[土俵/どひょう]にあがられるのですか！？\nそんな[危険/きけん]なことは　[私/わたし]にお[任/まか]せください！",
+    "french": "Princesse ! Vous allez monter sur le dohyo ?!\nLaissez-moi plutôt faire une chose aussi dangereuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]は　[洞潔/どうけつ]やフクロウと\nよく[相撲/すもう]をとったものだったからな。",
+    "french": "Autrefois, je faisais souvent du sumo\navec Yoros et Owl.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "この[酒呑童子/しゅてんどうじ]　『[大関/おおぜき]』だろうと『[横綱/よこづな]』だろうと\nあなたのために　[押/お]し[出/だ]してみせましょう！",
+    "french": "Moi, Sodartha, « ōzeki » ou « yokozuna »,\nje les pousserai hors du cercle pour vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "ま　フクロウは[弱/よわ]すぎて　ハナシにならないし\nオレと[洞潔/どうけつ]の[間/あいだ]で　[行司/ぎょうじ]をしてただけだったがな。",
+    "french": "Bah, Owl était trop faible, ça ne comptait pas,\nil ne faisait qu'arbitrer entre Yoros et moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　[私/わたし]だって[大相撲/おおずもう]やってみたいし！\n[酒呑/さかみ]くんは　いつも[過保護/かほご]すぎるのよっ！",
+    "french": "Non, non, moi aussi, je veux essayer les Tournois Sumo !\nSakami, tu es toujours trop protecteur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "そういや　フクロウは\nカイラのところで　コキ[使/つか]われてるんだったか？",
+    "french": "D'ailleurs, Owl se fait trimer\nchez Ananta, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "そんな…！　では[姫/ひめ]が　ケガなどせぬよう\n[土俵/どひょう]の[上/うえ]では　[常/つね]に[私/わたし]が[近/ちか]くにおりましょう！！",
+    "french": "Comment… ! Alors pour que la princesse ne se blesse pas,\nje resterai toujours près d'elle sur le dohyo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "へぇ　なつかしい。\n[妖魔界/ようまかい]も　[昔/むかし]は[相撲/すもう]が[盛/さか]んだったよなぁ。",
+    "french": "Tiens, ça me rappelle des souvenirs.\nLe sumo était populaire dans le monde des Yo-kai autrefois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　[洞潔/どうけつ]。\nお[前/まえ]も　[大相撲/おおずもう]に[出/で]てみたらどうだ？",
+    "french": "Dis, Yoros.\nTu devrais participer aux Tournois Sumo, toi aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "オレとも　よく[相撲/すもう]とってただろ。\nお[前/まえ]　たしか『[大関/おおぜき]』くらいだったか？",
+    "french": "Tu faisais souvent du sumo avec moi.\nT'étais à peu près « ōzeki », c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]…\nいにしえの[鬼族/おにぞく]が　[創設/そうせつ]したものだったとはな。",
+    "french": "Les Tournois Sumo Yo-kai…\nfondés par les anciens oni, alors.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "どうりで　[鬼族/おにぞく]には[相撲/すもう][好/ず]きが[多/おお]いわけだぜ。\nオレたちも　[昔/むかし]はよく　[修行/しゅぎょう]のかわりにやってたよなぁ。",
+    "french": "Pas étonnant qu'il y ait autant de fans de sumo chez les oni.\nNous aussi, autrefois, on en faisait souvent en guise d'entraînement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　[洞潔/どうけつ]。\nオレとまた　[真剣勝負/しんけんしょうぶ]してみるか？",
+    "french": "Dis, Yoros.\nTu veux encore te mesurer à moi sérieusement ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "そういや　[行司/ぎょうじ]はいつも\nフクロウにやらせてたっけなぁ…。",
+    "french": "C'est vrai, l'arbitre,\nc'était toujours Owl…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　[相撲/すもう]の[観戦/かんせん]などひさしぶりですね。\nわれら[鬼族/おにぞく]でも　よくやったものですが…。",
+    "french": "Hé hé… Ça fait longtemps que je n'ai pas regardé de sumo.\nNous, les oni, en faisions souvent…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]こそ　[姫/ひめ]と[一緒/いっしょ]に[出/で]られては？\n[手続/てつづ]きならば　[私/わたし]が[済/す]ませておきますので…。",
+    "french": "Pourquoi ne participez-vous pas avec la princesse, sire Sodartha ?\nJe peux m'occuper des formalités…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]と[勝負/しょうぶ]など　[恐/おそ]れ[多/おお]い…！\n[今/いま]は　[昔/むかし]とは[立場/たちば]がちがいますゆえ。",
+    "french": "M'opposer à sire Sodartha, quelle audace… !\nNotre position n'est plus celle d'autrefois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　しかし[昔/むかし]がなつかしいですな。\nまたこうして　[我/わ]が[主/あるじ]とともに[相撲/すもう]を[見/み]られるとは。",
+    "french": "Hé hé… Mais quelle nostalgie.\nRegarder encore du sumo avec mon maître…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "おや！　<NAME_FUMI_8888>さんも\n[大相撲/おおずもう]に[参加/さんか]されるんですか？",
+    "french": "Oh ! <NAME_FUMI_8888>, vous participez\naussi aux Tournois Sumo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "ケガなどされないよう　[気/き]をつけてくださいね！\n[私/わたし]は　[見守/みまも]ることしかできませんが…。",
+    "french": "Faites attention à ne pas vous blesser !\nJe ne peux que veiller sur vous…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[妖怪探偵団/ようかいたんていだん]の[方/かた]ですね。\n[大相撲/おおずもう]に[参加/さんか]されるなら　[受付/うけつけ]へどうぞ。",
+    "french": "Ah, vous êtes des détectives Yo-kai.\nSi vous participez aux Tournois Sumo, allez à l'accueil.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "おや　[探偵団/たんていだん]のみなさんですか。\nすみませんが　この[先/さき]は[立/た]ち[入/い]り[禁止/きんし]です。",
+    "french": "Oh, les détectives.\nDésolé, mais plus loin, l'accès est interdit.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "ああ　<NAME_FUMI_8888>さん…！\nすみませんが　この[先/さき]は[立/た]ち[入/い]り[禁止/きんし]です。",
+    "french": "Ah, <NAME_FUMI_8888>… !\nDésolé, mais plus loin, l'accès est interdit.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　カイラ[様/さま]から[雑務/ざつむ]を[命/めい]じられておりまして…\nふう…　もう[忙/いそが]しくて[目/め]がまわりそうです…！",
+    "french": "Dame Ananta m'a confié des corvées…\nPfiou… je suis tellement occupé que j'en ai le tournis… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "そういえば…　[酒呑童子様/しゅてんどうじさま]と[洞潔/どうけつ]も\nこの[妖獄国技館/ようごくこくぎかん]に[来/き]ているのでしょうか…。",
+    "french": "Au fait… sire Sodartha et Yoros\nsont-ils aussi venus au stade des Tournois Sumo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "おや　[探偵団/たんていだん]のみなさん。\nあのエンマ[様/さま]に[勝/か]つとは　さすがですね…。",
+    "french": "Oh, les détectives.\nBattre sire Enma, vous êtes vraiment forts…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "おや　<NAME_FUMI_8888>さん！\nあのエンマ[様/さま]に[勝/か]つとは　さすがは[探偵団/たんていだん]ですね！",
+    "french": "Oh, <NAME_FUMI_8888> !\nBattre sire Enma, c'est bien les détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "もう　エンマ[様/さま]のアークは[使/つか]ったのですか？\n[私/わたし]も　コキ[使/つか]ってみたいものですね…。",
+    "french": "Vous avez déjà utilisé le Sésame de sire Enma ?\nMoi aussi, j'aimerais bien le faire trimer…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]のもとに[仕/つか]えていると　[本当/ほんとう]に[仕事/しごと]が[多/おお]くて！\nもう[今/いま]は　ネコの[手/て]も[借/か]りたいくらいです！",
+    "french": "Au service de dame Ananta, il y a vraiment beaucoup de travail !\nJ'emprunterais même la patte d'un chat !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[探偵団/たんていだん]のみなさんですか。\n[私/わたし]はカイラ[様/さま]から[命/めい]じられて　[雑務/ざつむ]の[対応中/たいおうちゅう]です。",
+    "french": "Ah, les détectives.\nJe m'occupe des corvées que m'a confiées dame Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "おや　<NAME_FUMI_8888>さん！\n[私/わたし]はカイラ[様/さま]から[命/めい]じられて　[雑務/ざつむ]の[対応中/たいおうちゅう]です。",
+    "french": "Oh, <NAME_FUMI_8888> !\nJe m'occupe des corvées que m'a confiées dame Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]がもどってきたことで　かつてのファンから\n[問/と]い[合/あ]わせの[嵐/あらし]で　もうテンテコマイですよ！",
+    "french": "Avec le retour de Bossumo, ses anciens fans\nm'inondent de questions, je suis débordé !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]のおかげで　[大相撲/おおずもう]もさらに[盛/も]り[上/あ]がって\nたくさん　どすこいパワーが[集/あつ]まりそうですね！",
+    "french": "Grâce à Bossumo, les Tournois Sumo sont encore plus animés,\non va récolter plein de puissance DoSKOI !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "わあ　[探偵団/たんていだん]のみんななの～！\nみんなも　お[相撲/すもう]を[見/み]にきたの～？",
+    "french": "Ouah, les détectives-nou !\nVous aussi, vous venez voir le sumo-nou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "あたしは　フクロウ[様/さま]がここにいるって[聞/き]いて[来/き]たの！\nでも　ずっとさがしてるのに　[全然/ぜんぜん][見/み]つからないの…。",
+    "french": "Moi, je suis venue parce qu'on m'a dit que maître Owl était ici-nou !\nMais je le cherche depuis longtemps, je ne le trouve pas-nou…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "わ～ん　フクロウ[様/さま]～！\nどこにいるのなの～！？",
+    "french": "Ouiiin, maître Owl !\nOù êtes-vous-nou ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "ねぇねぇ　フクロウ[様/さま]を[見/み]かけなかったの？\nこのあたりで　お[仕事/しごと]してたらしいの！",
+    "french": "Dites, dites, vous n'avez pas vu maître Owl-nou ?\nIl paraît qu'il travaillait par ici-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "ぜったいに　この[妖獄国技館/ようごくこくぎかん]にいるはずなの！\nあたし　がんばってさがすの！",
+    "french": "Il est forcément dans ce stade des Tournois Sumo-nou !\nJe vais chercher de toutes mes forces-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "た　[探偵団/たんていだん]のみんな…！　[大変/たいへん]なの…！",
+    "french": "Dé… détectives… ! C'est grave-nou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "あのね…　あそこに…　あの…\nずっとさがしてた　フクロウ[様/さま]がいるの…！",
+    "french": "Vous savez… là-bas… euh…\nmaître Owl, que je cherchais depuis longtemps, est là-nou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "どうしようなの！　ずっと[会/あ]いたかったの！\nでも[恥/は]ずかしくて　お[話/はなし]しに[行/い]けないの～！！",
+    "french": "Qu'est-ce que je fais-nou ! Je voulais tellement le voir-nou !\nMais j'ai trop honte, je n'ose pas aller lui parler-nou !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "あたしは　フクロウ[様/さま]のお[仕事/しごと]について[来/き]たの！\nでも　ぼ～っとしてたら　はぐれちゃったの…。",
+    "french": "Moi, je suis venue accompagner maître Owl dans son travail-nou !\nMais je rêvassais, et on s'est perdus-nou…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ[様/さま]の　お[仕事/しごと]のおてつだいで[来/き]たのに\nはぐれちゃうなんて　[反省/はんせい]なの…。",
+    "french": "Je suis venue l'aider dans son travail,\net je me suis perdue… je m'en veux-nou…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "あっ　[探偵団/たんていだん]のみんな…！\n[聞/き]いてなの　フクロウ[様/さま]を[見/み]つけたの！",
+    "french": "Ah, les détectives… !\nÉcoutez, j'ai trouvé maître Owl-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "はふぅ…　でもはずかしくて\nフクロウ[様/さま]のちかくに[行/い]けないの～！",
+    "french": "Haa… Mais j'ai trop honte,\nje n'ose pas m'approcher de maître Owl-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "お[仕事/しごと]はテキパキで　いっつもにこにこで\nあんなにステキな[人/ひと]はいないの～♥",
+    "french": "Efficace au travail, toujours souriant…\nPersonne n'est aussi merveilleux-nou ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう]　おおにぎわい　だぜ！\nすごいすごい　だぜ～！",
+    "french": "Les Tournois Sumo, plein de monde ! Ouais !\nTrop fort, trop fort ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん[豆/まめ]ちしき　だぜ！\n[CR2][白/しろ]い[魂/こん][C]あつめたら　[CR2][赤/あか]い[魂/こん][C]に[変/か]えられる！",
+    "french": "Petite astuce de Junyor ! Ouais !\nRassemble des [CR2]âmes blanches[C], tu peux les changer en [CR2]âmes rouges[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        116
+      ]
+    ]
+  }
+]

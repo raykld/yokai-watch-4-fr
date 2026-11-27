@@ -1,0 +1,138 @@
+# Scènes ev22 — visite touristique du monde des Yo-kai
+# はらいっぱい横丁 = Ruelle Ventreplein ; ガシャランド = Bingo-Land ; ヨーデル大門 = Grande porte Yotel ; 砂夫 = Felipaix
+# 地獄の三郎ラーメン = Ramen traditionnels ; キーマカレー = Curry gourmand ; シャケおにぎり = Riz au saumon
+
+@ev22_6100
+0 Mesdames et messieurs, merci beaucoup\nd'être venus aujourd'hui dans le monde des Yo-kai.
+1 Ce que vous voyez là-bas, c'est la spécialité du monde des Yo-kai,\nle [CR2]restaurant Octopus[C].
+2 Waouh ! C'est immense !
+3 Trop fort !
+4 Tourneboulaaant !!!
+5 Komajiro, regarde !\nIl y a une énorme pieuvre !
+6 On ne pourrait jamais manger tout ça !\nLes Yo-kai d'autrefois étaient si gourmands ?!
+7 Frérot ! C'est juste une enseigne !\nDans le monde des humains aussi, il y a un restaurant avec un énorme crabe !
+8 Oh ! T'en sais, des choses, Komajiro !
+9 Qu'est-ce qui vous arrive d'un coup ?
+10 J'ai entendu le mot « tourisme »,\net je n'ai pas pu m'empêcher d'accourir !
+11 Pour se balader dans une ville inconnue,\npersonne ne nous arrive à la cheville !
+12 C'est vraiment de quoi se vanter…
+13 Haha… Je suis ravi d'avoir davantage de clients pleins d'entrain.
+14 Pendant que vous y êtes, pourquoi ne pas visiter d'autres endroits ?\nLe monde des Yo-kai regorge de lieux fascinants.
+15 Mangez jusqu'à tomber !\nLa [CR2]Ruelle Ventreplein[C] !
+16 Amusez-vous jusqu'à l'aube !\n[CR2]Bingo-Land[C] !
+17 Et le symbole du monde des Yo-kai :\nla [CR2]Grande porte Yotel[C] !
+18 Waouh, c'est incroyable !\nJe veux y aller !
+19 Tout le monde ! Venez vous balader\ndans le monde des Yo-kai avec moi !
+20 Bonne idée ! Je suis partant !
+21 C'est parti, profitons à fond\ndu monde des Yo-kai tous ensemble !!!
+
+@ev22_6200
+0 Tourneboulaaant !!!
+1 Il y a plein de plats qui ont l'air bons !\nJe ne sais pas quoi choisir !
+2 Moi, j'ai pris un curry gourmand.
+3 Moi, des ramen traditionnels !
+4 Moi… un riz au saumon.
+5 <NAME_TOUMA_888>, c'est tout ?
+6 Oui, je ne mange pas beaucoup…
+7 <NAME_TOUMA_888>, depuis toujours,\ntu ne manges presque rien.
+8 Non, non, t'es un garçon, quand même !\nNe te gêne pas, mange un vrai repas !
+9 Non, mais je t'assure…
+10 Alors, ajoutez des ramen traditionnels\ngrande portion pour <NAME_TOUMA_888> !
+12 Et un dessert\npour <NAME_TOUMA_888> !
+13 Toi aussi, <NAME_FUMI_8888> ?!
+14 Manger tout ça…\n<NAME_TOUMA_888> est un gourmand !
+15 Frérot ! Je crois que ce n'est pas tout à fait\nde la gourmandise, là !
+16 Et voilà votre commande !\nBon appétit !
+17 Ouah ! Merci !
+18 Bon appétiiit !!!
+
+@ev22_6300
+0 Écoutez bien ! Celui qui sort\nle plus de gros lots a gagné !
+1 Avec plaisir !
+2 Un duel de Gacha, pas question de perdre !!!
+3 Vous avez l'air de vous amuser !\nQu'est-ce que vous faites ?
+4 Il paraît qu'ils font un concours\npour voir qui sortira le plus de gros lots au Gacha !
+5 Tourneboulaaant !!!\nÇa a l'air trop bien ! Moi aussi, je veux jouer !
+6 Bon ! Komasan, tu joues aussi !\nJe ne perdrai pas !
+7 Alors… ?
+8 Pas un seul gros lot…
+9 Moi non plus…
+10 Pareil…
+11 Félicitationnnns !!!
+12 Encore un gros lot pour monsieur !!!
+13 Tourneboulaaant !!!
+14 Frérot, t'es incroyable !\nQue des gros lots !
+15 On arrête… ?
+16 Oui…
+
+@ev22_6400
+0 Voici l'un des sites touristiques du monde des Yo-kai :\nla [CR2]Grande porte Yotel[C] !
+1 Regardez cette porte gigantesque !\nOn dit que c'est la plus grande du monde des Yo-kai !
+2 Et ce que vous voyez au fond, c'est le [CR2]palais d'Enma[C] !
+4 Oh ! Elle est vraiment\nénorme, celle-là aussi !
+5 Même de loin, elle était grande,\nmais de près, elle est impressionnante !
+6 Pour avoir besoin d'une porte aussi grande,\nles Yo-kai qui passent ici doivent être immenses !
+7 Frérot ! Quand même, sûrement pas !
+8 Hmm, on s'est quand même\nbien amusés aujourd'hui.
+9 Ça fait longtemps que je ne me suis pas autant amusé.
+10 Tout le monde ! Merci d'avoir joué\navec nous aujourd'hui !
+11 C'était super amusant ! On rejoue bientôt !
+12 C'est vrai ! Pour qu'on puisse rejouer avec vous,\nje vous donne mon Sésame !
+13 Merci, Komajiro !\nOn rejoue bientôt ensemble !
+14 La prochaine fois, au duel de Gacha, je ne perdrai pas !
+15 Salut !
+
+@ev22_6610
+0 Bonjour à tous.
+1 Je suis Felipaix, guide du monde des Yo-kai\npour les touristes.
+2 Guide du monde des Yo-kai ?
+3 Tout à fait.
+4 Présenter aux visiteurs tous les charmes\ndu monde des Yo-kai, voilà mon travail.
+5 Si vous le souhaitez, puis-je vous faire\nvisiter le monde des Yo-kai ?
+6 Visiter le monde des Yo-kai…\nÇa pourrait être amusant !
+7 Visiter le monde des Yo-kai…\nÇa pourrait être amusant…
+8 Visiter le monde des Yo-kai…\nÇa a l'air amusant !
+9 Alors, laissez-moi faire.\nJe vous offrirai de merveilleux souvenirs !
+10 Hmm, je n'ai pas trop\nla tête à ça en ce moment…
+11 Hmm, je n'ai pas trop\nla tête à ça en ce moment !
+12 Je vois… Si vous changez d'avis,\nn'hésitez pas à m'appeler.
+
+@ev22_6620
+0 Bonjour ! On est venus en touristes,\non peut visiter un peu ?
+1 Bonjour. On est venus en touristes,\non peut visiter un peu ?
+2 Bienvenue ! Je ne vous ai jamais vus dans le coin !\nSi mon restaurant vous plaît, regardez autant que vous voulez !
+3 Pour les nouveaux clients,\nc'est même la maison qui offre !
+4 Hein, c'est vrai ?!
+5 Hein, c'est vrai ?
+6 Hein, c'est vrai ?!
+7 Bien sûr ! Qu'est-ce qui vous ferait plaisir ?<SEL1503/0>
+8 Une commande, une !\nJe prépare ça tout de suite, patientez !
+
+@ev22_6630
+0 Bonjour ! On vient s'amuser !
+1 Bienvenue à Bingo-Land !\nDes clients humains, c'est super rare !
+2 Allez, c'est le destin :\nje vous offre des pièces de Gacha !
+6 Bien sûr ! Allez,\nchoisissez la pièce de Gacha que vous voulez !<SEL1504/0>
+7 Hm hm !\nTrès bon choix !
+8 Alors, allez tenter votre chance à fond !\nBonne chaaance !
+
+@ev22_6640
+2 Oh, bien sûr !\nRegardez autant que vous voulez !
+3 Je peux même vous faire visiter !\nVoyez-vous, je suis le gardien de la [CR2]Grande porte Yotel[C] !
+4 Super ! Avec plaisir !
+5 Avec plaisir.
+
+@ev22_6810
+0 Visiter le monde des Yo-kai…\nJ'ai hâte !
+1 De temps en temps, ça fait du bien\nde souffler tous ensemble !
+2 D'abord, la [CR]Ruelle Ventreplein[C] !\nAllons-y !
+
+@ev22_6820
+0 Ah, c'était trop bon !\nJ'ai le ventre plein !
+1 Ensuite, [CR]Bingo-Land[C].\nOn va jouer pour digérer !
+2 J'en peux plus… Burp…\nJe ne peux plus rien avaler… !
+
+@ev22_6830
+0 Il est incroyable, Komasan…\nC'est pas n'importe qui.
+1 Et nous, à côté…
+2 E… Ensuite, la [CR]Grande porte Yotel[C] !\nOn change d'humeur !

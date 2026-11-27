@@ -1,0 +1,1762 @@
+[
+  {
+    "source": "<ITEM_NAME>を<ITEM_NUM>[個/こ]　[手/て]に[入/い]れよう",
+    "french": "Obtiens <ITEM_NUM> <ITEM_NAME>",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<CHARA_NAME>を[仲間/なかま]にしよう",
+    "french": "Fais de <CHARA_NAME> ton ami",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[開/ひら]きっぱなしの[世界/せかい]のトビラ",
+    "french": "La Porte des mondes restée ouverte",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[未来妖怪/みらいようかい]トラブル[解決/かいけつ]！",
+    "french": "Problème de Yo-kai du futur réglé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "イナホが[未来/みらい]にさらわれた！？",
+    "french": "Ariane enlevée dans le futur ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョン[救出/きゅうしゅつ]と[妖怪集会/ようかいしゅうかい]",
+    "french": "Le sauvetage d'Usapyon et l'assemblée des Yo-kai",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチに[選/えら]ばれし[少女/しょうじょ]",
+    "french": "La fille choisie par la Yo-kai Watch",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[長/なが]い[夜/よる]が[終/お]わって",
+    "french": "La fin de la longue nuit",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]の[新/しん]メンバー！",
+    "french": "Un nouveau membre chez les détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテスト[出場/しゅつじょう]！？",
+    "french": "Participer au Princess Contest ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンメンバーで[探偵団/たんていだん]！",
+    "french": "Les détectives du Pri★Con !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメをさがせ！",
+    "french": "Trouve Iris Hime !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]の[罠/わな]",
+    "french": "Le piège d'Inamygal",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[玄武/げんぶ]の[力/ちから]でアヤメを[救/すく]え！",
+    "french": "Sauve Iris grâce au pouvoir de Genbu !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[大事/だいじ]な[仲間/なかま]たちのために",
+    "french": "Pour nos précieux amis",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]い[太陽/たいよう]の[夢/ゆめ]",
+    "french": "Le rêve du soleil noir",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[魂/たましい]を[奪/うば]う[妖怪/ようかい]あらわる！",
+    "french": "Un Yo-kai voleur d'âmes apparaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "ここが[妖魔界/ようまかい]！",
+    "french": "Voici le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "タマモをたずねて",
+    "french": "À la recherche de Scolo-pendre",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "タマモは[一体/いったい]どこにいる？",
+    "french": "Où peut bien être Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[最後/さいご]まで[投/な]げんな！",
+    "french": "N'abandonne jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "にぎやかな[妖怪探偵団/ようかいたんていだん]",
+    "french": "Les joyeux détectives Yo-kai",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "[怪奇案件/かいきあんけん]のおかしな[妖怪/ようかい]たち",
+    "french": "Les drôles de Yo-kai des affaires mystérieuses",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]い[太陽/たいよう]『[空亡/そらなき]』",
+    "french": "Le soleil noir « Mavrilyos »",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族/おにぞく]の[姫/ひめ]",
+    "french": "La princesse oni",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "[真魔妖怪/しんまようかい]の[調査開始/ちょうさかいし]！",
+    "french": "Début de l'enquête sur les Yo-kai Milyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]に[仕/つか]える[者/もの]",
+    "french": "Celui qui sert la princesse",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "[不安/ふあん]と[迷/まよ]い",
+    "french": "Inquiétude et hésitation",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]と[決意/けつい]",
+    "french": "Résolution et détermination",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "いざ！[覚醒/かくせい]の[儀式/ぎしき]へ！",
+    "french": "En route ! Vers le rituel d'éveil !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[復活/ふっかつ]",
+    "french": "Le retour de Mavrilyos",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "[消/き]えたエンマを[取/と]り[戻/もど]すために",
+    "french": "Pour retrouver Enma disparu",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]に[出場/しゅつじょう]だ！",
+    "french": "Participons au tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子/しゅてんどうじ]に[託/たく]された[力/ちから]",
+    "french": "Le pouvoir confié par Sodartha",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[予選突破/よせんとっぱ]！",
+    "french": "Qualifiés au tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "[黒幕/くろまく]の[正体/しょうたい]",
+    "french": "La véritable identité du cerveau",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "いよいよ[決勝戦/けっしょうせん]！",
+    "french": "Enfin la finale !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "エンマの[帰還/きかん]",
+    "french": "Le retour d'Enma",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たなる[力/ちから]を[求/もと]めて",
+    "french": "En quête d'un nouveau pouvoir",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "[決戦前夜/けっせんぜんや]",
+    "french": "La veille de la bataille décisive",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]との[決戦/けっせん]へ！",
+    "french": "Vers la bataille décisive contre Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "[闇/やみ]に[堕/お]ちた[大王/だいおう]",
+    "french": "Le grand roi tombé dans les ténèbres",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "[鬼姫/おにひめ]の[覚醒/かくせい]",
+    "french": "L'éveil de la princesse oni",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "[終/お]わらない[戦/たたか]い",
+    "french": "Un combat sans fin",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "[時/とき]を[超/こ]えた[未来/みらい]で",
+    "french": "Dans un futur au-delà du temps",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]　[再結成/さいけっせい]！",
+    "french": "Les détectives Yo-kai à nouveau réunis !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "[時間/じかん]をおいて　また[来/き]てみよう！",
+    "french": "Reviens plus tard !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "こはる[保育園/ほいくえん]に[行/い]こう！",
+    "french": "Va à la Maternelle des Poucets !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "[近/ちか]くをサーチしてみよう！",
+    "french": "Fais une recherche dans les environs !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "[女/おんな]の[子/こ]の[視線/しせん]の[先/さき]をさがそう！",
+    "french": "Regarde ce que fixe la fille !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "[女/おんな]の[子/こ]に[報告/ほうこく]しにいこう！",
+    "french": "Va faire ton rapport à la fille !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "クマに[話/はな]しかけよう！",
+    "french": "Parle à Kuma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "ロボニャンに[会/あ]いにいこう！",
+    "french": "Va voir Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "グレるりんたちをやっつけよう！",
+    "french": "Bats les Loubarbares !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "ロボニャンのところに[行/い]こう！",
+    "french": "Va voir Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "おばばのところにもどろう！",
+    "french": "Retourne voir Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "[謎/なぞ]の[男/おとこ]を[追/お]いかけよう！",
+    "french": "Suis l'homme mystérieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "[謎/なぞ]の[男/おとこ]はのどがかわいている？",
+    "french": "L'homme mystérieux aurait soif ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "[謎/なぞ]の[男/おとこ]はおおもり[山/やま]にいる…？",
+    "french": "L'homme mystérieux serait au Mont Sylvestre… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "じんめん[犬/けん]と[合流/ごうりゅう]しよう！",
+    "french": "Rejoins Corniot !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "うんがい[鏡/きょう]たちをさがしにいこう！",
+    "french": "Pars à la recherche des Télémirs !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "うんがい[鏡/きょう]たちの[様子/ようす]を[見/み]にいこう！",
+    "french": "Va voir comment vont les Télémirs !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "おおもり[山/やま]にいるふぶき[姫/ひめ]をさがそう！",
+    "french": "Cherche Blizzaria au Mont Sylvestre !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "グレるりんに[話/はな]してみよう！",
+    "french": "Parle aux Loubarbares !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>の[家/いえ]の[裏庭/うらにわ]に[行/い]こう！",
+    "french": "Va dans le jardin derrière chez <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "ヒキコウモリを[探/さが]そう！",
+    "french": "Cherche Chauvekipeut !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "[明日/あした]の[夜/よる]にヒキコウモリに[会/あ]おう！",
+    "french": "Retrouve Chauvekipeut demain soir !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "ピントコーンを[追/お]い[払/はら]おう！",
+    "french": "Chasse Épigerien !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "[Ｈ/ヘビ]－[１/ワン]グランプリ１[回戦/かいせん]に[挑/いど]もう！",
+    "french": "Dispute le 1er tour du Grand Prix H-1 !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "[Ｈ/ヘビ]－[１/ワン]グランプリ２[回戦/かいせん]に[挑/いど]もう！",
+    "french": "Dispute le 2e tour du Grand Prix H-1 !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "[Ｈ/ヘビ]－[１/ワン]グランプリ[決勝戦/けっしょうせん]に[挑/いど]もう！",
+    "french": "Dispute la finale du Grand Prix H-1 !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーをはげまそう！",
+    "french": "Remonte le moral de Typ !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "[頼/たの]まれたものを[持/も]ってこよう！",
+    "french": "Rapporte ce qu'on t'a demandé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "[正義/せいぎ]のヒーローの[名前/なまえ]を[当/あ]てよう！",
+    "french": "Devine le nom du héros de la justice !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "スカイシャリマンとバトルしよう！",
+    "french": "Affronte Flèche d'Azur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "ワルノリンを[倒/たお]しにいこう！",
+    "french": "Va battre Deadcool !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "はらいっぱい[横丁/よこちょう]に[行/い]ってみよう！",
+    "french": "Va à Haraippai Alley !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "ガシャランドに[行/い]ってみよう！",
+    "french": "Va au Bingo-Land !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "ヨーデル[大門/だいもん]に[行/い]ってみよう！",
+    "french": "Va au Yotel !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "[妖麺/ようめん]の[近/ちか]くを[調/しら]べよう！",
+    "french": "Examine les alentours du restaurant de nouilles !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "フゥミンに[報告/ほうこく]しよう！",
+    "french": "Va faire ton rapport à Insomnelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんを[帰/かえ]す[手伝/てつだ]いをしよう！",
+    "french": "Aide à raccompagner les clients !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さんをさがそう！",
+    "french": "Cherche M. Wictotum !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "どちらかのウィスパーを[選/えら]べ！",
+    "french": "Choisis l'un des deux Whisper !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]おやじをさがそう！",
+    "french": "Cherche Medama-Oyaji !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "（[龍見川端/たつみかわばた]・[北/きた]と[新元町商店街/しんもとまちしょうてんがい]）",
+    "french": "(Émerade nord et Quartier d'Excellence)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]で[目玉/めだま]おやじをさがそう！",
+    "french": "Cherche Medama-Oyaji dans le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "[鬼太郎/きたろう]のもとにもどろう！",
+    "french": "Retourne voir Kitaro !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]の[公園/こうえん]に[行/い]こう！",
+    "french": "Va au parc du Sentier d'Encens !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "『よろずや』に[買/か]い[物/もの]にいこう！",
+    "french": "Va faire des courses au « Bazar » !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "タエに[報告/ほうこく]しよう！",
+    "french": "Va faire ton rapport à Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "ヌメヌメした[妖怪/ようかい]を[連/つ]れていこう！",
+    "french": "Emmène le Yo-kai gluant !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]を[討伐/とうばつ]しよう！",
+    "french": "Élimine les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "おばばのもとにもどろう！",
+    "french": "Retourne voir Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "[妖緑茶/ようりょくちゃ]を[買/か]いにいこう！",
+    "french": "Va acheter du Thé de l'âme !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "[指名手配妖怪/しめいてはいようかい]をすべてさがそう！",
+    "french": "Trouve tous les Yo-kai recherchés !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]にもどろう！",
+    "french": "Retourne dans le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "『[試練/しれん]の[導/みちび]き[手/て]』に[会/あ]いにいこう！",
+    "french": "Va voir le « guide des épreuves » !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "みんなとカンパイしよう！",
+    "french": "Trinque avec tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "コンブさんと[話/はな]そう！",
+    "french": "Parle à Wakapoeira !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]たちをキュンとさせよう！",
+    "french": "Fais craquer les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "キュウビに[話/はな]しかけよう！",
+    "french": "Parle à Kyubi !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]たちに[戦/たたか]いを[挑/いど]もう！",
+    "french": "Défie les dieux guerriers !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]ボーイに[戦/たたか]いを[挑/いど]もう！",
+    "french": "Défie Fudo-Myou Jr !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川/たつみがわ]にいる『[導/みちび]く[者/もの]』に[会/あ]おう！",
+    "french": "Va voir le « guide » à la rivière Émerade !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "[麒麟/きりん]に[戦/たたか]いを[挑/いど]もう！",
+    "french": "Défie Kyryn !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[龍見川/たつみがわ]で[先代青龍/せんだいせいりゅう]をさがそう！",
+    "french": "Cherche l'ancien Seiryu à la rivière Émerade du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "[先代青龍/せんだいせいりゅう]に[戦/たたか]いを[挑/いど]もう！",
+    "french": "Défie l'ancien Seiryu !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "マスターニャーダに[話/はな]しかけよう！",
+    "french": "Parle à Maître Nyada !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "おばばに[話/はなし]を[聞/き]きにいこう！",
+    "french": "Va interroger Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "おばばの[周/まわ]りをサーチしよう！",
+    "french": "Fais une recherche autour de Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "モノマネキンをつれていこう！",
+    "french": "Emmène Humainequin !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げ[犯/はん]をさがそう！",
+    "french": "Cherche le resquilleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げ[犯/はん]の[牛鬼/ぎゅうき]と[戦/たたか]おう！",
+    "french": "Affronte Mygalnotaure, le resquilleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]に[行/い]こう！",
+    "french": "Va à la forêt Raphiakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "カイラに[話/はな]しかけよう！",
+    "french": "Parle à Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔宮殿/えんまきゅうでん]にもどろう！",
+    "french": "Retourne au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "「[幻水/げんすい]の[神器/じんぎ]」を[手/て]に[入/い]れよう！",
+    "french": "Obtiens la « relique de l'eau des illusions » !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "（[二匹/にひき]の[蛇/へび]を[越/こ]えた[玄武/げんぶ]の[大岩/おおいわ]の[先/さき]？）",
+    "french": "(Vers le grand rocher de Genbu, après les deux serpents ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        184
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]？を[追/お]いかけてみよう！",
+    "french": "Suis Yoros ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        185
+      ]
+    ]
+  },
+  {
+    "source": "[大判焼/おおばんや]きのタマ[屋/や]に[行/い]ってみよう！",
+    "french": "Va à la pâtisserie Tama !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        186
+      ]
+    ]
+  },
+  {
+    "source": "かわばた[通/どお]りを[南/みなみ]に[行/い]ってみよう！",
+    "french": "Va vers le sud par la rue Kawabata !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        187
+      ]
+    ]
+  },
+  {
+    "source": "あやしい[場所/ばしょ]をさがしてみよう！",
+    "french": "Cherche un endroit suspect !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        188
+      ]
+    ]
+  },
+  {
+    "source": "[高城邸/たかしろてい]に[戻/もど]ろう！",
+    "french": "Retourne au manoir Bouchka !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]ボーイに[話/はな]しかけよう！",
+    "french": "Parle à Fudo-Myou Jr !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "カイラの[書簡/しょかん]を[届/とど]けよう！",
+    "french": "Livre les lettres d'Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "カイラに[報告/ほうこく]しよう！",
+    "french": "Va faire ton rapport à Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[武闘会/ぶとうかい]に[参加/さんか]しよう！",
+    "french": "Participe au tournoi d'Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "フウ・ライの[試練/しれん]を[手伝/てつだ]おう！",
+    "french": "Aide Démoni et Onirick à passer leur épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        194
+      ]
+    ]
+  },
+  {
+    "source": "（[双剣山/そうけんざん]で[一緒/いっしょ]に[七色/なないろ]の[羽/はね]をさがす）",
+    "french": "(Cherche la plume aux sept couleurs avec eux au Mont Zéphyr)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        195
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]とし[物/もの]の[持/も]ち[主/ぬし]をさがそう！",
+    "french": "Trouve le propriétaire de l'objet perdu !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        196
+      ]
+    ]
+  },
+  {
+    "source": "（[天気/てんき]のいい[日/ひ]だけ）",
+    "french": "(Seulement par beau temps)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        197
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]へのトビラをさがそう！\n",
+    "french": "Cherche la porte du stade des Tournois Sumo !\n",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        198
+      ]
+    ]
+  },
+  {
+    "source": "（[人間界/にんげんかい]で[体/からだ]をめいっぱい[動/うご]かせる[場所/ばしょ]）\n",
+    "french": "(Un endroit du monde des humains où l'on peut bien se dépenser)\n",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        199
+      ]
+    ]
+  },
+  {
+    "source": "[死/し]ヲマネキに[勝/か]って　[白星/しろぼし]をあげよう！",
+    "french": "Bats Crustaré et décroche une étoile blanche !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        200
+      ]
+    ]
+  },
+  {
+    "source": "[妖/よう][獄/ごく]のトビラから　[妖獄国技館/ようごくこくぎかん]に[行/い]こう！",
+    "french": "Va au stade des Tournois Sumo par la porte des Enfers !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        201
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]でエンマに[勝利/しょうり]しよう！",
+    "french": "Bats Enma aux Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        202
+      ]
+    ]
+  },
+  {
+    "source": "（[大関/おおぜき]に[昇進/しょうしん]し　[閻魔場所/えんまばしょ]で[優勝/ゆうしょう]する）",
+    "french": "(Monte au rang d'ōzeki et remporte le tournoi d'Enma)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        203
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]で[雷電龍/らいでんりゅう]に[勝利/しょうり]しよう！",
+    "french": "Bats Bossumo aux Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        204
+      ]
+    ]
+  },
+  {
+    "source": "（[雷電場所/らいでんばしょ]で[優勝/ゆうしょう]する）",
+    "french": "(Remporte le tournoi Foudroyant)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        205
+      ]
+    ]
+  },
+  {
+    "source": "1[日/にち][後/ご]にぬらりひょんに[会/あ]いにいこう！",
+    "french": "Va voir Zazel le lendemain !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        206
+      ]
+    ]
+  },
+  {
+    "source": "おばばに[相談/そうだん]してみよう！",
+    "french": "Demande conseil à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        207
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんに[相談/そうだん]してみよう！",
+    "french": "Demande conseil à Zazel !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        208
+      ]
+    ]
+  },
+  {
+    "source": "『[和/わ]　[食/く]いしん[房/ぼう]』に[行/い]ってみよう！",
+    "french": "Va au restaurant « Chez le Gourmand » !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        209
+      ]
+    ]
+  },
+  {
+    "source": "[材料/ざいりょう]を[持/も]っておばばに[会/あ]いに[行/い]こう！",
+    "french": "Apporte les ingrédients à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        210
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんに[薬/くすり]をわたそう！",
+    "french": "Donne le remède à Zazel !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        211
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]に[行/い]こう！",
+    "french": "Va au stade des Tournois Sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        212
+      ]
+    ]
+  },
+  {
+    "source": "カイラのところに[行/い]ってみよう！",
+    "french": "Va voir Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        213
+      ]
+    ]
+  },
+  {
+    "source": "（[朝/あさ]か[昼/ひる]のあいだだけ）",
+    "french": "(Seulement le matin ou l'après-midi)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        214
+      ]
+    ]
+  },
+  {
+    "source": "タエに[話/はな]しかけよう！",
+    "french": "Parle à Colette !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        215
+      ]
+    ]
+  },
+  {
+    "source": "タエを[案内/あんない]して　[楽/たの]しませてあげよう！",
+    "french": "Fais visiter les lieux à Colette pour qu'elle s'amuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        216
+      ]
+    ]
+  },
+  {
+    "source": "（[街/まち]の[人々/ひとびと]や　[隠/かく]れている[妖怪/ようかい]と[話/はな]す）",
+    "french": "(Parle aux gens de la ville et aux Yo-kai cachés)",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        217
+      ]
+    ]
+  },
+  {
+    "source": "ウスラ[番外地/ばんがいち]で[門番/もんばん]をさがそう！",
+    "french": "Cherche le gardien de la Rue Naturelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        218
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]ゆで[地獄/じごく]で[情報/じょうほう]を[集/あつ]めよう！",
+    "french": "Rassemble des infos à Fou'r-naiz !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        219
+      ]
+    ]
+  },
+  {
+    "source": "[団々坂/だんだんざか]でブリー[隊長/たいちょう]に[会/あ]おう！",
+    "french": "Va voir le Coach Antonic au Coteau Fleuri !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        220
+      ]
+    ]
+  },
+  {
+    "source": "[臨時/りんじ]バスターズ[本部/ほんぶ]に[行/い]こう！",
+    "french": "Va au QG provisoire des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        221
+      ]
+    ]
+  },
+  {
+    "source": "[団々坂/だんだんざか]のチョーシ[堂/どう]に[行/い]こう！",
+    "french": "Va à l'Horlogerie Chōshi du Coteau Fleuri !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        222
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]のどこかで[神様/かみさま]をさがそう！",
+    "french": "Cherche le dieu quelque part dans le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        223
+      ]
+    ]
+  },
+  {
+    "source": "[賢神/けんしん]アマテラスの[試練/しれん]に[挑/いど]もう！",
+    "french": "Passe l'épreuve du roi Solis !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        224
+      ]
+    ]
+  },
+  {
+    "source": "[正天寺/しょうてんじ]に[話/はなし]を[聞/き]きにいこう！",
+    "french": "Va te renseigner au Temple de la Voie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        225
+      ]
+    ]
+  }
+]

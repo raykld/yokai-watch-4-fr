@@ -1,0 +1,486 @@
+[
+  {
+    "source": "…おお　お[前/まえ]たちか。",
+    "french": "… Oh, c'est vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これほどに　[立派/りっぱ]な[相撲場/すもうじょう]や[土俵/どひょう]は\n[私/わたし]の[時代/じだい]にはなかったからな　つい[見入/みい]っていた。",
+    "french": "À mon époque, il n'existait pas de stade ni de ring\naussi magnifiques, alors je n'ai pas pu m'empêcher de regarder.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔宮殿/えんまきゅうでん]も[見/み]てきたが　この[時代/じだい]の[王/おう]たちは\n[妖怪/ようかい]たちから　[慕/した]われているようだった。",
+    "french": "J'ai aussi vu le palais d'Enma, et les rois de cette époque\nsemblent être aimés des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]をのぞき[見/み]ていいものかと[迷/まよ]ったが…\nいい[時代/じだい]を[築/きず]いているのだな　[若/わか]き[王/おう]たちは。",
+    "french": "J'hésitais à jeter un œil sur l'avenir…\nmais ces jeunes rois bâtissent une belle époque.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うん！　エンマもカイラ[様/さま]も\nともだちを[大事/だいじ]にする　いい[王様/おうさま]だと[思/おも]うよ！",
+    "french": "Oui ! Enma et le roi Ananta\nsont de bons rois qui prennent soin de leurs amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うん！　エンマ[様/さま]もカイラ[様/さま]も\nみんなにすごく[優/やさ]しい[王様/おうさま]だと[思/おも]うな。",
+    "french": "Oui ! Le seigneur Enma et le roi Ananta\nsont des rois très gentils avec tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うん！　エンマ[様/さま]もカイラ[様/さま]も\nすごく[頼/たよ]りになって　いい[王様/おうさま]だと[思/おも]うな。",
+    "french": "Oui ! Le seigneur Enma et le roi Ananta\nsont des rois sur qui on peut compter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うん…　エンマ[様/さま]もカイラ[様/さま]も\nみんなのことをすごく[考/かんが]えてる　いい[王様/おうさま]だと[思/おも]う。",
+    "french": "Oui… le seigneur Enma et le roi Ananta\nsont de bons rois qui pensent beaucoup aux autres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　エンマ[様/さま]もカイラ[様/さま]も\nすっげー[強/つよ]くて　かっこいい[王様/おうさま]だと[思/おも]うぜ！",
+    "french": "Ouais ! Le seigneur Enma et le roi Ananta\nsont des rois super forts et trop classes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うん！　イツキもカイラ[様/さま]もピンチのときには\nぜったい[来/き]てくれる　ヒーローみたいな[王様/おうさま]だよ！",
+    "french": "Oui ! Daniel et le roi Ananta viennent toujours\nquand on est en danger, ce sont des rois-héros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　そうか。\nそれを[聞/き]けただけでも　[私/わたし]は[十分/じゅうぶん]だ。",
+    "french": "Hé hé… je vois.\nRien que d'entendre ça, cela me suffit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おお　そういえば\nカイラ[王/おう]が　お[前/まえ]たちをさがしていたぞ。",
+    "french": "Oh, d'ailleurs,\nle roi Ananta vous cherchait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[受付/うけつけ]のほうにいたから\n[行/い]ってみるといいだろう。",
+    "french": "Il était du côté de l'accueil,\nallez donc le voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "よく[来/き]た　[妖怪探偵団/ようかいたんていだん]。\nお[前/まえ]たちを　さがしていたのだ。",
+    "french": "Vous voilà, détectives Yo-kai.\nJe vous cherchais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[特別/とくべつ]な[取組/とりくみ]をするという[話/はなし]は\nぬらりひょんから　[聞/き]いているな？",
+    "french": "Zazel vous a parlé\ndu combat spécial que j'organise ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[大会/たいかい]は　[私/わたし]が[選/えら]んだ[力士/りきし]たちとの[勝/か]ち[抜/ぬ]き[戦/せん]だ。\n３[戦/せん][勝/か]てば[優勝/ゆうしょう]となる　スペシャルトーナメント…",
+    "french": "Le tournoi est une série d'affrontements contre des lutteurs que j'ai choisis.\nUn tournoi spécial où il faut gagner trois combats pour l'emporter…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[第/だい]２[回/かい]　カイラ[武闘会/ぶとうかい]…\n[名付/なづ]けて　[CR2]カイラ[大相撲/おおずもう][C]だ！！",
+    "french": "Le deuxième tournoi d'Ananta…\nje l'ai appelé le [CR2]Tournoi Sumo d'Ananta[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "せっかくだし　お[前/まえ]たちにも[出場/しゅつじょう]してもらいたいと\n[思/おも]ったのだが　どうだ？　やってみないか？<TALK_SEL5780/0/1>",
+    "french": "Tant qu'à faire, j'aimerais que vous y participiez,\nqu'en dites-vous ? Vous voulez essayer ?<TALK_SEL5780/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "やるやる～！",
+    "french": "Ouais, ouais~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "フッ　やはり[出場/しゅつじょう]すると[思/おも]ったぞ！\nだれが[出場/しゅつじょう]するかは　[土俵入/どひょうい]りしてからのお[楽/たの]しみだ！",
+    "french": "Hmph, je savais que vous participeriez !\nQui seront vos adversaires ? Surprise, à l'entrée sur le ring !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]カイラ[大相撲/おおずもう][C]で　[優勝/ゆうしょう]を[勝/か]ち[取/と]るがいい！！",
+    "french": "Remportez la victoire au [CR2]Tournoi Sumo d'Ananta[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[準備/じゅんび]させて！",
+    "french": "Laissez-moi me préparer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[構/かま]わぬ。\n[準備/じゅんび]ができたら　また[声/こえ]をかけてくれ。",
+    "french": "Oui, pas de problème.\nQuand vous serez prêts, revenez me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[仮/かり]テキスト",
+    "french": "Texte provisoire",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CG]みがわり[人形/にんぎょう][C]を[CR]１０[個/こ][C]？\nいったい[何/なに]に[使/つか]うんだろ。",
+    "french": "[CR]10[C] [CG]Poupées de fuite[C] ?\nQu'est-ce qu'il veut bien en faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[宮殿/きゅうでん]のみんなには　ヒミツって\nなんかスゴイ[計画/けいかく]なのかも！",
+    "french": "C'est secret pour tout le palais,\nc'est peut-être un projet incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よく[身/み]に[着/つ]けてるもの　って\nふ　ふんどし～！！？",
+    "french": "Un objet qu'il porte souvent…\nc'est un p… pagne~ !!?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ごめん　[私/わたし][持/も]ちたくない！\nお[父/とう]さん　[持/も]っておいて！",
+    "french": "Désolée, je ne veux pas le tenir !\nPapa, garde-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[勝負/しょうぶ]ふんどしか…　[今日/きょう]は\n[勝負/しょうぶ]の[日/ひ]じゃないんだね。",
+    "french": "Son pagne porte-bonheur…\naujourd'hui n'est pas un jour de combat, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あとは　[CG][妖薬/ようやく]フージラレン[C]が\nあればいいんだよね？",
+    "french": "Il ne manque plus qu'un\n[CG]Yo-lixir de désintoxication[C], c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[材料/ざいりょう]がそろったら\nおばばのとこに　もどろうぜ！",
+    "french": "Ouais, quand on aura tous les ingrédients,\non retourne chez Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さすが　うちのおばばだぜ～！\nさあ　はやく[薬/くすり]を[届/とど]けよう！",
+    "french": "C'est bien ma mamie~ !\nAllez, apportons vite le remède !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[秘薬/ひやく]ってカンジ！\nく～　どうなるか[楽/たの]しみだな！",
+    "french": "Ça fait vraiment potion secrète !\nAh~, j'ai hâte de voir ce que ça va donner !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと～！！\n[河童/かっぱ]ばっかりなんですけどー！",
+    "french": "Hé ho~ !!\nIl n'y a que des kappas~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレたち[河童/かっぱ]の[力/ちから]…\n[見/み]せてやるぜ！",
+    "french": "La force de nous, les kappas…\non va vous la montrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんか[可愛/かわい]いチームね！\nって　[油断/ゆだん]はできないけど！",
+    "french": "Elle est trop mignonne, cette équipe !\nMais il ne faut pas baisser la garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]だね～！　ハムスターと…\nクマと…　あの[子/こ]なんだろ…？",
+    "french": "C'est vrai~ ! Un hamster…\nun ours… et lui, c'est quoi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5860.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとちょっとぉ～！\nかわうそだよ　かわうそ！",
+    "french": "Hé, hé~ !\nUne loutre, je suis une loutre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5860.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "われらが[相手/あいて]になるぞ！\nどすこーーーい！",
+    "french": "C'est nous, vos adversaires !\nDosukoooi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5870.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　カクゴせい～！\nどすこーーーい！",
+    "french": "Allez, préparez-vous~ !\nDosukoooi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5870.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フウノ[丸/まる]とライノ[錦/にしき]…？\nか　かわいい…。",
+    "french": "Démoni-maru et Onirick-nishiki… ?\nTr… trop mignons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5870.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんさんが２[人/ひと]も！？\nどっちがどっちなんだ～！？",
+    "french": "Deux M. Zazel ?!\nLequel est lequel~ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5880.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フハハハ！\n[行/い]くぞ　[過去/かこ]の[私/わたし]よ！",
+    "french": "Hahaha !\nAllons-y, moi du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5880.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フハハハ！\n[任/まか]せておけ　[未来/みらい]の[私/わたし]よ！",
+    "french": "Hahaha !\nCompte sur moi, moi du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5880.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

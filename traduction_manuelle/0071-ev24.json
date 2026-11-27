@@ -1,0 +1,871 @@
+[
+  {
+    "source": "はぁ…！　はぁ…！　はぁ…！",
+    "french": "Haaa… ! Haaa… ! Haaa… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]じゃ…！　[今/いま]こそ\nホースを[目覚/めざ]めさせるのじゃ！",
+    "french": "C'est le moment… ! C'est le moment\nde réveiller le Tuyau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（なにを[言/い]ってるかわかんないけど…！！\n[今/いま]なら[限界/げんかい]を[超/こ]えられそうな[気/き]がする…！！）",
+    "french": "(Je ne comprends rien à ce qu'il dit… !!\nMais j'ai l'impression que je peux dépasser mes limites… !!)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オレは　もっと[強/つよ]くならなきゃいけないんだ！！\nうおおぉぉーーーー！！！！",
+    "french": "Je dois devenir encore plus fort !!\nRaaaaaah !!!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ハーッハッハッハッハ！！",
+    "french": "Hahahahaha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "な　なにか[出/で]た！！",
+    "french": "Qu… Quelque chose est sorti !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "こ…！　これは…！！！",
+    "french": "C… C'est… !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんじゃ　こりゃあーーーー！！",
+    "french": "Mais qu'est-ce que c'est que çaaaa !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "え！？　わからないの！？",
+    "french": "Hein ?! Vous ne savez pas ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[名/な]は　[軍/ぐん][神/しん]スサノオ！！\nお[主/ぬし]の　[新/あら]たなる[力/ちから]だ！！",
+    "french": "Mon nom est Suzano, dieu de la guerre !!\nJe suis ton nouveau pouvoir !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "オレの…　[新/あたら]しい[力/ちから]…！",
+    "french": "Mon… nouveau pouvoir… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "コホン…\nさて　まだ[試練/しれん]は[終/お]わっておらんぞ。",
+    "french": "Hum…\nBien, l'épreuve n'est pas terminée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たなる[力/ちから]を　[得/え]たのはいいが\nお[主/ぬし]は　まだ[半人前/はんにんまえ]！",
+    "french": "Tu as obtenu un nouveau pouvoir, c'est bien,\nmais tu n'es encore qu'un apprenti !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "その[力/ちから]を　[真/しん]に[我/わ]がものにしたければ\n[本気/ほんき]のワシたちを[相手/あいて]に　[打/う]ち[勝/か]ってみせるのじゃ！",
+    "french": "Si tu veux vraiment faire tien ce pouvoir,\ntriomphe de nous, qui nous battrons sérieusement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "フッ！　おもしろい！",
+    "french": "Hé ! Intéressant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]！\n[今/いま]こそ[私/わたし]の[力/ちから]を[使/つか]い　[試練/しれん]を[乗/の]りこえようぞ！",
+    "french": "Messire <NAME_SHIN_8888> !\nUtilisez mon pouvoir et surmontons cette épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ああ！\nオレに[力/ちから]を[貸/か]してくれ　スサノオ！",
+    "french": "Oui !\nPrête-moi ta force, Suzano !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "よし！　オレたちの[勝/か]ちだ！",
+    "french": "Bien ! On a gagné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さすがは[我/わ]が[主/あるじ]だ！\n[私/わたし]の[目/め]に[狂/くる]いはなかったようだな！",
+    "french": "Digne de mon maître !\nJe ne m'étais pas trompé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "スサノオ…\nこれからも　オレに[力/ちから]を[貸/か]してくれるか？",
+    "french": "Suzano…\nTu continueras à me prêter ta force ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "もちろんだ！　[私/わたし]は[貴殿/きでん]の[剣/けん]となり\nどんな[時/とき]も[共/とも]に[戦/たたか]うと　ここに[誓/ちか]おう！",
+    "french": "Bien sûr ! Je serai ton épée,\net je jure ici de combattre à tes côtés en toutes circonstances !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\nこれから[一緒/いっしょ]に[戦/たたか]おう！　スサノオ！",
+    "french": "Merci !\nBattons-nous ensemble, Suzano !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ふ～　[疲/つか]れたでござる。",
+    "french": "Ouf, je suis fatigué.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　どういうこと！？\nスサノオは　スーさんだったの！？",
+    "french": "Hein, comment ça ?!\nSuzano, c'était Sussan ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[拙者/せっしゃ]　<NAME_SHIN_8888>[殿/どの]の[守護霊/しゅごれい]ゆえ\n[強/つよ]い[思/おも]いに[共鳴/きょうめい]して　あの[姿/すがた]になれたでござる！",
+    "french": "Étant l'esprit gardien de messire <NAME_SHIN_8888>,\nj'ai résonné avec ses sentiments puissants et pris cette forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]が　[強/つよ]く[望/のぞ]めば\nいつでも　あの[姿/すがた]で[助太刀/すけだち]に[参/まい]るでござるよ！",
+    "french": "Si messire <NAME_SHIN_8888> le souhaite très fort,\nje viendrai lui prêter main-forte sous cette forme quand il le voudra !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "はは…　なんかよくわからないけど…",
+    "french": "Haha… Je ne comprends pas tout, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "これからよろしくね　スーさん。",
+    "french": "Je compte sur toi, Sussan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "コホン…！",
+    "french": "Hum… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よくぞ[力/ちから]を[覚醒/かくせい]させ　[我/わ]がものとしたのう。\nやはり　ワシの[見込/みこ]んだ[通/とお]りじゃ…。",
+    "french": "Tu as réussi à éveiller ce pouvoir et à le faire tien.\nC'est bien ce que j'avais prévu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[最初/さいしょ]なにかわかってなかったよね…。",
+    "french": "Hein, au début, vous ne saviez pas ce que c'était…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[主/ぬし]ならば　[必/かなら]ずや[闇/やみ]を[打/う]ちほろぼせると[信/しん]じておる…\nワシらの[役目/やくめ]は　[終/お]わったようじゃの。",
+    "french": "Je crois que tu sauras anéantir les ténèbres…\nNotre rôle semble terminé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "う　うん！　ありがとう！\nオレ　がんばるよ！",
+    "french": "O… Oui ! Merci !\nJe vais faire de mon mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うむ…　ホースと[共/とも]に…。",
+    "french": "Hmm… Que le tuyau soit avec toi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　ホース[持/も]ってなかった…？",
+    "french": "Il avait un tuyau, là… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "やはり…　ホースとは\nあのホースのことで　ござるか…？",
+    "french": "Alors… le Tuyau,\nc'était vraiment ce tuyau-là… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "モヤモヤするーー！！\n[結局/けっきょく]　ホースってなんなのー！？",
+    "french": "Ça m'énerve !!\nC'est quoi, à la fin, ce Tuyau ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "…お[主/ぬし]が[来/く]るのを[待/ま]っておった。",
+    "french": "… Je t'attendais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ　オレを…？",
+    "french": "Hein, moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うむ…\nお[主/ぬし]　[力/ちから]を[欲/ほっ]しておるな？",
+    "french": "Hmm…\nTu désires la puissance, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "……！！　なんでわかるの！？",
+    "french": "…… !! Comment vous le savez ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なんでって…　わかるモンは\nわかるんじゃから　しょうがないじゃろ。",
+    "french": "Comment ? Ce qu'on sait,\non le sait, voilà tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そ　そういうものなの…？",
+    "french": "C… C'est comme ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "とにかく…　[今/いま]のお[主/ぬし]は\nホースを[求/もと]めておるわけじゃな？",
+    "french": "Bref… Tu recherches\nle Tuyau, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "は　はい…！",
+    "french": "O… Oui… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "（なんか[勢/いきお]いで[答/こた]えたけど　ホースってなに…？）",
+    "french": "(J'ai répondu sur un coup de tête, mais c'est quoi, le Tuyau… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ならば[問/と]う。　ホースとはなんじゃ？<TALK_SEL1520>",
+    "french": "Alors je te pose la question : qu'est-ce que le Tuyau ?<TALK_SEL1520>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なんかの[食/た]べ[物/もの]？",
+    "french": "Un truc à manger ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "……………。\nこれは　おどろきじゃ…。",
+    "french": "……………\nVoilà qui est surprenant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "その[言葉/ことば]のすべてが　まちがっておる…。",
+    "french": "Tout ce que tu as dit est faux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "え　ええ～…\nそんなこと　[言/い]われても…。",
+    "french": "Hein, quoi…\nMême si vous me dites ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ホースとはなにか…\nそれを[知/し]るための[方法/ほうほう]は１つじゃ。",
+    "french": "Ce qu'est le Tuyau…\nIl n'y a qu'un seul moyen de le savoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "これからお[主/ぬし]は　ワシの[弟子/でし]たちと[全力/ぜんりょく]で[戦/たたか]い\nそして[勝利/しょうり]してみせるのじゃ。",
+    "french": "Tu vas maintenant te battre de toutes tes forces contre mes disciples,\net les vaincre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[全力/ぜんりょく]で[戦/たたか]う…。",
+    "french": "Me battre de toutes mes forces…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "おのれの[限界/げんかい]を[超/こ]えたとき…\n[内/うち]なるホースが[目/め]を[覚/さ]ますはずじゃ。",
+    "french": "Quand tu dépasseras tes limites…\nle Tuyau en toi devrait s'éveiller.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "むろん　[弟子/でし]たちも[本気/ほんき]で[相手/あいて]をする…。\nもし[戦/たたか]う[覚悟/かくご]があるのなら　[声/こえ]をかけるがよい。",
+    "french": "Bien sûr, mes disciples aussi se battront sérieusement…\nSi tu es prêt à te battre, viens me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "どんな[妖怪/ようかい]も[一撃/いちげき]で[倒/たお]す[武器/ぶき]だ！",
+    "french": "Une arme qui bat n'importe quel Yo-kai d'un seul coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "それは…　[細長/ほそなが]くて[水/みず]が[出/で]てくるやつでしょ？",
+    "french": "C'est… le truc long et fin d'où sort de l'eau, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "もしかして…　[超常的/ちょうじょうてき]なパワーのやつ？",
+    "french": "Ce serait… un genre de pouvoir surnaturel ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "さて　ワシの[弟子/でし]たちと[戦/たたか]う[覚悟/かくご]はできたかの？<SEL0001/0/1>",
+    "french": "Bien, es-tu prêt à affronter mes disciples ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うむ…　\nでは　[試練/しれん]スタートじゃ！",
+    "french": "Hmm…\nAlors, que l'épreuve commence !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　まだ[迷/まよ]いがあるようじゃのう。\n[準備/じゅんび]ができたら　[来/く]るがよいぞ…。",
+    "french": "Hmm… Tu sembles encore hésiter.\nQuand tu seras prêt, reviens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "その[目/め]は　まだあきらめてないようじゃの。",
+    "french": "Ton regard dit que tu n'as pas encore abandonné.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1624.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]こそ！\nお[願/ねが]いします！",
+    "french": "Cette fois, c'est la bonne !\nAllons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1624.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　それも１つの[道/みち]。\n[準備/じゅんび]ができたら　[来/く]るがよいぞ…。",
+    "french": "Hmm… C'est aussi une voie.\nQuand tu seras prêt, reviens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1624.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "さあ　<NAME_SHIN_8888>[殿/どの]！\n[今/いま]こそ　[我/わ]が[力/ちから]を[使/つか]うのだ！",
+    "french": "Allez, messire <NAME_SHIN_8888> !\nC'est le moment d'utiliser mon pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たのむ　スサノオ…！\n[力/ちから]を[貸/か]してくれー！！",
+    "french": "Je t'en prie, Suzano…\nPrête-moi ta force !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "スサノオ　[見参/けんざん]！！\n[我/わ]が[剣/けん]を　[受/う]けてみよ！！",
+    "french": "Suzano est là !!\nGoûte à ma lame !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これが…　スサノオの[力/ちから]…！",
+    "french": "C'est donc ça… le pouvoir de Suzano… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のお[主/ぬし]は　まだ[力不足/ちからふそく]…\n[修行/しゅぎょう]を[積/つ]んで　[出直/でなお]すのじゃ。",
+    "french": "Pour l'instant, tu n'es pas encore assez fort…\nEntraîne-toi et reviens.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_1830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カーーーーーーーッ！！！",
+    "french": "Haaaaaaaaaa !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うおおぉ！？　なんだよ　おばば！",
+    "french": "Wouah ?! Qu'est-ce qui te prend, Mamie ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "キタキタキターーーー！！\n[思/おも]い[出/だ]したわい！！",
+    "french": "Ça y est, ça y est, ça y est !!\nJe m'en souviens !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]モノマネキン[C]じゃ！！",
+    "french": "C'est [CG2]Humainequin[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[有星家/ありほしけ]に[伝/つた]わる　スペシャルな[修行/しゅぎょう]には\nモノマネキンが[必要/ひつよう]なんじゃ！",
+    "french": "Pour l'entraînement spécial transmis dans la famille Arihoshi,\nil faut Humainequin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おお！ じゃあ[CG2]モノマネキン[C]を\n[CR2]メインメンバーに[入/い]れて[C]　[連/つ]れてくればいいんだな！",
+    "french": "Oh ! Alors il faut mettre [CG2]Humainequin[C]\n[CR2]dans l'équipe principale[C] et l'amener !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そうだよ！　さあ　グズグズするんじゃない！\n[時間/じかん]は　[待/ま]っちゃくれないよ！",
+    "french": "Exactement ! Allez, ne traîne pas !\nLe temps n'attend personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "って　おばば　キャラ[変/か]わってない！？\n[妖薬/ようやく]シャッキリンで　シャキッとしすぎたのか！？",
+    "french": "Mamie, t'as changé de personnalité, non ?!\nLe Yo-lixir de raison t'a trop requinquée ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "４５[秒/びょう]で　したくしなァ！",
+    "french": "Prépare-toi en 45 secondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_2100.cfg.bin",
+        8
+      ]
+    ]
+  }
+]

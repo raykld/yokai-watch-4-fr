@@ -1,0 +1,890 @@
+[
+  {
+    "source": "たまったＧＰと　[景品/けいひん]を[交換/こうかん]したいときは\n[受付横/うけつけよこ]の[CR2]『[怪/かい][品/ひん][交換/こうかん]』[C]で　[CG2]ドンヨリーヌ[C]に[頼/たの]むといい。",
+    "french": "Pour échanger tes PS contre des prix, va au [CR2]« Échange d'objets »[C]\nà côté de l'accueil et adresse-toi à [CG2]Dismarelda[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        534
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[力士/りきし]たちが　[相撲/すもう]バトルで[戦/たたか]うエリアは\n[普段/ふだん]のバトルよりも[狭/せま]い[CR2]『[土俵/どひょう]』の[上/うえ][C]となる。",
+    "french": "Les lutteurs combattent sur une zone plus petite\nque d'habitude : [CR2]sur le ring[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        550
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして　[相撲/すもう]バトルでは　いつも[通/どお]りに\n[相手/あいて]のＨＰをゼロにして　[倒/たお]せばいいわけじゃない。",
+    "french": "Et dans un combat de sumo, il ne suffit pas\nde faire tomber les PV de l'adversaire à zéro.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        551
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CR2][土俵/どひょう]の[外/そと]に[落/お]として[C]　はじめて[倒/たお]したことになるんだ。\nやっぱり　そこは『[大相撲/おおずもう]』だからな！！",
+    "french": "C'est seulement en le [CR2]sortant du ring[C] que tu le bats.\nAprès tout, ce sont des « Tournois Sumo » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        552
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして　[相手/あいて]のメンバー[全員/ぜんいん]を[土俵/どひょう]の[外/そと]に[落/お]とせたら\nその[取組/とりくみ]に[勝利/しょうり]！　[CR2]『[白星/しろぼし]』[C]がつくってワケだな。",
+    "french": "Et si tu sors du ring tous les membres adverses,\ntu gagnes le combat ! Tu obtiens une [CR2]« étoile blanche »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        553
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "もちろん　[味方/みかた]のメンバー[全員/ぜんいん]が[土俵/どひょう]から[落/お]とされたら\nその[取組/とりくみ]には[敗北/はいぼく]して　[CR2]『[黒星/くろぼし]』[C]がつくぞ。",
+    "french": "Bien sûr, si tous tes membres sont sortis du ring,\ntu perds le combat et tu obtiens une [CR2]« étoile noire »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        554
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして[妖怪大相撲/ようかいおおずもう]では　[土俵/どひょう]の[外/そと]に[落/お]とされると\n[CR2][復活/ふっかつ]することはできない[C]！　[絶対/ぜったい]に[気/き]を[抜/ぬ]くなよ！！",
+    "french": "Et aux Tournois Sumo, si tu es sorti du ring,\ntu [CR2]ne peux pas revenir[C] ! Ne baisse jamais ta garde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        555
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[土俵/どひょう]の[外/そと]に　ぶっとばせ！！",
+    "french": "Expulse-le hors du ring !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        556
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大相撲/おおずもう]では　いかに[土俵/どひょう]の[外/そと]に[落/お]とすかの[勝負/しょうぶ]となる。\nそこで　まず[重要/じゅうよう]になるのが[CR2]『ノックバック』[C]だ。",
+    "french": "Au sumo, tout se joue sur ta façon de sortir l'adversaire du ring.\nLe premier point essentiel, c'est le [CR2]« recul »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        557
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[土俵/どひょう]の[上/うえ]で[攻撃/こうげき]を[受/う]けると　ズサーッ！と[後/うし]ろに\nノックバックし　[CR2][土俵/どひょう]の[外/そと]に[落/お]とせる[C][場合/ばあい]があるのだ！",
+    "french": "Quand on reçoit une attaque sur le ring, on recule d'un coup,\net on peut parfois être [CR2]sorti du ring[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        558
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ただし　ノックバックで[土俵/どひょう]の[外/そと]に[落/お]とそうとしても\n[残/のこ]りＨＰが[多/おお]ければ　[CR2][土俵際/どひょうぎわ]で[踏/ふ]みとどまる[C]ぞ！",
+    "french": "Mais même avec un recul, si l'adversaire a encore beaucoup de PV,\nil [CR2]résiste au bord du ring[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        559
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "また　[相撲/すもう]バトルで　[何度/なんど]も[相手/あいて]を[攻撃/こうげき]すると\n[耐/た]えきれずに[CR2]『ふらふら[状態/じょうたい]』[C]になることがある。",
+    "french": "Et si tu attaques souvent l'adversaire pendant un combat de sumo,\nil peut finir [CR2]« étourdi »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        560
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ふらふら[状態/じょうたい]の[相手/あいて]に　[CR2]さらに[攻撃/こうげき]を[当/あ]てる[C]と\nズバコーン！と[CR2]ぶっとばし[C]　[外/そと]に[落/お]としやすくなるぞ！",
+    "french": "Si tu [CR2]attaques encore[C] un adversaire étourdi,\ntu l'[CR2]expulses[C] d'un coup, et il sort plus facilement !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        561
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ふらふら[状態/じょうたい]は　[CR2]ニガテ[属性/ぞくせい][C]の[攻撃/こうげき]だと[発生/はっせい]しやすい。\nさらに　[CR2]ＨＰをゼロにする[C]と[確実/かくじつ]に[発生/はっせい]するのだ！",
+    "french": "L'étourdissement survient facilement avec un [CR2]élément faible[C].\nEt si tu fais [CR2]tomber ses PV à zéro[C], il survient à coup sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        562
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＨＰをゼロにしても　ふらふら[状態/じょうたい]で[攻撃/こうげき]を[当/あ]てずに\n[一定時間/いっていじかん]が[経/た]つと[回復/かいふく]するぞ…！　チャンスは[逃/のが]すな！",
+    "french": "Même à zéro PV, si tu ne frappes pas l'adversaire étourdi,\nil récupère au bout d'un moment… ! Ne rate pas ta chance !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        563
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『ノックバック』で[攻/せ]めつつ『ぶっとばし』を[狙/ねら]う…！\nそれが　[相撲/すもう]バトルの[戦/たたか]い[方/かた]なのだ…！！",
+    "french": "Attaquer avec le « recul » et viser l'« expulsion »… !\nVoilà comment on combat au sumo… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        564
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どすこいゲージで　[戦況/せんきょう]チェック！",
+    "french": "Vérifie la situation avec la jauge DoSKOI !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        565
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[相撲/すもう]バトルで[戦/たたか]っているあいだは　[画面/がめん]の[上部/じょうぶ]に\n[常/つね]に[CR2]『どすこいゲージ』[C]が[表示/ひょうじ]されている。",
+    "french": "Pendant un combat de sumo, la [CR2]« jauge DoSKOI »[C]\nest toujours affichée en haut de l'écran.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        566
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どすこいゲージは　[相撲/すもう]バトルの[戦況/せんきょう]を[表/あらわ]している。\n[味方/みかた]と[相手/あいて]の　[CR2]どちらが[優勢/ゆうせい]かが[一目/ひとめ]で[分/わ]かる[C]ぞ！",
+    "french": "La jauge DoSKOI montre la situation du combat de sumo.\nTu vois [CR2]d'un coup d'œil qui a l'avantage[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        567
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どすこいゲージは　[土俵/どひょう]に[残/のこ]った[力士/りきし]の[数/かず]や[残/のこ]りＨＰで\n[刻々/こくこく]と[変化/へんか]していく！　しっかりとチェックしろよ！",
+    "french": "La jauge DoSKOI change sans cesse selon le nombre\nde lutteurs restés sur le ring et leurs PV. Surveille-la bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        568
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]たちだけで　ぷらぷらバスターズ！",
+    "french": "Les Blasters Baladeurs, rien qu'avec tes Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        569
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[地獄/じごく]のバスターズゲートから『ぷら』っと[世界/せかい]を[超/こ]え\n『ぷら』っと[出動/しゅつどう]…　それが[CR2]ぷらぷらバスターズ[C]だ！！",
+    "french": "Depuis la Porte des Blasters des Enfers, on se balade d'un monde à l'autre\npour partir en mission… ce sont les [CR2]Blasters Baladeurs[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        570
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バスターズは　[妖怪/ようかい]たちだけの[特別/とくべつ]なミッション！\n[CR2][妖怪/ようかい]４[体/たい]までのメンバー[C]で　[出動/しゅつどう]することになるぞ。",
+    "french": "Les Blasters, ce sont des missions spéciales pour les Yo-kai !\nTu pars avec une [CR2]équipe de 4 Yo-kai maximum[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        571
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "つまり　[人間/にんげん]の[CR2]ウォッチャーとは[一緒/いっしょ]に[出動/しゅつどう]できない[C]！\n[彼/かれ]らには　ミッションで『[別/べつ]の[活躍/かつやく]』をしてもらうぞ！",
+    "french": "Autrement dit, tu [CR2]ne peux pas partir avec les Watcheurs[C] humains !\nEux auront un « autre rôle » pendant les missions !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        572
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そしてバスターズでは　お[前/まえ]らはヒヨッコ[同然/どうぜん]！\n[普段/ふだん]のバトルでの[強/つよ]さなんざ　[通用/つうよう]しない！！",
+    "french": "Et chez les Blasters, vous êtes tous des débutants !\nVotre force habituelle en combat ne compte pas ici !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        573
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バスターズでの[強/つよ]さは[CR2]『バスターズレベル』[C]となる！　\n[妖怪/ようかい]たち[全員/ぜんいん]　[Ｂ/バスターズ]レベル１から[鍛/きた]え[直/なお]しだ！！",
+    "french": "Chez les Blasters, la force, c'est le [CR2]« niveau Blasters »[C] !\nTous les Yo-kai repartent du niveau Blasters 1 !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        574
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[地獄/じごく]の[底/そこ]から　ぷらぷらバスターズ[出動/しゅつどう]だ！！\nいくぞお[前/まえ]ら！　[ＧＯ/ゴー]！　バスターズ！！",
+    "french": "Depuis le fond des Enfers, les Blasters Baladeurs partent en mission !!\nAllez, vous autres ! GO ! Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        575
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CR2]ミッションに[出動/しゅつどう][C]するときは　バスターズ[地獄基地/じごくきち]で\nこのオレ　[CG2]ブリー[隊長/たいちょう][C]に[声/こえ]をかけてくれ！",
+    "french": "Pour [CR2]partir en mission[C], viens me parler,\nà moi, le [CG2]Coach Antonic[C], à la base des Blasters aux Enfers !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        577
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "リストから　ミッションを[選/えら]んで[CR2]『[出動/しゅつどう]！！』[C]だ！\n<CMD_BUSTERS_READY>を[押/お]すだけでもいい！　どうだカンタンだろう！？",
+    "french": "Choisis une mission dans la liste, puis [CR2]« En mission !! »[C] !\nTu peux aussi juste appuyer sur <CMD_BUSTERS_READY> ! Facile, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        578
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[出動待機/しゅつどうたいき]の[画面/がめん]では　[CR2]メンバー[変更/へんこう]など[C]もできる。\nミッションを[選/えら]んだ[後/あと]でも　あわてるんじゃないぞ！",
+    "french": "Sur l'écran d'attente, tu peux aussi [CR2]changer les membres[C], etc.\nMême après avoir choisi une mission, pas de panique !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        579
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ただし　[出動待機/しゅつどうたいき]では　[魂/こん]カツアプリでの[CR2][妖怪/ようかい]の[紹介/しょうかい]や\nそうび[作成/さくせい]などはできない[C]！　そこはガマンしてくれ！",
+    "french": "Mais pendant l'attente, tu [CR2]ne peux pas présenter de Yo-kai ni créer d'équipement\navec l'application des âmes[C] ! Il faudra patienter !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        580
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミッションから[帰還/きかん]すると　この[出動待機/しゅつどうたいき]に[戻/もど]るぞ。\n<CMD_FUNC4>を[押/お]して　[CR2][次/つぎ]に[出動/しゅつどう]するミッション[C]を[選/えら]んでくれ！",
+    "french": "En revenant de mission, tu retournes à cet écran d'attente.\nAppuie sur <CMD_FUNC4> pour choisir la [CR2]prochaine mission[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        581
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そして　ミッションをクリアしていけば\nお[前/まえ]らの[CR2]『バスターズランク』[C]がアップする！",
+    "french": "Et plus tu termines de missions,\nplus ton [CR2]« rang Blasters »[C] augmente !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        582
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バスターズランクを　ガンガン[上/あ]げていけば\n[選/えら]べるミッションも　ドンドン[増/ふ]えていくぞ！！",
+    "french": "En faisant grimper ton rang Blasters,\ntu pourras choisir de plus en plus de missions !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        583
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[低/てい]ランクのうちは　[CR2]メインミッションをクリアしないと\n[上/あ]がっていかない[C]ぞ！　[着実/ちゃくじつ]にクリアしていけよ！",
+    "french": "Tant que ton rang est bas, il [CR2]n'augmente qu'en terminant\nles missions principales[C] ! Termine-les une par une !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        584
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミッションに[出動/しゅつどう]する　[CR2]メンバーを[編成/へんせい][C]したいときは\nこの[私/わたし]　[CG2]ホノボーノ[C]の[出番/でばん]だボーノ！",
+    "french": "Pour [CR2]former l'équipe[C] qui part en mission,\nc'est moi, [CG2]Jojojoyeux[C], qu'il te faut, bono !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        586
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[出動/しゅつどう]する[CR2][妖怪/ようかい]を[最大/さいだい]４[体/たい][C]まで　[選/えら]べるボーノ。\n[CR2]ウォッチャーは[入/い]れられない[C]から　[注意/ちゅうい]だボーノ！",
+    "french": "Tu peux choisir [CR2]jusqu'à 4 Yo-kai[C] pour la mission, bono.\nAttention, [CR2]les Watcheurs ne peuvent pas en faire partie[C], bono !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        587
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それと　[妖怪/ようかい]のわざは　バスターズでは\n[CR2][効果/こうか]が[変/か]わる[場合/ばあい]もある[C]から　よーく[見/み]るボーノ。",
+    "french": "Et chez les Blasters, les techniques des Yo-kai\n[CR2]peuvent avoir un effet différent[C], alors regarde bien, bono.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        588
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ここでは　メンバー[編成/へんせい]といっしょに\n[CR2]メンバーのそうび[C]も　[変/か]えられるボーノ。",
+    "french": "Ici, en plus de former l'équipe,\ntu peux changer l'[CR2]équipement des membres[C], bono.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        589
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]にそうびさせる　[武器/ぶき]や[防具/ぼうぐ]は\n[CR2]いつものバトルと[同/おな]じモノ[C]でいいボーノ！",
+    "french": "Les armes et protections des Yo-kai\npeuvent être [CR2]les mêmes qu'en combat normal[C], bono !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        590
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]の[編成/へんせい]と　そうびを　じっくり[選/えら]んで\n[万全/ばんぜん]のメンバーで　ミッションに[挑戦/ちょうせん]するボーノ！",
+    "french": "Choisis bien ton équipe et son équipement,\net lance-toi dans la mission avec une équipe parfaite, bono !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        591
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼玉/おにだま]でバスターズレベルを[上/あ]げよう！",
+    "french": "Monte ton niveau Blasters avec des Orboss !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        592
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CR2]バスターズレベル[C]を[上/あ]げて　[妖怪/ようかい]を[成長/せいちょう]させたいときは\nこの[CG2]ばくそくコーチ[C]が　[特訓/とっくん]してやるぜ！",
+    "french": "Si tu veux monter ton [CR2]niveau Blasters[C] pour faire progresser tes Yo-kai,\nmoi, le [CG2]coach Vito[C], je vais les entraîner !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        593
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ただし　[特訓/とっくん]でバスターズレベルを[上/あ]げるには\nミッションで[手/て]に[入/はい]る　[CR2][鬼玉/おにだま]が[必要/ひつよう][C]だ！",
+    "french": "Mais pour monter le niveau Blasters à l'entraînement,\nil te faut des [CR2]Orboss, qu'on obtient en mission[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        594
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[妖怪/ようかい]を[選/えら]んで<CMD_ENTER>を[押/お]せば　[鬼玉/おにだま]を[使/つか]って[CR2][経験値/けいけんち]ゲット[C]！\nもちろん　[経験値/けいけんち]がたまればレベルアップだ！！",
+    "french": "Choisis un Yo-kai et appuie sur <CMD_ENTER> pour utiliser des Orboss et [CR2]gagner de l'expérience[C] !\nBien sûr, avec assez d'expérience, il monte de niveau !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        595
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<CMD_ENTER>を[押/お]し[続/つづ]ければ　[CR2][一気/いっき]にレベルアップ[C]もできるぜ！\nオレとの[猛特訓/もうとっくん]に　ついてこられるかー！？",
+    "french": "Si tu maintiens <CMD_ENTER>, tu peux [CR2]monter plusieurs niveaux d'un coup[C] !\nTu arriveras à suivre mon entraînement intensif ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        596
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼玉/おにだま]でいろんなアイテムを[買/か]おう！",
+    "french": "Achète toutes sortes d'objets avec des Orboss !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        597
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CG2]ジミー[C]なボクの　ジミーなお[店/みせ][CR2]『ジミーショップ』[C]が\nこの[地獄基地/じごくきち]にも　ジミーに[出張/しゅっちょう]してきたよ…。",
+    "french": "Ma discrète boutique, la [CR2]« Boutique de Marcognito »[C], tenue par [CG2]Marcognito[C],\nest discrètement venue s'installer dans cette base des Enfers…",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        598
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "このジミーショップでは　[CR2][鬼玉/おにだま]を[使/つか]って[C]\nいろんなアイテムを　[買/か]うことができるんだよ。",
+    "french": "Dans cette boutique, tu peux [CR2]utiliser des Orboss[C]\npour acheter toutes sortes d'objets.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        599
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "でんじん[親方/おやかた]が[作/つく]ってくれたり\nさがしてきてくれた　[変/か]わった[武器/ぶき]も[売/う]ってるよ…。",
+    "french": "Je vends aussi des armes bizarres\nfabriquées ou dénichées par Émettor…",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        600
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[売/う]ってるそうびは　[魂/こん]カツの[CR2]『そうびカスタム』[C]で\nもっと　[強化/きょうか]できるかもしれないよ。",
+    "french": "L'équipement vendu peut sans doute être encore amélioré\navec la [CR2]« personnalisation »[C] de la boutique des âmes.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        601
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あと　[CG2][鬼/おに]の[玉子/たまご][C]ってアイテムを　[持/も]ってきてくれたら\n[買/か]い[取/と]って　[CR2][鬼玉/おにだま]と[交換/こうかん][C]してあげるから　よろしくね…。",
+    "french": "Et si tu m'apportes des objets appelés [CG2]Œufs oni[C],\nje te les rachète et je les [CR2]échange contre des Orboss[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        602
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "この[地獄基地/じごくきち]では　[特別/とくべつ]な[妖怪/ようかい]やアイテムが[出/で]る\nガシャマシン[CR2]『[鬼/おに]ガシャ』[C]をまわせるぞ！",
+    "french": "Dans cette base des Enfers, tu peux tourner le [CR2]« Bingo-kai Oni »[C],\nqui donne des Yo-kai et des objets spéciaux !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        604
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[基地/きち]を[作/つく]る[前/まえ]から　ココに[捨/す]てられてたみたいでなぁ。\nササッと[修理/しゅうり]しておいたってワケだ！　ガッハッハ！！",
+    "french": "On dirait qu'il avait été abandonné ici avant qu'on construise la base.\nJe l'ai vite réparé ! Gwahaha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        605
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼/おに]ガシャをまわすには　[普通/ふつう]のコインじゃなく\n[専用/せんよう]の　[CG2][鬼/おに]ガシャコイン[C]が[必要/ひつよう]となるぞ！",
+    "french": "Pour tourner le Bingo-kai Oni, il ne faut pas des pièces normales,\nmais des [CG2]Pièces oni[C] spéciales !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        606
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ただし　[鬼/おに]ガシャは[CR2]１[日/にち]に[何回/なんかい]もまわせる[C]！\n[鬼/おに]ガシャコインを[集/あつ]めて　まわしまくってくれ！",
+    "french": "Par contre, le Bingo-kai Oni [CR2]peut être tourné plusieurs fois par jour[C] !\nRassemble des Pièces oni et tourne-le à volonté !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        607
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CR2][通信機能/つうしんきのう][C]を[使/つか]えば　ともだち４[人/にん]まで[協力/きょうりょく]して\nバスターズができるの。　[CR2]マルチプレイ[C]ってやつね。",
+    "french": "Avec la [CR2]fonction de communication[C], tu peux faire\nles Blasters avec jusqu'à 4 amis. C'est le [CR2]multijoueur[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        609
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[隊長/たいちょう]に[話/はな]しかけたあと[CR2]『[遠/とお]くの[人/ひと]と[出動/しゅつどう]』[C]を[選/えら]べば\n[離/はな]れた[場所/ばしょ]のヒトと　いっしょにプレイできるから。",
+    "french": "Après avoir parlé au coach, choisis [CR2]« Partir avec des joueurs éloignés »[C]\npour jouer avec des gens qui sont loin.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        610
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いっしょにプレイしたあと　フレンドになりたいなら\n[CR2][本体/ほんたい]からフレンド[登録/とうろく][C]しておいてね。",
+    "french": "Si tu veux devenir ami avec quelqu'un après avoir joué ensemble,\n[CR2]enregistre-le comme ami depuis la console[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        611
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[CR2]『[近/ちか]くの[人/ひと]と[出動/しゅつどう]』[C]は　ローカル[通信/つうしん]で\n[近/ちか]くに[集/あつ]まったヒトと　[誰/だれ]とでもプレイできちゃうの。",
+    "french": "[CR2]« Partir avec des joueurs proches »[C] te permet de jouer\nen local avec n'importe qui à proximité.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        612
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "えっ…　メンバーがそんなに[集/あつ]まんない…？\nまあ　そんなヒトには　[CR2]おとも[妖怪/ようかい][C]がついてくるから。",
+    "french": "Hein… tu n'arrives pas à réunir assez de membres… ?\nBah, dans ce cas, des [CR2]Yo-kai compagnons[C] t'accompagnent.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        613
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[２人/ふたり]でプレイするときは　[２人/ふたり]の[CR2]おともが１[体/たい]ずつ[C]。\n３[人/にん]なら　[CR2]リーダーのおとも１[体/たい][C]が　ついてくるの。",
+    "french": "À 2 joueurs, chacun a [CR2]un compagnon[C].\nÀ 3, c'est [CR2]le compagnon du chef[C] qui vous accompagne.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        614
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おとも[妖怪/ようかい]は　[自分/じぶん]の[CR2]バスターズメンバーの２[番目/ばんめ][C]が\n[自動/じどう]で[選/えら]ばれるから　しっかり[覚/おぼ]えといて。",
+    "french": "Le Yo-kai compagnon est choisi automatiquement :\nc'est le [CR2]2e membre de ton équipe Blasters[C]. Retiens-le bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        615
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "マルチプレイのメンバーを　[募集/ぼしゅう]するときには\nまず　いっしょに[CR2][行/い]きたいミッション[C]を　[選/えら]んでね。",
+    "french": "Pour recruter des membres en multijoueur,\nchoisis d'abord la [CR2]mission que tu veux faire ensemble[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        616
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "『[遠/とお]くの[人/ひと]と[出動/しゅつどう]』で　メンバー[募集/ぼしゅう]するときには\n[CR2][募集条件/ぼしゅうじょうけん][C]で　フレンドのみにしたりランクも[選/えら]べるの。",
+    "french": "Quand tu recrutes avec « Partir avec des joueurs éloignés »,\nles [CR2]conditions de recrutement[C] permettent de limiter aux amis ou de choisir le rang.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        617
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[他/ほか]の[人/ひと]のメンバー[募集/ぼしゅう]に　[入/はい]りたいときには\n[CR2]『ぼしゅうリスト』[C]にのってる[募集/ぼしゅう]に　[参加/さんか]してみて。",
+    "french": "Si tu veux rejoindre le recrutement de quelqu'un d'autre,\nparticipe à un recrutement de la [CR2]« liste de recrutement »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        618
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "<CMD_FUNC4>を[押/お]せば　[CR2][検索条件/けんさくじょうけん][C]も[選/えら]べちゃうから\n[行/い]きたいミッションやランクをしぼって　[検索/けんさく]してね。",
+    "french": "Appuie sur <CMD_FUNC4> pour choisir des [CR2]critères de recherche[C],\net trouve les missions et les rangs que tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        619
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そうそう　[募集条件/ぼしゅうじょうけん]や[検索条件/けんさくじょうけん]の[画面/がめん]では\n<CMD_BUSTERS_COND_ENTER>を[押/お]せばすぐにさがせるから　[便利/べんり]に[使/つか]ってみてね。",
+    "french": "Sur les écrans de conditions et de critères de recherche,\nappuie sur <CMD_BUSTERS_COND_ENTER> pour chercher tout de suite. C'est pratique !",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        620
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あと　すでにミッションに[出動/しゅつどう]したチームには\n[CR2][参加/さんか]できなくなる[C]から　さっさと[選/えら]びなさいよ？",
+    "french": "Et tu [CR2]ne peux plus rejoindre[C] une équipe déjà partie en mission,\nalors choisis vite, d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        621
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "フレンドになっておいたら　[一度/いちど][解散/かいさん]したあとでも\nまたいっしょに　プレイしやすくなるからね。",
+    "french": "Si vous êtes amis, ce sera plus facile\nde rejouer ensemble même après vous être séparés.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        622
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "みんなと[協力/きょうりょく]して　ミッションをこなしていくには\nやっぱり　コミュニケーションが[大事/だいじ]でしょ？",
+    "french": "Pour réussir les missions ensemble,\nla communication, c'est important, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        624
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[出動前/しゅつどうまえ]やミッション[中/ちゅう]に　<CMD_FUNC2>を[押/お]せば\n[CR2]『チャット』[C]で　いろんなコトを[伝/つた]えられるの。",
+    "french": "Avant le départ ou pendant la mission, appuie sur <CMD_FUNC2>\npour faire passer plein de messages avec le [CR2]« Chat »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        625
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ただ　[CR2][決/き]められたセリフ[C]しか　しゃべれないけどね。\n[自由/じゆう]にさせたら　あんたたち[変/へん]なコトしゃべるでしょ？",
+    "french": "Mais tu ne peux dire que des [CR2]phrases prédéfinies[C].\nSi on vous laissait libres, vous diriez des bêtises, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        626
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "あと　ミッション[中/ちゅう]にチャットしてるあいだは\n[CR2][戦/たたか]えなくなる[C]から　おしゃべりに[夢中/むちゅう]にならないでね。",
+    "french": "Et pendant que tu chattes en mission,\ntu [CR2]ne peux pas combattre[C], alors ne te laisse pas distraire.",
+    "review": "manual",
+    "locations": [
+      [
+        "help_list_text.cfg.bin",
+        627
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

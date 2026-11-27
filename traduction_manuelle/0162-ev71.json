@@ -1,0 +1,530 @@
+[
+  {
+    "source": "おっ　<NAME_SHIN_8888>じゃないか。\nん？　なんでこんなトコにいるのかって？",
+    "french": "Oh, <NAME_SHIN_8888>.\nHm ? Pourquoi je suis ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[妖怪探偵団/ようかいたんていだん]じゃないか。\nん？　なんでこんなトコにいるのかって？",
+    "french": "Oh, les détectives Yo-kai.\nHm ? Pourquoi je suis ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレも　お[前/まえ]たちがバスターズを[始/はじ]めたっていう\n[釜/かま]ゆで[地獄/じごく]ってのを　[見/み]てみたくなってな。",
+    "french": "Moi aussi, j'avais envie de voir ce Fou'r-naiz\noù vous avez commencé les Blasters.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…ははっ　[本当/ほんとう]は　[礼/れい]を[言/い]いにきたのさ。\n『もうひとつの[心/こころ]』を[解放/かいほう]してくれた　お[前/まえ]たちに。",
+    "french": "… Ha ha, en vérité, je suis venu vous remercier.\nVous avez libéré « l'autre cœur ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そしてお[前/まえ]たちには　[伝/つた]えておきたいんだ。\nオレたち　[閻魔/えんま]の[一族/いちぞく]についてな…。",
+    "french": "Et je tiens à vous parler\nde notre famille, le clan d'Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まずは　オレと『[紫炎/しえん]』の[真実/しんじつ]について[話/はな]そうか。\nちょっとばかり[長/なが]くなるが　[聞/き]いてもらえるか？<TALK_SEL6510/0/1>",
+    "french": "D'abord, laissez-moi vous dire la vérité sur moi et « Lux ».\nCe sera un peu long, vous voulez bien m'écouter ?<TALK_SEL6510/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]のおかげで　[紫炎/しえん]の[魂/たましい]は[救/すく]われた。\nお[前/まえ]たちには　[伝/つた]えておかなきゃいけないことがある。",
+    "french": "Grâce aux détectives Yo-kai, l'âme de Lux a été sauvée.\nIl y a des choses que je dois vous dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]と　オレたち[閻魔/えんま]の[一族/いちぞく]についての[真実/しんじつ]…。\n[長/なが]くなるかもしれないが　[聞/き]いてもらえるか？<TALK_SEL6520/0/1>",
+    "french": "La vérité sur Lux et sur notre famille, le clan d'Enma…\nCe sera peut-être long, vous voulez bien m'écouter ?<TALK_SEL6520/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]と　オレたち[閻魔/えんま]の[一族/いちぞく]についての[真実/しんじつ]…。\n[長/なが]くなるかもしれないが　[聞/き]いてもらえるか？<TALK_SEL6530/0/3>",
+    "french": "La vérité sur Lux et sur notre famille, le clan d'Enma…\nCe sera peut-être long, vous voulez bien m'écouter ?<TALK_SEL6530/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]と　オレたち[閻魔/えんま]の[一族/いちぞく]についての[真実/しんじつ]…。\n[長/なが]くなるかもしれないが　[聞/き]いてもらえるか？<TALK_SEL6540/0/3>",
+    "french": "La vérité sur Lux et sur notre famille, le clan d'Enma…\nCe sera peut-être long, vous voulez bien m'écouter ?<TALK_SEL6540/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]は…　お[前/まえ]たちも[知/し]っての[通/とお]り\nかつて　この[時代/じだい]で[敗/やぶ]れ　[空亡/そらなき]に[取/と]り[込/こ]まれた。",
+    "french": "Lux… comme vous le savez,\na été vaincu jadis à cette époque, puis absorbé par Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　そのときに…\n[紫炎/しえん]の[心/こころ]は『２つ』に[分/わ]かれたんだ。",
+    "french": "En fait, à ce moment-là…\nle cœur de Lux s'est scindé en « deux ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そのひとつ…　[紫炎/しえん]の『[良/よ]き[心/こころ]』は　イツキと[融合/ゆうごう]し\n[夜叉/やしゃ]エンマとなり…　[王/おう]としての[本当/ほんとう]の[強/つよ]さを[知/し]った。",
+    "french": "L'un d'eux… le « bon cœur » de Lux a fusionné avec Daniel,\nest devenu Enma Yaksha… et a découvert la vraie force d'un roi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そう　お[前/まえ]たち[妖怪探偵団/ようかいたんていだん]のおかげでな。\nその[後/ご]　オレはこうして　[生/う]まれ[変/か]わることができた。",
+    "french": "Oui, grâce à vous, les détectives Yo-kai.\nEnsuite, j'ai pu renaître sous cette forme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そして　オレは[閻魔大王/えんまだいおう]の[孫/まご]として[育/そだ]てられた。\n[煌/きら]めく[炎/ほのお]を[宿/やど]す[者/もの]…『[煌炎/こうえん]』という[名/な]を[与/あた]えられて。",
+    "french": "Puis j'ai été élevé comme le petit-fils du grand roi Enma.\nCelui qui porte une flamme scintillante… On m'a donné le nom de « Flamboyant ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[一方/いっぽう]　もうひとつの…　[紫炎/しえん]の『[悪/あ]しき[心/こころ]』は\n[別/べつ]の[生/う]まれ[変/か]わりの[輪/わ]に　[取/と]り[込/こ]まれたんだ。",
+    "french": "De son côté, l'autre… le « mauvais cœur » de Lux\na été entraîné dans un autre cycle de réincarnation.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だが　[紫炎/しえん]の[存在/そんざい]は『[影歴史/かげれきし]』という[禁呪/きんじゅ]で\n[永/なが]らく[封/ふう]じられ　その[魂/たましい]も[眠/ねむ]りつづけていた。",
+    "french": "Mais l'existence de Lux avait été scellée longtemps\npar un sort interdit, « l'Histoire de l'Ombre », et son âme dormait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "その　[眠/ねむ]りし[紫炎/しえん]の[魂/たましい]がよみがえり　[地獄/じごく]をさまよい…\nこうして　お[前/まえ]たちが[救/すく]ってくれたのさ。",
+    "french": "Cette âme endormie de Lux s'est réveillée, a erré en Enfer…\net c'est ainsi que vous l'avez sauvée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "とはいえ…　まさか[紫炎/しえん]の『[悪/あ]しき[心/こころ]』すら\n『ともだち』にするなんてな。",
+    "french": "Cela dit… je n'aurais jamais cru que même le « mauvais cœur »\nde Lux deviendrait votre « ami ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　さすがは　オレやカイラが[見込/みこ]んだ\n[伝説/でんせつ]のウォッチ[使/つか]いってワケだ。",
+    "french": "Hé… Vous êtes bien les Maîtres légendaires de la Yo-kai Watch\nsur qui Ananta et moi avons misé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔/えんま]の[一族/いちぞく]　ミカド[族/ぞく]には　いくつかの[秘術/ひじゅつ]がある。\n『[影歴史/かげれきし]』とは　その[秘術/ひじゅつ]のひとつだ。",
+    "french": "Le clan Mikado, la famille d'Enma, possède plusieurs arts secrets.\n« L'Histoire de l'Ombre » en fait partie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "『[影歴史/かげれきし]』の[術/じゅつ]は　[唱/とな]えられた[者/もの]の[存在/そんざい]を\n[妖怪/ようかい]たちの　あらゆる[歴史/れきし]と[記憶/きおく]から[消/け]し[去/さ]る[禁呪/きんじゅ]…。",
+    "french": "Le sort de « l'Histoire de l'Ombre » est un sort interdit qui efface\nl'existence de sa cible de toute l'histoire et la mémoire des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "いわば　[歴史/れきし]の『シャドウサイド』に[封/ふう]じ[込/こ]めて\n「なかったことにする」っていう　とんでもない[術/じゅつ]さ。",
+    "french": "En somme, il l'enferme dans la « face Crépuscule » de l'histoire\npour « faire comme si elle n'avait jamais existé ». Un sort terrible.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ミカド[族/ぞく]でありながら　[大罪/たいざい]を[犯/おか]した[紫炎/しえん]は…\nこの『[影歴史/かげれきし]』で　[一度/いちど][存在/そんざい]を[消/け]されていたんだ。",
+    "french": "Lux, qui avait commis un crime grave alors qu'il était du clan Mikado…\navait vu son existence effacée par « l'Histoire de l'Ombre ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　この[秘術/ひじゅつ]によって　オレやぬらりさえも\n[紫炎/しえん]の[存在/そんざい]を　[完全/かんぜん]に[忘/わす]れちまってたのさ。",
+    "french": "En fait, à cause de cet art secret, même Zazel et moi\navions complètement oublié l'existence de Lux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "だが…　あの[空亡/そらなき]が　[歴史/れきし]を[改変/かいへん]しようと[企/たくら]み\nお[前/まえ]たちがそれを[止/と]め…　[歴史/れきし]はさらに[変/か]わった。",
+    "french": "Mais… Mavrilyos a voulu réécrire l'histoire,\nvous l'en avez empêché… et l'histoire a encore changé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "つまり　お[前/まえ]たちの[活躍/かつやく]で『[影歴史/かげれきし]』は[回避/かいひ]され\n[紫炎/しえん]が　[歴史/れきし]から[消/け]されることもなくなったんだ。",
+    "french": "Autrement dit, grâce à vous, « l'Histoire de l'Ombre » a été évitée,\net Lux n'a plus été effacé de l'histoire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "こうして　[紫炎/しえん]についての[記憶/きおく]が[戻/もど]ったあと\nオレはその『もうひとつの[心/こころ]』を　さがしつづけた。",
+    "french": "Après avoir ainsi retrouvé mes souvenirs de Lux,\nj'ai cherché sans relâche cet « autre cœur ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そして…　お[前/まえ]たちのおかげで\nオレたち『[閻魔/えんま]の[子/こ]』は　[再/ふたた]び[巡/めぐ]り[会/あ]うことができた。",
+    "french": "Et… grâce à vous,\nnous, les « enfants d'Enma », avons pu nous retrouver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "またしても　お[前/まえ]たちに[救/すく]われたよ。\n…ありがとな。",
+    "french": "Vous m'avez encore sauvé.\n… Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ミカド[族/ぞく]の[血/ち]を[引/ひ]く[者/もの]…『[閻魔/えんま]の[子/こ]』たちは\nちょっと　[複雑/ふくざつ]な[事情/じじょう]をかかえてることが[多/おお]くてな。",
+    "french": "Ceux qui ont le sang du clan Mikado, les « enfants d'Enma »,\nont souvent des histoires un peu compliquées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ほら　オレも　じいちゃんの[実/じつ]の[孫/まご]じゃないだろ？\nお[前/まえ]たちと　[一部/いちぶ]の[妖怪/ようかい]のみが[知/し]ってる[話/はなし]だけどな。",
+    "french": "Tenez, moi non plus, je ne suis pas le vrai petit-fils de grand-père, non ?\nSeuls vous et quelques Yo-kai le savent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "そして　オレが[閻魔/えんま]の[後継者/こうけいしゃ]とされ　[数/すう][十年/じゅうねん][経/た]った[頃/ころ]…\nオレの[他/ほか]に　[閻魔/えんま]の[血/ち]を[継/つ]ぐ[子/こ]が[生/う]まれてな。",
+    "french": "Puis, quelques dizaines d'années après que j'ai été désigné héritier d'Enma…\nun autre enfant héritier du sang d'Enma est né.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "だが…　オレの[弟/おとうと]ともいえる　そいつの[魂/たましい]には…\n[紫炎/しえん]の『もうひとつの[心/こころ]』が[宿/やど]っていたんだ。",
+    "french": "Mais… l'âme de celui qu'on pourrait appeler mon petit frère…\nabritait « l'autre cœur » de Lux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "そいつは　[紫炎/しえん]の『[悪/あ]しき[心/こころ]』が[目覚/めざ]めぬよう\n[妖魔/ようま]の[力/ちから]を[封/ふう]じられ　[人間界/にんげんかい]へと[送/おく]られた。",
+    "french": "Pour que le « mauvais cœur » de Lux ne s'éveille pas,\non a scellé ses pouvoirs de Yo-kai et on l'a envoyé dans le monde humain.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "そして　[人間/にんげん]として[生/い]きることになったんだ。\n『[影歴史/かげれきし]』で　[紫炎/しえん]の[存在/そんざい]は　[忘/わす]れ[去/さ]られたけどな…。",
+    "french": "Et il a dû vivre comme un humain.\nL'existence de Lux, elle, avait été oubliée par « l'Histoire de l'Ombre »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "だが　その『[影歴史/かげれきし]』の[力/ちから]で[作/つく]られた[閻魔帳/えんまちょう]によって\n[怪事件/かいじけん]が[起/お]き　そいつ[自身/じしん]も[消/け]されてしまった。",
+    "french": "Mais un registre d'Enma créé avec le pouvoir de « l'Histoire de l'Ombre »\na provoqué des incidents étranges, et lui-même a été effacé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "その[事件/じけん]は　<NAME_KETA_8888>の[協力/きょうりょく]で[解決/かいけつ]して\nそいつも　[助/たす]けることができたんだが…",
+    "french": "Cette affaire a été résolue avec l'aide de <NAME_KETA_8888>,\net on a pu le sauver, lui aussi, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　そのときに　[紫炎/しえん]の『[悪/あ]しき[心/こころ]』も\n[眠/ねむ]りから[目覚/めざ]め　[解/と]き[放/はな]たれてしまったんだ。",
+    "french": "En fait, à ce moment-là, le « mauvais cœur » de Lux\ns'est aussi réveillé et a été libéré.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "しかし　お[前/まえ]たちのおかげで　その『[悪/あ]しき[心/こころ]』とすら\n『ともだち』になることができた。",
+    "french": "Mais grâce à vous, même ce « mauvais cœur »\na pu devenir votre « ami ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の[紫炎/しえん]なら　そいつに[戻/もど]ってもいいかもしれないな。\nその[名/な]には　[紫炎/しえん]の[名/な]が[刻/きざ]まれていたのだから。",
+    "french": "Le Lux d'aujourd'hui pourrait peut-être retourner en lui.\nAprès tout, son nom portait déjà celui de Lux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔/えんま]の[一族/いちぞく]　ミカド[族/ぞく]の[象徴/しょうちょう]たる[太陽/たいよう]…\nその[影/かげ]に[眠/ねむ]りし[魔王/まおう]……",
+    "french": "Le soleil, symbole du clan Mikado, la famille d'Enma…\net le roi démon qui dort dans son ombre……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[日影/ひかげ]　[真生/マオ]と。",
+    "french": "Mao Hikage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "ああ　オレたちの[一族/いちぞく]の　[個人的/こじんてき]な[事情/じじょう]だしな。\nもし[興味/きょうみ]があるのなら　また[聞/き]いてくれ。",
+    "french": "Oui, ce sont des affaires de famille, après tout.\nSi ça vous intéresse, redemandez-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1000.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[見/み][上/あ]げてごらん…。<SEL6103/0/1>",
+    "french": "Lève les yeux…<SEL6103/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　[見/み][上/あ]げよう。",
+    "french": "Ah… Levons les yeux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そうか…。",
+    "french": "Je vois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[見/み][上/あ]げたものだ…。",
+    "french": "Quelle vue…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_1200.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

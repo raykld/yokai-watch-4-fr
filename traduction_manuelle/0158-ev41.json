@@ -1,0 +1,574 @@
+[
+  {
+    "source": "ハハッ！　すごいね　キミ！\n[人気/にんき][Ｙ/ワイ]チューバーになること　まちがいナシだ！",
+    "french": "Ha ha ! T'es génial, toi !\nTu vas devenir un Y-Tubeur populaire, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　[願/ねが]い[通/どお]り…\nアリホッシーを　[有名/ゆうめい]にしてあげるよ！",
+    "french": "Alors, comme tu le souhaites…\nje vais rendre Arihossy célèbre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おおっ！？　もしかして[今/いま]までの[流/なが]れって…\nオレが[有名/ゆうめい]になれるか　[試/ため]してたってことか！？",
+    "french": "Ohh ?! Alors tout ce qui s'est passé…\nc'était pour voir si je pouvais devenir célèbre ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "その[通/とお]り！　でもキミが[有名/ゆうめい]になるためには…\nまだまだ[試練/しれん]を[乗/の]りこえないといけないよ！",
+    "french": "Exactement ! Mais pour devenir célèbre…\ntu as encore bien des épreuves à surmonter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…というわけで　[今/いま]から\n[企画合宿/きかくがっしゅく]をやろうじゃないか！",
+    "french": "… Et donc, maintenant,\non va faire un stage de création !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "き…　[企画合宿/きかくがっしゅく]！？　なんだそれ！？",
+    "french": "Un… un stage de création ?! C'est quoi, ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[最高/さいこう]の[動画/どうが]を[作/つく]るため　[泊/と]まりこみで\nずっと[企画/きかく]しようっていう[話/はなし]さ！",
+    "french": "Pour faire la meilleure vidéo possible, on reste dormir sur place\net on prépare des idées non-stop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ]チューバー・アリホッシーを\nプロデュースするのが　[楽/たの]しみだねぇ！",
+    "french": "J'ai hâte de produire\nle Y-Tubeur Arihossy !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　そうだったんだ…！\n[神隠/かみかく]しなんかじゃなかった！",
+    "french": "Ah… C'était donc ça… !\nCe n'étaient pas des disparitions !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[日ノ神/ひのしん]は　[有名/ゆうめい]になりたいっていう[願/ねが]いを\n[叶/かな]えさせようとしてくれただけだったのか！",
+    "french": "Domniscian voulait juste\nexaucer leur souhait de devenir célèbres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そういや…　いなくなった[人/ひと]たちも\nその[企画合宿/きかくがっしゅく]に　[行/い]ってたのか？",
+    "french": "Au fait… Les gens qui ont disparu,\nils étaient partis à ce stage de création ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そうそう！　すごく[盛/も]り[上/あ]がっちゃってさ！\n[思/おも]ったより　[合宿/がっしゅく]が[長/なが]くなったんだよね～！",
+    "french": "Exactement ! L'ambiance était géniale !\nLe stage a duré plus longtemps que prévu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[彼/かれ]らは[今/いま]ごろ　[自分/じぶん]の[家/いえ]に[帰/かえ]って\nそれぞれで　[動画/どうが]を[作/つく]っているはずさ！",
+    "french": "Ils doivent être rentrés chez eux maintenant,\nchacun en train de faire ses vidéos !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[例/たと]えば…　『すっぴんサイド』って[名前/なまえ]の\n[Ｙ/ワイ]チューバーも　その[一人/ひとり]だね。",
+    "french": "Par exemple… le Y-Tubeur qui s'appelle\n« Visage Nu », il en faisait partie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "おやおや…！　[Ｙ/ワイ]チューバーに\nその[方/かた]の　[新着動画/しんちゃくどうが]があがっていますよ！",
+    "french": "Oh, oh… ! Une nouvelle vidéo de cette personne\nvient d'être mise en ligne sur Y-Tube !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うわっ　びっくりした！\nウィスパー　いつの[間/ま]にいたんだよ！",
+    "french": "Waah, tu m'as fait peur !\nWhisper, depuis quand t'es là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "まったく　[失礼/しつれい]ですねぇ。\nずっといましたよぉ～。",
+    "french": "Quelle impolitesse, vraiment.\nJ'étais là depuis le début !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "それより　この『すっぴんサイド』の[動画/どうが]…\n[再生数/さいせいすう]が　とんでもないことになってるでうぃす！",
+    "french": "Mais surtout, la vidéo de ce « Visage Nu »…\nSon nombre de vues est complètement dingue, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ]チューバーの[顔/かお]も\nなんだか　[生/い]き[生/い]きしてますねぇ～！",
+    "french": "Et le Y-Tubeur a l'air\nplein de vie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！　それってやっぱり\n[合宿/がっしゅく]の[効果/こうか]があったってこと…！？",
+    "french": "Quoi ! Alors, ça veut dire\nque le stage a vraiment marché… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ハハハッ　[本人/ほんにん]に[素質/そしつ]があったんだけどね。\nそれが[企画合宿/きかくがっしゅく]で　[引/ひ]き[出/だ]されたんだよ！",
+    "french": "Ha ha ha, il avait du talent, c'est tout.\nLe stage de création l'a juste révélé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[日ノ神/ひのしん]…　だましてるようで[悪/わる]かったけど\n[実/じつ]はオレ　[Ｙ/ワイ]チューバーじゃなくてさ…",
+    "french": "Domniscian… Désolé de t'avoir un peu trompé,\nmais en fait, je ne suis pas Y-Tubeur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ]チューバー[神隠/かみかく]し[事件/じけん]のウワサを\n[調査/ちょうさ]するために　[動画/どうが]を[配信/はいしん]してたんだ。",
+    "french": "Je diffusais une vidéo pour enquêter\nsur la rumeur du Y-Tubeur disparu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なるほど　そういうことだったんだね。\nじゃあ　[企画合宿/きかくがっしゅく]もキャンセルするかな？",
+    "french": "Je vois, c'était donc ça.\nAlors, on annule le stage de création ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ごめんな！　オレ…　いや[妖怪探偵団/ようかいたんていだん]は\n[怪奇案件/かいきあんけん]を　[解決/かいけつ]しないといけないんだ！",
+    "french": "Désolé ! Moi… non, les détectives Yo-kai,\non doit résoudre des affaires étranges !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "そっかそっか～　[残念/ざんねん]だけれど…\nそれが　キミのやりたいことなんだね。",
+    "french": "D'accord, d'accord… C'est dommage,\nmais c'est ce que tu veux faire, hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　オレのアークを[渡/わた]そう！\nその[気/き]になったら　いつでも[声/こえ]をかけてくれ！",
+    "french": "Alors je te donne mon Sésame !\nQuand tu te sentiras prêt, fais-moi signe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "キミは　なかなかの[逸材/いつざい]だからね！\n[喜/よろこ]んで　プロデュースさせてもらうよ！",
+    "french": "T'as un sacré potentiel !\nJe te produirai avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　なんか[照/て]れるなぁ～。\nありがとな　[日ノ神/ひのしん]！",
+    "french": "Hé hé, ça me gêne un peu…\nMerci, Domniscian !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　[無名/むめい]の[Ｙ/ワイ]チューバーを\n[有名/ゆうめい]にするなんて…　すごい[腕前/うでまえ]でうぃす。",
+    "french": "Quand même, rendre célèbre un Y-Tubeur inconnu…\nC'est un sacré talent, yo.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[有名/ゆうめい]になれる[合宿/がっしゅく]って…\n[一体/いったい]　どんな[内容/ないよう]なんですかねぇ～？",
+    "french": "Un stage qui rend célèbre…\nQu'est-ce qu'on peut bien y faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "たしかに　それはちょっと[気/き]になるかも…！\n[恐/おそ]ろしすぎるぜ　[日ノ神/ひのしん]…！",
+    "french": "C'est vrai que ça m'intrigue… !\nIl fait trop peur, ce Domniscian… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[神隠/かみかく]しにあった[Ｙ/ワイ]チューバー？\n…ああ　[知/し]ってる[知/し]ってる！",
+    "french": "Les Y-Tubeurs qui ont disparu ?\n… Ah oui, je connais, je connais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウワサだと　その[人/ひと]たちが[配信/はいしん]した[動画/どうが]には…\n[CR2][何本/なんぼん]も[手/て]の[生/は]えた[男/おとこ][C]が　[映/うつ]りこんでたらしいぜ！",
+    "french": "D'après la rumeur, dans les vidéos qu'ils ont diffusées…\non voyait [CR2]un homme avec plein de bras[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ゾッとするよな…。\nみんなは[CR2]『[千手様/せんじゅさま]』[C]って[呼/よ]んでるみたいだぜ。",
+    "french": "Ça donne froid dans le dos…\nTout le monde l'appelle le [CR2]« seigneur Senju »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いなくなった[Ｙ/ワイ]チューバーね…。\nその[人/ひと]たちの[動画/どうが]なら　[見/み]たことあるわ。",
+    "french": "Les Y-Tubeurs disparus…\nJ'ai déjà vu leurs vidéos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どれも　イマイチな[内容/ないよう]で\n[人気/にんき]がない[人/ひと]たちばっかりだったのよねぇ。",
+    "french": "C'étaient tous des gens pas populaires,\navec des vidéos pas terribles.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そういえば…　みんな\n[CR2][有名/ゆうめい]になりたいって[話/はな]してた[C]わね。",
+    "french": "D'ailleurs… ils disaient tous\n[CR2]qu'ils voulaient devenir célèbres[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[神隠/かみかく]し？　[Ｙ/ワイ]チューブの[動画/どうが]は\n[見/み]たことないけど　[最近/さいきん]ウワサになってるね。",
+    "french": "Des disparitions ? Je n'ai jamais vu les vidéos de Y-Tube,\nmais on en parle beaucoup ces temps-ci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[配信中/はいしんちゅう]に[CR2]「[有名/ゆうめい]になりたいわいっ！」って\n３[回/かい][叫/さけ]べば　[神隠/かみかく]しにあう[C]ってヤツでしょ？",
+    "french": "Si pendant une diffusion, on crie trois fois [CR2]« Je veux devenir\ncélèbre ! », on disparaît[C], c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…あれ？　ちがったかな？\nまぁ　[都市伝説/としでんせつ]じゃないの？",
+    "french": "… Hein ? C'était pas ça ?\nBah, c'est une légende urbaine, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "バトルする[覚悟/かくご]はできてるかなッ！？",
+    "french": "T'es prêt à te battre ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ミリオンヒットの[人気/にんき][Ｙ/ワイ]チューバーに\nなりたいなら　その[努力/どりょく]を[見/み]せてもらうよッ！<SEL0001/0/1>",
+    "french": "Si tu veux devenir un Y-Tubeur populaire aux millions de vues,\nmontre-moi tes efforts !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[強烈/きょうれつ]なインパクトを[残/のこ]してくれよ！\nさあ　バトルスタートだッ！！",
+    "french": "Laisse une impression de folie !\nAllez, que le combat commence !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オーケー！！\n[心/こころ]の[準備/じゅんび]ができたら　また[言/い]ってくれよ！",
+    "french": "OK !!\nQuand tu seras prêt dans ta tête, redis-le-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ン～～　アリホッシーとバトルしたいんだ！\nわるいけど　キミじゃないんだよね！！",
+    "french": "Hmmm, c'est contre Arihossy que je veux me battre !\nDésolé, mais pas contre toi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ん？　キミもなかなか[面白/おもしろ]そうだけど…\n[今/いま]は　アリホッシーのことを[待/ま]ってるんだ。",
+    "french": "Hm ? T'as l'air marrant aussi, toi, mais…\nlà, j'attends Arihossy.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あの[元気/げんき]そうな　ぽっちゃり[少年/しょうねん]…。\nなーんか　ビビッときたんだよね！",
+    "french": "Ce petit gars rondouillard plein d'énergie…\nIl m'a tapé dans l'œil, je sais pas pourquoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ]チューバー[神隠/かみかく]し[事件/じけん]か…！\nまずは　[聞/き]きこみ[調査/ちょうさ]だ！",
+    "french": "L'affaire du Y-Tubeur disparu… !\nD'abord, on interroge les gens !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][新元町商店街/しんもとまちしょうてんがい][C]に　[行/い]きましょ！\nいろんな[人/ひと]が[集/あつ]まってるし！",
+    "french": "Allons au [CR]Quartier d'Excellence[C] !\nIl y a plein de monde là-bas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖怪探偵団/ようかいたんていだん]の[事務所/じむしょ][C]で\n[Ｙ/ワイ]チューブ[配信/はいしん]だ！",
+    "french": "Diffusion Y-Tube depuis\nle [CR]bureau des détectives Yo-kai[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[楽/たの]しそうだね\n<NAME_AKINORI_8>…。",
+    "french": "Tu as l'air de t'amuser,\n<NAME_AKINORI_8>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_5820.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

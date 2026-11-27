@@ -1,0 +1,1520 @@
+[
+  {
+    "source": "ひっく…　どうしよう…。",
+    "french": "Snif… Qu'est-ce que je vais faire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうしたの　キミ…？\nなにか　[悲/かな]しいコトでもあったの？",
+    "french": "Qu'est-ce qui t'arrive, toi… ?\nIl t'est arrivé quelque chose de triste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うぅ…『[伝説/でんせつ]のウォッチ[使/つか]い』って[人/ひと]の\nお[手伝/てつだ]いがしたくて…　この[街/まち]に[来/き]たんだけど…。",
+    "french": "Snif… Je suis venue dans cette ville pour aider\nquelqu'un qu'on appelle le « Maître légendaire de la Yo-kai Watch »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ　それってもしかして　オレのコト！？",
+    "french": "Hein ? Ce serait pas moi, par hasard ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　どこに[行/い]っても　[会/あ]えなくって…\n[気/き]がついたら　[帰/かえ]り[道/みち]もわかんなくなっちゃって…。",
+    "french": "Snif… Partout où je vais, je ne le trouve pas…\nEt sans m'en rendre compte, je ne sais plus comment rentrer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おやつのアメも　ぜんぶなくなっちゃって…\nひっく…　ひっく…！！",
+    "french": "Et je n'ai même plus de bonbons pour le goûter…\nSnif… Snif… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "わっ　わっ　[落/お]ち[着/つ]いて！！",
+    "french": "Ouh là, ouh là, calme-toi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんか[混乱/こんらん]してるみたいだし　このままだと\nオレの[事/こと]も　[気付/きづ]いてもらえなさそうだなぁ…。",
+    "french": "Elle a l'air toute perdue… À ce rythme-là,\nelle ne va même pas remarquer que c'est moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…。",
+    "french": "Snif… Snif…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　さっき[言/い]ってた　おやつのアメがあったら\nちょっとは　[元気/げんき][出/で]てくるかな？",
+    "french": "Dis, si tu avais tes bonbons pour le goûter,\nça te remonterait un peu le moral ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　たぶん　[出/で]てくるとおもう…。",
+    "french": "Snif… Je crois que oui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　オレが[持/も]ってきてあげるよ！\nどんなアメがほしいのか　[教/おし]えて！",
+    "french": "Alors je vais t'en apporter !\nDis-moi quels bonbons tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　い　[CG2]いろんな[味/あじ]があるアメ[C]…。\n[私/わたし]のね　お[気/き]に[入/い]りなの…。",
+    "french": "Snif… Des… des [CG2]bonbons à plein de parfums[C]…\nCe sont mes préférés…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あれをなめたら　ちょっと[元気/げんき][出/で]るかも…。",
+    "french": "Si j'en suçais un, ça me remonterait peut-être le moral…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]いろんな[味/あじ]があるアメ[C]だね！\nよし　[見/み]つけたらキミにあげるよ。",
+    "french": "Des [CG2]bonbons à plein de parfums[C], c'est ça !\nBon, si j'en trouve, je te les donne.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ほんとに…？　ありがとう…。\nそれじゃ[私/わたし]　ここでまってるね…。",
+    "french": "C'est vrai… ? Merci…\nAlors je t'attends ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　どうしたの…？\nなにか　[悲/かな]しいコトでもあったの？",
+    "french": "Dis, qu'est-ce qui t'arrive… ?\nIl t'est arrivé quelque chose de triste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]　どうしたの…？\nなにか　[悲/かな]しいコトでもあったの？",
+    "french": "Qu'est-ce qui t'arrive… ?\nIl t'est arrivé quelque chose de triste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なあ　どうしたんだい？\nなにか　[悲/かな]しいコトでもあったの？",
+    "french": "Hé, qu'est-ce qui t'arrive ?\nIl t'est arrivé quelque chose de triste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うぅ…『[伝説/でんせつ]のウォッチ[使/つか]い』って[人/ひと]を\nさがしてるの…。",
+    "french": "Snif… Je cherche quelqu'un qu'on appelle\nle « Maître légendaire de la Yo-kai Watch »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]のウォッチ[使/つか]い…？\nそれって　<NAME_KETA_8888>くんのことじゃ…。",
+    "french": "Le Maître légendaire de la Yo-kai Watch… ?\nCe ne serait pas <NAME_KETA_8888>… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]のウォッチ[使/つか]い…？\nそれって　<NAME_KETA_8888>のことじゃ…。",
+    "french": "Le Maître légendaire de la Yo-kai Watch… ?\nCe serait pas <NAME_KETA_8888>… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんに　こうたいして\nまた[声/こえ]をかけてみようかな…。",
+    "french": "Et si je laissais la place à <NAME_KETA_8888>\npour lui reparler… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>に　こうたいして\nまた[声/こえ]をかけてみようかな…。",
+    "french": "Et si je laissais la place à <NAME_KETA_8888>\npour lui reparler… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>に　こうたいして\nまた[声/こえ]をかけてみるか…。",
+    "french": "Je vais laisser la place à <NAME_KETA_8888>\net lui reparler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0150.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…\n[CG2]いろんな[味/あじ]があるアメ[C]　[持/も]ってきてくれたの…？<TALK_SEL6100/0/3>",
+    "french": "Snif… Snif…\nTu m'as apporté des [CG2]bonbons à plein de parfums[C]… ?<TALK_SEL6100/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　[CG2]ねりあめ[C]あげるね！",
+    "french": "Tiens, je te donne un [CG2]bonbon poisseux[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…　これじゃないよぉ…。",
+    "french": "Snif… Snif… C'est pas ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　[間違/まちが]えちゃった！？",
+    "french": "Oups, je me suis trompé ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　[私/わたし]のお[気/き]に[入/い]りは\n[CG2]いろんな[味/あじ]があるアメ[C]なの…。",
+    "french": "Snif… Mes préférés,\nce sont les [CG2]bonbons à plein de parfums[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]ドロップ[缶/かん][C]　[持/も]ってきたよ！\nキミが[欲/ほ]しかったのって　これだよね？",
+    "french": "Je t'ai apporté des [CG2]bonbons aux fruits[C] !\nC'est bien ça que tu voulais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あっ…　コレ　さがしてたの…！\nありがとう　[持/も]ってきてくれて…。",
+    "french": "Ah… C'est ça que je cherchais… !\nMerci de m'en avoir apporté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うふふ…　おいしい…。",
+    "french": "Hi hi… C'est bon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よかった～。　ちょっと[元気/げんき][出/で]てきたかな？",
+    "french": "Ouf ! Ça va un peu mieux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "…うっ！！",
+    "french": "… Ugh !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "……ごくん。",
+    "french": "…… *gloups*",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ううっ…！　ドロップ　[飲/の]んじゃったぁ…！！\nひっく…　ひっく…！！",
+    "french": "Ouiiin… ! J'ai avalé le bonbon… !!\nSnif… Snif… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うわぁっ　また[泣/な]きそうになってる！\nど　どうしよう！！",
+    "french": "Ouah, elle va encore se mettre à pleurer !\nQu'est-ce que je fais ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うぇええっ…　ドロップ　もうやだぁ～！",
+    "french": "Bouhouhou… Les bonbons aux fruits, j'en veux plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[元気/げんき]になると[思/おも]ったんだけどな…。",
+    "french": "Je pensais que ça lui remonterait le moral…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "かたいアメは　もういらないっ…。\nつぎは　[CG2]フニャフニャでやわらかいアメ[C][持/も]ってきて！",
+    "french": "Les bonbons durs, j'en veux plus…\nLa prochaine fois, apporte-moi un [CG2]bonbon tout mou et moelleux[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]はもうなにも[食/た]べたくないから…！\n[CR2]また[明日/あした][C]　[持/も]ってきてっ…。",
+    "french": "Je ne veux plus rien manger aujourd'hui… !\nApporte-le-moi [CR2]demain[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "（なんかちょっとワガママだな　この[子/こ]…）",
+    "french": "(Elle est un peu capricieuse, cette petite…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "でも　ここでほっとくわけにもいかないよね。\n[CG2]フニャフニャでやわらかいアメ[C]　[持/も]ってこよっと！",
+    "french": "Mais je ne peux pas la laisser comme ça.\nAllons chercher un [CG2]bonbon tout mou et moelleux[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　[CG2]りんごあめ[C]あげるね！",
+    "french": "Tiens, je te donne une [CG2]pomme d'amour[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…　ちがうよぉ…。",
+    "french": "Snif… Snif… C'est pas ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ごめん　[今/いま]はちょっと　あげられないや…。",
+    "french": "Désolé, là, je ne peux rien\nte donner…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[持/も]ってきてくれたと[思/おも]ったのに…\nひっく…　ひっく…。",
+    "french": "Je croyais que tu m'en avais apporté…\nSnif… Snif…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…と[思/おも]ったんだけど\nあげられるものを　[持/も]ってなかった…。",
+    "french": "… C'est ce que je pensais faire,\nmais je n'ai rien à lui donner…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　この[子/こ]はたしか\n<NAME_KETA_8888>くんと　お[話/はなし]がしたいんだったよね。",
+    "french": "Euh… Cette petite voulait parler\nà <NAME_KETA_8888>, si je me souviens bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0250.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　この[子/こ]はたしか\n<NAME_KETA_8888>と　[話/はなし]がしたいんだっけ…。",
+    "french": "Euh… Cette petite voulait parler\nà <NAME_KETA_8888>, c'est ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0250.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　この[子/こ]はたしか\n<NAME_KETA_8888>と　[話/はなし]がしたいんだったよな。",
+    "french": "Euh… Cette petite voulait parler\nà <NAME_KETA_8888>, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0250.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　この[子/こ]はたしか\n<NAME_KETA_8888>と　[話/はなし]がしたいんだったよね。",
+    "french": "Euh… Cette petite voulait parler\nà <NAME_KETA_8888>, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0250.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>に　こうたいして\nまた[声/こえ]をかけてみようか…。",
+    "french": "Je vais laisser la place à <NAME_KETA_8888>\net lui reparler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0250.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　[今日/きょう]はもう…\nアメを[食/た]べる[気分/きぶん]じゃないの…。",
+    "french": "Snif… Aujourd'hui…\nje n'ai plus envie de bonbons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]フニャフニャでやわらかいアメ[C]は\n[CR2]また[明日/あした][C]もってきて…。",
+    "french": "Le [CG2]bonbon tout mou et moelleux[C],\napporte-le-moi [CR2]demain[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…\n[CG2]フニャフニャでやわらかいアメ[C]　[持/も]ってきてくれた…？<TALK_SEL6100/0/3>",
+    "french": "Snif… Snif…\nTu m'as apporté un [CG2]bonbon tout mou et moelleux[C]… ?<TALK_SEL6100/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]ねりあめ[C]　[持/も]ってきたよ！\nキミが[欲/ほ]しかったのって　これだよね？",
+    "french": "Je t'ai apporté un [CG2]bonbon poisseux[C] !\nC'est bien ça que tu voulais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わぁ…　フニャフニャのアメだぁっ…。\nありがとう…。",
+    "french": "Oh… Un bonbon tout mou…\nMerci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もぐ…　もぐ…。\nおいしい……。",
+    "french": "Miam… miam…\nC'est bon……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　[今/いま]ので　[泣/な]きたくなっちゃうの！？",
+    "french": "Hein ? Ça te donne envie de pleurer, ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんとケンカしたこと　[思/おも]い[出/だ]しちゃって…\nひっく…　ひっく…。",
+    "french": "Ça m'a rappelé ma dispute avec mon papa…\nSnif… Snif…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ど　どうしよう。\nなにか　オレにできることあるかな…？",
+    "french": "Qu… qu'est-ce que je fais ?\nJe peux faire quelque chose pour toi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…\n[CG2][果物/くだもの]がまるごと[入/はい]ってるアメ[C]　[持/も]ってきてぇ…。",
+    "french": "Snif… Snif…\nApporte-moi un [CG2]bonbon avec un fruit entier dedans[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　またアメなの！？",
+    "french": "Quoi ? Encore un bonbon ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]はもういらないから…！\n[CR2]また[明日/あした][C]　[持/も]ってきてっ…。",
+    "french": "Aujourd'hui, j'en veux plus… !\nApporte-le-moi [CR2]demain[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかった　[CR2]また[明日/あした][C]ね…。",
+    "french": "Oui, d'accord, à [CR2]demain[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][果物/くだもの]がまるごと[入/はい]ってるアメ[C]　かぁ。\nそういうの　[持/も]ってたかな…？",
+    "french": "Un [CG2]bonbon avec un fruit entier dedans[C], hein ?\nJ'ai un truc comme ça, moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　[CG2]ドロップ[缶/かん][C]　[持/も]ってきたよ！\nこれがお[気/き]に[入/い]りなんだよね？",
+    "french": "Tiens, je t'ai apporté des [CG2]bonbons aux fruits[C] !\nCe sont tes préférés, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ううっ…　フニャフニャじゃないし…\nもうそれ　キラ～イ！！",
+    "french": "Ouiiin… C'est pas mou…\nJ'aime plus ça du tout !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ああっ　ダメだった！",
+    "french": "Ah, raté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　[CG2]フニャフニャでやわらかいアメ[C]じゃなきゃ\n[食/た]べたくないのっ…。",
+    "french": "Snif… Je veux manger seulement\nun [CG2]bonbon tout mou et moelleux[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ううっ…　フニャフニャじゃないし…\n[今/いま]は　それの[気分/きぶん]じゃないよぉ…。",
+    "french": "Ouiiin… C'est pas mou…\nJ'ai pas envie de ça, là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][果物/くだもの]がまるごと[入/はい]ってるアメ[C]は\n[CR2]また[明日/あした][C]もってきて…。",
+    "french": "Le [CG2]bonbon avec un fruit entier dedans[C],\napporte-le-moi [CR2]demain[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ひっく…　ひっく…\n[CG2][果物/くだもの]がまるごと[入/はい]ってるアメ[C]　[持/も]ってきてくれた…？<TALK_SEL6100/0/3>",
+    "french": "Snif… Snif…\nTu m'as apporté un [CG2]bonbon avec un fruit entier dedans[C] ?<TALK_SEL6100/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　[CG2]ねりあめ[C]あげるね！\nコレおいしいって　[言/い]ってたもんね。",
+    "french": "Tiens, je te donne un [CG2]bonbon poisseux[C] !\nTu disais que c'était bon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ううっ…　これじゃないもん…！\nちがうんだもん…！！",
+    "french": "Ouiiin… C'est pas ça…!\nC'est pas ça du tout… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　コレじゃなかったか…。",
+    "french": "Je m'en doutais, c'était pas ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "はいっ　[CG2]ドロップ[缶/かん][C]　[持/も]ってきたよ！\n[果物/くだもの]まるごと！　…って[感/かん]じの[味/あじ]　だよね…？",
+    "french": "Tiens, je t'ai apporté des [CG2]bonbons aux fruits[C] !\nUn fruit entier ! … Enfin, ça en a le goût, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ううっ　ちがうってわかってるのに\nどうして[持/も]ってくるのぉ…。",
+    "french": "Ouiiin, tu sais que c'est pas ça,\nalors pourquoi tu me l'apportes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0350.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "はい　[CG2]りんごあめ[C]！\nこれが[欲/ほ]しかったんだよね？",
+    "french": "Tiens, une [CG2]pomme d'amour[C] !\nC'est ça que tu voulais, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "……ホントにもってきてくれたなんて。\nありがとう…。",
+    "french": "…… Tu m'en as vraiment apporté une.\nMerci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]にやってきて　こんなにだれかに\nやさしくしてもらえるなんて　[思/おも]わなかった…。",
+    "french": "En venant dans le monde humain, je n'aurais jamais cru\nque quelqu'un serait aussi gentil avec moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えへへ　それほどでも…。",
+    "french": "Hé hé, c'est rien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…おとぅさん…　おかぁさん……。",
+    "french": "… Papa… Maman……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　うっ…",
+    "french": "Snif… Snif…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うわ～～んっ！！",
+    "french": "Ouaaaaaaain !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "しくしく…！　しくしく…！",
+    "french": "Bouhouhou… ! Bouhouhou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと～！！\nメチャクチャ[雨/あめ][降/ふ]ってるんですけど！？",
+    "french": "Hé… hé ho !!\nIl pleut des cordes, là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あ～～～っ！！　わかりましたよ！！\nこのおじょうちゃんは　[妖怪/ようかい]　[CG2][雨女/あめおんな][C]ですっ！！",
+    "french": "Aaaaah !! J'ai compris !!\nCette petite est un Yo-kai, [CG2]Sabruine[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うん　なんとなくそんな[気/き]はしてたけど…\nもしかしてウィスパー　[今/いま][気/き]づいたの？",
+    "french": "Oui, je m'en doutais un peu…\nTu viens juste de t'en rendre compte, Whisper ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ…　いや　まさかっ！\nそんなハズ　あるわけないじゃないですか～！",
+    "french": "Hein… Non, voyons !\nC'est absolument impossible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ええ　[知/し]ってますとも！　この[子/こ]は　[超有名/ちょうゆうめい]お[天気妖怪/てんきようかい]\n[晴/は]れ[男/おとこ]と[雨女/あめおんな]の[間/あいだ]に[生/う]まれた[娘/むすめ]さんなんですよ！！",
+    "french": "Si, bien sûr, je le savais ! Cette petite est la fille\nde deux Yo-kai météo très célèbres, Sabrille et Sabruine !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えっ　そうだったの！？\nそっか　お[母/かあ]さんも[雨女/あめおんな]だったんだ…！",
+    "french": "Quoi, c'est vrai ?!\nAlors sa maman aussi s'appelle Sabruine… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[天気/てんき]をあやつる　おふたりの[子/こ]どもですから\n[天気/てんき]を[晴/は]れにも　[雨/あめ]にもできるはずですが…",
+    "french": "Comme elle est la fille de deux Yo-kai qui contrôlent le temps,\nelle devrait pouvoir faire beau comme faire pleuvoir, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は[雨女/あめおんな]である　このおじょうちゃんが\n[泣/な]き[止/や]まなくちゃ　どしゃ[降/ぶ]りもやみません！！",
+    "french": "Pour l'instant, c'est Sabruine, alors tant que cette petite\nn'arrêtera pas de pleurer, l'averse ne cessera pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "しくしくしくしく…　[私/わたし]の[雨/あめ]は　[涙雨/なみだあめ]…。\n[心/こころ]の[雨/あめ]が　[降/ふ]りそそぐ…。",
+    "french": "Bouhouhouhou… Ma pluie est une pluie de larmes…\nLa pluie de mon cœur se déverse…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…ねえ　[雨女/あめおんな]。　なにがそんなに[悲/かな]しいの？",
+    "french": "… Dis, Sabruine.\nQu'est-ce qui te rend si triste ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "しくしく…　[実/じつ]は[私/わたし]…\n[家出/いえで]して　この[街/まち]に[来/き]たの…。",
+    "french": "Bouhou… En fait…\nj'ai fugué et je suis venue dans cette ville…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あの[日/ひ][私/わたし]は…　お[父/とう]さんの『[晴/は]れ』の[力/ちから]が\nどうしても[使/つか]えなくて　[泣/な]いてばかりいたの…。",
+    "french": "Ce jour-là… je n'arrivais pas du tout à utiliser\nle pouvoir du « beau temps » de mon papa, et je ne faisais que pleurer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "それで　もう『[晴/は]れ』の[力/ちから]はあきらめたいって\n『[雨/あめ]』の[力/ちから]だけ[使/つか]いたいって　お[父/とう]さんに[言/い]ったら…",
+    "french": "Alors j'ai dit à mon papa que je voulais abandonner le « beau temps »\net n'utiliser que le pouvoir de la « pluie »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "『そんなんじゃ　[伝説/でんせつ]のウォッチ[使/つか]いの\nお[手伝/てつだ]いはできないぞ！』　…って[怒/おこ]られちゃった。",
+    "french": "Et il m'a grondée : « Comme ça, tu ne pourras jamais\naider le Maître légendaire de la Yo-kai Watch ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "でも　そんなに[落/お]ち[込/こ]まなくてもいいのに…。",
+    "french": "Mais il n'y a pas de quoi\nêtre aussi abattue…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]のウォッチ[使/つか]いさんは…　お[父/とう]さんとお[母/かあ]さんが\n[結婚/けっこん]するきっかけを[作/つく]ってくれた[人/ひと]なの。",
+    "french": "Le Maître légendaire de la Yo-kai Watch…\nc'est grâce à lui que papa et maman se sont mariés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]もいつか　その[人/ひと]の[力/ちから]になりたいって\nずーっと[思/おも]ってたのに…　それなのに…。",
+    "french": "Je rêvais depuis toujours de l'aider un jour,\net pourtant… pourtant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "お[父様/とうさま]の[言葉/ことば]が　ショックだったんですねぇ…。",
+    "french": "Les mots de votre papa\nvous ont fait un choc, hein…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "だから[私/わたし]　[雨/あめ]の[力/ちから]だけでも[伝説/でんせつ]のウォッチ[使/つか]いさんの\n[役/やく]に[立/た]ってみせるって　[家/いえ]を[飛/と]び[出/だ]したの。",
+    "french": "Alors je suis partie de la maison en me disant que, rien qu'avec\nla pluie, je serais utile au Maître légendaire de la Yo-kai Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "でも[私/わたし]は…　あなたたちにやさしくしてもらうまで\n[自分/じぶん]のワガママに[気付/きづ]かなかった…。",
+    "french": "Mais moi… jusqu'à ce que vous soyez gentils avec moi,\nje ne m'étais pas rendu compte de mes caprices…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "やっぱり　お[父/とう]さんの[言/い]うとおり…\nこんな[私/わたし]に　お[手伝/てつだ]いなんてできるワケない…。",
+    "french": "Papa avait raison…\nUne fille comme moi ne pourra jamais aider personne…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そんなコトないよ！",
+    "french": "C'est faux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "キミは　オレに[力/ちから]を[貸/か]そうとして\nこの[街/まち]まで[来/き]てくれたんでしょ？",
+    "french": "Tu es venue jusque dans cette ville\npour me prêter main-forte, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "そんな[勇気/ゆうき]を[持/も]ってる[子/こ]が　ダメなはずない！",
+    "french": "Une fille qui a autant de courage\nne peut pas être nulle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　あなたが　[天野/あまの]<NAME_KETA_8888>くん…\n『[伝説/でんせつ]のウォッチ[使/つか]い』なの！？",
+    "french": "Ne me dis pas que tu es Adams <NAME_KETA_8888>…\nle « Maître légendaire de la Yo-kai Watch » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　[雨女/あめおんな]。　もう[一度/いちど]　キミの[勇気/ゆうき]を[見/み]せて！\nキミならきっと　『[晴/は]れ』の[力/ちから]を[使/つか]いこなせるよ！",
+    "french": "Dis, Sabruine. Montre-moi encore une fois ton courage !\nToi, tu vas sûrement maîtriser le pouvoir du « beau temps » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "うん…　やってみる…！",
+    "french": "Oui… Je vais essayer… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "こっ　この[姿/すがた]は…！！\n[雨女/あめおんな]のライトサイドの[姿/すがた]　[CG2]ハレ[女/おんな][C]ですっ！！",
+    "french": "Cette… cette apparence… !!\nC'est la forme Aurore de Sabruine, [CG2]Sableux[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん　ありがとう…。\n[私/わたし]　[何/なん]のためにこの[街/まち]に[来/き]たのか　[見失/みうしな]ってた…。",
+    "french": "Merci, <NAME_KETA_8888>…\nJ'avais oublié pourquoi j'étais venue dans cette ville…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "でも　もう[大丈夫/だいじょうぶ]！！\n[私/わたし]の[力/ちから]　みていてちょうだいっ！",
+    "french": "Mais maintenant, ça va !!\nRegarde bien de quoi je suis capable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0500.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "なんということでしょうっ！\nすっかり[雨/あめ]が　あがりましたね！！",
+    "french": "Incroyable !\nLa pluie s'est complètement arrêtée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あなたたちに　やさしくしてもらって\n[私/わたし]はようやく　わかることができた。",
+    "french": "Parce que vous avez été gentils avec moi,\nj'ai enfin pu comprendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[悲/かな]しい[気持/きも]ちを　[晴/は]らそうとしてくれた\nあなたの『[晴/は]れ』の[心/こころ]が…　[私/わたし]に[光/ひかり]をくれたのっ。",
+    "french": "Ton cœur « ensoleillé », qui a voulu dissiper ma tristesse…\nm'a donné de la lumière.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　なんかテレちゃうな。\nでも　キミが[元気/げんき]になってよかったよ。",
+    "french": "Ha ha… Ça me gêne un peu.\nMais je suis content que tu ailles mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　<NAME_KETA_8888>くん。",
+    "french": "Merci, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "さーて　これからは\n『ハレ』の[力/ちから]も『[雨/あめ]』の[力/ちから]も　[私/わたし]におまかせっ！",
+    "french": "Bon, à partir de maintenant, le pouvoir du « beau temps »\ncomme celui de la « pluie », je m'en charge !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "こっちの[世界/せかい]だけじゃなくて\nあなたの[世界/せかい]の[天気/てんき]も　[変/か]えてあげる♪",
+    "french": "Pas seulement dans ce monde-ci,\nje changerai aussi la météo du tien ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[小学校/しょうがっこう]の　うんがい[鏡/きょう]ちゃんのトコロにいるから\n[天気/てんき]を[変/か]えたいときに　[会/あ]いに[来/き]て！",
+    "french": "Je serai chez Télémir, à l'école primaire.\nViens me voir quand tu veux changer la météo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　ハレ[女/おんな]！",
+    "french": "Merci, Sableux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]はお[空/そら]を[見守/みまも]るから　アークは[渡/わた]せないけど…\nあなたのコト　[応援/おうえん]してるからね！",
+    "french": "Je veille sur le ciel, alors je ne peux pas te donner de Sésame…\nmais je t'encourage, tu sais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うん　オレたち　がんばるよ！",
+    "french": "Oui, on va faire de notre mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ][降/ふ]って　[地/じ][固/かた]まりましたね！\nなにはともあれ　[一件落着/いっけんらくちゃく]でうぃっす～！",
+    "french": "Après la pluie, le beau temps !\nEn tout cas, l'affaire est réglée, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは！\nお[天気/てんき]　[変/か]えてあげよっか？<SEL6101/0/1>",
+    "french": "Coucou !\nJe change la météo pour toi ?<SEL6101/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　また[今度/こんど]ね！\n[行/い]ってらっしゃ～い！",
+    "french": "Oui, à la prochaine !\nBonne route !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　お[天気/てんき]　[雨/あめ]にしてあげるねっ。",
+    "french": "Alors, je vais faire pleuvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0705.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]アメ　ふれふ～れっ♪",
+    "french": "Pluie, pluie, tombe, tombe ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0705.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは…。\nお[天気/てんき]　[変/か]えてあげよっか？<SEL6102/0/1>",
+    "french": "Coucou…\nJe change la météo pour toi ?<SEL6102/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0710.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　また[今度/こんど]ね。\n[行/い]ってらっしゃい。",
+    "french": "D'accord… À la prochaine.\nBonne route.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0710.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　お[天気/てんき]　[晴/は]れにしてあげるね。",
+    "french": "Alors, je vais faire beau.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0715.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "てるてる　お[空/そら]よ\n[天気/てんき]にな～れっ♪",
+    "french": "Petit nuage, envole-toi,\net que le soleil brille pour moi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev71_0715.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

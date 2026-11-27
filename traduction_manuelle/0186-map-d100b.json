@@ -1,0 +1,3148 @@
+[
+  {
+    "source": "ジーたんと[同/おな]じ　[赤/あか]い[色/いろ]！\nいっぱいいっぱい　あつめて！　だぜ～！",
+    "french": "Rouge comme Junyor !\nRassembles-en plein, plein ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "[立派/りっぱ]な[建物/たてもの]でござるなぁ…。\n[拙者/せっしゃ]も　ワクワクしてきたでござる！",
+    "french": "Quel bâtiment imposant…\nJe commence à être tout excité !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう]に[参加/さんか]するなら\nぜひとも　[拙者/せっしゃ]も[参加/さんか]させてほしいでござる！",
+    "french": "Si vous participez aux Tournois Sumo,\nlaissez-moi participer aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>[殿/どの]！　[大相撲/おおずもう]に[参加/さんか]するなら\nぜひとも　[拙者/せっしゃ]も[参加/さんか]させてほしいでござる！",
+    "french": "Sire <NAME_SHIN_8888> ! Si vous participez aux Tournois Sumo,\nlaissez-moi participer aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "フフ　[相撲/すもう]っていいよね～！\n[戦/たたか]う[姿/すがた]って　[超美/ちょううつく]しいじゃな～い？",
+    "french": "Hi hi, le sumo, c'est trop bien !\nQuand ils se battent, ils sont trop beaux, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "でも　あんなに[激/はげ]しいバトル…　\nゼッタイ[汗/あせ]かいちゃうから　[座敷的/ざしきてき]にはキビしめ～！",
+    "french": "Mais des combats aussi intenses…\nça fait forcément transpirer, c'est pas mon truc !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "ニャニャー！　おっきい[建物/たてもの]ニャン！\nオレっち　[相撲/すもう]を[生/なま]で[見/み]るのは　はじめてニャン！",
+    "french": "Nya nya ! C'est un grand bâtiment, nyan !\nC'est la première fois que je vois du sumo en vrai, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "『[横綱/よこづな]』っていうのが　いちばん[強/つよ]いニャンね？\nオレっちも　『[横綱/よこづな]』[見/み]てみたいニャン♪",
+    "french": "Le « yokozuna », c'est le plus fort, nyan ?\nMoi aussi, je veux voir un « yokozuna » ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "うふふふ　[私/わたし]　[実/じつ]は[相撲/すもう]の[大/だい]ファンでして…！\nまさか　[未来/みらい]の[妖獄国技館/ようごくこくぎかん]に[来/こ]られる[日/ひ]がくるとは！",
+    "french": "Hi hi hi, en fait, je suis un grand fan de sumo… !\nJe n'aurais jamais cru venir un jour au stade des Tournois Sumo du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　『[横綱/よこづな]』の[力強/ちからづよ]い[取組/とりくみ]を\n[見/み]るのも　もちろん[好/す]きなんですが…",
+    "french": "J'adore évidemment regarder\nles combats puissants des « yokozuna »…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "[若/わか]き『[序/じょ]ノ[口/くち]』や『[幕下/まくした]』が[成長/せいちょう]して\n[昇進/しょうしん]していくのを[見/み]るのも　[胸/むね]が[熱/あつ]くなります…！",
+    "french": "mais voir les jeunes « jonokuchi » et « makushita » progresser\net monter en grade, ça me réchauffe aussi le cœur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]は　[楽/たの]しんでるニャン？\nどすこいパワーが　いっぱい[集/あつ]まるといいニャンね～。",
+    "french": "Tu t'amuses bien aux Tournois Sumo Yo-kai, nyan ?\nJ'espère qu'on récoltera plein de puissance DoSKOI, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "ニャ？　[言/い]っとくけど　オレっちは[観戦専門/かんせんせんもん]ニャン！\nチョコボーでも[食/た]べながら　[見/み]させてもらうニャン！",
+    "french": "Nya ? Je te préviens, moi, je ne fais que regarder, nyan !\nJe vais regarder en mangeant une barre chocolatée, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "なんと！　[妖怪大相撲/ようかいおおずもう]で[手/て]に[入/はい]るＧＰは\nこの[先/さき]のお[店/みせ]で　アイテムと[交換/こうかん]できるそうですよ！",
+    "french": "Ça alors ! Les PS gagnés aux Tournois Sumo Yo-kai\npeuvent s'échanger contre des objets à la boutique plus loin !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "お[宝/たから]ゲットの[予感/よかん]が　ぷんぷんしますね～！\nもしかしたら　レアものが[手/て]に[入/はい]るかもしれませんよ！",
+    "french": "Ça sent la chasse au trésor à plein nez !\nOn pourrait même obtenir des objets rares !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　[本場所/ほんばしょ]をクリアしていくと\n[交換/こうかん]できるアイテムも　[増/ふ]えていくようでうぃす！",
+    "french": "Apparemment, plus on remporte de tournois,\nplus il y a d'objets à échanger, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        132
+      ]
+    ]
+  },
+  {
+    "source": "もんげー！！　[大/おお]きな[家/いえ]ズラ～！\n[住/す]んでる[妖怪/ようかい]は　きっとものすごく[大/おお]きいズラね！",
+    "french": "Ouaaah !! Une grande maison !\nLe Yo-kai qui y habite doit être énorme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "ズラ…？\n[家/いえ]じゃないズラ？",
+    "french": "Hein… ?\nC'est pas une maison ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "もんげー！　[立派/りっぱ]な[建物/たてもの]ズラ～！\nたくさんの[旗/はた]が[並/なら]んでて　なんだかお[祭/まつ]りみたいズラ！",
+    "french": "Ouaaah ! Un bâtiment magnifique !\nAvec tous ces drapeaux, on dirait une fête !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]てよかったズラね　[兄/にい]ちゃん！",
+    "french": "On a bien fait de venir, hein, frangin !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]か…。\nバスターズの[修行/しゅぎょう]にぴったりの[場所/ばしょ]だな！",
+    "french": "Les Tournois Sumo Yo-kai…\nL'endroit idéal pour l'entraînement des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "いろんな[強/つよ]いヤツとも[会/あ]えそうだし\nフッ…[燃/も]えてきたぜ！",
+    "french": "On va pouvoir croiser plein de costauds…\nHé… Ça me motive !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "『[妖品店/ようひんてん]』に　いらっしゃいボーノ♪\nホノボーノ[印/じるし]のそうびやアイテムは　いかがボーノ？<SEL5001/0/1>",
+    "french": "Bienvenue à la « Boutique Yo-kai », bono ♪\nDe l'équipement et des objets Jojojoyeux, bono ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうボーノ♪",
+    "french": "Merci, bono ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "まだ[見/み]ていくボーノ？<SEL5001/0/1>",
+    "french": "Tu regardes encore, bono ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "また[来/き]てボーノ！",
+    "french": "Reviens, bono !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい　ジュヴァーン。\nここは『[怪品交換/かいひんこうかん]』の[窓口/まどぐち]よ。",
+    "french": "Bienvenue, ouin.\nIci, c'est le guichet d'« Échange d'objets ».",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "ＧＰ（ごっつぁんポイント）と\nアイテムを[交換/こうかん]したいのかしら？<SEL0001/0/1>",
+    "french": "Tu veux échanger des PS (points sumo)\ncontre des objets ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "[交換完了/こうかんかんりょう]よ　ボボジョワーン！",
+    "french": "Échange terminé, snif snif !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "また[寄/よ]ってね　ジュヴァーン！",
+    "french": "Repasse, ouin !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "いよいよ[開幕/かいまく]か…\nこんなに[胸/むね]が[躍/おど]るのは　いつぶりかな…。",
+    "french": "Ça commence enfin…\nÇa fait combien de temps que mon cœur n'a pas autant battu…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "[楽/たの]しみっすね　[先輩/せんぱい]！\nオレ　ワクワクが[止/と]まらないっす！！",
+    "french": "J'ai trop hâte, senpai !\nJe suis tout excité !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "ノガッパは　[妖怪大相撲/ようかいおおずもう]を[見/み]るのは　はじめてか？ \nなら　オレが[少/すこ]し[解説/かいせつ]してやろう。",
+    "french": "Kappacap, c'est la première fois que tu vois les Tournois Sumo Yo-kai ?\nAlors, je vais t'expliquer un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "いいか？　[取組/とりくみ]…つまり[相撲/すもう]バトルには\nいつものバトルとは　ちがうところがある。",
+    "french": "Écoute bien. Les combats, c'est-à-dire les combats de sumo,\nsont différents des combats habituels.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "どんな[攻撃/こうげき]を[受/う]けても　ノックバック…\nつまり　[身体/からだ]が[後/うし]ろに[押/お]されちまうのさ。",
+    "french": "Quelle que soit l'attaque reçue, il y a du recul…\nautrement dit, le corps est repoussé en arrière.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～！　そうなんっすね！",
+    "french": "Ah bon ! C'est comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "[土俵/どひょう]って　そんなに[広/ひろ]くなさそうっすもんね…。\n[油断/ゆだん]したら　あっという[間/ま]に[場外/じょうがい]になりそうっす！",
+    "french": "Le dohyo n'a pas l'air bien grand…\nSi on se relâche, on est éjecté en un rien de temps !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "[先輩/せんぱい]！　オレもっと\n[妖怪大相撲/ようかいおおずもう]のこと　[知/し]りたいっす！",
+    "french": "Senpai ! Je veux en savoir plus\nsur les Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "お！　[勉強熱心/べんきょうねっしん]だな　ノガッパ。\nじゃあ　ちょっとしたコツについて[教/おし]えてやろう。",
+    "french": "Oh ! Tu es studieux, Kappacap.\nAlors, je vais t'apprendre une petite astuce.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "[相撲/すもう]バトルで[有利/ゆうり]に[戦/たたか]いたいんなら\nわざの[属性/ぞくせい]にも[注意/ちゅうい]を[払/はら]うべきだな。",
+    "french": "Pour avoir l'avantage au sumo,\nil faut aussi faire attention à l'élément des techniques.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "ニガテ[属性/ぞくせい]を[突/つ]くことで\n[相手/あいて]の[体勢/たいせい]を[崩/くず]しやすくなるんだ。",
+    "french": "En visant l'élément faible,\non déséquilibre plus facilement l'adversaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "なるほど！　[一発逆転/いっぱつぎゃくてん]の[大/だい]チャンスってわけっすね！\nそんなことまで[知/し]ってるなんて　さすが[先輩/せんぱい]っす！",
+    "french": "Je vois ! Une grosse chance de renverser la situation !\nVous savez même ça, senpai, trop fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "[先輩/せんぱい]！　[土俵際/どひょうぎわ]のせめぎあいって　[見/み]ものっすよね！\nどっちに[軍配/ぐんばい]が[上/あ]がるのか　[目/め]が[離/はな]せないっす！",
+    "french": "Senpai ! Les luttes au bord du dohyo, c'est un sacré spectacle !\nOn ne peut pas quitter des yeux qui va l'emporter !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[妖怪大相撲/ようかいおおずもう]の[醍醐味/だいごみ]のひとつだよな。",
+    "french": "Oui, c'est l'un des grands plaisirs des Tournois Sumo Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "[土俵際/どひょうぎわ]まで　[追/お]い[詰/つ]められた[相手/あいて]は\n[落/お]とされまいと　[全身/ぜんしん]に[力/ちから]を[込/こ]める…。",
+    "french": "L'adversaire acculé au bord du dohyo\nmet toute sa force pour ne pas tomber…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "だから　[相手/あいて]を[土俵/どひょう]の[外/そと]に　ふっとばしたいなら\nそれ[以上/いじょう]の[力/ちから]を　[相手/あいて]にぶつける[必要/ひつよう]があるんだ。",
+    "french": "Alors, pour l'éjecter du dohyo,\nil faut lui opposer encore plus de force.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "[勝/か]つか[負/ま]けるかの　ギリギリの[戦/たたか]いは\n[毎回/まいかい]　[手/て]に[汗/あせ]にぎるっすよねー！？",
+    "french": "Les combats serrés jusqu'à la dernière seconde,\nça donne des sueurs à chaque fois, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]も[粋/いき]なことをしてくれる…。\nここまで[大々的/だいだいてき]に『[妖怪大相撲/ようかいおおずもう]』を[開催/かいさい]しようとは！",
+    "french": "Sire Enma a eu une idée élégante…\nOrganiser des « Tournois Sumo Yo-kai » d'une telle ampleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "[先々代/せんせんだい]の[大王様/だいおうさま]も\nきっと　よろこばれているに[違/ちが]いない…。",
+    "french": "Le grand roi d'avant le précédent\ndoit sûrement s'en réjouir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちも　[出場/しゅつじょう]するようだな。\n[妖怪探偵団/ようかいたんていだん]の[実力/じつりょく]とやらを　[楽/たの]しみにしているぞ。",
+    "french": "Vous participez aussi, à ce que je vois.\nJ'ai hâte de voir ce que valent les détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "[大横綱/だいよこづな]『[雷電龍/らいでんりゅう]』の[取組/とりくみ]。\nしかと　この[眼/まなこ]に[焼/や]き[付/つ]けておかなければ…！",
+    "french": "Le combat du grand champion « Bossumo ».\nJe dois le graver dans mes yeux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "そこらの[妖怪/ようかい]とは　[格/かく]そのものがちがう[相手/あいて]だ。\n[決/けっ]して[油断/ゆだん]するんじゃないぞ。",
+    "french": "Il n'est pas du même calibre que les Yo-kai ordinaires.\nSurtout, ne baisse pas ta garde.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "よくやったな　[妖怪探偵団/ようかいたんていだん]！！\n[白星/しろぼし]どころか[大金星/だいきんぼし]じゃないか！",
+    "french": "Bravo, les détectives Yo-kai !!\nPlus qu'une victoire, un exploit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "きっと[激/はげ]しい[鍛錬/たんれん]を[積/つ]んできたのだろう…。\n[俺/おれ]も　[負/ま]けては　いられないな！",
+    "french": "Vous avez dû vous entraîner durement…\nMoi non plus, je ne vais pas me laisser distancer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "[勝/か]っても[敗/ま]けても　[得/え]られた『どすこいパワー』は\n[等/ひと]しく　[妖魔界/ようまかい]を[立/た]て[直/なお]すのに　[役立/やくだ]てられる。",
+    "french": "Qu'on gagne ou qu'on perde, la « puissance DoSKOI » récoltée\nsert à parts égales à reconstruire le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "[戦場/せんじょう]で[生/い]きてきた　わしらの[力/ちから]を\n[存分/ぞんぶん]に　[活/い]かしてやろうではないか！",
+    "french": "Mettons à profit la force\nde ceux qui ont vécu sur les champs de bataille !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "どうした？　[取組/とりくみ]で[上手/うま]く[戦/たたか]えぬのか？\nいつものバトルとは　[勝手/かって]が[異/こと]なるからな…。",
+    "french": "Qu'y a-t-il ? Tu n'arrives pas à bien te battre ?\nCe n'est pas comme les combats habituels…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[兵/つわもの]は　[兵法/ひょうほう]にも[長/た]けているもの。\n[今一度/いまいちど]　[受付/うけつけ]でルールを[確認/かくにん]してみてはどうだ？",
+    "french": "Un vrai guerrier maîtrise aussi la stratégie.\nPourquoi ne pas revérifier les règles à l'accueil ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "よもや　あのエンマ[様/さま]を　[倒/たお]してしまうとはな！\nお[主/ぬし]たちこそ　[真/まこと]の[力士/りきし]よ！！",
+    "french": "Vaincre sire Enma… !\nC'est vous, les vrais lutteurs !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]を[倒/たお]したようだが\n[妖怪大相撲/ようかいおおずもう]は　まだまだこれからよ！",
+    "french": "Vous avez vaincu Bossumo,\nmais les Tournois Sumo Yo-kai ne font que commencer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        176
+      ]
+    ]
+  },
+  {
+    "source": "[互/たが]いに　[切磋琢磨/せっさたくま]して\nさらに『どすこいパワー』を　[集/あつ]めようではないか！",
+    "french": "Rivalisons d'efforts\net récoltons encore plus de « puissance DoSKOI » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "『[妖怪大相撲/ようかいおおずもう]』による　[妖魔界/ようまかい]の[立/た]て[直/なお]しとは…\nさすがはエンマ[様/さま]！　おいどんは　[感動/かんどう]したでごわす！",
+    "french": "Reconstruire le monde des Yo-kai grâce aux « Tournois Sumo Yo-kai »…\nC'est bien sire Enma ! J'en suis tout ému !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "[大王/だいおう]の[座/ざ]を　[退/しりぞ]いたとはいえ　やはり[妖魔界/ようまかい]のことを\n[親身/しんみ]に[考/かんが]えているのでごわすなぁ…。",
+    "french": "Même après avoir quitté le trône,\nil pense toujours sincèrement au monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]ご[自身/じしん]のアークを　チラつかせるとは…\n[相変/あいか]わらず　[豪快/ごうかい]なお[方/かた]でごわすなぁ！",
+    "french": "Faire miroiter son propre Sésame…\nIl est toujours aussi audacieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "かつて[妖怪大相撲界/ようかいおおずもうかい]に[君臨/くんりん]した　[伝説/でんせつ]の[大横綱/だいよこづな]が\nまさか　[帰/かえ]ってくるとは[思/おも]わなかったでごわす。",
+    "french": "Le grand champion légendaire qui régnait autrefois sur les Tournois Sumo Yo-kai…\nje n'aurais jamais cru qu'il reviendrait.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "それもこれも　お[主/ぬし]たち　[妖怪探偵団/ようかいたんていだん]が\n[雷電龍/らいでんりゅう]の[心/こころ]に　[火/ひ]をつけてくれたおかげ…。",
+    "french": "Tout ça, c'est grâce à vous, les détectives Yo-kai,\nqui avez rallumé la flamme dans le cœur de Bossumo…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大一番/おおいちばん]　[心/こころ]を[込/こ]めて\n[応援/おうえん]させてもらうでごわすよ！",
+    "french": "Ce combat légendaire, je vais\nl'encourager de tout mon cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "おお！　お[主/ぬし]たち！\nよくあの　[雷電龍/らいでんりゅう]に[勝/か]ったでごわすなぁ！！　",
+    "french": "Oh ! Vous !\nVous avez vaincu Bossumo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        184
+      ]
+    ]
+  },
+  {
+    "source": "おいどんは　[感動/かんどう]して[感動/かんどう]して…\n[思/おも]わず　[目頭/めがしら]が　[熱/あつ]くなったでごわすよぉ…！",
+    "french": "J'en suis tellement ému…\nque j'en ai les larmes aux yeux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        185
+      ]
+    ]
+  },
+  {
+    "source": "グエッヘッヘッヘ…。\nお[前/まえ]らは　[無理/むり]して[出場/しゅつじょう]することないんだぜぇ。",
+    "french": "Gnehehe…\nVous n'êtes pas obligés de participer, vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        186
+      ]
+    ]
+  },
+  {
+    "source": "オレが[出/で]りゃあ　『どすこいパワー』なんざ\nす～ぐ　[集/あつ]まっちまうんだからよぉ。",
+    "french": "Si je participe, la « puissance DoSKOI »,\non l'aura en un rien de temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        187
+      ]
+    ]
+  },
+  {
+    "source": "アークを[手/て]に[入/い]れれば　エンマ[様/さま]をコキ[使/つか]い[放題/ほうだい]か…。\nグエッヘッヘ…　[悪/わる]いこと[考/かんが]えちまうなぁ。",
+    "french": "Avec le Sésame, on pourrait faire trimer sire Enma autant qu'on veut…\nGnehehe… J'ai de mauvaises pensées.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        188
+      ]
+    ]
+  },
+  {
+    "source": "へッ！　[雷電龍/らいでんりゅう]ねぇ…。",
+    "french": "Hé ! Bossumo, hein…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大横綱/だいよこづな]と　[言/い]われるだけあって\nなかなか　いい[面構/つらがま]えしてんじゃねぇか！",
+    "french": "Il mérite son titre de grand champion légendaire,\nil a une sacrée gueule !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "オレといい[勝負/しょうぶ]だぜぇ！",
+    "french": "Il me vaut presque !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "おい　お[前/まえ]ら　なかなか　いい[相撲/すもう][取/と]るじゃねぇか。\nそろそろ　オレも　[出場/しゅつじょう]してみようかなぁ。",
+    "french": "Hé, vous faites du bon sumo.\nJe devrais peut-être participer aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "あ？　[今/いま]まで[出場/しゅつじょう]してなかったのかって？\nお[前/まえ]ら　なに[勘違/かんちが]いしてんだ？",
+    "french": "Hein ? Je n'avais pas participé jusque-là ?\nVous vous trompez, là.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "[出場/しゅつじょう]してんのは　オレの[兄/にい]ちゃんだよ。\nオレは　ただの　お・う・え・ん・だ！",
+    "french": "Celui qui participe, c'est mon grand frère.\nMoi, je suis juste là pour l'en-cou-ra-ger !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        194
+      ]
+    ]
+  },
+  {
+    "source": "メラッ　メラメラッ！\nメェラァーーーッ！",
+    "french": "Flamme, flamme flamme !\nFlaaaamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        195
+      ]
+    ]
+  },
+  {
+    "source": "メラメーラ！\nメラッ　メラメラッ！",
+    "french": "Flamme flaaamme !\nFlamme, flamme flamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        196
+      ]
+    ]
+  },
+  {
+    "source": "メラメラメーラァ！\nメラメラッ　メラーー！",
+    "french": "Flamme flamme flaaamme !\nFlamme flamme, flaaamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        197
+      ]
+    ]
+  },
+  {
+    "source": "メラッ　メラメラメラ！\nメラメーラ　メラッ！",
+    "french": "Flamme, flamme flamme flamme !\nFlamme flaaamme flamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        198
+      ]
+    ]
+  },
+  {
+    "source": "せっかく[見/み]に[来/き]た[妖怪大相撲/ようかいおおずもう]だが\n[思/おも]わず[心/こころ]を[奪/うば]われるような[取組/とりくみ]は　[見/み]られるだろうか？",
+    "french": "Je suis venu voir les Tournois Sumo Yo-kai,\nmais verra-t-on des combats qui coupent le souffle ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        199
+      ]
+    ]
+  },
+  {
+    "source": "いかにもな[強者/つわもの]が\n[当/あ]たり[前/まえ]に[勝/か]つのも[悪/わる]くはないのだがなぁ…。",
+    "french": "Que les costauds gagnent comme prévu,\nce n'est pas mal, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        200
+      ]
+    ]
+  },
+  {
+    "source": "[小/ちい]さき[少女/しょうじょ]が[巨人/きょじん]を[打/う]ち[負/ま]かすような\n[意外/いがい]な[展開/てんかい]があってこそ　[盛/も]り[上/あ]がると[思/おも]わんか？　",
+    "french": "Une petite fille qui terrasse un géant,\nc'est ce genre de surprise qui met l'ambiance, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        201
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>[殿/どの]の[取組/とりくみ]　[実/じつ]に[見事/みごと]でしたぞ！\nわしの[家来/けらい]も　[手本/てほん]にしているそうです。",
+    "french": "Le combat de dame <NAME_FUMI_8888> était magnifique !\nMes vassaux la prennent même en exemple.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        202
+      ]
+    ]
+  },
+  {
+    "source": "よもや　あのような[小/ちい]さき[少女/しょうじょ]が　[勝/か]ちあがるとは…。\nいやー[痛快/つうかい]！　これでこそ[妖怪大相撲/ようかいおおずもう]よ！",
+    "french": "Qu'une si petite fille gagne ainsi…\nQuel plaisir ! Voilà les Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        203
+      ]
+    ]
+  },
+  {
+    "source": "これからも　ぜひ[素晴/すば]らしい[取組/とりくみ]を\nわしらに[見/み]せてくだされ！",
+    "french": "Continuez à nous montrer\nde magnifiques combats !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        204
+      ]
+    ]
+  },
+  {
+    "source": "あの[可憐/かれん]な<NAME_FUMI_8888>[殿/どの]の[活躍/かつやく]！\nこれからも　[目/め]が[離/はな]せんなぁ！！",
+    "french": "Les exploits de la charmante dame <NAME_FUMI_8888> !\nOn ne peut plus la quitter des yeux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        205
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>[殿/どの]。\n[大関/おおぜき]への[昇進/しょうしん]　[心/こころ]から[祝福/しゅくふく]いたす！　[実/じつ]にめでたい！",
+    "french": "Dame <NAME_FUMI_8888>.\nJe vous félicite de tout cœur pour votre promotion au rang d'ōzeki !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        206
+      ]
+    ]
+  },
+  {
+    "source": "[大関/おおぜき]への[昇進/しょうしん]を[祝/いわ]い　[作/つく]ってみたのだ！\nその[名/な]も　<NAME_FUMI_8888>ちゃん[応援団/おうえんだん]だ！",
+    "french": "Pour fêter votre promotion, je l'ai créé !\nLe club de supporters de <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        207
+      ]
+    ]
+  },
+  {
+    "source": "[今後/こんご]の[取組/とりくみ]は　これまでよりも\nより[激/はげ]しさを[増/ま]すだろう。",
+    "french": "Les prochains combats seront\nencore plus intenses qu'avant.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        208
+      ]
+    ]
+  },
+  {
+    "source": "しかし　ひとつ[悩/なや]みがあってな…\n[応援団/おうえんだん]をもっと[大/おお]きくしたいのだが…。",
+    "french": "Mais j'ai un souci…\nJe voudrais agrandir le club de supporters…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        209
+      ]
+    ]
+  },
+  {
+    "source": "だがご[安心/あんしん]めされよ！　わしらの[応援/おうえん]があれば\n<NAME_FUMI_8888>[殿/どの]が[負/ま]けることなど　ありますまい！",
+    "french": "Mais rassurez-vous ! Avec notre soutien,\ndame <NAME_FUMI_8888> ne perdra jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        210
+      ]
+    ]
+  },
+  {
+    "source": "ワシらが[勧誘/かんゆう]したとたん\n[泣/な]き[叫/さけ]んで[逃/に]げていくのは　なぜだ？",
+    "french": "Pourquoi, dès qu'on les invite,\nils s'enfuient en pleurant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        211
+      ]
+    ]
+  },
+  {
+    "source": "[数々/かずかず]の[取組/とりくみ]を[制/せい]し　よくぞ[横綱/よこづな]にまで\nのぼり[詰/つ]められましたな！",
+    "french": "Vous avez remporté tant de combats\net êtes montée jusqu'au rang de yokozuna !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        212
+      ]
+    ]
+  },
+  {
+    "source": "ついに[横綱/よこづな]にまで　のぼり[詰/つ]めたか！\nさすがは　ワシらの<NAME_FUMI_8888>[殿/どの]だ！",
+    "french": "Elle est enfin montée jusqu'au rang de yokozuna !\nC'est bien notre dame <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        213
+      ]
+    ]
+  },
+  {
+    "source": "[土俵/どひょう]の[中/なか]の[勇/いさ]ましいお[姿/すがた]は\nこの[目/め]に　[焼/や]きついております…！",
+    "french": "Votre allure vaillante sur le dohyo\nest gravée dans mes yeux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        214
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]う[姿/すがた]は　[武将/ぶしょう]のように[雄々/おお]しくも\n[勝/か]ったときの[笑顔/えがお]は　まるで[桜/さくら]のように[美/うつく]しい…。",
+    "french": "Au combat, vaillante comme un général,\net au moment de la victoire, un sourire beau comme un cerisier…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        215
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>[殿/どの]は　わしらの[希望/きぼう]！\nこれからも　[応援/おうえん]し[続/つづ]けますぞ！",
+    "french": "Dame <NAME_FUMI_8888> est notre espoir !\nNous continuerons à l'encourager !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        216
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>[殿/どの]と\n[共/とも]に[戦/たたか]えるお[主/ぬし]が　うらやましいぞ！",
+    "french": "Pouvoir combattre aux côtés\nde dame <NAME_FUMI_8888>, je t'envie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        217
+      ]
+    ]
+  },
+  {
+    "source": "あん？　お[前/まえ]ら[妖怪探偵団/ようかいたんていだん]だろ？\nもちろん[知/し]ってるに[決/き]まってんじゃねーか！",
+    "french": "Hein ? Vous êtes les détectives Yo-kai, non ?\nÉvidemment que je vous connais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        218
+      ]
+    ]
+  },
+  {
+    "source": "あんま[騒/さわ]ぎすぎて　ガラの[悪/わる]い[奴/やつ]に\n[目/め]ぇ[付/つ]けられないようにしろよ。",
+    "french": "Faites pas trop de bruit, sinon des voyous\nvont vous avoir à l'œil.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        219
+      ]
+    ]
+  },
+  {
+    "source": "それに　[小学生/しょうがくせい]の[女/おんな]の[子/こ]もいるんだろ？\n[危/あぶ]ない[目/め]にだけは　あわないようにな！",
+    "french": "Et puis, il y a une fille en primaire avec vous, non ?\nFaites qu'il lui arrive rien de dangereux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        220
+      ]
+    ]
+  },
+  {
+    "source": "おわっ！！　[急/きゅう]に[話/はな]しかけんじゃねぇよ！\nびっくりすんだろ！",
+    "french": "Waah !! Me parle pas d'un coup !\nTu m'as fait peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        221
+      ]
+    ]
+  },
+  {
+    "source": "あの<NAME_FUMI_8888>って[女/おんな]の[子/こ]\nすげぇ[活躍/かつやく]だな…。",
+    "french": "Cette fille, <NAME_FUMI_8888>,\nelle assure grave…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        222
+      ]
+    ]
+  },
+  {
+    "source": "…つ　[次/つぎ]の[取組/とりくみ]も　がが　がんばれよ！\n[応援/おうえん]してっからよ！",
+    "french": "… P… pour le prochain combat, b-b-bonne chance !\nJe l'encourage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        223
+      ]
+    ]
+  },
+  {
+    "source": "まだ[子/こ]どもだってーのに　[大/たい]したもんだぜ！",
+    "french": "Elle est encore gamine, et pourtant, chapeau !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        224
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[魅/み]せられちゃ　[黙/だま]っていられねぇな！\nこりゃ[本腰/ほんごし][入/い]れて[応援/おうえん]しねぇと！",
+    "french": "Après un spectacle pareil, je peux pas rester sans rien faire !\nFaut que je l'encourage sérieusement !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        225
+      ]
+    ]
+  },
+  {
+    "source": "も　もう[大関/おおぜき]かよ…　すげーな。 \nけど 　[気/き]ぃ[抜/ぬ]くとアブねぇぞ。",
+    "french": "D… déjà ōzeki ? Trop fort.\nMais si elle se relâche, c'est dangereux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        226
+      ]
+    ]
+  },
+  {
+    "source": "なんかよぉ　[応援団/おうえんだん]の[勧誘/かんゆう]がうまくいかねぇんだよ…。\nこれって　やっぱアレなんじゃねぇかなぁ。",
+    "french": "Le recrutement du club de supporters marche pas…\nC'est peut-être à cause de ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        227
+      ]
+    ]
+  },
+  {
+    "source": "[油断/ゆだん]が　ケガに[繋/つな]がるっつーからな。\nお　[落/お]ち[着/つ]いてだな…　つ　[次/つぎ]もがんばれよっ。",
+    "french": "Il paraît que le relâchement mène aux blessures.\nR… reste calme… et b-bonne chance pour la suite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        228
+      ]
+    ]
+  },
+  {
+    "source": "[俺/おれ]らの[顔/かお]だよ。　まあ[将軍/しょうぐん]に[番長/ばんちょう]だもんなぁ…。\nやっぱ　おっかねぇのかなぁ…　ハァ…。",
+    "french": "Nos têtes. Bah, un général et un chef de bande…\nOn doit faire peur… Pfff…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        229
+      ]
+    ]
+  },
+  {
+    "source": "え～っと　あのよぅ…\nまぁ　その　なんつーか…",
+    "french": "Euh… dis donc…\nBah… comment dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        230
+      ]
+    ]
+  },
+  {
+    "source": "[俺/おれ]たちの<NAME_FUMI_8888>ちゃんも　ついに[横綱/よこづな]か！\n[応援/おうえん]してきたかいが　あるってもんだよなぁ！",
+    "french": "Notre <NAME_FUMI_8888> est enfin yokozuna !\nÇa valait le coup de l'encourager !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        231
+      ]
+    ]
+  },
+  {
+    "source": "そ　そこそこ　がんばったんじゃねぇか？\n[横綱/よこづな]になっちまうなんてよ！",
+    "french": "E… elle s'est pas mal débrouillée, non ?\nDevenir yokozuna, quand même !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        232
+      ]
+    ]
+  },
+  {
+    "source": "そういや[聞/き]いたぜ！　フクロウって[妖怪/ようかい]を[助/たす]けるために\nあのカイラ[様/さま]に　[直談判/じかだんぱん]までしたそうじゃねぇか！",
+    "french": "Au fait, j'ai appris ! Pour sauver un Yo-kai appelé Owl,\nelle est même allée négocier directement avec dame Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        233
+      ]
+    ]
+  },
+  {
+    "source": "かっこよかったぜ　<NAME_FUMI_8888>ちゃん…。",
+    "french": "T'étais trop classe, <NAME_FUMI_8888>…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        234
+      ]
+    ]
+  },
+  {
+    "source": "なかなか　できることじゃねぇよ！\nやっぱ　<NAME_FUMI_8888>ちゃんは[最高/さいこう]だぜ！",
+    "french": "C'est pas donné à tout le monde !\n<NAME_FUMI_8888>, t'es vraiment la meilleure !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        235
+      ]
+    ]
+  },
+  {
+    "source": "あ！　<NAME_KETA_8888>くんも\n[妖怪大相撲/ようかいおおずもう]を[見/み]に[来/き]たの？",
+    "french": "Ah ! <NAME_KETA_8888>, tu es venu\nvoir les Tournois Sumo Yo-kai, toi aussi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        236
+      ]
+    ]
+  },
+  {
+    "source": "わぁ！　にぎわってるねっ！\nみんな　すっごくワクワクしてるみたい♪",
+    "french": "Ouah ! Quelle ambiance !\nTout le monde a l'air super excité ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        237
+      ]
+    ]
+  },
+  {
+    "source": "ひさしぶりに[開催/かいさい]されるんだって！\n[盛/も]り[上/あ]がるといいねっ♪",
+    "french": "Il paraît que c'est la première édition depuis longtemps !\nJ'espère que ce sera animé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        238
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんも　お[母/かあ]さんも\nいそがしくなかったら　いっしょに[来/こ]れたのになぁ。",
+    "french": "Si papa et maman n'étaient pas occupés,\nils auraient pu venir avec nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        239
+      ]
+    ]
+  },
+  {
+    "source": "あなた<NAME_KETA_8888>くんの　おともだちでしょ？\n[妖怪大相撲/ようかいおおずもう]　[楽/たの]しみだねっ！",
+    "french": "Tu es un ami de <NAME_KETA_8888>, non ?\nJ'ai trop hâte des Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        240
+      ]
+    ]
+  },
+  {
+    "source": "え！？　もう[十両/じゅうりょう]っていうのになったの？\nそれって　すごいことなんじゃない？",
+    "french": "Quoi ?! Tu es déjà jūryō ?\nC'est génial, ça, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        241
+      ]
+    ]
+  },
+  {
+    "source": "ねえねえ　[知/し]ってる？\n<NAME_KETA_8888>くんの[活躍/かつやく]　[評判/ひょうばん]みたいなの！",
+    "french": "Dis, dis, tu sais ?\nTout le monde parle des exploits de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        242
+      ]
+    ]
+  },
+  {
+    "source": "さすが　[伝説/でんせつ]のウォッチ[使/つか]い！\nあ～…[早/はや]くお[父/とう]さんたちにも　[教/おし]えてあげたいっ！",
+    "french": "C'est bien le Maître légendaire de la Yo-kai Watch !\nAh… j'ai hâte de le dire à papa et maman !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        243
+      ]
+    ]
+  },
+  {
+    "source": "うふふっ　[自分/じぶん]のコトじゃないのに\nこんなにうれしいなんて…なんだか[不思議/ふしぎ]な[気分/きぶん]。",
+    "french": "Hi hi, ce n'est pas moi,\net pourtant ça me rend si heureuse… c'est bizarre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        244
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん　[大関/おおぜき]になったんだよね？\nわぁ～！　おめでとう！！",
+    "french": "<NAME_KETA_8888>, tu es devenu ōzeki ?\nOuah ! Félicitations !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        245
+      ]
+    ]
+  },
+  {
+    "source": "[大関/おおぜき]か～。　<NAME_KETA_8888>くんすごいなぁ。",
+    "french": "Ōzeki… <NAME_KETA_8888>, tu es génial.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        246
+      ]
+    ]
+  },
+  {
+    "source": "あなたの[晴/は]れ[舞台/ぶたい]　ばっちり[見/み]てたよ♪\nかっこよかったな～！",
+    "french": "J'ai bien vu ton grand jour ♪\nTu étais trop classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        247
+      ]
+    ]
+  },
+  {
+    "source": "だって　[応援/おうえん]してるみんなの[心/こころ]が\n[明/あか]るく[晴/は]れ[渡/わた]っていくのが[分/わ]かるんだもの！",
+    "french": "Parce que je voyais le cœur de tous ceux qui t'encouragent\ns'illuminer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        248
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]も　[絶対/ぜったい][勝/か]ってね！\n[私/わたし]　い～っぱい[応援/おうえん]するから♪",
+    "french": "Gagne aussi la prochaine fois !\nJe vais t'encourager de toutes mes forces ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        249
+      ]
+    ]
+  },
+  {
+    "source": "おめでとう　<NAME_KETA_8888>くん！\n[横綱/よこづな]になっちゃうなんて　[今/いま]でも[信/しん]じられないよ！",
+    "french": "Félicitations, <NAME_KETA_8888> !\nTu es yokozuna, je n'arrive toujours pas à y croire !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        250
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんも[晴/は]れて[横綱/よこづな]か～。\nすごすぎて　なんだか[実感/じっかん]がわかないなぁ…ふふっ。",
+    "french": "<NAME_KETA_8888> est enfin yokozuna…\nC'est tellement fou que je n'y crois pas encore… hi hi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        251
+      ]
+    ]
+  },
+  {
+    "source": "あのね　<NAME_KETA_8888>くんが[勝/か]つたびに\n[私/わたし]とっても　[心/こころ]が[明/あか]るくなった[感/かん]じがしたのっ♪",
+    "french": "Tu sais, chaque fois que tu gagnais, <NAME_KETA_8888>,\nj'avais l'impression que mon cœur s'illuminait ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        252
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんを[応援/おうえん]してたはずなのに\n[私/わたし]の[方/ほう]が　[元気/げんき]をもらった[気分/きぶん]だよっ♪",
+    "french": "Je devais t'encourager, <NAME_KETA_8888>,\net c'est moi qui ai reçu de l'énergie ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        253
+      ]
+    ]
+  },
+  {
+    "source": "だから　おめでとうだけじゃなくて…ありがとう！\n[私/わたし]はずっと　<NAME_KETA_8888>くんのファンだよ！",
+    "french": "Alors, pas seulement félicitations… merci !\nJe serai toujours ta fan, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        254
+      ]
+    ]
+  },
+  {
+    "source": "ステキな[笑顔/えがお]の[選手/せんしゅ]は　いるでしょうか？\nせっかくですし　お[気/き]に[入/い]りの[選手/せんしゅ]を[見/み]つけたいです！",
+    "french": "Y a-t-il des lutteurs avec un beau sourire ?\nTant qu'à faire, je voudrais trouver mon préféré !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        255
+      ]
+    ]
+  },
+  {
+    "source": "いつもはクールで　スラっとしていて…\nでも　たまに[見/み]せる[笑顔/えがお]がステキな[方/かた]がいいです。",
+    "french": "Quelqu'un de toujours cool, élancé…\nmais qui sourit parfois avec charme.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        256
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　<NAME_TOUMA_888>さん！\nすごいですね！　こんなに[早/はや]く[十両/じゅうりょう]になるなんて！",
+    "french": "Ah ! <NAME_TOUMA_888> !\nIncroyable ! Devenir jūryō aussi vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        257
+      ]
+    ]
+  },
+  {
+    "source": "あのあの　[聞/き]いてください！\nやっと　お[気/き]に[入/い]りの[選手/せんしゅ]を[見/み]つけました！",
+    "french": "Dites, dites, écoutez !\nJ'ai enfin trouvé mon lutteur préféré !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        258
+      ]
+    ]
+  },
+  {
+    "source": "[興奮/こうふん]のあまり　[前/まえ]で[見/み]ていたお[客/きゃく]さんの[頭/あたま]を\n[思/おも]わず　パックン…といってしまうところでした！",
+    "french": "J'étais si excitée que j'ai failli croquer\nla tête du spectateur devant moi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        259
+      ]
+    ]
+  },
+  {
+    "source": "あなたのお[仲間/なかま]の　<NAME_TOUMA_888>さんです！\n[不意/ふい]に[見/み]せる[笑顔/えがお]が　ステキだなと[思/おも]って！",
+    "french": "C'est votre ami, <NAME_TOUMA_888> !\nSon sourire inattendu est trop charmant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        260
+      ]
+    ]
+  },
+  {
+    "source": "[大関/おおぜき]なんてすごいです！　<NAME_TOUMA_888>さん！\nステキすぎて　[悪/わる]い[虫/むし]がよってこないか[心配/しんぱい]ですよ！",
+    "french": "Ōzeki, c'est incroyable ! <NAME_TOUMA_888> !\nIl est si charmant que j'ai peur que des parasites s'approchent !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        261
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>さんも　ついに[大関/おおぜき]ですね！\nきっとファンクラブみんなの[応援/おうえん]が　[届/とど]いたんですよ！",
+    "french": "<NAME_TOUMA_888> est enfin ōzeki !\nLes encouragements de tout le fan-club ont dû lui parvenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        262
+      ]
+    ]
+  },
+  {
+    "source": "ここまできたら　あとは[横綱/よこづな]になるしかないですね！",
+    "french": "Arrivé là, il ne reste plus qu'à devenir yokozuna !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        263
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちのエールの[力/ちから]で　<NAME_TOUMA_888>さんを\n[必/かなら]ず[横綱/よこづな]にします！！",
+    "french": "Par la force de nos encouragements, nous ferons\nde <NAME_TOUMA_888> un yokozuna !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        264
+      ]
+    ]
+  },
+  {
+    "source": "トップに[立/た]った<NAME_TOUMA_888>さんを\n[私/わたし]たちに[見/み]せてください！",
+    "french": "Montrez-nous <NAME_TOUMA_888>\nau sommet !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        265
+      ]
+    ]
+  },
+  {
+    "source": "おめでとうございます！\nとうとう　[横綱/よこづな]になったんですね！",
+    "french": "Félicitations !\nVous êtes enfin yokozuna !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        266
+      ]
+    ]
+  },
+  {
+    "source": "さすが<NAME_TOUMA_888>さんです！\n[必/かなら]ず[横綱/よこづな]になると[信/しん]じてました！",
+    "french": "Bravo, <NAME_TOUMA_888> !\nJ'étais sûre que vous deviendriez yokozuna !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        267
+      ]
+    ]
+  },
+  {
+    "source": "まるで[悪/わる]い[虫/むし]をパックン…と[捕食/ほしょく]するかのような\nあざやかな[試合/しあい]でしたよ！",
+    "french": "Un combat éclatant, comme s'il gobait\nles parasites d'un coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        268
+      ]
+    ]
+  },
+  {
+    "source": "[開幕/かいまく]のときから　[他/ほか]の[選手/せんしゅ]とは[輝/かがや]きが[違/ちが]いましたから！\nそう　まるで[新鮮/しんせん]なお[水/みず]のように！",
+    "french": "Depuis l'ouverture, il brillait plus que les autres lutteurs !\nOui, comme de l'eau fraîche !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        269
+      ]
+    ]
+  },
+  {
+    "source": "これからも　<NAME_TOUMA_888>さんのこと\nずっと[応援/おうえん]しますからね♪",
+    "french": "Je continuerai toujours\nà encourager <NAME_TOUMA_888> ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        270
+      ]
+    ]
+  },
+  {
+    "source": "えへへ…　うれしいです♪\nもっともっと　[応援/おうえん]しなきゃですね！",
+    "french": "Hé hé… Je suis contente ♪\nIl faut encore plus l'encourager !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        271
+      ]
+    ]
+  },
+  {
+    "source": "みんな　すごく[鍛/きた]えてて　とってもかっこいい。\n[妖怪大相撲/ようかいおおずもう]　[見/み]にきてよかった。",
+    "french": "Ils sont tous très entraînés, ils sont trop classe.\nJ'ai bien fait de venir voir les Tournois Sumo Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        272
+      ]
+    ]
+  },
+  {
+    "source": "わたしも　ステキな[選手/せんしゅ]を[見/み]つけて\nたくさん[応援/おうえん]したいなぁ。",
+    "french": "Moi aussi, je voudrais trouver un lutteur génial\net l'encourager plein.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        273
+      ]
+    ]
+  },
+  {
+    "source": "[物静/ものしず]かなんだけど　[本当/ほんとう]は[熱/あつ]い[思/おも]いを[秘/ひ]めてるような\nそんな[選手/せんしゅ]　いないかなぁ？",
+    "french": "Calme, mais qui cache une passion ardente…\nIl n'y aurait pas un lutteur comme ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        274
+      ]
+    ]
+  },
+  {
+    "source": "あなた　[最近/さいきん]　[活躍/かつやく]してるらしいわね。\nちょっとだけ　ウワサになってたよ。",
+    "french": "Toi, tu te distingues ces derniers temps, paraît-il.\nOn en parle un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        275
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[鬼/おに]の[力/ちから]をもつ[人間/にんげん]がいるって[本当/ほんとう]？\nしかもすごく[強/つよ]いんだって。　あなたのおともだち？",
+    "french": "Dis, c'est vrai qu'il y a un humain avec le pouvoir des oni ?\nEt qu'il est super fort ? C'est ton ami ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        276
+      ]
+    ]
+  },
+  {
+    "source": "[取組中/とりくみちゅう]も　すごくクールだったし\nなんだか[気/き]になっちゃうなぁ…。",
+    "french": "Pendant le combat aussi, il était super cool…\nJe crois qu'il m'intrigue…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        277
+      ]
+    ]
+  },
+  {
+    "source": "あっ　<NAME_TOUMA_888>くん[聞/き]いたよ。\n[大関/おおぜき]になったんだってね。　おめでとう！",
+    "french": "Ah, <NAME_TOUMA_888>, j'ai appris.\nTu es devenu ōzeki. Félicitations !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        278
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>くんの[応援/おうえん]も　[大切/たいせつ]だけど\nファンクラブの[運営/うんえい]も　けっこう[楽/たの]しんでやってるの。",
+    "french": "Encourager <NAME_TOUMA_888>, c'est important,\nmais gérer le fan-club, ça m'amuse beaucoup aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        279
+      ]
+    ]
+  },
+  {
+    "source": "あなたのファンであることが[誇/ほこ]らしいわ。\nこの[調子/ちょうし]なら　[横綱/よこづな]も[夢/ゆめ]じゃないね。",
+    "french": "Je suis fière d'être ta fan.\nÀ ce rythme, yokozuna n'est pas un rêve.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        280
+      ]
+    ]
+  },
+  {
+    "source": "[会報/かいほう]つくったり　グッズを[考/かんが]えたりしてると\n[彼/かれ]を[応援/おうえん]したい[気持/きも]ちが　もっと[強/つよ]くなるの。",
+    "french": "Faire le bulletin, imaginer des goodies…\nça me donne encore plus envie de l'encourager.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        281
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>くんって　[本当/ほんとう]にすごいね。\nだって　[横綱/よこづな]になっちゃうんだもの。",
+    "french": "<NAME_TOUMA_888>, tu es vraiment incroyable.\nTu es devenu yokozuna, quand même.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        282
+      ]
+    ]
+  },
+  {
+    "source": "とうとう　<NAME_TOUMA_888>くんが\n[横綱/よこづな]になったの。　うふふっ　うれしい！",
+    "french": "<NAME_TOUMA_888> est enfin\nyokozuna. Hi hi, je suis contente !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        283
+      ]
+    ]
+  },
+  {
+    "source": "わたし　<NAME_TOUMA_888>くんの\nファンになってよかったわ。",
+    "french": "J'ai bien fait de devenir\nfan de <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        284
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>くんのことだから\nきっと　これからも　[大活躍/だいかつやく]まちがいなしだねっ。",
+    "french": "Connaissant <NAME_TOUMA_888>,\nil va sûrement continuer à faire des exploits.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        285
+      ]
+    ]
+  },
+  {
+    "source": "だって　こんなにハラハラドキドキして\n[楽/たの]しい[時間/じかん]が　[過/す]ごせてるんだから。",
+    "french": "Parce que grâce à lui, je passe des moments\npleins de suspense et d'amusement.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        286
+      ]
+    ]
+  },
+  {
+    "source": "むっ！？　キミたちも「[開幕/かいまく]が[待/ま]ちきれない！」\nといった[様子/ようす]だな！　わかる！　わかるぞぉ！",
+    "french": "Hmm ?! Vous aussi, vous avez l'air de ne pas pouvoir\nattendre l'ouverture ! Je comprends ! Je comprends !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        287
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も[早/はや]く　この[自慢/じまん]の[肉体美/にくたいび]を[披露/ひろう]したくて\nたまらないのだ！　ハ～ッハッハッハァ！！",
+    "french": "Moi aussi, j'ai hâte de dévoiler\nmon magnifique corps ! Ha ha ha ha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        288
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪力士/ようかいりきし]たちは　みな[百戦錬磨/ひゃくせんれんま]の[猛者/もさ]と[聞/き]く。\n[不安/ふあん]に[思/おも]うのも[当然/とうぜん]だろう…！",
+    "french": "Les lutteurs Yo-kai sont tous des guerriers aguerris, paraît-il.\nC'est normal d'être inquiet… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        289
+      ]
+    ]
+  },
+  {
+    "source": "だが　[安心/あんしん]したまえ！　[私/わたし]のスペッシャルで\nマァグナムな[応援/おうえん]が　キミたちを[勝利/しょうり]に[導/みちび]くだろう！",
+    "french": "Mais rassurez-vous ! Mes encouragements spéééciaux\net magnums vous mèneront à la victoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        290
+      ]
+    ]
+  },
+  {
+    "source": "ハ～ッハッハッハッハッハァ！！",
+    "french": "Ha ha ha ha ha ha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        291
+      ]
+    ]
+  },
+  {
+    "source": "[活躍/かつやく]は[耳/みみ]にしているぞ　[妖怪探偵団/ようかいたんていだん]の[諸君/しょくん]！\n[私/わたし]からのエールを　ぜひ[受/う]け[取/と]ってくれたまえ！",
+    "french": "J'ai entendu parler de vos exploits, détectives Yo-kai !\nRecevez donc mes encouragements !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        292
+      ]
+    ]
+  },
+  {
+    "source": "この　[熱/あつ]く[大/おお]きく　たくましい[大胸筋/だいきょうきん]から[発/はっ]せられる\n[魂/たましい]の[叫/さけ]びをぉぉぉおおお！！　とおぉぉう！！",
+    "french": "Le cri de l'âme qui jaillit de ces pectoraux\nbrûlants, larges et puissants !! Taaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        293
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たな[伝説/でんせつ]が[誕生/たんじょう]した[瞬間/しゅんかん]に　[立/た]ち[会/あ]えて\n[私/わたし]は[今/いま]　モーレツに[感動/かんどう]しているぞ！",
+    "french": "Assister à la naissance d'une nouvelle légende…\nJe suis furieusement ému !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        294
+      ]
+    ]
+  },
+  {
+    "source": "お[礼/れい]に　[究極/きゅうきょく]のラーメンを[振舞/ふるま]ってあげよう！\nまずは[私/わたし]の[完璧/かんぺき]な[肉体/にくたい]で　[出汁/だし]を[取/と]ってだな……。",
+    "french": "Pour vous remercier, je vous sers des ramen ultimes !\nD'abord, je fais le bouillon avec mon corps parfait…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        295
+      ]
+    ]
+  },
+  {
+    "source": "うん？　どうしたのだ？\n[顔/かお]が[引/ひ]きつっているぞ。",
+    "french": "Hm ? Qu'y a-t-il ?\nVous avez le visage crispé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        296
+      ]
+    ]
+  },
+  {
+    "source": "こんなに[盛/も]り[上/あ]がってる\n[妖怪大相撲/ようかいおおずもう]を　[見/み]ないなんて　ムーリー！",
+    "french": "Ne pas voir des Tournois Sumo Yo-kai\naussi animés, c'est impossiiible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        297
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]のアークがもらえたら…\nでも[呼/よ]び[出/だ]すの　[恐/おそ]れ[多/おお]くて　ムーリー！",
+    "french": "Si je pouvais avoir le Sésame de sire Enma…\nMais l'invoquer, c'est trop intimidant, impossiiible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        298
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大横綱/だいよこづな]…　オレもいつかあんな[風/ふう]に…。\nいやでもやっぱ　ムーリー！",
+    "french": "Le grand champion légendaire… Moi aussi, un jour…\nNon, quand même, impossiiible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        299
+      ]
+    ]
+  },
+  {
+    "source": "もう[帰/かえ]らなきゃいけないけど\n[妖怪大相撲/ようかいおおずもう]が　おもしろすぎて　ムーリー！",
+    "french": "Je dois déjà rentrer,\nmais les Tournois Sumo sont trop géniaux, impossiiible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        300
+      ]
+    ]
+  },
+  {
+    "source": "ようこそ　おいでくださいました！\n[正面/しょうめん]に[見/み]えますのが　[妖魔界/ようまかい]が[誇/ほこ]る　[歴史的/れきしてき]な[建造物/けんぞうぶつ]！",
+    "french": "Soyez les bienvenus !\nDevant vous, le bâtiment historique dont s'enorgueillit le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        301
+      ]
+    ]
+  },
+  {
+    "source": "[荒/あ]れ[狂/くる]う[猛者/もさ]たちの[力/ちから]の[祭典/さいてん]　[妖怪大相撲/ようかいおおずもう]の[舞台/ぶたい]となる\nその[名/な]も　『[妖獄国技館/ようごくこくぎかん]』でございます！",
+    "french": "La scène des Tournois Sumo Yo-kai, la fête de la force de guerriers déchaînés :\nle « stade des Tournois Sumo » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        302
+      ]
+    ]
+  },
+  {
+    "source": "[大人気/だいにんき]の[妖怪大相撲/ようかいおおずもう]でおなじみ！\n[妖獄国技館/ようごくこくぎかん]へ　ようこそ！",
+    "french": "Bienvenue au stade des Tournois Sumo,\ncélèbre pour ses Tournois Sumo Yo-kai si populaires !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        303
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪力士/ようかいりきし]たちが[魅/み]せる　[大一番/おおいちばん]の[取組/とりくみ]を\nぜひ　[間近/まぢか]でお[楽/たの]しみください！",
+    "french": "Profitez de près des grands combats\nofferts par les lutteurs Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        304
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]へ　ようこそ！\n[今/いま]　[妖怪大相撲/ようかいおおずもう]は　[見/み]ドコロ[満載/まんさい]ですよ～！",
+    "french": "Bienvenue au stade des Tournois Sumo !\nLes Tournois Sumo Yo-kai regorgent de temps forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        305
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大横綱/だいよこづな]『[雷電龍/らいでんりゅう]』の[登場/とうじょう]により\nたいへんな　[盛/も]り[上/あ]がりを[見/み]せております！",
+    "french": "Avec l'arrivée du grand champion légendaire « Bossumo »,\nl'ambiance est incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        306
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]へ　ようこそ！\n[妖怪大相撲/ようかいおおずもう]の[本場所/ほんばしょ]は　[随時/ずいじ]　[開催/かいさい]しております！",
+    "french": "Bienvenue au stade des Tournois Sumo !\nLes tournois des Tournois Sumo Yo-kai ont lieu à tout moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        307
+      ]
+    ]
+  },
+  {
+    "source": "さらなる[高/たか]みを[目指/めざ]し　[奮闘/ふんとう]する[力士/りきし]たち！\n[大/だい][迫力/はくりょく]の[取組/とりくみ]を　ゼヒゼヒご[覧/らん]ください～！",
+    "french": "Des lutteurs qui se battent pour aller toujours plus haut !\nVenez voir ces combats spectaculaires !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        308
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]の[開幕/かいまく]は　もう　まもなくでございま～す。\n[恐/おそ]れ[入/い]りますが　[今/いま]しばらくお[待/ま]ちくださ～い。",
+    "french": "L'ouverture des Tournois Sumo Yo-kai est imminente.\nMerci de patienter encore un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        309
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]に[参加/さんか]される[方/かた]は\n[大階段/だいかいだん]の[先/さき]に　お[進/すす]みくださ～い。",
+    "french": "Les participants aux Tournois Sumo Yo-kai\nsont priés d'avancer en haut du grand escalier.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        310
+      ]
+    ]
+  },
+  {
+    "source": "アイテムがご[入用/いりよう]のお[客様/きゃくさま]は　[向/む]かって[右側/みぎがわ]の[窓口/まどぐち]\nホノボーノさんから　お[買/か]い[求/もと]めくださ～い。",
+    "french": "Les clients qui ont besoin d'objets peuvent les acheter\nau guichet de droite, chez Jojojoyeux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        311
+      ]
+    ]
+  },
+  {
+    "source": "また　ＧＰと[景品/けいひん]の[交換/こうかん]は\n[左側/ひだりがわ]の　ドンヨリーヌさんが[受/う]け[付/つ]けておりま～す。",
+    "french": "Et l'échange de PS contre des lots\nse fait à gauche, auprès de Lulugubre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        312
+      ]
+    ]
+  },
+  {
+    "source": "うっは～～！！\nここが　ウワサの『[妖獄国技館/ようごくこくぎかん]』ですか！？",
+    "french": "Ouaaah !!\nC'est donc ça, le fameux « stade des Tournois Sumo » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        313
+      ]
+    ]
+  },
+  {
+    "source": "なんという[広/ひろ]さ！　なんという[迫力/はくりょく]！　この[場所/ばしょ]で\n[妖怪同士/ようかいどうし]が　[激/はげ]しいパッションをぶつけ[合/あ]うんですね！",
+    "french": "Quelle immensité ! Quelle puissance ! C'est ici\nque les Yo-kai s'affrontent avec passion !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        314
+      ]
+    ]
+  },
+  {
+    "source": "あ！　あ！　[見/み]て[見/み]て　[ＵＳＡ/うさ]ピョン！\nあそこに　[見/み]たこともない[妖怪/ようかい]がっ！",
+    "french": "Ah ! Ah ! Regarde, Usapyon !\nLà-bas, un Yo-kai que je n'ai jamais vu !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        315
+      ]
+    ]
+  },
+  {
+    "source": "ちわっち！　[来/き]ちゃいました！\n[聞/き]きましたよ！　[妖怪大相撲/ようかいおおずもう]に[出場/しゅつじょう]するんですよね！？",
+    "french": "Coucou ! On est venus !\nJ'ai appris ! Vous participez aux Tournois Sumo Yo-kai, c'est ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        316
+      ]
+    ]
+  },
+  {
+    "source": "いや～　ここにたどり[着/つ]くのにも[苦労/くろう]しました～。\n[様々/さまざま]な[苦難/くなん]が　ワタシたちを[待/ま]ち[受/う]けていたんです！",
+    "french": "Eh bien, arriver jusqu'ici, ça n'a pas été facile.\nToutes sortes d'épreuves nous attendaient !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        317
+      ]
+    ]
+  },
+  {
+    "source": "しかーし！　ワタシたちは　[宇宙神/うちゅうしん]スモーラの[導/みちび]きで\nこの[決戦/けっせん]のステージへ　たどり[着/つ]いたのであった～！！",
+    "french": "Maaais ! Guidés par Sumora, la déesse cosmique,\nnous sommes arrivés sur la scène de la bataille finale !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        318
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　みなさん！　[世界/せかい]を[守/まも]るため！\n[悪/あく]の[相撲大王/すもうだいおう]ダークヨコヅナを　[倒/たお]すのです！！",
+    "french": "Allez, tout le monde ! Pour protéger le monde !\nAbattez le maléfique roi du sumo, Dark Yokozuna !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        319
+      ]
+    ]
+  },
+  {
+    "source": "こんなに[胸/むね]が[高鳴/たかな]るイベントだったとはっ！\n[妖怪大相撲/ようかいおおずもう]　[恐/おそ]るべし！",
+    "french": "Je ne savais pas que c'était un événement aussi palpitant !\nLes Tournois Sumo Yo-kai, c'est redoutable !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        320
+      ]
+    ]
+  },
+  {
+    "source": "[未知/みち]の[妖怪/ようかい]の　エキセントリックな[相撲合戦/すもうかっせん]…。\nうほ～～！　たまりませんなぁ～！",
+    "french": "Des combats de sumo excentriques entre Yo-kai inconnus…\nOuhaaa ! C'est irrésistible !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        321
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]めた！　ワタシ　[妖怪大相撲/ようかいおおずもう]に[出/で]る！　そして…\n<NAME_KETA_8888>さんたちと[雌雄/しゆう]を[決/けっ]するのだ！",
+    "french": "C'est décidé ! Je participe aux Tournois Sumo Yo-kai ! Et…\nje vais affronter <NAME_KETA_8888> et les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        322
+      ]
+    ]
+  },
+  {
+    "source": "くぅ～～！！　[想像/そうぞう]しただけで[燃/も]える[展開/てんかい]～！\n[宿命/しゅくめい]のライバルポジションは　ワタシのもの！！",
+    "french": "Aaah !! Rien que d'imaginer, ça me brûle d'ardeur !\nLe rôle de rivale attitrée, il est pour moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        323
+      ]
+    ]
+  },
+  {
+    "source": "よぉぉ～し…！　こうなったらさっそく\n[相撲/すもう]マンガを[一通/ひととお]り[読/よ]みまくって　[予習/よしゅう]しないとっ！！",
+    "french": "Bon… ! Puisque c'est comme ça, je vais lire\ntous les mangas de sumo pour réviser !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        324
+      ]
+    ]
+  },
+  {
+    "source": "イナホ～　[興奮/こうふん]しすぎダニ～！\nまたトラブルに[巻/ま]き[込/こ]まれるのは　ごめんダニ！",
+    "french": "Ariane, tu t'emballes trop !\nJe ne veux pas encore être mêlé à des ennuis !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        325
+      ]
+    ]
+  },
+  {
+    "source": "さっきすれ[違/ちが]った[妖怪/ようかい]　[騒/さわ]いでたミーたちのこと\nものすごく　にらんでたダニ！",
+    "french": "Un Yo-kai qu'on a croisé tout à l'heure\nnous fusillait du regard parce qu'on faisait du bruit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        326
+      ]
+    ]
+  },
+  {
+    "source": "せめて　[静/しず]かにしてくれダニ～！！",
+    "french": "Au moins, sois discrète !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        327
+      ]
+    ]
+  },
+  {
+    "source": "イナホは　ああ[言/い]ってるけど……\n[本当/ほんとう]は　[特/とく]に[何/なん]の[苦労/くろう]もなく　たどり[着/つ]いたダニ。",
+    "french": "Ariane raconte ça……\nmais en vrai, on est arrivés sans la moindre difficulté.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        328
+      ]
+    ]
+  },
+  {
+    "source": "フクロウが　いつかのお[詫/わ]びにって[言/い]って\nここまで[案内/あんない]してくれたダニ。",
+    "french": "Owl nous a guidés jusqu'ici\npour s'excuser de l'autre fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        329
+      ]
+    ]
+  },
+  {
+    "source": "[楽/たの]しみ[方/かた]が[不純/ふじゅん]ダニ…。\nもっと[普通/ふつう]に[見/み]られないダニ？",
+    "french": "Sa façon de s'amuser n'est pas très pure…\nTu peux pas regarder normalement ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        330
+      ]
+    ]
+  },
+  {
+    "source": "またまた　[何/なに][言/い]ってるダニ…。\nそもそも　イナホは[何/なに]か[忘/わす]れてないダニ？",
+    "french": "Qu'est-ce que tu racontes encore…\nTu n'as pas oublié quelque chose, Ariane ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        331
+      ]
+    ]
+  },
+  {
+    "source": "ミーたちの[場合/ばあい]　まず[妖怪/ようかい]ウォッチをさがすところから\n[始/はじ]めなきゃいけないダニ…。",
+    "french": "Nous, d'abord, il faut commencer\npar chercher la Yo-kai Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        332
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]にも　ワカメ[音頭/おんど]を[広/ひろ]めにきたぜ！\nお[前/まえ]も　いっしょに[踊/おど]ろうぜ！",
+    "french": "Je suis venu répandre la danse des algues au stade des Tournois Sumo !\nDanse avec nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        333
+      ]
+    ]
+  },
+  {
+    "source": "イエーイ！　[盛/も]り[上/あ]がってるかーい？",
+    "french": "Yeah ! Ça bouge par ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        334
+      ]
+    ]
+  },
+  {
+    "source": "みんなで　どんどん[参加/さんか]して\n『どすこいパワー』をバンバン[集/あつ]めようぜ！  ",
+    "french": "Participez tous en masse\net récoltez plein de « puissance DoSKOI » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        335
+      ]
+    ]
+  },
+  {
+    "source": "イエーイ！　[雷電龍/らいでんりゅう]の[復活/ふっかつ]を[祝/しゅく]して\n[今日/きょう]は[夜通/よどお]し　ワカメ[音頭/おんど]でパーティだぜぇ～！！  ",
+    "french": "Yeah ! Pour fêter le retour de Bossumo,\nce soir, fête de la danse des algues toute la nuit !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        336
+      ]
+    ]
+  },
+  {
+    "source": "イエーイ！　お[前/まえ]たちの[大活躍/だいかつやく]で『どすこいパワー』も\nバンバン[集/あつ]まってるって　ウワサだぜ！  ",
+    "french": "Yeah ! Grâce à vos exploits, la « puissance DoSKOI »\narrive à flots, paraît-il !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        337
+      ]
+    ]
+  },
+  {
+    "source": "そんな[妖怪探偵団/ようかいたんていだん]のために　ボクたちも\n[心/こころ]を[込/こ]めて　ワカメ[音頭/おんど]を[踊/おど]りまくるぜ～！！",
+    "french": "Pour les détectives Yo-kai, nous aussi,\non va danser la danse des algues de tout notre cœur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        338
+      ]
+    ]
+  },
+  {
+    "source": "[伝統/でんとう]を[感/かん]じさせる　すばらしい[会場/かいじょう]ですね！\n[思/おも]わず[踊/おど]りだしたくなるくらいです。",
+    "french": "Quelle magnifique salle chargée de tradition !\nÇa donne envie de danser.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        339
+      ]
+    ]
+  },
+  {
+    "source": "……あ！　もう[踊/おど]ってました。",
+    "french": "…… Ah ! Je dansais déjà.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        340
+      ]
+    ]
+  },
+  {
+    "source": "ボクたちが　エンマ[様/さま]のアークを[手/て]に[入/い]れたら\nエンマ[様/さま]もいっしょに　[踊/おど]ってくれるでしょうか？",
+    "french": "Si on obtient le Sésame de sire Enma,\nsire Enma dansera avec nous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        341
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]…　はじめて[見/み]ましたが　すごい[迫力/はくりょく]ですね！\n[一体/いったい]どんな[取組/とりくみ]を[見/み]せてくれるのか　[楽/たの]しみです！！",
+    "french": "Bossumo… C'est la première fois que je le vois, quelle puissance !\nQuel combat va-t-il nous offrir ? J'ai hâte !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        342
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　[高/たか]まった[心/こころ]を[解放/かいほう]して\nボクたちと　いっしょに[踊/おど]りましょう！",
+    "french": "Allez ! Libérez vos cœurs exaltés\net dansez avec nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        343
+      ]
+    ]
+  },
+  {
+    "source": "このあいだ　ボクたちの[踊/おど]りを[見/み]ていた[方/かた]から\n[気持/きも]ちが[明/あか]るくなったと　[言/い]っていただけたんです！",
+    "french": "L'autre jour, quelqu'un qui nous regardait danser\nnous a dit que ça lui avait remonté le moral !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        344
+      ]
+    ]
+  },
+  {
+    "source": "なんて　うれしいことでしょう！\nボクはこのよろこびを　ずっと[忘/わす]れません！",
+    "french": "Quel bonheur !\nJe n'oublierai jamais cette joie !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        345
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちの　[応援/おうえん]の[気持/きも]ちも\n『どすこいパワー』になるのね！",
+    "french": "Nos encouragements aussi\ndeviennent de la « puissance DoSKOI » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        346
+      ]
+    ]
+  },
+  {
+    "source": "よーし！　いつも[以上/いじょう]に\nみんなを[元気/げんき]づけなきゃ♪",
+    "french": "Bien ! Il faut remonter le moral\nde tout le monde encore plus que d'habitude ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        347
+      ]
+    ]
+  },
+  {
+    "source": "うふっ　エンマ[様/さま]ったら[大盤振/おおばんぶ]る[舞/ま]いね！\n[私/わたし]たちも　もっと　[会場/かいじょう]を[盛/も]り[上/あ]げなきゃ！",
+    "french": "Hi hi, sire Enma est bien généreux !\nNous aussi, il faut mettre encore plus d'ambiance !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        348
+      ]
+    ]
+  },
+  {
+    "source": "あなたも　いっしょに[踊/おど]りましょ♪",
+    "french": "Danse avec nous, toi aussi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        349
+      ]
+    ]
+  },
+  {
+    "source": "さすが[伝説/でんせつ]の[大横綱/だいよこづな]ね。\nかもし[出/だ]すオーラが[違/ちが]うわ…。",
+    "french": "C'est bien le grand champion légendaire.\nSon aura n'a rien à voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        350
+      ]
+    ]
+  },
+  {
+    "source": "けど　ここまで[勝/か]ち[上/あ]がってきたんだもの。\nあなたたちなら　きっと[大丈夫/だいじょうぶ]よ！",
+    "french": "Mais vous êtes arrivés jusqu'ici.\nVous, ça va sûrement aller !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        351
+      ]
+    ]
+  },
+  {
+    "source": "あなたたちの[取組/とりくみ]を[見/み]てたら\n[私/わたし]たちまで　ノリノリになっちゃったわ♪",
+    "french": "En regardant vos combats,\non s'est mis à vibrer, nous aussi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        352
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　いっしょに[踊/おど]りましょう！",
+    "french": "Allez ! Dansons ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        353
+      ]
+    ]
+  },
+  {
+    "source": "ひもじいのぉ～。\n[待/ま]ちくたびれて　はらが[減/へ]ったのう。",
+    "french": "J'ai faim…\nÀ force d'attendre, j'ai le ventre creux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        354
+      ]
+    ]
+  },
+  {
+    "source": "あぁ…　ひもじいのぉ～…。",
+    "french": "Ah… j'ai faim…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        355
+      ]
+    ]
+  },
+  {
+    "source": "[取組/とりくみ]を[見/み]るか　ごはんを[食/た]べるか\nどっちにするか[悩/なや]むのう…。",
+    "french": "Regarder les combats ou manger,\nj'hésite…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        356
+      ]
+    ]
+  },
+  {
+    "source": "[迫力/はくりょく]ある[取組/とりくみ]を　[何度/なんど]も[見/み]てたら\nおなかが[空/す]いてきたのぉ～。",
+    "french": "À force de regarder des combats spectaculaires,\nj'ai faim…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        357
+      ]
+    ]
+  },
+  {
+    "source": "たっぷりのごはんが　[食/た]べたいのう。",
+    "french": "Je voudrais manger plein de riz.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        358
+      ]
+    ]
+  },
+  {
+    "source": "ついつい[応援/おうえん]に　[力/ちから]が[入/はい]ってしまうのう。\n[余計/よけい]にひもじぃのぉ～。",
+    "french": "Je me donne trop à fond dans les encouragements.\nJ'ai encore plus faim…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        359
+      ]
+    ]
+  },
+  {
+    "source": "[飯/めし]は[配/くば]ったりせんのかのう…？",
+    "french": "Ils ne distribuent pas de nourriture… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        360
+      ]
+    ]
+  },
+  {
+    "source": "ババーン。\n（もう[少/すこ]しで[開幕/かいまく]だから　[我慢/がまん]しなよ）",
+    "french": "Bababam.\n(Ça va bientôt ouvrir, patiente.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        361
+      ]
+    ]
+  },
+  {
+    "source": "ババーン…？\n（[何/なに]を[食/た]べたって　すぐひもじいって[言/い]うんだろう？）",
+    "french": "Bababam… ?\n(Quoi que tu manges, tu vas dire que t'as faim, non ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        362
+      ]
+    ]
+  },
+  {
+    "source": "ババァーン！\n（ムダなこと[言/い]ってないで　[早/はや]く[席/せき]に[戻/もど]るよ！）",
+    "french": "Bababaaam !\n(Arrête de dire des bêtises et retourne vite à ta place !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        363
+      ]
+    ]
+  },
+  {
+    "source": "ババーン…。\n（あんたはいつでも　おなかが[減/へ]ってるだろうよ…）",
+    "french": "Bababam…\n(Toi, t'as toujours le ventre vide…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        364
+      ]
+    ]
+  },
+  {
+    "source": "ババーン！\n（おかしなこと[言/い]ってないで　[早/はや]く[席/せき]に[戻/もど]るよ！）",
+    "french": "Bababam !\n(Arrête de dire des trucs bizarres et retourne vite à ta place !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        365
+      ]
+    ]
+  },
+  {
+    "source": "ババァーン！\n（あんたってヤツは…　お[弁当/べんとう]はもうないよ！）",
+    "french": "Bababaaam !\n(Franchement, toi… il n'y a plus de bento !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        366
+      ]
+    ]
+  },
+  {
+    "source": "ババーン！\n（ほら　ホノボーノさんとこで　[買/か]っといで！）",
+    "french": "Bababam !\n(Allez, va en acheter chez Jojojoyeux !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        367
+      ]
+    ]
+  },
+  {
+    "source": "たいへんな[事/こと]があって　[妖魔界/ようまかい]　[元気/げんき]ナイよ。",
+    "french": "Avec tout ce qui s'est passé, le monde des Yo-kai n'a pas le moral.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        368
+      ]
+    ]
+  },
+  {
+    "source": "でも　[妖怪大相撲/ようかいおおずもう]をやるって[聞/き]いて\nちょっと[元気/げんき]に…　なってナイよ！",
+    "french": "Mais en apprenant qu'il y aurait des Tournois Sumo Yo-kai,\nj'ai un peu retrouvé le moral… non, pas du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        369
+      ]
+    ]
+  },
+  {
+    "source": "[鼻毛/はなげ]　[出/で]てナイよ！",
+    "french": "J'ai pas de poil de nez qui dépasse !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        370
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]のアークがもらえるなんて　[信/しん]じられナイよ！",
+    "french": "Pouvoir gagner le Sésame de sire Enma, j'y crois pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        371
+      ]
+    ]
+  },
+  {
+    "source": "[興奮/こうふん]して　[夜/よる]も[寝/ね]られナイよ！",
+    "french": "Je suis si excité que je pourrai pas dormir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        372
+      ]
+    ]
+  },
+  {
+    "source": "[伝説/でんせつ]の[大横綱/だいよこづな]が[出場/しゅつじょう]するなんて　[聞/き]いてナイよ！",
+    "french": "Le grand champion légendaire participe ? On m'avait rien dit !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        373
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]も[勝/か]つことなんて　できナイよ！",
+    "french": "Personne ne pourra jamais le battre !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        374
+      ]
+    ]
+  },
+  {
+    "source": "ユーたちが　[雷電龍/らいでんりゅう]に[勝/か]つくらい[強/つよ]いなんて\n[思/おも]ってナカッタよ！",
+    "french": "J'aurais jamais cru que vous étiez\nassez forts pour battre Bossumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        375
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ　ユーたちの[活躍/かつやく]　[見/み][足/た]りナイよ！",
+    "french": "J'en ai pas encore assez vu, de vos exploits !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        376
+      ]
+    ]
+  },
+  {
+    "source": "ぬほっ？　ほふっ？\n（あれ？　おれの[席/せき]は　どこだったっけ？）",
+    "french": "Nuho ? Hofu ?\n(Hein ? C'était où, ma place ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        377
+      ]
+    ]
+  },
+  {
+    "source": "ぬぅ…！\n（せっかく[早/はや]くきたのに　わからなくなっちまった）",
+    "french": "Nuuu… !\n(Je suis venu tôt, et je m'y retrouve plus.)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        378
+      ]
+    ]
+  },
+  {
+    "source": "ぬぅ…　ぬふぅ…。\n（やっぱり　[伝説/でんせつ]の[大横綱/だいよこづな]は　[不参加/ふさんか]なのか…）",
+    "french": "Nuuu… nufuu…\n(Le grand champion légendaire ne participe pas, finalement…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        379
+      ]
+    ]
+  },
+  {
+    "source": "ぬほふっ！　ほっ！\n（もしかしたらと[思/おも]って[来/き]たんだが　[残念/ざんねん]だ！）",
+    "french": "Nuhofu ! Ho !\n(Je suis venu au cas où, dommage !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        380
+      ]
+    ]
+  },
+  {
+    "source": "ぬぅ～～～！！！\n（やったーーー！！！）",
+    "french": "Nuuuuuu !!!\n(Ouaiiiis !!!)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        381
+      ]
+    ]
+  },
+  {
+    "source": "ぬほっ　ぬほっ！\n（[雷電龍/らいでんりゅう]を　[生/なま]で[見/み]られるなんて　[夢/ゆめ]みたいだ！）",
+    "french": "Nuho, nuho !\n(Voir Bossumo en vrai, c'est un rêve !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        382
+      ]
+    ]
+  },
+  {
+    "source": "ぬほっ　ぬほふっ！\n（がんばった[力士/りきし]に　おれの[肉/にく]を[配/くば]ろうと[思/おも]うんだ！）",
+    "french": "Nuho, nuhofu !\n(Je compte distribuer ma viande aux lutteurs qui se sont bien battus !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        383
+      ]
+    ]
+  },
+  {
+    "source": "ぬふふっ！\n（いい[考/かんが]えだろ？）",
+    "french": "Nufufu !\n(Bonne idée, non ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        384
+      ]
+    ]
+  },
+  {
+    "source": "いかがですか？　[妖獄国技館/ようごくこくぎかん]の[内部/ないぶ]は。\nとっても[広/ひろ]いでしょー？",
+    "french": "Que pensez-vous de l'intérieur du stade des Tournois Sumo ?\nC'est très grand, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        385
+      ]
+    ]
+  },
+  {
+    "source": "けっこう[歴史/れきし]ある[建物/たてもの]ですので　[柱/はしら]ひとつとっても\n[古/ふる]き[良/よ]き[時代/じだい]の[味/あじ]わいを　[感/かん]じられると[思/おも]いますよ。",
+    "french": "C'est un bâtiment chargé d'histoire, rien que dans un pilier,\non sent le charme du bon vieux temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        386
+      ]
+    ]
+  },
+  {
+    "source": "たいへん[盛/も]り[上/あ]がってまいりましたね！",
+    "french": "L'ambiance est extraordinaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        387
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]や[妖魔界/ようまかい]は　[妖怪大相撲/ようかいおおずもう]の[話題/わだい]で[持/も]ちきりですよ！\n[仕事/しごと]にも[身/み]が[入/はい]るというものです！",
+    "french": "Tout le monde des Yo-kai ne parle que des Tournois Sumo Yo-kai !\nÇa donne du cœur à l'ouvrage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        388
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]の[雄姿/ゆうし]　しかと[拝見/はいけん]させていただきました。\n[妖魔界/ようまかい]のみんなも　すごく[勇気/ゆうき]づけられたと[思/おも]います。",
+    "french": "J'ai bien vu la bravoure de sire Enma.\nTout le monde des Yo-kai a dû y puiser beaucoup de courage.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        389
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]のみなさん。\nエンマ[様/さま]のこと　よろしくお[願/ねが]いいたしますね。",
+    "french": "Détectives Yo-kai,\nje vous confie sire Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        390
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい[偉業/いぎょう]を　[成/な]し[遂/と]げられましたね！\nおめでとうございます！！",
+    "french": "Vous avez accompli un exploit magnifique !\nFélicitations !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        391
+      ]
+    ]
+  },
+  {
+    "source": "[我々/われわれ]も　みなさまに[負/ま]けないように\n[妖怪大相撲/ようかいおおずもう]を　もっともっと[盛/も]り[上/あ]げていきますね！",
+    "french": "Nous aussi, pour ne pas être en reste,\nnous allons animer encore plus les Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        392
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]の[開幕/かいまく]まで　もう[少々/しょうしょう]お[待/ま]ちください。",
+    "french": "Merci de patienter un peu jusqu'à l'ouverture des Tournois Sumo Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        393
+      ]
+    ]
+  },
+  {
+    "source": "この[穴/あな]ですか？　[我々/われわれ]は[奈落/ならく]って[呼/よ]んでるんですよ。\n[地獄/じごく]チックな[感/かん]じがして　ムード[出/で]ますでしょ？",
+    "french": "Ce trou ? Nous, on l'appelle l'abîme.\nÇa fait infernal, ça met de l'ambiance, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        394
+      ]
+    ]
+  },
+  {
+    "source": "[危険/きけん]ですので　[土俵/どひょう]まわりの[穴/あな]には\n[近/ちか]づかないように　ご[注意/ちゅうい]くださいねー！",
+    "french": "C'est dangereux, alors faites attention\nà ne pas vous approcher des trous autour du dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        395
+      ]
+    ]
+  },
+  {
+    "source": "[取組/とりくみ]に[興奮/こうふん]して　[飛/と]び[込/こ]んじゃう[方/かた]がいるんですよ…。\n[引/ひ]っ[張/ぱ]り[上/あ]げるの　けっこう[大変/たいへん]なんですよね。",
+    "french": "Il y a des gens qui sautent dedans, emportés par les combats…\nLes remonter, c'est toute une affaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        396
+      ]
+    ]
+  },
+  {
+    "source": "まさか　あのエンマ[様/さま]に\n[勝利/しょうり]する[方/かた]が　[現/あらわ]れるなんて…！",
+    "french": "Je n'aurais jamais cru que quelqu'un\nvaincrait sire Enma… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        397
+      ]
+    ]
+  },
+  {
+    "source": "[思/おも]わず[仕事/しごと]を[忘/わす]れて　[見入/みい]っちゃいましたよ。",
+    "french": "J'en ai oublié mon travail pour regarder.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        398
+      ]
+    ]
+  },
+  {
+    "source": "ここって　[担当/たんとう]になりたがる[連中/れんちゅう]が\nめちゃくちゃ[多/おお]いんですよ。",
+    "french": "Ici, il y a énormément de gens\nqui veulent ce poste.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        399
+      ]
+    ]
+  },
+  {
+    "source": "なんてったって　[土俵/どひょう]の[真/ま]ん[前/まえ]ですからね！\nこんな[特等席/とくとうせき]で[見/み]られるなんて　[私/わたし]は[幸運/こううん]ですよ！",
+    "french": "Après tout, c'est juste devant le dohyo !\nVoir d'une place pareille, quelle chance j'ai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        400
+      ]
+    ]
+  },
+  {
+    "source": "あ！　[仕事/しごと]はちゃんとしますから　ご[安心/あんしん]を！",
+    "french": "Ah ! Mais je fais bien mon travail, rassurez-vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        401
+      ]
+    ]
+  },
+  {
+    "source": "[妖/よう][獄/ごく]のトビラを[開/ひら]いて　[龍見川端/たつみかわばた]・[南/みなみ]に[戻/もど]りますか？<SEL0001/0/1>",
+    "french": "Ouvrir la porte infernale\net retourner à Émerade sud ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d100g013_npc_text.cfg.bin",
+        402
+      ]
+    ]
+  }
+]

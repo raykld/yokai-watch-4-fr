@@ -1,0 +1,2030 @@
+[
+  {
+    "source": "[味方全員/みかたぜんいん]の[腕力/わんりょく]アップ",
+    "french": "Force ↑ pour tous les alliés.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        107
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方全員/みかたぜんいん]の[物理/ぶつり]・[妖術/ようじゅつ]まもりアップ",
+    "french": "Défense et Déf. magique ↑ pour tous les alliés.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        109
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた][全員/ぜんいん]のＨＰじわじわ[回復/かいふく]",
+    "french": "Soin progressif des PV de tous les alliés",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        111
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方全員/みかたぜんいん]の[妖術/ようじゅつ]まもりアップ",
+    "french": "Déf. magique ↑ pour tous les alliés",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        113
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方全員/みかたぜんいん]の[物理/ぶつり]まもりアップ",
+    "french": "Défense ↑ pour tous les alliés",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        114
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチで[腕力/わんりょく]・[妖力/ようりょく]アップ",
+    "french": "Force et Esprit ↑ en cas de danger",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        115
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチで[物理/ぶつり]・[妖術/ようじゅつ]まもりアップ",
+    "french": "Défense et Déf. magique ↑ en cas de danger.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        116
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチですばやさアップ",
+    "french": "Vitesse ↑ en cas de danger",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        117
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチで[全/ぜん]ステータスアップ",
+    "french": "Toutes les stats ↑ en cas de danger",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        118
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチでＨＰじわじわ[回復/かいふく]",
+    "french": "Soin progressif des PV en cas de danger",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        119
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＨＰ[満/まん]タンですばやさアップ",
+    "french": "Vitesse ↑ quand les PV sont au max.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        122
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[満/まん]タンで[全/ぜん]ステータスアップ",
+    "french": "Toutes les stats ↑ quand les PM sont au max.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        125
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ねらわれてない[間/あいだ]ＨＰじわじわ[回復/かいふく]",
+    "french": "Soin progressif des PV quand on n'est pas ciblé.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        126
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[悪/わる]いとりつきで[全/ぜん]ステータスアップ",
+    "french": "Toutes les stats ↑ sous un mauvais envoûtement !",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        127
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチでおんみつ",
+    "french": "Discrétion en cas de danger",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        131
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[悪/わる]いとりつきでＨＰじわじわ[回復/かいふく]",
+    "french": "Soin progressif des PV sous un mauvais envoûtement",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        136
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[悪/わる]いとりつきで[物理/ぶつり]まもり[大/だい]アップ",
+    "french": "Défense ↑↑ sous un mauvais envoûtement.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        138
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[自分/じぶん]の[良/よ]いとりつき[時間延長/じかんえんちょう]",
+    "french": "Prolonge vos bons envoûtements.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        139
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[自分/じぶん]の[悪/わる]いとりつき[時間短縮/じかんたんしゅく]",
+    "french": "Raccourcit vos mauvais envoûtements",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        143
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[率/りつ]アップ",
+    "french": "Taux de coups critiques ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        145
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[率/りつ]＆クリティカル[受/う]ける[率/りつ]アップ",
+    "french": "Taux de critiques infligés et subis ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        146
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方全員/みかたぜんいん]のクリティカル[率/りつ]アップ",
+    "french": "Taux de critiques ↑ pour tous les alliés",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        147
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おんみつ[中/ちゅう]クリティカル[率/りつ]アップ",
+    "french": "Taux de critiques ↑ en discrétion",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        148
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[威力/いりょく]アップ",
+    "french": "Puissance des critiques ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        149
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[率/りつ]ダウン",
+    "french": "Taux de critiques ↓",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        150
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[遠距離/えんきょり]でクリティカル[率/りつ]アップ",
+    "french": "Taux de critiques ↑ à longue distance",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        151
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[攻撃/こうげき]なしでクリティカル[率/りつ]アップ",
+    "french": "Taux de critiques ↑ sans attaquer",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        152
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[雷属性/かみなりぞくせい]ダメージアップ",
+    "french": "Dégâts de foudre ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        153
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[復活/ふっかつ]したときＨＰ[回復/かいふく]",
+    "french": "Soin des PV à la résurrection.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        155
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[攻撃/こうげき]を[受/う]けるとＹＰ[回復/かいふく]",
+    "french": "Récupère des PM quand on est attaqué",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        164
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方全員/みかたぜんいん]のＹＰ[回復量/かいふくりょう]アップ",
+    "french": "Récupération de PM ↑ pour tous les alliés",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        166
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "リキャスト[速度/そくど]アップ",
+    "french": "Vitesse de recharge ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        167
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[吸収/きゅうしゅう]わざ[耐性/たいせい]アップ",
+    "french": "Résistance aux techniques d'absorption ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        178
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[火属性/ひぞくせい]ダメージアップ",
+    "french": "Dégâts de feu ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        183
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[火/ひ]＆[氷属性/こおりぞくせい]ダメージアップ",
+    "french": "Dégâts de feu et de glace ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        188
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[遠距離/えんきょり]でダメージアップ",
+    "french": "Dégâts ↑ à longue distance.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        196
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[近距離/きんきょり]でダメージアップ",
+    "french": "Dégâts ↑ à courte distance.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        197
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ねらわれやすさアップ",
+    "french": "Risque d'être ciblé ↑.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        200
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "チャージ[速度/そくど]アップ",
+    "french": "Vitesse de charge ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        202
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "わざ[威力/いりょく]アップ",
+    "french": "Puissance des techniques ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        206
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ひっさつわざ[威力/いりょく]アップ",
+    "french": "Puissance des Amultimes ↑ !",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        207
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "アイテム[入手率/にゅうしゅりつ]アップ",
+    "french": "Taux d'obtention d'objets ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        210
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さすらい[玉/だま][出現率/しゅつげんりつ]アップ",
+    "french": "Taux d'apparition des orbes errants ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        211
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ねらわれやすさダウン",
+    "french": "Risque d'être ciblé ↓",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        212
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]を[蘇生/そせい]して[全/ぜん]ステータスアップ",
+    "french": "Toutes les stats ↑ en ranimant un allié",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        214
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "とりつき＆クリティカル[無効/むこう]",
+    "french": "Annule envoûtements et critiques",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        215
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[獲得経験値/かくとくけいけんち]アップ",
+    "french": "Expérience obtenue ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        218
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[消費量/しょうひりょう]アップ",
+    "french": "Consommation de PM ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        219
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[攻撃/こうげき]を[受/う]けてひっさつゲージアップ",
+    "french": "Jauge d'Amultime ↑ quand on est attaqué.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        223
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]の[獲得量/かくとくりょう]アップ",
+    "french": "Argent obtenu ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        225
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スタミナ[回復速度/かいふくそくど]アップ",
+    "french": "Vitesse de récupération d'endurance ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        226
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]さぼり[率/りつ]ダウン",
+    "french": "Taux de paresse des alliés ↓",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        227
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[距離/きょり]アップ",
+    "french": "Distance d'Absorption ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        228
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[吸収/きゅうしゅう][量/りょう]アップ",
+    "french": "Quantité absorbée ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        229
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[消費量/しょうひりょう]ダウン",
+    "french": "Consommation de PM ↓",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        230
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[中/ちゅう]ねらわれやすさアップ",
+    "french": "Risque d'être ciblé ↑ pendant l'Absorption",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        232
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[中/ちゅう]ダメージダウン",
+    "french": "Dégâts ↓ pendant l'Absorption",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        233
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[回避距離/かいひきょり]アップ",
+    "french": "Distance d'esquive ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        234
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[率/りつ]アップ",
+    "french": "Taux d'attaque bonus ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        235
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[威力/いりょく]アップ",
+    "french": "Puissance des attaques bonus ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        236
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[変化系/へんげけい]ひっさつわざ[時間延長/じかんえんちょう]",
+    "french": "Prolonge les Amultimes de transformation",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        238
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "こんすい[率/りつ]アップ",
+    "french": "Taux de K.-O. ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        239
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼/おに]の[手/て][威力/いりょく]アップ",
+    "french": "Puissance du Bras oni ↑",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        240
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[覚醒/かくせい]エンマ[変化/へんげ]",
+    "french": "Transformation en Enma éveillé",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        242
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[夜叉/やしゃ]エンマ[変化/へんげ]",
+    "french": "Transformation en Enma Yaksha",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        243
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]・[天/てん]の[憑依召喚/ひょういしょうかん]",
+    "french": "Conversprit avec Fudo-Myou céleste",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        244
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[怪猫/かいびょう]カマイタチ[変化/へんげ]",
+    "french": "Transformation en Félin Kamaitachi",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        245
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ゴッドサイド[変化/へんげ]",
+    "french": "Transformation en forme Divine",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        246
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ハイパー[変身/へんしん]",
+    "french": "Hyper-transformation",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        247
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[回復/かいふく]わざでおはらい",
+    "french": "Purification par technique de soin",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        248
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチでクリティカル[率/りつ]アップ",
+    "french": "Taux de critiques ↑ en cas de danger",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        251
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[闇/やみ]エンマ[変化/へんげ]",
+    "french": "Transformation en Enma ténébreux",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        252
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バトル[開始/かいし]１[分後/ぷんご][全/ぜん]ステータスアップ",
+    "french": "Toutes les stats ↑ après 1 minute de combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        257
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼玉/おにだま]の[入手率/にゅうしゅりつ]アップ",
+    "french": "Taux d'obtention d'Orboss ↑ !",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        259
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[種族魂/しゅぞくこん]の[入手率/にゅうしゅりつ]アップ",
+    "french": "Taux d'obtention d'âmes de tribu ↑ !",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        260
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "プチ[魂/こん]の[入手率/にゅうしゅりつ]アップ",
+    "french": "Taux d'obtention d'âmes de rang E ↑.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        261
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ぶっとばしですばやさアップ",
+    "french": "Vitesse ↑ à chaque expulsion",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        265
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ぶっとばしでＹＰ[回復/かいふく]",
+    "french": "Récupère des PM en expulsant !",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        266
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[大相撲/おおずもう]バトルで[腕力/わんりょく]・[妖力/ようりょく]アップ",
+    "french": "Force et Esprit ↑ aux Tournois Sumo",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        267
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[近距離/きんきょり]でクリティカル[率/りつ]アップ",
+    "french": "Taux de critiques ↑ à courte distance",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        268
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[玉藻前変化/たまものまえへんげ]",
+    "french": "Transformation en Scolo-pendre",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        269
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]の[妖力/ようりょく]アップⅠ",
+    "french": "Esprit de tous toujours ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        277
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]の[妖術/ようじゅつ]まもりアップⅠ",
+    "french": "Déf. magique de tous toujours ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        286
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]の[妖術/ようじゅつ]まもりアップⅡ",
+    "french": "Déf. magique de tous toujours ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        287
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]の[妖術/ようじゅつ]まもりアップⅢ",
+    "french": "Déf. magique de tous toujours ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        288
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]の[物理/ぶつり]まもりアップⅢ",
+    "french": "Défense de tous toujours ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        291
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ひとりのとき[全/ぜん]ステータスアップⅠ",
+    "french": "Toutes les stats ↑ quand seul I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        292
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ひとりのとき[全/ぜん]ステータスアップⅡ",
+    "french": "Toutes les stats ↑ quand seul II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        293
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ひとりのとき[全/ぜん]ステータスアップⅢ",
+    "french": "Toutes les stats ↑ quand seul III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        294
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]の[良/よ]いとりつき[時間/じかん]アップⅢ",
+    "french": "Bons envoûtements des alliés prolongés III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        303
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]の[悪/わる]いとりつき[時間/じかん]ダウンⅡ",
+    "french": "Mauvais envoûtements des alliés raccourcis II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        305
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]の[悪/わる]いとりつき[時間/じかん]ダウンⅢ",
+    "french": "Mauvais envoûtements des alliés raccourcis III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        306
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[自分/じぶん]の[悪/わる]いとりつき[時間/じかん]ダウンⅠ",
+    "french": "Vos mauvais envoûtements raccourcis I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        307
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[自分/じぶん]の[悪/わる]いとりつき[時間/じかん]ダウンⅢ",
+    "french": "Vos mauvais envoûtements raccourcis III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        309
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[率/りつ]アップⅠ",
+    "french": "Taux de critiques ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        310
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[率/りつ]アップⅡ",
+    "french": "Taux de critiques ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        311
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "クリティカル[率/りつ]アップⅢ",
+    "french": "Taux de critiques ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        312
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ダメージでＹＰ[回復/かいふく]Ⅰ",
+    "french": "Récupère des PM en subissant des dégâts I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        316
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ダメージでＹＰ[回復/かいふく]Ⅱ",
+    "french": "Récupère des PM en subissant des dégâts II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        317
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]のＹＰ[回復量/かいふくりょう]アップⅠ",
+    "french": "Récupération de PM de tous toujours ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        319
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]のＹＰ[回復量/かいふくりょう]アップⅡ",
+    "french": "Récupération de PM de tous toujours ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        320
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[常/つね]に[全員/ぜんいん]のＹＰ[回復量/かいふくりょう]アップⅢ",
+    "french": "Récupération de PM de tous toujours ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        321
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[全/ぜん][属性/ぞくせい]ダメージ[軽減/けいげん]Ⅰ",
+    "french": "Dégâts de tous les éléments ↓ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        322
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[全/ぜん][属性/ぞくせい]ダメージ[軽減/けいげん]Ⅱ",
+    "french": "Dégâts de tous les éléments ↓ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        323
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[全/ぜん][属性/ぞくせい]ダメージ[軽減/けいげん]Ⅲ",
+    "french": "Dégâts de tous les éléments ↓ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        324
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "チャージ[速度/そくど]アップⅠ",
+    "french": "Vitesse de charge ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        334
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "チャージ[速度/そくど]アップⅡ",
+    "french": "Vitesse de charge ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        335
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "チャージ[速度/そくど]アップⅢ",
+    "french": "Vitesse de charge ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        336
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "やるじゃん[効果/こうか]アップⅠ",
+    "french": "Effet des encouragements ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        349
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "やるじゃん[効果/こうか]アップⅡ",
+    "french": "Effet des encouragements ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        350
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]さぼり[率/りつ]ダウンⅠ",
+    "french": "Taux de paresse des alliés ↓ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        355
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]さぼり[率/りつ]ダウンⅡ",
+    "french": "Taux de paresse des alliés ↓ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        356
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[味方/みかた]さぼり[率/りつ]ダウンⅢ",
+    "french": "Taux de paresse des alliés ↓ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        357
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[距離/きょり]アップⅠ",
+    "french": "Distance d'Absorption ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        358
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[距離/きょり]アップⅡ",
+    "french": "Distance d'Absorption ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        359
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[距離/きょり]アップⅢ",
+    "french": "Distance d'Absorption ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        360
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[消費量/しょうひりょう]ダウンⅠ",
+    "french": "Consommation de PM ↓ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        364
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[消費量/しょうひりょう]ダウンⅡ",
+    "french": "Consommation de PM ↓ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        365
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[消費量/しょうひりょう]ダウンⅢ",
+    "french": "Consommation de PM ↓ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        366
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[中/ちゅう]ダメージダウンⅠ",
+    "french": "Dégâts ↓ pendant l'Absorption I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        373
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[中/ちゅう]ダメージダウンⅡ",
+    "french": "Dégâts ↓ pendant l'Absorption II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        374
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[中/ちゅう]ダメージダウンⅢ",
+    "french": "Dégâts ↓ pendant l'Absorption III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        375
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[回避距離/かいひきょり]アップⅠ",
+    "french": "Distance d'esquive ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        376
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[回避距離/かいひきょり]アップⅡ",
+    "french": "Distance d'esquive ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        377
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[回避距離/かいひきょり]アップⅢ",
+    "french": "Distance d'esquive ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        378
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[率/りつ]アップⅠ",
+    "french": "Taux d'attaque bonus ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        379
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[率/りつ]アップⅡ",
+    "french": "Taux d'attaque bonus ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        380
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[率/りつ]アップⅢ",
+    "french": "Taux d'attaque bonus ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        381
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[威力/いりょく]アップⅠ",
+    "french": "Puissance des attaques bonus ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        382
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[威力/いりょく]アップⅡ",
+    "french": "Puissance des attaques bonus ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        383
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ついげき[威力/いりょく]アップⅢ",
+    "french": "Puissance des attaques bonus ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        384
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[変身系必殺時間延長/へんしんけいひっさつじかんえんちょう]Ⅰ",
+    "french": "Amultimes de transformation prolongés I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        388
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[変身系必殺時間延長/へんしんけいひっさつじかんえんちょう]Ⅱ",
+    "french": "Amultimes de transformation prolongés II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        389
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[変身系必殺時間延長/へんしんけいひっさつじかんえんちょう]Ⅲ",
+    "french": "Amultimes de transformation prolongés III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        390
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ガード[系/けい][技/わざ][効果/こうか]アップⅠ",
+    "french": "Effet des techniques de garde ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        397
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ガード[系/けい][技/わざ][効果/こうか]アップⅡ",
+    "french": "Effet des techniques de garde ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        398
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ガード[系/けい][技/わざ][効果/こうか]アップⅢ",
+    "french": "Effet des techniques de garde ↑ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        399
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[回復量/かいふくりょう]アップⅠ",
+    "french": "Récupération de PM ↑ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        400
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ＹＰ[回復量/かいふくりょう]アップⅡ",
+    "french": "Récupération de PM ↑ II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        401
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチで[防御力/ぼうぎょりょく]アップⅠ",
+    "french": "Défense ↑ en cas de danger I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        412
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチで[防御力/ぼうぎょりょく]アップⅡ",
+    "french": "Défense ↑ en cas de danger II",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        413
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ピンチで[防御力/ぼうぎょりょく]アップⅢ",
+    "french": "Défense ↑ en cas de danger III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        414
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "わざ[待/ま]ち[時間短縮/じかんたんしゅく]Ⅰ",
+    "french": "Temps de recharge des techniques ↓ I",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        415
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "わざ[待/ま]ち[時間短縮/じかんたんしゅく]Ⅲ",
+    "french": "Temps de recharge des techniques ↓ III",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        417
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[秘/ひ]められた[力/ちから]を[覚醒/かくせい]させ\nパワーアップする。",
+    "french": "Éveille un pouvoir caché\net augmente la puissance.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        421
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[魂/たましい]を[食/く]らう[妖狐/ようこ]へと[変化/へんげ]し\nパワーアップする。",
+    "french": "Se transforme en renard dévoreur d'âmes\net augmente la puissance.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        427
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "スイトール[中/ちゅう]の　[敵/てき]が[受/う]ける[攻撃/こうげき]を\n[吸収/きゅうしゅう]し　ＨＰをそこそこ[回復/かいふく]する。",
+    "french": "Absorbe les attaques subies par l'ennemi\npendant l'Absorption et soigne un peu les PV.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        530
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[近/ちか]くの[敵/てき]を　[最大/さいだい]４[体/たい]まで\nまとめて[妖気/ようき]スイトールする。",
+    "french": "Absorbe l'énergie Yo-kai de jusqu'à\nquatre ennemis proches à la fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        534
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナヘンゲ【[攻/アタック]】",
+    "french": "Méta. générale (ATQ)",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1004
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナヘンゲ【[守/ガード]】",
+    "french": "Méta. générale (DÉF)",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1005
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナヘンゲ【[癒/ヒール]】",
+    "french": "Méta. générale (SOIN)",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1006
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ミンナゲンキ",
+    "french": "Super-forme générale",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1007
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[怒/いか]りの[火炎/かえん]",
+    "french": "Flammes de la colère",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1348
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[悪夢/あくむ]の[砂嵐/すなあらし]",
+    "french": "Tempête de sable cauchemardesque",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1350
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バックアタック",
+    "french": "Attaque dans le dos",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1355
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "なんだか[寒/さむ]くなイカ？",
+    "french": "Il ne fait pas un peu froid ?",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1392
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "およびだし",
+    "french": "Appel",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1396
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[決断/けつだん]の[Ｅｎｔｅｒ/エンター]キー",
+    "french": "La touche Entrée décisive",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1398
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "シンプルになぐる",
+    "french": "Coup de poing tout simple",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1399
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[和尚/おしょう]のツボ[押/お]し",
+    "french": "Acupression du moine",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1401
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[宇宙旅行/うちゅうりょこう]",
+    "french": "Voyage spatial",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1407
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "とりつき・[解除/かいじょ]",
+    "french": "Envoûtement · levée",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1410
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[滅裂/めつれつ]きりばらす",
+    "french": "Déchiquetage furieux",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1596
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[呪剣/じゅけん]かぶと[割/わ]り",
+    "french": "Lame maudite fend-casque",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1603
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[呪剣/じゅけん][薙/な]ぎ[払/はら]い",
+    "french": "Lame maudite balayante",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1604
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[嘆/なげ]きの[手/て]",
+    "french": "Main des lamentations",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1608
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[鬼哭天中殺/きこくてんちゅうさつ]",
+    "french": "Cri de l'oni céleste",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1618
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[桶/おけ]でスッポーン",
+    "french": "Plouf dans le baquet",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1632
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[風呂/ふろ]に[浸/つ]かる",
+    "french": "Trempette dans le bain",
+    "review": "manual",
+    "locations": [
+      [
+        "battle_skill_text.cfg.bin",
+        1634
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

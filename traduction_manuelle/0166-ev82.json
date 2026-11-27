@@ -1,0 +1,783 @@
+[
+  {
+    "source": "さあ　<NAME_KETA_8888>！\nいっしょに[戦/たたか]うニャンよ！！",
+    "french": "Allez, <NAME_KETA_8888> !\nOn se bat ensemble, nyan !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<CMD_NORMAL_ATTACK>で[CR][妖気/ようき]ピコハン[C]を[使/つか]うニャン！\nガンガン[攻撃/こうげき]しちゃうニャ～ン！",
+    "french": "Avec <CMD_NORMAL_ATTACK>, utilise le [CR]Marteau magique[C], nyan !\nAttaque à fond, nyaaan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<CMD_SKILL>で[CR]『わざ』[C][発動/はつどう]！\n[強力/きょうりょく]な[攻撃/こうげき]ができますよ！",
+    "french": "Avec <CMD_SKILL>, tu déclenches une [CR]« technique »[C] !\nC'est une attaque puissante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "『わざ』は<CMD_SKILL_SELECT>を[押/お]すたびに\n[CR][切/き]り[替/か]え[C]ができますよ！",
+    "french": "Chaque pression sur <CMD_SKILL_SELECT>\n[CR]change[C] de « technique » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ＹＰが[減/へ]ったら　<CMD_VACUUM>[CR][長押/ながお]し[C]して\n[妖気/ようき]を[吸/す]いと～るのです！",
+    "french": "Quand vos PM baissent, [CR]maintenez[C] <CMD_VACUUM>\npour aspirer l'énergie Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]で[戦/たたか]いたいなら\n<CMD_CHARA_CHANGE_U><CMD_CHARA_CHANGE_D>でチェンジできます！",
+    "french": "Pour combattre avec un Yo-kai,\nchangez avec <CMD_CHARA_CHANGE_U><CMD_CHARA_CHANGE_D> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[攻撃/こうげき]するターゲットは\n<CMD_TARGET_L><CMD_TARGET_R>で[変/か]えられますよ！",
+    "french": "Vous pouvez changer de cible\navec <CMD_TARGET_L><CMD_TARGET_R> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]の[攻撃/こうげき]が　キツイでうぃす！\n<CMD_AVOID>でサッと[CR][回避/かいひ][C]できますよ！",
+    "french": "Les attaques ennemies font mal, yo !\nAvec <CMD_AVOID>, vous pouvez [CR]esquiver[C] vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ＹＰが[減/へ]ってきてますよ！\nさあ　[CR][妖気/ようき]スイトール[C]です！",
+    "french": "Vos PM baissent !\nAllez, [CR]Absorption magique[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]に[向/む]かって<CMD_VACUUM>[CR][長押/ながお]し[C]して\nＹＰを[吸/す]いと～るのです！",
+    "french": "[CR]Maintenez[C] <CMD_VACUUM> vers l'ennemi\npour aspirer ses PM !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あぶな～い！！\n[敵/てき]の[攻撃/こうげき]は　ちゃんとよけて！",
+    "french": "Attentiooon !!\nÉvitez bien les attaques ennemies !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]をよ～く[狙/ねら]いたいときは\n<CMD_AIM>の[CR]『ねらう』[C]です！",
+    "french": "Pour bien viser un ennemi,\nutilisez le [CR]« ciblage »[C] avec <CMD_AIM> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<CMD_AIM>[押/お]しながら<CMD_PIN_THROW>で\n[CR]ターゲットピン[C][発射/はっしゃ]です！",
+    "french": "En maintenant <CMD_AIM>, appuyez sur <CMD_PIN_THROW>\npour lancer une [CR]épingle de ciblage[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[味方/みかた]の[妖怪/ようかい]たちが　[狙/ねら]った[相手/あいて]に\n[集中攻撃/しゅうちゅうこうげき]してくれますよ！",
+    "french": "Vos Yo-kai alliés concentreront\nleurs attaques sur la cible visée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_0700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]こそ　[妖怪/ようかい]たちの[必殺技/ひっさつわざ]を\n[使/つか]うチャンスでうぃっす！",
+    "french": "C'est le moment d'utiliser\nles Amultimes de vos Yo-kai, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_1000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<CMD_SUPECIAL_SKILL>でグレート[化/か]！\nもう[一度/いちど]<CMD_SUPECIAL_SKILL>で　[必殺技/ひっさつわざ]です！",
+    "french": "<CMD_SUPECIAL_SKILL> pour l'Éveil !\nEncore <CMD_SUPECIAL_SKILL> pour l'Amultime !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_1000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　どうだ！\n[戦況/せんきょう]が　[大/おお]きく[傾/かたむ]いてきたぞ！",
+    "french": "Et voilà ! Alors ?!\nLe combat bascule nettement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[戦況/せんきょう]が[大/おお]きく[傾/かたむ]いてきた！\n[決着/けっちゃく]は[近/ちか]いか！！",
+    "french": "Le combat bascule nettement !\nLe dénouement est-il proche ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2010.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　[押/お]してる[押/お]してる！\nこのまま[押/お]し[切/き]るか！！",
+    "french": "Allez ! Ça pousse, ça pousse !\nVa-t-il l'emporter sur sa lancée ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2020.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[戦力/せんりょく]の[差/さ]が[開/ひら]いてきたか！？\nさああ！　どうなる！？",
+    "french": "L'écart de forces se creuse ?!\nAllez ! Que va-t-il se passer ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2030.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[戦力/せんりょく][差/さ]が[広/ひろ]がってきたぞ…！\nこのまま[終/お]わってしまうのか！？",
+    "french": "L'écart de forces se creuse… !\nEst-ce que ça va se terminer comme ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2040.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まりましたぁぁ！\n[宙/ちゅう]を[切/き]り[裂/さ]く　ぶっとばしぃぃ！",
+    "french": "Et c'est fait !\nUne expulsion qui fend les airs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[見事/みごと]ぉぉ！！\nぶっとばしが　[決/き]まったぁぁ！",
+    "french": "Magnifiiique !!\nL'expulsion est réussie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まったああ！！\n[豪快/ごうかい]なぶっとばしだあぁぁ！！",
+    "french": "C'est faiiit !!\nUne expulsion spectaculaire !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2120.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これは[強/つよ]い！\n[強烈/きょうれつ]な[一発/いっぱつ]が[決/き]まりましたぁ！",
+    "french": "Quelle puissance !\nUn coup terrible a porté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2130.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まったあぁぁ！\n[国技館/こくぎかん]が　[大歓声/だいかんせい]に[包/つつ]まれます！",
+    "french": "C'est faiiit !\nLe stade explose de joie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2140.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[豪快/ごうかい]にいったぁぁ！\n[土俵/どひょう]の[外/そと]へ　まっさかさまぁぁ！",
+    "french": "Spectaculaire !\nIl tombe la tête la première hors du dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まったああ！\nモーレツな　ぶっとびぃぃ！！",
+    "french": "C'est faiiit !\nUne envolée phénoménale !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2160.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[豪快/ごうかい]にいったあ！\nたまらず　[場外/じょうがい]だあぁぁ！",
+    "french": "Spectaculaire !\nIl n'y résiste pas, il est dehors !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これは[見事/みごと]な[一発/いっぱつ]！\n[豪快/ごうかい]にぶっとばした～！",
+    "french": "Quel coup magnifique !\nUne expulsion spectaculaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2210.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[強烈/きょうれつ]な[一撃/いちげき]が[入/はい]ったあ～！\nこれはたまらず[場外/じょうがい]へ！",
+    "french": "Un coup terrible a porté !\nIl ne résiste pas et sort du cercle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2220.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おおっと！　[耐/た]えきれない！\n[場外/じょうがい]へぶっとんでしまったぁ！！",
+    "french": "Oh là là ! Il ne tient pas !\nIl est éjecté hors du dohyo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2230.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[相手/あいて]がふらふらしてますよ！\n[今/いま]がチャンスです！",
+    "french": "L'adversaire est étourdi !\nC'est le moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[効/き]いてますよ！！\nさあ！　その[調子/ちょうし]！！",
+    "french": "Ça marche !!\nAllez ! Continuez comme ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2310.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "きたあああ！\n[相手/あいて]がふらついてますよ！",
+    "french": "Ça y eeest !\nL'adversaire chancelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2320.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ナイスでうぃっす！\nぶっとばしを[決/き]めるでうぃす！",
+    "french": "Bien joué, yo !\nPlacez une expulsion, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2330.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃーー！\nチャンス[到来/とうらい]でうぃす！！",
+    "french": "Ouaiiis !\nVoilà notre chance, yo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2340.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[相手/あいて]がふらふらしてます！\n[今/いま]のうちに　トドメでうぃす！",
+    "french": "L'adversaire est étourdi !\nAchevez-le maintenant, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2350.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぎゃー！　\nふらついてると　まずいですよ！　",
+    "french": "Aaah !\nÊtre étourdi, c'est mauvais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まずいでうぃっす！\n[味方/みかた]が　フラフラ[状態/じょうたい]ですよ！",
+    "french": "C'est mauvais, yo !\nUn allié est étourdi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2410.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふらふらしちゃって\nこれは　ピンチでうぃす！！",
+    "french": "Il est tout étourdi,\nc'est la catastrophe, yo !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2420.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まずいですよ！！\nふらふらしちゃってます！！",
+    "french": "C'est mauvais !!\nIl est tout étourdi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2430.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やばいでうぃす！\n[動/うご]けなくなっちゃってますよ！",
+    "french": "C'est grave, yo !\nIl ne peut plus bouger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2440.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やばいですよ！！\nふらふらしちゃって　[大/だい]ピンチ！",
+    "french": "C'est grave !!\nIl est étourdi, gros danger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2450.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[強烈/きょうれつ]な[一撃/いちげき]がはいったあ！\nのこった！！　のこったあ！！",
+    "french": "Un coup terrible a porté !\nTiens bon !! Tiens boooon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さああ！！\n[土俵際/どひょうぎわ]で　のこったあ！",
+    "french": "Allez !!\nIl tient bon au bord du dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2510.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "のこった！　のこった！\n[何/なん]とか[踏/ふ]みとどまっています！",
+    "french": "Tiens bon ! Tiens bon !\nIl parvient à résister !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2520.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "のこった　のこった！！\n[土俵際/どひょうぎわ]で　ギリギリ[耐/た]えている！",
+    "french": "Tiens bon, tiens bon !!\nIl résiste de justesse au bord du dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2530.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これは[会心/かいしん]の[一撃/いちげき]いぃぃ！！\n[土俵際/どひょうぎわ]で　[大/だい]ピンチだあ！",
+    "french": "Un coup critiiique !!\nIl est en grand danger au bord du dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2540.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]ましたぁ！\nここで[大技/おおわざ]が[炸裂/さくれつ]だああ！",
+    "french": "Le voilààà !\nUne grosse technique explose ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[出/で]ましたぁぁ！\n[渾身/こんしん]の　ひっさつわざぁぁ！",
+    "french": "La voilààà !\nUn Amultime de toutes ses forces !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[出/で]たああ！！\nここで　ひっさつわざぁぁ！！",
+    "french": "Le voilààà !!\nL'Amultime maintenant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[出/で]ましたあああ！\n[超絶怒涛/ちょうぜつどとう]のひっさつわざ！",
+    "french": "Le voilààà !\nUn Amultime d'une violence inouïe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]た[来/き]た[来/き]たあ！\nド[派手/はで]な　ひっさつだあぁぁ！",
+    "french": "Ça arrive, ça arrive, ça arrive !\nUn Amultime fracassant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ひっさつわざだぁぁ！\nさあこれで　[戦況/せんきょう]が[動/うご]くのか！？",
+    "french": "C'est un Amultiiime !\nVa-t-il faire basculer le combat ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[勝負/しょうぶ]ありぃ！！\n[白熱/はくねつ]の[取組/とりくみ]も　ついに[決着/けっちゃく]！",
+    "french": "C'est terminé !!\nCe combat bouillant trouve enfin son issue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まった～！\nここで[決着/けっちゃく]だあ！！",
+    "french": "C'est fait !\nLe combat est terminé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2710.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここで！\n[取組/とりくみ]！　[終/しゅう]～[了/りょう]～！！",
+    "french": "Et voilà !\nFin… du… combat !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2720.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まったああ！！\n[勝利/しょうり]の[花火/はなび]が　どんどこどーん！",
+    "french": "C'est faiiit !!\nLes feux d'artifice de la victoire, boum boum !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2730.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここで　[決着/けっちゃく]～！！\n[勝利/しょうり]の[花火/はなび]が[会場/かいじょう]を[照/て]らします！",
+    "french": "Le combat est terminé !!\nLes feux d'artifice de la victoire illuminent le stade !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2740.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[勝負/しょうぶ]ありぃぃ！\nそこまでぇぇ！！",
+    "french": "C'est terminééé !\nArrêtez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_2750.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ななな[何事/なにごと]でうぃす～！？\nもしや　[怒/おこ]らせちゃいました…？",
+    "french": "Qu… qu'est-ce qui se passe, yo ?!\nOn l'aurait mis en colère… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　お[気/き]をつけて！\n[攻撃/こうげき]に　[注意/ちゅうい]してください！",
+    "french": "Tout le monde, attention !\nMéfiez-vous de ses attaques !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うぃす～～～！？\nなんか　やばい[雰囲気/ふんいき]ですよ！",
+    "french": "Yooo ?!\nL'ambiance devient franchement dangereuse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3010.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　[耐/た]えてください！\nこまめに[回復/かいふく]しましょう！",
+    "french": "Tenez bon, tout le monde !\nSoignez-vous régulièrement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3010.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なにやら　[様子/ようす]が…！\n[危険/きけん]な[香/かお]りがしますよ～！！",
+    "french": "Il se passe quelque chose… !\nÇa sent le danger !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3020.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これは　[耐/た]えるしかありません！\nみなさん　ふんばってください！",
+    "french": "Il n'y a plus qu'à encaisser !\nTenez bon, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3020.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これまでとは　[明/あき]らかに\n[様子/ようす]が　ちがいますね…！",
+    "french": "Il n'est clairement plus\ncomme tout à l'heure… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3030.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[緊急事態発生/きんきゅうじたいはっせい]！\nお[互/たが]いを[守/まも]りましょう！",
+    "french": "Situation d'urgence !\nProtégeons-nous les uns les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3030.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぎゃ～～～！\n[本気/ほんき]で[怒/おこ]らせたみたいでうぃす！",
+    "french": "Aaaaah !\nOn l'a vraiment mis en colère, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3040.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[体力/たいりょく]は　[大丈夫/だいじょうぶ]ですか！？\nみんなで[乗/の]り[越/こ]えましょう！",
+    "french": "Vous avez encore assez de PV ?!\nSurmontons ça tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev82_3040.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1839 @@
+[
+  {
+    "source": "でも　メインメンバーに\nきみたちのチーム[以外/いがい]の[妖怪/ようかい]が　いるみたいだよ？",
+    "french": "Mais il y a dans ton équipe principale\ndes Yo-kai qui ne sont pas de ton équipe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]ミッチー[C]は　[別/べつ]のチームで[参加/さんか]するみたいだし\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Typ[C] participe avec une autre équipe,\nje vais le retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]オロチ[C]は　[別/べつ]のチームで[参加/さんか]するみたいだし\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Octorgone[C] participe avec une autre équipe,\nje vais le retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]ミッチー[C]と[CG2]オロチ[C]は　[別/べつ]のチームで[参加/さんか]するみたいだし\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Typ[C] et [CG2]Octorgone[C] participent avec une autre équipe,\nje vais les retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "キュピーン！　[楽/たの]しいバトルだったよ！\n[次/じ]も　がんばってね！",
+    "french": "Kyupiiin ! C'était un combat amusant !\nBon courage pour la suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "キュピーン♪　[次/つぎ]は[決勝/けっしょう]だよ！\nがんばってね！",
+    "french": "Kyupiiin ♪ Ensuite, c'est la finale !\nBon courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "キュピーン♪\nあとは[優勝/ゆうしょう]カップをもらうだけだね！",
+    "french": "Kyupiiin ♪\nIl ne vous reste plus qu'à recevoir la coupe !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "キュピーン♪\nキミたちに　[幸運/こううん]がありますように！",
+    "french": "Kyupiiin ♪\nQue la chance soit avec vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "キュピーン♪　この[勝負/しょうぶ]はボクらがもらうよ！\nぜったい　[負/ま]けないもんね！",
+    "french": "Kyupiiin ♪ Ce combat est pour nous !\nOn ne perdra jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[負/ま]けちゃった。\n[自信/じしん]あったんだけどなあ！",
+    "french": "Hmm, on a perdu.\nPourtant, j'étais confiant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]のオロチと　オームタのジャー[坊/ぼう]…\nどっちが[真/しん]の[Ｈ/ヘビ]－[１/ワン]になるかな…！？",
+    "french": "L'Octorgone du futur ou Serpentin d'Ōmuta…\nLequel sera le vrai champion du H-1… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]は　ボクらが[優勝/ゆうしょう]するからな！",
+    "french": "La prochaine fois, c'est nous qui gagnerons !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "オームタ　[行/い]ってみようかな～！",
+    "french": "Je vais peut-être aller à Ōmuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ボクら　けっこう[強/つよ]いんだからね！\n[全力/ぜんりょく]で　[戦/たたか]おうね～！",
+    "french": "On est plutôt forts, tu sais !\nBattons-nous à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーとオロチさんの[勝負/しょうぶ]も\n[見/み]たかったなぁ～！",
+    "french": "J'aurais bien voulu voir aussi\nle combat entre Typ et Octorgone !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ボクらに[勝/か]ったんだから\n[優勝/ゆうしょう]してよね！",
+    "french": "Vous nous avez battus,\nalors gagnez le tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ボクらの[幸運/こううん]が\nきみたちを[勝利/しょうり]に[導/みちび]いたかな～？",
+    "french": "Notre chance vous a menés\nà la victoire, peut-être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]は　ぼくたちと[組/く]んでみない？\nな～んてね！",
+    "french": "La prochaine fois, vous ferez équipe avec nous ?\nJe plaisante !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]の[相手/あいて]って\nオームタってとこから[来/き]たんだって…！",
+    "french": "Les prochains adversaires\nviennent d'un endroit appelé Ōmuta… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[試合/しあい]って　[出/で]るよりも[見/み]る[方/ほう]が\nじつは　[好/す]きなんだよね…。",
+    "french": "Les combats, en fait, je préfère\nles regarder que d'y participer…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ハラハラ…　ドキドキ…。",
+    "french": "Suspense… palpitations…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[表彰式/ひょうしょうしき]　まだかなぁ。",
+    "french": "La remise des prix, c'est pour quand ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーさんも　[元気/げんき]になってよかった…。",
+    "french": "Heureusement que Typ va mieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "キミたち　つよそうだね…。\n[勝/か]てるかなぁ…　[心配/しんぱい]だなぁ…。",
+    "french": "Vous avez l'air forts…\nOn va gagner… ? Ça m'inquiète…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ボクたち…　まだまだ\nヘビっぽさが　[足/た]りなかったかな…？",
+    "french": "On n'était peut-être…\npas encore assez serpents… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "『ザ・シャドウ・オロチ』に[勝/か]てるように\nボクたちの[幸運/こううん]　おすそわけしとくね…。",
+    "french": "Pour que vous battiez « The Shadow Octorgone »,\nje vous donne un peu de notre chance…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[主催者/しゅさいしゃ]さん…\nどうしちゃったんだろう…。",
+    "french": "L'organisateur…\nqu'est-ce qui lui est arrivé…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ジャー[坊/ぼう]さんって\n[大蛇/だいじゃ]の[化身/けしん]だったんだね。",
+    "french": "Serpentin était donc\nl'incarnation d'un grand serpent.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "よく　これだけの[妖怪/ようかい]を[集/あつ]めたものだ。\nヘビ[妖怪業界/ようかいぎょうかい]の[未来/みらい]は[明/あか]るいな。",
+    "french": "Réunir autant de Yo-kai…\nL'avenir du milieu des Yo-kai serpents est radieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "だが　メインメンバーに\nお[前/まえ]たちのチーム[以外/いがい]の[妖怪/ようかい]が　いるみたいだぞ？",
+    "french": "Mais il y a dans ton équipe principale\ndes Yo-kai qui ne sont pas de ton équipe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]ミッチー[C]は　[別/べつ]のチームで[参加/さんか]しているし\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Typ[C] participe avec une autre équipe,\nje vais le retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "だが　メインメンバーに　[私/わたし]がいるみたいだぞ？",
+    "french": "Mais je suis dans ton équipe principale, on dirait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]オロチ[C]は　[対戦相手/たいせんあいて]だから\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Octorgone[C] est un adversaire,\nje vais le retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]ミッチー[C]と[CG2]オロチ[C]は　[別/べつ]のチームで[参加/さんか]しているし\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Typ[C] et [CG2]Octorgone[C] participent avec une autre équipe,\nje vais les retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "３[人/にん]で[力/ちから]をあわせたが\nお[前/まえ]たちには　およばなかったようだな。",
+    "french": "Nous avons uni nos forces à trois,\nmais ça n'a pas suffi contre vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[優勝/ゆうしょう]おめでとう。",
+    "french": "Félicitations pour votre victoire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]の『[Ｈ/ヘビ]－[１/ワン]グランプリ』では\n[優勝/ゆうしょう]してみせる。",
+    "french": "Au prochain « Grand Prix H-1 »,\nje gagnerai.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[血/ち]がたぎるなッ！\nワクワクしてくるぞッ！",
+    "french": "Mon sang bouillonne !\nJe suis tout excité !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　[次/つぎ]の[相手/あいて]か！\nいいぞ！　かかってこいッ！",
+    "french": "C'est vous, nos prochains adversaires !\nParfait ! Venez !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[負/ま]けたのは　くやしいが\nとても　アツい[戦/たたか]いだったッ！",
+    "french": "Perdre, c'est rageant,\nmais c'était un combat bouillant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[楽/たの]しいバトルだったッ！\nまたいつか　[戦/たたか]おうッ！",
+    "french": "C'était un combat amusant !\nBattons-nous encore un jour !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[全身/ぜんしん]の[血/ち]がたぎる\n[熱/あつ]い[大会/たいかい]だったなッ！",
+    "french": "Un tournoi brûlant\nqui m'a fait bouillir le sang !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "…[誰/だれ]かを[消/け]す[仕事/しごと]かと[思/おも]ったが\n[今回/こんかい]は　[違/ちが]うようだ。",
+    "french": "… Je pensais que c'était un travail pour éliminer quelqu'un,\nmais pas cette fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "なかなか　ホネがありそうだな…。",
+    "french": "Vous avez l'air coriaces…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "…[次/つぎ]こそは。",
+    "french": "… La prochaine fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　よからぬ[気配/けはい]が…。",
+    "french": "Je sens comme une présence malsaine…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "…すがすがしい[気分/きぶん]だ。",
+    "french": "… Je me sens l'esprit léger.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "オレの１[回戦/かいせん]の[相手/あいて]は　ミッチーか。\nどちらが２[回戦/かいせん]に[進/すす]めるか　[楽/たの]しみだな。",
+    "french": "Mon adversaire du premier tour, c'est Typ.\nJ'ai hâte de voir qui passera au deuxième tour.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "１[回戦/かいせん]の　[私/わたし]とミッチーの[勝負/しょうぶ]は\n[私/わたし]の[勝利/しょうり]で[決着/けっちゃく]がついた。",
+    "french": "Mon combat du premier tour contre Typ\ns'est conclu par ma victoire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　[決勝/けっしょう]まで[勝/か]ち[上/あ]がってきたら\nシャドウサイドの[姿/すがた]で　[相手/あいて]をしよう。",
+    "french": "Si vous arrivez jusqu'en finale,\nje vous affronterai sous ma forme Crépuscule.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "…おや？　メインメンバーに\nお[前/まえ]たちのチーム[以外/いがい]の[妖怪/ようかい]が　いるみたいだが…？",
+    "french": "… Hm ? Il y a dans ton équipe principale\ndes Yo-kai qui ne sont pas de ton équipe… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "（[CG2]オロチ[C]は　[別/べつ]のチームで[参加/さんか]しているし\n[CR2]メインメンバー[C]から[外/はず]しておこうかな）",
+    "french": "([CG2]Octorgone[C] participe avec une autre équipe,\nje vais le retirer de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "すまないが　ミッチーを[頼/たの]む。",
+    "french": "Désolé, mais je vous confie Typ.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "とんだトラブルもおきたが\n[無事/ぶじ]に[閉幕/へいまく]できてよかった。",
+    "french": "Il y a eu un sacré problème,\nmais heureusement, le tournoi a pu se terminer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "もちろん[私/わたし]も[参加/さんか]しますよ！\nお[互/たが]い[勝/か]ち[抜/ぬ]いて　[決勝/けっしょう]でお[会/あ]いしましょう！",
+    "french": "Bien sûr que je participe aussi !\nGagnons chacun nos combats et retrouvons-nous en finale !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "はひ～ん…！\nこの[私/わたし]が　１[回戦/かいせん]で　[負/ま]けてしまった…！",
+    "french": "Haaa… !\nMoi, perdre au premier tour… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "はひ～ん…　[決勝/けっしょう]に[出/で]たかった…！",
+    "french": "Haaa… Je voulais aller en finale… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "（そうだ　ミッチーをメインメンバーに[入/い]れてあげたら\n[同/おな]じチームとして　[優勝/ゆうしょう]したことにならないかな？）",
+    "french": "(Ah oui, si je mets Typ dans l'équipe principale,\nil aura gagné avec nous, non ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "（って[無理/むり]だよね…　やっぱり[表彰式/ひょうしょうしき]が[終/お]わるまでは\n[CG2]ミッチー[C]を　[CR2]メインメンバー[C]から[外/はず]しておこう…）",
+    "french": "(Non, impossible… Jusqu'à la fin de la remise des prix,\nje vais retirer [CG2]Typ[C] de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "（って[無理/むり]だよな…　やっぱり[表彰式/ひょうしょうしき]が[終/お]わるまでは\n[CG2]ミッチー[C]を　[CR2]メインメンバー[C]から[外/はず]しておこう…）",
+    "french": "(Non, impossible… Jusqu'à la fin de la remise des prix,\nje retire [CG2]Typ[C] de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "（[表彰式/ひょうしょうしき]が[終/お]わるまでは\n[CG2]オロチ[C]を　[CR2]メインメンバー[C]から[外/はず]しておこうかな…）",
+    "french": "(Jusqu'à la fin de la remise des prix,\nje vais retirer [CG2]Octorgone[C] de l'[CR2]équipe principale[C]…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "（って[無理/むり]だよね…　やっぱり[表彰式/ひょうしょうしき]が[終/お]わるまでは\n[CG2]ミッチー[C]と[CG2]オロチ[C]も　[CR2]メインメンバー[C]から[外/はず]そう…）",
+    "french": "(Non, impossible… Jusqu'à la fin de la remise des prix,\nje retire aussi [CG2]Typ[C] et [CG2]Octorgone[C] de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "（って[無理/むり]だよな…　やっぱり[表彰式/ひょうしょうしき]が[終/お]わるまでは\n[CG2]ミッチー[C]と[CG2]オロチ[C]も　[CR2]メインメンバー[C]から[外/はず]そう…）",
+    "french": "(Non, impossible… Jusqu'à la fin de la remise des prix,\nje retire aussi [CG2]Typ[C] et [CG2]Octorgone[C] de l'[CR2]équipe principale[C].)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "ジャー[坊/ぼう]くんと　<NAME_NATSUME_8>さんたちのおかげで\nすばらしい[大会/たいかい]になりました！",
+    "french": "Grâce à Serpentin et à <NAME_NATSUME_8> et ses amis,\nce fut un tournoi magnifique !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "ぼくたちの　[初戦/しょせん]の[相手/あいて]は\nツチノコチーム『[幸運/こううん]のニョロロンズ』ばい！",
+    "french": "Notre premier adversaire, c'est l'équipe des Noko,\nles « Serpentins Porte-Bonheur », té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "ぼくも　オームタに[幸運/こううん]を[呼/よ]べる\n[大蛇/だいじゃ]をめざすばい！",
+    "french": "Moi aussi, je veux devenir un grand serpent\nqui porte bonheur à Ōmuta, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "[次/つぎ]のチームは『[ＯＲＯＣＨＩ/オロチ][隊/たい]』！\nオロチと[影/かげ]オロチ　そしてヒカリオロチのチームばい！",
+    "french": "L'équipe suivante, c'est l'« Escouade OROCHI » !\nL'équipe d'Octorgone, Octorgombre et Luminoct, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]から[来/き]てくれた　オロチ３[人組/にんぐみ]…！\nオロチたちにも　オームタの[力/ちから]ばアピールするばい！",
+    "french": "Les trois Octorgone venus du monde passé… !\nJe vais aussi leur montrer la force d'Ōmuta, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "いよいよ　[決勝戦/けっしょうせん]！\n[次/つぎ]の[相手/あいて]は『ザ・シャドウ・オロチ』ばい！",
+    "french": "Enfin la finale !\nLe prochain adversaire, c'est « The Shadow Octorgone », té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "みんなが　チームで[戦/たたか]っている[中/なか]\nひとりで[決勝/けっしょう]までのぼりつめた　[強者/きょうしゃ]ばい！",
+    "french": "Alors que tout le monde se bat en équipe,\nil est arrivé en finale tout seul, un vrai costaud, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "[大会/たいかい]にさそってくれた　[大蛇/だいじゃ]ともだちと\n[決勝/けっしょう]で[戦/たたか]えるなんて…　ぎゃん　うれしか～！",
+    "french": "Affronter en finale mon ami grand serpent\nqui m'a invité au tournoi… je suis trop content, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーを　はげますばい！",
+    "french": "Je vais encourager Typ, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "オームタとジャー[坊/ぼう]を\nこれからも　よろしくば～い！",
+    "french": "Continuez à aimer Ōmuta\net Serpentin, té !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "この[大会/たいかい]のために　トビラを[通/とお]る[許可/きょか]をもらった[妖怪/ようかい]も\nた～くさんいるみたいです！",
+    "french": "Il paraît que beaucoup de Yo-kai ont obtenu\nl'autorisation de passer la Porte pour ce tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "あとは　[表彰式/ひょうしょうしき]だけですね！\nいつはじまるんでしょうか…？",
+    "french": "Il ne reste plus que la remise des prix !\nQuand va-t-elle commencer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "[地味/じみ]に[来/き]ちゃいました…\n[未来/みらい]では　こんな[大会/たいかい]が[開/ひら]かれているんですね…。",
+    "french": "Je suis venu discrètement…\nDans le futur, il y a ce genre de tournoi…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "ぬっ　ぬほふっ！\n（おれも　[出/で]たかった！）",
+    "french": "Nu… nuhofu !\n(Moi aussi, je voulais participer !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "ぬほっ　ぬふふっ！\n（お[前/まえ]たちが　[勝/か]ちあがるなんてな！）",
+    "french": "Nuho, nufufu !\n(Je n'aurais jamais cru que vous gagneriez !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "ぬほっ　ぬほぬほ！\n（ジャー[坊/ぼう]　かわいかった！）",
+    "french": "Nuho, nuhonuho !\n(Serpentin était trop mignon !)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "メラメラァ！\n[応援/おうえん]にも　[熱/ねつ]が[入/はい]るな！",
+    "french": "Flamme !\nÇa chauffe aussi dans les encouragements !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "ジャー[坊/ぼう]たちのバトル\nアツかったぜ！　メラァ！",
+    "french": "Les combats de Serpentin et des autres,\nc'était brûlant ! Flamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "ピンとこんなぁ～\nもっとハデな[試合/しあい]が[見/み]たいなぁ～。",
+    "french": "Ça ne m'inspire pas…\nJe voudrais voir des combats plus spectaculaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]がヘビ[妖怪/ようかい]の　ナンバーワンになるナリ！？\nぜんぜん[予想/よそう]がつかないナリ～！",
+    "french": "Qui sera le numéro un des Yo-kai serpents, nari ?!\nImpossible à prévoir, nari !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "シュポ～～！\nな～んか　やな[予感/よかん]するナリ～。",
+    "french": "Tchou-tchouuu !\nJ'ai comme un mauvais pressentiment, nari.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "コロン…　セミ[妖怪/ようかい]も[大会/たいかい]を[開/ひら]こうかなぁ。",
+    "french": "Colon… Les Yo-kai cigales devraient aussi organiser un tournoi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "セミプロばかりを[集/あつ]めた\n『[Ｓ/セミ]－[１/ワン]グランプリ』　みたいなの…。",
+    "french": "Un « Grand Prix C-1 »\nqui ne réunirait que des semi-pros…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "オームタって　どのあたりにあるミン？\n[行/い]ってみたいミ～ン！",
+    "french": "Ōmuta, c'est où, min ?\nJe veux y aller, miiin !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "フレー♪　フレー♪　オロチ♪\nコンたん　[応援/おうえん]しちゃうんだから～！",
+    "french": "Allez ♪ Allez ♪ Octorgone ♪\nJeniflair t'encourage à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "え～ん　オロチ[様/さま]　[負/ま]けちゃった。",
+    "french": "Ouiiin, maître Octorgone a perdu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "たとえ　[人間/にんげん]と[手/て]を[組/く]もうとも…",
+    "french": "Même en s'alliant à des humains…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]にとらわれし　[我/わ]が[主/あるじ]を[助/たす]けるためならば…。",
+    "french": "Pour sauver mon maître, prisonnier d'Inamygal…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　あの[娘/むすめ]…\n[言/い]うに[事欠/ことか]いて「[引率/いんそつ]の[先生/せんせい]」とはな…。　",
+    "french": "Hé… Cette fille…\nme traiter de « professeur accompagnateur », quand même…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]…　[商店街/しょうてんがい]…　[女郎蜘蛛/じょろうぐも]との[戦/たたか]い…。\nまさかここは　[洞潔先生/どうけつせんせい]の[記憶/きおく]の[中/なか]…？",
+    "french": "Le Mont Sōken… le quartier commerçant… le combat contre Inamygal…\nCe serait… dans les souvenirs de M. Yoros… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]は[倒/たお]したはずなのに…\nどうして　また[糸/いと]に[覆/おお]われているの…？",
+    "french": "On avait pourtant vaincu Inamygal…\nPourquoi tout est encore couvert de fils… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "[女郎蜘蛛/じょろうぐも]はいなさそうだけど…\nちょっとイヤな[場所/ばしょ]だよな…　ここは…。",
+    "french": "Inamygal n'a pas l'air d'être là…\nmais c'est un endroit un peu désagréable… ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d105g001_npc_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "やった　カギってこれだよね！\n[急/いそ]いで　イツキくんの[部屋/へや]にもどろう！",
+    "french": "Ouais, c'est sûrement la clé !\nVite, retournons dans la chambre de Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これで　ドアを[開/あ]けられるね！\n[急/いそ]いで　イツキくんの[部屋/へや]にもどらないと！",
+    "french": "Avec ça, on pourra ouvrir la porte !\nIl faut vite retourner dans la chambre de Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どこ[行/い]っちゃったんだろうね　ハルヤ…。",
+    "french": "Où est-ce qu'il est passé, Antony…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "タエちゃん　おまじない　いっぱい[知/し]ってるんだね！\nふふっ　もっと[聞/き]かせて！",
+    "french": "Colette, tu connais plein de formules porte-bonheur !\nHi hi, raconte-m'en encore !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くんの[様子/ようす]　[見/み]てきてくれるの？\nありがとね　<NAME_TOUMA_888>。",
+    "french": "Tu veux bien aller voir comment va Sakami ?\nMerci, <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ハルヤのやつ　イマイチ[何/なに][考/かんが]えてるか\nわかんないんだよな…。",
+    "french": "Antony, on sait jamais trop\nà quoi il pense…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "アイツにも　なんか[考/かんが]えがあるんだろうけどさ\n[仲間/なかま]のこと　もうちょっと[頼/たよ]ってほしいよな。",
+    "french": "Il a sûrement ses raisons,\nmais il pourrait compter un peu plus sur ses amis.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]と　ともだちになれるってスゴイね！\nオレ　もっといろんな[妖怪/ようかい]と[会/あ]ってみたいよ！",
+    "french": "Devenir ami avec des Yo-kai, c'est génial !\nMoi, je veux rencontrer encore plus de Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "タエ……\nくそっ　オレのせいで…！",
+    "french": "Colette……\nBon sang, c'est ma faute… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さんのごちそう　おいしかったな～。\nハルヤも　[食/た]べに[来/く]ればよかったのに。",
+    "french": "Le festin de M. Wictotum était trop bon.\nAntony aurait dû venir manger.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "よう　[妖怪探偵団/ようかいたんていだん]。\n[調子/ちょうし]はどうだ？",
+    "french": "Salut, les détectives Yo-kai.\nComment ça va ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "こっちの[世界/せかい]のことは　まかせておけ！\n[他/ほか]の[世界/せかい]のことは　たのんだぜ！",
+    "french": "Ce monde-ci, laissez-le-moi !\nLes autres mondes, je compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]ひとりで[行/い]かせちまって　[悪/わる]いな。\n[辛/つら]いときには　いつでも[帰/かえ]ってこいよ。",
+    "french": "Désolé de te laisser partir seul.\nQuand c'est dur, reviens quand tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]だよ　イツキ！　オレはひとりじゃない！\n[探偵団/たんていだん]のみんなと[一緒/いっしょ]だし　イツキやタエもここにいるだろ？",
+    "french": "Ça va aller, Daniel ! Je ne suis pas seul !\nJe suis avec les détectives, et toi et Colette êtes ici, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そうだな。\nまかせたぜ　<NAME_SHIN_8888>！",
+    "french": "Oui, c'est vrai.\nJe compte sur toi, <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "よう　[探偵団/たんていだん]！　[戻/もど]ってきたのか？\n[例/れい]の[巻物/まきもの]のことだったら　タエに[聞/き]いてくれ。",
+    "french": "Salut, les détectives ! Vous êtes revenus ?\nPour le rouleau, demandez à Colette.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "『[黒/くろ]い[太陽/たいよう]』…\nくわしくはわからなかったが　[相当/そうとう]やばそうだな。",
+    "french": "Le « soleil noir »…\nOn n'en sait pas plus, mais ça a l'air vraiment dangereux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "もう[少/すこ]し[調/しら]べたら　オレたちは[先/さき]に[妖魔界/ようまかい]に[行/い]く。\nお[前/まえ]たちも[気/き]をつけて[来/こ]いよ！　[待/ま]ってるからな！",
+    "french": "Quand on aura un peu plus cherché, on partira devant dans le monde des Yo-kai.\nFaites attention en venant ! On vous attend !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　<NAME_SHIN_8888>…\nどんなことがあっても　[最後/さいご]まであきらめんなよ！",
+    "french": "Dis, <NAME_SHIN_8888>…\nQuoi qu'il arrive, n'abandonne jamais jusqu'au bout !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチのランクも[上/あ]げてきたし\nこれで　[閻魔武闘会/えんまぶとうかい]の[出場資格/しゅつじょうしかく]はバッチリだな！",
+    "french": "On a fait monter le rang des Yo-kai Watch,\nmaintenant, on peut participer au tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[大会/たいかい]までもうすぐだし\n[今日/きょう]はそろそろ　[休/やす]んでおくか？<SEL0001/0/1>",
+    "french": "Le tournoi est bientôt,\non se repose pour aujourd'hui ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]のヤツ　オレたちが[武闘会/ぶとうかい]に[出/で]るって[聞/き]いて\nごちそうを　つくるとか[言/い]ってたな。",
+    "french": "Wictotum disait qu'il allait préparer un festin\nquand il a appris qu'on participait au tournoi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "「[臼田/うすた]の[愛情/あいじょう]♥スペシャルディナー」だってさ…。\nいっぱい[食/く]って　チカラつけとこうぜ！",
+    "french": "Le « dîner spécial amour ♥ de Wictotum », qu'il dit…\nOn mange bien pour prendre des forces !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "そっか　ほかにもいろいろ\n[準備/じゅんび]はあるしな。",
+    "french": "Bon, d'accord, il y a encore\nplein de choses à préparer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]に[挑/いど]むには　[CR2][妖怪/ようかい]ウォッチのランク[C]を\n[上/あ]げないといけないんだってな…。",
+    "french": "Pour participer au tournoi d'Enma, il paraît qu'il faut\naugmenter le [CR2]rang de la Yo-kai Watch[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　まだ　ウォッチランク\nちゃんと[上/あ]げてないみたいだけど　[大丈夫/だいじょうぶ]か？",
+    "french": "Vous n'avez pas encore augmenté\nle rang de vos Watch, ça va aller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "まあ　[大会/たいかい]までに[間/ま]に[合/あ]えばいいけどさ…。\n[今日/きょう]はそろそろ　[休/やす]んでおくか？<SEL0001/0/1>",
+    "french": "Bon, du moment que c'est fait avant le tournoi…\nOn se repose pour aujourd'hui ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "そうだな。　ウォッチランク\nちゃんと[上/あ]げてから　[休/やす]んだ[方/ほう]がいいと[思/おも]うぜ。",
+    "french": "C'est vrai. Il vaut mieux augmenter\nle rang de la Watch avant de se reposer.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "オレ　あんまり[手/て][助/だす]けできないけど\n[応援/おうえん]してるからさ！",
+    "french": "Je ne peux pas beaucoup vous aider,\nmais je vous encourage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[夕飯/ゆうはん]も[食/た]べにこないなんて　ヘンな[奴/やつ]だな。\n[気/き]が[向/む]いたら[食/た]べるように　[言/い]っといてくれよ。",
+    "french": "Il ne vient même pas dîner, quel drôle de type.\nS'il en a envie, dis-lui de venir manger.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね　まだ[巻物/まきもの]はさがしてる[途中/とちゅう]なの。\nいろいろ[大変/たいへん]だと[思/おも]うけど…　がんばってね！",
+    "french": "Désolée, je cherche encore le rouleau.\nÇa doit être dur, mais courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>なら　ぜったいに[大丈夫/だいじょうぶ]だって\n[私/わたし]　[信/しん]じてるから！",
+    "french": "<NAME_SHIN_8888>, je suis sûre\nque tu vas y arriver !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[巻物/まきもの]…　[全部/ぜんぶ]　[解読/かいどく]できるといいね。\n[私/わたし]も　もっともっと[妖怪/ようかい]のこと　[勉強/べんきょう]するから！",
+    "french": "Le rouleau… j'espère qu'on pourra tout déchiffrer.\nMoi aussi, je vais étudier encore plus les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>たちの[役/やく]に[立/た]てるように\nはやく　[一人前/いちにんまえ]の[妖術師/ようじゅつし]にならなきゃね！",
+    "french": "Pour être utile à <NAME_SHIN_8888> et aux autres,\nil faut vite que je devienne une vraie magicienne !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　お[泊/とま]りって[初/はじ]めて！\nなんだか　ワクワクしちゃうな。",
+    "french": "C'est la première fois que je dors chez quelqu'un !\nÇa m'excite un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "えへへっ　おばあちゃんに[教/おし]えてもらったの。\n[有星家/ありほしけ]のおまじないは　よく[効/き]くんだよ！",
+    "french": "Hé hé, c'est ma grand-mère qui me les a apprises.\nLes formules de la famille Arihoshi marchent très bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "お[店/みせ]の[近/ちか]くに　[臼田/うすた]さんを\n[見/み]ている[人/ひと]がいるかも…。",
+    "french": "Près de la boutique, il y a peut-être\nquelqu'un qui surveille M. Wictotum…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすだ]さん　[戻/もど]ってきたみたいよ。\nほらっ　[話/はな]しかけてきなよ！",
+    "french": "M. Wictotum est revenu, on dirait.\nAllez, va lui parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[結局/けっきょく]　[肝心/かんじん]なことは\nあんまりわかんなかったね…。",
+    "french": "Finalement, on n'a pas appris\ngrand-chose d'important…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "わからないとなると…\nますます　[気/き]になるなぁ…。",
+    "french": "Quand on ne sait pas…\nça intrigue encore plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "おやおや　[探偵団/たんていだん]の[皆様/みなさま]ですね。\nようこそ　お[帰/かえ]りなさいませでウッス。",
+    "french": "Oh, oh, ce sont les détectives.\nBienvenue à la maison, ouss.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "お[茶/ちゃ]でも　お[持/も]ちいたしましょうか？\nどうぞ　おくつろぎくださいませ。　ウフフフ♥",
+    "french": "Voulez-vous que je vous apporte du thé ?\nMettez-vous à l'aise. Hi hi hi ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "いやはや　[私/わたくし]としたことが…\n[申/もう]し[訳/わけ]ないでウッス。",
+    "french": "Ma parole, moi…\nToutes mes excuses, ouss.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "くれぐれもお[気/き]をつけて　いってらっしゃいませ…。",
+    "french": "Faites bien attention, bonne route…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "おや！　[無事/ぶじ]カギを[見/み]つけられたようですね！\nいやぁ　さすがでございます！",
+    "french": "Oh ! Vous avez trouvé la clé !\nEh bien, quel talent !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "さあ　お[坊/ぼっ]ちゃまの[部屋/へや]にまいりましょう！",
+    "french": "Allons à la chambre du jeune maître !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "みなさま！　ご[無事/ぶじ]でなによりでウッス！",
+    "french": "Vous êtes tous sains et saufs, quel soulagement, ouss !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "…[山姥/やまんば]と[戦/たたか]うんですね。\nこの[臼田/うすた]　[健闘/けんとう]をお[祈/いの]りしているでウッス！",
+    "french": "… Vous allez affronter Babouchka.\nMoi, Wictotum, je prie pour votre succès, ouss !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　[山姥/やまんば]をやっつけたようですね！\nアナタ[方/がた]なら　きっとやってくれると[思/おも]いましたよ。",
+    "french": "On dirait que vous avez vaincu Babouchka !\nJe savais que vous y arriveriez.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "おや　みなさん。\nこんな[時間/じかん]に　なにかご[用/よう]ですか？",
+    "french": "Oh, c'est vous.\nVous désirez quelque chose à cette heure-ci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "こんばんは　[臼田/うすだ]さん。\nみんなは　いないんですか？",
+    "french": "Bonsoir, monsieur Wictotum.\nLes autres ne sont pas là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "こんばんは　[臼田/うすだ]さん！\nみんなは　いないんですか？",
+    "french": "Bonsoir, monsieur Wictotum !\nLes autres ne sont pas là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "お[坊/ぼっ]ちゃまたちでしたら　[今夜/こんや]は[帰/かえ]ってきませんよ。\nなにやら　お[忙/いそが]しい[様子/ようす]でしたねぇ。",
+    "french": "Le jeune maître et les autres ne rentreront pas cette nuit.\nIls avaient l'air très occupés.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…\nタイミングが[悪/わる]かったかな…。",
+    "french": "Je vois…\nOn tombe mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "そうですか…\nうーん　タイミングが[悪/わる]かったか…。",
+    "french": "Je vois…\nHmm, on tombe mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[明日/あした]のお[昼/ひる]になれば　きっと[帰/かえ]ってきますよ。\nまた[来/き]てくださいでウッス！",
+    "french": "Demain midi, ils seront sûrement rentrés.\nRevenez, ouss !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　また[明日/あした][来/き]ます！\nありがとう　[臼田/うすだ]さん！",
+    "french": "Alors, on reviendra demain !\nMerci, monsieur Wictotum !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　また[明日/あした][来/き]ます。\nありがとうございました　[臼田/うすだ]さん。",
+    "french": "Alors, nous reviendrons demain.\nMerci beaucoup, monsieur Wictotum.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "わかった！　また[明日/あす][来/く]るよ！\nありがとう　[臼田/うすだ]さん！",
+    "french": "D'accord ! On revient demain !\nMerci, monsieur Wictotum !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "お[坊/ぼっ]ちゃまたちを　お[願/ねが]いします…！\nみなさま　ご[武運/ぶうん]を！",
+    "french": "Je vous confie le jeune maître et les autres… !\nBonne chance à tous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "…まさか　このようなことになるとは。\n[状況/じょうきょう]は[最悪/さいあく]といって　いいでしょう。",
+    "french": "… Qui aurait cru qu'on en arriverait là.\nOn peut dire que la situation est catastrophique.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "しかし　アナタ[方/がた]がいなければ\nお[坊/ぼっ]ちゃまたちまで　あぶなかった…。",
+    "french": "Mais sans vous,\nle jeune maître et les autres auraient été en danger…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "まずは　お[礼/れい]を[言/い]わせてください。\nありがとうございましたでウッス。",
+    "french": "D'abord, permettez-moi de vous remercier.\nMerci beaucoup, ouss.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "みなさま　どうか\nくれぐれも　お[気/き]をつけて…。",
+    "french": "Je vous en prie,\nfaites bien attention…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "お[気/き]をつけて　いってらっしゃいませでウッス。\nいつでもお[待/ま]ちしておりますよ。　ウフフフ♥",
+    "french": "Bonne route, ouss.\nJe vous attends toujours. Hi hi hi ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "お[外/そと]に[出/で]るのですね　<NAME_TOUMA_888>[様/さま]。\nお[戻/もど]りになったら　お[部屋/へや]までご[案内/あんない]いたします。",
+    "french": "Vous sortez, sire <NAME_TOUMA_888> ?\nÀ votre retour, je vous conduirai à votre chambre.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "みなさんが　グッスリ[安眠/あんみん]できるよう\nよい[香/かお]りのお[花/はな]を　[飾/かざ]っておいたでウッス。",
+    "french": "Pour que vous dormiez tous profondément,\nj'ai mis des fleurs au parfum agréable, ouss.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "フッフッフ…　[何度/なんど]　[話/はな]しかけても\n[私/わたくし]の[秘密/ひみつ]は　[教/おし]えられないでウッス！",
+    "french": "Hé hé hé… Vous avez beau me parler,\nje ne peux pas vous dire mon secret, ouss !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "あなたたちのこと　タエちゃんから[聞/き]いてるわ！\nありがとう…　イツキのともだちでいてくれて。",
+    "french": "Colette m'a parlé de vous !\nMerci… d'être les amis de Daniel.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "イツキといっしょに　[大判焼/おおばんや]き[食/た]べたかったけど…\nあの[世/よ]で　おいしいもの[食/た]べてるといいなぁ。",
+    "french": "J'aurais voulu manger des gâteaux fourrés avec Daniel…\nJ'espère qu'il mange de bonnes choses dans l'au-delà.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "[大/おお]きな　ピアノがある。\nいま[鳴/な]らすのは　やめたほうがよさそうだ…。",
+    "french": "Il y a un grand piano.\nMieux vaut ne pas en jouer maintenant…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "イツキのお[姉/ねえ]さんの[部屋/へや]だ。\n[今/いま]は　[入/はい]らないでおこう…。",
+    "french": "C'est la chambre de la grande sœur de Daniel.\nN'entrons pas pour l'instant…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/d301g001_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  }
+]

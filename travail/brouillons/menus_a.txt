@@ -1,0 +1,135 @@
+# Menus — phases (annonces d'étape) et objectifs de chapitre
+# さくら第二中学校 = collège ; 新元町商店街 = Quartier d'Excellence ; 高城邸 = manoir Bouchka ; おうぎ公園 = Parc Oval
+# 妖魔レーダー = Détecteur Yo-kai ; キークエスト = Quêtes Clés ; 憑依召喚 = Conversprit ; うんがい鏡 = Télémir
+
+@phase/c05_phase_text
+0 [$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0003_01]\nTu as rejoint <NAME_NATSUME_8> et les autres !
+1 Problème de Yo-kai du futur aux Hauts de Granval !\nTermine les « [$gaiji_keyquest_01]Quêtes Clés »\npour avancer dans l'histoire !
+2 Grâce à l'aide d'Ariane, des [CG2]Dro-kai[C]\npeuvent maintenant être livrés en combat !
+3 <NAME_FUMI_8888> a été reconnue\ncomme porteuse de [CG2]<ITEM_NAME>[C] !
+4 [CG2]Orochi[C] et [CG2]Kyubi[C] vont\nte prêter main-forte pendant un moment !
+5 [$gaiji_c0008_01]\n<NAME_FUMI_8888> rejoint les détectives Yo-kai !
+6 Tu peux maintenant te téléporter avec le [CG]Télémir[C] !\nOuvre la carte et utilise <CMD_FUNC3> pour le [CG]Télémir de poche[C] !\n([CR]Raccourci[C] :[$gaiji_bt05_s000]+[$gaiji_key_rt_s000])
+
+@phase/c06_phase_text
+0 Iris Hime a reçu le prix du gagnant :\nune [CG2]paire de billets pour un séjour[C] !
+1 Iris Hime a reçu un [CG2]bon de réduction de 3000 yens[C]\nde la « Drug Fine » !
+2 Iris Hime a reçu un [CG2]bon pour une glace spéciale[C]\nde « Penguin-dô » !
+3 Iris Hime a reçu un [CG2]bon pour 10 donuts gratuits[C]\nde « Ms. Donut » !
+4 Iris Hime a reçu un [CG2]bon repas pour la famille[C]\nde « yummy's » !
+5 [$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0005_01] [$gaiji_c0008_01]\nTu as rejoint <NAME_NATSUME_8> et les autres !
+6 [CG2]Yoros[C] va\nte prêter main-forte pendant un moment !
+7 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant faire un Conversprit avec [CG2]Genbu, dieu guerrier[C] !
+8 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant invoquer [CG2]Genbu, bête mythique[C] !
+
+@phase/c07_phase_text
+0 [CG2]Hovernyan[C] va\nte prêter main-forte pendant un moment !
+1 Recherche d'infos sur Scolo-pendre dans le monde des Yo-kai du passé !\nTermine les « [$gaiji_keyquest_01]Quêtes Clés »\npour avancer dans l'histoire !
+2 [$gaiji_c0004_01]\n<NAME_SHIN_8888> rejoint les détectives Yo-kai !
+
+@phase/c08_phase_text
+0 [CG2]Sodartha[C] accompagne\nla princesse comme garde du corps pendant un moment !
+1 [$gaiji_c0001_01] [$gaiji_c0003_01] [$gaiji_c0005_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\nTu as rejoint <NAME_KETA_8888> et les autres !
+2 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant faire un Conversprit avec [CG2]Byakko, dieu guerrier[C] !
+3 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant invoquer [CG2]Byakko, bête mythique[C] !
+
+@phase/c09_phase_text
+0 Tu as montré [CG2]<ITEM_NAME>[C]\nau gardien !
+1 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant faire un Conversprit avec [CG2]Azura, dieu guerrier[C] !
+2 [$gaiji_c0002_01] [$gaiji_c0003_01] [$gaiji_c0005_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\nTu as rejoint <NAME_KETA_8888> et les autres !
+3 [CG2]Sodartha[C] quitte l'équipe\net ne peut plus combattre pendant un moment.
+4 [CG2]Sodartha[C] revient dans l'équipe !
+
+@phase/c10_phase_text
+0 [$gaiji_c0003_01] [$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\nTu as rejoint <NAME_NATSUME_8> et les autres !
+1 Avec [CG2]Enma[C], tu vas livrer\nla bataille décisive contre Mavrilyos !
+2 [CG2]Ananta, le roi serpent[C], va\nte prêter main-forte pendant un moment !
+3 Passe les épreuves et éveille le pouvoir de purification !\nTermine les « [$gaiji_keyquest_01]Quêtes Clés »\npour avancer dans l'histoire !
+
+@purpose/c06_purpose_text
+0 Va au collège !
+1 Va au Quartier d'Excellence !
+2 Visite le Quartier d'Excellence !
+3 Inscris-toi au Pri★Con !
+4 Vote au Pri★Con !
+5 Parle avec les détectives Yo-kai !
+6 Lance l'enquête depuis l'application des Quêtes !
+7 Cherche Iris au collège !
+8 Trouve la porte et va au pavillon de l'épée !
+9 (Appuie sur <CMD_RADAR> pour le Détecteur Yo-kai)
+10 Atteins le dernier étage du pavillon de l'épée !
+11 Va au gymnase du collège !
+
+@purpose/c07_purpose_text
+0 Demande à Mamie ce qu'est le soleil noir !
+1 Va au manoir Bouchka du passé !
+2 (Seulement pendant la journée)
+3 Va à l'est du Pont de Réunion !
+4 Tiens un conseil de guerre au manoir Bouchka !
+5 Retourne dans le futur par la Porte des mondes !
+6 Va dans le monde des Yo-kai par la Porte des mondes !
+7 Va au palais d'Enma !
+8 Rassemble des infos sur Scolo-pendre !
+9 Va là où Scolo-pendre pourrait se trouver !
+10 Poursuis Scolo-pendre !
+11 Cherche Scolo-pendre, qui s'est enfuie !
+12 (Appuie sur <CMD_RADAR> pour le Détecteur Yo-kai)
+
+@purpose/c08_purpose_text
+1 Va au manoir Bouchka du passé !
+3 Demande conseil à Mamie au sujet du parchemin !
+4 Va voir Antony au Parc Oval…
+5 Trouve et chasse les Yo-kai Milyos !
+7 Rentre chez <NAME_NATSUME_8> !
+8 Parle avec papa et maman…
+9 Va à l'agence des détectives !
+10 Trouve la porte et va dans la forêt Raphiakko !
+11 Avance au fond de la forêt Raphiakko !
+12 Va au sommet est du Mont Zéphyr !
+
+@purpose/c09_purpose_text
+0 Parle à Mamie !
+1 Va au manoir Bouchka du passé !
+3 Va au palais d'Enma !
+4 Obtiens une audience avec le roi Enma !
+5 Repose-toi au manoir Bouchka !
+6 Sors du manoir Bouchka et cherche Antony
+7 Va sur le lieu du tournoi d'Enma !
+8 (Possible avec la Watch au rang A)
+9 Participe aux qualifications du tournoi d'Enma !
+10 Poursuis Scolo-pendre !
+12 Participe au tournoi principal d'Enma !
+13 Dispute la finale du tournoi d'Enma !
+
+@purpose/c10_purpose_text
+0 Passe les 5 épreuves du « pouvoir de purification » !
+1 Parle avec tout le monde avant la bataille décisive !
+2 Parle à Mamie pour te reposer !
+3 Va dans le monde des Yo-kai du futur !
+4 Va au dernier étage du palais d'Enma du futur !
+5 Cherche la « source du pouvoir » de la barrière !
+6 Retourne à la porte protégée par la barrière !
+7 Bats les Yo-kai Milyos pour lever la barrière !
+8 Va voir comment vont tous ceux du monde des Yo-kai !
+9 Affronte Mavrilyos dans la bataille finale !
+
+@purpose/c11_purpose_text
+0 Va au palais d'Enma du futur !
+1 Cherche la porte du stade des Tournois Sumo !
+2 Participe aux Tournois Sumo Yo-kai !
+3 Deviens yokozuna aux Tournois Sumo Yo-kai !
+4 Défie Enma aux Tournois Sumo Yo-kai !
+5 Défie Bossumo aux Tournois Sumo Yo-kai !
+
+@purpose/c90_purpose_text
+0 Sors te promener !
+1 Va au Parc Oval !
+2 Cherche le Yo-kai caché !
+3 Va à l'école primaire de Granval du Passé !
+
+@purpose/c91_purpose_text
+0 Sors de la maison !
+1 Suis le chien lumineux !
+2 Cherche le Yo-kai avec [$btn_l06_s00] !
+3 Va au Mont Sylvestre !
+4 Va vers l'arbre sacré du Mont Sylvestre !

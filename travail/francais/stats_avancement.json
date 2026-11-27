@@ -1,0 +1,417 @@
+{
+ "total": {
+  "FR": 34537,
+  "EN": 0,
+  "JP": 0
+ },
+ "groupes": {
+  "Menus et textes": {
+   "Recrutement": {
+    "FR": 301,
+    "EN": 0,
+    "JP": 0
+   },
+   "Compétences de combat": {
+    "FR": 1636,
+    "EN": 0,
+    "JP": 0
+   },
+   "Combat": {
+    "FR": 48,
+    "EN": 0,
+    "JP": 0
+   },
+   "Capsules": {
+    "FR": 1,
+    "EN": 0,
+    "JP": 0
+   },
+   "Surnoms": {
+    "FR": 1145,
+    "EN": 0,
+    "JP": 0
+   },
+   "Noms des personnages / Yo-kai": {
+    "FR": 517,
+    "EN": 0,
+    "JP": 0
+   },
+   "Répliques communes": {
+    "FR": 62,
+    "EN": 0,
+    "JP": 0
+   },
+   "Encyclo-kai": {
+    "FR": 311,
+    "EN": 0,
+    "JP": 0
+   },
+   "Aide": {
+    "FR": 678,
+    "EN": 0,
+    "JP": 0
+   },
+   "Objets": {
+    "FR": 2048,
+    "EN": 0,
+    "JP": 0
+   },
+   "Konkatsu": {
+    "FR": 1145,
+    "EN": 0,
+    "JP": 0
+   },
+   "Missions": {
+    "FR": 266,
+    "EN": 0,
+    "JP": 0
+   },
+   "Tâches de Typ : lieux": {
+    "FR": 133,
+    "EN": 0,
+    "JP": 0
+   },
+   "Tâches de Typ": {
+    "FR": 265,
+    "EN": 0,
+    "JP": 0
+   },
+   "Musiques": {
+    "FR": 91,
+    "EN": 0,
+    "JP": 0
+   },
+   "Nouvelles": {
+    "FR": 4,
+    "EN": 0,
+    "JP": 0
+   },
+   "Phases": {
+    "FR": 56,
+    "EN": 0,
+    "JP": 0
+   },
+   "Courrier": {
+    "FR": 17,
+    "EN": 0,
+    "JP": 0
+   },
+   "Objectifs": {
+    "FR": 147,
+    "EN": 0,
+    "JP": 0
+   },
+   "Quêtes : objectifs": {
+    "FR": 619,
+    "EN": 0,
+    "JP": 0
+   },
+   "Quêtes : titres": {
+    "FR": 84,
+    "EN": 0,
+    "JP": 0
+   },
+   "Records": {
+    "FR": 76,
+    "EN": 0,
+    "JP": 0
+   },
+   "Réglages": {
+    "FR": 35,
+    "EN": 0,
+    "JP": 0
+   },
+   "Boutiques : répliques": {
+    "FR": 268,
+    "EN": 0,
+    "JP": 0
+   },
+   "Boutiques": {
+    "FR": 49,
+    "EN": 0,
+    "JP": 0
+   },
+   "Arbre de compétences": {
+    "FR": 413,
+    "EN": 0,
+    "JP": 0
+   },
+   "Système / menus": {
+    "FR": 1448,
+    "EN": 0,
+    "JP": 0
+   },
+   "Trophées": {
+    "FR": 360,
+    "EN": 0,
+    "JP": 0
+   }
+  },
+  "Chapitres": {
+   "Prologue": {
+    "FR": 119,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 1": {
+    "FR": 546,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 2": {
+    "FR": 353,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 3": {
+    "FR": 700,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 4": {
+    "FR": 603,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 5": {
+    "FR": 684,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 6": {
+    "FR": 567,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 7": {
+    "FR": 494,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 8": {
+    "FR": 767,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 9": {
+    "FR": 649,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 10": {
+    "FR": 602,
+    "EN": 0,
+    "JP": 0
+   },
+   "Chapitre 11": {
+    "FR": 38,
+    "EN": 0,
+    "JP": 0
+   }
+  },
+  "Scènes annexes": {
+   "Scènes ev20": {
+    "FR": 750,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev21": {
+    "FR": 1073,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev22": {
+    "FR": 1048,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev23": {
+    "FR": 1088,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev24": {
+    "FR": 1049,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev25": {
+    "FR": 2081,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev26": {
+    "FR": 688,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev30": {
+    "FR": 38,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev40": {
+    "FR": 893,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev41": {
+    "FR": 908,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev50": {
+    "FR": 61,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev60": {
+    "FR": 12,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev70": {
+    "FR": 153,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev71": {
+    "FR": 263,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev72": {
+    "FR": 61,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev80": {
+    "FR": 39,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev81": {
+    "FR": 173,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev82": {
+    "FR": 71,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev83": {
+    "FR": 316,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev84": {
+    "FR": 375,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev85": {
+    "FR": 70,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev90": {
+    "FR": 145,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev91": {
+    "FR": 107,
+    "EN": 0,
+    "JP": 0
+   },
+   "Scènes ev98": {
+    "FR": 10,
+    "EN": 0,
+    "JP": 0
+   }
+  },
+  "Dialogues de carte": {
+   "Zone d100": {
+    "FR": 508,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone d105": {
+    "FR": 98,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone d301": {
+    "FR": 86,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t100": {
+    "FR": 112,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t101": {
+    "FR": 442,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t102": {
+    "FR": 240,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t103": {
+    "FR": 204,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t104": {
+    "FR": 444,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t105": {
+    "FR": 198,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t201": {
+    "FR": 542,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t202": {
+    "FR": 132,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t203": {
+    "FR": 360,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t300": {
+    "FR": 641,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t301": {
+    "FR": 373,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone t310": {
+    "FR": 178,
+    "EN": 0,
+    "JP": 0
+   },
+   "Zone z01_": {
+    "FR": 162,
+    "EN": 0,
+    "JP": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,139 @@
+# Scènes ev22 — Typ recruté par les héros Yo-kai
+# スカイシャリマン = Flèche d'Azur (シャリ男 = Flèche) ; ワルノリン = Deadcool ; たこつぼ = Octopus ; 怪傑超人ミッチー = l'Incroyable Typ
+
+@ev22_5100
+0 Tant que je serai là,\npersonne ne touchera à <NAME_NATSUME_8> !
+1 Magnifique… !
+2 Cette force ! Ces muscles !\nCe sens de la justice et cette combinaison intégrale ! Ta force est réelle !
+3 Typ ! Si tu le veux bien,\ntu pourrais rejoindre mon équipe de héros ?
+4 … Qu… !
+5 Qu… Qu… Quoiiiiiii !!!
+6 Avec ta force, tu vaux cent hommes ! Je veux que tu protèges\nla paix du monde des Yo-kai avec moi, en tant que héros Yo-kai !
+7 Trente ans d'efforts sous forme humaine,\nà rêver de devenir un héros… !
+8 Et voilà qu'un héros Yo-kai\nme recrute de cette façon ?!
+9 Mais j'ai pour mission de protéger <NAME_NATSUME_8>…\nQue dois-je faire ?!
+10 Vas-y, entre dans l'équipe de héros.\nÇa ne me dérange pas.
+11 C'est cruel, dit comme ça !
+12 Bien ! C'est décidé,\nvoici ta première mission, Typ !
+13 On vient de signaler que [CG2]Deadcool[C] s'en prend\nà une dame devant la [CR2]rue des Octopus[C] !
+14 Ça avance tout seul !
+15 Il y aura sans doute un combat, mais c'est aussi\nl'occasion de vérifier la force de Typ !
+16 Je pars devant sur les lieux !\nVenez vite, vous aussi !
+
+@ev22_5200
+0 Désolée pour le dérangement.\nDeadcool est encore venu m'embêter.
+1 Pff, c'est pas drôle !
+2 J'ai juste voulu la draguer un peu, et voilà.\nCe Flèche a ramené du renfort…
+3 Tu l'as trouvé où,\nce costaud en combinaison intégrale ?
+4 T'es toi aussi un costaud en combinaison intégrale !
+5 Mais toi, tu es doué !\nIl paraît que tu es un nouveau héros ?
+6 Oui ! Un nouveau membre prometteur !
+7 Je vous dis que je ne suis pas un nouveau membre !
+8 Quoi, t'es un héros débutant ?\nFallait le dire dès le départ.
+9 Bon, tant pis, je vais t'apprendre\nles techniques d'un vrai héros !
+10 D'abord, comment repérer une jolie fille\net l'aborder… !
+11 Ne t'approche pas de mon précieux débutant !
+12 Ça avance encore tout seul !
+13 Dis, Typ.
+14 Tu ne voudrais vraiment pas entrer dans cette équipe ?
+16 Depuis que tu es ici, Typ, tu es génial.\nCet endroit te convient sûrement.
+17 At… Attendez !\nJe suis le chevalier de <NAME_NATSUME_8>, et…!
+18 Plutôt que de rester mon chevalier,\ntu brilleras bien plus dans cette équipe !
+19 <NAME_NATSUME_8>…
+20 C'était ton rêve, non ?\nCourage, héros !
+21 Je…
+22 Je… !!!
+23 Je veux rester le chevalier\nde <NAME_NATSUME_8> !!!
+24 Quoi ! Après tout ça,\nc'est ça que tu choisis ?!
+25 Non, non ! Je ne veux pas quitter <NAME_NATSUME_8> !\nJe la suivrai toute ma viiie !!!
+26 J… Je vois… !\nSi tu y tiens tant, tant pis !
+27 V… Vous vous entendez bien, c'est l'essentiel !\nDésolée de vous avoir dérangés !
+28 (Ils sont un peu refroidis…)
+29 <NAME_NATSUME_8>aaaaa !!!
+
+@ev22_5610
+0 Mon nom est Flèche d'Azur !\nLe héros Yo-kai de la justice qui protège le monde des Yo-kai !
+1 La rumeur de vos exploits\nest arrivée jusque dans le monde des Yo-kai !
+2 Une équipe mêlant humains et Yo-kai, qui traverse\nles époques et les mondes pour vaincre le mal !
+3 On est si connus que ça…
+4 On est si connus que ça…
+5 On est si connus que ça…
+6 On est si connus que ça…
+7 On est si connus que ça…
+8 J'ai une faveur à vous demander !\nVoulez-vous bien m'écouter ?
+9 D'accord, mais quelle faveur ?
+10 J'aimerais beaucoup affronter une fois\n« celui » qui fait partie de votre équipe.
+11 Le héros de la justice qui se bat pour les faibles !\nCelui [CR2]en combinaison intégrale, tout en muscles[C] !
+12 Hmm, comment il s'appelle, déjà…
+13 De qui il parle… ?\nSi je trouve, je reviendrai lui parler.
+14 De qui il parle… ?\nSi je trouve, je reviendrai lui parler…
+15 De qui il parle ?\nSi je trouve, je reviendrai lui parler…
+16 Je vois, désolé de vous avoir retenus.\nSi l'envie vous prend, revenez me voir.
+
+@ev22_5620
+1 Désolé, j'ai oublié son nom…\nSi vous le connaissez, dites-le-moi.<TALK_SEL1502>
+2 Ce ne serait pas [CG2]Whisper[C], par hasard ?
+3 Ce ne serait pas [CG2]Whisper[C], par hasard ?
+4 … Whisper ?
+5 Ce n'était pas un nom bizarre\nde majordome comme ça…
+6 À ta façon de dire ça,\ntu connais Whisper, c'est sûr, non ?
+7 À ta façon de dire ça,\ntu connais Whisper, c'est sûr… ?
+8 À ta façon de dire ça,\ntu connais Whisper, c'est clair !
+9 Désolé…\nCe n'est pas ce Yo-kai que je cherche.
+10 Celui [CR2]en combinaison intégrale, tout en muscles[C] !\nSi vous le connaissez, dites-moi son nom !
+11 Ce ne serait pas [CG2]Jibanyan[C], par hasard ?
+12 Ce ne serait pas [CG2]Jibanyan[C], par hasard ?
+13 Hmm, j'ai aussi entendu parler de Jibanyan !
+14 Le Yo-kai chat à la voix grave qui fonce\nsur les camions pour des barres de chocolat, non ?
+15 La rumeur a l'air un peu approximative…
+16 La rumeur a l'air un peu approximative…
+17 La rumeur a l'air un peu approximative !
+18 Ce ne serait pas [CG2]Typ[C], par hasard ?
+19 Ce ne serait pas [CG2]Typ[C], par hasard ?
+20 Oui, c'est ce nom-là !
+21 Je ne sais pas qui l'a appelé ainsi, mais on le surnomme\n[CG2]l'Incroyable Typ[C] !
+22 C'est sous ce nom-là qu'il est connu…
+23 Ma faveur, c'est justement ça.\nJ'aimerais t'affronter une fois en combat.
+24 L'Incroyable Typ et ses compagnons…\nJe veux voir de mes propres yeux votre force légendaire !
+25 Quoi ! Un combat ?!\nAffronter un héros Yo-kai de la justice, ça va aller… ?
+26 Quoi ! Un combat ?!\nAffronter un héros Yo-kai de la justice, ça va aller ?
+27 Ne t'en fais pas.\nConsidère ça comme du sport et détends-toi.
+28 Quand vous serez prêts,\nvenez me parler ! Je compte sur vous !
+29 Ce ne serait pas [CG2]<NAME_AKINORI_8>[C], par hasard ?
+30 Ce ne serait pas [CG2]<NAME_AKINORI_8>[C], par hasard ?
+31 Ce ne serait pas moi, par hasard ?!
+33 Hmm, trêve de plaisanteries.
+34 (Il m'a ignoré…)
+35 Celui que je cherche, c'est\ncelui [CR2]en combinaison intégrale, tout en muscles[C] !
+36 Si vous le connaissez, dites-moi son nom !
+
+@ev22_5630
+0 Je vous attendais !\nÊtes-vous prêts à m'affronter ?<SEL0001/0/1>
+1 Oui, on est prêts !\nOn va y aller à fond, Flèche d'Azur !
+2 Oui, on est prêts.\nOn va y aller à fond, Flèche d'Azur !
+3 Ouais, on est prêts !\nOn va y aller à fond, Flèche d'Azur !
+4 Magnifique, c'est l'état d'esprit !\nAlors moi aussi, je vais me donner à fond !
+5 Euh…\nTu peux attendre encore un peu ?
+6 Euh…\nTu pourrais attendre encore un peu ?
+7 Euh…\nAttends encore un peu !
+8 Oui, préparez-vous bien.\nJe veux vous affronter au meilleur de votre forme !
+
+@ev22_5640
+0 C'est qui, vous ?\nJe suis super occupé, là !
+1 C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame !\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas !
+2 C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame !\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas !
+3 C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame.\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas…
+4 C'est toi, [CG2]Deadcool[C], qui t'en prends à une dame !\n[CG2]L'Incroyable Typ[C] ne te le pardonnera pas !
+5 Hmm…
+6 Ça ne sonnait pas bien…\nJe peux recommencer ?
+7 Si tu veux jouer les justiciers,\nprépare ta réplique avant de venir…
+8 Bon, tant pis. Tu veux te battre contre moi, c'est ça ?\nQuand tu veux, je relève le défi.<SEL0001/0/1>
+9 Euh…\nAlors, allons-y !
+10 Euh…\nAlors, allons-y.
+11 Bon, tu l'as dit, hein ?!\nÇa faisait longtemps, je vais me déchaîner comme je veux !
+12 Laisse-moi encore me préparer un peu !
+13 Laisse-moi encore me préparer un peu !
+14 Laisse-moi encore me préparer un peu…
+15 Laisse-moi encore me préparer un peu !
+16 D'accord, d'accord…\nJe t'attends, prépare-toi autant que tu veux.
+17 Pfff, je suis vraiment\ntrop gentil, moi…

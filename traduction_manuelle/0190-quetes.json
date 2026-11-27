@@ -1,0 +1,1311 @@
+[
+  {
+    "source": "あの[女/おんな]の[子/こ]は　[龍見川端/たつみかわばた]の[駄菓子屋/だがしや]\n『もとまち』のおばあちゃんだった！\n[男/おとこ]の[子/こ]は[約束通り/やくそくどおり]　さくら[元町/もとまち]に[帰/かえ]ってきて\nふたりは[無事/ぶじ]に　[結婚/けっこん]できたようだ。\nおばあちゃんは　とても[幸/しあわ]せそうだった…。",
+    "french": "Cette fille était la grand-mère de la confiserie\n« Motomachi » à Émerade !\nLe garçon est revenu à Granval comme promis,\net ils ont pu se marier.\nLa grand-mère avait l'air si heureuse…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        327
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンの　さくら[第一小学校/だいいちしょうがっこう]で\nクマが　カンチと　なにかあったようだ。\n[話/はなし]を[聞/き]きに[行/い]ってみよう！",
+    "french": "À l'école élémentaire des Hauts de Granval,\nil s'est passé quelque chose entre Balaise et Matt.\nAllons leur parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        344
+      ]
+    ]
+  },
+  {
+    "source": "いつも[仲良/なかよ]しなクマとカンチが　[大/おお]ゲンカ！\n[２人/ふたり]ともツンケンして　[言/い]い[合/あ]っている。\nスナック[菓子/がし]の　ぴりっとワサビーナと\nとろ～りピザチップが　ケンカの[理由/りゆう]…？\nクマからの[質問/しつもん]に　[答/こた]えてみよう！",
+    "french": "Balaise et Matt, toujours si proches, se disputent !\nIls se lancent des piques tous les deux.\nLes chips au wasabi et les chips goût pizza\nseraient la cause de la dispute… ?\nRéponds à la question de Balaise !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        345
+      ]
+    ]
+  },
+  {
+    "source": "いつも[仲良/なかよ]しなクマとカンチが　[大/おお]ゲンカ！\nスナック[菓子/がし]の　ぴりっとワサビーナと\nとろ～りピザチップ　どっちがおいしいかで\nケンカになっているみたいだった。\nツンケンしてる[２人/ふたり]を　[仲直/なかなお]りさせよう。",
+    "french": "Balaise et Matt, toujours si proches, se disputent !\nIls se sont brouillés pour savoir lesquelles\nsont meilleures : les chips au wasabi\nou les chips goût pizza.\nRéconcilie ces deux grincheux.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        346
+      ]
+    ]
+  },
+  {
+    "source": "いつも[仲良/なかよ]しなクマとカンチが　[大/おお]ゲンカ！\nそれは　ハリーという[妖怪/ようかい]がとりついて\n[２人/ふたり]を　ツンケンさせていたせいだった。\n[仲直/なかなお]りした[２人/ふたり]は　ぴりっとワサビーナと\nとろ～りピザチップの[良/よ]さを[認/みと]めあった！",
+    "french": "Balaise et Matt, toujours si proches, se disputaient !\nC'était à cause d'un Yo-kai, Harrisson,\nqui les envoûtait et les rendait grincheux.\nRéconciliés, ils ont reconnu les qualités\ndes chips au wasabi et des chips goût pizza !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        347
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチを[強化/きょうか]してくれるというおばば。\nしかし　[強化/きょうか]するにもあまりにウォッチが\n[多/おお]すぎて　どうにも[困/こま]っているという。\nたしかに　これは[大変/たいへん]そうだ…。\n[何/なん]とかする[方法/ほうほう]はないだろうか？",
+    "french": "Mamie veut bien renforcer les Watch.\nMais il y a beaucoup trop de Watch\nà renforcer, elle ne sait plus quoi faire.\nC'est vrai que ça a l'air dur…\nN'y a-t-il pas un moyen de l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        349
+      ]
+    ]
+  },
+  {
+    "source": "[強化/きょうか]するにも　ウォッチの[数/かず]が[多/おお]すぎて\nどうにも[困/こま]っているという　おばば。\nウィスパーの[提案/ていあん]で　ロボニャンの\nテクノロジーの[力/ちから]を[借/か]りることになった。\nさくらニュータウンの[河川敷/かせんじき]に[行/い]こう！",
+    "french": "Il y a trop de Watch à renforcer,\net Mamie ne sait plus quoi faire.\nSur la suggestion de Whisper, on va emprunter\nla puissance technologique de Robonyan.\nVa aux berges des Hauts de Granval !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        350
+      ]
+    ]
+  },
+  {
+    "source": "[強化/きょうか]するにも　ウォッチの[数/かず]が[多/おお]すぎて\nどうにも[困/こま]っているという　おばば。\nしかし　ロボニャンのくれた[作業/さぎょう]キットで\n[作業効率大幅/さぎょうこうりつおおはば]アップ！　[問題/もんだい]も[無事/ぶじ]に[解決/かいけつ]！\nウォッチランクもついに[Ｃ/シー]になった！",
+    "french": "Il y avait trop de Watch à renforcer,\net Mamie ne savait plus quoi faire.\nMais avec le kit de Robonyan, l'efficacité\na explosé ! Problème résolu !\nLe rang de la Watch est enfin passé à C !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        351
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンで　[怪/あや]しい[妖怪/ようかい]を[見/み]た\n[妖怪/ようかい]がいるみたいだ。\n<NAME_KETA_8888>の[家/いえ]の[前/まえ]に[行/い]ってみよう！",
+    "french": "Aux Hauts de Granval, quelqu'un aurait vu\nun Yo-kai suspect.\nVa devant la maison de <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        352
+      ]
+    ]
+  },
+  {
+    "source": "なんだかよくわからないけど\nこの[街/まち]にとんでもないヤツが[現/あらわ]れたらしい！\nもしかしたら　[未来/みらい]の[妖怪/ようかい]なのかも…？\nコマさん　そしてコマじろうと　\nいっしょに　[正体/しょうたい]をつきとめよう！",
+    "french": "On ne sait pas trop ce que c'est,\nmais un drôle de type est apparu en ville !\nC'est peut-être un Yo-kai du futur… ?\nAvec Komasan et Komajiro,\ndécouvre de qui il s'agit !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        353
+      ]
+    ]
+  },
+  {
+    "source": "なんだかよくわからないけど\nこの[街/まち]にとんでもないヤツが[現/あらわ]れたらしい！\n[正体/しょうたい]はコマじろうによく[似/に]た　[未来/みらい]の[妖怪/ようかい]で\nこの[街/まち]には　パトロールをしに[来/き]たという。\n[見/み]た[目/め]はともかく[正義感/せいぎかん]の[強/つよ]い[妖怪/ようかい]だった。",
+    "french": "On ne savait pas trop ce que c'était,\nmais un drôle de type est apparu en ville !\nC'était un Yo-kai du futur qui ressemble à Komajiro,\nvenu patrouiller dans la ville.\nMalgré son allure, il a un grand sens de la justice.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        354
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンの[住宅街/じゅうたくがい]に\n[困/こま]っている[妖怪/ようかい]がいるみたいだ。\n[話/はなし]を[聞/き]きにいってみよう！",
+    "french": "Dans le quartier résidentiel des Hauts de Granval,\nun Yo-kai a des ennuis.\nVa lui parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        355
+      ]
+    ]
+  },
+  {
+    "source": "じんめん[犬/けん]が　めちゃくちゃ[凶悪/きょうあく]な[妖怪/ようかい]に\nいきなり[飲/の]み[込/こ]まれてしまい\nこんな[所/ところ]に[飛/と]ばされてしまったらしい…。\nきっと[未来/みらい]からきた[妖怪/ようかい]のしわざだろう。\nじんめん[犬/けん]の[無念/むねん]を　はらしてあげよう。",
+    "french": "Corniot s'est fait avaler d'un coup\npar un Yo-kai terriblement féroce\net a été envoyé ici…\nC'est sûrement un Yo-kai du futur.\nVenge Corniot !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        356
+      ]
+    ]
+  },
+  {
+    "source": "いきなり[転送/てんそう]されてしまう[事件/じけん]の[犯人/はんにん]は\n[未来/みらい]からきた　うんがい[鏡/きょう]だった！\n[彼/かれ]は　[過去/かこ]の[世界/せかい]へ[遊/あそ]びにいってしまった\nうんがい[鏡/きょう]のかわりに[働/はたら]いていたそうだ。\n６[体/たい]のうんがい[鏡/きょう]を[過去/かこ]へさがしにいこう！",
+    "french": "Le coupable des téléportations soudaines,\nc'était un Télémir du futur !\nIl travaillait à la place des Télémir\npartis s'amuser dans le monde passé.\nVa chercher les six Télémir dans le passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        357
+      ]
+    ]
+  },
+  {
+    "source": "トビラを[通/とお]って　[過去/かこ]の[世界/せかい]を[観光/かんこう]していた\n６[体/たい]のうんがい[鏡/きょう]を　[無事/ぶじ]に[見/み]つけだした！\n[自分/じぶん]たちのかわりに[仕事/しごと]をしてくれた\n[未来/みらい]のうんがい[鏡/きょう]に　お[礼/れい]を[伝/つた]えて\nうんがい[鏡/きょう]たちは[仕事/しごと]に[戻/もど]るのであった。",
+    "french": "Tu as retrouvé les six Télémir\nqui visitaient le monde passé par la Porte !\nAprès avoir remercié le Télémir du futur\nqui avait travaillé à leur place,\nles Télémir ont repris le travail.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        358
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンの[河川敷/かせんじき]に\n[困/こま]っている[妖怪/ようかい]がいるようだ。\n[話/はなし]を[聞/き]きに　[河川敷/かせんじき]に[行/い]ってみよう！",
+    "french": "Aux berges des Hauts de Granval,\nun Yo-kai a des ennuis.\nVa lui parler aux berges !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        359
+      ]
+    ]
+  },
+  {
+    "source": "[河川敷/かせんじき]にいたのは　[未来/みらい]から[来/き]たふぶき[姫/ひめ]。\nこの[時代/じだい]の[妖怪/ようかい]たちが　[彼女/かのじょ]のファンに\nなってしまい　[囲/かこ]まれて[困/こま]っているようだ。\nとにかく　まずは[詳/くわ]しく[話/はなし]を[聞/き]いてみよう。\n[何/なに]か　[解決/かいけつ]の[糸口/いとぐち]が[見/み]つかるかもしれない。",
+    "french": "Aux berges, c'était la Blizzaria du futur.\nLes Yo-kai de cette époque sont devenus\nses fans et l'entourent, ça l'embête.\nD'abord, écoute-la en détail.\nTu trouveras peut-être une solution.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        360
+      ]
+    ]
+  },
+  {
+    "source": "[河川敷/かせんじき]にいたのは　[未来/みらい]から[来/き]たふぶき[姫/ひめ]。\nこの[時代/じだい]の[妖怪/ようかい]たちが　[彼女/かのじょ]のファンに\nなってしまい　[囲/かこ]まれて[困/こま]っているようだ。\n[妖怪/ようかい]たちは[元々/もともと]　[現代/げんだい]のふぶき[姫/ひめ]のファン。\n[現代/げんだい]のふぶき[姫/ひめ]に　[協力/きょうりょく]を[頼/たの]んでみよう。",
+    "french": "Aux berges, c'était la Blizzaria du futur.\nLes Yo-kai de cette époque sont devenus\nses fans et l'entourent, ça l'embête.\nÀ l'origine, ils étaient fans de la Blizzaria actuelle.\nDemande l'aide de la Blizzaria actuelle.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        361
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]たちは[結局/けっきょく]　[現代/げんだい]のふぶき[姫/ひめ]のファンに\nもどったようだ。　[少/すこ]し[怪/あや]しいヤツもいるが\nひとまずみんな　もとに[戻/もど]って　[一件落着/いっけんらくちゃく]！\nでもまさか　あの[優/やさ]しい[未来/みらい]のふぶき[姫/ひめ]が\n[怒/おこ]るとあんなに[怖/こわ]いとは[思/おも]わなかったよ…。",
+    "french": "Les Yo-kai sont finalement redevenus fans\nde la Blizzaria actuelle. Certains sont un peu louches,\nmais tout est rentré dans l'ordre !\nMais qui aurait cru que la douce Blizzaria\ndu futur faisait aussi peur en colère…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        362
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンで　イナホたちと[再会/さいかい]。\nイナホは　[妖怪探偵団/ようかいたんていだん]にライバル[心/しん]を[燃/も]やし\n[不思議探偵社/ふしぎたんていしゃ]の　[新/しん]メンバーを[探/さが]していた。\nでも　なかなか[見/み]つからないみたい…。\n[不思議探偵社/ふしぎたんていしゃ]のスカウトを　[手伝/てつだ]おう！",
+    "french": "Retrouvailles avec Ariane aux Hauts de Granval.\nRivale des détectives Yo-kai, Ariane\ncherchait un nouveau membre pour l'Agence Mystère.\nMais elle n'arrive pas à en trouver…\nAide l'Agence Mystère à recruter !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        364
+      ]
+    ]
+  },
+  {
+    "source": "[名探偵/めいたんてい]・[銀田一耕之助/ぎんだいちこうのすけ]を　[採用/さいよう]するイナホに\n[ＵＳＡ/うさ]ピョンは「ミーじゃ[力不足/ちからぶそく]ダニ？」と\n[今/いま]まで[不安/ふあん]がっていたことを　[打/う]ち[明/あ]けた。\n[相棒/あいぼう]の[犬/いぬ]と[探偵/たんてい]を[続/つづ]ける　[銀田一/ぎんだいち]のように\nイナホたちも　[２人/ふたり]で[成長/せいちょう]しようと[決/き]める。",
+    "french": "Quand Ariane a voulu engager le grand détective\nGindaichi, Usapyon lui a avoué son inquiétude :\n« Je ne suis pas à la hauteur, c'est ça ? »\nComme Gindaichi, détective avec son chien,\nils ont décidé de progresser à deux.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        365
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[世界/せかい]・[新元町商店街/しんもとまちしょうてんがい]で\n[誰/だれ]かが　[困/こま]っているようだ。\nゲームセンターの[前/まえ]に　[行/い]ってみよう！",
+    "french": "Dans le Quartier d'Excellence du futur,\nquelqu'un a des ennuis.\nVa devant la salle d'arcade !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        366
+      ]
+    ]
+  },
+  {
+    "source": "オームタという[町/まち]から　はるばるやってきた\n[自称/じしょう]・[大蛇/だいじゃ]の[化身/けしん]　ジャー[坊/ぼう]と[出会/であ]った。\n『[Ｈ/ヘビ]－[１/ワン]グランプリ』という　[謎/なぞ]の[大会/たいかい]に\n[出場/しゅつじょう]して　[優勝/ゆうしょう]をめざしているそうだが\nどうやら　[困/こま]っていることがあるみたいだ。",
+    "french": "Tu as rencontré Serpentin, soi-disant\nincarnation d'un grand serpent, venu d'Ōmuta.\nIl veut participer à un tournoi mystérieux,\nle « Grand Prix H-1 », et le gagner,\nmais il a l'air d'avoir un souci.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        367
+      ]
+    ]
+  },
+  {
+    "source": "オームタという[町/まち]から　はるばるやってきた\n[自称/じしょう]・[大蛇/だいじゃ]の[化身/けしん]　ジャー[坊/ぼう]と[出会/であ]った。\nジャー[坊/ぼう]は　さくら[第二中学校/だいにちゅうがっこう]で[行/おこな]われる\nヘビ[妖怪/ようかい]の[祭典/さいてん]『[Ｈ/ヘビ]－[１/ワン]グランプリ』に\n[出場/しゅつじょう]して　オームタを[盛/も]り[上/あ]げたいようだ。",
+    "french": "Tu as rencontré Serpentin, soi-disant\nincarnation d'un grand serpent, venu d'Ōmuta.\nIl veut participer au « Grand Prix H-1 », fête\ndes Yo-kai serpents au collège n° 2,\npour faire connaître Ōmuta.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        368
+      ]
+    ]
+  },
+  {
+    "source": "オームタという[町/まち]から　はるばるやってきた\n[自称/じしょう]・[大蛇/だいじゃ]の[化身/けしん]　ジャー[坊/ぼう]と[出会/であ]った。\n[妖怪探偵団/ようかいたんていだん]は　ジャー[坊/ぼう]と[同/おな]じチームとして\nヘビ[妖怪/ようかい]の[祭典/さいてん]『[Ｈ/ヘビ]－[１/ワン]グランプリ』に\n[出場/しゅつじょう]して　[優勝/ゆうしょう]をねらうことになった！",
+    "french": "Tu as rencontré Serpentin, soi-disant\nincarnation d'un grand serpent, venu d'Ōmuta.\nLes détectives vont faire équipe avec lui\nau « Grand Prix H-1 », la fête des Yo-kai serpents,\npour viser la victoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        369
+      ]
+    ]
+  },
+  {
+    "source": "オームタという[町/まち]から　はるばるやってきた\n[自称/じしょう]・[大蛇/だいじゃ]の[化身/けしん]　ジャー[坊/ぼう]と[出会/であ]った。\nヘビ[妖怪/ようかい]の[祭典/さいてん]『[Ｈ/ヘビ]－[１/ワン]グランプリ』は\nジャー[坊/ぼう]と[妖怪探偵団/ようかいたんていだん]のチームが[見事優勝/みごとゆうしょう]！\nオームタのいいとこも　みんなに[伝/つた]わった！",
+    "french": "Tu as rencontré Serpentin, soi-disant\nincarnation d'un grand serpent, venu d'Ōmuta.\nAu « Grand Prix H-1 », l'équipe de Serpentin\net des détectives a remporté la victoire !\nTout le monde connaît maintenant les atouts d'Ōmuta !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        370
+      ]
+    ]
+  },
+  {
+    "source": "[恒例/こうれい]になってきた　おばばによる\nウォッチのランクアップの[試練/しれん]。\n[次/つぎ]は　ランク[Ｂ/ビー]の[試練/しれん]だ！\nおばばも　この[時/とき]を[待/ま]っていたようだ。\n[試練/しれん]に　[挑戦/ちょうせん]してみよう！",
+    "french": "L'épreuve de Mamie pour faire monter\nle rang de la Watch, devenue une habitude.\nCette fois, c'est l'épreuve du rang B !\nMamie attendait ce moment, on dirait.\nRelève l'épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        372
+      ]
+    ]
+  },
+  {
+    "source": "おばばに[頼/たの]まれて　[持/も]ってきたのは\nランクアップに[必要/ひつよう]な[材料/ざいりょう]…　ではなく！\nおばばが[快適/かいてき]に[作業/さぎょう]するために[必要/ひつよう]な\nマッサージグッズや　おやつだった…！\nともかく　ウォッチランクも[Ｂ/ビー]になった！",
+    "french": "Ce que Mamie a demandé d'apporter, ce n'étaient pas\nles matériaux pour monter de rang… mais\ndes accessoires de massage et des en-cas\npour qu'elle travaille à son aise… !\nEn tout cas, le rang de la Watch est passé à B !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        373
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の　たらふく[一番街/いちばんがい]に\n[妖怪探偵団/ようかいたんていだん]と[話/はな]したがっている\n[妖怪/ようかい]がいるようだ！",
+    "french": "Dans l'Avenue Festive du monde des Yo-kai,\nun Yo-kai voudrait parler\naux détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        374
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]る　[正義/せいぎ]のヒーロー\nスカイシャリマンによると　[妖怪探偵団/ようかいたんていだん]の\n[評判/ひょうばん]は　[妖魔界/ようまかい]にも[届/とど]いているようだ！\n[探偵団/たんていだん]の[活躍/かつやく]のうわさを[聞/き]きつけた[彼/かれ]は\nとあるお[願/ねが]いごとが　あるらしい…。",
+    "french": "Selon Flèche d'Azur, héros de la justice\nqui protège la paix du monde des Yo-kai, la réputation\ndes détectives est arrivée jusque là-bas !\nAyant entendu parler de leurs exploits,\nil aurait une faveur à demander…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        375
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]る　[正義/せいぎ]のヒーロー\nスカイシャリマンからのお[願/ねが]いだ！\n[妖怪探偵団/ようかいたんていだん]にいる　ムキムキマッチョで\n[全身/ぜんしん]タイツの[妖怪/ようかい]とバトルしたいそうだ。\nさっそくその[願/ねが]いをかなえてあげよう！",
+    "french": "Une requête de Flèche d'Azur, héros de la justice\nqui protège la paix du monde des Yo-kai !\nIl veut affronter le Yo-kai musclé\nen collant intégral des détectives.\nExauce vite son souhait !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        376
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]る　[正義/せいぎ]のヒーロー\nスカイシャリマンからのお[願/ねが]いだ！\nミッチーをヒーローチームに[誘/さそ]った[彼/かれ]は\nさっそく[任務/にんむ]を[言/い]いわたしてきたぞ！\n[妖怪/ようかい]ワルノリンを　こらしめにいこう！",
+    "french": "Une requête de Flèche d'Azur, héros de la justice\nqui protège la paix du monde des Yo-kai !\nAprès avoir invité Typ dans son équipe,\nil lui a aussitôt confié une mission !\nVa donner une leçon au Yo-kai Deadcool !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        377
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]る　[正義/せいぎ]のヒーロー\nスカイシャリマンは　ミッチーを\nヒーローチームにスカウトしてくれた。\nしかしミッチーは　<NAME_NATSUME_8>の\n[騎士/ナイト]でいることを　[決意/けつい]したのであった！",
+    "french": "Flèche d'Azur, héros de la justice\nqui protège la paix du monde des Yo-kai,\na recruté Typ dans son équipe de héros.\nMais Typ a décidé de rester\nle chevalier de <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        378
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の　でむかえ[通/どお]りに\nすてきな[案内/あんない]をしてくれる[妖怪/ようかい]が\n[待/ま]っているようだ！　[行/い]ってみよう！",
+    "french": "Sur la Grande Route du monde des Yo-kai,\nun Yo-kai attend pour faire\nune belle visite guidée ! Vas-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        379
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の　でむかえ[通/どお]りで[待/ま]っていたのは\n[妖魔界/ようまかい]のガイドをしている　[砂夫/すなお]だった！\n[砂夫/すなお]は[妖魔界/ようまかい]の[魅力/みりょく]を　[妖怪探偵団/ようかいたんていだん]に\nあますところなく[案内/あんない]してくれるそうだ…。\nたまには　みんなで[観光/かんこう]もいいかも！？",
+    "french": "Sur la Grande Route, c'était Felipaix,\nguide du monde des Yo-kai, qui attendait !\nIl va faire découvrir aux détectives\ntous les charmes du monde des Yo-kai…\nFaire du tourisme ensemble, pourquoi pas ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        380
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]のガイド　[砂夫/すなお]の[案内/あんない]で\n[妖魔界/ようまかい]の[魅力的/みりょくてき]な[場所/ばしょ]を[訪/おとず]れた[探偵団/たんていだん]。\n[同/おな]じく[観光/かんこう]にきていた　コマさんや\nコマじろうと　[楽/たの]しいひとときを[過/す]ごして\nおたがいの[仲/なか]を　[深/ふか]めたのであった。",
+    "french": "Guidés par Felipaix, les détectives ont visité\nles lieux charmants du monde des Yo-kai.\nIls ont passé un bon moment avec Komasan\net Komajiro, venus aussi en touristes,\net sont devenus encore plus proches.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        381
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]に[逃/に]げたタマモの[情報/じょうほう]を[集/あつ]めるため　\nフゥミンに[話/はなし]を[聞/き]いてみると　ある[場所/ばしょ]で\n[怪/あや]しい[妖気/ようき]の[塊/かたまり]を　[見/み]たとのことらしい。\nもしかしたら　[妖気汚染/ようきおせん]のこと…？\nそこに　タマモが[隠/かく]れているかもしれない！",
+    "french": "Pour en savoir plus sur Scolo-pendre, enfuie dans le monde des Yo-kai,\nnous avons interrogé Insomnelle : elle aurait vu\nun amas d'énergie Yo-kai suspect quelque part.\nCe serait de la Yo-krasse… ?\nScolo-pendre s'y cache peut-être !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        383
+      ]
+    ]
+  },
+  {
+    "source": "[妖気汚染/ようきおせん]から[現/あらわ]れたのはグレるりんだった！\nグレるりんは　タマモの[仲間/なかま]らしく\n[CR]『あのお[方/かた]』[C]という[人物/じんぶつ]の[命令/めいれい]に[従/したが]い\n[人間/にんげん]の[魂/たましい]を　[集/あつ]めていたらしい。\n[CR]『あのお[方/かた]』[C]とはいったい[誰/だれ]なのだろう…。",
+    "french": "C'est un Loubarbare qui est sorti de la Yo-krasse !\nLe Loubarbare serait un allié de Scolo-pendre :\nsur ordre d'un certain [CR]« cet être »[C],\nil récoltait des âmes humaines.\nQui peut bien être [CR]« cet être »[C]… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        384
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]タマモに[会/あ]ったという　ちからモチ。\nいろいろ　[話/はなし]を[聞/き]こうとしたところ\nハラペコすぎて　[肝心/かんじん]のタマモの[情報/じょうほう]を\nド[忘/わす]れして　[思/おも]い[出/だ]せないという。\nなにか[食/た]べれば　[思/おも]い[出/だ]すらしいけど…。",
+    "french": "Sumochi a croisé Scolo-pendre récemment.\nMais quand on a voulu l'interroger,\nil avait si faim qu'il a oublié\nl'essentiel sur Scolo-pendre.\nIl s'en souviendrait s'il mangeait quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        386
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとした[力技/ちからわざ]で　ちからモチに\nタマモのことを[思/おも]い[出/だ]させることに[成功/せいこう]！\nちからモチによると　タマモからは\n[CR][人間/にんげん]の[魂/たましい]を[運/はこ]ぶ[C]ように　[頼/たの]まれたらしい。\nタマモの[目的/もくてき]はなんだったのだろう…。",
+    "french": "Un peu de force, et Sumochi\ns'est souvenu de Scolo-pendre !\nD'après lui, Scolo-pendre lui avait demandé\nde [CR]transporter des âmes humaines[C].\nQuel était le but de Scolo-pendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        387
+      ]
+    ]
+  },
+  {
+    "source": "どうやら『スナックゆきおんな』のママが\nタマモについての[情報/じょうほう]を[知/し]っているらしい。\nだけど　[常連/じょうれん]のお[客/きゃく]さんが[帰/かえ]ってくれなくて\n[話/はなし]をするどころじゃないとのこと…。\nここは　お[客/きゃく]さんに[帰/かえ]ってもらうしかない！",
+    "french": "La patronne du « bar d'Angélik »\nsaurait des choses sur Scolo-pendre.\nMais les habitués ne veulent pas partir,\ndonc impossible de discuter…\nIl faut faire partir les clients !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        389
+      ]
+    ]
+  },
+  {
+    "source": "なんとか　[常連/じょうれん]のお[客/きゃく]さんに[帰/かえ]ってもらい\nやっと　タマモの[話/はなし]を[聞/き]くことができた。\nスナックのママから[聞/き]いた[情報/じょうほう]によると\nタマモは　[見/み]かけによらず[CR]グルメ[C]らしい。\nこの[情報/じょうほう]は　[役/やく]に[立/た]つのだろうか…？",
+    "french": "Les habitués sont enfin partis,\net on a pu parler de Scolo-pendre.\nD'après la patronne du bar,\nScolo-pendre serait [CR]gourmande[C], contre toute attente.\nCette information servira-t-elle… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        390
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]のさくら[元町/もとまち]で　[妖怪探偵団/ようかいたんていだん]を\n[待/ま]っている[人/ひと]がいるらしい。\n[高城/たかしろ][邸/てい]に[行/い]ってみよう！",
+    "french": "Quelqu'un attendrait les détectives Yo-kai\nà Granval du Passé.\nVa au manoir Bouchka !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        391
+      ]
+    ]
+  },
+  {
+    "source": "ひょんなことから　[臼田/うすた]さんからの[挑戦/ちょうせん]に\n[受/う]けて[立/た]つことになった　[妖怪探偵団/ようかいたんていだん]。\nお[互/たが]いのプライドをかけて　いざ[勝負/しょうぶ]！\n[探偵団/たんていだん]は　[臼田/うすた]さんに[打/う]ち[勝/か]ち\n[試練/しれん]を[乗/の]りこえることができるのか！？",
+    "french": "Un concours de circonstances a mené les détectives\nà relever le défi de M. Wictotum.\nLeur fierté est en jeu : que le duel commence !\nLes détectives vaincront-ils M. Wictotum\net surmonteront-ils l'épreuve ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        392
+      ]
+    ]
+  },
+  {
+    "source": "ひょんなことから　[臼田/うすた]さんからの[挑戦/ちょうせん]に\n[受/う]けて[立/た]つことになった　[妖怪探偵団/ようかいたんていだん]。\nかくれんぼ[対決/たいけつ]には[勝/か]ったものの　なぜか\nどちらかのウィスパーを[選/えら]ぶことに！？\nアナタは　どちらのウィスパーを[選/えら]ぶ…？",
+    "french": "Un concours de circonstances a mené les détectives\nà relever le défi de M. Wictotum.\nIls ont gagné le duel de cache-cache, mais allez savoir pourquoi,\nil faut choisir l'un des deux Whisper ?!\nLequel des deux choisiras-tu… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        393
+      ]
+    ]
+  },
+  {
+    "source": "ひょんなことから　[臼田/うすた]さんからの[挑戦/ちょうせん]に\n[受/う]けて[立/た]つことになった　[妖怪探偵団/ようかいたんていだん]。\nかくれんぼ[対決/たいけつ]には[勝/か]ったものの　なぜか\nどちらかのウィスパーを[選/えら]ぶことに！？\n「[正直/しょうじき]　どっちでもいいんですけど！」",
+    "french": "Un concours de circonstances a mené les détectives\nà relever le défi de M. Wictotum.\nIls ont gagné le duel de cache-cache, mais allez savoir pourquoi,\nil faut choisir l'un des deux Whisper ?!\n« Franchement, n'importe lequel ! »",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        394
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]の[公園/こうえん]で[出会/であ]った　[不思議/ふしぎ]な[少年/しょうねん]。\n[鬼太郎/きたろう]と[名乗/なの]る[彼/かれ]は　[行方不明/ゆくえふめい]になった\n[父親/ちちおや]をさがすため　この[町/まち]にきたそうだ。\nこれは　[妖怪探偵団/ようかいたんていだん]の[出番/でばん]かもしれない！\n[鬼太郎/きたろう]から　くわしい[話/はなし]を[聞/き]いてみよう。",
+    "french": "Un garçon mystérieux rencontré au parc du Sentier d'Encens.\nIl s'appelle Kitaro et il est venu en ville\npour chercher son père disparu.\nC'est peut-être un travail pour les détectives Yo-kai !\nÉcoute ce que Kitaro a à dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        396
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]の[公園/こうえん]で[出会/であ]った　[不思議/ふしぎ]な[少年/しょうねん]。\n[鬼太郎/きたろう]と[名乗/なの]る[彼/かれ]は　[行方不明/ゆくえふめい]になった\n[父親/ちちおや]をさがすため　この[町/まち]にきたそうだ。\n[彼/かれ]の[父親/ちちおや]は　[妖魔界/ようまかい]でも[有名/ゆうめい]な[目玉/めだま]おやじ。\n[手/て]がかりをもとに　[目玉/めだま]おやじをさがそう！",
+    "french": "Un garçon mystérieux rencontré au parc du Sentier d'Encens.\nIl s'appelle Kitaro et il est venu en ville\npour chercher son père disparu.\nSon père est Medama-Oyaji, célèbre dans le monde des Yo-kai.\nCherche Medama-Oyaji grâce aux indices !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        397
+      ]
+    ]
+  },
+  {
+    "source": "[鬼太郎/きたろう]は　[目玉/めだま]おやじと[無事/ぶじ]に[再会/さいかい]できた。\n[目玉/めだま]おやじに　[幻/まぼろし]の[目薬/めぐすり]を[渡/わた]してあげると\nその[場/ば]にいた[目玉系妖怪/めだまけいようかい]は　おおはしゃぎ！\n[目薬/めぐすり]によって[神々/こうごう]しく[光/ひか]る[目玉/めだま]おやじの[姿/すがた]に\n[妖怪/ようかい]たちの[興奮/こうふん]は[冷/さ]めやらぬものとなった。",
+    "french": "Kitaro a retrouvé Medama-Oyaji.\nQuand on lui a donné le collyre légendaire,\nles Yo-kai à œil présents ont exulté !\nMedama-Oyaji, rayonnant grâce au collyre,\na déchaîné leur enthousiasme.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        398
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]のさくら[元町/もとまち]で　[妖怪探偵団/ようかいたんていだん]を\n[待/ま]っている[人/ひと]がいるらしい。　[昼/ひる]のあいだに\n[高城邸/たかしろてい]の[前/まえ]に　[行/い]ってみよう！",
+    "french": "Quelqu'un attendrait les détectives Yo-kai\nà Granval du Passé. Pendant la journée,\nva devant le manoir Bouchka !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        399
+      ]
+    ]
+  },
+  {
+    "source": "タエが<NAME_SHIN_8888>の[自転車/じてんしゃ]を\n[準備/じゅんび]して　[持/も]ってきてくれた！\nでも　[長/なが]く[使/つか]ってなかったせいか\nチェーンがサビついて[動/うご]かないみたい…。\nなんとか[修理/しゅうり]して　[乗/の]れるようにしよう！",
+    "french": "Colette a préparé et apporté\nle vélo de <NAME_SHIN_8888> !\nMais à force de ne pas servir,\nla chaîne a rouillé et il ne roule pas…\nRépare-le pour pouvoir rouler !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        400
+      ]
+    ]
+  },
+  {
+    "source": "タエが<NAME_SHIN_8888>の[自転車/じてんしゃ]を\n[準備/じゅんび]して　[持/も]ってきてくれた。\nチェーンがサビついて[動/うご]かなかったけど\nワカメくんたちの[力/ちから]を[借/か]りて　[修理/しゅうり]に[成功/せいこう]！\nヌメヌメする[気/き]がするけど　[気/き]にしない！",
+    "french": "Colette a préparé et apporté\nle vélo de <NAME_SHIN_8888>.\nLa chaîne était rouillée, mais avec l'aide\ndes algues, la réparation a réussi !\nÇa colle un peu, mais on s'en fiche !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        401
+      ]
+    ]
+  },
+  {
+    "source": "[恒例/こうれい]になってきた　おばばによる\nウォッチのランクアップの[試練/しれん]。\nついに　[Ａ/エー]ランクの[試練/しれん]だ！\n[強/つよ]くなって　ともだちも[増/ふ]えたし\n[今回/こんかい]の[試練/しれん]も　さくっとこなそう！",
+    "french": "L'épreuve de Mamie pour faire monter\nle rang de la Watch, devenue une habitude.\nEnfin l'épreuve du rang A !\nOn est plus forts et on a plus d'amis,\nalors réglons cette épreuve en vitesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        403
+      ]
+    ]
+  },
+  {
+    "source": "[恒例/こうれい]になってきた　おばばによる\nウォッチのランクアップの[試練/しれん]。\nついに　[Ａ/エー]ランクの[試練/しれん]だ！\nおばばに[報告/ほうこく]にいくと [自販機/じはんき]で\n[妖緑茶/ようりょくちゃ]を[買/か]ってこいと[頼/たの]まれる。",
+    "french": "L'épreuve de Mamie pour faire monter\nle rang de la Watch, devenue une habitude.\nEnfin l'épreuve du rang A !\nQuand on va lui faire son rapport, Mamie demande\nd'acheter un Thé de l'âme au distributeur.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        404
+      ]
+    ]
+  },
+  {
+    "source": "おばばが　[自販機/じはんき]に[妖怪/ようかい]が[出/で]ることを\n[知/し]っていて　わざと[買/か]いにいかせたのは\n[妖怪探偵団/ようかいたんていだん]の　[気/き]を[引/ひ]きしめるためだった。\n[無事/ぶじ]　ウォッチランクも[Ａ/エー]になった！\n[強/つよ]くなっても　[油断/ゆだん]は[禁物/きんもつ]！",
+    "french": "Mamie savait qu'un Yo-kai apparaissait au distributeur\net nous y a envoyés exprès\npour garder les détectives sur leurs gardes.\nLe rang de la Watch est passé à A !\nMême plus forts, pas question de se relâcher !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        405
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]るため\n[正義/せいぎ]の[心/こころ]に[燃/も]える　[妖怪/ようかい]たちの[集/あつ]まり…\nそれがフユニャン[率/ひき]いる　バスターズだ！\nバスターズがどのような[活動/かつどう]をしているか\nフユニャンたちの[集会/しゅうかい]に[参加/さんか]してみよう！",
+    "french": "Pour protéger la paix du monde des Yo-kai,\nun groupe de Yo-kai brûlant de justice…\nce sont les Blasters, menés par Hovernyan !\nPour voir ce que font les Blasters,\nva à la réunion d'Hovernyan et des autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        407
+      ]
+    ]
+  },
+  {
+    "source": "バスターズの[人気/にんき]を[高/たか]めるために\n[指名手配妖怪/しめいてはいようかい]をつかまえることになった。\n[CG][異界/いかい]のアーク[C]を[使/つか]って　[妖魔界/ようまかい]の\n『シャドウタイム』の[世界/せかい]に[突入/とつにゅう]し\n[CR]３[人/にん][C]の[指名手配妖怪/しめいてはいようかい]を[倒/たお]そう！",
+    "french": "Pour rendre les Blasters plus populaires,\non va capturer des Yo-kai recherchés.\nAvec le [CG]Sésame des Mondes[C], entre dans\nla « Noirc'heure » du monde des Yo-kai\net bats [CR]trois[C] Yo-kai recherchés !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        408
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[平和/へいわ]を[守/まも]るため\n[正義/せいぎ]の[心/こころ]に[燃/も]える　[妖怪/ようかい]たちの[集/あつ]まり…\nそれがフユニャン[率/ひき]いる　バスターズだ！\nフユニャンと[指名手配妖怪/しめいてはいようかい]を[倒/たお]したおかげで\nバスターズの[人気/にんき]を[高/たか]めることができた！",
+    "french": "Pour protéger la paix du monde des Yo-kai,\nun groupe de Yo-kai brûlant de justice…\nce sont les Blasters, menés par Hovernyan !\nEn battant les Yo-kai recherchés avec Hovernyan,\non a rendu les Blasters plus populaires !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        409
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』を[引/ひ]き[出/だ]すための[試練/しれん]を\n[受/う]けることになった　[妖怪探偵団/ようかいたんていだん]。\n<NAME_KETA_8888>に　[力/ちから]を[授/さず]ける\n『[試練/しれん]の[導/みちび]き[手/て]』は　おおもり[山/やま]に\nいるようだが…？",
+    "french": "Les détectives Yo-kai vont subir l'épreuve\nqui éveille le « pouvoir de purification ».\nLe « guide de l'épreuve » qui donnera\nson pouvoir à <NAME_KETA_8888>\nserait au Mont Sylvestre… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        410
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>を[待/ま]っていたのは\nおおもり[山/やま]でパーティを[開/ひら]く[妖怪/ようかい]たち。\n[場/ば]の[空気/くうき]に[流/なが]され　なぜか[参加/さんか]することに！\n「オレ　[試練/しれん]を[受/う]けにきたんだけど…！」\n[今/いま]はかたいこと[言/い]わずに　カンパーイ♪",
+    "french": "Ceux qui attendaient <NAME_KETA_8888>,\nce sont des Yo-kai qui font la fête au Mont Sylvestre.\nEmporté par l'ambiance, il se retrouve à participer !\n« Je suis venu pour l'épreuve, moi… ! »\nPour l'instant, pas de chichis, santé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        411
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>を[待/ま]っていたのは\nおおもり[山/やま]でパーティを[開/ひら]く[妖怪/ようかい]たち。\nいっしょになって　[盛/も]りあがっていたら\nなんと　[勢/いきお]いで[必殺技/ひっさつわざ]ができちゃった！\nこれが[人/ひと]と[妖怪/ようかい]との　[友情/ゆうじょう]パワーだ！",
+    "french": "Ceux qui attendaient <NAME_KETA_8888>,\nce sont des Yo-kai qui font la fête au Mont Sylvestre.\nÀ force de faire la fête ensemble,\nun Amultime est né dans l'élan !\nC'est ça, l'amitié entre humains et Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        412
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』を[引/ひ]き[出/だ]すための[試練/しれん]を\n[受/う]けることになった　[妖怪探偵団/ようかいたんていだん]。\n<NAME_FUMI_8888>に　[力/ちから]を[伝授/でんじゅ]する\n『[試練/しれん]の[導/みちび]き[手/て]』は　[現代/げんだい]の[CR][夜/よる]の[C]\nさくら[第一/だいいち][小学校/しょうがっこう]に　いるようだが…？",
+    "french": "Les détectives Yo-kai vont subir l'épreuve\nqui éveille le « pouvoir de purification ».\nLe « guide de l'épreuve » qui transmettra\nson pouvoir à <NAME_FUMI_8888> serait\nà l'école élémentaire actuelle, [CR]la nuit[C]… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        413
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第一小学校/だいいちしょうがっこう]で　<NAME_FUMI_8888>を\n[待/ま]っていたのは　キュウビだった。\nそして[告/つ]げられる　かこくな[修行内容/しゅぎょうないよう]！\nキュウビ[直伝/じきでん]　<NAME_FUMI_8888>ちゃんの\nキュンキュン[大作戦/だいさくせん]が[今/いま]　[始/はじ]まる！",
+    "french": "À l'école élémentaire, celui qui attendait\n<NAME_FUMI_8888>, c'était Kyubi.\nEt voici l'entraînement impitoyable annoncé !\nLe grand plan coup de cœur de <NAME_FUMI_8888>,\nenseigné par Kyubi, commence maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        414
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第一小学校/だいいちしょうがっこう]で　<NAME_FUMI_8888>を\n[待/ま]っていたのは　キュウビだった。\n[修行/しゅぎょう]の[末/すえ]　キュンキュン[大作戦/だいさくせん]は[成功/せいこう]し\n[新/あら]たな[必殺技/ひっさつわざ]を　[完成/かんせい]させることができた！\nキュンの[力/ちから]が[目覚/めざ]めた[今/いま]　[怖/こわ]いものはない！",
+    "french": "À l'école élémentaire, celui qui attendait\n<NAME_FUMI_8888>, c'était Kyubi.\nAprès l'entraînement, le grand plan coup de cœur a réussi\net elle a pu créer un nouvel Amultime !\nLe pouvoir du coup de cœur éveillé, plus rien ne lui fait peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        415
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』を[引/ひ]き[出/だ]すための[試練/しれん]を\n[受/う]けることになった　[妖怪探偵団/ようかいたんていだん]。\n[妖聖剣/ようせいけん]の[使/つか]い[手/て]である　<NAME_TOUMA_888>の\n『[試練/しれん]の[導/みちび]き[手/て]』は　[未来/みらい]の[香住台/かすみだい]に\nいるようだが…？",
+    "french": "Les détectives Yo-kai vont subir l'épreuve\nqui éveille le « pouvoir de purification ».\nLe « guide de l'épreuve » de <NAME_TOUMA_888>,\nporteur des épées sacrées,\nserait au Sentier d'Encens du futur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        416
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>の　[試練/しれん]の[導/みちび]き[手/て]は\nなんと　[不動明王/ふどうみょうおう]ボーイだった！\n[妖怪探偵団/ようかいたんていだん]を[守/まも]って　[眠/ねむ]りについた\n[剣武魔神/けんぶまじん]・[不動明王/ふどうみょうおう]を　[目覚/めざ]めさせるため\n<NAME_TOUMA_888>は　[破邪/はじゃ]の[試練/しれん]に[挑/いど]む！！",
+    "french": "Le guide de l'épreuve de <NAME_TOUMA_888>,\nc'était Fudo-Myou Jr !\nPour réveiller le dieu guerrier Fudo-Myou,\nendormi en protégeant les détectives,\n<NAME_TOUMA_888> relève l'épreuve de purification !!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        417
+      ]
+    ]
+  },
+  {
+    "source": "とうとう[目覚/めざ]めた　[剣武魔神/けんぶまじん]・[不動明王/ふどうみょうおう]！\n[数千年/すうせんねん]もの[間/あいだ]　[妖聖剣/ようせいけん]と[空亡/そらなき]を[結/むす]びつけた\n[呪/のろ]わしい[因縁/いんねん]を[断/た]ち[切/き]るため…\n<NAME_TOUMA_888>は　[剣武魔神/けんぶまじん]たちと\n[決戦/けっせん]への[決意/けつい]を　[新/あら]たにするのだった！",
+    "french": "Le dieu guerrier Fudo-Myou s'est enfin réveillé !\nPour briser le lien maudit qui unit\ndepuis des millénaires épées sacrées et Mavrilyos…\n<NAME_TOUMA_888> renouvelle avec les dieux guerriers\nsa détermination pour le combat final !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        418
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』を[引/ひ]き[出/だ]すための[試練/しれん]を\n[受/う]けることになった　[妖怪探偵団/ようかいたんていだん]。\n[探偵団/たんていだん]のリーダー　<NAME_AKINORI_8>の\n『[試練/しれん]の[導/みちび]き[手/て]』は　[未来/みらい]の[香住台/かすみだい]に\nいるようだが…？",
+    "french": "Les détectives Yo-kai vont subir l'épreuve\nqui éveille le « pouvoir de purification ».\nLe « guide de l'épreuve » de <NAME_AKINORI_8>,\nchef des détectives,\nserait au Sentier d'Encens du futur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        419
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>は　[試練/しれん]の[導/みちび]き[手/て]である\nおばばから　『もっとも[清/きよ]き[幻獣/げんじゅう]』の[逸話/いつわ]を\n[教/おそ]わった。『[荒/あら]ぶる[神/かみ]を[鎮/しず]めるとき　[汝/なんじ]\nもっとも[清/きよ]き[心/こころ]を[得/え]るであろう』　この[逸話/いつわ]\nには　[龍見川/たつみがわ]が[関係/かんけい]しているらしい…。",
+    "french": "<NAME_AKINORI_8> a appris de Mamie, son guide,\nla légende de « la bête mythique la plus pure » :\n« En apaisant le dieu déchaîné, tu obtiendras\nle cœur le plus pur. » Cette légende\nserait liée à la rivière d'Émerade…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        420
+      ]
+    ]
+  },
+  {
+    "source": "ついに　[青龍/せいりゅう]に[秘/ひ]められた[真/しん]の[力/ちから]を\n[解/と]き[放/はな]った<NAME_AKINORI_8>。\nふたりが[結/むす]んだ　[熱/あつ]い[友情/ゆうじょう]の[絆/きずな]が\n[幻獣/げんじゅう]・[蒼龍/そうりゅう]という『もっとも[清/きよ]き[幻獣/げんじゅう]』を\n[誕生/たんじょう]させたのだった！！",
+    "french": "<NAME_AKINORI_8> a enfin libéré\nle vrai pouvoir caché de Dragô.\nLe lien d'amitié ardent qui les unit\na fait naître Dragô céleste,\n« la bête mythique la plus pure » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        421
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』を[引/ひ]き[出/だ]すための[試練/しれん]を\n[受/う]けることになった　[妖怪探偵団/ようかいたんていだん]。\n<NAME_SHIN_8888>に　[新/あら]たな[力/ちから]を[与/あた]える\n『[試練/しれん]の[導/みちび]き[手/て]』は　[過去/かこ]のさくら[元町/もとまち]に\nいるようだが…？",
+    "french": "Les détectives Yo-kai vont subir l'épreuve\nqui éveille le « pouvoir de purification ».\nLe « guide de l'épreuve » qui donnera un nouveau\npouvoir à <NAME_SHIN_8888>\nserait à Granval du Passé… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        422
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>のことを　[待/ま]ってたという\nマスターニャーダに　[試練/しれん]を[言/い]い[渡/わた]される。\n[新/あら]たな[力/ちから]を[手/て]に[入/い]れるためには　この[試練/しれん]に\n[打/う]ち[勝/か]ち　[自分/じぶん]の[限界/げんかい]を[超/こ]えるしかない！\nそして[明/あ]かされる　ホースの[秘密/ひみつ]とは！？",
+    "french": "Maître Nyada, qui attendait <NAME_SHIN_8888>,\nlui impose une épreuve.\nPour obtenir un nouveau pouvoir, il doit\nla réussir et dépasser ses limites !\nEt quel est le secret de la Farce ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        423
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>のことを[待/ま]っていたという\nマスターニャーダに　[試練/しれん]を[言/い]い[渡/わた]される。\nきびしい[試練/しれん]の[後/のち]　<NAME_SHIN_8888>は\n[新/あら]たな[力/ちから]を　[覚醒/かくせい]させることに[成功/せいこう]した！\nしかし　ホースの[正体/しょうたい]はわからなかった…。",
+    "french": "Maître Nyada, qui attendait <NAME_SHIN_8888>,\nlui impose une épreuve.\nAprès une rude épreuve, <NAME_SHIN_8888>\na réussi à éveiller un nouveau pouvoir !\nMais le mystère de la Farce reste entier…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        424
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]のさくら[元町/もとまち]に　[妖怪探偵団/ようかいたんていだん]を\n[待/ま]っている[人/ひと]がいるらしい。　[CR][昼/ひる]のあいだ[C]に\n[空/あ]き[地/ち]に[行/い]ってみよう！",
+    "french": "Quelqu'un attendrait les détectives Yo-kai\nà Granval du Passé. [CR]Pendant la journée[C],\nva au terrain vague !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        425
+      ]
+    ]
+  },
+  {
+    "source": "「[私/わたし]も　[妖怪探偵団/ようかいたんていだん]の[力/ちから]になりたい！」と\nはりきっている[様子/ようす]のタエ。\n[強/つよ]くなるため　[修行/しゅぎょう]につき[合/あ]ってほしいと\nたのまれたけど　[妖術師/ようじゅつし]の[修行/しゅぎょう]って\nいったい　なにをすればいいんだろう…？",
+    "french": "« Moi aussi, je veux aider les détectives Yo-kai ! »\nColette déborde d'entrain.\nElle demande qu'on l'aide à s'entraîner pour devenir forte,\nmais l'entraînement d'une magicienne,\nça consiste en quoi, au juste… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        426
+      ]
+    ]
+  },
+  {
+    "source": "みんなの[力/ちから]になれる[妖術師/ようじゅつし]に　[成長/せいちょう]するため\nタエの　[修行/しゅぎょう]につき[合/あ]ってあげることに。\nでも　[妖術師/ようじゅつし]の[修行/しゅぎょう]ってなにをすれば…？\nこういう[時/とき]は　[詳/くわ]しい[人/ひと]に[聞/き]くのが[一番/いちばん]！\nおばばさんに　[話/はなし]を[聞/き]きにいこう！",
+    "french": "Pour devenir une magicienne utile à tous,\non va aider Colette à s'entraîner.\nMais l'entraînement d'une magicienne, c'est quoi… ?\nDans ces cas-là, on demande à un connaisseur !\nAllons demander à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        427
+      ]
+    ]
+  },
+  {
+    "source": "タエの　[修行/しゅぎょう]につき[合/あ]ってあげるために\nおばばに　アドバイスを[聞/き]きにいくことに。\nそして[始/はじ]まる　[驚/おどろ]きのおばば[式/しき]の[修行/しゅぎょう]に\nなんとか　[食/く]らいついていったタエ。\n[一人前/いちにんまえ]を[目指/めざ]し　タエの[修行/しゅぎょう]は[今日/きょう]も[続/つづ]く！",
+    "french": "Pour aider Colette à s'entraîner,\non est allés demander conseil à Mamie.\nEt l'étonnant entraînement façon Mamie a commencé,\nColette s'est accrochée tant bien que mal.\nPour devenir une vraie magicienne, elle continue chaque jour !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        428
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の　たらふく[一番街/いちばんがい]で\n[誰/だれ]かが　[困/こま]っているようだ。\n[妖食堂/ようしょくどう]に[行/い]ってみよう！",
+    "french": "Dans l'Avenue Festive du monde des Yo-kai,\nquelqu'un a des ennuis.\nVa à la Yo-Cantine !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        429
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]にある[食堂/しょくどう]の[前/まえ]で　[店員/てんいん]さんに\n[謝/あやま]り[続/つづ]ける　ゴメンダコに[出会/であ]った。\n[食/く]い[逃/に]げ[犯/はん]を[逃/に]がしちゃってごめんなさい！\n…と[謝/あやま]っているけれど　[店員/てんいん]さんも\nなんだか　[困/こま]っているみたいだ。",
+    "french": "Devant une cantine du monde des Yo-kai, on a croisé\nPoulpardon qui n'arrêtait pas de s'excuser auprès de l'employé :\n« Pardon d'avoir laissé filer le resquilleur ! »\nMais l'employé, lui,\na l'air bien embêté.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        430
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]い[逃/に]げ[犯/はん]の[牛鬼/ぎゅうき]を[捕/つか]まえた　[妖怪探偵団/ようかいたんていだん]。\nまったく[反省/はんせい]する[様子/ようす]がない[牛鬼/ぎゅうき]に\n[怒/おこ]ったゴメンダコが　とうとうとりついた！\nふか～い[罪/つみ]の[意識/いしき]を[抱/いだ]かせ　[謝罪/しゃざい]させたが\nちょっと　[反省/はんせい]させすぎたかもしれない…。",
+    "french": "Les détectives ont attrapé le resquilleur, Mygalnotaure.\nFurieux de le voir sans le moindre remords,\nPoulpardon a fini par l'envoûter !\nIl l'a fait s'excuser en lui donnant un profond sentiment de culpabilité,\nmais il l'a peut-être fait un peu trop regretter…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        431
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[救/すく]ったお[礼/れい]として　カイラが\nウォッチランクを[Ｓ/エス]に　してくれるという！\nただし　[形式/けいしき]として[試練/しれん]は[受/う]けることに。\n[今/いま]までで　[最/もっと]も[大変/たいへん]な[試練/しれん]になりそうだ…！\n[覚悟/かくご]を[決/き]めて　[試練/しれん]に[挑戦/ちょうせん]してみよう！",
+    "french": "Pour remercier d'avoir sauvé le monde des Yo-kai,\nAnanta va faire passer la Watch au rang S !\nMais pour la forme, il y aura une épreuve.\nCe sera sans doute l'épreuve la plus dure jusqu'ici… !\nPrépare-toi et relève l'épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        433
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[救/すく]ったお[礼/れい]として　カイラが\nウォッチランクを[Ｓ/エス]に　してくれるという！\n[試練/しれん]として　カイラと[戦/たたか]うことになった\n[妖怪探偵団/ようかいたんていだん]だったが　なんとか[合格/ごうかく]！\nいよいよ　ウォッチランクが[Ｓ/エス]になった！",
+    "french": "Pour remercier d'avoir sauvé le monde des Yo-kai,\nAnanta va faire passer la Watch au rang S !\nL'épreuve était un combat contre Ananta,\net les détectives ont réussi de justesse !\nLe rang de la Watch est enfin passé à S !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        434
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[脅威/きょうい]も[去/さ]り　[平穏/へいおん]なはずの[毎日/まいにち]だが\nハルヤは　[何/なに]やら[浮/う]かない[顔/かお]をしている。\n[霧立神社/きりたちじんじゃ]にいるハルヤに[話/はなし]を[聞/き]いてみよう！",
+    "french": "La menace de Mavrilyos a disparu et les jours devraient être paisibles,\nmais Antony a l'air soucieux.\nVa parler à Antony au sanctuaire Kiritachi !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        435
+      ]
+    ]
+  },
+  {
+    "source": "[事務所/じむしょ]の[前/まえ]にいたハルヤに[話/はなし]を[聞/き]いてみると\nこのあたりで　[空亡/そらなき]の[妖気/ようき]を[感/かん]じるという。\n[空亡/そらなき]はいなくなったはずなのに…！？\nどうやら　[妖聖剣/ようせいけん]が[関係/かんけい]あるようだ…。",
+    "french": "Antony, devant le bureau, dit sentir\nl'énergie Yo-kai de Mavrilyos dans le coin.\nAlors que Mavrilyos a disparu… ?!\nLes épées sacrées y seraient liées…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        436
+      ]
+    ]
+  },
+  {
+    "source": "アシュラ[豪炎丸/ごうえんまる]に[空亡/そらなき]の[妖気/ようき]が…！？\nハルヤによれば　その[昔/むかし]　[剣/けん]が[空亡/そらなき]の[手/て]に\n[渡/わた]っていたせいではないかと[言/い]うことだ。\n[玄武/げんぶ]のもつ[CG]『[幻水/げんすい]の[神器/じんぎ]』[C]なら[浄化/じょうか]できる\nかもしれない…　[宝剣殿/ほうけんでん]にさがしにいこう！",
+    "french": "L'énergie Yo-kai de Mavrilyos dans la Lame flamboyante… ?!\nSelon Antony, ce serait parce que l'épée\nest jadis tombée entre les mains de Mavrilyos.\nLa [CG]« relique de l'eau des illusions »[C] de Genbu pourrait la purifier…\nVa la chercher au pavillon de l'épée !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        437
+      ]
+    ]
+  },
+  {
+    "source": "[無事/ぶじ]に[宝剣殿/ほうけんでん]で『[幻水/げんすい]の[神器/じんぎ]』と[呼/よ]ばれる　\n[CG]『ゲンブ[ＧＵＮ/ガン]』[C]を[見/み]つけた　[探偵団/たんていだん]。\nアシュラ[豪炎丸/ごうえんまる]を[浄化/じょうか]することはできたが\n[放/はな]たれた[妖気/ようき]から[出/で]てきたのは[洞潔/どうけつ]だった。\nトビラの[先/さき]に[消/き]えた[洞潔/どうけつ]を[追/お]ってみよう。",
+    "french": "Les détectives ont trouvé au pavillon de l'épée\nle [CG]« Gembu GUN »[C], la « relique de l'eau des illusions ».\nIls ont pu purifier la Lame flamboyante,\nmais de l'énergie libérée est sorti Yoros.\nPoursuis Yoros, disparu derrière la Porte.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        438
+      ]
+    ]
+  },
+  {
+    "source": "たどりついた[中学校/ちゅうがっこう]の[屋上/おくじょう]で　ハルヤは\nようやく[洞潔/どうけつ]と[話/はなし]をすることができた。\n[自分/じぶん]の[役目/やくめ]は[終/お]わったと[話/はな]す[洞潔/どうけつ]だったが\nハルヤの[想/おも]いにこたえ　[再/ふたた]び　[部下/ぶか]として\nそして[先生/せんせい]として　[戻/もど]ってくるのだった。",
+    "french": "Sur le toit du collège, Antony a enfin\npu parler à Yoros.\nYoros disait que son rôle était terminé,\nmais touché par les sentiments d'Antony, il est revenu\ncomme subordonné… et comme professeur.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        439
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]のさくら[元町/もとまち]の　[高城邸/たかしろてい]で\n[妖怪探偵団/ようかいたんていだん]を[待/ま]っている[人/ひと]がいるようだ。\n[CR][昼/ひる]のあいだ[C]に　[話/はなし]を[聞/き]きにいってみよう！",
+    "french": "Au manoir Bouchka de Granval du Passé,\nquelqu'un attend les détectives Yo-kai.\nVa l'écouter [CR]pendant la journée[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        440
+      ]
+    ]
+  },
+  {
+    "source": "[高城邸/たかしろてい]には　[執事/しつじ]の[臼田/うすた]さんの[姿/すがた]はなく\nかわりに　タエがおるすばんをしていた！\n[広/ひろ]くて　だれもいないお[屋敷/やしき]にひとりきり…\nどことなく[退屈/たいくつ]しているように[見/み]えるので\nタエの[提案/ていあん]にのって　[休/やす]んでいこうかな？",
+    "french": "Au manoir Bouchka, pas de M. Wictotum :\nc'est Colette qui garde la maison !\nSeule dans ce grand manoir désert…\nelle a l'air de s'ennuyer un peu,\nalors on accepte sa proposition de se reposer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        441
+      ]
+    ]
+  },
+  {
+    "source": "どうやらタエは　[執事/しつじ]の[臼田/うすた]さんのことを\n[妖怪/ようかい]ではないかと　[疑/うたが]っているようだ…。\n[出身地/しゅっしんち]から[年齢/ねんれい]　そして　ふだんは[何/なに]を\nしているかまで　すべてがなぞの[執事/しつじ]。\n[彼/かれ]のあとを[追/お]って　[正体/しょうたい]をつかんでみよう！",
+    "french": "Colette soupçonne apparemment le majordome,\nM. Wictotum, d'être un Yo-kai…\nSon lieu de naissance, son âge, et même\nce qu'il fait d'habitude : tout est mystère.\nSuis-le pour découvrir sa vraie nature !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        442
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さんに[直接/ちょくせつ]　[普段/ふだん]は[何/なに]をしているのか\n[聞/き]いてみると　[執事/しつじ]らしいことは[特/とく]にせず\nおはぎをつくっていると　[教/おし]えてもらえた。\nそれはそれでちょっと[妖怪/ようかい]っぽいかも…？\n[臼田/うすた]さんはミステリアスな[執事/しつじ]なのである。",
+    "french": "En demandant directement à M. Wictotum ce qu'il fait d'habitude,\nil a répondu qu'il ne fait rien de très majordome\net qu'il prépare des ohagi.\nÇa fait un peu Yo-kai, quand même… ?\nM. Wictotum est un majordome mystérieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        443
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団事務所/ようかいたんていだんじむしょ]で　[妖怪探偵団/ようかいたんていだん]を\n[待/ま]っている[妖怪/ようかい]がいるらしい。\n[妖怪探偵団事務所/ようかいたんていだんじむしょ]に　[行/い]ってみよう！",
+    "french": "Au bureau des détectives Yo-kai,\nun Yo-kai attend les détectives.\nVa au bureau des détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        444
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]の[成長/せいちょう]に[共鳴/きょうめい]し　『[真/しん]の[力/ちから]』を\n[発揮/はっき]できそうだと[言/い]う　[不動明王/ふどうみょうおう]ボーイ。\n「どうせなら[戦/たたか]いの[中/なか]で[見/み]せてやるよ！」と\nまさかの　[全力/ぜんりょく]バトルをすることに！\nボーイの[言/い]う『[真/しん]の[力/ちから]』とはいったい…？",
+    "french": "En écho à la croissance des détectives, Fudo-Myou Jr\ndit pouvoir révéler son « vrai pouvoir ».\n« Tant qu'à faire, je vais vous le montrer en combat ! »\nEt voilà un combat à fond, qui l'eût cru !\nQuel est donc ce « vrai pouvoir » de Fudo-Myou Jr… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        445
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]の[成長/せいちょう]に[共鳴/きょうめい]し　『[真/しん]の[力/ちから]』を\n[発揮/はっき]してみせた　[不動明王/ふどうみょうおう]ボーイ。\n「この[姿/すがた]は　オレ[様/さま]たちの[力/ちから]だ！」と\n<NAME_TOUMA_888>に　[力/ちから]を[授/さず]けるボーイ。\n[２人/ふたり]のキズナは　さらに[深/ふか]まったのだった。",
+    "french": "En écho à la croissance des détectives, Fudo-Myou Jr\na révélé son « vrai pouvoir ».\n« Cette forme, c'est notre force à tous ! »\nFudo-Myou Jr a confié son pouvoir à <NAME_TOUMA_888>.\nLeur lien s'est encore renforcé.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        446
+      ]
+    ]
+  },
+  {
+    "source": "バタバタと[忙/せわ]しなくしている　カイラ。\n[今/いま]は[手/て]が[離/はな]せないらしく　[二通/につう]の[書簡/しょかん]を\n[一通/いっつう]は[土蜘蛛/つちぐも]と[大/おお]ガマに　もう[一通/いっつう]は\n[過去/かこ]の[閻魔大王/えんまだいおう]に[届/とど]けてほしいそうだ。",
+    "french": "Ananta est débordée.\nElle ne peut pas se libérer et voudrait\nqu'on livre deux lettres : l'une à Arachnus et Crapop,\nl'autre au grand roi Enma du passé.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        448
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[武闘会/ぶとうかい]の[開催/かいさい]が[告/つ]げられた！\n[時代/じだい]を[超/こ]えて[強者/つわもの]たちが[集/つど]う[武闘会/ぶとうかい]で\nカイラは　[自分/じぶん]が[王/おう]としての[資格/しかく]が\nあるのかを　[確/たし]かめたいのだという。\n[過去/かこ]の[妖魔界/ようまかい]で[武闘会/ぶとうかい]に[参加/さんか]しよう！",
+    "french": "Le tournoi d'Ananta est annoncé !\nDans ce tournoi qui réunit des guerriers de toutes les époques,\nAnanta veut vérifier si elle est digne\nd'être reine.\nParticipe au tournoi dans le monde des Yo-kai du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        449
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[武闘会/ぶとうかい]を[制/せい]したのは　[妖怪探偵団/ようかいたんていだん]！\n[探偵団/たんていだん]の[優勝/ゆうしょう]をたたえる[一方/いっぽう]で　[自分/じぶん]には\n[王/おう]の[資格/しかく]がないと　[落/お]ちこむカイラだったが\n[閻魔大王/えんまだいおう]は「[皆/みな]の[力/ちから]を[自/みずか]らの[力/ちから]にできる[者/もの]」\nとして　カイラを[真/しん]の[王/おう]と[認/みと]めたのだった。",
+    "french": "Ce sont les détectives Yo-kai qui ont remporté le tournoi d'Ananta !\nTout en saluant leur victoire, Ananta\nse disait indigne d'être reine,\nmais le grand roi Enma l'a reconnue comme vraie reine,\n« celle qui fait de la force de tous sa propre force ».",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        450
+      ]
+    ]
+  },
+  {
+    "source": "このところ　とある[問題/もんだい]で　\nカイラが　[頭/あたま]を[抱/かか]えているらしい…。\n[閻魔宮殿/えんまきゅうでん]に[行/い]ってみよう！",
+    "french": "Ces derniers temps, un certain problème\ndonnerait du fil à retordre à Ananta…\nVa au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        451
+      ]
+    ]
+  },
+  {
+    "source": "フウくんとライちゃんが　[風神雷神/ふうじんらいじん]に\n[変化/へんげ]できなくなってしまったらしい！\n[平和/へいわ]でダラけきってしまった　[２人/ふたり]に\nカイラから[試練/しれん]を[与/あた]えたいのだそう。\n[探偵団/たんていだん]にも[手伝/てつだ]いをしてほしいようだ。",
+    "french": "Démoni et Onirick ne peuvent plus\nse transformer en Ventonile et Élecrick !\nÀ ces deux-là, devenus mous à cause de la paix,\nAnanta veut imposer une épreuve.\nElle voudrait que les détectives l'aident.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        452
+      ]
+    ]
+  },
+  {
+    "source": "[風神雷神/ふうじんらいじん]に[変化/へんげ]できなくなってしまった\n[２人/ふたり]に　カイラ[様/さま]からフウ・ライの[試練/しれん]だ！\nだが　[２人/ふたり]だけで[行/い]かせるには[心配/しんぱい]らしく\n[探偵団/たんていだん]も　あとをついていくことに…。\n[一緒/いっしょ]に[双剣山/そうけんざん]で[CG][七色/なないろ]の[羽/はね][C]をさがそう！",
+    "french": "Les deux qui ne peuvent plus se transformer\nen Ventonile et Élecrick passent l'épreuve de dame Ananta !\nMais elle s'inquiète de les laisser partir seuls,\nalors les détectives les suivent…\nCherchez ensemble la [CG]plume aux sept couleurs[C] au Bi-frog !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        453
+      ]
+    ]
+  },
+  {
+    "source": "[２人/ふたり]が[風神雷神/ふうじんらいじん]に[変化/へんげ]できなくなった\n[本当/ほんとう]の[原因/げんいん]は　なんと[空腹/くうふく]だった！\nみんなで　ごちそうを[食/た]べて[無事/ぶじ]に[解決/かいけつ]！\n[満腹/まんぷく]になって[復活/ふっかつ]した[風神雷神/ふうじんらいじん]に\n[腹/はら]ごなしのバトルを[挑/いど]んでみよう！",
+    "french": "La vraie raison pour laquelle les deux\nne pouvaient plus se transformer, c'était la faim !\nUn bon festin tous ensemble, et c'est réglé !\nVentonile et Élecrick ont retrouvé leur forme le ventre plein :\ndéfie-les pour les aider à digérer !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        454
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川端/たつみかわばた]・[南/みなみ]に　[CG]『[謎/なぞ]のイヤーチップ』[C]に\nついて　[知/し]っている[人/ひと]がいるようだ。\n[CR][昼/ひる]のあいだ[C]に　さくら[第二中学校/だいにちゅうがっこう]に[行/い]こう！",
+    "french": "À Émerade sud, quelqu'un saurait quelque chose\nsur l'[CG]« oreillette mystérieuse »[C].\nVa au collège n° 2 [CR]pendant la journée[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        455
+      ]
+    ]
+  },
+  {
+    "source": "サキの[話/はなし]によると　さくら[第二中学校/だいにちゅうがっこう]で\n[落/お]とし[物/もの]をさがしてる[人/ひと]が　いるらしい。\nもしかしたら　この[CG]『[謎/なぞ]のイヤーチップ』[C]を\nさがしてるのかも…。　[落/お]とし[主/ぬし]を[見/み]つけて\n[届/とど]けてあげようかな？",
+    "french": "D'après Saki, au collège n° 2,\nquelqu'un cherche un objet perdu.\nIl cherche peut-être cette [CG]« oreillette mystérieuse »[C]…\nEt si on retrouvait son propriétaire\npour la lui rendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        456
+      ]
+    ]
+  },
+  {
+    "source": "サキの[話/はなし]によると　さくら[第二中学校/だいにちゅうがっこう]で\n[落/お]とし[物/もの]をさがしてる[人/ひと]が　いるらしい。\n[晴/は]れているときの　さくら[第二中学校/だいにちゅうがっこう]で\n[CG]『[謎/なぞ]のイヤーチップ』[C]の[落/お]とし[主/ぬし]を\n[見/み]つけて　[届/とど]けてあげよう！",
+    "french": "D'après Saki, au collège n° 2,\nquelqu'un cherche un objet perdu.\nQuand il fait beau, au collège n° 2,\ntrouve le propriétaire de l'[CG]« oreillette mystérieuse »[C]\net rends-la-lui !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        457
+      ]
+    ]
+  },
+  {
+    "source": "[CG]『[謎/なぞ]のイヤーチップ』[C]の[落/お]とし[主/ぬし]は\n[不思議/ふしぎ]な[男/おとこ]の[子/こ]　[寺刃/じば]ジンペイの[物/もの]だった。\n[元気/げんき]いっぱいなノリに　[振/ふ]りまわされるなか\nその[様子/ようす]を[見/み]ている　[怪/あや]しげな[気配/けはい]…。\nサーチで　[怪/あや]しげな[気配/けはい]の[正体/しょうたい]をあばこう！",
+    "french": "L'[CG]« oreillette mystérieuse »[C] appartenait\nà un garçon étrange, Jinpei Jiba.\nPendant qu'il nous entraîne dans son énergie débordante,\nune présence suspecte nous observe…\nFais une recherche pour démasquer cette présence !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        458
+      ]
+    ]
+  },
+  {
+    "source": "[怪/あや]しげな[気配/けはい]の[正体/しょうたい]は　[影/かげ]オロチだった！\nひょんなことから　バトルになり\nなんとか[勝利/しょうり]した<NAME_KETA_8888>たち。\n[無事/ぶじ]　[寺刃/じば]ジンペイも[帰/かえ]っていったけど\n[結局/けっきょく]　なんだったんだろう…。",
+    "french": "La présence suspecte, c'était Octorgombre !\nUn concours de circonstances a mené à un combat,\nque <NAME_KETA_8888> et les autres ont gagné de justesse.\nJinpei Jiba est bien rentré chez lui,\nmais au final, c'était quoi, tout ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        459
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[妖魔界/ようまかい]で[困/こま]っている[人/ひと]がいるようだ。\n[話/はなし]を[聞/き]きに　[閻魔宮殿/えんまきゅうでん]へ[行/い]ってみよう！",
+    "french": "Dans le monde des Yo-kai du futur, quelqu'un a des ennuis.\nVa l'écouter au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        460
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[騒動/そうどう]で　[打撃/だげき]をうけた[妖魔界/ようまかい]のために\n[妖怪大相撲/ようかいおおずもう]で『どすこいパワー』を\n[集/あつ]める[計画/けいかく]には　[妖怪探偵団/ようかいたんていだん]の[力/ちから]が[必要/ひつよう]だ。\nまずは　[人間界/にんげんかい]に[隠/かく]されているという\n『[妖獄国技館/ようごくこくぎかん]』に[行/い]けるトビラをさがそう。",
+    "french": "Pour le monde des Yo-kai, frappé par l'affaire Mavrilyos,\nle projet de récolter de la « puissance DoSKOI »\naux Tournois Sumo Yo-kai a besoin des détectives.\nD'abord, trouve la Porte cachée dans le monde humain\nqui mène au « stade des Tournois Sumo ».",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        461
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[騒動/そうどう]で　[打撃/だげき]をうけた[妖魔界/ようまかい]のために\n[妖怪大相撲/ようかいおおずもう]で『どすこいパワー』を\n[集/あつ]める[計画/けいかく]には　[妖怪探偵団/ようかいたんていだん]の[力/ちから]が[必要/ひつよう]だ。\n[無事/ぶじ]に[妖獄国技館/ようごくこくぎかん]に[着/つ]いた[妖怪探偵団/ようかいたんていだん]は\nいよいよ[大相撲/おおずもう]に[出場/しゅつじょう]することになる！",
+    "french": "Pour le monde des Yo-kai, frappé par l'affaire Mavrilyos,\nle projet de récolter de la « puissance DoSKOI »\naux Tournois Sumo Yo-kai a besoin des détectives.\nArrivés au stade des Tournois Sumo,\nles détectives vont enfin participer au tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        462
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]で　[妖怪大相撲/ようかいおおずもう]に[出場/しゅつじょう]しよう！\nまずは[受付/うけつけ]で　[参加登録/さんかとうろく]をしよう。",
+    "french": "Participe aux Tournois Sumo Yo-kai au stade !\nD'abord, inscris-toi à l'accueil.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        463
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[騒動/そうどう]で　[打撃/だげき]をうけた[妖魔界/ようまかい]のために\n[大相撲/おおずもう]に[出場/しゅつじょう]することになった[妖怪探偵団/ようかいたんていだん]。\n[隠/かく]されたトビラから[妖獄国技館/ようごくこくぎかん]にたどり[着/つ]き\nいよいよ[大相撲/おおずもう]に[出場/しゅつじょう]することに！\n[参加/さんか]の[受付/うけつけ]をして　いざ[土俵入/どひょうい]りだ！",
+    "french": "Pour le monde des Yo-kai, frappé par l'affaire Mavrilyos,\nles détectives Yo-kai vont participer au tournoi de sumo.\nArrivés au stade par la Porte cachée,\nils vont enfin concourir !\nInscris-toi à l'accueil, et en avant sur le dohyo !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        464
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[騒動/そうどう]で　[打撃/だげき]をうけた[妖魔界/ようまかい]のために\n[大相撲/おおずもう]に[出場/しゅつじょう]することになった[妖怪探偵団/ようかいたんていだん]。\n[横綱/よこづな]として[出場/しゅつじょう]するエンマに[勝利/しょうり]すれば\nなんと　エンマのアークをもらえるらしい！\nあのエンマを[好/す]きにコキ[使/つか]えちゃうかも！？",
+    "french": "Pour le monde des Yo-kai, frappé par l'affaire Mavrilyos,\nles détectives Yo-kai participent au tournoi de sumo.\nS'ils battent Enma, qui concourt comme yokozuna,\nils gagneront le Sésame d'Enma !\nOn pourra peut-être faire trimer Enma à volonté !?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        465
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう]でエンマに[勝利/しょうり]した[妖怪探偵団/ようかいたんていだん]は\nついに　エンマのアークを[手/て]に[入/い]れた。\nこれでいつでも　エンマと[冒険/ぼうけん]できると\nよろこんだのも[束/つか]の[間/ま]　[新/あら]たな[強者/つわもの]が[登場/とうじょう]！\nそれは　[伝説/でんせつ]の[大横綱/だいよこづな]『[雷電龍/らいでんりゅう]』だった…！",
+    "french": "Après avoir battu Enma au tournoi de sumo,\nles détectives ont enfin obtenu le Sésame d'Enma.\nÀ peine se réjouissaient-ils de pouvoir partir à l'aventure avec lui\nqu'un nouveau champion est apparu !\nC'était le grand champion légendaire « Bossumo »… !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        466
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]で　[伝説/でんせつ]の[力士/りきし]と[勝負/しょうぶ]だ。\n[準備/じゅんび]ができたら　[受付/うけつけ]に[話/はな]しかけよう！",
+    "french": "Défie le lutteur légendaire au stade des Tournois Sumo.\nQuand tu es prêt, parle à l'accueil !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        467
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]で[数々/かずかず]の[伝説/でんせつ]をつくりあげてきた\n[大横綱/だいよこづな]『[雷電龍/らいでんりゅう]』と[勝負/しょうぶ]をすることに！\nこの[勝負/しょうぶ]に[勝/か]っても[負/ま]けても[伝説/でんせつ]になる…\n[壮絶/そうぜつ]なプレッシャーがおそいかかるなか\n[妖怪探偵団/ようかいたんていだん]は[雷電龍/らいでんりゅう]に[勝/か]てるのか！？",
+    "french": "On va affronter le grand champion « Bossumo »,\nauteur de nombreuses légendes aux Tournois Sumo Yo-kai !\nGagnant ou perdant, ce combat entrera dans la légende…\nSous une pression terrible,\nles détectives battront-ils Bossumo ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        468
+      ]
+    ]
+  },
+  {
+    "source": "[大横綱/だいよこづな]・[雷電龍/らいでんりゅう]との[勝負/しょうぶ]に[挑/いど]んだ[探偵団/たんていだん]は\n[一世一代/いっせいちだい]の[取組/とりくみ]に　[見事勝利/みごとしょうり]した！\nいにしえの[鬼族/おにぞく]がはじめた[妖怪大相撲/ようかいおおずもう]。\n[妖魔界/ようまかい]の[平和/へいわ]を[願/ねが]う　[朱夏/しゅか]たちの[思/おも]いは\n[時/とき]を[超/こ]えた[今/いま]も　[受/う]けつがれている。",
+    "french": "Les détectives ont défié le grand champion Bossumo\net remporté le combat de leur vie !\nLes Tournois Sumo Yo-kai, fondés par les anciens oni…\nLe vœu de paix de Kaïa et des siens pour le monde des Yo-kai\nse transmet encore aujourd'hui, au-delà du temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        469
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[閻魔宮殿/えんまきゅうでん]にいる　ぬらりひょんが\nひそかに　[何/なに]かを[計画/けいかく]しているようだ。\n[気/き]になるから　[話/はなし]を[聞/き]きにいってみよう！",
+    "french": "Zazel, au palais d'Enma du passé,\nprépare quelque chose en secret, on dirait.\nÇa intrigue, allons lui parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        470
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[閻魔宮殿/えんまきゅうでん]にいる　ぬらりひょんに\n[話/はなし]を[聞/き]いてみると　ある[計画/けいかく]を[進/すす]めるために\n[物資/ぶっし]を[調達/ちょうたつ]してきてほしいという。\n[宮殿/きゅうでん]の[者/もの]たちには[内緒/ないしょ]の[極秘指令/ごくひしれい]だそうだ。",
+    "french": "Zazel, au palais d'Enma du passé,\nvoudrait qu'on lui procure des fournitures\npour faire avancer un certain projet.\nC'est une mission top secrète, à cacher aux gens du palais.",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        471
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんが[作/つく]ろうとしていたのは\nなんと　[閻魔大王/えんまだいおう]のレプリカだった！\nでも　レプリカはどうにもうまく[動/うご]かず\nずっとダジャレを[言/い]っている[始末/しまつ]…。\n[CR]おばば[C]に[相談/そうだん]してみたら　[何/なに]かわかるかも？",
+    "french": "Ce que Zazel voulait fabriquer,\nc'était une réplique du grand roi Enma !\nMais la réplique ne fonctionne pas bien\net ne fait que des jeux de mots…\nEn demandant conseil à [CR]Mamie[C], on comprendra peut-être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "quest_purpose_text.cfg.bin",
+        472
+      ]
+    ]
+  }
+]

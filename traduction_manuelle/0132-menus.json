@@ -1,0 +1,1399 @@
+[
+  {
+    "source": "[島之内巌流/しまのうちがんりゅう]",
+    "french": "Ganryū Shimanouchi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[島之内先生/しまのうちせんせい]",
+    "french": "M. Shimanouchi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[母/かあ]ちゃん",
+    "french": "Maman",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "イツキのお[姉/ねえ]さん",
+    "french": "La grande sœur de Daniel",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "パパ",
+    "french": "Papa",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ママ",
+    "french": "Maman",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "イケメン",
+    "french": "Beau gosse",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[犬/いぬ]",
+    "french": "Chien",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[馬少年/うましょうねん]",
+    "french": "Garçon-cheval",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[馬少女/うましょうじょ]",
+    "french": "Fille-cheval",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪山笠/ようかいやまかさ]",
+    "french": "Yo-kai Yamakasa",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[山笠/やまかさ][鬼/おに]",
+    "french": "Oni Yamakasa",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "チョーシ[堂/どう]の[店主/てんしゅ]",
+    "french": "Patron de l'Horlogerie Chōshi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[正天寺和尚/しょうてんじおしょう]",
+    "french": "Bonze du Temple de la Voie",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "[銭湯/せんとう]のおじいさん",
+    "french": "Vieux monsieur des bains",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "うどん[屋/や]の[店主/てんしゅ]",
+    "french": "Patron du restaurant d'udon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "ファミレス[店員/てんいん]",
+    "french": "Serveur du restaurant familial",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "ドーナツ[屋/や]さん",
+    "french": "Vendeur de donuts",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "[雑貨屋/ざっかや]の[店主/てんしゅ]",
+    "french": "Patron du bazar",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "[薬局/やっきょく]の[店員/てんいん]",
+    "french": "Employé de la pharmacie",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "ラーメン[屋/や]の[店主/てんしゅ]",
+    "french": "Patron du restaurant de ramen",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "ゆきおんなのママ",
+    "french": "Patronne du bar d'Angélik",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "みそ[寸胴丸/ずんどうまる]",
+    "french": "Marmitor miso",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "しょうゆ[寸胴丸/ずんどうまる]",
+    "french": "Marmitor soja",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "とんこつ[寸胴丸/ずんどうまる]",
+    "french": "Marmitor tonkotsu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "メラメラ[店長/てんちょう]",
+    "french": "Gérant flamboyant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "スイーツバクロ[婆/ばあ]",
+    "french": "Mamie gourmande",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "バイトリーダー",
+    "french": "Chef d'équipe",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "モノマネキン[店長/てんちょう]",
+    "french": "Gérant Humainequin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "[売/う]り[子/こ]キュンシー",
+    "french": "Pâquerette vendeuse",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "[店長代理/てんちょうだいり][見習/みなら]い",
+    "french": "Apprenti gérant suppléant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "[薬屋/くすりや]キュンシー",
+    "french": "Pâquerette herboriste",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "エバン",
+    "french": "Evan",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "魂カツ：マッチング交換マップ",
+    "french": "Boutique des âmes : carte d'échange",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "オグ",
+    "french": "Og",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "トグ",
+    "french": "Tog",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "モグ",
+    "french": "Mog",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "[超/ちょう]・[鬼食/おにく]い",
+    "french": "Démophage・Super",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        222
+      ]
+    ]
+  },
+  {
+    "source": "[極/ごく]・[鬼食/おにく]い",
+    "french": "Démophage・Ultra",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        223
+      ]
+    ]
+  },
+  {
+    "source": "[受付/うけつけ]のおばちゃん",
+    "french": "Dame de l'accueil",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        405
+      ]
+    ]
+  },
+  {
+    "source": "[司会/しかい]のお[兄/にい]さん",
+    "french": "Présentateur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        406
+      ]
+    ]
+  },
+  {
+    "source": "タマ[子/こ]",
+    "french": "Tamako",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        407
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]？",
+    "french": "Fudo-Myou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        408
+      ]
+    ]
+  },
+  {
+    "source": "[武闘会/ぶとうかい][実況/じっきょう]",
+    "french": "Commentateur du tournoi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        409
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[魂/たましい]",
+    "french": "L'âme de Scolo-pendre",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        410
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]と[白秋/はくしゅう]",
+    "french": "Cyanta et Ombrun",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        411
+      ]
+    ]
+  },
+  {
+    "source": "[馬人/うまじん]",
+    "french": "Homme-cheval",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        412
+      ]
+    ]
+  },
+  {
+    "source": "[雨傘/あまがさ]の[女/おんな]の[子/こ]",
+    "french": "Fille au parapluie",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        413
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さん？",
+    "french": "M. Wictotum ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        414
+      ]
+    ]
+  },
+  {
+    "source": "カンチ？",
+    "french": "Matt ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        415
+      ]
+    ]
+  },
+  {
+    "source": "クマ？",
+    "french": "Un ours ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        416
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう][実況/じっきょう]",
+    "french": "Commentateur du sumo",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        418
+      ]
+    ]
+  },
+  {
+    "source": "ジバ＆ウィス",
+    "french": "Jiba & Whisper",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        419
+      ]
+    ]
+  },
+  {
+    "source": "[空見/そらみ] あげ[太郎/たろう]",
+    "french": "Agetarō Sorami",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        420
+      ]
+    ]
+  },
+  {
+    "source": "ミス[団々坂/だんだんざか]",
+    "french": "Miss Coteau Fleuri",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        421
+      ]
+    ]
+  },
+  {
+    "source": "すもうんちく[魔/ま]",
+    "french": "Savantard du sumo",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        422
+      ]
+    ]
+  },
+  {
+    "source": "やんちゃな[男/おとこ]の[子/こ]",
+    "french": "Garçon turbulent",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        427
+      ]
+    ]
+  },
+  {
+    "source": "おとなしい[男/おとこ]の[子/こ]",
+    "french": "Garçon calme",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        428
+      ]
+    ]
+  },
+  {
+    "source": "[生意気/なまいき]グレるりん",
+    "french": "Loubarbare insolent",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        443
+      ]
+    ]
+  },
+  {
+    "source": "ど[根性/こんじょう]グレるりん",
+    "french": "Loubarbare tenace",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        444
+      ]
+    ]
+  },
+  {
+    "source": "[闘魂/とうこん]のグレるりん",
+    "french": "Loubarbare combatif",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        445
+      ]
+    ]
+  },
+  {
+    "source": "[肝/きも]っ[玉/たま]グレるりん",
+    "french": "Loubarbare audacieux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        446
+      ]
+    ]
+  },
+  {
+    "source": "[純情/じゅんじょう]なグレるりん",
+    "french": "Loubarbare sentimental",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        447
+      ]
+    ]
+  },
+  {
+    "source": "[下/した]っぱグレるりん",
+    "french": "Loubarbare sous-fifre",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        448
+      ]
+    ]
+  },
+  {
+    "source": "お[散歩/さんぽ]うんがい[鏡/きょう]",
+    "french": "Télémir promeneur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        449
+      ]
+    ]
+  },
+  {
+    "source": "お[利口/りこう]うんがい[鏡/きょう]",
+    "french": "Télémir malin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        450
+      ]
+    ]
+  },
+  {
+    "source": "お[気楽/きらく]うんがい[鏡/きょう]",
+    "french": "Télémir insouciant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        451
+      ]
+    ]
+  },
+  {
+    "source": "[泣/な]き[虫/むし]うんがい[鏡/きょう]",
+    "french": "Télémir pleurnichard",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        452
+      ]
+    ]
+  },
+  {
+    "source": "お[寝坊/ねぼう]うんがい[鏡/きょう]",
+    "french": "Télémir dormeur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        453
+      ]
+    ]
+  },
+  {
+    "source": "[腹/はら]ペコうんがい[鏡/きょう]",
+    "french": "Télémir affamé",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        454
+      ]
+    ]
+  },
+  {
+    "source": "[暑/あつ]がり[男/おとこ]の[子/こ]",
+    "french": "Garçon qui a trop chaud",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        455
+      ]
+    ]
+  },
+  {
+    "source": "[銀田一/ぎんだいち][耕之助/こうのすけ]",
+    "french": "Kōnosuke Gindaichi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        456
+      ]
+    ]
+  },
+  {
+    "source": "[陽気/ようき]なツチノコ",
+    "french": "Noko joyeux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        457
+      ]
+    ]
+  },
+  {
+    "source": "[強気/つよき]なツチノコ",
+    "french": "Noko assuré",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        458
+      ]
+    ]
+  },
+  {
+    "source": "[勝気/かちき]なツチノコ",
+    "french": "Noko combatif",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        459
+      ]
+    ]
+  },
+  {
+    "source": "[内気/うちき]なツチノコ",
+    "french": "Noko timide",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        460
+      ]
+    ]
+  },
+  {
+    "source": "[弱気/よわき]なツチノコ",
+    "french": "Noko craintif",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        461
+      ]
+    ]
+  },
+  {
+    "source": "ウィスパーたち",
+    "french": "Whisper et compagnie",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        462
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]たち",
+    "french": "Les dieux guerriers",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        463
+      ]
+    ]
+  },
+  {
+    "source": "[青龍/せいりゅう]？",
+    "french": "Dragô ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        464
+      ]
+    ]
+  },
+  {
+    "source": "おばばーズ",
+    "french": "Les Mamies",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        465
+      ]
+    ]
+  },
+  {
+    "source": "[食堂/しょくどう]のグレるりん",
+    "french": "Loubarbare de la cantine",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        466
+      ]
+    ]
+  },
+  {
+    "source": "[甘党/あまとう]の[男/おとこ]",
+    "french": "Amateur de sucreries",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        468
+      ]
+    ]
+  },
+  {
+    "source": "イタズラ[好/ず]き[少年/しょうねん]",
+    "french": "Garçon farceur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        469
+      ]
+    ]
+  },
+  {
+    "source": "[思/おも]いつめる[男/おとこ]の[子/こ]",
+    "french": "Garçon tourmenté",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        472
+      ]
+    ]
+  },
+  {
+    "source": "[元気/げんき]な[男/おとこ]の[子/こ]",
+    "french": "Garçon plein d'entrain",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        474
+      ]
+    ]
+  },
+  {
+    "source": "ラブラブな[彼氏/かれし]",
+    "french": "Petit ami amoureux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        475
+      ]
+    ]
+  },
+  {
+    "source": "ドキドキな[彼女/かのじょ]",
+    "french": "Petite amie émue",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        476
+      ]
+    ]
+  },
+  {
+    "source": "べたぼれお[兄/にい]さん",
+    "french": "Grand frère fou amoureux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        477
+      ]
+    ]
+  },
+  {
+    "source": "[困/こま]り[顔/がお]のお[姉/ねえ]さん",
+    "french": "Grande sœur embarrassée",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        478
+      ]
+    ]
+  },
+  {
+    "source": "ねむそうな[少女/しょうじょ]",
+    "french": "Fille endormie",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        479
+      ]
+    ]
+  },
+  {
+    "source": "[真剣/しんけん]な[少年/しょうねん]",
+    "french": "Garçon sérieux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        480
+      ]
+    ]
+  },
+  {
+    "source": "[照/て]れ[屋/や]な[少女/しょうじょ]",
+    "french": "Fille timide",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        481
+      ]
+    ]
+  },
+  {
+    "source": "[水神/すいじん]さま？",
+    "french": "Le dieu de l'eau ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        482
+      ]
+    ]
+  },
+  {
+    "source": "[襲/おそ]われた[女/おんな]の[子/こ]",
+    "french": "Fille attaquée",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        483
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ち[続/つづ]ける[男/おとこ]の[子/こ]",
+    "french": "Garçon qui attend",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        484
+      ]
+    ]
+  },
+  {
+    "source": "[野球部/やきゅうぶ]の[男/おとこ]の[子/こ]",
+    "french": "Garçon du club de baseball",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        485
+      ]
+    ]
+  },
+  {
+    "source": "[動物好/どうぶつず]きの[女/おんな]の[子/こ]",
+    "french": "Fille qui aime les animaux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        486
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]まぐれな[女/おんな]の[子/こ]",
+    "french": "Fille capricieuse",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        487
+      ]
+    ]
+  },
+  {
+    "source": "ウワサ[好/ず]きな[男性/だんせい]",
+    "french": "Homme qui aime les rumeurs",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        488
+      ]
+    ]
+  },
+  {
+    "source": "[辛口/からくち]な[女性/じょせい]",
+    "french": "Femme au franc-parler",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        489
+      ]
+    ]
+  },
+  {
+    "source": "[休憩中/きゅうけいちゅう]の[会社員/かいしゃいん]",
+    "french": "Employé en pause",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        490
+      ]
+    ]
+  },
+  {
+    "source": "アリホッシー",
+    "french": "Arihossy",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        491
+      ]
+    ]
+  },
+  {
+    "source": "[千手様/せんじゅさま]？",
+    "french": "Seigneur Senju ?",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        492
+      ]
+    ]
+  },
+  {
+    "source": "[寒/さむ]がりな[青年/せいねん]",
+    "french": "Jeune homme frileux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        494
+      ]
+    ]
+  },
+  {
+    "source": "おしるこ[好/ず]き[少女/しょうじょ]",
+    "french": "Fille qui aime le shiruko",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        495
+      ]
+    ]
+  },
+  {
+    "source": "[食/く]いしん[坊/ぼう]な[少年/しょうねん]",
+    "french": "Garçon gourmand",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        496
+      ]
+    ]
+  },
+  {
+    "source": "オトナな[女性/じょせい]",
+    "french": "Femme élégante",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        497
+      ]
+    ]
+  },
+  {
+    "source": "[偉/えら]そうな[男性/だんせい]",
+    "french": "Homme arrogant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        498
+      ]
+    ]
+  },
+  {
+    "source": "おしるこ[嫌/ぎら]いの[男/おとこ]",
+    "french": "Homme qui déteste le shiruko",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        499
+      ]
+    ]
+  },
+  {
+    "source": "[参拝/さんぱい]するお[姉/ねえ]さん",
+    "french": "Jeune femme en prière",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        500
+      ]
+    ]
+  },
+  {
+    "source": "[参拝/さんぱい]する[男/おとこ]の[子/こ]",
+    "french": "Garçon en prière",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        501
+      ]
+    ]
+  },
+  {
+    "source": "[参拝/さんぱい]するお[兄/にい]さん",
+    "french": "Jeune homme en prière",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        502
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔/えんま]レプリカ",
+    "french": "Réplique Enma",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        503
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[師匠/ししょう]",
+    "french": "Maître Ananta",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        504
+      ]
+    ]
+  },
+  {
+    "source": "フウノ[丸/まる]",
+    "french": "Démoni-maru",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        505
+      ]
+    ]
+  },
+  {
+    "source": "ライノ[錦/にしき]",
+    "french": "Onirick-nishiki",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        506
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]ぬらりひょん",
+    "french": "Zazel du passé",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        507
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]ぬらりひょん",
+    "french": "Zazel du futur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        508
+      ]
+    ]
+  },
+  {
+    "source": "ダブルぬらりひょん",
+    "french": "Double Zazel",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        509
+      ]
+    ]
+  },
+  {
+    "source": "ごんざれす",
+    "french": "Gonzales",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        511
+      ]
+    ]
+  },
+  {
+    "source": "[大相撲/おおずもう][係員/かかりいん]",
+    "french": "Employé du sumo",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        512
+      ]
+    ]
+  },
+  {
+    "source": "[自転車屋/じてんしゃや]さんの[息子/むすこ]",
+    "french": "Fils du marchand de vélos",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        513
+      ]
+    ]
+  },
+  {
+    "source": "[小次郎/こじろう]",
+    "french": "Kojirō",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        514
+      ]
+    ]
+  },
+  {
+    "source": "ミツマタマーク",
+    "french": "Marque Triptyk",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        515
+      ]
+    ]
+  },
+  {
+    "source": "ミステリーサークル",
+    "french": "Cercle mystérieux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        516
+      ]
+    ]
+  },
+  {
+    "source": "ふしぎな[像/ぞう]",
+    "french": "Statue étrange",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        519
+      ]
+    ]
+  }
+]

@@ -1,0 +1,893 @@
+[
+  {
+    "source": "[心強/こころづよ]い[味方/みかた]って\n[誰/だれ]のコトだろう…？",
+    "french": "Un allié de poids…\nde qui elle parle… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[大変/たいへん]なことに[変/か]わりはないけど\n[仲間/なかま]が[増/ふ]えて　[心強/こころづよ]いね！",
+    "french": "C'est toujours aussi dur, mais avec plus de compagnons,\non se sent plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そうだな！\nみんなで　がんばろうぜ！！",
+    "french": "Ouais, c'est vrai !\nOn va tous faire de notre mieux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ようやく　[一歩前進/いっぽぜんしん]だ！\n[待/ま]ってろよ　[閻魔武闘会/えんまぶとうかい]…！",
+    "french": "Enfin un pas en avant !\nAttends-nous, tournoi d'Enma… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なあ　<NAME_SHIN_8888>\n[本当/ほんとう]に[大丈夫/だいじょうぶ]なのか…？",
+    "french": "Dis, <NAME_SHIN_8888>,\nça va vraiment aller… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　オレにまかせてよ！\nきっと　うまく[行/い]くからさ！！",
+    "french": "Hé hé, laisse-moi faire !\nÇa va marcher, tu vas voir !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわぁ…　ここが[閻魔宮殿/えんまきゅうでん]！？\nすっごく[広/ひろ]いね…！！",
+    "french": "Waouh… C'est ça, le palais d'Enma ?!\nC'est immense… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あんまりキョロキョロするなよ\nナメられても　[知/し]らねーぞ…。",
+    "french": "Arrête de regarder partout,\nsinon on va se faire mépriser…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれが　[閻魔大王/えんまだいおう]…。\nゴッツいオッサンだったな…。",
+    "french": "Alors c'est lui, le grand roi Enma…\nUn sacré costaud…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "も～　そういうコト[言/い]わない！\n[大王様/だいおうさま]に　[失礼/しつれい]でしょ！！",
+    "french": "Enfin ! Ne dis pas des choses pareilles !\nC'est impoli envers Sa Majesté !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレとお[前/まえ]　どちらが\nアシュラ[豪炎丸/ごうえんまる]を[持/も]つべきか…",
+    "french": "Qui de nous deux mérite\nde porter la Lame flamboyante…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[戦/たたか]いで　[決/き]めてやる！！",
+    "french": "Ce combat va le décider !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まさか　お[前/まえ]がここまで\nオレを[追/お]い[詰/つ]めるとは…",
+    "french": "Je ne pensais pas que tu me mettrais\naussi en difficulté…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フフ　[人間/にんげん]ふぜいが　よくも\nやってくれたものだ…。",
+    "french": "Hé hé, pour un simple humain,\ntu te débrouilles bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いいじゃねぇの　このカラダ！\n[力/ちから]が　みなぎってくるぜぇ！！",
+    "french": "Pas mal, ce corps !\nJe déborde de puissance !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]さんも[覚悟/かくご]は[決/き]まったか！\nどこからでも　かかってきな！",
+    "french": "Toi aussi, tu es prêt !\nViens, attaque quand tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[絶対/ぜったい][勝/か]って　[帰/かえ]ってくるからな\n[留守/るす]は[頼/たの]んだぞ　[臼田/うすた]！！",
+    "french": "On va gagner et revenir, c'est sûr !\nOccupez-vous de la maison, M. Wictotum !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[閻魔武闘会/えんまぶとうかい]の[会場/かいじょう]\n[目指/めざ]して　しゅっぱーつ！！",
+    "french": "Allez, en route pour\nle tournoi d'Enma !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　[強/つよ]そうな[妖怪/ようかい]が\nいっぱいいるね…。",
+    "french": "Ugh… Il y a plein de Yo-kai\nqui ont l'air forts…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みんな　[閻魔大王/えんまだいおう]の[座/ざ]を\n[狙/ねら]っているのかな…。",
+    "french": "Ils visent tous\nle trône du grand roi Enma… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[記念/きねん]すべき　[初戦/しょせん]ってやつだ！\nカッコいいとこ[見/み]せてくれよ！",
+    "french": "C'est votre premier combat, un moment historique !\nMontrez-nous que vous êtes classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7910.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "がんばれーっ！\nみんななら　きっと[勝/か]てるよ！",
+    "french": "Allez-y !\nVous allez gagner, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7910.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こ　このワシがやられるとは…\n[情/なさ]けないのう…！！",
+    "french": "M… Moi, vaincu…\nQuelle honte… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7911.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "メ…メラァ…！\n（[強/つよ]いぜ　お[前/まえ]たち…！）",
+    "french": "Mé… Méraaa… !\n(Vous êtes forts, vous… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7912.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なによ　アンタたち…\nなかなか　[強/つよ]いじゃないっ…！",
+    "french": "Qu'est-ce que vous êtes, vous…\nVous êtes plutôt forts… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7913.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "むむぅ　まさか[予選/よせん]なんぞで\n[負/ま]けてしまうとは！",
+    "french": "Hmm, perdre aux éliminatoires,\nqui l'eût cru !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7915.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "メラメラッ　メラメ～ラ～！！\n（けど[最高/さいこう]にアツかったぜ！）",
+    "french": "Méraméra, mérameeeraaa !!\n(Mais c'était brûlant à fond !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7915.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぜ～ったい[予選突破/よせんとっぱ]しなさいよ！\n[負/ま]けたら　[許/ゆる]さないんだから！",
+    "french": "Vous avez intérêt à passer les éliminatoires !\nSi vous perdez, je ne vous le pardonnerai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7915.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "よーし　２[回戦/かいせん]だ！！\n[気合/きあい]いいれて　がんばれよっ！",
+    "french": "Bien, deuxième tour !!\nDonnez tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7920.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[体力/たいりょく]に[気/き]を[付/つ]けてねっ！\nみんなっ　ファイト～！！",
+    "french": "Faites attention à votre endurance !\nAllez, tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7920.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みんな　すまない…！\nオレは　ここまでのようだ…。",
+    "french": "Désolé, tout le monde… !\nOn dirait que je m'arrête là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7921.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くっ　ここまでか！\nなかなかやるな…。",
+    "french": "Ngh, c'est fini !\nVous êtes doués…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7922.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フッ　いい[攻撃/こうげき]じゃないか…\nさすがだね　[妖怪探偵団/ようかいたんていだん]…。",
+    "french": "Hé, belle attaque…\nBien joué, détectives Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7923.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すがすがしいほどの[完敗/かんぱい]だ！！\nお[前/まえ]たちのガッツは　[最高/さいこう]だ！",
+    "french": "Une défaite nette et sans bavure !!\nVotre courage est formidable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7925.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フッ　[負/ま]けは[残念/ざんねん]だけれど…\n[楽/たの]しいバトルだったよ！",
+    "french": "Hé, perdre, c'est dommage, mais…\nc'était un combat amusant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7925.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]　お[前/まえ]たちを[待/ま]つ[戦/たたか]い…\n[我/われ]らも[見守/みまも]るとしよう。",
+    "french": "Les combats qui vous attendent…\nnous les suivrons de près.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7925.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[予選/よせん]　[最終戦/さいしゅうせん]だっ！\nこのまま　[突/つ]き[進/すす]めぇっ！！",
+    "french": "Finale des éliminatoires !\nFoncez comme ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7930.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いけるよっ　みんな～っ！\nもうひとふんばりだよ～っ！！",
+    "french": "Vous pouvez y arriver !\nEncore un petit effort !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7930.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　あかぁ～ん！\nやられたぁ～～～っ！！",
+    "french": "C'est pas permiiis !\nOn a perduuuu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7931.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くろぉ～～ん！\nここまでかっ…！！",
+    "french": "Grooon !\nC'est fini… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7932.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あお～～～ん！！\n[無念/むねん]だぁっ！！",
+    "french": "Ahouuuu !!\nQuel dommage !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7933.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "な　な　なんとぉ～～～っ！！\n[予選突破/よせんとっぱ]は『[妖怪探偵団/ようかいたんていだん]』だ！",
+    "french": "In… In… Incroyable !!\nLes « détectives Yo-kai » passent les éliminatoires !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7935.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]に　[参加/さんか]を[認/みと]められた\n[謎/なぞ]の[多/おお]いチームですが…",
+    "french": "C'est une équipe mystérieuse,\nautorisée à participer par le grand roi Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7935.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今後/こんご]も　[見逃/みのが]せない[試合/しあい]を\n[見/み]せてくれそうです！！",
+    "french": "Elle va sûrement nous offrir\ndes combats à ne pas manquer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7935.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さすが[本戦/ほんせん]だな…　[敵/てき]も\nけっこう[強/つよ]そうじゃねえか！",
+    "french": "C'est le tournoi principal…\nLes ennemis ont l'air bien forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7940.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　<NAME_SHIN_8888>たちは\n[絶対/ぜったい]に[負/ま]けないんだからっ！！",
+    "french": "Mais <NAME_SHIN_8888> et les autres\nne perdront jamais !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7940.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぐおおっ…！！\nオレが　[負/ま]けるだとっ！？",
+    "french": "Grouah… !!\nMoi, perdre ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7941.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なかなかの　[強者/つわもの]だ…\nやるな　お[主/ぬし]ら…！！",
+    "french": "Vous êtes de redoutables guerriers…\nBien joué, vous autres… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7942.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うおっ　マジかよ！\nやられちまったか～。",
+    "french": "Ouah, sérieux ?!\nOn s'est fait battre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7943.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ケェッ！　[負/ま]けた[負/ま]けた！\nとんでもねぇな　お[前/まえ]らは！！",
+    "french": "Pff ! On a perdu, on a perdu !\nVous êtes incroyables, vous !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7945.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]と[妖怪/ようかい]の[絆/きずな]か…　お[前/まえ]たちが\nどこまでゆくか　[見/み]ものだな。",
+    "french": "Le lien entre humains et Yo-kai…\nJ'ai hâte de voir jusqu'où vous irez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7945.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[案外/あんがい]　いい[王/おう]になるかもな？\nがんばれよ　[妖怪探偵団/ようかいたんていだん]！！",
+    "french": "Vous feriez peut-être de bons rois, finalement ?\nCourage, détectives Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7945.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あんなジイさんまで\n[閻魔/えんま]の[座/ざ]を[狙/ねら]ってんのかよ！？",
+    "french": "Même ce petit vieux\nvise le trône d'Enma ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちっちゃくても　[油断/ゆだん]は[禁物/きんもつ]！\n[気/き]を[付/つ]けてね　みんな！！",
+    "french": "Même s'il est petit, il ne faut pas baisser la garde !\nFaites attention, tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7950.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オーマイガー…！\nすまない　マスター！！",
+    "french": "Oh my god… !\nPardon, Maître !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7951.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やだっ　[負/ま]けちゃった…！\nマスター　ごめんよっ！！",
+    "french": "Non, on a perdu… !\nMaître, désolée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7952.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ホ　ホースと[共/とも]に…\nあらんことを…。",
+    "french": "Que le tuyau… soit…\navec vous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7953.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんということでしょう！\n[本大会/ほんたいかい]　[決勝/けっしょう]に[進/すす]むのは…",
+    "french": "Incroyable !\nL'équipe qui va en finale du tournoi est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7955.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]と[妖怪/ようかい]の[連合/れんごう]チーム\n『[妖怪探偵団/ようかいたんていだん]』となりました！",
+    "french": "l'équipe mêlant humains et Yo-kai,\nles « détectives Yo-kai » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7955.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[果/は]たしてこの[最終戦/さいしゅうせん]\nどうなってしまうのか～～！？",
+    "french": "Comment va se passer\ncette finale ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_7955.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[魂/たましい]も　[取/と]り[込/こ]んで\n[我/わ]がチカラに[変/か]えてやろう！！",
+    "french": "J'absorberai vos âmes aussi\net je les changerai en ma force !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そんなことさせるか！\nみんな　[全力/ぜんりょく]で[行/い]くぞ！！",
+    "french": "Je ne te laisserai pas faire !\nOn y va à fond, tout le monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぐっ…　なんて[強/つよ]さなんだ\nまるで[歯/は]が[立/た]たない…！！",
+    "french": "Ngh… Quelle puissance…\nOn ne fait pas le poids… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[当然/とうぜん]の[結果/けっか]だ…　お[前/まえ]たちの\n[実力/じつりょく]では　[話/はなし]にならん…。",
+    "french": "C'était évident…\nAvec votre niveau, vous n'avez aucune chance…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[猫王/ねこおう]バステト　ここに[降臨/こうりん]！\n[神/かみ]の[肉球/にくきゅう]を　くらえニャン！！",
+    "french": "Bastet, le roi des chats, est là !\nGoûte à mes coussinets divins, miaou !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[猫又/ねこまた]たちが　[変身/へんしん]した！？\nこれがイツキのウォッチの[力/ちから]…！",
+    "french": "Les Abyssinyan se sont transformés ?!\nC'est le pouvoir de la Watch de Daniel… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こざかしいマネを！！\n[何/なに]が[相手/あいて]だろうと[私/わたし]は[負/ま]けん！",
+    "french": "Quelle insolence !!\nQuel que soit mon adversaire, je ne perdrai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　イツキ！！\nイツキーーーーッ！！",
+    "french": "Non… Daniel !!\nDanieeeel !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]！　お[前/まえ]なんかにイツキを\n[渡/わた]して　たまるかああっ！！",
+    "french": "Mavrilyos ! Je ne te laisserai jamais\nprendre Daniel !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "くそっ…　イツキを[返/かえ]せっ！！\n[返/かえ]せってば…！！",
+    "french": "Bon sang… Rends-nous Daniel !!\nRends-le, je te dis… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "このままじゃ　ダメだ…\nみんな　やられちゃう…！！",
+    "french": "Comme ça, on n'y arrivera pas…\nOn va tous se faire battre… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[死/し]の[淵/ふち]から[戻/もど]ってきた[程度/ていど]で\nこの[私/わたし]が　[倒/たお]せると[思/おも]うな…！",
+    "french": "Ne crois pas pouvoir me vaincre\nsimplement parce que tu es revenu d'entre les morts… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔/えんま]の[一族/いちぞく]の[攻撃/こうげき]など\nこの[CR][結界/けっかい][C]の[前/まえ]には　[無意味/むいみ]だ！",
+    "french": "Les attaques de la famille Enma\nne peuvent rien contre cette [CR]barrière[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さすがに　その[程度/ていど]の[準備/じゅんび]は\nしていたというワケか…！",
+    "french": "Il avait donc préparé\nau moins ça… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さあ…　エンマよ！\n[我/わ]が[力/ちから]の[前/まえ]に[屈/くっ]するがいい！！",
+    "french": "Allez… Enma !\nPlie-toi devant ma puissance !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[早/はや]く　[決着/けっちゃく]を[付/つ]けなければ\n<NAME_SHIN_8888>が[危/あぶ]ない…！",
+    "french": "Si je ne termine pas vite ce combat,\n<NAME_SHIN_8888> sera en danger… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんとか　アイツらだけでも\n[逃/に]がしてやらねば…！",
+    "french": "Il faut au moins\nles laisser s'enfuir… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[手勢/てぜい]が[増/ふ]えたところで\nこの[私/わたし]が[倒/たお]せるものか…！！",
+    "french": "Même avec plus de renforts,\nvous ne me vaincrez pas… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　[倒/たお]せるかどうかは\nオレたちが[決/き]めてやるぜ！！",
+    "french": "Hé… Si on peut te vaincre ou pas,\nc'est nous qui allons le décider !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[終/お]わったね　イツキ…！\nこれで　[母/かあ]ちゃんの[魂/たましい]も…。",
+    "french": "C'est fini, Daniel… !\nComme ça, l'âme de ma mère aussi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　オレたちは\nとうとうやったんだ…！！",
+    "french": "Oui, on a enfin\nréussi… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_8800.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

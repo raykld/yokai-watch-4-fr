@@ -1,0 +1,530 @@
+[
+  {
+    "source": "って　ちょっとちょっとー！！\nなんで　その[方/かた]を[連/つ]れているんですかー！！",
+    "french": "Hé, hé, hé !!\nPourquoi vous emmenez ce monsieur ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "その[位置/いち]は　[私/わたくし]のポジションでしょーが！\nなんで　しれっといるんですか！！",
+    "french": "Cette place, c'est la mienne !\nPourquoi il est là, l'air de rien ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]といっしょに[過/す]ごした　あの[青春/せいしゅん]の[日々/ひび]を\n[忘/わす]れてしまったんでうぃすか…？",
+    "french": "Vous avez oublié tous ces jours de jeunesse\npassés avec moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こう[見/み]えて[私/わたくし]　バトルもいけるんですよっ！\n[戦/たたか]ったら　それはもうスゴイんですから！",
+    "french": "Vous savez, je me débrouille aussi en combat !\nQuand je me bats, c'est quelque chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ねっ！？　だから[私/わたくし]を[選/えら]んでくださいよー！！\nその[方/かた]のことは　[一旦忘/いったんわす]れて！<SEL0001/0/1>",
+    "french": "Hein ?! Alors choisissez-moi !!\nOubliez ce monsieur un moment !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "え…！？",
+    "french": "Hein… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まさか[本当/ほんとう]に　[私/わたくし]より\nその[方/かた]がいいんですか！？",
+    "french": "Vous préférez vraiment\nce monsieur à moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]のいいところ　たくさん[知/し]ってるでしょ！？\nえ～っと…　アレとか！？",
+    "french": "Vous connaissez plein de mes qualités, non ?!\nEuh… par exemple, ça !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ちょちょ…！　[待/ま]って！\nもどってきてくださぁーーい！！",
+    "french": "At… Attendez !\nRevenez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ふふふ…\nアナタが[選/えら]ぶのは　もちろん[私/わたくし]ですよね？",
+    "french": "Hé hé hé…\nC'est bien moi que vous allez choisir, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "って　うぉい！！　なんでその[方/かた]を\nちゃっかり　お[共/とも]にしているんですか！！",
+    "french": "Hé, ho !! Pourquoi vous emmenez\nce monsieur avec vous, l'air de rien ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "その[場所/ばしょ]は　[私/わたくし]のためにあるんでうぃす！\nそう[簡単/かんたん]には　わたせませんよー！",
+    "french": "Cette place m'est réservée !\nJe ne la céderai pas si facilement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こうなったら　[私/わたくし]のとっておきを\nバトルでお[見/み]せしますよ！",
+    "french": "Puisque c'est comme ça, je vais vous montrer\nmon atout secret en combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ねっ！？　だから[私/わたくし]を[選/えら]んでくださいよー！！\nその[方/かた]は[置/お]いといて！<SEL0001/0/1>",
+    "french": "Hein ?! Alors choisissez-moi !!\nLaissez ce monsieur de côté !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ガーーーーン！！",
+    "french": "Le choc !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "う　うそですよね！？　[興味/きょうみ][本位/ほんい]で「いいえ」を\n[選/えら]んでみたんですよね！？",
+    "french": "C… C'est une blague, hein ?! Vous avez choisi « non »\njuste par curiosité, c'est ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[選/えら]ぶべきは　「はい」ですよ！？　いいですね！？",
+    "french": "Il faut choisir « oui », hein ?! D'accord ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "わかったら[返事/へんじ]ーーー！！",
+    "french": "Si vous avez compris, répondez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0710.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ボクたちと[臼田/うすた]さんは　ともだちなんだ。\n[今回/こんかい]は　[手伝/てつだ]ってほしいって[頼/たの]まれてさぁ。",
+    "french": "Nous sommes amis avec M. Wictotum.\nCette fois, il nous a demandé de l'aider.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0724.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こっちはこっちで[楽/たの]しいから\n[喜/よろこ]んで　[手伝/てつだ]うけどね！",
+    "french": "De notre côté, on s'amuse bien,\nalors on l'aide avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0724.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うわっ！　ホントに\nニセモノがいる！！",
+    "french": "Waouh ! Il y a vraiment\ndes faux !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フフフ…　[見/み]た[目/め]に　\n[惑/まど]わされないでくださいね♪",
+    "french": "Hé hé hé… Ne vous laissez pas\ntromper par les apparences ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どこから　しゃべってんの！？",
+    "french": "D'où il parle, là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おっと！　[今/いま]は[町/まち]の[東側/ひがしがわ]には\n[隠/かく]れていませんよ～。",
+    "french": "Oh là ! En ce moment, je ne suis pas\ncaché à l'est de la ville.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だから　どこから\nしゃべってるの！？",
+    "french": "Mais d'où\nil parle ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[室内/しつない]には[隠/かく]れていませんよ～\nルールですからねぇ！",
+    "french": "Je ne suis pas caché à l'intérieur,\nc'est la règle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとちょっと！\nなに[入/はい]ってるんですか！",
+    "french": "Hé, hé !\nQu'est-ce que vous faites là-dedans ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はずかしいでウッス♥",
+    "french": "Que c'est gênant ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ここら[辺/へん]には\nいないのかな～。",
+    "french": "Il n'est pas\npar ici, on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さん　なかなかやるね…\n[必/かなら]ず　[見/み]つけ[出/だ]す…！",
+    "french": "M. Wictotum est doué…\nJe vais le trouver, quoi qu'il arrive… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0850.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "な　なんか[張/は]り[切/き]ってるね…\nけっこう[楽/たの]しんでる？",
+    "french": "T… T'es drôlement motivé…\nTu t'amuses bien, en fait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0850.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やはり　[一流執事/いちりゅうしつじ]は\nかくれんぼも[一流/いちりゅう]ですねぇ！",
+    "french": "Décidément, un majordome de premier ordre\nest aussi de premier ordre au cache-cache !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふふふ…　アナタ[方/がた]も\nセンスが[輝/かがや]いてますよ！",
+    "french": "Hé hé hé… Vous aussi,\nvous avez un talent brillant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0860.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　これは\n[一本/いっぽん]とられましたなぁ！",
+    "french": "Non, non, là,\nvous m'avez bien eu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0860.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…[隠/かく]れてる[相手/あいて]と　ながながと\nおしゃべりしないでくれる…？",
+    "french": "… Vous pourriez éviter de bavarder longuement\navec celui qui se cache… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0860.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "レッツガシャタ～イム！！\n…でウッス！！",
+    "french": "Place au Gacha !!\n… voilà !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0870.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くっそー！\n[見/み]つかんねー！！",
+    "french": "Zut !\nJe le trouve pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0880.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おやおや～\nギブアップですか？",
+    "french": "Oh, oh,\nvous abandonnez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0880.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さん\nホントに　この[町/まち]にいるのー？",
+    "french": "Monsieur Wictotum,\nvous êtes vraiment dans cette ville ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0880.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ええ　この[町/まち]にいますとも♪\n[難/むずか]しい[所/ところ]にはいませんよ～。",
+    "french": "Oui, je suis bien dans cette ville ♪\nJe ne suis pas dans un endroit difficile.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0880.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おみごとです♪\n２[回目/かいめ]もがんばりましょ！",
+    "french": "Bravo ♪\nCourage pour la deuxième !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0890.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へへっ\nなんか[楽/たの]しくなってきたな！",
+    "french": "Hé hé,\nje commence à m'amuser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0890.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ラスト１[回/かい]…\n[絶対/ぜったい]に[見/み]つけるぞー！",
+    "french": "Dernière partie…\nJe vais le trouver, c'est sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ファイトでうぃすー！",
+    "french": "Courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[究極/きゅうきょく]の[選択/せんたく]でウッス！\nどちらかの[執事/しつじ]を[選/えら]ぶのです！",
+    "french": "Voici le choix ultime !\nChoisissez l'un des deux majordomes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0910.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "え～…\nなんなのこれ…。",
+    "french": "Hein…\nC'est quoi, ce délire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0910.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]こそ　[執事/しつじ]への[愛/あい]が\n[試/ため]されるときでウッス…。",
+    "french": "C'est le moment de mettre à l'épreuve\nvotre amour pour votre majordome…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0910.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フフフ…！\nさあ　[参/まい]りましょうか！",
+    "french": "Hé hé hé… !\nAllons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_0920.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

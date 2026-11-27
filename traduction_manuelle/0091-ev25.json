@@ -1,0 +1,552 @@
+[
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]…　[勝/か]ったか！！\n[本当/ほんとう]に　[伝説/でんせつ]の[一戦/いっせん]になったな…！",
+    "french": "Les détectives Yo-kai… ont gagné !!\nC'est vraiment devenu un combat de légende… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ごっつぁんです！！",
+    "french": "Merci pour ce combat !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こりゃァ　[完敗/かんぱい]だ。\nまさに　[最強/さいきょう]の[名/な]にふさわしい！",
+    "french": "Ça, c'est une défaite totale.\nVous êtes vraiment dignes du titre de plus forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おお…！！\nオレたち　これで[本当/ほんとう]に[最強/さいきょう]だ！！",
+    "french": "Ooh… !!\nCette fois, on est vraiment les plus forts !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やったね　みんな！\nここまで　[長/なが]い[道/みち]のりだったなぁ…！",
+    "french": "On a réussi, tout le monde !\nQuel long chemin pour en arriver là… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あの[雷電龍/らいでんりゅう]が　[認/みと]めるとはな！\n[胸/むね]を[張/は]っていいぞ　[妖怪探偵団/ようかいたんていだん]。",
+    "french": "Le grand Bossumo vous reconnaît !\nVous pouvez être fiers, détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それに…　お[前/まえ]たちは[大人気/だいにんき]の[力士/りきし]だ。\nファンも　たくさんいると[聞/き]いている。",
+    "french": "Et puis… vous êtes des lutteurs très populaires.\nJ'ai entendu dire que vous aviez beaucoup de fans.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "えっ！！　オレたちにもファンが…！？",
+    "french": "Hein !! Nous aussi, on a des fans… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　[観客/かんきゃく]たちの[応援/おうえん]も…\n『どすこいパワー』のエネルギーになる。",
+    "french": "Oui, les encouragements du public aussi…\ndeviennent de l'énergie pour la « puissance DoSKOI ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "しかも[今回/こんかい]は…　[伝説/でんせつ]の[力士/りきし]・[雷電龍/らいでんりゅう]が\nひさしぶりに　[妖怪大相撲界/ようかいおおずもうかい]に[帰/かえ]ってきたのだ。",
+    "french": "Et cette fois… le lutteur légendaire Bossumo\nest revenu aux Tournois Sumo Yo-kai après une longue absence.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]からの[熱意/ねつい]あるファンたちから[出/で]る\n[応援/おうえん]のエネルギーは　すさまじいものだった。　",
+    "french": "L'énergie des encouragements de ses fans passionnés de toujours\nétait phénoménale.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]～っ！\n[帰/かえ]ってきてくれてありがとう～！！",
+    "french": "Bossumooo !\nMerci d'être revenu~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]　おめでとう～！！\n[雷電龍/らいでんりゅう]に[勝/か]つなんてスゴいよ～！",
+    "french": "Bravo, les détectives Yo-kai~ !!\nBattre Bossumo, c'est trop fort~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[最高/さいこう]に　アツい[取組/とりくみ]だったぜ～！",
+    "french": "C'était un combat ultra-brûlant~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "さらに…　[妖魔界中/ようまかいじゅう]で　[実況/じっきょう]も[放送/ほうそう]されていた。\nこの[取組/とりくみ]の[影響/えいきょう]は　[予想以上/よそういじょう]のものだったぞ。",
+    "french": "En plus… le combat était retransmis en direct dans tout le monde des Yo-kai.\nSon impact a dépassé toutes nos attentes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "どすこいパワーも…　[妖怪/ようかい]たちの[応援/おうえん]も…\nそして　[売店/ばいてん]の[売/う]り[上/あ]げもな…！",
+    "french": "Pour la puissance DoSKOI… pour les encouragements des Yo-kai…\net aussi pour les ventes des stands… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ヌフフフ…　これだけのエネルギーと[予算/よさん]があれば…\nエンマ[黄金像/おうごんぞう]や　エンマ[記念館/きねんかん]の[建設/けんせつ]も[夢/ゆめ]ではない…！",
+    "french": "Nufufufu… Avec autant d'énergie et de budget…\nune statue en or d'Enma ou un musée Enma ne sont plus un rêve… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ぬらり…　[冗談/じょうだん]だよな？",
+    "french": "Zazel… tu plaisantes, j'espère ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "……[今/いま]の[妖怪大相撲界/ようかいおおずもうかい]に\nこれほどのパワーがあるとはな…。",
+    "french": "…… Je ne pensais pas qu'il y avait autant de puissance\ndans les Tournois Sumo Yo-kai d'aujourd'hui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "この[大一番/おおいちばん]…　いにしえの[鬼族/おにぞく]たちにも\n[見/み]せてやりたかった…。",
+    "french": "Ce grand combat… j'aurais voulu le montrer\naux onis d'autrefois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族/おにぞく]と[相撲/すもう]って　[関係/かんけい]があったの…？",
+    "french": "Les onis et le sumo, il y avait un lien… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　[妖怪大相撲/ようかいおおずもう]は　いにしえの[時代/じだい]に\n[鬼族/おにぞく]が　[始/はじ]めたものだと[伝/つた]わっている。",
+    "french": "Oui… on raconte que les Tournois Sumo Yo-kai\nont été créés par le clan des onis, autrefois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族/おにぞく]のひとり…\n[最強/さいきょう]の[妖魔王/ようまおう]だった[朱夏/しゅか]は[言/い]っていた。",
+    "french": "L'une des onis… Kaïa,\nla reine des Yo-kai la plus forte, disait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]は　[未来/みらい]にたくす[希望/きぼう]だと。",
+    "french": "que les Tournois Sumo Yo-kai étaient un espoir confié à l'avenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "うん　そうだった…\n[妖怪大相撲/ようかいおおずもう]は　[私/わたし]たちの…。",
+    "french": "Oui, c'est vrai…\nles Tournois Sumo Yo-kai sont notre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[相撲/すもう]によって[生/う]まれる[命/いのち]の[輝/かがや]きが　[平和/へいわ]をもたらす。\nそう[信/しん]じた[鬼族/おにぞく]たちは…",
+    "french": "L'éclat de la vie né du sumo apporte la paix.\nLes onis qui y croyaient…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]という[伝統/でんとう]を\n[未来/みらい]まで[守/まも]り[続/つづ]けようって　[決意/けつい]したんだ。",
+    "french": "ont décidé de protéger la tradition des Tournois Sumo Yo-kai\njusque dans l'avenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]のときのような[悲劇/ひげき]を\nもう[二度/にど]と[繰/く]り[返/かえ]したくない。　だから…",
+    "french": "On ne voulait plus jamais revivre\nune tragédie comme celle d'Ilyos. Alors…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]に　どんな[災厄/さいやく]があっても…\n[何度/なんど]でも[希望/きぼう]を[持/も]ち　[立/た]ちあがるために。",
+    "french": "quels que soient les désastres à venir…\npour garder espoir et se relever, encore et encore.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]ら…　なぜ[知/し]ってるんだ…！？",
+    "french": "Vous… comment vous savez ça… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[雷電龍/らいでんりゅう]。\n[実/じつ]は[私/わたし]…　[朱夏/しゅか]の[生/う]まれ[変/か]わりなの。",
+    "french": "Bossumo.\nEn fait, je suis… la réincarnation de Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "オレは[白秋/はくしゅう]で　<NAME_TOUMA_888>は[玄冬/げんとう]。\n[朱夏/しゅか]の[近衛騎士/このえきし]だったんだ。",
+    "french": "Moi, j'étais Ombrun, et <NAME_TOUMA_888> était Cyanta.\nOn était les chevaliers de la garde de Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "こりゃァ　おどろいた！\nそんな[縁/えん]があったとはな。",
+    "french": "Ça, c'est une surprise !\nJe ne savais pas qu'il y avait un tel lien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]たちと[相撲/すもう]やってて　なつかしい[感/かん]じがしたんだ。\n[前世/ぜんせ]でも　[相撲/すもう]やってたからなんだな！",
+    "french": "En faisant du sumo avec les Yo-kai, j'avais une impression de déjà-vu.\nC'est parce que j'en faisais déjà dans ma vie antérieure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[妖怪大相撲/ようかいおおずもう]は　はるか[昔/むかし]から\n[平和/へいわ]を[願/ねが]って[行/おこな]われていたのか…。",
+    "french": "Je vois… les Tournois Sumo Yo-kai\nse déroulaient depuis très longtemps pour prier pour la paix…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の[僕/ぼく]たちと[同/おな]じだよ。\n[昔/むかし]も[今/いま]も　その[思/おも]いは[変/か]わらない。",
+    "french": "Comme nous aujourd'hui.\nAutrefois comme aujourd'hui, ce vœu n'a pas changé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　[受/う]けついだ[思/おも]い…\nこの[雷電龍/らいでんりゅう]も　つながなければな。",
+    "french": "Le vœu dont vous avez hérité…\nmoi, Bossumo, je dois aussi le transmettre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[平和/へいわ]のため　[何度/なんど]でも[土俵/どひょう]にあがろう。\nお[前/まえ]たちとも　また[手合/てあ]わせ[願/ねが]う！",
+    "french": "Pour la paix, je monterai sur le ring autant qu'il le faudra.\nEt j'espère me mesurer encore à vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "うん　[雷電龍/らいでんりゅう]！\n[何度/なんど]でも　いっしょに[相撲/すもう]しよう！",
+    "french": "Oui, Bossumo !\nOn fera du sumo ensemble autant qu'on voudra !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[取組/とりくみ]で　[妖魔界/ようまかい]は[元気/げんき]になる。\nこれからも　[相撲/すもう]を[盛/も]り[上/あ]げていってくれ！",
+    "french": "Vos combats redonnent de l'énergie au monde des Yo-kai.\nContinuez à faire vivre le sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4500.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "[両者/りょうしゃ]が　[対峙/たいじ]しているだけで…\nどすこいパワーが[上昇/じょうしょう]しています。",
+    "french": "Rien qu'en se faisant face…\nla puissance DoSKOI augmente.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい　[生命/せいめい]の[輝/かがや]きです。\n[妖魔界/ようまかい]の[未来/みらい]は　[明/あか]るいですね。",
+    "french": "Quel éclat de vie magnifique.\nL'avenir du monde des Yo-kai est radieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_4810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おお　[早/はや]いな。\n[調達/ちょうたつ]してきてくれたか。",
+    "french": "Oh, déjà ?\nVous me les avez trouvées ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]みがわり[人形/にんぎょう][C]を[CR2]１０[個/こ][C]…\n[渡/わた]してもらえるか？<SEL0001/0/1>",
+    "french": "Vous voulez bien me donner\n[CR2]10[C] [CG2]Poupées de fuite[C] ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5050.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "むう…　そうか。\n[気/き]が[変/か]わったら　ゆずってくれ。",
+    "french": "Hmm… je vois.\nSi vous changez d'avis, cédez-les-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5050.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あまり[時間/じかん]がなくてな。\n[急/いそ]がねば…。",
+    "french": "Je n'ai pas beaucoup de temps.\nJe dois me dépêcher…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5050.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "すまないな　[助/たす]かったぞ。\n[探偵団/たんていだん]にたのんで　[正解/せいかい]だったな。",
+    "french": "Merci, vous m'avez bien aidé.\nJ'ai eu raison de demander aux détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5055.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さて　[約束/やくそく]の[礼/れい]だ。\n[手間/てま]をかけたな　[受/う]け[取/と]ってくれ。",
+    "french": "Bien, voici la récompense promise.\nMerci pour votre peine, acceptez-la.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5055.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　フハハハ…\nこれで　アレが[作/つく]れるぞ…！",
+    "french": "Hé hé… Hahaha…\nAvec ça, je vais pouvoir fabriquer ce truc… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5055.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[手伝/てつだ]ってもらった　お[前/まえ]たちにも[見/み]せよう。\n[CR2][明日/あす][C]になったら　[CR2][玉座/ぎょくざ]の[間/ま][C]に[来/き]てほしい。",
+    "french": "Vous qui m'avez aidé, je vais vous le montrer aussi.\nVenez dans la [CR2]salle du trône[C] [CR2]demain[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5055.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

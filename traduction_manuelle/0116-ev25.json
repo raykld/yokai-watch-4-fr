@@ -1,0 +1,167 @@
+[
+  {
+    "source": "[正天寺/しょうてんじ]の[和尚/おしょう]さん　[物知/ものし]りだし\n[薬草/やくそう]にも　くわしそうだよね！",
+    "french": "Le bonze du Temple de la Voie sait plein de choses,\nil doit s'y connaître en herbes médicinales !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！　キュンシーのためにも\nはやく[集/あつ]めてあげないとね♪",
+    "french": "Oui ! Pour Pâquerette aussi,\nil faut vite les rassembler ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よし！\nこれで[薬草/やくそう]が[全部/ぜんぶ]そろったね。",
+    "french": "Bien !\nOn a toutes les herbes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　はやくキュンシーに\n[届/とど]けてあげましょ！",
+    "french": "Allez ! Apportons-les vite\nà Pâquerette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はあぁ…　ドキドキするの。\nもらってくれるといいの…。",
+    "french": "Haaa… j'ai le cœur qui bat-nou.\nPourvu qu'il l'accepte-nou…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キュンシー　[大丈夫/だいじょうぶ]！\n[想/おも]いをこめて[作/つく]ったんだから！",
+    "french": "Pâquerette, ça va aller !\nTu l'as préparé avec tout ton cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん！　フクロウさんなら\nぜったい[受/う]け[取/と]ってくれるよ♪",
+    "french": "Oui ! Owl va\nforcément l'accepter ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ[様/さま]…　[修行/しゅぎょう]なんて\nぜんぜん[知/し]らなかったの…！",
+    "french": "Owl… je ne savais pas du tout\nqu'il s'entraînait-nou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いつも　がんばり[屋/や]さんで\nほんとに　ステキすぎるの～♥",
+    "french": "Il fait toujours tellement d'efforts,\nil est vraiment trop génial-nou~ ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　フクロウって\n[意外/いがい]とマジメなんだな～。",
+    "french": "Hmm~, Owl est plus\nsérieux qu'il n'en a l'air~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　[修行/しゅぎょう]だからって\n[手加減/てかげん]はしないぞー！",
+    "french": "Hé hé, c'est un entraînement,\nmais on ne va pas te faire de cadeau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "み　みなさん…！\nよろしくお[願/ねが]いします！",
+    "french": "T… tout le monde… !\nJe compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "う…　ぐう…っ\nこれが…　[探偵団/たんていだん]の[力/ちから]…！",
+    "french": "Ngh… argh…\nVoilà… la force des détectives… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさん…\nすごい[力/ちから]を[感/かん]じる…！",
+    "french": "Owl…\nje sens une force incroyable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9870.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ　あきらめませんよ！\n[私/わたし]だって…　[私/わたし]だって…！！",
+    "french": "Je n'abandonne pas !\nMoi aussi… moi aussi… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9870.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

@@ -1,0 +1,530 @@
+[
+  {
+    "source": "よーし！\nなまけず　[鍛錬/たんれん]は[続/つづ]けていたようだな！",
+    "french": "Bien !\nOn dirait que vous ne vous êtes pas relâchés à l'entraînement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "それでこそ　バスターズ[隊員/たいいん]だ！",
+    "french": "C'est ça, un membre des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチ　ニイ　サン　ポー！！",
+    "french": "Watch, un, deux, trois, quatre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　オレたちは[隊員/たいいん]じゃないから…。",
+    "french": "Non, non, on n'est pas membres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "この[人/ひと]には[何/なに][言/い]っても[無駄/むだ]ニャン…。",
+    "french": "Avec lui, ça ne sert à rien de dire quoi que ce soit, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[早/はや]く[協力/きょうりょく]を[頼/たの]みましょ？",
+    "french": "Dites, demandons-lui vite son aide ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そうだった！\nあのね　ブリー[隊長/たいちょう]。　[実/じつ]は…",
+    "french": "C'est vrai !\nDis, Coach Antonic. En fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…というわけなんだ。",
+    "french": "… voilà ce qui se passe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "お[願/ねが]いします！\n[力/ちから]を[貸/か]してほしいの！",
+    "french": "S'il vous plaît !\nOn a besoin de votre aide !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ほぉ…！　こいつぁ\nトンデモない[事態/じたい]に　なってきたぜ…！",
+    "french": "Ooh… ! Voilà une situation\nqui devient incroyable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "まさか　あの『[地獄/じごく]の[釜/かま]』が[開/ひら]くとは…！",
+    "french": "Je n'aurais jamais cru que la « marmite des Enfers » s'ouvrirait… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]か[知/し]ってるの！？",
+    "french": "Vous savez quelque chose ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "いーや[知/し]らん！　はじめて[聞/き]いた！\nハーッハッハッハ！！",
+    "french": "Pas du tout ! Première fois que j'en entends parler !\nHa ha ha ha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[知/し]らねーのかよ！\nまぎらわしいって！",
+    "french": "Tu ne sais rien ?!\nNe nous embrouille pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ハッハッハ！　[気/き]にするな！\nよーし！　[臨時/りんじ]バスターズ[本部/ほんぶ]の[設営準備/せつえいじゅんび]だ！",
+    "french": "Ha ha ha ! T'en fais pas !\nBien ! On prépare l'installation d'un QG provisoire des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[場所/ばしょ]は　[過去/かこ]の[妖魔界/ようまかい]…！\n[釜/かま]ゆで[地獄/じごく]が[現場/げんば]だったな？",
+    "french": "L'endroit, c'est le monde des Yo-kai du passé… !\nC'est à Fou'r-naiz que ça se passe, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ウィスパー！　\n[今/いま]から　バスターズ[基地/きち]を[設置/せっち]するぞ！",
+    "french": "Whisper !\nOn installe une base des Blasters, tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "げえっ！！\nい　[今/いま]からでうぃす？",
+    "french": "Gloups !!\nT… tout de suite, ouiss ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "つべこべ[言/い]うな！\nいいから　さっさと[行/い]くんだ！！",
+    "french": "Pas de discussion !\nAllez, vas-y, et plus vite que ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "りょ　[了解/りょうかい]でうぃす～！",
+    "french": "R… reçu, ouiss~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "（[相変/あいか]わらず　[人使/ひとづか]いが[荒/あら]いでうぃす～…）",
+    "french": "(Il exploite toujours autant les autres, ouiss~…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ジバニャン！　[緊急集合/きんきゅうしゅうごう]だ！\nバスターズメンバーを[呼/よ]んで[来/こ]い！",
+    "french": "Jibanyan ! Rassemblement d'urgence !\nVa chercher les membres des Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "え～　だるいんですけど…。",
+    "french": "Oh~, j'ai la flemme…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ハッハッハー！\nたるんでるヒマなどないぞォーーー！！",
+    "french": "Ha ha haaa !\nPas le temps de se relâcher !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>[師匠/ししょう]！\nなんか　すっごい[事/こと]になってきたね！",
+    "french": "Maître <NAME_AKINORI_8> !\nÇa devient vraiment énorme, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あぁ！\n[男/おとこ]のロマンの[匂/にお]いがするな…！",
+    "french": "Ouais !\nÇa sent le rêve d'aventure… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちも　[用意/ようい]ができたら\n[釜/かま]ゆで[地獄/じごく]に　[集/あつ]まってくれ！",
+    "french": "Vous aussi, quand vous serez prêts,\nrejoignez-nous à Fou'r-naiz !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかったよ！",
+    "french": "Oui, d'accord !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "よし　いくぞっ！！\n[新生/しんせい]バスターズの[始動/しどう]だーー！！",
+    "french": "Bien, c'est parti !!\nLancement des nouveaux Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[何/なに]か[知/し]ってるの？",
+    "french": "Vous sauriez quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7550.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>。\nなんだか　おもしろい[事/こと]になってきたね。",
+    "french": "<NAME_AKINORI_8>.\nÇa devient intéressant, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7550.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ここが…　[臨時/りんじ]バスターズ[本部/ほんぶ]？",
+    "french": "C'est ici… le QG provisoire des Blasters ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すごい…！",
+    "french": "Incroyable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ヒーローの[秘密基地/ひみつきち]みたいだ！",
+    "french": "On dirait la base secrète d'un héros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いくら[何/なん]でも　[突貫工事/とっかんこうじ]すぎるニャン…！",
+    "french": "C'est quand même construit trop à la va-vite, nyan… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もう…　ヘロヘロでうぃす～…。",
+    "french": "Je suis… complètement lessivé, ouiss~…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]ら！　[集/あつ]まったな！",
+    "french": "Vous voilà tous réunis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今回/こんかい]のミッションは　いつもの[鬼時間/おにじかん]じゃない。\n[世界/せかい]を[超/こ]えた[妖怪退治/ようかいたいじ]だ！",
+    "french": "Cette mission n'a rien à voir avec l'Heure des Onis habituelle.\nOn va chasser des Yo-kai à travers les mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オレたちの[相手/あいて]は　どの[世界/せかい]に\nどれだけ[潜/ひそ]んでるか　わからんぞ！",
+    "french": "On ne sait pas dans quels mondes nos ennemis se cachent,\nni combien ils sont !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "だが　オレたちバスターズにとっては\n[何/なん]という[事/こと]はない　カンタンなミッションだ！",
+    "french": "Mais pour nous, les Blasters,\nc'est une mission facile, rien de plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なんせ　[今回/こんかい]は[心強/こころづよ]い『ウォッチャー』たちが\n[力/ちから]を[貸/か]してくれるからな！",
+    "french": "Parce que cette fois,\nde redoutables « Watcheurs » vont nous prêter main-forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　まかせとけ！",
+    "french": "Hé hé, comptez sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うむ！",
+    "french": "Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そして　こんなこともあろうかと\nバスターズ[協会/きょうかい]は　[特別/とくべつ]なトビラを[用意/ようい]した！",
+    "french": "Et en prévision de ce genre de situation,\nl'association des Blasters a préparé une porte spéciale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]バスターズゲート[C]で　『ぷら』っと[世界/せかい]を[超/こ]えて\n『ぷら』っと　パトロールしてこい！",
+    "french": "Avec la [CR2]Porte des Blasters[C], baladez-vous d'un monde à l'autre\net partez patrouiller en vous baladant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]らァ！\nぷらぷらバスターズ　[出動/しゅつどう]だァ！！",
+    "french": "Vous autres !\nLes Blasters Baladeurs, en mission !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[ＧＯ/ゴー]！　バスターズ！！",
+    "french": "GO ! Blasters !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "おーっ！！",
+    "french": "Ouais !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_7600.cfg.bin",
+        16
+      ]
+    ]
+  }
+]

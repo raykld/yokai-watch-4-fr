@@ -1,0 +1,140 @@
+# Scènes ev23 — Kitaro cherche Medama-Oyaji
+# 鬼太郎 = Kitaro ; 目玉おやじ = Medama-Oyaji ; メガパチクリーン = Mégapachi Clean ; ホンマグロ大将 = Poisseux
+# オグ・トグ = Perfœil (Og, Tog) ; ゲゲゲ = « Gégégé » ; 龍見川端 = Émerade ; 新元町商店街 = Quartier d'Excellence
+
+@ev23_1100
+0 Dis, tu as perdu quelque chose ?\nSi tu veux, je peux t'aider à chercher !
+1 Ah, non…\nCe n'est pas ça…
+2 … Des Yo-kai ?!
+3 Vous vous déplacez avec des Yo-kai…\nQui êtes-vous, au juste ?
+4 Hein ! Tu vois les Yo-kai, toi aussi ?!\nPourtant, tu n'as pas l'air d'avoir de Yo-kai Watch…
+5 Une « Yo-kai Watch »… ?
+6 Je vois, c'est grâce à ce genre d'outil\nque vous pouvez voir les Yo-kai.
+7 Je suis Kitaro.\nConsidère-moi comme un être proche des Yo-kai.
+8 Je vois.\nAlors il peut voir les Yo-ka…
+9 Gé… Gégégééé ?!
+10 Hé, Whisper !\nNe t'étonne pas d'une façon aussi bizarre !
+11 Le dernier membre de la « tribu des fantômes »,\nqui existerait depuis la nuit des temps dans le monde des humains…
+12 Celui qui écoute les soucis des gens grâce à la boîte aux lettres Yo-kai\net tend la main à ceux qui ont besoin d'aide…
+13 C'est le grand Kitaro ?!
+14 C'est vrai ?!\nTu nous ressembles un peu.
+15 Je vous ressemble… ?
+16 Nous aussi, en tant que détectives Yo-kai,\non enquête sur des affaires étranges liées aux Yo-kai !
+17 Je vois…\nAlors vous avez peut-être vu mon père.
+18 Ton père… celui de Kitaro ?
+19 Oui, je cherche mon père…\nJ'avais besoin d'infos des gens qui habitent dans cette ville.
+20 Je peux vous poser quelques questions ?
+21 Bien sûr !\nOn répondra à tout ce qu'on sait !
+22 Merci.
+23 Tu dis que tu cherches ton père,\nça veut dire qu'il est dans cette ville en ce moment ?
+24 Oui, j'ai détecté l'énergie Yo-kai de mon père.
+25 Il a l'air de se déplacer un peu partout…\nIl doit encore être quelque part dans cette ville.
+26 Alors je voulais vous demander :\nvous n'auriez pas vu mon père ?
+27 Le père de Kitaro…\nIl ressemble à quoi ?
+28 Laissez-moi faire !
+29 Il a fait l'objet d'un reportage\ndans les infos du Yo-kai Net… Ah, le voilà !
+30 Voici le père du grand Kitaro…\nle grand « Medama-Oyaji » !
+31 Hein…\nQuoiiiii ?!
+32 Un… Un œil… !
+33 … C'est si étonnant que ça ?
+34 Mais à votre réaction,\nvous n'avez jamais vu mon père.
+35 Oui… On n'oublierait pas\nquelqu'un avec une tête pareille…
+36 Désolée, Kitaro.\nMais on va t'aider à chercher !
+37 Vous enquêtez sur ce que vous appelez\ndes affaires étranges, non ?
+38 Si les gens de cette ville ont des ennuis,\nje pense que vous devriez vous en occuper en priorité.
+39 C'est mon problème,\nne vous en faites pas.
+40 C'est vrai que les affaires étranges m'intriguent…
+41 Mais je ne peux pas laisser\nquelqu'un en difficulté juste devant moi !
+42 C'est clair ! Aider ceux qui ont des problèmes…\nc'est ça, les détectives Yo-kai !
+43 … Merci.\nVous êtes de bons humains.
+44 Hé hé… !\nQuand on me dit ça, je suis tout gêné.
+45 Si Medama-Oyaji n'est pas dans ce parc,\noù peut-il bien être…
+46 J'ai détecté deux autres fortes réactions dans cette ville.\nPrès de l'école primaire, et dans une rue commerçante animée.
+47 Alors ce sont [CR2]Émerade Nord[C]\net le [CR2]Quartier d'Excellence[C] !
+48 Bien ! Alors on commence les recherches\naux deux endroits !
+49 Je vois.\nAlors parle-moi quand ça t'arrangera.
+50 Hé… Sérieux ?!\nVous refusez une demande du grand Kitaro ?!
+51 … Bon, il faut peut-être vous préparer…\nmais la prochaine fois, acceptez, c'est obligé !
+
+@ev23_1200
+0 Medama-Oyaji n'était pas là…
+1 Oui, mais on a eu des témoignages,\ndonc ce n'est pas pour rien.
+2 Mais il était déjà reparti\ndes endroits où on l'avait détecté…
+3 Si Medama-Oyaji continue de se déplacer,\nil n'est peut-être plus dans cette ville… ?
+4 Euh… Je peux dire quelque chose ?
+5 D'après ce que nous ont dit Perfœil et Poisseux,\non peut deviner où Medama-Oyaji est allé.
+6 Hein ?! Comment ça ?
+7 Vous vous souvenez de ce qu'a dit Tog ?\n« Il avait l'air de chercher quelque chose. »
+8 À mon avis, il cherche « quelque chose »\nqu'on vend en pharmacie…
+9 … Peut-être « du collyre ».
+10 Du collyre… Mais oui !
+11 Poisseux a parlé de quelque chose\nde « bon pour les yeux fatigués » !
+12 Mais le collyre que cherche Medama-Oyaji,\non n'a aucune idée de ce que c'est…
+13 Hé hé hé… Moi, le majordome compétent,\nj'ai une petite idée !
+14 Dans le monde des Yo-kai, il paraît qu'il y a un collyre réputé super efficace :\nle [CG2]« Mégapachi Clean »[C].
+15 Côté hydratation, une seule goutte suffit\npour tenir dix ans sans cligner des yeux !
+16 … Seulement, il est souvent acheté en masse\npar des Yo-kai dont les yeux sont le point fort.
+17 À notre époque, il en circule très peu sur le marché,\nc'est devenu un collyre ultra-rare.
+18 … Ça y est ! Medama-Oyaji\nest peut-être allé dans le monde des Yo-kai du passé ?
+19 Oh oh, je vois !\nPas étonnant qu'on n'arrive pas à suivre sa trace !
+20 Du passé… ?\nOn peut traverser les époques ?
+21 Oui.\nIl existe des portes mystérieuses qui traversent le temps.
+22 Bon, nous non plus,\non ne comprend pas bien comment ça marche…
+23 Il existe des choses pareilles ici…
+24 Alors allons dans ce monde des Yo-kai.\nJe compte encore sur vous pour me guider.
+25 Oui, compte sur moi !
+26 Attends, <NAME_NATSUME_8>.
+27 Si Kitaro nous attend ici,\non risque moins de rater Medama-Oyaji.
+28 C'est vrai, si mon père est dans le monde des Yo-kai,\non pourrait se croiser sans se voir…
+29 … D'accord, vous semblez mieux connaître ce monde que moi,\nje peux compter sur vous ?
+30 Oui ! Compte sur nous.\nOn va trouver un indice sur Medama-Oyaji !
+
+@ev23_1250
+0 … Ouf !\nQu'est-ce que j'ai transpiré !
+1 Ça faisait longtemps que je n'avais pas eu un combat aussi brûlant !\nTu es plutôt fort, toi.
+2 Alors, tiens…\nUn collyre pour te remercier de ce combat amusant.
+3 Hi hi…\nBonne chance pour retrouver le Yo-kai œil ♥
+
+@ev23_1300
+0 Père !!
+1 Oh, Kitaro !
+2 Je vous ai cherché partout.\nJe suis content que vous alliez bien.
+3 Je t'ai inquiété, on dirait.\nPardon.
+4 Mais vous vous êtes retrouvés !\nKitaro, je suis contente pour toi !
+5 Merci à vous aussi de m'avoir aidé,\ndétectives Yo-kai.
+6 … Mais c'est quoi, au juste, ce rassemblement ?\nIl n'y a que des Yo-kai au regard perçant.
+7 Eh bien, j'échangeais des informations\nsur un collyre dont on parle beaucoup chez les Yo-kai.
+8 « Une seule goutte, et c'est net et clair.\nAdieu les yeux qui ne voient pas net, bye-bye ! »
+9 … c'est le célèbre slogan du collyre\n[CG2]« Mégapachi Clean »[C] !
+10 Mais le Mégapachi Clean est si populaire\nqu'il est très difficile à obtenir.
+11 J'ai eu beau chercher, il n'y en avait nulle part.\nJe crois qu'il va falloir abandonner…
+12 Père…
+13 Kitaro, pardon de t'avoir inquiété.\nRentrons à la forêt de Gégégé…
+14 At…\nAttendez !
+15 Le Mégapachi Clean,\non vous en a ramené !
+16 Qu… Quoiiiii ?!
+17 Tenez, voilà !
+18 Hi hi ♪\nC'était donc ce Yo-kai qui cherchait du collyre.
+19 Waouh, Insomnelle ?!
+20 Coucou !\nJ'étais curieuse, alors je vous ai suivis en douce ♪
+21 Medama-Oyaji.\nC'est ce Yo-kai qui nous a donné le collyre.
+22 Oh… Quel Yo-kai au grand cœur…
+24 Qu… Quoi ?!\nMais c'est… c'est… !
+25 Du [CG2]Mégapachi Clean Z[C] !
+26 Gé… Gégégé !\nLe légendaire [CG2]Mégapachi Clean Z[C] ?!
+27 Le Mégapachi Clean Z…\nC'est un collyre fabriqué à un seul exemplaire tous les cent ans !
+28 Me… M'offrir quelque chose d'aussi précieux…\nJe suis bouleversé… !
+29 Enfin, mets ton collyre avant de t'émouvoir.\nUne goutte, et tes yeux seront tout clairs ♪
+30 Hein… Hein ?!\nMedama-Oyaji…
+31 Il brille… !
+32 In… Incroyable…\nC'est donc ça, l'effet du Mégapachi Clean Z !
+33 Ça fait briller les yeux, ça ?!
+34 Avec le Mégapachi Clean Z,\nses yeux sont tellement hydratés qu'ils brillent !
+35 Oui, c'est l'effet du Mégapachi Clean Z !
+36 Mégapachi Clean… Zeeed… !
+37 Hydraté… Mon œil est hydraté !\nC'est la première fois que je ressens une telle fraîcheur !
+38 C'est pas le même niveau d'œil que nous !
+39 Oui, pas le même niveau !
+40 Un œil élu… Ouais.
+41 Le blanc de l'œil est tout brillant et tout moelleux,\ncomme une boulette de mochi, trop beau ♪
+42 Patron l'œil !\nVotre globe est au top !!

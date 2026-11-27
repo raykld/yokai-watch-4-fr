@@ -1,0 +1,728 @@
+[
+  {
+    "source": "[必殺技/ひっさつわざ]の[完成/かんせい]だっ！\nお[前/まえ]らなら　やれると[信/しん]じていたぞ！",
+    "french": "La technique spéciale est prête !\nJe savais que vous y arriveriez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キュンキュン[大作戦/だいさくせん]は\nわたしたちのキズナだーっ！！！",
+    "french": "L'opération « Coup de cœur »,\nc'est notre lien à tous !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すばらしい！　[力/ちから]ずくで[必殺技/ひっさつわざ]をあみだす\nこれぞキュンの[力/ちから]！",
+    "french": "Magnifique ! Inventer une technique spéciale à la force du poignet,\nvoilà le pouvoir du coup de cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これ　キュンは[関係/かんけい]ない[気/き]が…？",
+    "french": "Je ne vois pas bien le rapport avec le coup de cœur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[細/こま]かいことは[気/き]にするな！\n[終/お]わりよければ　すべてよしだ！",
+    "french": "Ne t'arrête pas aux détails !\nTout est bien qui finit bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]は　おもしろいやつだな。",
+    "french": "… Tu es quelqu'un d'intéressant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[救/すく]いたいという　[熱/あつ]い[想/おも]い…。\n[健康的/けんこうてき]なかけ[声/ごえ]…　[気/き]に[入/い]った…。",
+    "french": "Ce désir ardent de sauver le monde des Yo-kai…\nCes cris pleins de santé… Ça me plaît…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オロチって　こういうのがタイプだったんだね。",
+    "french": "Alors c'est ce genre de fille qui plaît à Octorgone.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここから[先/さき]の　[道/みち]のりは\nきっと　[険/けわ]しいものになるだろう。",
+    "french": "Le chemin qui t'attend\nsera sûrement difficile.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[困/こま]ったときは　いつでも[呼/よ]べ。\nお[前/まえ]は[私/わたし]が　[守/まも]ってやる。",
+    "french": "En cas de besoin, appelle-moi quand tu veux.\nJe te protégerai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "すごい　オロチのアークまで！\nさすが<NAME_FUMI_8888>ちゃん！",
+    "french": "Incroyable, même le Sésame d'Octorgone !\nT'es trop forte, <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "キュン…！",
+    "french": "Mon cœur chavire… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おや　ここにもまた　キュンの[使/つか]い[手/て]が…。\nおもしろくなってきましたね…！",
+    "french": "Oh, encore un adepte du coup de cœur…\nÇa devient intéressant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "キュウビ！　オレにもキュンの[使/つか]い[方/かた]を[教/おし]えて！",
+    "french": "Kyubi ! Apprends-moi aussi à faire chavirer les cœurs !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "きみがそれを[覚/おぼ]えて　いったい[何/なに]に[使/つか]うんだい。",
+    "french": "Et à quoi ça te servirait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "いいから！　[一生/いっしょう]のお[願/ねが]い！",
+    "french": "S'il te plaît ! Je t'en supplie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なんだぁ！？　お[前/まえ]も[鍛/きた]えてほしいのか！\nだったら　[早/はや]く[言/い]えばいいものを！",
+    "french": "Quoi ?! Toi aussi, tu veux qu'on t'entraîne !\nIl fallait le dire plus tôt !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "まずはもも[上/あ]げだ！　[唐揚/からあ]げじゃないぞ　もも[上/あ]げだ！\n[膝/ひざ]を[引/ひ]きつけて　タッチアップ！　タッチアップ！",
+    "french": "D'abord, des montées de genoux ! Pas des montées de lait, des montées de genoux !\nRamène les genoux et touche ! Et touche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えーっ！？　そういう[意味/いみ]じゃないのにーっ！",
+    "french": "Quoi ?! C'est pas ce que je voulais diiire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　キュウビ…。\n[少/すこ]しだけ　お[話/はな]しできるかな？",
+    "french": "Dis, Kyubi…\nOn peut parler un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　あなたに[伝/つた]えたいことがあるの…。<TALK_SEL1524>",
+    "french": "En fait, il y a quelque chose que je voudrais te dire…<TALK_SEL1524>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わたし…　あなたのことが\nずっと[前/まえ]から…　[好/す]きだったの…！",
+    "french": "Je… Depuis longtemps…\nje suis amoureuse de toi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[大好/だいす]きなあなたと[一緒/いっしょ]なら　なんだってできるよ！\nだからお[願/ねが]い…　わたし…　あなたが[欲/ほ]しいの…！",
+    "french": "Avec toi, que j'aime tant, je peux tout faire !\nAlors s'il te plaît… je… je te veux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぐぅっ…　これは…！",
+    "french": "Ngh… C'est…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[演技/えんぎ]と[分/わ]かっていても　この[破壊力/はかいりょく]…！",
+    "french": "Même en sachant que c'est de la comédie, quelle force de frappe… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ボクの[目/め]に[狂/くる]いはなかった…\nやはりきみは　この[道/みち]をきわめられる[逸材/いつざい]だ！",
+    "french": "Je ne m'étais pas trompé…\nTu as bien l'étoffe pour exceller dans cette voie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "キュウビ…　あなたに[助/たす]けてほしいの…。\nわたしには　あなたしかいないから…。",
+    "french": "Kyubi… J'ai besoin de ton aide…\nJe n'ai que toi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]よりも[強/つよ]くて　かっこよくて　[優/やさ]しいキュウビ…\nあなたの[力/ちから]がないと　[空亡/そらなき]は[倒/たお]せないの…！",
+    "french": "Kyubi, plus fort, plus classe et plus gentil que tous…\nSans ton pouvoir, on ne pourra pas vaincre Mavrilyos… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ふふ…　そういう[風/ふう]に[言/い]われると\nキュンとくるものがあるね。",
+    "french": "Hé hé… Quand on me dit ça,\nça fait quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "わたし…　わたし[実/じつ]は…\nあなたのこと　ペットにしたいと[思/おも]ってたの！！",
+    "french": "Je… En fait, je…\nje voulais faire de toi mon animal de compagnie !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あんなことや　こんなことをして…\nいーっぱい　かわいがってあげたい！",
+    "french": "Je voudrais faire plein de choses avec toi…\net te dorloter énormément !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "なるほど　そういう[方向性/ほうこうせい]で…！\nおもしろい…！",
+    "french": "Je vois, dans ce registre… !\nIntéressant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　ロボニャン？\n[少/すこ]しだけ　お[話/はな]しできるかな？",
+    "french": "Dis, Robonyan ?\nOn peut parler un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　あなたに[伝/つた]えたいことがあるの…。<TALK_SEL1525>",
+    "french": "En fait, il y a quelque chose que je voudrais te dire…<TALK_SEL1525>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ロボニャン…！　わたし　あなたのこと…\nずっと[前/まえ]から　[好/す]きだったの！",
+    "french": "Robonyan… ! Je… Depuis longtemps…\nje suis amoureuse de toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ロボットの[身体/からだ]って　[強/つよ]くて…　たくましくって…\nどんな[妖怪/ようかい]よりも　ステキだから！",
+    "french": "Un corps de robot, c'est fort… robuste…\nplus séduisant que n'importe quel Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぐううう！\nこれは　オーバーヒート[寸前/すんぜん]！",
+    "french": "Ngaaah !\nJe suis au bord de la surchauffe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "わ　わかった…\nこの[鋼鉄/こうてつ]のボディ　きみに[全/すべ]てあずけよう…！",
+    "french": "D… D'accord…\nJe te confie entièrement ce corps d'acier… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ロボニャン…　あなたに[助/たす]けてほしいの…。\nあなたは　[未来/みらい]から[来/き]た[救世主/きゅうせいしゅ]だもん…。",
+    "french": "Robonyan… J'ai besoin de ton aide…\nTu es le sauveur venu du futur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あなたの…　[未来/みらい]のテクノロジーで\nわたしたちを[守/まも]って…！",
+    "french": "Avec ta… technologie du futur,\nprotège-nous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここまで[言/い]われてしまっては\n[力/ちから]を[貸/か]さないわけには　[行/い]かないな…！",
+    "french": "Après de telles paroles,\nje ne peux pas refuser de t'aider… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "きみのことは　[必/かなら]ず[守/まも]る！！",
+    "french": "Je te protégerai, quoi qu'il arrive !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "わたし…　わたし[本当/ほんとう]は…\nあなたのことを　[改造/かいぞう]したいと[思/おも]ってたの！",
+    "french": "Je… En fait, je…\nje voulais te modifier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なんだって！？",
+    "french": "Comment ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あなたの[身体/からだ]を[大改造/だいかいぞう]して…　[最強/さいきょう]のロボにしたい…。\n…だめかな？",
+    "french": "Te transformer complètement… pour faire de toi le robot le plus puissant.\n… Ce n'est pas possible ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ぐううう！\nなかなか　[悪/わる]くない[提案/ていあん]！！",
+    "french": "Ngaaah !\nLa proposition n'est pas mauvaise du tout !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "わ　わかった…\n[最強/さいきょう]のロボになるためだ！　きみに[協力/きょうりょく]しよう！",
+    "french": "D… D'accord…\nC'est pour devenir le robot le plus puissant ! Je vais t'aider !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　オロチ？\n[少/すこ]しだけ　お[話/はな]しできるかな？",
+    "french": "Dis, Octorgone ?\nOn peut parler un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　あなたに[伝/つた]えたいことがあるの…。<TALK_SEL1526>",
+    "french": "En fait, il y a quelque chose que je voudrais te dire…<TALK_SEL1526>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わたし　ずっと[前/まえ]から…　あのときから…\nあなたのこと　[大好/だいす]きだったの…！",
+    "french": "Depuis longtemps… depuis ce jour-là…\nje suis amoureuse de toi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチ[使/つか]いになって　[何/なに]もわからないわたしに\n[優/やさ]しくしてくれた…　あのときから　ずっと…！",
+    "french": "Quand je suis devenue porteuse de Watch et que je ne savais rien,\ntu as été gentil avec moi… depuis ce jour-là… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そこまでの[告白/こくはく]をしなければならないほど\n[困/こま]った[状況/じょうきょう]ということみたいだな。",
+    "french": "Si tu dois faire une telle déclaration,\nc'est que la situation est vraiment grave.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そういうことであれば　[協力/きょうりょく]しよう。",
+    "french": "Dans ce cas, je vais t'aider.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オロチ…　あなたに[助/たす]けてほしいの…。\nあなたの[力/ちから]…　わたしには[必要/ひつよう]だから…！",
+    "french": "Octorgone… J'ai besoin de ton aide…\nJ'ai besoin de ton pouvoir… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ほう。",
+    "french": "Hmm.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あのとき　わたしのこと[守/まも]ってくれたよね…？\nこれからも　あなたに[守/まも]ってほしいの…！",
+    "french": "Ce jour-là, tu m'as protégée, tu te souviens… ?\nJe voudrais que tu continues à me protéger… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そこまで[頼/たよ]りにしてもらえるとは\nありがたい[話/はなし]だな。",
+    "french": "C'est un honneur\nqu'on compte autant sur moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "わたし　あなたのマフラー\nずっとずっと　もふもふしたいと[思/おも]ってたの！！",
+    "french": "J'ai toujours voulu caresser\nton écharpe toute douce !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もふもふ…！？",
+    "french": "Toute douce… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "その[龍/りゅう]のマフラー　もふもふってしたら…\nつらいときでも　いやされるだろうなって…。",
+    "french": "Si je caressais cette écharpe de dragon toute douce…\nça me réconforterait même dans les moments durs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]が[今/いま]\nとても[困/こま]っているということは[分/わ]かった。",
+    "french": "… J'ai compris que tu étais\nvraiment en difficulté.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8600.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]っていたよ　<NAME_FUMI_8888>ちゃん。",
+    "french": "Je t'attendais, <NAME_FUMI_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "キュウビ！　あなたがわたしに\n[試練/しれん]を[与/あた]えてくれる[妖怪/ようかい]なの？",
+    "french": "Kyubi ! C'est toi, le Yo-kai\nqui va me faire passer l'épreuve ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そのとおり…　でもボクの[試練/しれん]は[厳/きび]しいよ。\nきみに　[覚悟/かくご]はあるのかな？",
+    "french": "Exactement… Mais mon épreuve est difficile.\nEs-tu prête ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[怖/こわ]いけれど…\n[空亡/そらなき]を[倒/たお]すためなら　どんな[試練/しれん]だってがんばるよ！",
+    "french": "J'ai un peu peur…\nmais pour vaincre Mavrilyos, je ferai tout pour réussir n'importe quelle épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わかったよ。　それじゃあ\nきみに[秘/ひ]められた[力/ちから]を　[解放/かいほう]してあげよう。",
+    "french": "Très bien. Alors je vais libérer\nle pouvoir caché en toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev23_8610.cfg.bin",
+        4
+      ]
+    ]
+  }
+]

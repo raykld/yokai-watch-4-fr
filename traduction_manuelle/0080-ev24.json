@@ -1,0 +1,706 @@
+[
+  {
+    "source": "ああ　お[前/まえ]たちか。",
+    "french": "Ah, c'est vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]いが　[今/いま]すこし[手/て]が[離/はな]せなくてな…\n[届/とど]け[物/もの]を[頼/たの]まれてはくれないか？",
+    "french": "Désolé, mais je suis un peu occupé en ce moment…\nAccepteriez-vous de faire une livraison pour moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[届/とど]け[物/もの]？",
+    "french": "Une livraison ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[届/とど]け[物/もの]ですか？",
+    "french": "Une livraison ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[届/とど]け[物/もの]…ですか？",
+    "french": "Une livraison… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[届/とど]け[物/もの]～？",
+    "french": "Une livraisooon ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うむ　[私/わたし]がしたためたこの[書簡/しょかん]を[二通/につう]…",
+    "french": "Oui. Ces deux lettres que j'ai écrites…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ひとつは　[CG2]３０[年前/ねんまえ]の[土蜘蛛/つちぐも]と[大/おお]ガマ[C]に\nそして　もうひとつは[CG2][過去/かこ]の[閻魔大王/えんまだいおう][C]に[届/とど]けてほしい。",
+    "french": "L'une est pour [CG2]Arachnus et Crapop, il y a 30 ans[C],\net l'autre pour le [CG2]roi Enma du passé[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "どうだ？　[引/ひ]き[受/う]けてはくれないか？",
+    "french": "Qu'en dites-vous ? Acceptez-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うん　わかったよ！\n[土蜘蛛/つちぐも]と[大/おお]ガマに[一通/いっつう]　[閻魔大王様/えんまだいおうさま]に[一通/いっつう]だね！",
+    "french": "Oui, d'accord !\nUne pour Arachnus et Crapop, une pour le roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "わかりました！　[土蜘蛛/つちぐも]さんと[大/おお]ガマさんに[一通/いっつう]と\n[過去/かこ]の[閻魔大王様/えんまだいおうさま]に[一通/いっつう]ですね！",
+    "french": "D'accord ! Une pour Arachnus et Crapop,\net une pour le roi Enma du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "わかりました！\n[土蜘蛛/つちぐも]と[大/おお]ガマに[一通/いっつう]　[閻魔大王様/えんまだいおうさま]に[一通/いっつう]ですね！",
+    "french": "D'accord !\nUne pour Arachnus et Crapop, une pour le roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "わかりました。\n[土蜘蛛/つちぐも]と[大/おお]ガマに[一通/いっつう]　[閻魔大王様/えんまだいおうさま]に[一通/いっつう]ですね。",
+    "french": "D'accord.\nUne pour Arachnus et Crapop, une pour le roi Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "この[妖怪探偵団/ようかいたんていだん]におまかせください！\n[土蜘蛛/つちぐも]と[大/おお]ガマに[一通/いっつう]　[閻魔大王様/えんまだいおうさま]に[一通/いっつう]ですね！",
+    "french": "Faites confiance aux détectives Yo-kai !\nUne pour Arachnus et Crapop, une pour le roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ　すまないな。",
+    "french": "Merci, vraiment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[届/とど]け[終/お]わったら　またここに[戻/もど]ってきてくれ。\nこれがその[書簡/しょかん]だ。　では[頼/たの]んだぞ！",
+    "french": "Une fois les lettres remises, revenez ici.\nLes voici. Je compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ごめんなさい　[今/いま]はちょっと…。",
+    "french": "Désolé, là, je ne peux pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "そうか　[仕方/しかた]ないな。\n[手/て]が[空/あ]いたら　また[来/き]てくれ。",
+    "french": "Je vois, tant pis.\nQuand vous serez libres, revenez me voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]たか　[探偵団/たんていだん]よ！",
+    "french": "Vous voilà, détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[時代/じだい]を[超/こ]えた[強者/つわもの]たちが[集/つど]うカイラ[武闘会/ぶとうかい]…\n[参加/さんか]の[準備/じゅんび]は　[整/ととの]ったか？<TALK_SEL1516/0/1>",
+    "french": "Le tournoi d'Ananta, qui réunit des champions de toutes les époques…\nÊtes-vous prêts à y participer ?<TALK_SEL1516/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "バッチリです！",
+    "french": "Fin prêts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうか　ならば[始/はじ]めるとしよう。",
+    "french": "Bien, alors commençons.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]ここに　カイラ[武闘会/ぶとうかい]を[開催/かいさい]する！！",
+    "french": "Je déclare ouvert le tournoi d'Ananta !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まだ[準備/じゅんび]が…。",
+    "french": "Pas encore…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そうか　しっかり[戦/たたか]いに[備/そな]えるがよい。\n[準備/じゅんび]ができたら　また[声/こえ]をかけてくれ。",
+    "french": "Je vois. Préparez-vous bien au combat.\nQuand vous serez prêts, revenez me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "やはり[今大会/こんたいかい]も　[大本命/だいほんめい]か～！？\n[準々決勝/じゅんじゅんけっしょう]を[制/せい]したのは　『[妖怪探偵団/ようかいたんていだん]』だ！！",
+    "french": "Encore une fois les grands favoris du tournoi ?!\nLe quart de finale est remporté par les « Détectives Yo-kai » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そして　お[次/つぎ]はついに[準決勝/じゅんけっしょう]！\nもはや[敵/てき]なしの『[妖怪探偵団/ようかいたんていだん]』を[迎/むか]えうつのは…",
+    "french": "Et voici enfin la demi-finale !\nFace aux « Détectives Yo-kai », que plus personne n'arrête…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[神/かみ]に[等/ひと]しい[妖怪/ようかい]たちが　[後光/ごこう]と[共/とも]にここに[集/つど]う！\n[日ノ神/ひのしん][率/ひき]いる『ゴッドキングダム』[降臨/こうりん]！",
+    "french": "Des Yo-kai semblables à des dieux se réunissent dans un halo de lumière !\nMenés par Domniscian, voici la descente du « God Kingdom » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いいねぇ～！　かつてない[快進撃/かいしんげき]だよ！\nさすがは　オレがスカウトした　ゴッドな[妖怪/ようかい]たちだ！",
+    "french": "Génial ! Une série de victoires sans précédent !\nCe sont bien les Yo-kai divins que j'ai recrutés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ニャハハハハハ！　[人間/にんげん]たちよ！\nゴッドサイドの[力/ちから]に　ひれ[伏/ふ]すがよい…！",
+    "french": "Nyahahahaha ! Humains !\nProsternez-vous devant la puissance divine… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "フハハハ！　オレたちに[敵/かな]うヤツなんざいねぇ！\n[神/かみ]となったオレたちが　けちらしてやるぜ！",
+    "french": "Hahaha ! Personne ne peut nous battre !\nDevenus dieux, on va tous les balayer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いけません　サゴジョウ…。\n[我々/われわれ]は　『[神/かみ]』として[美/うつく]しく[戦/たたか]わねば！",
+    "french": "Voyons, Isobu…\nEn tant que « dieux », nous devons combattre avec élégance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "では[参/まい]りましょう　[準決勝/じゅんけっしょう]スタート！！\n[人/ひと]は　[神々/かみがみ]にあらがえるのかっ！？",
+    "french": "Allons-y, début de la demi-finale !!\nLes humains peuvent-ils résister aux dieux ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "な　なんと～！！\n『[妖怪探偵団/ようかいたんていだん]』の[快進撃/かいしんげき]は[止/と]まらな～いッ！！",
+    "french": "Q… Quoiii !!\nLa série de victoires des « Détectives Yo-kai » continue !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[神/かみ]の[力/ちから]をもつ[妖怪/ようかい]たちですら\n[彼/かれ]らの[前/まえ]では　[地/ち]に[堕/お]ちてしまうのか～！？",
+    "french": "Même les Yo-kai dotés d'un pouvoir divin\ntombent à terre devant eux ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　いよいよこれで[最後/さいご]の[決勝戦/けっしょうせん]だ！！\n[圧倒的/あっとうてき]な[力/ちから]で[勝/か]ち[進/すす]む『[妖怪探偵団/ようかいたんていだん]』を[迎/むか]え[撃/う]つのは…",
+    "french": "Et voici enfin l'ultime combat, la finale !!\nFace aux « Détectives Yo-kai », qui avancent avec une force écrasante…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ついに[出/で]た～！！　[妖魔界/ようまかい]の[未来/みらい]の[王/おう]！！\n[蛇王/じゃおう]カイラ[様/さま]が[率/ひき]いる『[蛇王軍/じゃおうぐん]』だ～ッ！！",
+    "french": "Le voilààà !! Le futur roi du monde des Yo-kai !!\nL'« Armée du roi serpent », menée par le roi serpent Ananta !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やはり　[最後/さいご]はお[前/まえ]たちが[相手/あいて]か…！\n[妖怪探偵団/ようかいたんていだん]よ…！！",
+    "french": "Comme prévu, c'est contre vous que tout se termine… !\nDétectives Yo-kai… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]らがカイラ[様/さま]のため…\n[優勝者/ゆうしょうしゃ]の[座/ざ]は　[渡/わた]せぬぞ…！",
+    "french": "Pour notre roi Ananta…\nnous ne vous laisserons pas la victoire… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[王/おう]に[相応/ふさわ]しきは　カイラ[様/さま]に[他/ほか]ならぬ…！\n[王/おう]への[道/みち]　[我/われ]らが[切/き]り[拓/ひら]いてみせよう！",
+    "french": "Seul le roi Ananta est digne d'être le vrai roi… !\nLe chemin vers le trône, nous l'ouvrirons !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ああ　たのんだぞ　[風神/ふうじん]　[雷神/らいじん]…！\n[私/わたし]こそが　[妖魔界/ようまかい]の[王/おう]だ…！！",
+    "french": "Oui, je compte sur vous, Ventonile, Élecrick… !\nC'est moi le roi du monde des Yo-kai… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "では[参/まい]りましょう！　[最強/さいきょう]の[妖怪/ようかい]は[誰/だれ]になるのか！？\n[一/いち][秒/びょう]たりとも[見逃/みのが]せない！　[決勝戦/けっしょうせん]スタート！！",
+    "french": "Allons-y ! Qui sera le Yo-kai le plus fort ?!\nNe ratez pas une seconde ! Début de la finale !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "これで[届/とど]け[終/お]わったね！\nカイラさんのところに[戻/もど]ろう！",
+    "french": "On a tout livré !\nRetournons voir le roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！　でもあの[手紙/てがみ]…\n[何/なん]て[書/か]いてあったんだろう？",
+    "french": "Oui ! Mais cette lettre…\nqu'est-ce qu'il y avait d'écrit dedans ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふふ　[腕/うで]がなるな…。\n[相手/あいて]にとって　[不足/ふそく]はない！",
+    "french": "Hé hé, j'ai hâte de me battre…\nDes adversaires à notre hauteur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　[本家軍/ほんけぐん]・[大将/たいしょう]の\n[名/な]にかけて　[負/ま]けられないぜ！",
+    "french": "Ouais ! Sur mon honneur de général de l'armée,\npas question de perdre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "くっ　[力及/ちからおよ]ばずか…。\nさすがは　[妖怪探偵団/ようかいたんていだん]だ。",
+    "french": "Ngh, nous n'étions pas assez forts…\nVous êtes bien les détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[妖怪/ようかい]と　[共/とも]に[戦/たたか]うのも\nなかなか[面白/おもしろ]いものだったぞ。",
+    "french": "Combattre aux côtés de Yo-kai du passé,\nc'était plutôt amusant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃいくぞお[前/まえ]ら！\n[最強/さいきょう]チーム…！　[Ｙ/ワイ]フォース！",
+    "french": "Allez, on y va, vous autres !\nL'équipe la plus forte… ! Y-Force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[Ｙ/ワイ]フォースッ！！",
+    "french": "Y-Force !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　それアタシも\nやんなきゃいけないのかい！？",
+    "french": "Hein ! Je dois\nfaire ça, moi aussi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "クソッ！　マジかよ！\n[鬼/おに]やば[最強/さいきょう]チームが！！",
+    "french": "Mince ! C'est pas vrai !\nNotre équipe ultra-méga-forte !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アタシたちも　まだまだだね…。\nワルノリン！　[特訓/とっくん]だよ！",
+    "french": "On a encore du chemin à faire…\nDeadcool ! On s'entraîne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "サキちゃん…！？　はぁ～い！\nボクちゃんがんばりまぁ～す♥",
+    "french": "Diablotine… ?! Ouiii !\nJe vais faire de mon mieux ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9850.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]を[決/き]める[武闘会/ぶとうかい]！\nオレ[様/さま]にぴったりだぜ！！",
+    "french": "Un tournoi pour désigner le plus fort !\nC'est fait pour moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9860.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うぉっち[使/つか]いたちよ！\nいざ　[真剣勝負/しんけんしょうぶ]でござる！！",
+    "french": "Porteurs de Watch !\nCe sera un duel sans merci !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9860.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おうっ！　レジェンド[妖怪/ようかい]の\n[底力/そこぢから]　[見/み]せてやろうぜっ！！",
+    "french": "Ouais ! Montrons-leur la vraie force\ndes Yo-kai légendaires !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9860.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ははははははっ！！\nやっぱ　お[前/まえ]らつえーな！！",
+    "french": "Hahahahaha !!\nVous êtes vraiment trop forts !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9870.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "むう…　その[強/つよ]さ　まさに\nれじぇんど[級/きゅう]でござる…！",
+    "french": "Hmm… Une force pareille,\nc'est vraiment du niveau légendaire… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9870.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カァーッ！！\nいい[戦/たたか]いだったぞ！！",
+    "french": "Kaaah !!\nC'était un beau combat !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9870.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[神々/かみがみ]の[戦/たたか]いの[始/はじ]まりだ！\n[面白/おもしろ]くなってきたねぇ！",
+    "french": "Que le combat des dieux commence !\nÇa devient intéressant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9880.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[頂点/ちょうてん]が　[一体誰/いったいだれ]なのか…\nとくと[思/おも]い[知/し]るがいいさ！",
+    "french": "Qui est le vrai maître du sommet…\nvous allez le découvrir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9880.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ハハハハッ！　やるねぇ～！\nひさびさに　アツくなったよ！",
+    "french": "Hahaha ! Pas mal du tout !\nÇa faisait longtemps que je ne m'étais pas autant enflammé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9890.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "また　[次/つぎ]は[新/あたら]しいメンバーで\nキミたちとバトルしたいねぇ！",
+    "french": "La prochaine fois, j'aimerais vous affronter\navec de nouveaux membres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_9890.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

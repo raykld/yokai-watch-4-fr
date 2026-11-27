@@ -1,0 +1,860 @@
+[
+  {
+    "source": "これだな。　[白秋/はくしゅう]を[祀/まつ]った[像/ぞう]っていうのは。",
+    "french": "C'est ça. La statue en l'honneur d'Ombrun.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よぉ！　やっと[会/あ]えたな！",
+    "french": "Salut ! On se rencontre enfin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よぉ！　じゃないよ！\nあんたの[像/ぞう]　[遠/とお]すぎだっての！",
+    "french": "« Salut », tu parles !\nTa statue est beaucoup trop loin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　<NAME_AKINORI_8>。\nもしかして　[疲/つか]れたのか？",
+    "french": "Quoi, <NAME_AKINORI_8> ?\nTu serais fatigué ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そ　そんなヤワじゃねーよ！",
+    "french": "J… je suis pas si mou que ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]は　まだ[若/わか]いんだ。\nこれからもっと　[体力/たいりょく]をつけていかないとな！",
+    "french": "T'es encore jeune.\nIl faut que tu prennes de l'endurance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[体力/たいりょく]の[基本/きほん]は[飯/めし]だ！\nちゃんと[食/く]ってるか？",
+    "french": "La base de l'endurance, c'est la bouffe !\nTu manges bien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "な　なんだよ。",
+    "french": "Q… quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[飯/めし]は…　ちゃんと[食/く]ってるみたいだな。",
+    "french": "La bouffe… on dirait que tu manges bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あ！　[今/いま]オレの[体/からだ]　[見/み]て[言/い]っただろ！\nオレは[骨太/ほねぶと]なだけだからな！！",
+    "french": "Ah ! Tu viens de dire ça en regardant mon corps !\nJ'ai juste une solide ossature, moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[骨太/ほねぶと]ぉ？\n[物/もの]は[言/い]いようだな！",
+    "french": "Une solide ossature ?\nC'est une façon de voir les choses !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "はっはっはっはっは！",
+    "french": "Hahahahaha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[笑/わら]うなーー！",
+    "french": "Arrête de rigoleeer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ところで…",
+    "french": "Au fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "どうだ？　あれから。\n[他/ほか]の[連中/れんちゅう]は　[元気/げんき]にやってるのか？　",
+    "french": "Alors ? Depuis ce jour-là ?\nLes autres vont bien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "みんな[元気/げんき]だぜ！\nそれなりに　[忙/いそが]しくしてるよ。",
+    "french": "Tout le monde va bien !\nOn est plutôt occupés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]さする[妖怪/ようかい]が\nまったく　いなくなったわけじゃないからな。",
+    "french": "Les Yo-kai qui font des bêtises\nn'ont pas complètement disparu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "だが[心配/しんぱい]する[必要/ひつよう]はないんだろ？",
+    "french": "Mais pas besoin de s'inquiéter, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "もちろんさ！\nなんたって　オレたち[妖怪探偵団/ようかいたんていだん]がいるんだぜ！",
+    "french": "Évidemment !\nAprès tout, il y a nous, les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "どんな[問題/もんだい]も\nあっという[間/ま]に　[解決/かいけつ]さ！",
+    "french": "N'importe quel problème,\non le règle en un clin d'œil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "はっはっは！\n[頼/たの]もしいこと[言/い]ってくれるじゃねぇか。",
+    "french": "Hahaha !\nVoilà qui est rassurant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "よし…　その[言葉/ことば]に\nウソがないか　オレが[確/たし]かめてやろう。",
+    "french": "Bien… je vais vérifier\nsi tu dis la vérité.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "へ？\nそれってどういう…？",
+    "french": "Hein ?\nComment ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>。\nお[前/まえ]　[幻獣/げんじゅう]を[喚/よ]び[出/だ]す[力/ちから]を[持/も]ってたよな？",
+    "french": "<NAME_AKINORI_8>.\nTu as le pouvoir d'invoquer des bêtes mythiques, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "その[力/ちから]を[使/つか]って　オレと[腕試/うでだめ]しをしないか？",
+    "french": "Ça te dirait de te mesurer à moi avec ce pouvoir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[白秋/はくしゅう]と[腕試/うでだめ]し…\nつまり　[自分/じぶん]の[前世/ぜんせ]とバトルってことか…。",
+    "french": "Me mesurer à Ombrun…\nautrement dit, me battre contre ma vie antérieure…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "おもしろそうじゃん！",
+    "french": "Ça a l'air marrant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ほぉ　もっとビビるかと[思/おも]ったが\nやる[気/き][満々/まんまん]みたいだな。",
+    "french": "Oh, je pensais que tu aurais plus peur,\nmais t'as l'air très motivé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "あったりまえだろ？",
+    "french": "Ben évidemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "しかも[鬼族/おにぞく]の[近衛騎士/このえきし]！\n[相手/あいて]にとって　[不足/ふそく]はないぜ！",
+    "french": "En plus, c'est un chevalier de la garde du clan des onis !\nUn adversaire à ma hauteur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃ！\nじゃあ[決/き]まりだな！",
+    "french": "Parfait !\nC'est décidé, alors !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "あとで[吠/ほ]え[面/づら]かいても\n[知/し]らないからな！",
+    "french": "Ne viens pas pleurnicher après,\nje t'aurai prévenu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "へっ　[言/い]うじゃないか…！\n[口/くち]だけじゃねぇってところ　[見/み]せてみろ！",
+    "french": "Hé, tu causes bien… !\nMontre-moi que t'es pas qu'une grande gueule !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "オラッ！　[思/おも]いっきり[来/き]なァ！！",
+    "french": "Allez ! Viens de toutes tes forces !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3100.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "くぅ～っ！\nやっぱ[強/つよ]いなぁ…！",
+    "french": "Raaah !\nT'es vraiment fort…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレ　もう[足/あし]ガクガクだよ…。",
+    "french": "J'ai les jambes en coton…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]な[戦/たたか]いだったぜ　<NAME_AKINORI_8>。\nそれでこそ　オレの[生/う]まれ[変/か]わりだ。",
+    "french": "C'était un beau combat, <NAME_AKINORI_8>.\nT'es bien ma réincarnation.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そんな[涼/すず]しい[顔/かお]して[言/い]われても\nうれしくねーー。",
+    "french": "Si tu me dis ça avec cet air tranquille,\nça me fait pas plaisir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[勝/か]ったのは　オレたちのはずだろ！？\nなのに　もうピンピンしてんじゃん！！",
+    "french": "C'est nous qui avons gagné, non ?!\nEt t'es déjà en pleine forme !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "はっはっは！\nまぁ　[鬼族/おにぞく]と[人間/にんげん]を[比/くら]べちゃ[酷/こく]だよな。",
+    "french": "Hahaha !\nBah, comparer un oni et un humain, c'est pas juste.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うんと[鍛/きた]えまくってたのさ。\n[近衛騎士/このえきし]に[選/えら]ばれたときなんかは　かなりな。",
+    "french": "Je m'entraînais énormément.\nSurtout quand j'ai été choisi comme chevalier de la garde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[特/とく]に[霊剣林/れいけんりん]は　[玄冬/げんとう]と[何度/なんど]も[訪/おとず]れちゃあ\n[力試/ちからだめ]しに[模擬試合/もぎしあい]をしたもんだ…。",
+    "french": "Surtout la forêt Raphiakko, j'y allais souvent avec Cyanta\npour des combats d'entraînement…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そのうち　[動物/どうぶつ]たちも[寄/よ]ってきて\nいっしょに[修行/しゅぎょう]することもあったんだぜ。",
+    "french": "Au bout d'un moment, les animaux venaient aussi,\net il nous arrivait de nous entraîner avec eux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[動物/どうぶつ]たちといっしょに？",
+    "french": "Avec les animaux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あぁ。",
+    "french": "Ouais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ガキの[頃/ころ]から　[熊/くま]やら[狸/たぬき]やら　[獣/けもの]に[好/す]かれるタチでな。\n[言/い]いたいことも　なんとなくだが[理解/りかい]できるんだ。",
+    "french": "Depuis gamin, les ours, les tanukis et toutes les bêtes m'aimaient bien.\nJe comprends à peu près ce qu'ils veulent dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そのおかげか　[動物/どうぶつ]たちしか[知/し]らない[絶景/ぜっけい]が[拝/おが]めたり\n[修行/しゅぎょう]に[最適/さいてき]な[場所/ばしょ]が[見/み]つかったりしてよ。",
+    "french": "Grâce à ça, j'ai pu voir des paysages que seuls les animaux connaissent,\net trouver des endroits parfaits pour m'entraîner.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま][思/おも]えば…　[朱夏様/しゅかさま]たちよりも[長/なが]い[時間/じかん]\nいっしょに[過/す]ごしたのかもしれねぇなぁ…。",
+    "french": "Quand j'y pense… j'ai peut-être passé plus de temps avec eux\nqu'avec dame Kaïa et les autres…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～。\nなんかいいな　そういうの。",
+    "french": "Waouh~.\nC'est chouette, ce genre de truc.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "だろ？",
+    "french": "Hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "だからだろうな。\nお[前/まえ]が[幻獣/げんじゅう]の[力/ちから]に[目覚/めざ]めたときに　[思/おも]ったのさ。",
+    "french": "C'est sûrement pour ça.\nQuand tu as éveillé le pouvoir des bêtes mythiques, je me suis dit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あぁ…　やっぱりこいつは\nオレの[生/う]まれ[変/か]わりなのかもな…　ってな。",
+    "french": "« Ah… c'est sans doute bien\nma réincarnation »… voilà.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　へへっ！",
+    "french": "Ah bon… hé hé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "まっ　[似/に]てないところも\nあるみたいだけどな。",
+    "french": "Bah, il y a aussi des points\noù on ne se ressemble pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "いらん[世話/せわ]かもしれないが\nちょっとは[絞/しぼ]った[方/ほう]が　いいと[思/おも]うぞ？",
+    "french": "C'est peut-être pas mes oignons,\nmais tu devrais t'affiner un peu, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "だ～か～ら～！\nオレは[骨太/ほねぶと]なだけなのっ！！",
+    "french": "Je te diiis !\nJ'ai juste une solide ossature !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "…なぁ　<NAME_AKINORI_8>。",
+    "french": "… Dis, <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ？",
+    "french": "Quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "…[悪/わる]かったな。\nお[前/まえ]たちには　[大変/たいへん]な[苦労/くろう]をかけちまった…。",
+    "french": "… Désolé.\nOn vous a donné bien du mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "オレたちの[力/ちから]が\n[及/およ]ばなかったばっかりに…。",
+    "french": "Juste parce que notre force\nn'a pas suffi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]に　すまねぇと[思/おも]ってる。",
+    "french": "Je suis vraiment désolé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに][言/い]ってんだよ。",
+    "french": "Qu'est-ce que tu racontes ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[空天/くうてん]は　あんたの[大事/だいじ]なともだちなんだろ？\nなら　オレにとっても[大事/だいじ]なともだちだ。",
+    "french": "Ilyos, c'est ton ami précieux, non ?\nAlors c'est aussi un ami précieux pour moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　すげぇ[大変/たいへん]では\nあったけどさ…。",
+    "french": "Bon, c'était sacrément\ndur, mais bon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ともだちを[助/たす]けたことを\nあやまられても　[困/こま]るよ。",
+    "french": "Tu t'excuses d'avoir aidé un ami,\nça me met mal à l'aise.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "まったく…　かっこつけてんじゃねーよ。",
+    "french": "Franchement… arrête de jouer les gros durs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "へへっ。",
+    "french": "Hé hé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>。\nオレの[想/おも]い…　[託/たく]したぜ。",
+    "french": "<NAME_AKINORI_8>.\nJe te confie… mes sentiments.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏様/しゅかさま]を[守/まも]る[役目/やくめ]…。\nきっちりお[前/まえ]に[引/ひ]き[継/つ]いだからな！",
+    "french": "La mission de protéger dame Kaïa…\nje te la transmets pour de bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "おう！　まかせとけ！\n[男/おとこ]の[約束/やくそく]だ！",
+    "french": "Ouais ! Compte sur moi !\nC'est une promesse d'homme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "おかえり　<NAME_AKINORI_8>。",
+    "french": "Bon retour, <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "すごく　うれしそうな[顔/かお]してるけど\n[何/なに]かあったの？",
+    "french": "Tu as l'air super content,\nil s'est passé quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "まっ　ひとことで[言/い]えば\n[男/おとこ]の[友情/ゆうじょう]は　[熱/あつ]いってことさ…　フッ…。",
+    "french": "Bah, pour faire court,\nl'amitié entre hommes, c'est brûlant… hmph…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>。\nオレたちの[姫様/ひめさま]…　これからも[守/まも]っていこうぜ…？",
+    "french": "<NAME_TOUMA_888>.\nNotre princesse… on continue à la protéger, d'accord… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "さっ　[帰/かえ]ろっか。",
+    "french": "Allez, on rentre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "そうだね。",
+    "french": "Oui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　そりゃないだろう！",
+    "french": "Hé, hé, c'est pas sympa, ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "あんたとの[約束/やくそく]。\n[絶対/ぜったい]に[忘/わす]れないからな　[白秋/はくしゅう]。",
+    "french": "Notre promesse,\nje ne l'oublierai jamais, Ombrun.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_3200.cfg.bin",
+        45
+      ]
+    ]
+  }
+]

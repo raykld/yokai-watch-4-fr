@@ -1,0 +1,519 @@
+[
+  {
+    "source": "あいつは[消/き]えたか…。",
+    "french": "Il a disparu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "っていうか　その[姿/すがた]…\nいったい　どうなってるんだ！？",
+    "french": "Et d'abord, cette apparence…\nqu'est-ce qui se passe ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "すっげー！！\nなんか　ガッツ[仮面/かめん]のライバルみたいだな！",
+    "french": "Trop fort !!\nOn dirait le rival de Masque Courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フッ　これか？",
+    "french": "Hmph, ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "これは　ミカド[族/ぞく]とイザナ[族/ぞく]が[融合/ゆうごう]し\n[王/おう]をも[超/こ]えた[存在/そんざい]…　[闇/やみ]エンマだ！",
+    "french": "C'est la fusion du clan Mikado et du clan Izana,\nun être qui dépasse même les rois… Enma ténébreux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[闇/やみ]エンマ～！？\nそれってエンマなの！？　カイラ[様/さま]なの！？",
+    "french": "Enma ténébreux~ ?!\nC'est Enma ?! C'est le roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "エンマでもあり　カイラでもある。\nまぁ　そういう[細/こま]かいことは[気/き]にすんなって！",
+    "french": "C'est Enma, et c'est aussi Ananta.\nBah, ne vous occupez pas des détails !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "さて…と。",
+    "french": "Bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]かった…。\nお[前/まえ]たちまで　[巻/ま]き[込/こ]んでしまったな。",
+    "french": "Désolé…\nJe vous ai entraînés là-dedans, vous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　お[前/まえ]たち　なぜここに？",
+    "french": "Mais pourquoi êtes-vous ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]　カイラ[様/さま]が[元気/げんき]ないって\nフウくんとライちゃんが[心配/しんぱい]してて…",
+    "french": "Ces derniers temps, Démoni et Onirick s'inquiétaient\nde vous voir manquer d'entrain, roi Ananta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それで　[私/わたし]たち\nこっそり　カイラ[様/さま]のあとをつけてきたんです。",
+    "french": "Alors on vous a suivi\nen cachette, roi Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさんも　[気/き]にかけてましたよ。\n[何/なに]があったんですか？",
+    "french": "Owl aussi se faisait du souci.\nQu'est-ce qui s'est passé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[心配/しんぱい]かけてすまなかったな。",
+    "french": "Je vois… désolé de vous avoir inquiétés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]たちになら　[話/はな]してもいいだろう。",
+    "french": "… À vous, je peux bien le dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　[妖魔界/ようまかい]の[各地/かくち]をめぐり\nイザナ[族/ぞく]の[歴史/れきし]について　[調/しら]べていたのだ。",
+    "french": "Je parcourais le monde des Yo-kai\npour étudier l'histoire du clan Izana.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "イザナ[族/ぞく]…？",
+    "french": "Le clan Izana… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ああ　カイラの[一族/いちぞく]の[古/ふる]い[呼/よ]び[名/な]だな。",
+    "french": "Oui, c'est l'ancien nom de la famille d'Ananta.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "イザナ[族/ぞく]の[歴史/れきし]は[複雑/ふくざつ]でな…\n[宮殿/きゅうでん]にも　あまり[書物/しょもつ]が[残/のこ]されていない。",
+    "french": "L'histoire du clan Izana est compliquée…\nIl en reste peu d'écrits, même au palais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[王/おう]として[真実/しんじつ]を[知/し]るべく　[各地/かくち]で[文献/ぶんけん]を[調/しら]べていたら\nここにたどり[着/つ]いたというわけだ。",
+    "french": "Pour connaître la vérité en tant que roi, j'ai étudié des documents un peu partout,\net c'est comme ça que je suis arrivé ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "それで　ちょこちょこ[出/で]かけていたのね。",
+    "french": "C'est pour ça que vous sortiez de temps en temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　だが　イザナ[族/ぞく]は[長/なが]らく[虐/しいた]げられていた…\nその[中/なか]で　[非業/ひごう]の[死/し]を[遂/と]げた[者/もの]も[少/すく]なくない。",
+    "french": "Oui… mais le clan Izana a longtemps été opprimé…\nbeaucoup des siens ont connu une fin tragique.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "イザナ[族/ぞく]の[歴史/れきし]を[追/お]い　[過去/かこ]に[思/おも]いを[馳/は]せるうちに\n[亡霊/ぼうれい]たちに　[惑/まど]わされてしまったのかもしれん。",
+    "french": "En suivant l'histoire du clan Izana et en pensant au passé,\nje me suis peut-être laissé égarer par les spectres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[王/おう]として[情/なさ]けない…\nすまなかったな　お[前/まえ]たち。",
+    "french": "Pitoyable, pour un roi du monde des Yo-kai…\nDésolé, vous tous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "そんなことないよ　カイラ[様/さま]。\n[闇/やみ]を[振/ふ]りはらったのは　カイラ[様自身/さまじしん]だもん。",
+    "french": "Mais non, roi Ananta.\nC'est vous-même qui avez chassé les ténèbres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ああ　お[前/まえ]が　[自/みずか]らの[闇/やみ]を[制/せい]したからこそ…\n[新/あら]たな[力/ちから]を　[手/て]にすることができたんだ。",
+    "french": "Oui, c'est parce que tu as maîtrisé tes propres ténèbres…\nque tu as pu obtenir un nouveau pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "フン…。",
+    "french": "Hmph…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "なぁなぁ　それにしても\nさっきのイツキの[合体/がったい]　すっげーかっこよかった！",
+    "french": "Dis, dis, quand même,\nla fusion de Daniel tout à l'heure, c'était trop classe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "もっかい[見/み]せてくれよー！！",
+    "french": "Montre-la-nous encore~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "なっ　おいおい！\nそうカンタンに[言/い]うなって！",
+    "french": "Qu… hé, hé !\nNe demande pas ça si facilement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[別/べつ]によかろう　[減/へ]るモノでもないしな。",
+    "french": "Pourquoi pas, ça ne coûte rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]…　[案外/あんがい]ノリ[気/き]かよ。",
+    "french": "Toi… t'es plutôt partant, en fait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "だったら…　せっかくなら\nもっと[暴/あば]れられる[場所/ばしょ]でやろうぜ？",
+    "french": "Alors… tant qu'à faire,\nfaisons-le dans un endroit où on peut se défouler ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "フッ　よかろう！",
+    "french": "Hmph, soit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ああ　エンマ[武闘会/ぶとうかい]の[開催/かいさい]だ！",
+    "french": "Oui, ouvrons le tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃー！\nまた　あのイツキと[戦/たたか]えるんだな！？",
+    "french": "Ouais~ !\nOn va encore pouvoir affronter ce Daniel-là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ああ　オレたちは[CR2][閻魔宮殿/えんまきゅうでん][C]にいるから\n[挑戦/ちょうせん]したくなったら　いつでも[来/こ]いよ！",
+    "french": "Oui, on sera au [CR2]palais d'Enma[C],\nalors venez nous défier quand vous voudrez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[楽/たの]しみに[待/ま]ってるぜ　<NAME_SHIN_8888>！",
+    "french": "On vous attend avec impatience, <NAME_SHIN_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　オレたち[負/ま]けないからな！\n[待/ま]ってろよ　イツキ！",
+    "french": "Hé hé, on ne perdra pas !\nAttends-nous, Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0400.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "なんと～～～～ッ！！\nエンマ[様/さま]とカイラ[様/さま]が　[最強合体/さいきょうがったい]～～ッッ！？",
+    "french": "Ça alooors~~~~ !!\nLe seigneur Enma et le roi Ananta en fusion ultime~~ ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これぞまさしく　[王/おう]の[中/なか]の[王/おう]！\n[我/われ]らが　[闇/やみ]エンマ[様/さま]の[登場/とうじょう]だ～ッ！！",
+    "french": "C'est vraiment le roi des rois !\nVoici l'entrée de notre Enma ténébreux~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]たな　[妖怪探偵団/ようかいたんていだん]！！\nミカドとイザナの[王/おう]として　お[前/まえ]たちを[迎/むか]え[討/う]とう…！",
+    "french": "Vous voilà, détectives Yo-kai !!\nEn tant que roi des Mikado et des Izana, je vais vous affronter… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へへっ！\n[妖怪/ようかい]の[王様/おうさま]になったからって[負/ま]けないぞ　イツキ！",
+    "french": "Hé hé !\nMême devenu roi des Yo-kai, on ne va pas perdre, Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うん！\nオレたちの[力/ちから]　[見/み]せてあげるよ！",
+    "french": "Oui !\nOn va te montrer notre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[対/たい]するは　[数々/かずかず]の[武闘会/ぶとうかい]を[制覇/せいは]してきた[妖怪探偵団/ようかいたんていだん]！\nこちらも　[熱々/あつあつ]に[燃/も]えたぎっている～～ッ！！",
+    "french": "Face à lui, les détectives Yo-kai, vainqueurs de nombreux tournois !\nEux aussi sont tout feu tout flamme~~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]の[王/おう]　ＶＳ　[最強/さいきょう]ウォッチャーズ！\n[見逃/みのが]せない　[世紀/せいき]の[大決戦/だいけっせん]…　スタート～ッ！！",
+    "french": "Le roi le plus fort CONTRE les Watcheurs les plus forts !\nLe grand duel du siècle à ne pas manquer… c'est parti~ !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[行/い]くぞ！！\n[闇/やみ]をも[乗/の]り[越/こ]えた[王/おう]の[力/ちから]…　[見/み]せてやろう…！",
+    "french": "Allons-y !!\nLa force du roi qui a surmonté même les ténèbres… je vais vous la montrer… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_0500.cfg.bin",
+        7
+      ]
+    ]
+  }
+]

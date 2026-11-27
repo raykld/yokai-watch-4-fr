@@ -1,0 +1,106 @@
+# Menus — compétences de combat (anglais laissé par l'équipe)
+# 腕力 = Force ; 妖力 = Esprit ; 物理まもり = Défense ; 妖術まもり = Déf. magique ; すばやさ = Vitesse ; ＹＰ = PM
+# とりつき = envoûtement ; スイトール = Aspiration ; ひっさつゲージ = jauge d'Animaximum ; ぶっとばし = expulsion ; やるじゃん = « Bien joué »
+
+@!battle_skill_text
+103 En combat Blasters, les ennemis vaincus\nlaissent plus souvent tomber des objets.
+104 En combat Blasters, les ennemis vaincus\nlaissent plus souvent tomber des Orboss.
+105 En combat Blasters, les ennemis vaincus\nlaissent plus souvent tomber des âmes de tribu.
+108 Esprit ↑ pour tous les alliés
+110 Vitesse ↑ pour tous les alliés
+120 PV au max : Force et Esprit ↑
+121 PV au max : Défense et Déf. magique ↑
+123 PV au max : toutes les stats ↑
+124 Seul : toutes les stats ↑
+128 Fin de combat : toutes les stats ↓
+130 Après résurrection : toutes les stats ↑
+132 Plus on est attaqué, plus Force et Esprit ↑
+133 Plus on attaque, plus Force et Esprit ↑
+134 En danger : Force, Défense et Déf. magique ↑
+135 Seul : Force ↑
+137 À 1 PV : Force et Esprit ↑↑
+140 Envoûtements bénéfiques des alliés prolongés
+142 Envoûtements néfastes des alliés raccourcis
+156 Revient avec tous ses PV en cas de K.-O.
+157 Récupère des PV en ramassant un objet
+158 Récupère des PV en battant un ennemi
+160 Récupère des PV en se relâchant
+161 Soins reçus augmentés
+162 Effet des techniques d'absorption ↑
+163 Soins des techniques de soin ↑
+179 Dégâts de tous les éléments réduits
+180 Dégâts ↑ contre les ennemis autres que les boss
+181 Dégâts ↑ contre les ennemis affaiblis
+182 Dégâts des contre-attaques ↑
+189 Dégâts ↑ contre les ennemis Rancuniers
+190 Dégâts ↑ contre les ennemis Assaillants
+191 Dégâts ↑ contre les ennemis Protecteurs
+192 Dégâts ↑ contre les ennemis Bestiaux
+193 Dégâts ↑ contre les ennemis Inactifs
+194 Dégâts ↑ contre les ennemis Insouciants
+195 Dégâts ↑ contre les ennemis onis
+198 Dégâts ↑ contre les ennemis sous envoûtement néfaste
+201 Durée des techniques de garde prolongée
+216 Dégâts progressifs supplémentaires
+220 Effet des « Bien joué » ↑
+221 Effet des « Bien joué » reçus ↑
+222 Coup critique : jauge d'Animaximum ↑
+224 Purification de temps en temps
+237 Remplissage de la jauge d'Animaximum ↑
+250 Récupère des PM en esquivant
+253 Conversprit avec Fudo-Myou des mondes
+258 Dégâts ↑ contre les ennemis Milyos
+263 Taux d'expulsion ↑
+264 Expulsion : toutes les stats de tous ↑
+270 Seul : taux d'échec des ennemis ↑
+279 Esprit de tous toujours ↑ III
+280 Vitesse de tous toujours ↑ I
+281 Vitesse de tous toujours ↑ II
+282 Vitesse de tous toujours ↑ III
+289 Défense de tous toujours ↑ I
+290 Défense de tous toujours ↑ II
+295 Plus on attaque, plus l'attaque ↑ I
+296 Plus on attaque, plus l'attaque ↑ II
+297 Plus on attaque, plus l'attaque ↑ III
+301 Durée des envoûtements bénéfiques alliés ↑ I
+302 Durée des envoûtements bénéfiques alliés ↑ II
+308 Durée de ses envoûtements néfastes ↓ II
+318 Récupère des PM en subissant des dégâts III
+325 Plus on est proche de l'ennemi, plus les dégâts ↑ I
+326 Plus on est proche de l'ennemi, plus les dégâts ↑ II
+327 Plus on est proche de l'ennemi, plus les dégâts ↑ III
+328 Dégâts ↑ contre les ennemis sous envoûtement néfaste I
+329 Dégâts ↑ contre les ennemis sous envoûtement néfaste II
+330 Dégâts ↑ contre les ennemis sous envoûtement néfaste III
+419 Prend sa forme Great\net toutes ses stats augmentent.
+422 Se transforme en s'enveloppant de l'Esprit du vent\net gagne en puissance.
+423 Fait ressortir la forme ultime du Yo-kai\net gagne en puissance.
+424 Se transforme en Hyper Typ\npendant un moment.
+425 Éveille deux âmes cachées\net prend une puissance digne d'un yaksha.
+426 Fusionne les pouvoirs des clans Mikado et Izana\net prend une forme qui dépasse les ténèbres.
+517 Pendant l'Aspiration d'énergie Yo-kai,\ninflige quelques dégâts à l'ennemi.
+518 Pendant l'Aspiration d'énergie Yo-kai,\ninflige des dégâts moyens à l'ennemi.
+519 Pendant l'Aspiration d'énergie Yo-kai,\ninflige de gros dégâts à l'ennemi.
+520 Pendant l'Aspiration d'énergie Yo-kai,\nréduit la vitesse de déplacement et d'attaque de l'ennemi.
+521 Pendant l'Aspiration d'énergie Yo-kai,\nréduit fortement la vitesse de déplacement et d'attaque de l'ennemi.
+522 Pendant l'Aspiration d'énergie Yo-kai,\nréduit énormément la vitesse de déplacement et d'attaque de l'ennemi.
+523 Pendant l'Aspiration d'énergie Yo-kai,\nréduit la Force et l'Esprit de l'ennemi.
+524 Pendant l'Aspiration d'énergie Yo-kai,\nréduit fortement la Force et l'Esprit de l'ennemi.
+525 Pendant l'Aspiration d'énergie Yo-kai,\nréduit énormément la Force et l'Esprit de l'ennemi.
+526 Pendant l'Aspiration d'énergie Yo-kai,\nréduit la Défense et la Déf. magique de l'ennemi.
+527 Pendant l'Aspiration d'énergie Yo-kai,\nréduit fortement la Défense et la Déf. magique de l'ennemi.
+528 Pendant l'Aspiration d'énergie Yo-kai,\nréduit énormément la Défense et la Déf. magique de l'ennemi.
+529 Absorbe les attaques subies par l'ennemi aspiré\net récupère un peu de PV.
+531 Absorbe les attaques subies par l'ennemi aspiré\net récupère beaucoup de PV.
+532 Aspire l'énergie Yo-kai de jusqu'à 2 ennemis\nproches à la fois.
+533 Aspire l'énergie Yo-kai de jusqu'à 3 ennemis\nproches à la fois.
+535 Fait léviter l'ennemi aspiré\net l'immobilise un court moment.
+536 Fait léviter l'ennemi aspiré\net l'immobilise un moment.
+537 Fait léviter l'ennemi aspiré\net l'immobilise longtemps.
+697 Par le pouvoir de l'amour, restaure les PV de tous les alliés\net la jauge d'ascension des alliés évanouis.
+745 Par l'émotion, restaure les PV de tous les alliés\net la jauge d'ascension des alliés évanouis.
+838 Par une lumière sacrée, restaure les PV de tous les alliés\net la jauge d'ascension des alliés évanouis.
+1349 Cascade impitoyable
+1360 Griffe du renard
+1406 Art de la lévitation démoniaque
+1612 Ombre de la lame oni

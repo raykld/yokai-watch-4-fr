@@ -1,0 +1,1014 @@
+[
+  {
+    "source": "はぁ…　ここにも　あのひとは　いないみたいなの。\nいったい　どこに[行/い]っちゃったの。",
+    "french": "Pfff… Il n'est pas ici non plus.\nOù est-ce qu'il a bien pu aller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あのひとの　[矢/や]を[吹/ふ]く[姿/すがた]が　とってもステキだったの…。",
+    "french": "Il était si beau quand il soufflait ses flèches…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ん…　[矢/や]を[吹/ふ]くひと　ってどこかで…。",
+    "french": "Hm… Quelqu'un qui souffle des flèches,\nça me dit quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[矢/や]も…　どこかで[見/み]たことがあるような[形/かたち]だったね。",
+    "french": "Cette flèche aussi… J'ai l'impression\nd'avoir déjà vu cette forme quelque part.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あ　さっきの[矢/や]なの？　とってもめずらしいから\n[絶対/ぜったい]にあの[矢/や]は　あのひとのものなの！",
+    "french": "Ah, la flèche de tout à l'heure ? Elle est si rare\nqu'elle est forcément à lui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そうよ！　[考/かんが]えてみたら　この[羽/はね]だって！\nたしか　[耳/みみ]のあたりとかに[生/は]えていたような…。",
+    "french": "Mais oui ! Et en y repensant, cette plume !\nIl en avait près des oreilles, il me semble…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うん　[足跡/あしあと]のあった[小学校/しょうがっこう]だって\n[僕/ぼく]らが　[最初/さいしょ]におそわれた[場所/ばしょ]だった…！",
+    "french": "Oui, et l'école primaire où il y avait les empreintes,\nc'est là qu'on a été attaqués en premier… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　キュンシーの[探/さが]しているひとって…\nもしかして　フクロウ…　なの？",
+    "french": "Dis, Pâquerette, la personne que tu cherches…\nce ne serait pas… Owl ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なんで　[知/し]ってるのー？\nそうなの　フクロウ[様/さま]なの～！！",
+    "french": "Comment tu le sais ?\nOui, c'est maître Owl !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あの　お[札/ふだ]でかくれてるミステリアスなお[顔/かお]…\n[背中/せなか]にはえてる　フサフサでかわいい[羽/はね]…",
+    "french": "Son visage mystérieux caché derrière son talisman…\nSes jolies plumes toutes douces dans le dos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それになにより　[矢/や]を[吹/ふ]く　りりしいお[姿/すがた]が\nもう　とってもだいすきなの～！",
+    "french": "Et surtout, son allure fière quand il souffle ses flèches…\nJe l'aime tellement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ねぇねぇ　フクロウ[様/さま]と　お[知/し]りあいなら\n[今/いま]どこにいるかも　[知/し]ってるの！？",
+    "french": "Dites, dites, si vous connaissez maître Owl,\nvous savez où il est en ce moment ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あのね　キュンシー。\n[落/お]ち[着/つ]いて[聞/き]いてほしいんだけど　[実/じつ]は…",
+    "french": "Écoute, Pâquerette.\nGarde ton calme, mais en fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…っていうことが　あったの。",
+    "french": "… voilà ce qui s'est passé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "だから　フクロウは\n[今/いま]　カイラ[様/さま]のところで[保護/ほご]されているはず…。",
+    "french": "Donc Owl doit être en ce moment\nsous la protection de dame Ananta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ[様/さま]が　そんなに[辛/つら]い[目/め]にあってたなんて…\nあたし　ぜんぜん[知/し]らなかったの……！",
+    "french": "Maître Owl a vécu des choses aussi terribles…\nEt moi qui n'en savais rien du tout… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "でも　[大/おお]きな[怪物/かいぶつ]の[姿/すがた]から　[元/もと]には[戻/もど]れたし\nウォッチの[力/ちから]で　[傷/きず]もだいぶ[回復/かいふく]していたよ。",
+    "french": "Mais il a retrouvé sa forme normale après avoir été un monstre,\net le pouvoir de la Watch a bien soigné ses blessures.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ふふ　カイラ[様/さま]もついているもんね！\nだから　きっと[大丈夫/だいじょうぶ]だよ　キュンシー。",
+    "french": "Hi hi, et dame Ananta veille sur lui !\nAlors ça va aller, Pâquerette.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うっ　うん…\nみんな　ありがとうなの…！",
+    "french": "O… oui…\nMerci, vous tous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ[様/さま]だって　きっとがんばってるもの…\nいつまでも　めそめそしてちゃダメなの！",
+    "french": "Maître Owl doit faire de son mieux, lui aussi…\nJe ne dois pas pleurnicher éternellement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "これ　いっしょにさがしてくれたお[礼/れい]！\nみんなに　あげるの！",
+    "french": "Tenez, pour vous remercier de m'avoir aidée à chercher !\nC'est pour vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ[様/さま]がここにいないなら　[妖魔界/ようまかい]にもどるの！\nみんな　また[会/あ]おうねなの！",
+    "french": "Si maître Owl n'est pas ici, je rentre dans le monde des Yo-kai !\nÀ bientôt, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "キュンシー…\nいつか　フクロウさんに[会/あ]えるといいね。",
+    "french": "Pâquerette…\nJ'espère qu'elle reverra Owl un jour.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "そうだね。\nさて　これで<NAME_AKINORI_8>たちも[元/もと]に…",
+    "french": "Oui.\nBon, maintenant <NAME_AKINORI_8> et les autres vont redevenir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　<NAME_FUMI_8888>ちゃん…\n[振/ふ]りむいた　その[横顔/よこがお]も[天使/てんし]のようにかわいい…。",
+    "french": "Aaah, <NAME_FUMI_8888>…\nMême ton profil quand tu te retournes est celui d'un ange…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんの　やさしさあふれる[笑顔/えがお]…\nもう　[二十万年/にじゅうまんねん]にひとりの[美少女/びしょうじょ]だよ～！",
+    "french": "Le sourire plein de tendresse d'Iris…\nC'est la beauté d'une génération sur deux cent mille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "あらー…　[戻/もど]ってないわ…。",
+    "french": "Oh là là… Ils ne sont pas redevenus normaux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ふ～む　[他/ほか]の[被害者/ひがいしゃ]の[方/かた]は　[回復/かいふく]されたそうですが…\nなぜか　お[２人/ふたり]はまだ[戻/もど]っていないようですねぇ～。",
+    "french": "Hmmm, les autres victimes se sont rétablies, paraît-il…\nmais curieusement, ces deux-là, pas encore.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "まあ　<NAME_KETA_8888>きゅんにいたっては\nああなっているのは　いつものことでうぃっす。",
+    "french": "Enfin, pour <NAME_KETA_8888>,\nêtre dans cet état, c'est son quotidien, yo.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "んー…　ま　ほっといていっか！",
+    "french": "Bon… On n'a qu'à les laisser comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "これにて　[怪奇案件/かいきあんけん]は[解決/かいけつ]ね！",
+    "french": "Et voilà une affaire étrange résolue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "う…　はあ…　[胸/むね]が[苦/くる]しい…。",
+    "french": "Ugh… Haa… J'ai mal au cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　[大丈夫/だいじょうぶ]？？",
+    "french": "Hein ? Ça va ??",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いや…　だめだ…　[君/きみ]がかわいすぎて\n[胸/むね]のトキメキがおさまらないんだ…！",
+    "french": "Non… C'est fichu… Tu es trop mignonne,\nmon cœur n'arrête pas de s'emballer… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いつも　かわいいけど\n[今日/きょう]のかわいさは　まるで[天使/てんし]のようだよ！",
+    "french": "Tu es toujours mignonne,\nmais aujourd'hui, tu es un véritable ange !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ええ～っ？　ちょ　ちょっと…！\n[急/きゅう]にどうしちゃったの～！？",
+    "french": "Hein ? At… attends… !\nQu'est-ce qui te prend tout d'un coup ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "はあ…　かわいすぎて…\n[胸/むね]が…　[苦/くる]しい…。",
+    "french": "Haa… Tu es trop mignonne…\nMon cœur… me fait mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "どうして　[僕/ぼく]は[今/いま]まで[気/き]づかなかったんだろう…。\n[君/きみ]という　ステキな[女性/じょせい]の[存在/そんざい]に…！",
+    "french": "Comment ai-je pu ne pas le remarquer plus tôt…\nL'existence d'une femme aussi merveilleuse que toi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "え…　わ　わたしですか…！？\n[突然/とつぜん]　そんなこと[言/い]われても…！",
+    "french": "Hein… M… moi… ?!\nVous me dites ça si soudainement… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[胸/むね]のトキメキ…\n[完全/かんぜん]に　[君/きみ]に[一目/ひとめ]ぼれしてしまったんだ！",
+    "french": "Ce cœur qui s'emballe…\nJe suis complètement tombé amoureux de toi au premier regard !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "はあ…　[胸/むね]が…　[苦/くる]しい…。",
+    "french": "Haa… Mon cœur… me fait mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あなたたち…　[私/わたし]が[見/み]えるの…？",
+    "french": "Vous… Vous me voyez… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だめよ…　[今/いま]わたしの…",
+    "french": "Non… En ce moment, ne me…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[邪魔/じゃま]を…　しないで…っ！！<SEL0001/0/1>",
+    "french": "Ne me… dérangez pas… !!<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　そう…　いい[子/こ]ね。",
+    "french": "Hé hé… Voilà…\nC'est bien, tu es sage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そう…　わたしの[邪魔/じゃま]をするのね…。",
+    "french": "Je vois… Vous voulez me déranger…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ…　[容赦/ようしゃ]はしないわ…！",
+    "french": "Alors… Je ne vous ferai pas de cadeau… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いきなり[倒/たお]れちゃうなんて\nちょっと　コワイね…。",
+    "french": "Des gens qui s'effondrent d'un coup,\nça fait un peu peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっと　うすらぬらによると\n[CR][商店街/しょうてんがい][C]が[目撃場所/もくげきばしょ]みたいね！",
+    "french": "Euh, d'après les Enquêtes,\nils ont été vus dans le [CR]Quartier commerçant[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "プリコン[中/ちゅう]にもあったらしい。\nぜんぜん[気/き]づかなかったな…。",
+    "french": "Il paraît que c'est aussi arrivé pendant le concours Princesse.\nJe n'avais rien remarqué…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんの[笑顔/えがお]…\n[可憐/かれん]だ…っ！　はひ～ん！！",
+    "french": "Le sourire de <NAME_NATSUME_8>…\nQuelle grâce… ! Haaa !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そんな…！　\nミッチーもたおれるなんて…！",
+    "french": "Non… !\nTyp s'effondre aussi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ええ…　もしかして\nミッチーもとりつかれたの…？",
+    "french": "Hein…\nTyp est envoûté, lui aussi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "わあ～　あのお[兄/にい]さん…\nお[姉/ねえ]さんのことが[好/す]きなのね！",
+    "french": "Ouah, ce garçon…\nil est amoureux de cette fille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6825.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　やり[過/す]ぎだよ！\nぜ～ったい　[妖怪/ようかい]のせいだね！",
+    "french": "Mais quand même, il en fait trop !\nC'est foooorcément un Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6825.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　このあたりを\n[CR]サーチ[C]してみよう！",
+    "french": "Oui, faisons une [CR]recherche[C]\npar ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6825.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔/ようま]レーダーの[反応/はんのう]は\n[池/いけ]のほうみたいね…！",
+    "french": "Le Détecteur Yo-kai capte un signal\ndu côté de l'étang… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6825.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんが\nかわいすぎて…　[胸/むね]が…。",
+    "french": "<NAME_FUMI_8888> est\ntrop mignonne… Mon cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんまで！？\nはやく[何/なん]とかしなきゃ！",
+    "french": "Même <NAME_KETA_8888> ?!\nIl faut vite faire quelque chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どーせ<NAME_KETA_8888>は\nいつものことニャン…。",
+    "french": "De toute façon, pour <NAME_KETA_8888>,\nc'est comme d'habitude, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[足跡/あしあと]は…！！\nあのひとのモノなのー！",
+    "french": "Ces empreintes… !!\nCe sont les siennes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　ここにはいないの…。\n[次/つぎ]は　[CR][神社/じんじゃ][C]に[行/い]きたいの！",
+    "french": "Mais il n'est pas ici…\nEnsuite, je veux aller au [CR]sanctuaire[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ていうか　[誰/だれ]の[足跡/あしあと]かって\nわかっちゃうものなの…！？",
+    "french": "Attends, tu arrives à savoir\nà qui sont ces empreintes ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あのひとと[同/おな]じ[色/いろ]の[羽/はね]なの！\nでも　ここにもいないの…。",
+    "french": "Une plume de la même couleur que les siennes !\nMais il n'est pas ici non plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[CR][別/べつ]の[小学校/しょうがっこう][C]でも\nずっと[前/まえ]に　[目撃/もくげき]されたの！",
+    "french": "Ah oui, il a aussi été vu dans une [CR]autre école primaire[C],\nil y a très longtemps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[別/べつ]の[小学校/しょうがっこう]で　ずっと[前/まえ]に…？\nこの[時代/じだい]じゃないのかな？",
+    "french": "Dans une autre école primaire, il y a très longtemps… ?\nCe ne serait pas à une autre époque ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6850.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　それって\nオレの[小学校/しょうがっこう]じゃない？",
+    "french": "Ce ne serait pas\nmon école primaire, par hasard ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_6850.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　[犯人/はんにん]は　[夜/よる]になるとあらわれて\nお[菓子/かし]を[盗/ぬす]んでいくみたいだな。",
+    "french": "Apparemment, le coupable apparaît la nuit\net vole des bonbons.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "しかも　[声/こえ]だけは[聞/き]こえてくるのに\nそこには　だれもいない…　か。",
+    "french": "Et on entend des voix,\nmais il n'y a personne…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　お[菓子/かし]を[横取/よこど]りされた[子/こ]どもの[幽霊/ゆうれい]とか\nお[菓子/かし]を[丸/まる]のみしていく[怪物/かいぶつ]とかが　[犯人/はんにん]かもな！",
+    "french": "C'est peut-être le fantôme d'un enfant qui s'est fait piquer ses bonbons,\nou un monstre qui les avale tout ronds !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いやいやいや　[変/へん]でしょ！\nこれ　ぜったい[妖怪/ようかい]のしわざだよ！",
+    "french": "Non, non, non, c'est n'importe quoi !\nC'est forcément un coup de Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[駄菓子屋/だがしや]のおばあさん…\n[最近/さいきん]　[夜/よる]になると[話/はな]し[声/ごえ]が[聞/き]こえるって[言/い]ってたね。",
+    "french": "La vieille dame de la confiserie disait qu'elle entendait\ndes voix la nuit, ces derniers temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おかし　なくなると　ばばあ　こまる！\nジーたん　[犯人/はんにん]　つかまえる～！",
+    "french": "Plus de bonbons, mémé embêtée !\nJunyor attraper coupable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ぷううぅ～！",
+    "french": "Pouuuh !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そうだな。\nジュニアは　[駄菓子屋/だがしや]のおばあさんと[仲良/なかよ]しだもんな。",
+    "french": "C'est vrai.\nJunyor s'entend bien avec la dame de la confiserie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よし！　１８[時/じ]を[過/す]ぎて　[駄菓子屋/だがしや]が[閉/し]まったら\nもう[一度/いちど]　[行/い]ってみようぜ！",
+    "french": "Bon ! Après 18 h, quand la confiserie aura fermé,\non y retourne !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あの　もやもや…　なんだろう？",
+    "french": "Cette espèce de brume…\nqu'est-ce que c'est ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[赤/あか]いの　うまそうだな。",
+    "french": "Ce truc rouge a l'air bon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そうだな　うまそうだ。",
+    "french": "Ouais, il a l'air bon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べちゃおうぜ　いえーい！",
+    "french": "On le mange, youpi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "へへ！\nどうやら　[犯人/はんにん]で[間違/まちが]いなさそうだな…！",
+    "french": "Hé hé !\nPas de doute, ce sont eux les coupables… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おい　そこの[妖怪/ようかい]！\nお[菓子/かし]を[盗/ぬす]んでたのは　おまえらだな！",
+    "french": "Hé, vous, les Yo-kai !\nC'est vous qui voliez les bonbons !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "げっ　[見/み]つかったぞ！",
+    "french": "Zut, on est repérés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つかっちゃったのか？",
+    "french": "On est repérés ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]げるぞ　いえーい！",
+    "french": "On file, youpi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あっ　こら！\nみんな　[追/お]いかけるぞ！",
+    "french": "Ah, hé !\nTout le monde, on les poursuit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "よーし　[追/お]いつめたぞ…！\n[覚悟/かくご]しろ　[妖怪/ようかい]！",
+    "french": "Ça y est, on vous a coincés… !\nPréparez-vous, les Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[待/ま]って　<NAME_AKINORI_8>！\nなんか　[様子/ようす]が[変/へん]だ…！",
+    "french": "Attends, <NAME_AKINORI_8> !\nIl se passe un truc bizarre… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うわあぁ～！！",
+    "french": "Waaaaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おい　あれ…\nマグロドンじゃないか？",
+    "french": "Hé, ce ne serait pas…\nMegalothon ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうみたいだけど…\nなんか　[様子/ようす]がおかしくない！？",
+    "french": "On dirait bien…\nmais il n'a pas l'air dans son état normal !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うん…！\nとにかく　マグロドンを[落/お]ちつかせよう！",
+    "french": "Oui… !\nEn tout cas, il faut calmer Megalothon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_7200.cfg.bin",
+        15
+      ]
+    ]
+  }
+]

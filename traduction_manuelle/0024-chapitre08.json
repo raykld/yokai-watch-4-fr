@@ -1,0 +1,1245 @@
+[
+  {
+    "source": "あの　[酒呑/さかみ]くん…\nどこまで　ついてくるの？",
+    "french": "Euh, Sakami…\nTu vas me suivre jusqu'où ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]をおっしゃいます　[姫/ひめ]！\nあなたの[行/ゆ]く[先/さき]ならば　どこまででもお[供/とも]します！",
+    "french": "Que dites-vous là, princesse !\nPartout où vous irez, je vous suivrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だから　[私/わたし]は[姫/ひめ]なんかやらないってば！",
+    "french": "Je te dis que je ne veux pas être princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "それは[困/こま]ります　[姫/ひめ]。\nあなたこそ　[我/われ]ら[鬼族/おにぞく]の[希望/きぼう]なのですから。",
+    "french": "Voilà qui est fâcheux, princesse.\nVous êtes l'espoir de notre clan des onis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…どうして　そこまで[姫/ひめ]にこだわるの？",
+    "french": "… Pourquoi tu tiens autant à cette princesse ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…かつて[鬼族/おにぞく]は　[最強/さいきょう]の[王/おう]　[朱夏様/しゅかさま]のもとに\n[屈強/くっきょう]な[戦士/せんし]たちが[集/つど]い　[妖魔界/ようまかい]をおさめていました。",
+    "french": "… Autrefois, de valeureux guerriers du clan des onis se réunissaient\nautour de Kaïa, la reine suprême, et gouvernaient le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[突如/とつじょ]あらわれた[空亡/そらなき]により\n[多/おお]くの[戦士/せんし]が　[死/し]にゆきました。",
+    "french": "Mais Mavrilyos est soudain apparu,\net de nombreux guerriers ont péri.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]のせいで…！？",
+    "french": "À cause de Mavrilyos… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "はい。　そして[戦士/せんし]を[失/うしな]った[鬼族/おにぞく]は[没落/ぼつらく]し\n[妖魔界/ようまかい]の[支配権/しはいけん]は　[他/た]の[種族/しゅぞく]にうばわれたのです。",
+    "french": "Oui. Privé de ses guerriers, le clan des onis a décliné,\net le pouvoir sur le monde des Yo-kai lui a été arraché par d'autres tribus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]を[覚醒/かくせい]させ　[鬼族/おにぞく]が[再/ふたた]び[妖魔界/ようまかい]を[支配/しはい]する…\nそれが　[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]なのです。",
+    "french": "Éveiller la princesse et faire régner à nouveau les onis sur le monde des Yo-kai…\nVoilà le vœu le plus cher de notre clan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そうだったんだ…。",
+    "french": "Je vois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ですから　[姫/ひめ]！\nいっしょに[妖魔界/ようまかい]を[支配/しはい]しましょう！",
+    "french": "Alors, princesse !\nRégnons ensemble sur le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "う…　[事情/じじょう]はわかったけど\n[私/わたし]は　[覚醒/かくせい]も[支配/しはい]もしません！",
+    "french": "Ugh… Je comprends la situation,\nmais je ne m'éveillerai pas et je ne régnerai pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "とにかく！\nここからは　[私/わたし]はひとりで[帰/かえ]れるから。",
+    "french": "Bref ! À partir d'ici,\nje peux rentrer toute seule.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[姫/ひめ]…！\nずいぶんと　お[疲/つか]れのご[様子/ようす]ですので…。",
+    "french": "Mais, princesse… !\nVous avez l'air si fatiguée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "もうここまでで[大丈夫/だいじょうぶ]だってば。\nこれ「[姫/ひめ]」の[命令/めいれい]だから！　じゃあね！",
+    "french": "Ça va, tu peux t'arrêter là.\nC'est un ordre de la « princesse » ! Salut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "グ…グアア……。",
+    "french": "Grr… Graaah……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "メラアアアア……！",
+    "french": "Mérrraaaaah……!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ひっ　いやああああっ！",
+    "french": "Hii ! Non, aaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ど…　[洞潔先生/どうけつせんせい]…？",
+    "french": "P… Professeur Yoros… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "お[逃/に]げください…　[姫/ひめ]…！",
+    "french": "Fuyez… princesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ぐ…　ぐあああああ！",
+    "french": "Ngh… Graaaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "く…っ　しまった！　[洞潔/どうけつ]！！",
+    "french": "Ngh… Zut ! Yoros !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "うっ…　ぐ…　うあああっ！",
+    "french": "Ugh… Ngh… Aaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]…　お[前/まえ]…！",
+    "french": "Yoros… toi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ふふふ…　ふはははは！\n[気安/きやす]く[私/わたし]を[呼/よ]ぶな　[酒呑童子/しゅてんどうじ]よ。",
+    "french": "Hé hé hé… Hahahaha !\nNe m'appelle pas si familièrement, Sodartha.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]を[守/まも]ることもできず\n[人間/にんげん]たちから　[妖聖剣/ようせいけん]を[奪/うば]い[取/と]ることもできず…",
+    "french": "Incapable de protéger la princesse,\nincapable de prendre les épées sacrées aux humains…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "それでも　かつて　その[強/つよ]さと[残忍/ざんにん]さで\n[妖魔界/ようまかい]に[名/な]を[知/し]らしめた　あの[酒呑童子/しゅてんどうじ]か！",
+    "french": "Et c'est toi, le Sodartha dont la force et la cruauté\nfaisaient trembler tout le monde des Yo-kai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "なんだと！？",
+    "french": "Quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]を[覚醒/かくせい]させて　[妖魔界/ようまかい]を[支配/しはい]する…\nそれが　[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]…。",
+    "french": "Éveiller la princesse et régner sur le monde des Yo-kai…\nC'est le vœu le plus cher de notre clan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "その[使命/しめい]…　お[前/まえ]が[果/は]たせぬのなら…",
+    "french": "Si tu es incapable d'accomplir cette mission…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子/しゅてんどうじ]…　お[前/まえ]を…　[倒/たお]す！",
+    "french": "Sodartha… je vais… te vaincre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "くっ　[姫/ひめ]はお[守/まも]りせねば…！",
+    "french": "Ngh, je dois protéger la princesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "よかろう…　[来/こ]い　[洞潔/どうけつ]！",
+    "french": "Soit… Viens, Yoros !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1400.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "これほどの[力/ちから]をもつとは…。",
+    "french": "Avoir une telle puissance…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フ…　さすがだな　[酒呑童子/しゅてんどうじ]よ。",
+    "french": "Hé… Tu es impressionnant, Sodartha.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]が[相手/あいて]だからな。",
+    "french": "… C'est parce que c'est toi, mon adversaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "フン…　さぁ　とどめをさせ。",
+    "french": "Hmph… Vas-y, achève-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]は　[失/うしな]うには[惜/お]しい[手駒/てごま]だ。\nとりついた[空亡/そらなき]ウイルスさえ　[排除/はいじょ]できれば…",
+    "french": "Tu es un pion trop précieux pour que je te perde.\nSi seulement je pouvais éliminer le virus Mavrilyos qui te possède…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ぐはあああっ！",
+    "french": "Gwaaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それが　[覚悟/かくご]が[足/た]りぬということだ。",
+    "french": "Voilà ce que c'est, manquer de détermination.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ククク…　この[男/おとこ]は　もはや[手遅/ておく]れ。",
+    "french": "Hé hé hé… Cet homme est déjà perdu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[貴様/きさま]…　[空亡/そらなき]か…！？　よくも[洞潔/どうけつ]を…！！",
+    "french": "Toi… Tu es Mavrilyos… ?! Comment as-tu osé faire ça à Yoros… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が[憎/にく]いか？　いいぞ…　もっと[憎/にく]むがよい。",
+    "french": "Tu me hais ? Bien… Hais-moi encore plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[貴様/きさま]の[憎/にく]しみが　[強/つよ]ければ[強/つよ]いほど\n[私/わたし]がとりこむ[力/ちから]も　[大/おお]きくなるというもの…。",
+    "french": "Plus ta haine est forte,\nplus le pouvoir que j'absorbe est grand…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おのれ……っ！",
+    "french": "Maudit sois-tu……!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フハハ…　[憎/にく]しみに[呑/の]まれて　[消/き]え[去/さ]るがよい！",
+    "french": "Hahaha… Sois englouti par la haine et disparais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうすれば　[鬼姫/おにひめ]の[力/ちから]も\nさがしやすくなるというもの。",
+    "french": "Ainsi, il sera plus facile\nde trouver le pouvoir de la princesse oni.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]なぞに　あれほどの[力/ちから]を\n[使/つか]いこなせるわけもなかろう！",
+    "french": "Une créature comme toi ne pourrait jamais\nmaîtriser un tel pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "く…っ　[姫/ひめ]にだけは…　[手出/てだ]しさせんぞ…！",
+    "french": "Ngh… Je ne te laisserai pas toucher à la princesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "フン　その[体/からだ]で　[私/わたし]にかなうと[思/おも]っているのか？",
+    "french": "Hmph, tu crois pouvoir me vaincre dans cet état ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "む…　この[男/おとこ]…　まだ[意識/いしき]があるというのか…！",
+    "french": "Hm… Cet homme… est encore conscient… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ぐっ　うおおおおおっ！",
+    "french": "Ngh… Raaaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん…！　[洞潔先生/どうけつせんせい]…！！",
+    "french": "Sakami… ! Professeur Yoros… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ハッ　[洞潔/どうけつ]…！",
+    "french": "Ah, Yoros… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]…　[覚悟/かくご]を[決/き]めるのです……。",
+    "french": "Seigneur Sodartha… Vous devez vous décider……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]などに　[姫/ひめ]を[奪/うば]われてはなりません。",
+    "french": "Vous ne devez pas laisser Mavrilyos vous prendre la princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が　[抑/おさ]えているうちに\nこの[身/み]ごと　[空亡/そらなき]ウイルスを…！",
+    "french": "Pendant que je le retiens,\ndétruisez le virus Mavrilyos avec mon corps… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そんな…っ！",
+    "french": "Non… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "すまぬ…　[洞潔/どうけつ]……っ！",
+    "french": "Pardonne-moi… Yoros…… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ぐわあああああっ！",
+    "french": "Gwaaaaaah !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]…\n[無礼/ぶれい]な[言動/げんどう]の[数々/かずかず]…　お[許/ゆる]しください。",
+    "french": "Seigneur Sodartha…\nPardonnez-moi toutes mes insolences.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "わかっている…。",
+    "french": "Je sais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[目的/もくてき]のためなら　[部下/ぶか]の[命/いのち]など[切/き]り[捨/す]てる…\nそれが　[本来/ほんらい]のあなたのはずでしょう。",
+    "french": "Sacrifier la vie de ses subordonnés pour atteindre son but…\nC'est ce que vous êtes vraiment, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[主/あるじ]は…　[覚悟/かくご]を[決/き]めてくださった。",
+    "french": "Mon maître… a pris sa décision.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]を[鬼族/おにぞく]の[手/て]に[取/と]り[戻/もど]す…　そのために…。",
+    "french": "Reprendre le monde des Yo-kai pour le clan des onis… Pour cela…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]と…　そして[鬼族/おにぞく]の[未来/みらい]を…　どうか…。",
+    "french": "La princesse… et l'avenir du clan des onis… je vous en prie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ああ……。",
+    "french": "Oui……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "この[命/いのち]…\n[我/わ]が[主/あるじ]のためにささげられて…　[本/ほん]…[望/もう]…です…。",
+    "french": "Donner ma vie… pour mon maître…\nc'est… mon… vœu… le plus cher…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]…　お[前/まえ]の[想/おも]い　しかと[受/う]け[止/と]めた。",
+    "french": "Yoros… J'ai bien reçu ta volonté.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]…\nそして　お[前/まえ]の[仇/かたき]も　この[手/て]で[必/かなら]ず。",
+    "french": "Le vœu le plus cher de notre clan…\net ta vengeance, je les accomplirai de mes propres mains.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]…！　[貴様/きさま]だけは　[絶対/ぜったい]に[許/ゆる]さん！！",
+    "french": "Mavrilyos… ! Toi, je ne te pardonnerai jamais !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1550.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]を…　かばったせいで…。",
+    "french": "Parce qu'il… m'a protégée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔先生/どうけつせんせい]が…　[空亡/そらなき]に…。",
+    "french": "Le professeur Yoros… a été vaincu par Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん…\n[朱夏/しゅか]は　[鬼族最強/おにぞくさいきょう]の[妖怪/ようかい]だった　って[言/い]ってた…。",
+    "french": "Sakami… a dit que Kaïa\nétait le Yo-kai le plus fort du clan des onis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が[覚醒/かくせい]して　[朱夏/しゅか]の[力/ちから]を[使/つか]えるようになれば\nみんなを　[守/まも]れるかもしれないんだよね。",
+    "french": "Si je m'éveille et que je peux utiliser le pouvoir de Kaïa,\nje pourrai peut-être protéger tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも…　あのとき…\n[酒呑/さかみ]くんが　ケースケを[狙/ねら]ったとき…",
+    "french": "Mais… ce jour-là…\nquand Sakami s'en est pris à Nolan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　[自分/じぶん]が[何/なに]をしたのか　よくわからなかった。",
+    "french": "Je n'ai pas bien compris ce que j'avais fait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "もし　[完全/かんぜん]に[姫/ひめ]として[覚醒/かくせい]したとしたら…\n[私/わたし]の[力/ちから]で…　[何/なん]とかできるのかな。",
+    "french": "Si je m'éveille complètement en princesse…\nest-ce que mon pouvoir… pourra arranger les choses ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "でも　そのとき…\n[私/わたし]は[私/わたし]のままで　いられるの…？",
+    "french": "Mais à ce moment-là…\nest-ce que je resterai moi-même… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんや　<NAME_FUMI_8888>ちゃん…　",
+    "french": "<NAME_KETA_8888> et <NAME_FUMI_8888>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]のお[父/とう]さんとお[母/かあ]さんも\n[昔/むかし]は　いろんな[冒険/ぼうけん]をしてきたんだよね…？",
+    "french": "Mon père et ma mère aussi,\nils ont vécu plein d'aventures autrefois, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんたちだったら…\nこういうとき　どうしてたのかな。",
+    "french": "Papa et maman…\nqu'est-ce qu'ils auraient fait à ma place ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ん？　どうした　<NAME_NATSUME_8>？",
+    "french": "Hm ? Qu'est-ce qu'il y a, <NAME_NATSUME_8> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん…　ちょっとね。",
+    "french": "Oh… rien de spécial.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>　なにかあったの？\nちょっと[元気/げんき]ないんじゃない？",
+    "french": "<NAME_NATSUME_8>, il s'est passé quelque chose ?\nTu n'as pas l'air en forme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>…\nあんまり[無理/むり]しすぎないほうがいいよ。",
+    "french": "<NAME_NATSUME_8>…\nTu ne devrais pas trop te forcer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[無理/むり]しすぎると　つかれちゃうからな。",
+    "french": "Si tu te forces trop, tu vas t'épuiser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さん…　[今日/きょう]も[言/い]うことフツーだね…。",
+    "french": "Papa… Tu dis toujours des trucs banals…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…ねえ　お[父/とう]さん。",
+    "french": "… Dis, papa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もし　[私/わたし]にしかできなくて\nでも　[全然/ぜんぜん]フツーじゃないことがあったとしたら…",
+    "french": "S'il y avait quelque chose que je suis la seule à pouvoir faire,\nmais qui n'a vraiment rien de normal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　どうしたらいいと[思/おも]う？",
+    "french": "Qu'est-ce que je devrais faire, à ton avis ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うーん　そうだなぁ。",
+    "french": "Hmm, voyons voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>が　[本当/ほんとう]にやりたいことなら\nやってみれば　いいんじゃないかな。",
+    "french": "Si c'est ce que tu veux vraiment faire, <NAME_NATSUME_8>,\nalors tu devrais essayer, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "たとえ　[全然/ぜんぜん]フツーじゃないことでもさ。",
+    "french": "Même si ça n'a rien de normal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ええ。　それが　どんなことだったとしても\n<NAME_NATSUME_8>が[決/き]めたことなら…",
+    "french": "Oui. Quoi que ce soit,\nsi c'est toi qui l'as décidé, <NAME_NATSUME_8>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "パパも　ママも　ケースケも\nみんな　<NAME_NATSUME_8>を[応援/おうえん]するからね。",
+    "french": "Papa, maman, Nolan…\non te soutiendra tous, <NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さん…　お[母/かあ]さん…。",
+    "french": "Papa… Maman…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんも　[昔/むかし]はいろいろやったもんだな～！",
+    "french": "Moi aussi, j'en ai fait des trucs, dans le temps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あっちこっち　ともだちと[冒険/ぼうけん]したり\n[秘密基地/ひみつきち]をつくったり…　[懐/なつ]かしいなぁ。",
+    "french": "Je partais à l'aventure un peu partout avec mes amis,\non construisait des cabanes secrètes… Que de souvenirs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[本当/ほんとう]に[懐/なつ]かしいわね。\nいろんなことが　あったなぁ…。",
+    "french": "Hi hi, oui, que de souvenirs.\nIl s'en est passé, des choses…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いろんなことって　たとえば？",
+    "french": "Hein ? Quel genre de choses ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それは　ヒミツよ♥",
+    "french": "Ça, c'est un secret ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんたちが　[子/こ]どもの[頃/ころ]は\nよく[変/か]わったことが[起/お]きてたもんだなぁ。",
+    "french": "Quand on était petits,\nil se passait souvent des choses étranges.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "…たしかに\n<NAME_KETA_8888>をみてるとそうかもね。",
+    "french": "… C'est vrai que quand on te voit,\n<NAME_KETA_8888>, ça ne m'étonne pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ん？　ケースケ　[今/いま]なんか[言/い]ったか？",
+    "french": "Hm ? Nolan, tu as dit quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "いやー　なんでもないよ！\nあははは…。",
+    "french": "Non, non, rien !\nHahaha…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さん　お[母/かあ]さん　ありがとう。\nやっぱり[２人/ふたり]に[聞/き]いてみてよかった！",
+    "french": "Papa, maman, merci.\nJ'ai bien fait de vous en parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1700.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が　[本当/ほんとう]にやりたいこと…　か。",
+    "french": "Ce que je veux vraiment faire… hein.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1750.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が[覚醒/かくせい]すれば　もうだれも[傷/きず]つかずにすむの…？",
+    "french": "Si je m'éveille, plus personne ne sera blessé… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1750.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]と…　[妖魔界/ようまかい]を[守/まも]れるのなら…",
+    "french": "Si je peux protéger le monde des humains… et le monde des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1750.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]は…　わらわが[守/まも]る…。",
+    "french": "Le monde des Yo-kai… c'est moi qui le protégerai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1750.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のは…！",
+    "french": "C'était quoi… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1750.cfg.bin",
+        4
+      ]
+    ]
+  }
+]

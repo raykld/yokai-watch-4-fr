@@ -1,0 +1,1971 @@
+[
+  {
+    "source": "なにから[食/た]べようか　[迷/まよ]っちゃう～\nここにしかないスイーツも　[多/おお]いもの。",
+    "french": "Je ne sais pas par quoi commencer !\nIl y a plein de desserts qu'on ne trouve qu'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "スイーツ[好/す]きとして　いろいろ[食/た]べ[歩/ある]いたけれど\n[結局/けっきょく]　コンビニで[売/う]ってるアイスに[落/お]ち[着/つ]くのよね…。",
+    "french": "En tant que fan de desserts, j'ai tout goûté,\nmais au final, je reviens toujours aux glaces de la supérette…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]は「スイーツ[好/す]きの[聖地/せいち]」さ。\n…[僕/ぼく]らが[勝手/かって]に　そう[呼/よ]んでいるだけだけどね。",
+    "french": "Le Quartier d'Excellence, c'est « la terre sainte des fans de desserts ».\n… Enfin, c'est nous qui l'appelons comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ペンギン[堂/どう]の[CG2]スペシャルサンデー[C]を\n[一度/いちど]は[食/た]べないと　スイーツ[好/す]きを[名乗/なの]れないな。",
+    "french": "Sans avoir goûté le [CG2]sundae spécial[C] de Pingouin & Co,\non ne peut pas se dire fan de desserts.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[夏休/なつやす]み[中/ちゅう]も[塾/じゅく]に[行/い]くって　[大変/たいへん]だよなぁ…。\nでもがんばって　[周/まわ]りと[差/さ]をつけないとな！",
+    "french": "Aller aux cours du soir même en vacances, c'est dur…\nMais il faut s'accrocher pour se démarquer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[塾/じゅく]のテストで　いい[結果/けっか]がでたんだよ。\nこの[調子/ちょうし]でがんばれば　[合格/ごうかく]まちがいなしだ。",
+    "french": "J'ai eu de bons résultats à l'examen des cours du soir.\nSi je continue comme ça, je suis sûr d'être reçu.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[勉強/べんきょう]につかれたら　やっぱり[甘/あま]いものよね。\n[商店街/しょうてんがい]は　ゆうわくが[多/おお]くて[迷/まよ]っちゃう。",
+    "french": "Quand on est fatigué de réviser, rien ne vaut le sucré.\nLe quartier commerçant regorge de tentations, je ne sais pas quoi choisir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[受験勉強/じゅけんべんきょう]もだいじだけど\nずっとこうして　おしゃべりしていたいよ～…。",
+    "french": "Les révisions pour l'examen, c'est important,\nmais je voudrais papoter comme ça pour toujours…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "この[商店街/しょうてんがい]にも　スイーツショップが[増/ふ]えたなぁ！\n[甘/あま]い[香/かお]りのおかげで　[幸/しあわ]せな[気分/きぶん]になっちゃうな。",
+    "french": "Il y a de plus en plus de pâtisseries dans ce quartier !\nRien que l'odeur sucrée me rend heureux.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]は[参/まい]っちゃうぜ。\nお[客/きゃく]さんも　いつもより[少/すく]ないな。",
+    "french": "Les jours de pluie, quelle galère.\nIl y a moins de clients que d'habitude.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]の[商店街/しょうてんがい]も　おもむきがあるけれど…\nそろそろ　おうちに[帰/かえ]った[方/ほう]がいいんじゃないか？",
+    "french": "Le quartier commerçant la nuit a du charme…\nmais tu ferais mieux de rentrer chez toi, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "この[間/あいだ]は『プリンセス★コンテスト』があったから\n[次/つぎ]やるなら『プリンス★コンテスト』だな！",
+    "french": "L'autre jour, il y a eu le « Concours Princesse »,\nla prochaine fois, ce sera le « Concours Prince » !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "こんなに[暑/あつ]い[夜/よる]には\n[冷/つめ]たいアイスが[食/た]べたくなっちゃうなぁ！",
+    "french": "Par une nuit aussi chaude,\nj'ai envie d'une glace bien froide !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ここのドーナツ　ほんとヤミツキになっちゃうよ。\n[毎日/まいにち]　[食/た]べちゃうから　[体重/たいじゅう]が[心配/しんぱい]だな…。",
+    "french": "Les donuts d'ici, on devient vite accro.\nJ'en mange tous les jours, mon poids m'inquiète…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "クレーンゲームって　うまく[取/と]れたら\nお[店/みせ]で[買/か]うより　[安/やす]くつくよなぁ…？",
+    "french": "Les jeux de grue, si on réussit à attraper le lot,\nça revient moins cher qu'en magasin, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "この[店/みせ]の[CG2]エンジェルリング[C]に[夢中/むちゅう]なんだ。\nおかげで　[体重/たいじゅう]が[増/ふ]えちゃったよ…。",
+    "french": "Je suis fou des [CG2]Anges beignets[C] de cette boutique.\nDu coup, j'ai pris du poids…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[昼間/ひるま]はちびっこ[達/たち]が　クレーンゲームを[遊/あそ]ぶからね。\n[大人/おとな]はこうして　[夜/よる]にチャレンジするのさ。",
+    "french": "La journée, ce sont les petits qui jouent aux jeux de grue.\nLes adultes, eux, tentent leur chance la nuit.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[新/あたら]しいシューティングゲームが[入/はい]ったってさ。\n[夏休/なつやす]みのあいだに　クリアしたいな。",
+    "french": "Il paraît qu'un nouveau jeu de tir est arrivé.\nJ'aimerais le finir pendant les vacances.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[新作/しんさく]シューティングゲーム　やっとクリアできたよ。\n[学校/がっこう]がはじまったら　みんなに[自慢/じまん]するんだ。",
+    "french": "J'ai enfin fini le nouveau jeu de tir.\nÀ la rentrée, je vais m'en vanter devant tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "だれが[一番/いちばん]　いいスコアだせるか\n[競争/きょうそう]するぜ！",
+    "french": "On fait la course à celui\nqui fait le meilleur score !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "なかなかゲームで　ハイスコアが[出/で]ないんだよな…\nいっつもギリギリのクリアになっちまう。",
+    "french": "J'arrive pas à faire un record au jeu…\nJe finis toujours de justesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おこづかい　いっぱいあるから\nゲーセンで　[遊/あそ]びほうだいだぜ！",
+    "french": "J'ai plein d'argent de poche,\nalors je joue autant que je veux à la salle d'arcade !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[今月/こんげつ]のおこづかい　もうぜんぜん[残/のこ]ってないよ！\nオレ　[見/み]てるだけでいい？",
+    "french": "Il me reste plus du tout d'argent de poche ce mois-ci !\nJe peux juste regarder ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]は　ボクの[庭/にわ]みたいなものさ！\nここで[評判/ひょうばん]のスイーツも　ぜんぶ[食/た]べたことがあるぜ！",
+    "french": "Le Quartier d'Excellence, c'est mon jardin !\nJ'ai goûté tous les desserts réputés d'ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]は　ボクの[庭/にわ]みたいなものさ！\nここで[評判/ひょうばん]のグルメも　ぜんぶ[食/た]べたことがあるぜ！",
+    "french": "Le Quartier d'Excellence, c'est mon jardin !\nJ'ai goûté tous les plats réputés d'ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "もちろん『[ｙｕｍｍｙ’ｓ/ヤミーズ]』の[CG2]シャトーブリアン[C]もだ！\nなんたって　ボクのパパはお[金持/かねも]ちだからな！",
+    "french": "Évidemment, même le [CG2]châteaubriand[C] de « yummy's » !\nAprès tout, mon papa est riche !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "どれにするか　お[店/みせ]の[中/なか]で[決/き]めたいわ。\nほら　[外/そと]は[暑/あつ]いし…。",
+    "french": "Je veux choisir à l'intérieur de la boutique.\nTu vois, il fait chaud dehors…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ランチメニューも　[安/やす]くていいけど\n[季節限定/きせつげんてい]メニューも　おいしそうね。",
+    "french": "Le menu du midi n'est pas cher,\nmais le menu de saison a l'air délicieux aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "どれがいいかなぁ～？\nひとつに　きめられないなぁ～。",
+    "french": "Lequel je prends ?\nJe n'arrive pas à me décider.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "おかーさん　まだきまらないみたい。\nはやく[中/なか]に　はいりたいな～。",
+    "french": "Maman n'a pas l'air d'avoir choisi.\nJe veux vite rentrer à l'intérieur.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "いや～　[取/と]れる[気/き]しないわ～\nでも　あのぬいぐるみが[欲/ほ]しいんだよね～。",
+    "french": "Pff, je sens que je ne vais jamais l'attraper…\nMais je veux trop cette peluche.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "どうしてあのぬいぐるみ　クレーンゲーム[限定/げんてい]なの～！\nふつうに[売/う]ってくれれば　[買/か]うのに～！",
+    "french": "Pourquoi cette peluche est réservée au jeu de grue !\nS'ils la vendaient normalement, je l'achèterais !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[店員/てんいん]さん　[呼/よ]んでみようかな。\n[取/と]りやすくしてくれるって[聞/き]いたんだよね。",
+    "french": "Je vais peut-être appeler un employé.\nIl paraît qu'ils la placent mieux pour qu'on l'attrape.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]ってば　この[夏/なつ]の[間/あいだ]\nクレーンゲームに　いくら[使/つか]ったんだろ？",
+    "french": "Combien j'ai dépensé dans les jeux de grue\ncet été, moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "あのすみっこを[狙/ねら]えば　[絶対/ぜったい]に[取/と]れる！\n[僕/ぼく]の[計算/けいさん]が　[正/ただ]しければね…！",
+    "french": "Si je vise ce coin-là, je l'aurai à coup sûr !\nSi mes calculs sont justes… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[何度/なんど]　チャレンジしても　[失敗/しっぱい]してしまうなぁ。\n[僕/ぼく]の[計算/けいさん]は　カンペキなはずなのに！",
+    "french": "J'ai beau réessayer, j'échoue à chaque fois.\nPourtant, mes calculs sont parfaits !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ボーリングで　[思/おも]いっきりボールを[投/な]げるか\nカラオケで　[思/おも]いっきり[声/こえ]を[出/だ]すか…　[迷/まよ]うな。",
+    "french": "Lancer la boule à fond au bowling\nou chanter à fond au karaoké… J'hésite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[昼/ひる]はボーリングで　[夜/よる]はカラオケ。\n[涼/すず]しい[室内/しつない]で[遊/あそ]びまくる…　[我/われ]ながら[最高/さいこう]のプランだ。",
+    "french": "Bowling le jour, karaoké le soir.\nS'amuser à fond au frais… quel plan génial.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "[商店街/しょうてんがい]は　いつ[来/き]てもピカピカしてていいわねぇ。\nおばあちゃん　[気分/きぶん]があがっちゃうわ。",
+    "french": "Le quartier commerçant brille toujours, c'est agréable.\nMamie se sent toute guillerette.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "わたしね　[夜/よる]の[商店街/しょうてんがい]がだいすきなのよ。\nここに[来/く]ると　[眠気/ねむけ]なんてふっとんじゃうわ。",
+    "french": "J'adore le quartier commerçant la nuit.\nQuand je viens ici, je n'ai plus du tout sommeil.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "そこのヨロズマートで[売/う]ってる　[CG2]バーガーおにぎり[C]…\n[寝/ね]る[前/まえ]にも　つい[食/た]べちゃうのよね…。",
+    "french": "Les [CG2]onigiri burger[C] de Tout pour Tous, juste là…\nj'en mange même avant de dormir…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]も　お[客/きゃく]さんが[多/おお]かったわ～！\n[夏休/なつやす]み[期間/きかん]は　ほんとうに[働/はたら]きがいがあるわね…！",
+    "french": "Il y a encore eu plein de clients aujourd'hui !\nPendant les vacances, c'est vraiment gratifiant !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテストねぇ。\nおもしろそうなことやってるじゃん。",
+    "french": "Un Concours Princesse, hein.\nIls font des trucs marrants, dis donc.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "オレ…　[決/き]めた！！\n[姫乃/ひめの]アヤメちゃんを　[応援/おうえん]する！",
+    "french": "J'ai… décidé !!\nJe soutiens Iris Hime !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[地元/じもと]のこと　ステキな[街/まち]って[言/い]ってくれたの\nすっげー　うれしかったんだよな～！",
+    "french": "Qu'elle dise que notre ville est jolie,\nça m'a fait trop plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[商店街/しょうてんがい]に　[買/か]い[物/もの]に[来/き]ただけだったんだけど…\nプリ★コンってやつが　[気/き]になっちゃってさ～。",
+    "french": "Je venais juste faire des courses dans le quartier…\nmais ce Pri★Con m'intrigue.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメちゃん　[引/ひ]っ[越/こ]してきたばかりらしいし\n[歓迎/かんげい]の[気持/きも]ちをこめて　あの[子/こ]に[投票/とうひょう]するよ！",
+    "french": "Iris Hime vient d'emménager, paraît-il,\nalors je vote pour elle pour lui souhaiter la bienvenue !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[自己/じこ]アピールで　いいこと[言/い]ってくれてたしさ\n[優勝/ゆうしょう]して　よろこんでくれるといいな…！",
+    "french": "Elle a dit de belles choses pour se présenter,\nj'espère qu'elle gagnera et qu'elle sera contente… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "ともだちがでるから　[応援/おうえん]にきたの。\nぜったいに[優勝/ゆうしょう]してほしいわね！",
+    "french": "Une amie participe, alors je suis venue l'encourager.\nJ'espère vraiment qu'elle va gagner !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[清/きよ]き[一票/いっぴょう]で\nともだちを　[優勝/ゆうしょう]に[導/みちび]いてみせるわ。",
+    "french": "Avec mon vote, je mènerai\nmon amie à la victoire.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "そろそろ　はじまるかな？\nわくわくしてきた！",
+    "french": "Ça va bientôt commencer ?\nJe suis tout excitée !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "あのステージの[上/うえ]にのるの\n[楽/たの]しそうでいいな！",
+    "french": "Monter sur cette scène,\nça a l'air trop chouette !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "わたしの　お[姉/ねえ]ちゃんがでるんだ！\nわたしも　でたかったな～！",
+    "french": "Ma grande sœur participe !\nMoi aussi, je voulais participer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "わたしも　でたかったな～！\n[帰/かえ]ったら　ママにきいてみよっかな～！",
+    "french": "Moi aussi, je voulais participer !\nEn rentrant, je vais demander à maman !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "へ～っ　こんなイベントやってたんですね！\nこういうの　[盛/も]り[上/あ]げたくなりますよね！",
+    "french": "Tiens, il y a ce genre d'événement !\nÇa donne envie de mettre l'ambiance !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "[先輩/せんぱい]が[参加/さんか]してたなんて　おどろきましたね…！\nもちろん　ボクは[先輩/せんぱい]に[投票/とうひょう]しますよ！",
+    "french": "Je n'en reviens pas que ma senpai participe… !\nBien sûr, je vote pour elle !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテストだってさ！\nせっかくだし　[投票/とうひょう]してみようかな。",
+    "french": "Un Concours Princesse !\nTant qu'à faire, je vais voter.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "いや～　[仕事仲間/しごとなかま]が[参加/さんか]していたとは…！\nまったく[知/し]らなかったね！　やるなぁ…！",
+    "french": "Ça alors, une collègue participait… !\nJe n'en savais rien ! Bravo à elle… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "オレの[彼女/かのじょ]が　エントリーしてるんだ。\nこれも　[南/みなみ]の[島/しま]のリゾート[行/い]きチケットのため！",
+    "french": "Ma copine est inscrite.\nTout ça pour les billets pour une île tropicale !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "ふふ…　やっぱりオレの[彼女/かのじょ]はかわいい！\n[優勝/ゆうしょう]したら　リゾートでプロポーズするんだ…！",
+    "french": "Hé hé… Ma copine est trop mignonne !\nSi elle gagne, je la demande en mariage là-bas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "わしの[娘/むすめ]が　このイベントに[出/で]るみたいでな…\n[娘/むすめ]にはナイショで　[応援/おうえん]しにきたんじゃ…！",
+    "french": "Ma fille participe à cet événement…\nJe suis venu l'encourager en cachette… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "どの[子/こ]も[良/よ]かったが…　ワシの[娘/むすめ]が[一番/いちばん]じゃ！\n[一票/いっぴょう]しか[入/い]れられないのが　もどかしい…っ！",
+    "french": "Elles étaient toutes bien… mais ma fille est la meilleure !\nQuel dommage de ne pouvoir voter qu'une fois… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "わたし　かわいいものが[大好/だいす]きなのよ…っ！\nプリンセス★コンテスト…　[楽/たの]しみすぎるっ！",
+    "french": "J'adore tout ce qui est mignon… !\nLe Concours Princesse… j'ai trop hâte !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "ああ…っ　キラキラしていて[最高/さいこう]だったわ…！\nわたしにとっては　みんながプリンセスよ…！",
+    "french": "Ahhh… C'était si brillant, c'était génial… !\nPour moi, elles sont toutes des princesses… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "ボクの[好/す]きな[人/ひと]が　エントリーしてるんだ…。\nあの[人/ひと]の[良/よ]さに　みんな[気付/きづ]いちゃうね…！",
+    "french": "La personne que j'aime est inscrite…\nTout le monde va voir à quel point elle est formidable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "ボクの[好/す]きな[人/ひと]は　[笑顔/えがお]がステキなんだ…！\n[投票/とうひょう]するからね…　ドーナツ[屋/や]のお[姉/ねえ]さん…！",
+    "french": "La personne que j'aime a un sourire magnifique… !\nJe vote pour toi… la vendeuse de donuts… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテストか…　ボクには[関係/かんけい]ないね。\nだって　アニメのキャラ[以外/いがい]キョーミないし。",
+    "french": "Le Concours Princesse… ça ne me concerne pas.\nÀ part les personnages d'anime, rien ne m'intéresse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "まあでも…　ちょっとだけ[見/み]ていくよ…。\nべつに　[気/き]になってるわけじゃないけどね…！",
+    "french": "Bon, mais… je vais regarder un tout petit peu…\nC'est pas que ça m'intrigue, hein… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "アニメのキャラ[以外/いがい]　キョーミなかったけど…\n[現実/げんじつ]の[子/こ]も　けっこうステキかも…！！",
+    "french": "À part les personnages d'anime, rien ne m'intéressait…\nmais les vraies filles, c'est pas mal non plus… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテスト　きてよかった…！\n[本命/ほんめい]は　やっぱりアニメのキャラだけど…！",
+    "french": "J'ai bien fait de venir au Concours Princesse… !\nMais ma préférée reste un personnage d'anime… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_mob_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　モグモグバーガーって\n[商店街/しょうてんがい]のお[店/みせ]じゃないんだよね…。",
+    "french": "Au fait, Miam Burger,\nce n'est pas une boutique du quartier commerçant…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　[商店街/しょうてんがい]への[進出/しんしゅつ]を[計画/けいかく]してるのかな？\n…[考/かんが]えすぎかもだけど。",
+    "french": "Ils prévoient peut-être de s'installer dans le quartier ?\n… Je me fais peut-être des idées.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みんな　いい[気分転換/きぶんてんかん]になったみたいだね。\n[今日/きょう]は[本当/ほんとう]に　[楽/たの]しく[過/す]ごせてよかったよ。",
+    "french": "On dirait que ça a changé les idées à tout le monde.\nJe suis content qu'on ait passé une si bonne journée.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]か…。\nでも　[洞潔先生/どうけつせんせい][以外/いがい]に[誰/だれ]もいないみたいだ。",
+    "french": "Le Quartier d'Excellence…\nMais il n'y a personne d'autre que M. Yoros.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ステージから　みんなの[顔/かお]が[見/み]えたから\nちょっと　[心強/こころづよ]かったよ。",
+    "french": "De la scène, je voyais vos visages,\nça m'a un peu rassurée.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんと　<NAME_AKINORI_8>は\nなんか　デレデレしてたわね…。",
+    "french": "<NAME_KETA_8888> et <NAME_AKINORI_8>\navaient l'air complètement gagas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとはずかしかったけど　[意外/いがい]と[楽/たの]しかったかな。\n…ミッチーに[感謝/かんしゃ]とか　しないけど。",
+    "french": "C'était un peu gênant, mais finalement assez amusant.\n… Ça ne veut pas dire que je remercie Typ.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[投票/とうひょう]してくれたお[礼/れい]に　いいものあげちゃう！\nありがとね　<NAME_KETA_8888>くん。",
+    "french": "Pour te remercier d'avoir voté, je te donne un truc sympa !\nMerci, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　<NAME_NATSUME_8>さん！",
+    "french": "Merci, <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "さーて　プリ★コンも[終/お]わったし\nもうちょっと[遊/あそ]んでいこっか♪",
+    "french": "Bon, le Pri★Con est terminé,\non s'amuse encore un peu ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あ～　[楽/たの]しかった！\n<NAME_KETA_8888>くんも　[応援/おうえん]ありがとねっ。",
+    "french": "Ah, c'était trop bien !\nMerci de m'avoir encouragée, <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あれは　プリ★コンのステージ…。\nトビラを[通/とお]って　[過去/かこ]に[戻/もど]ったの…？",
+    "french": "C'est la scène du Pri★Con…\nOn est revenus dans le passé en passant la Porte… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ヒメアヤさんに　もっと[投票/とうひょう]したいぜ～！\nくう～っ　どうして[一人/ひとり][一票/いっぴょう]なんだっ！",
+    "french": "Je voudrais voter encore plus pour Hime-Iris !\nArgh, pourquoi une seule voix par personne !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "オレの[気持/きも]ちは　[一票/いっぴょう]なんかじゃ[収/おさ]まらないよ！\n[百票/ひゃっぴょう]くらい　[入/い]れたいね！！",
+    "french": "Mes sentiments ne tiennent pas dans un seul vote !\nJ'en mettrais bien cent !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いや～　お[前/まえ]もアヤメさんを[選/えら]んだかぁ！\n[見/み]る[目/め]あるじゃん　<NAME_KETA_8888>！！",
+    "french": "Ha ha, toi aussi, tu as choisi Iris !\nT'as l'œil, <NAME_KETA_8888> !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　[友情/ゆうじょう]の[証/あかし]に　いいモンやるよ！！",
+    "french": "Hé hé, en gage d'amitié, je te donne un truc sympa !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　<NAME_AKINORI_8>！",
+    "french": "Merci, <NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンも[終/お]わったことだし\nこのへんで　もうちょっと[遊/あそ]んでいこうぜ～！",
+    "french": "Le Pri★Con est fini,\non s'amuse encore un peu par ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ヒメアヤさん　やっぱりプリンセスになったぜ。\n<NAME_KETA_8888>　お[前/まえ]が[投票/とうひょう]しなくても　な…！",
+    "french": "Hime-Iris est devenue princesse, comme prévu.\n<NAME_KETA_8888>, même sans ton vote… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そんな　キリッと[言/い]われても…。",
+    "french": "Me dire ça d'un air aussi sérieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]は　[商店街/しょうてんがい]か～！？\nでも　いつもの[商店街/しょうてんがい]じゃなさそうだな。",
+    "french": "Cette fois, c'est le quartier commerçant ?!\nMais ce n'est pas le quartier habituel, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～っ　きんちょうしちゃった！\nわたし　まだちょっとドキドキしてるかも。",
+    "french": "Ouf, j'étais trop stressée !\nJe crois que mon cœur bat encore un peu vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "でも　みんなの[応援/おうえん]が[聞/き]こえて　うれしかったな。\n<NAME_KETA_8888>くんも　ありがとうね！",
+    "french": "Mais j'étais contente d'entendre vos encouragements.\nMerci à toi aussi, <NAME_KETA_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くん　[私/わたし]に[投票/とうひょう]してくれたんだねっ。\nありがとう　とってもうれしい！",
+    "french": "<NAME_KETA_8888>, tu as voté pour moi.\nMerci, ça me fait vraiment plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[参加賞/さんかしょう]でもらったドーナツ\n<NAME_KETA_8888>くんにも　わけてあげるね♪",
+    "french": "<NAME_KETA_8888>, je partage avec toi les donuts\nqu'on m'a offerts pour ma participation ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　<NAME_FUMI_8888>ちゃん！",
+    "french": "Merci, <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "まだまだ　[行/い]ってないお[店/みせ]もあるし\nいっしょに　[遊/あそ]びにいこっ！！",
+    "french": "Il y a encore plein de boutiques où on n'est pas allés,\nviens, on va s'amuser ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コン　[楽/たの]しかったね！\n<NAME_KETA_8888>くんは　[誰/だれ]に[投票/とうひょう]したの？",
+    "french": "C'était chouette, le Pri★Con !\n<NAME_KETA_8888>, tu as voté pour qui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "えへへ…　だ　[誰/だれ]かな～？\n（オレ　<NAME_FUMI_8888>ちゃんに[投票/とうひょう]してないや…）",
+    "french": "Hé hé… Euh… qui, déjà ?\n(Je n'ai pas voté pour <NAME_FUMI_8888>…)",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　みんなかわいかったもんね！\nあとでこっそり[教/おし]えてねっ。",
+    "french": "Hi hi, elles étaient toutes mignonnes !\nTu me le diras en secret plus tard.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "もうすぐ　プリンセス★コンテストが[始/はじ]まる。\n[商店街/しょうてんがい]に[姫/ひめ]が[舞/ま]い[降/お]りる　[記念/きねん]すべき[日/ひ]さ。",
+    "french": "Le Concours Princesse va bientôt commencer.\nLe jour mémorable où une princesse descend sur le quartier.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[天野/あまの]さんも　プリ★コンを[見/み]にきたのかい？\nフフ　[楽/たの]しみだね…。",
+    "french": "Mademoiselle Adams, vous venez aussi voir le Pri★Con ?\nHé hé, j'ai hâte…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[月浪君/つきなみくん]　だっけ？\n[君/きみ]もプリ★コンに[興味/きょうみ]があったとはね。",
+    "french": "Tsukinami, c'est ça ?\nJe ne savais pas que le Pri★Con t'intéressait.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "フフ　[商店街/しょうてんがい]の[姫/ひめ]は[決/き]まった…。",
+    "french": "Hé hé, la princesse du quartier est désignée…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ああ　また[会/あ]ったね。\n[君/きみ]も　プリンセス★コンテストを[見/み]にきたのかな？",
+    "french": "Ah, on se recroise.\nTu viens aussi voir le Concours Princesse ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]は　この[辺/あた]りに[引/ひ]っ[越/こ]したばかりだからな。\nときどきこうして　[街/まち]を[案内/あんない]しているんだ。",
+    "french": "Sakami vient d'emménager dans le coin.\nJe lui fais visiter la ville de temps en temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "やあ　[月浪/つきなみ]じゃないか。\n[君/きみ]も　プリンセス★コンテストを[見/み]に[来/き]たのかい？",
+    "french": "Tiens, Tsukinami.\nTu viens aussi voir le Concours Princesse ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "…しかしまさか　プリンセス★コンテストに\n[興味/きょうみ]を[持/も]つとは　[思/おも]わなかったよ。",
+    "french": "… Mais je ne pensais pas qu'il s'intéresserait\nau Concours Princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "…なかなか　[興味深/きょうみぶか]いコンテストだったね。\n[君/きみ]は　[天野/あまの]たちに[投票/とうひょう]するのかな？",
+    "french": "… C'était un concours intéressant.\nTu votes pour Adams et les autres ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[目玉/めだま]の[妖怪/ようかい]は\n[何/なに]かさがしてたみたいだぜ。",
+    "french": "Le Yo-kai à l'œil géant\navait l'air de chercher quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "おれたちは　ここで[見張/みは]っとく！\n[見/み]つけたら　[今度/こんど]こそ[伝/つた]えにいくぜ。",
+    "french": "Nous, on surveille ici !\nSi on le trouve, cette fois, on viendra te prévenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテスト…。",
+    "french": "Le Concours Princesse…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "このような[見世物/みせもの]に…　[本当/ほんとう]に[姫/ひめ]が…？",
+    "french": "Dans un tel spectacle… la princesse, vraiment… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "モグモグバーガー[割引/わりびき]か……。",
+    "french": "Une réduction au Miam Burger…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "いや…　このような[催/もよお]しなどに[興味/きょうみ]はない…。",
+    "french": "Non… Ce genre de manifestation ne m'intéresse pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[新/しん][元町/もとまち]　さくらプリンセス★コンテスト[受付/うけつけ]よ！\n[飛/と]び[入/い]り[参加/さんか]も　[大歓迎/だいかんげい]！",
+    "french": "Inscriptions au Concours Princesse Sakura du Quartier d'Excellence !\nLes participations de dernière minute sont les bienvenues !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "あら　あなた　さっきの[子/こ]ね！\nうふふ　おともだちといっしょに[出場/しゅつじょう]するのね？",
+    "french": "Oh, tu es la petite de tout à l'heure !\nHi hi, tu participes avec ton amie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "あら　さっきの[子/こ]といっしょに[参加/さんか]するの？\nいいわね～　とってもステキな[思/おも]い[出/で]になるわよ！",
+    "french": "Oh, tu participes avec la petite de tout à l'heure ?\nC'est super, ce sera un très beau souvenir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "さっきの[女/おんな]の[子/こ]の　[参加/さんか]エントリーに[来/き]たのかしら？\nファンからの　アツい[推薦/すいせん]ってワケね！",
+    "french": "Tu viens inscrire la petite de tout à l'heure ?\nUne recommandation passionnée d'un fan, alors !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　<NAME_NATSUME_8>ちゃんと\nいっしょに[出場/しゅつじょう]　ってことでいいかしら？<SEL0001/0/1>",
+    "french": "Alors, tu participes\navec <NAME_NATSUME_8>, c'est bien ça ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　<NAME_FUMI_8888>ちゃんと\nいっしょに[出場/しゅつじょう]　ってことでいいかしら？<SEL0001/0/1>",
+    "french": "Alors, tu participes\navec <NAME_FUMI_8888>, c'est bien ça ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "ふんふん…　<NAME_FUMI_8888>ちゃんと\n<NAME_NATSUME_8>ちゃんが　いっしょに[出場/しゅつじょう]するのね？<SEL0001/0/1>",
+    "french": "Voyons… <NAME_FUMI_8888> et <NAME_NATSUME_8>\nparticipent ensemble, c'est ça ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "うふふ　[参加/さんか]ありがとうねっ。\nもうすぐ[始/はじ]まるから　ステージに[急/いそ]いでっ！",
+    "french": "Hi hi, merci de participer.\nÇa va bientôt commencer, file vite sur scène !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "はい　ありがとう！\nさあ　もうすぐイベントがはじまるわ！",
+    "french": "Voilà, merci !\nAllez, l'événement va bientôt commencer !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんのコト\nちゃんと[応援/おうえん]してあげなさいねっ♪",
+    "french": "Encourage bien\n<NAME_FUMI_8888>, hein ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "あらぁ　[残念/ざんねん]ねぇ！\n[気/き]が[向/む]いたら　また[話/はな]しかけてよね！",
+    "french": "Oh, c'est dommage !\nSi tu changes d'avis, reviens me voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "あら　もしかして[考/かんが]え[中/ちゅう]？\nもうすぐ[始/はじ]まるから　[急/いそ]いだほうがいいわよ！",
+    "french": "Oh, tu réfléchis encore ?\nÇa va bientôt commencer, tu ferais mieux de te dépêcher !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "どのプリンセス[候補/こうほ]も　とってもステキだったわね！\nさあ　だれに[投票/とうひょう]するか　もう[決/き]まった？<SEL0001/0/1>",
+    "french": "Toutes les candidates princesses étaient magnifiques !\nAlors, tu as décidé pour qui tu votes ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "あら　まだ[決/き]まってないの？\nはやくしないと　[投票時間/とうひょうじかん][終/お]わっちゃうわよ～♪",
+    "french": "Oh, tu n'as pas encore choisi ?\nDépêche-toi, ou le vote sera fini ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "ウフフッ　それじゃ　あなたのプリンセスのお[名前/なまえ]\nしっかり[書/か]いてちょうだいねっ♪<TALK_SEL1002>",
+    "french": "Hi hi, alors écris bien\nle nom de ta princesse ♪<TALK_SEL1002>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[投票/とうひょう]ありがとう！\n[結果発表/けっかはっぴょう]が　[待/ま]ち[遠/どお]しいわね～っ！！",
+    "french": "Hi hi, merci d'avoir voté !\nJ'ai hâte de connaître les résultats !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "ウフフ　みんなとってもキラキラしてたわね！\nおばちゃんも　なんだか[元気/げんき]になっちゃった！",
+    "french": "Hi hi, elles étaient toutes si brillantes !\nMême moi, ça m'a redonné la pêche !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]でも[大人気/だいにんき]！\nモグモグバーガーを　よろしくおねがいしまーす！",
+    "french": "Très populaire au Quartier d'Excellence aussi !\nMiam Burger, venez nombreux !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[気/き]が[向/む]いたら　[投票/とうひょう]してね♪",
+    "french": "Hi hi, vote pour moi si ça te dit ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～　まさか[私/わたし]が[優勝/ゆうしょう]できないなんて！\n[店長/てんちょう]　がっかりするかな…。",
+    "french": "Pff, je n'arrive pas à croire que je n'ai pas gagné !\nLe gérant va être déçu…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "キミもしかして　[私/わたし]に[投票/とうひょう]してくれたの？\nありがとっ　お[礼/れい]にウチの[人気/にんき][商品/しょうひん]をあげちゃおう♪",
+    "french": "Tu as peut-être voté pour moi ?\nMerci ! Pour te remercier, je te donne notre produit phare ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいんですか？\nありがとうございまーす！",
+    "french": "Hein, vraiment ?\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンもおわったし…\nもうちょっと　このへんで[遊/あそ]んでいこうかな？",
+    "french": "Le Pri★Con est terminé…\nJe vais encore m'amuser un peu par ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "まっ　[物/もの]は[試/ため]しってカンジだったし\nこういう[経験/けいけん]も　[悪/わる]くないかぁ。",
+    "french": "Bah, c'était pour essayer,\net ce genre d'expérience, c'est pas mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "[優勝賞品/ゆうしょうしょうひん]は　[南/みなみ]の[島/しま]のリゾートチケット！\nプリンセス★コンテストに　ふるってご[参加/さんか]を！！",
+    "french": "Le premier prix : des billets pour une île tropicale !\nParticipez nombreuses au Concours Princesse !!",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "まだ[投票結果/とうひょうけっか]　[出/で]てないけどね…。\nそれじゃ　よろしく[頼/たの]んだよ。",
+    "french": "Les résultats du vote ne sont pas encore connus…\nBon, je compte sur toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "プリンセス★コンテスト　[楽/たの]しんでくれたかい？\n[新元町商店街/しんもとまちしょうてんがい]は　いつでも[君/きみ]を[待/ま]っているぞ！",
+    "french": "Tu as apprécié le Concours Princesse ?\nLe Quartier d'Excellence t'attend toujours !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "こんな[天使/てんし]のような[彼女/かのじょ]がいるなんて\nオレは　[世界一/せかいいち]の[幸/しあわ]せ[者/もの]だよ…　はあ…。",
+    "french": "Avoir une copine aussi angélique…\nje suis l'homme le plus heureux du monde… haa…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "うっ　[胸/むね]がキュンとして[苦/くる]しい……。",
+    "french": "Ugh, mon cœur s'emballe, j'ai mal……",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "ほめてくれるのは　うれしいけど\nいつもなら　[絶対/ぜったい]こんなこと[言/い]わないのに…。",
+    "french": "Ça me fait plaisir que tu me complimentes,\nmais d'habitude, tu ne dis jamais ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "[苦/くる]しそうにしてるし…\nなんか　[変/へん]な[物/もの]でも[食/た]べたのかな……。",
+    "french": "Il a l'air de souffrir…\nIl a mangé un truc bizarre ou quoi……",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　ほら[立/た]って。\n[傘/かさ]に[入/はい]らないと　[濡/ぬ]れちゃうよ？",
+    "french": "Allez, relève-toi.\nViens sous le parapluie, tu vas être trempé.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "もう～　[突然苦/とつぜんくる]しみだすし　[変/へん]なこと[言/い]うし\nびっくりしちゃったじゃない！",
+    "french": "Franchement, tu te mets à souffrir d'un coup et tu dis des trucs bizarres,\ntu m'as fait peur !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "ええ～　オレ　[何言/なにい]ったんだよ！？\nなんか　すご～く[胸/むね]がキュンとしたような…。",
+    "french": "Quoi, j'ai dit quoi, moi ?!\nJ'ai eu comme un énorme coup de cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "[千手様/せんじゅさま]って　やっぱり[神様/かみさま]なのかな…！\nもしかしたら　[祟/たた]り[神/がみ]なのかもしれないぜ…！",
+    "french": "Le seigneur Senju, c'est un dieu, finalement… !\nC'est peut-être même un dieu maudit… !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "[有名/ゆうめい]な[Ｙ/ワイ]チューバーになりたいって\n[願/ねが]うのは　いいんだけど…",
+    "french": "Vouloir devenir un Y-Tubeur célèbre,\nc'est très bien, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "あの[動画/どうが]の[内容/ないよう]じゃ　きびしいと[思/おも]うわ。\nだからって　いなくなるのもさみしいけどね。",
+    "french": "avec des vidéos pareilles, ça me paraît difficile.\nCela dit, qu'ils disparaissent, c'est triste.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "「[有名/ゆうめい]になりたいわいっ！」って[叫/さけ]んだだけで\n[神隠/かみかく]しにあうなんて　たまったもんじゃないね。",
+    "french": "Disparaître juste pour avoir crié\n« Je veux devenir célèbre ! », c'est pas drôle.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "ウワサで[聞/き]いたくらいだから\n[本当/ほんとう]かどうかは　[怪/あや]しいけどさ！",
+    "french": "Je l'ai juste entendu dire,\nalors c'est pas sûr que ce soit vrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "『[ｙｕｍｍｙ’ｓ/ヤミーズ]』へようこそ！\nお[持/も]ち[帰/かえ]りをご[希望/きぼう]ですね？<SEL5001/0/1>",
+    "french": "Bienvenue chez « yummy's » !\nC'est pour emporter ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "はい　こちら\nご[注文/ちゅうもん]のお[品物/しなもの]です♪",
+    "french": "Voici votre\ncommande ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]にも　いかがです？<SEL5001/0/1>",
+    "french": "Autre chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "またのお[越/こ]しを　お[待/ま]ちしてます！",
+    "french": "Au plaisir de vous revoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃいませ！\n[話題/わだい]のソフトクリーム[専門店/せんもんてん]　ペンギン[堂/どう]です！<SEL5001/0/1>",
+    "french": "Bienvenue !\nIci Pingouin & Co, le glacier à l'italienne dont on parle !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます♪\n[溶/と]けないうちに　お[召/め]しあがりくださ～い！",
+    "french": "Merci beaucoup ♪\nMangez-la avant qu'elle fonde !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "ほかにご[注文/ちゅうもん]はありませんか？<SEL5001/0/1>",
+    "french": "Vous désirez autre chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございました～♪",
+    "french": "Merci beaucoup ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃいませ！　ドーナツ[専門店/せんもんてん]\n『[Ｍｓ/ミズ]．[Ｄｏｎｕｔ/ドーナツ]』です。<SEL5001/0/1>",
+    "french": "Bienvenue chez « Ms. Donut »,\nspécialiste du donut !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]にご[注文/ちゅうもん]はありますか？<SEL5001/0/1>",
+    "french": "Vous désirez autre chose ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "また[来/き]てくださいね！",
+    "french": "Revenez nous voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい。\n『[ＩＴＥＭ/アイテム]　[ＬＡＮＤ/ランド]』へようこそ。<SEL5001/0/1>",
+    "french": "Bienvenue.\nBienvenue à « ITEM LAND ».<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "ゆっくりしていきな。\n[商品/しょうひん]は[逃/に]げないからね。<SEL5001/0/1>",
+    "french": "Prends ton temps.\nLes articles ne vont pas s'enfuir.<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "またのお[越/こ]しを。",
+    "french": "Au plaisir.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい！\nおくすりのことなら　ドラッグファインにおまかせ！<SEL5001/0/1>",
+    "french": "Bienvenue !\nPour les médicaments, faites confiance à Drug Fine !<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "まいどあり！\nいい[買/か]い[物/もの]したね！",
+    "french": "Merci bien !\nUn bon achat !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "[買/か]い[忘/わす]れはないかな？<SEL5001/0/1>",
+    "french": "Tu n'as rien oublié ?<SEL5001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "またきてね！",
+    "french": "Reviens nous voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "[封剣/ふうけん]のトビラを[開/ひら]いて　[霊/れい][剣/けん][林/りん]に[行/い]きますか？<SEL0001/0/1>",
+    "french": "Ouvrir la porte de l'épée scellée\net aller à la forêt des épées spirituelles ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけたら　バトルできるって[思/おも]ってるの\nコンたんみえみえ～！　これあげる～！",
+    "french": "Tu crois qu'en me trouvant, tu vas pouvoir te battre ?\nJe flaire ta manigance ! Tiens, c'est pour toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけたら　なにかもらえるって[思/おも]ってるの\nコンたんみえみえ～！　バトルでした～！",
+    "french": "Tu crois qu'en me trouvant, tu vas avoir un cadeau ?\nJe flaire ta manigance ! C'était un combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！　[見/み]つかっちゃいましたね。\nそれでは　こちらを[差/さ]し[上/あ]げます。",
+    "french": "Slurp ! Vous m'avez trouvé.\nAlors, voici pour vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "ぺろ～ん！　どうもこんにちは！\nわたくしと　バトルしましょう！",
+    "french": "Slurp ! Bonjour !\nAffrontons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "あら　[見/み]つかっちゃったわ。\nえっと…　これでもいかが？",
+    "french": "Oh, tu m'as trouvée.\nEuh… ça te dirait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "ふふ　よく[見/み]つけたわね。\nねえ　[私/わたし]とバトルしましょ！",
+    "french": "Hi hi, bien joué de m'avoir trouvée.\nDis, battons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "map/t103_npc_text.cfg.bin",
+        116
+      ]
+    ]
+  }
+]

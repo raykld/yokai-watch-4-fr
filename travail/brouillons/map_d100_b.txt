@@ -1,0 +1,291 @@
+# Carte d100g013 (stade des Tournois Sumo) — 2e partie
+# ドンヨリーヌ = Lulugubre ; ホノボーノ = Jojojoyeux ; ワカメ音頭 = danse des algues ; 妖品店 = Boutique Yo-kai
+# 怪品交換 = Échange d'objets ; ＧＰ = PS (points sumo) ; ノガッパ = Kappacap ; イナホ = Ariane ; 雷電龍 = Bossumo
+
+@map/d100g013_npc_text
+117 Rouge comme Junyor !\nRassembles-en plein, plein ! Ouais !
+118 Quel bâtiment imposant…\nJe commence à être tout excité !
+119 Si vous participez aux Tournois Sumo,\nlaissez-moi participer aussi !
+120 Sire <NAME_SHIN_8888> ! Si vous participez aux Tournois Sumo,\nlaissez-moi participer aussi !
+121 Hi hi, le sumo, c'est trop bien !\nQuand ils se battent, ils sont trop beaux, non ?
+122 Mais des combats aussi intenses…\nça fait forcément transpirer, c'est pas mon truc !
+123 Nya nya ! C'est un grand bâtiment, nyan !\nC'est la première fois que je vois du sumo en vrai, nyan !
+124 Le « yokozuna », c'est le plus fort, nyan ?\nMoi aussi, je veux voir un « yokozuna » ♪
+125 Hi hi hi, en fait, je suis un grand fan de sumo… !\nJe n'aurais jamais cru venir un jour au stade des Tournois Sumo du futur !
+126 J'adore évidemment regarder\nles combats puissants des « yokozuna »…
+127 mais voir les jeunes « jonokuchi » et « makushita » progresser\net monter en grade, ça me réchauffe aussi le cœur… !
+128 Tu t'amuses bien aux Tournois Sumo Yo-kai, nyan ?\nJ'espère qu'on récoltera plein de puissance DoSKOI, nyan.
+129 Nya ? Je te préviens, moi, je ne fais que regarder, nyan !\nJe vais regarder en mangeant une barre chocolatée, nyan !
+130 Ça alors ! Les PS gagnés aux Tournois Sumo Yo-kai\npeuvent s'échanger contre des objets à la boutique plus loin !
+131 Ça sent la chasse au trésor à plein nez !\nOn pourrait même obtenir des objets rares !
+132 Apparemment, plus on remporte de tournois,\nplus il y a d'objets à échanger, yo !
+133 Ouaaah !! Une grande maison !\nLe Yo-kai qui y habite doit être énorme !
+134 Hein… ?\nC'est pas une maison ?
+135 Ouaaah ! Un bâtiment magnifique !\nAvec tous ces drapeaux, on dirait une fête !
+136 On a bien fait de venir, hein, frangin !
+137 Les Tournois Sumo Yo-kai…\nL'endroit idéal pour l'entraînement des Blasters !
+138 On va pouvoir croiser plein de costauds…\nHé… Ça me motive !
+139 Bienvenue à la « Boutique Yo-kai », bono ♪\nDe l'équipement et des objets Jojojoyeux, bono ?<SEL5001/0/1>
+140 Merci, bono ♪
+141 Tu regardes encore, bono ?<SEL5001/0/1>
+142 Reviens, bono !
+143 Bienvenue, ouin.\nIci, c'est le guichet d'« Échange d'objets ».
+144 Tu veux échanger des PS (points sumo)\ncontre des objets ?<SEL0001/0/1>
+145 Échange terminé, snif snif !
+146 Repasse, ouin !
+147 Ça commence enfin…\nÇa fait combien de temps que mon cœur n'a pas autant battu…
+148 J'ai trop hâte, senpai !\nJe suis tout excité !!
+149 Kappacap, c'est la première fois que tu vois les Tournois Sumo Yo-kai ?\nAlors, je vais t'expliquer un peu.
+150 Écoute bien. Les combats, c'est-à-dire les combats de sumo,\nsont différents des combats habituels.
+151 Quelle que soit l'attaque reçue, il y a du recul…\nautrement dit, le corps est repoussé en arrière.
+152 Ah bon ! C'est comme ça !
+153 Le dohyo n'a pas l'air bien grand…\nSi on se relâche, on est éjecté en un rien de temps !
+154 Senpai ! Je veux en savoir plus\nsur les Tournois Sumo Yo-kai !
+155 Oh ! Tu es studieux, Kappacap.\nAlors, je vais t'apprendre une petite astuce.
+156 Pour avoir l'avantage au sumo,\nil faut aussi faire attention à l'élément des techniques.
+157 En visant l'élément faible,\non déséquilibre plus facilement l'adversaire.
+158 Je vois ! Une grosse chance de renverser la situation !\nVous savez même ça, senpai, trop fort !
+159 Senpai ! Les luttes au bord du dohyo, c'est un sacré spectacle !\nOn ne peut pas quitter des yeux qui va l'emporter !
+160 Oui, c'est l'un des grands plaisirs des Tournois Sumo Yo-kai.
+161 L'adversaire acculé au bord du dohyo\nmet toute sa force pour ne pas tomber…
+162 Alors, pour l'éjecter du dohyo,\nil faut lui opposer encore plus de force.
+163 Les combats serrés jusqu'à la dernière seconde,\nça donne des sueurs à chaque fois, hein ?!
+164 Sire Enma a eu une idée élégante…\nOrganiser des « Tournois Sumo Yo-kai » d'une telle ampleur !
+165 Le grand roi d'avant le précédent\ndoit sûrement s'en réjouir…
+166 Vous participez aussi, à ce que je vois.\nJ'ai hâte de voir ce que valent les détectives Yo-kai.
+167 Le combat du grand champion « Bossumo ».\nJe dois le graver dans mes yeux… !
+168 Il n'est pas du même calibre que les Yo-kai ordinaires.\nSurtout, ne baisse pas ta garde.
+169 Bravo, les détectives Yo-kai !!\nPlus qu'une victoire, un exploit !
+170 Vous avez dû vous entraîner durement…\nMoi non plus, je ne vais pas me laisser distancer !
+171 Qu'on gagne ou qu'on perde, la « puissance DoSKOI » récoltée\nsert à parts égales à reconstruire le monde des Yo-kai.
+172 Mettons à profit la force\nde ceux qui ont vécu sur les champs de bataille !
+173 Qu'y a-t-il ? Tu n'arrives pas à bien te battre ?\nCe n'est pas comme les combats habituels…
+174 Un vrai guerrier maîtrise aussi la stratégie.\nPourquoi ne pas revérifier les règles à l'accueil ?
+175 Vaincre sire Enma… !\nC'est vous, les vrais lutteurs !!
+176 Vous avez vaincu Bossumo,\nmais les Tournois Sumo Yo-kai ne font que commencer !
+177 Rivalisons d'efforts\net récoltons encore plus de « puissance DoSKOI » !
+178 Reconstruire le monde des Yo-kai grâce aux « Tournois Sumo Yo-kai »…\nC'est bien sire Enma ! J'en suis tout ému !
+179 Même après avoir quitté le trône,\nil pense toujours sincèrement au monde des Yo-kai…
+180 Faire miroiter son propre Sésame…\nIl est toujours aussi audacieux !
+181 Le grand champion légendaire qui régnait autrefois sur les Tournois Sumo Yo-kai…\nje n'aurais jamais cru qu'il reviendrait.
+182 Tout ça, c'est grâce à vous, les détectives Yo-kai,\nqui avez rallumé la flamme dans le cœur de Bossumo…
+183 Ce combat légendaire, je vais\nl'encourager de tout mon cœur !
+184 Oh ! Vous !\nVous avez vaincu Bossumo !!
+185 J'en suis tellement ému…\nque j'en ai les larmes aux yeux… !
+186 Gnehehe…\nVous n'êtes pas obligés de participer, vous.
+187 Si je participe, la « puissance DoSKOI »,\non l'aura en un rien de temps.
+188 Avec le Sésame, on pourrait faire trimer sire Enma autant qu'on veut…\nGnehehe… J'ai de mauvaises pensées.
+189 Hé ! Bossumo, hein…
+190 Il mérite son titre de grand champion légendaire,\nil a une sacrée gueule !
+191 Il me vaut presque !
+192 Hé, vous faites du bon sumo.\nJe devrais peut-être participer aussi.
+193 Hein ? Je n'avais pas participé jusque-là ?\nVous vous trompez, là.
+194 Celui qui participe, c'est mon grand frère.\nMoi, je suis juste là pour l'en-cou-ra-ger !
+195 Flamme, flamme flamme !\nFlaaaamme !
+196 Flamme flaaamme !\nFlamme, flamme flamme !
+197 Flamme flamme flaaamme !\nFlamme flamme, flaaamme !
+198 Flamme, flamme flamme flamme !\nFlamme flaaamme flamme !
+199 Je suis venu voir les Tournois Sumo Yo-kai,\nmais verra-t-on des combats qui coupent le souffle ?
+200 Que les costauds gagnent comme prévu,\nce n'est pas mal, mais…
+201 Une petite fille qui terrasse un géant,\nc'est ce genre de surprise qui met l'ambiance, non ?
+202 Le combat de dame <NAME_FUMI_8888> était magnifique !\nMes vassaux la prennent même en exemple.
+203 Qu'une si petite fille gagne ainsi…\nQuel plaisir ! Voilà les Tournois Sumo Yo-kai !
+204 Continuez à nous montrer\nde magnifiques combats !
+205 Les exploits de la charmante dame <NAME_FUMI_8888> !\nOn ne peut plus la quitter des yeux !!
+206 Dame <NAME_FUMI_8888>.\nJe vous félicite de tout cœur pour votre promotion au rang d'ōzeki !
+207 Pour fêter votre promotion, je l'ai créé !\nLe club de supporters de <NAME_FUMI_8888> !
+208 Les prochains combats seront\nencore plus intenses qu'avant.
+209 Mais j'ai un souci…\nJe voudrais agrandir le club de supporters…
+210 Mais rassurez-vous ! Avec notre soutien,\ndame <NAME_FUMI_8888> ne perdra jamais !
+211 Pourquoi, dès qu'on les invite,\nils s'enfuient en pleurant ?
+212 Vous avez remporté tant de combats\net êtes montée jusqu'au rang de yokozuna !
+213 Elle est enfin montée jusqu'au rang de yokozuna !\nC'est bien notre dame <NAME_FUMI_8888> !
+214 Votre allure vaillante sur le dohyo\nest gravée dans mes yeux… !
+215 Au combat, vaillante comme un général,\net au moment de la victoire, un sourire beau comme un cerisier…
+216 Dame <NAME_FUMI_8888> est notre espoir !\nNous continuerons à l'encourager !
+217 Pouvoir combattre aux côtés\nde dame <NAME_FUMI_8888>, je t'envie !
+218 Hein ? Vous êtes les détectives Yo-kai, non ?\nÉvidemment que je vous connais !
+219 Faites pas trop de bruit, sinon des voyous\nvont vous avoir à l'œil.
+220 Et puis, il y a une fille en primaire avec vous, non ?\nFaites qu'il lui arrive rien de dangereux !
+221 Waah !! Me parle pas d'un coup !\nTu m'as fait peur !
+222 Cette fille, <NAME_FUMI_8888>,\nelle assure grave…
+223 … P… pour le prochain combat, b-b-bonne chance !\nJe l'encourage !
+224 Elle est encore gamine, et pourtant, chapeau !
+225 Après un spectacle pareil, je peux pas rester sans rien faire !\nFaut que je l'encourage sérieusement !
+226 D… déjà ōzeki ? Trop fort.\nMais si elle se relâche, c'est dangereux.
+227 Le recrutement du club de supporters marche pas…\nC'est peut-être à cause de ça…
+228 Il paraît que le relâchement mène aux blessures.\nR… reste calme… et b-bonne chance pour la suite.
+229 Nos têtes. Bah, un général et un chef de bande…\nOn doit faire peur… Pfff…
+230 Euh… dis donc…\nBah… comment dire…
+231 Notre <NAME_FUMI_8888> est enfin yokozuna !\nÇa valait le coup de l'encourager !
+232 E… elle s'est pas mal débrouillée, non ?\nDevenir yokozuna, quand même !
+233 Au fait, j'ai appris ! Pour sauver un Yo-kai appelé Owl,\nelle est même allée négocier directement avec dame Ananta !
+234 T'étais trop classe, <NAME_FUMI_8888>…
+235 C'est pas donné à tout le monde !\n<NAME_FUMI_8888>, t'es vraiment la meilleure !
+236 Ah ! <NAME_KETA_8888>, tu es venu\nvoir les Tournois Sumo Yo-kai, toi aussi ?
+237 Ouah ! Quelle ambiance !\nTout le monde a l'air super excité ♪
+238 Il paraît que c'est la première édition depuis longtemps !\nJ'espère que ce sera animé ♪
+239 Si papa et maman n'étaient pas occupés,\nils auraient pu venir avec nous.
+240 Tu es un ami de <NAME_KETA_8888>, non ?\nJ'ai trop hâte des Tournois Sumo Yo-kai !
+241 Quoi ?! Tu es déjà jūryō ?\nC'est génial, ça, non ?
+242 Dis, dis, tu sais ?\nTout le monde parle des exploits de <NAME_KETA_8888> !
+243 C'est bien le Maître légendaire de la Yo-kai Watch !\nAh… j'ai hâte de le dire à papa et maman !
+244 Hi hi, ce n'est pas moi,\net pourtant ça me rend si heureuse… c'est bizarre.
+245 <NAME_KETA_8888>, tu es devenu ōzeki ?\nOuah ! Félicitations !!
+246 Ōzeki… <NAME_KETA_8888>, tu es génial.
+247 J'ai bien vu ton grand jour ♪\nTu étais trop classe !
+248 Parce que je voyais le cœur de tous ceux qui t'encouragent\ns'illuminer !
+249 Gagne aussi la prochaine fois !\nJe vais t'encourager de toutes mes forces ♪
+250 Félicitations, <NAME_KETA_8888> !\nTu es yokozuna, je n'arrive toujours pas à y croire !
+251 <NAME_KETA_8888> est enfin yokozuna…\nC'est tellement fou que je n'y crois pas encore… hi hi.
+252 Tu sais, chaque fois que tu gagnais, <NAME_KETA_8888>,\nj'avais l'impression que mon cœur s'illuminait ♪
+253 Je devais t'encourager, <NAME_KETA_8888>,\net c'est moi qui ai reçu de l'énergie ♪
+254 Alors, pas seulement félicitations… merci !\nJe serai toujours ta fan, <NAME_KETA_8888> !
+255 Y a-t-il des lutteurs avec un beau sourire ?\nTant qu'à faire, je voudrais trouver mon préféré !
+256 Quelqu'un de toujours cool, élancé…\nmais qui sourit parfois avec charme.
+257 Ah ! <NAME_TOUMA_888> !\nIncroyable ! Devenir jūryō aussi vite !
+258 Dites, dites, écoutez !\nJ'ai enfin trouvé mon lutteur préféré !
+259 J'étais si excitée que j'ai failli croquer\nla tête du spectateur devant moi… !
+260 C'est votre ami, <NAME_TOUMA_888> !\nSon sourire inattendu est trop charmant !
+261 Ōzeki, c'est incroyable ! <NAME_TOUMA_888> !\nIl est si charmant que j'ai peur que des parasites s'approchent !
+262 <NAME_TOUMA_888> est enfin ōzeki !\nLes encouragements de tout le fan-club ont dû lui parvenir !
+263 Arrivé là, il ne reste plus qu'à devenir yokozuna !
+264 Par la force de nos encouragements, nous ferons\nde <NAME_TOUMA_888> un yokozuna !!
+265 Montrez-nous <NAME_TOUMA_888>\nau sommet !
+266 Félicitations !\nVous êtes enfin yokozuna !
+267 Bravo, <NAME_TOUMA_888> !\nJ'étais sûre que vous deviendriez yokozuna !
+268 Un combat éclatant, comme s'il gobait\nles parasites d'un coup !
+269 Depuis l'ouverture, il brillait plus que les autres lutteurs !\nOui, comme de l'eau fraîche !
+270 Je continuerai toujours\nà encourager <NAME_TOUMA_888> ♪
+271 Hé hé… Je suis contente ♪\nIl faut encore plus l'encourager !
+272 Ils sont tous très entraînés, ils sont trop classe.\nJ'ai bien fait de venir voir les Tournois Sumo Yo-kai.
+273 Moi aussi, je voudrais trouver un lutteur génial\net l'encourager plein.
+274 Calme, mais qui cache une passion ardente…\nIl n'y aurait pas un lutteur comme ça ?
+275 Toi, tu te distingues ces derniers temps, paraît-il.\nOn en parle un peu.
+276 Dis, c'est vrai qu'il y a un humain avec le pouvoir des oni ?\nEt qu'il est super fort ? C'est ton ami ?
+277 Pendant le combat aussi, il était super cool…\nJe crois qu'il m'intrigue…
+278 Ah, <NAME_TOUMA_888>, j'ai appris.\nTu es devenu ōzeki. Félicitations !
+279 Encourager <NAME_TOUMA_888>, c'est important,\nmais gérer le fan-club, ça m'amuse beaucoup aussi.
+280 Je suis fière d'être ta fan.\nÀ ce rythme, yokozuna n'est pas un rêve.
+281 Faire le bulletin, imaginer des goodies…\nça me donne encore plus envie de l'encourager.
+282 <NAME_TOUMA_888>, tu es vraiment incroyable.\nTu es devenu yokozuna, quand même.
+283 <NAME_TOUMA_888> est enfin\nyokozuna. Hi hi, je suis contente !
+284 J'ai bien fait de devenir\nfan de <NAME_TOUMA_888>.
+285 Connaissant <NAME_TOUMA_888>,\nil va sûrement continuer à faire des exploits.
+286 Parce que grâce à lui, je passe des moments\npleins de suspense et d'amusement.
+287 Hmm ?! Vous aussi, vous avez l'air de ne pas pouvoir\nattendre l'ouverture ! Je comprends ! Je comprends !
+288 Moi aussi, j'ai hâte de dévoiler\nmon magnifique corps ! Ha ha ha ha !!
+289 Les lutteurs Yo-kai sont tous des guerriers aguerris, paraît-il.\nC'est normal d'être inquiet… !
+290 Mais rassurez-vous ! Mes encouragements spéééciaux\net magnums vous mèneront à la victoire !
+291 Ha ha ha ha ha ha !!
+292 J'ai entendu parler de vos exploits, détectives Yo-kai !\nRecevez donc mes encouragements !
+293 Le cri de l'âme qui jaillit de ces pectoraux\nbrûlants, larges et puissants !! Taaah !!
+294 Assister à la naissance d'une nouvelle légende…\nJe suis furieusement ému !
+295 Pour vous remercier, je vous sers des ramen ultimes !\nD'abord, je fais le bouillon avec mon corps parfait…
+296 Hm ? Qu'y a-t-il ?\nVous avez le visage crispé.
+297 Ne pas voir des Tournois Sumo Yo-kai\naussi animés, c'est impossiiible !
+298 Si je pouvais avoir le Sésame de sire Enma…\nMais l'invoquer, c'est trop intimidant, impossiiible !
+299 Le grand champion légendaire… Moi aussi, un jour…\nNon, quand même, impossiiible !
+300 Je dois déjà rentrer,\nmais les Tournois Sumo sont trop géniaux, impossiiible !
+301 Soyez les bienvenus !\nDevant vous, le bâtiment historique dont s'enorgueillit le monde des Yo-kai !
+302 La scène des Tournois Sumo Yo-kai, la fête de la force de guerriers déchaînés :\nle « stade des Tournois Sumo » !
+303 Bienvenue au stade des Tournois Sumo,\ncélèbre pour ses Tournois Sumo Yo-kai si populaires !
+304 Profitez de près des grands combats\nofferts par les lutteurs Yo-kai !
+305 Bienvenue au stade des Tournois Sumo !\nLes Tournois Sumo Yo-kai regorgent de temps forts !
+306 Avec l'arrivée du grand champion légendaire « Bossumo »,\nl'ambiance est incroyable !
+307 Bienvenue au stade des Tournois Sumo !\nLes tournois des Tournois Sumo Yo-kai ont lieu à tout moment !
+308 Des lutteurs qui se battent pour aller toujours plus haut !\nVenez voir ces combats spectaculaires !
+309 L'ouverture des Tournois Sumo Yo-kai est imminente.\nMerci de patienter encore un peu.
+310 Les participants aux Tournois Sumo Yo-kai\nsont priés d'avancer en haut du grand escalier.
+311 Les clients qui ont besoin d'objets peuvent les acheter\nau guichet de droite, chez Jojojoyeux.
+312 Et l'échange de PS contre des lots\nse fait à gauche, auprès de Lulugubre.
+313 Ouaaah !!\nC'est donc ça, le fameux « stade des Tournois Sumo » ?!
+314 Quelle immensité ! Quelle puissance ! C'est ici\nque les Yo-kai s'affrontent avec passion !
+315 Ah ! Ah ! Regarde, Usapyon !\nLà-bas, un Yo-kai que je n'ai jamais vu !
+316 Coucou ! On est venus !\nJ'ai appris ! Vous participez aux Tournois Sumo Yo-kai, c'est ça ?!
+317 Eh bien, arriver jusqu'ici, ça n'a pas été facile.\nToutes sortes d'épreuves nous attendaient !
+318 Maaais ! Guidés par Sumora, la déesse cosmique,\nnous sommes arrivés sur la scène de la bataille finale !!
+319 Allez, tout le monde ! Pour protéger le monde !\nAbattez le maléfique roi du sumo, Dark Yokozuna !!
+320 Je ne savais pas que c'était un événement aussi palpitant !\nLes Tournois Sumo Yo-kai, c'est redoutable !
+321 Des combats de sumo excentriques entre Yo-kai inconnus…\nOuhaaa ! C'est irrésistible !
+322 C'est décidé ! Je participe aux Tournois Sumo Yo-kai ! Et…\nje vais affronter <NAME_KETA_8888> et les autres !
+323 Aaah !! Rien que d'imaginer, ça me brûle d'ardeur !\nLe rôle de rivale attitrée, il est pour moi !!
+324 Bon… ! Puisque c'est comme ça, je vais lire\ntous les mangas de sumo pour réviser !!
+325 Ariane, tu t'emballes trop !\nJe ne veux pas encore être mêlé à des ennuis !
+326 Un Yo-kai qu'on a croisé tout à l'heure\nnous fusillait du regard parce qu'on faisait du bruit !
+327 Au moins, sois discrète !!
+328 Ariane raconte ça……\nmais en vrai, on est arrivés sans la moindre difficulté.
+329 Owl nous a guidés jusqu'ici\npour s'excuser de l'autre fois.
+330 Sa façon de s'amuser n'est pas très pure…\nTu peux pas regarder normalement ?
+331 Qu'est-ce que tu racontes encore…\nTu n'as pas oublié quelque chose, Ariane ?
+332 Nous, d'abord, il faut commencer\npar chercher la Yo-kai Watch…
+333 Je suis venu répandre la danse des algues au stade des Tournois Sumo !\nDanse avec nous !
+334 Yeah ! Ça bouge par ici ?
+335 Participez tous en masse\net récoltez plein de « puissance DoSKOI » !
+336 Yeah ! Pour fêter le retour de Bossumo,\nce soir, fête de la danse des algues toute la nuit !!
+337 Yeah ! Grâce à vos exploits, la « puissance DoSKOI »\narrive à flots, paraît-il !
+338 Pour les détectives Yo-kai, nous aussi,\non va danser la danse des algues de tout notre cœur !!
+339 Quelle magnifique salle chargée de tradition !\nÇa donne envie de danser.
+340 …… Ah ! Je dansais déjà.
+341 Si on obtient le Sésame de sire Enma,\nsire Enma dansera avec nous ?
+342 Bossumo… C'est la première fois que je le vois, quelle puissance !\nQuel combat va-t-il nous offrir ? J'ai hâte !!
+343 Allez ! Libérez vos cœurs exaltés\net dansez avec nous !
+344 L'autre jour, quelqu'un qui nous regardait danser\nnous a dit que ça lui avait remonté le moral !
+345 Quel bonheur !\nJe n'oublierai jamais cette joie !
+346 Nos encouragements aussi\ndeviennent de la « puissance DoSKOI » !
+347 Bien ! Il faut remonter le moral\nde tout le monde encore plus que d'habitude ♪
+348 Hi hi, sire Enma est bien généreux !\nNous aussi, il faut mettre encore plus d'ambiance !
+349 Danse avec nous, toi aussi ♪
+350 C'est bien le grand champion légendaire.\nSon aura n'a rien à voir…
+351 Mais vous êtes arrivés jusqu'ici.\nVous, ça va sûrement aller !
+352 En regardant vos combats,\non s'est mis à vibrer, nous aussi ♪
+353 Allez ! Dansons ensemble !
+354 J'ai faim…\nÀ force d'attendre, j'ai le ventre creux.
+355 Ah… j'ai faim…
+356 Regarder les combats ou manger,\nj'hésite…
+357 À force de regarder des combats spectaculaires,\nj'ai faim…
+358 Je voudrais manger plein de riz.
+359 Je me donne trop à fond dans les encouragements.\nJ'ai encore plus faim…
+360 Ils ne distribuent pas de nourriture… ?
+361 Bababam.\n(Ça va bientôt ouvrir, patiente.)
+362 Bababam… ?\n(Quoi que tu manges, tu vas dire que t'as faim, non ?)
+363 Bababaaam !\n(Arrête de dire des bêtises et retourne vite à ta place !)
+364 Bababam…\n(Toi, t'as toujours le ventre vide…)
+365 Bababam !\n(Arrête de dire des trucs bizarres et retourne vite à ta place !)
+366 Bababaaam !\n(Franchement, toi… il n'y a plus de bento !)
+367 Bababam !\n(Allez, va en acheter chez Jojojoyeux !)
+368 Avec tout ce qui s'est passé, le monde des Yo-kai n'a pas le moral.
+369 Mais en apprenant qu'il y aurait des Tournois Sumo Yo-kai,\nj'ai un peu retrouvé le moral… non, pas du tout !
+370 J'ai pas de poil de nez qui dépasse !
+371 Pouvoir gagner le Sésame de sire Enma, j'y crois pas !
+372 Je suis si excité que je pourrai pas dormir !
+373 Le grand champion légendaire participe ? On m'avait rien dit !
+374 Personne ne pourra jamais le battre !
+375 J'aurais jamais cru que vous étiez\nassez forts pour battre Bossumo !
+376 J'en ai pas encore assez vu, de vos exploits !
+377 Nuho ? Hofu ?\n(Hein ? C'était où, ma place ?)
+378 Nuuu… !\n(Je suis venu tôt, et je m'y retrouve plus.)
+379 Nuuu… nufuu…\n(Le grand champion légendaire ne participe pas, finalement…)
+380 Nuhofu ! Ho !\n(Je suis venu au cas où, dommage !)
+381 Nuuuuuu !!!\n(Ouaiiiis !!!)
+382 Nuho, nuho !\n(Voir Bossumo en vrai, c'est un rêve !)
+383 Nuho, nuhofu !\n(Je compte distribuer ma viande aux lutteurs qui se sont bien battus !)
+384 Nufufu !\n(Bonne idée, non ?)
+385 Que pensez-vous de l'intérieur du stade des Tournois Sumo ?\nC'est très grand, non ?
+386 C'est un bâtiment chargé d'histoire, rien que dans un pilier,\non sent le charme du bon vieux temps.
+387 L'ambiance est extraordinaire !
+388 Tout le monde des Yo-kai ne parle que des Tournois Sumo Yo-kai !\nÇa donne du cœur à l'ouvrage !
+389 J'ai bien vu la bravoure de sire Enma.\nTout le monde des Yo-kai a dû y puiser beaucoup de courage.
+390 Détectives Yo-kai,\nje vous confie sire Enma.
+391 Vous avez accompli un exploit magnifique !\nFélicitations !!
+392 Nous aussi, pour ne pas être en reste,\nnous allons animer encore plus les Tournois Sumo Yo-kai !
+393 Merci de patienter un peu jusqu'à l'ouverture des Tournois Sumo Yo-kai.
+394 Ce trou ? Nous, on l'appelle l'abîme.\nÇa fait infernal, ça met de l'ambiance, non ?
+395 C'est dangereux, alors faites attention\nà ne pas vous approcher des trous autour du dohyo !
+396 Il y a des gens qui sautent dedans, emportés par les combats…\nLes remonter, c'est toute une affaire.
+397 Je n'aurais jamais cru que quelqu'un\nvaincrait sire Enma… !
+398 J'en ai oublié mon travail pour regarder.
+399 Ici, il y a énormément de gens\nqui veulent ce poste.
+400 Après tout, c'est juste devant le dohyo !\nVoir d'une place pareille, quelle chance j'ai !
+401 Ah ! Mais je fais bien mon travail, rassurez-vous !
+402 Ouvrir la porte infernale\net retourner à Émerade sud ?<SEL0001/0/1>

@@ -1,0 +1,1245 @@
+[
+  {
+    "source": "<NAME_NATSUME_8>…　[今/いま]なんて[言/い]ったの？",
+    "french": "<NAME_NATSUME_8>… Qu'est-ce que tu viens de dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だ～か～ら～！",
+    "french": "Je le ré-pè-te !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　[覚醒/かくせい]する！",
+    "french": "Je vais m'éveiller !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]のみんなも　[妖魔界/ようまかい]も[守/まも]れるなら\n[私/わたし]　[覚醒/かくせい]して　[空亡/そらなき]と[戦/たたか]いたい。",
+    "french": "Si je peux protéger tout le monde, chez les humains et chez les Yo-kai,\nje veux m'éveiller et combattre Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "だから　みんな！\n[私/わたし]に　[力/ちから]をかしてほしいの！",
+    "french": "Alors, tout le monde !\nJ'ai besoin de votre aide !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]…　ついに[覚悟/かくご]を[決/き]めてくださったのですね…！",
+    "french": "Princesse… Vous avez enfin pris votre décision… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんでお[前/まえ]まで　ちゃっかりいるんだよ！\nここ　オレん[家/ち]だぞ！",
+    "french": "Et toi, qu'est-ce que tu fais là, l'air de rien ?!\nOn est chez moi, ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>　[本当/ほんとう]にいいの…？",
+    "french": "<NAME_NATSUME_8>, tu es vraiment sûre… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[危/あぶ]ない[目/め]にあうかもしれないのに…\n<NAME_NATSUME_8>じゃないとダメなのか…？",
+    "french": "Tu risques de te mettre en danger…\nÇa doit forcément être toi, <NAME_NATSUME_8> ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…でも　<NAME_NATSUME_8>さんが[本当/ほんとう]にそうしたいなら\nやってみても　いいんじゃないかな？",
+    "french": "… Mais si c'est vraiment ce que <NAME_NATSUME_8> veut faire,\nelle devrait essayer, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うん　<NAME_NATSUME_8>さんが[決/き]めたなら\nわたしたちで　[応援/おうえん]してあげたいな。",
+    "french": "Oui, si c'est ce que <NAME_NATSUME_8> a décidé,\nj'aimerais qu'on la soutienne.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "（お[父/とう]さん…　お[母/かあ]さん…）",
+    "french": "(Papa… Maman…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…[２人/ふたり]とも　ありがとう！",
+    "french": "… Merci à vous deux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "わかった。　<NAME_NATSUME_8>がそう[決/き]めたのなら\n[僕/ぼく]たちも　[協力/きょうりょく]するよ。",
+    "french": "D'accord. Si c'est ta décision, <NAME_NATSUME_8>,\non va t'aider, nous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　もちろん　オレだって！\nでも　なんで[急/きゅう]に[覚醒/かくせい]するなんて[言/い]いだしたんだ？",
+    "french": "Ouais ! Moi aussi, bien sûr !\nMais pourquoi tu as soudain décidé de t'éveiller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "それが…　[実/じつ]は…",
+    "french": "En fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　[洞潔/どうけつ]がやられたぁ！？",
+    "french": "Quoi, Yoros a été vaincu ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うん…。\n[空亡/そらなき]ウイルスにおそわれかけた　[私/わたし]をかばって…。",
+    "french": "Oui…\nEn me protégeant du virus Mavrilyos qui allait m'attaquer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　ひどい…！",
+    "french": "Non… C'est horrible… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔/どうけつ]は　[自分/じぶん]の[使命/しめい]を[果/は]たしたまでのこと。\n[姫/ひめ]が　お[気/き]になさることはありません。",
+    "french": "Yoros n'a fait qu'accomplir sa mission.\nLa princesse n'a pas à s'en soucier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "で…　でもさ　[洞潔/どうけつ]さんは[仲間/なかま]だったんでしょ？",
+    "french": "M… Mais Yoros était ton compagnon, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん……。",
+    "french": "Sakami……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "あなたが　[覚醒/かくせい]を[決意/けつい]してくださったのなら\n[私/わたし]も　あなたとともに[行/ゆ]きましょう。",
+    "french": "Puisque vous avez décidé de vous éveiller,\nje vous accompagnerai moi aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]が　[姫/ひめ]の[力/ちから]を[狙/ねら]っているとわかった[今/いま]…\nこの[命/いのち]にかえても　[私/わたし]があなたをお[守/まも]りします。",
+    "french": "Maintenant que nous savons que Mavrilyos veut le pouvoir de la princesse…\nje vous protégerai au péril de ma vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]…　[私/わたし]の[力/ちから]が[必要/ひつよう]なときは\nいつでもお[呼/よ]びください！",
+    "french": "Princesse… Quand vous aurez besoin de mon pouvoir,\nappelez-moi quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[酒呑/さかみ]くん。",
+    "french": "Merci, Sakami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "へへっ！　[酒呑童子/しゅてんどうじ]が[仲間/なかま]か！\n[敵/てき]だとおっかないけど　[味方/みかた]なら[百人力/ひゃくにんりき]だな！",
+    "french": "Hé hé ! Sodartha dans l'équipe !\nEn ennemi, il fait peur, mais en allié, il vaut cent hommes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "フン　[勘違/かんちが]いするな。\nオレは　[姫/ひめ]に[仕/つか]えるだけだ。",
+    "french": "Hmph, ne te méprends pas.\nJe ne sers que la princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "へへ　テレんなって！\n[一緒/いっしょ]に　<NAME_NATSUME_8>を[守/まも]ってくれよな！",
+    "french": "Hé hé, fais pas ton timide !\nAide-nous à protéger <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]が　[朱夏/しゅか]の[力/ちから]を[狙/ねら]っているなら\n[僕/ぼく]たちも　[全力/ぜんりょく]で<NAME_NATSUME_8>を[守/まも]るから。",
+    "french": "Si Mavrilyos veut le pouvoir de Kaïa,\non protégera <NAME_NATSUME_8> de toutes nos forces.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "でも　あの[洞潔/どうけつ]がやられるほどだ…。\nみんな　[慎重/しんちょう]にいくぞ。",
+    "french": "Mais si même Yoros s'est fait avoir…\nOn avance prudemment, tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "さてと…　そろそろいい[時間/じかん]だし\n[今日/きょう]は[解散/かいさん]して　また[明日/あした][集/あつ]まろうぜ！",
+    "french": "Bon… Il commence à être tard,\non se sépare pour aujourd'hui et on se retrouve demain !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "（みんな…　ありがとう。）",
+    "french": "(Tout le monde… merci.)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "（みんながいれば　[世界/せかい]だって[守/まも]れる[気/き]がする…！）",
+    "french": "(Avec vous, j'ai l'impression que je pourrais même protéger le monde… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[姫/ひめ]…　こちらです",
+    "french": "Venez, princesse… C'est par ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんと…　これは[見事/みごと]な…！",
+    "french": "Oh… Quelle splendeur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[世界/せかい]に　これほど[美/うつく]しい[場所/ばしょ]があるとは…",
+    "french": "Je ne savais pas qu'il existait en ce monde un lieu aussi beau…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ああ　こいつはすげえな！",
+    "french": "Ouais, c'est incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふふ…　[連/つ]れ[出/だ]してくれたこと　[感謝/かんしゃ]するぞ",
+    "french": "Hi hi… Merci de m'avoir emmenée ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[気/き]に[召/め]されたようで　[何/なに]よりです",
+    "french": "Je suis ravi que cela vous plaise.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うむ　そなたの[誘/さそ]いがなければ\nわらわが　ここに[来/く]ることもなかったであろう",
+    "french": "Oui. Sans ton invitation,\nje ne serais jamais venue ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もっと…　まだ[見/み]ぬ[世界/せかい]を[見/み]てみたいものだ",
+    "french": "J'aimerais voir davantage… des mondes que je ne connais pas encore.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それがあなたの[願/ねが]いなら　[必/かなら]ず…！",
+    "french": "Si tel est votre souhait, je le réaliserai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[頼/たの]もしいな\nそなたらがいれば　[叶/かな]うかもしれんの",
+    "french": "Je peux compter sur vous.\nAvec vous, il se réalisera peut-être.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はい　あなたの[望/のぞ]むままに…",
+    "french": "Oui, selon votre désir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そのときは　また[皆/みな]で[参/まい]りましょう…\nこの[大樹/たいじゅ]のもとに",
+    "french": "Ce jour-là, revenons tous ensemble…\nau pied de ce grand arbre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ああ　その[日/ひ]が[待/ま]ち[遠/どお]しいの",
+    "french": "Oui, j'ai hâte de voir ce jour.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ええ　[朱夏様/しゅかさま]…",
+    "french": "Oui, dame Kaïa…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1900.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "また[夢/ゆめ]…　でも[今/いま]のは…。",
+    "french": "Encore un rêve… Mais celui-là…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれは　[私/わたし]…？",
+    "french": "C'était… moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1950.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[横/よこ]にいたのは…　だれ…？",
+    "french": "Et à côté de moi… qui était-ce… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_1950.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おはよう！\nみんな　そろったみたいだね。",
+    "french": "Bonjour !\nOn dirait que tout le monde est là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃん　おはよう！",
+    "french": "Bonjour, <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "で　これからどうするんだっけ？",
+    "french": "Et maintenant, on fait quoi, déjà ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんが　[覚醒/かくせい]するためには\n[五本/ごほん]の[妖聖剣/ようせいけん]を　そろえる[必要/ひつよう]があるんだよね？",
+    "french": "Pour que <NAME_NATSUME_8> s'éveille,\nil faut réunir les cinq épées sacrées, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]が[持/も]っているのは　スザク[蒼天斬/そうてんざん]とゲンブ[法典斧/ほうてんふ]…\nそれと　フドウ[雷鳴剣/らいめいけん]の[三本/さんぼん]だ。",
+    "french": "J'ai la Lame exaltante, la Hache abîmale…\net la Lame foudroyante : trois épées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "フドウ[雷鳴剣/らいめいけん]は…　[使/つか]えなくなったままだけど…。",
+    "french": "La Lame foudroyante… est toujours inutilisable, par contre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "なに？　[使/つか]えないだと？\nまあいい…　まずは[妖聖剣/ようせいけん]をそろえてから[考/かんが]えるぞ。",
+    "french": "Quoi ? Inutilisable ?\nPeu importe… On réunit d'abord les épées sacrées, on verra après.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "アシュラ[豪炎丸/ごうえんまる]は　オレが[持/も]っている。\nこれで[四本/よんほん]だ。",
+    "french": "La Lame flamboyante, c'est moi qui l'ai.\nÇa fait quatre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そして　[残/のこ]る[最後/さいご]の[妖聖剣/ようせいけん]は…\n[剣武魔神/けんぶまじん]・[白虎/びゃっこ]の[守/まも]る『ビャッコ[大霊槍/だいれいそう]』だ。",
+    "french": "Et la dernière épée sacrée… c'est la « Lame raphia »,\ngardée par Byakko, le dieu guerrier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ビャッコ[大霊槍/だいれいそう]…　[槍型/やりがた]の[妖聖剣/ようせいけん]ってことか。\nいったい　どこにあるのかな。",
+    "french": "La Lame raphia… Une épée sacrée en forme de lance ?\nOù est-ce qu'elle peut bien être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それについては　すでに[洞潔/どうけつ]が[調/しら]べていた。",
+    "french": "Yoros avait déjà fait des recherches là-dessus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ビャッコ[大霊槍/だいれいそう]は　[妖魔界/ようまかい]の[奥深/おくふか]く…\n[深/ふか]い[霧/きり]に[包/つつ]まれた[秘境/ひきょう]　[霊剣林/れいけんりん]にある。",
+    "french": "La Lame raphia se trouve au plus profond du monde des Yo-kai…\ndans la forêt Raphiakko, une contrée secrète noyée dans un épais brouillard.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "カギはこいつだ。　くれてやる。",
+    "french": "La clé, la voici. Je vous la donne.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ヒュー！　さすがは　ハルヤだな！\n[酒呑童子/しゅてんどうじ]なだけあるぜ！",
+    "french": "Wouh ! Bien joué, Antony !\nTu es bien Sodartha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "おい　[気安/きやす]く[呼/よ]ぶな！",
+    "french": "Hé, ne m'appelle pas si familièrement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "いいじゃんか　もう[仲間/なかま]になったことだし！\nオレは　<NAME_AKINORI_8>でいいぜ！",
+    "french": "Et alors ? T'es dans l'équipe, maintenant !\nMoi, tu peux m'appeler <NAME_AKINORI_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]のカギは　どうやら\n[商店街/しょうてんがい]のあたりに[反応/はんのう]しているようだ。",
+    "french": "La clé de la forêt Raphiakko\nsemble réagir du côté de la rue commerçante.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！？\n[封剣/ふうけん]のトビラが　なんで[商店街/しょうてんがい]なんかに…？",
+    "french": "Quoi ?!\nPourquoi la porte de l'épée scellée serait dans la rue commerçante… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "これまた[不思議/ふしぎ]なトコにあるなぁ。\nさて！　ハルヤも[入団/にゅうだん]したし　[新/しん]・[妖怪探偵団/ようかいたんていだん]　[出発/しゅっぱつ]！",
+    "french": "Encore un endroit bizarre…\nBon ! Antony nous a rejoints : les nouveaux détectives Yo-kai, en route !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "おーっ！",
+    "french": "Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2000.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ここが…　[剣武魔神/けんぶまじん]・[白虎/びゃっこ]のいる[霊剣林/れいけんりん]…。",
+    "french": "Voici… la forêt Raphiakko, où se trouve Byakko, le dieu guerrier…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すごい[数/かず]の[竹/たけ]だな。　[先/さき]が[見/み]えないぞ。",
+    "french": "Il y a un nombre incroyable de bambous.\nOn ne voit pas où ça mène.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[足場/あしば]もちょっと[悪/わる]いわね…。\nみんな　[落/お]ちないように[気/き]をつけてね。",
+    "french": "Le sol est un peu instable…\nFaites attention à ne pas tomber, tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]に　[最後/さいご]の[妖聖剣/ようせいけん]…\nビャッコ[大霊槍/だいれいそう]が　あるんだな。",
+    "french": "Au bout de ce chemin se trouve la dernière épée sacrée…\nla Lame raphia.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]・[白虎/びゃっこ]は　[疾風/しっぷう]のごとき[速/はや]さで[地/ち]を[駆/か]け\n[狙/ねら]った[獲物/えもの]は[逃/に]がさない　[俊足/しゅんそく]の[持/も]ち[主/ぬし]。",
+    "french": "Byakko, le dieu guerrier, court aussi vite que le vent,\net ne laisse jamais échapper sa proie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ふだんは　[幻獣/げんじゅう]の[姿/すがた]である[白/しろ]き[虎/とら]となり\nするどい[牙/きば]を[光/ひか]らせ　[霊剣林/れいけんりん]を[見張/みは]っているようだ。",
+    "french": "D'ordinaire, il prend la forme d'un tigre blanc, une bête légendaire,\net surveille la forêt Raphiakko en montrant ses crocs acérés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あっという[間/ま]に[食/く]われぬよう\nせいぜい　[気/き]をつけることだな。",
+    "french": "Faites attention à ne pas\nvous faire dévorer en un clin d'œil.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オ　オレは　[食/た]べてもおいしくないよ…！",
+    "french": "M… Moi, je ne suis pas bon à manger… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まあ　きっと[真/ま]っ[先/さき]におそわれるのは\n<NAME_AKINORI_8>だよね～。",
+    "french": "Bah, le premier qui se fera attaquer,\nce sera sûrement <NAME_AKINORI_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なんでだよっ！！",
+    "french": "Pourquoi moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ほら　あんまりさわぐと[見/み]つかっちゃうよ。\nみんな　[気/き]をつけて[進/すす]もう。",
+    "french": "Allez, si on fait trop de bruit, on va se faire repérer.\nAvançons prudemment, tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "…<NAME_AKINORI_8>は　[特/とく]に[気/き]をつけてね。",
+    "french": "… Surtout toi, <NAME_AKINORI_8>, fais attention.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "だから　なんでだよっ！！",
+    "french": "Mais pourquoi moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…あら？\nこんなところに[人間/にんげん]が[来/く]るなんて　めずらしいの。",
+    "french": "… Oh ?\nC'est rare que des humains viennent ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふふ　[白虎/びゃっこ]に[食/た]べられにきたの～？",
+    "french": "Hi hi, vous êtes venus vous faire manger par Byakko ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "むっ　そんなわけないだろ！",
+    "french": "Hmph, bien sûr que non !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　あなた　もしかして…！",
+    "french": "Hein, toi, tu ne serais pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あれ　あなたたち…！",
+    "french": "Oh, vous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "フクロウ[様/さま]をさがすのを　[手伝/てつだ]ってくれた[子/こ]たちね？\nあのときは　ありがとなのー！",
+    "french": "Vous êtes les enfants qui m'ont aidée à chercher maître Owl ?\nMerci pour l'autre fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "わあ　ひさしぶりだね。\nフクロウさんには　[会/あ]えた？",
+    "french": "Oh, ça fait longtemps !\nTu as pu voir Owl ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ううん…　[今/いま]もカイラ[様/さま]のところにいるみたいなの。\nでもいいの　あたしずっと[待/ま]ってるの。",
+    "french": "Non… Il est toujours chez le roi Ananta.\nMais ce n'est pas grave, je l'attendrai aussi longtemps qu'il faudra.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あのね　フクロウ[様/さま]が　はやく[元気/げんき]になるように\nお[薬/くすり]の[材料/ざいりょう]を　[取/と]りにきたの。",
+    "french": "Tu sais, je suis venue chercher des ingrédients pour un remède,\npour que maître Owl se rétablisse vite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あたしが[調合/ちょうごう]した[漢方/かんぽう]　あなたたちにもあげるの！",
+    "french": "Je vais vous donner les remèdes que j'ai préparés, à vous aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "わあ　すごーい！　ありがとう！\nフクロウさん　はやく[元気/げんき]になるといいね。",
+    "french": "Oh, génial ! Merci !\nJ'espère qu'Owl va vite se remettre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それより　[白虎/びゃっこ]に[食/た]べられたくないなら　[気/き]をつけて。\n[今/いま]　このあたりって　とってもアブナイの…。",
+    "french": "En tout cas, si vous ne voulez pas vous faire manger par Byakko, faites attention.\nEn ce moment, c'est très dangereux par ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あの　どうして…？",
+    "french": "Euh, pourquoi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "この[先/さき]は　[白虎/びゃっこ]のナワバリなの…。",
+    "french": "Plus loin, c'est le territoire de Byakko…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]の[奥/おく]に　[侵入者/しんにゅうしゃ]が[進/すす]めないようにって\nこのあたりは　[妖怪/ようかい]たちが[見張/みは]っているの。",
+    "french": "Pour que les intrus n'aillent pas au fond de la forêt Raphiakko,\ndes Yo-kai montent la garde dans le coin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[見張/みは]りがいるのか…。",
+    "french": "Hmm, il y a des gardes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "それとね　[白虎/びゃっこ]は\n[今/いま]　なんでかとってもピリピリしてるの…。",
+    "french": "Et puis Byakko est très\nnerveux en ce moment, je ne sais pas pourquoi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "もし[見/み]つかったら　おしまいなの…！\nあなたたちとは　サヨナラになっちゃうの。",
+    "french": "Si vous vous faites repérer, c'est fini… !\nCe sera adieu pour vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ひ　ひええ…！",
+    "french": "Hi… Hiiii… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん！　[心配/しんぱい]はご[無用/むよう]！\nあなたの[騎士/ナイト]　ミッチーが[守/まも]りますとも！",
+    "french": "<NAME_NATSUME_8>, ne vous inquiétez pas !\nVotre chevalier Typ vous protégera !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あー　はいはい。　アリガト。",
+    "french": "Oui, oui. Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[死/し]にたくないなら　[慎重/しんちょう]にしなきゃなの。\n[妖怪/ようかい]たちに[見/み]つからないように　[進/すす]んでなの…。",
+    "french": "Si vous ne voulez pas mourir, soyez prudents.\nAvancez sans vous faire repérer par les Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとだけ　あたしからアドバイスなの！",
+    "french": "Je vais vous donner un petit conseil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "…こんなところなの！",
+    "french": "… Voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "いろいろと　[教/おし]えてくれてありがとう！\nフクロウさんに　はやく[会/あ]えるといいね。",
+    "french": "Merci pour toutes ces infos !\nJ'espère que tu retrouveras vite Owl.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "えへへ　ありがとなの！",
+    "french": "Hé hé, merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "…もし　あなたたちが[死/し]んじゃったら\n[妖怪/ようかい]になって　また[会/あ]おうねなの！",
+    "french": "… Et si jamais vous mourez,\ndevenez des Yo-kai et on se reverra !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！\n[縁起/えんぎ]でもないこと[言/い]わないでよ！",
+    "french": "Hé !\nNe dis pas des choses qui portent malheur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "あら　[妖怪/ようかい]も[悪/わる]くないの～。\nじゃあ　いってらっしゃいなの！",
+    "french": "Oh, être un Yo-kai, ce n'est pas si mal, vous savez.\nAllez, bonne route !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2300.cfg.bin",
+        28
+      ]
+    ]
+  }
+]

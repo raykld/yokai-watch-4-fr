@@ -1,0 +1,3621 @@
+[
+  {
+    "source": "[白/しろ]いごはんは　いつ[食/た]べてもうまいのう…。",
+    "french": "Le riz blanc, c'est toujours bon…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっためる[派/は]なんじゃよ。　おにぎり。",
+    "french": "Moi, je réchauffe mes onigiri.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[真夜中/まよなか]のつまみぐいは…　[最高/さいこう]じゃ。",
+    "french": "Grignoter en pleine nuit… c'est divin.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]で[好/す]きにつくった　おにぎりはウマい。",
+    "french": "Les onigiri qu'on fait soi-même, c'est bon.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べられるものは　なんでも[食/た]べる。",
+    "french": "Tout ce qui se mange, je le mange.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ワシはいくらでも　おかわりをするぞ。",
+    "french": "Je me ressers autant que je veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べ[放題/ほうだい]の[店/みせ]なら　たくさん[知/し]っとるぞ。",
+    "french": "Je connais plein de buffets à volonté.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[白米/はくまい]には　なんでもあうんじゃぞ。",
+    "french": "Tout va avec le riz blanc.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]い[虫/むし]さんは　[私/わたし]が[食/た]べてあげますね！",
+    "french": "Les vilains insectes, je les mange pour toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[花屋/はなや]さんみたいな　やさしい[人/ひと]が[好/す]き！",
+    "french": "J'aime les gens doux comme les fleuristes !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "いっぱい　おしゃべりしてほしいです！",
+    "french": "J'aimerais qu'on bavarde plein !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "お[花/はな]は[咲/さ]かないけど　おっきくなれます！",
+    "french": "Je ne fleuris pas, mais je peux grandir !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おどれる[音楽/おんがく]とか　[好/す]きです！",
+    "french": "J'aime la musique qui fait danser !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ツヤツヤな[葉/は]っぱが　じまんです！",
+    "french": "Mes feuilles brillantes, c'est ma fierté !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "おともだちと　ひなたぼっこがしたいです！",
+    "french": "Je veux faire la sieste au soleil avec des amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "たよれるパートナーを　めざします！",
+    "french": "Je veux devenir un partenaire fiable !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "やさしく[水/みず]やり　してください！",
+    "french": "Arrose-moi avec douceur !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "いつでも[恋/こい]を　[追/お]いかけていたいの…♥",
+    "french": "Je veux toujours courir après l'amour… ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ホントの[恋/こい]が　[知/し]りたいの…♥",
+    "french": "Je veux connaître le vrai amour… ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "キュンキュンさせてほしいの♥",
+    "french": "Fais chavirer mon cœur ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "いっしょに　[恋/こい]バナしたいの♥",
+    "french": "Je veux parler d'amour avec toi ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "おしゃれなカフェとか　[行/い]きたいの♥",
+    "french": "Je veux aller dans un café chic ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[運命/うんめい]のひとに　[出会/であ]えるといいの！",
+    "french": "Pourvu que je rencontre l'élu de mon cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "いっぱい　キュンとしたいの…！",
+    "french": "Je veux plein de coups de cœur… !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "あたしだって　おともだちつくりたいの！",
+    "french": "Moi aussi, je veux me faire des amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "あたしと　ズッキュンってしたいの？",
+    "french": "Tu veux qu'on ait un coup de foudre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんとお[母/かあ]さんみたいに[出会/であ]いたいな♪",
+    "french": "Je veux une rencontre comme papa et maman ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "いっしょにピクニックしよーねっ！",
+    "french": "On fera un pique-nique ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ともだち　いっぱいほしいなっ！",
+    "french": "Je veux plein d'amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[笑顔/えがお]がすてきな[子/こ]と　[仲良/なかよ]くなりたいな。",
+    "french": "Je veux devenir amie avec quelqu'un au beau sourire.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "ひまわりのお[花/はな]がすき！",
+    "french": "J'adore les tournesols !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "お[外/そと]で[遊/あそ]ぶのが　とってもすきです♪",
+    "french": "J'adore jouer dehors ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]も[晴/は]れの[日/ひ]も　だ～いすき！",
+    "french": "J'adore les jours de pluie et de soleil !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[雨上/あめあ]がりの[虹/にじ]　いっしょに[見/み]たいなぁっ♪",
+    "french": "Je veux voir l'arc-en-ciel après la pluie avec toi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ひなたぼっこ　いっしょにしよ！",
+    "french": "On fait la sieste au soleil ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "お[仕事/しごと]の[合間/あいま]に　ともだちさがしてます。",
+    "french": "Je cherche des amis entre deux boulots.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]ち[着/つ]いて　ゆっくりお[話/はな]ししたいわね。",
+    "french": "J'aimerais discuter calmement.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "しっとりした[音楽/おんがく]が[好/す]きよ。",
+    "french": "J'aime la musique douce.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "すずしい[場所/ばしょ]が[好/す]きなの。",
+    "french": "J'aime les endroits frais.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "あまーいスイーツ　いっしょに[食/た]べましょ。",
+    "french": "Mangeons des douceurs ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[冬/ふゆ]の[街/まち]を　いっしょに[歩/ある]いてみたいわ。",
+    "french": "J'aimerais me promener avec toi dans une ville d'hiver.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "いたずらする[子/こ]は　[凍/こお]らせちゃうわよ。",
+    "french": "Les petits farceurs, je les gèle.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[暑/あつ]くなったら　いつでも[冷/さ]ましてあげる。",
+    "french": "Quand il fait chaud, je te rafraîchis.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "[燃/も]える[闘魂/とうこん]…[修行/しゅぎょう]の[成果/せいか]を[見/み]せてやるメラ！",
+    "french": "Esprit de feu… Voici le fruit de mon entraînement !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[火/ひ]を[噴/ふ]く[辛/から]さのカレーが　[大好/だいす]きメラッ！！",
+    "french": "J'adore le curry qui crache du feu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "[熱/あつ]い[友情/ゆうじょう]の[炎/ほのお]…　メラメラ[燃/も]やそうぜ！！",
+    "french": "Faisons brûler la flamme de l'amitié !!",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "ともだちづくり　[燃/も]えてきたメラ～ッ！",
+    "french": "Me faire des amis, ça m'enflamme !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "[体/からだ]も[心/こころ]も　[燃/も]えまくってるぜ！！",
+    "french": "Le corps et le cœur en feu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[夕日/ゆうひ]に[向/む]かって　[走/はし]っていこうぜ！",
+    "french": "Courons vers le soleil couchant !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "[寒/さむ]い[日/ひ]も　[元気/げんき]にいこうぜ！！",
+    "french": "Même les jours froids, on reste en forme !!",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "[真夏/まなつ]の[太陽/たいよう]みたいに　[燃/も]えてるぜ！",
+    "french": "Je brûle comme le soleil d'été !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "どんな[逆境/ぎゃっきょう]でも　[魂/たましい][燃/も]やしていくぜ！",
+    "french": "Dans l'adversité, je brûle mon âme !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]いの[場/ば]さえあれば　[他/ほか]には[望/のぞ]まん。",
+    "french": "Un champ de bataille, je n'en demande pas plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[背中/せなか]を　[預/あず]けられる[者/もの]はいるか？",
+    "french": "Qui peut couvrir mes arrières ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[力/ちから]の[限界/げんかい]を[知/し]りたい…　それだけだ。",
+    "french": "Je veux connaître mes limites… c'est tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "[戦士/せんし]にふさわしいのは　[戦場/せんじょう]だ…。",
+    "french": "Le lieu d'un guerrier, c'est le champ de bataille…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "[最強/さいきょう]を[求/もと]める[旅/たび]に　[出/で]てみないか？",
+    "french": "Tu pars en quête de la force suprême ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "[同/おな]じ[力量/りきりょう]を[持/も]つ[者/もの]と　[出会/であ]ってみたい…。",
+    "french": "Je veux rencontrer un égal…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]いの[風/かぜ]が　[私/わたし]を[呼/よ]んでいる…。",
+    "french": "Le vent du combat m'appelle…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "よろしくたのむ。",
+    "french": "Je compte sur toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "うちの[寿司屋/すしや]は　[予約/よやく]で[半年待/はんとしま]ちだぜい。",
+    "french": "Mon resto de sushis : six mois d'attente !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "[寿司/すし]ネタは　[自分/じぶん]で[釣/つ]ってるんでぃ！",
+    "french": "Je pêche moi-même mon poisson !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "[寿司/すし]が[好/す]きなヤツぁ　[大歓迎/だいかんげい]だよ！",
+    "french": "Les fans de sushis sont les bienvenus !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]う[寿司屋/すしや]ってのに　なってみようかねぇ。",
+    "french": "Et si je devenais un sushi-man combattant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "[好/す]きな[寿司/すし]ネタ　[教/おし]えてくれよな！",
+    "french": "Dis-moi ton sushi préféré !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "[寿司/すし]のことなら　おまかせあれだ！",
+    "french": "Pour les sushis, compte sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "うまい[寿司/すし]をふるまうのが　[生/い]きがいだぜ！",
+    "french": "Régaler les gens de bons sushis, c'est ma vie !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "サビ[抜/ぬ]きでも　いいと[思/おも]うぜい！",
+    "french": "Sans wasabi, c'est bien aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "[寿司/すし]のこととありゃ　[一直線/いっちょくせん]よぉ！",
+    "french": "Quand il s'agit de sushis, je fonce !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "[合唱/がっしょう]コンクールのサークルやってま～す。",
+    "french": "J'anime un club de concours de chant.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "セミの[平均寿命/へいきんじゅみょう]をあげるのが[生/い]きがいです。",
+    "french": "Ma raison de vivre : rallonger la vie des cigales.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "セミ　お[好/す]きですか？",
+    "french": "Vous aimez les cigales ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "[山/やま]で[樹液/じゅえき][吸/す]ってます。",
+    "french": "Je bois de la sève dans la montagne.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "[口下手/くちべた]ですが…　[声/こえ]はよくホメられます。",
+    "french": "Je parle mal… mais on complimente ma voix.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "サプライズとか…　いいですよね。",
+    "french": "Les surprises… c'est bien, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "ひとりカラオケが　さみしくて…。",
+    "french": "Le karaoké tout seul, c'est triste…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "[毎日/まいにち]をたいせつに[過/す]ごしています。",
+    "french": "Je profite de chaque jour.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "[思/おも]い[出深/でぶか]い　[夏/なつ]にしましょう。",
+    "french": "Faisons de cet été un souvenir inoubliable.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "[子分/こぶん]はいらねぇ…　[背中/せなか][預/あず]けるダチがいい。",
+    "french": "Pas besoin de sbires… un pote, c'est mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "[困/こま]ったときには　オレを[呼/よ]びな。",
+    "french": "En cas de pépin, appelle-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "[弱/よわ]い[者/もの]いじめは　[許/ゆる]せねぇタチだぜ。",
+    "french": "Je supporte pas qu'on s'en prenne aux faibles.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]い[奴/やつ]は　オレがぶっ[飛/と]ばしてやる。",
+    "french": "Les méchants, je les éclate.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "『[仲間/なかま]』ってのは　いい[響/ひび]きだよな。",
+    "french": "« Copains », ça sonne bien, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "オレのダチになってくれよ。",
+    "french": "Deviens mon pote.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "いつでも　[胸/むね][張/は]っていきたいよな！",
+    "french": "Je veux toujours garder la tête haute !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "[男/おとこ]は[勇気/ゆうき]だ！",
+    "french": "Un homme, c'est du courage !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "オレが　ついていてやるぜ！",
+    "french": "Je suis avec toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川/たつみがわ]で[守/まも]り[神/がみ]をしている。　よろしくな。",
+    "french": "Je suis le protecteur de la rivière d'Émerade. Enchanté.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たな[友/とも]との[出会/であ]いか…　[素晴/すば]らしいな。",
+    "french": "Rencontrer un nouvel ami… merveilleux.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "[川/かわ]のせせらぎは　[心/こころ]が[落/お]ち[着/つ]くな。",
+    "french": "Le murmure de la rivière apaise le cœur.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "いつの[世/よ]も　[美/うつく]しい[川/かわ]でありたい…。",
+    "french": "Que la rivière reste belle à toute époque…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "[見知/みし]らぬ[街/まち]の[川/かわ]も　[見/み]てみたいものだ。",
+    "french": "J'aimerais voir les rivières d'autres villes.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "みずみずしい[果物/くだもの]に　[目/め]がなくてな…。",
+    "french": "Je ne résiste pas aux fruits juteux…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "[共/とも]に[清/きよ]らかな[川/かわ]を[守/まも]っていかないか？",
+    "french": "Protégeons ensemble une rivière limpide ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "[龍/りゅう]の[姿/すがた]では　[怖/こわ]がらせるかと[思/おも]ってな…。",
+    "french": "Sous ma forme de dragon, j'ai peur d'effrayer…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "かけっこで　[一等賞/いっとうしょう]とったウリ！",
+    "french": "J'ai gagné la course à pied, groin !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "[庶民/しょみん]の[暮/く]らしも　[悪/わる]くないウリ。",
+    "french": "La vie simple, c'est pas mal, groin.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "たけのこごはんが　[好/す]きウリ。",
+    "french": "J'aime le riz aux pousses de bambou, groin.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "[世/よ]を[忍/しの]ぶウリの[姿/すがた]で　[魂/こん]カツはじめたウリ。",
+    "french": "Incognito, j'ai commencé l'appli des âmes, groin.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "[風/かぜ]の[気持/きも]ちいい[場所/ばしょ]　[行/い]ってみたいウリ。",
+    "french": "Je veux aller là où le vent est doux, groin.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "シュミは　[山/やま]のぼりだウリ！",
+    "french": "Mon passe-temps : la randonnée, groin !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "[高/たか]い[山/やま]は　[好/す]きウリ？",
+    "french": "Tu aimes les hautes montagnes, groin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "きのこをさがすのが　[得意/とくい]ウリ♪",
+    "french": "Je suis doué pour trouver des champignons ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "[山/やま]のてっぺんで　[流/なが]れ[星/ぼし]を[見/み]るウリ！",
+    "french": "Voir des étoiles filantes au sommet, groin !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]の[世/よ]を　のんびり[散歩/さんぽ]するのも[悪/わる]くない。",
+    "french": "Flâner dans le monde des hommes, ce n'est pas mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "[神社/じんじゃ]に[参/まい]るのを　[日課/にっか]にしているぞ。",
+    "french": "Je vais au sanctuaire tous les jours.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "[揚/あ]げ[物/もの]を　[食/た]べに[行/い]かぬか？",
+    "french": "Allons manger des fritures ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は[昔/むかし]　[人/ひと]の[世/よ]で[教師/きょうし]をしていた[事/こと]がある。",
+    "french": "Autrefois, j'ai été professeur chez les humains.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "[尻尾/しっぽ]の[手入/てい]れは　[念入/ねんい]りに。",
+    "french": "Je soigne ma queue avec attention.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "[近所/きんじょ]の[子/こ]ぎつねが　[登録/とうろく]しろというのでな。",
+    "french": "Les renardeaux du coin m'ont dit de m'inscrire.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "[狐/きつね]の[妖術/ようじゅつ]　[教/おし]えてしんぜよう。",
+    "french": "Je vais t'apprendre la magie des renards.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]の[合/あ]う[者/もの][同士/どうし]　[仲良/なかよ]くやろう。",
+    "french": "Entendons-nous bien entre gens qui s'accordent.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "ボクとともだちに　なってみリ～ン♪",
+    "french": "Deviens mon ami, gling ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "[自転車仲間/じてんしゃなかま]に　なってくれませんか？",
+    "french": "Tu veux devenir mon compagnon de vélo ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "[思/おも]いっきり[走/はし]るの　[大好/だいす]きですっ！",
+    "french": "J'adore rouler à fond !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "[自転車/じてんしゃ]レースの[観戦/かんせん]が[好/す]きです。",
+    "french": "J'aime regarder les courses cyclistes.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "[休日/きゅうじつ]は　タイヤのメンテナンスしてます。",
+    "french": "Le week-end, j'entretiens mes pneus.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "[安全運転/あんぜんうんてん]を　こころがけてます！",
+    "french": "Je fais attention à rouler prudemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "[坂道/さかみち]を[下/くだ]るのが　とっても[好/す]きです！",
+    "french": "J'adore dévaler les pentes !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "ともに[感/かん]じましょう！　[風/かぜ]を！",
+    "french": "Ressentons ensemble… le vent !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "[雨/あめ]の[日/ひ]も[風/かぜ]の[日/ひ]も　どこまでも[走/はし]ります！",
+    "french": "Pluie ou vent, je roule jusqu'au bout !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "[煮/に]えたぎる[熱/あつ]き[寸胴/ずんどう]を　[体感/たいかん]せよ！",
+    "french": "Ressens la marmite brûlante !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "みそラーメンには　ちとウルサイですよ。",
+    "french": "Les ramen au miso, je suis exigeant.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "[当方/とうほう]　トンコツ[至上主義/しじょうしゅぎ]。　[同志/どうし][求/もと]む。",
+    "french": "Fan absolu du tonkotsu. Cherche camarades.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "しょうゆラーメンのウマい[店/みせ]　いっとくか？",
+    "french": "On va dans un bon resto de ramen au soja ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "[果/は]てなきラーメン[道/どう]を[歩/あゆ]んでいます。",
+    "french": "Je suis sur la voie infinie du ramen.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "３[食/しょく]おやつにラーメンは　[余裕/よゆう]でいけます。",
+    "french": "Des ramen aux trois repas et au goûter, sans problème.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "のびたラーメンなど　[言語道断/ごんごどうだん]だ！",
+    "french": "Des nouilles trop cuites, c'est impardonnable !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "トンコツしょうゆラーメンも　いけるぞ！",
+    "french": "Les ramen tonkotsu-soja aussi, ça passe !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "ラーメン[道/どう]を　[共/とも]にきわめよう！",
+    "french": "Perfectionnons ensemble la voie du ramen !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "ふたりの[未来/みらい]　いっしょに[見/み]てみませんか？",
+    "french": "On regarde notre avenir ensemble ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "ふだんは　[観光/かんこう]ガイドをやってます。",
+    "french": "D'habitude, je suis guide touristique.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        132
+      ]
+    ]
+  },
+  {
+    "source": "[仕事/しごと]がオフの[日/ひ]は　お[出/で]かけしたいです！",
+    "french": "Les jours de repos, j'aime sortir !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "うんがい[鏡/きょう][以外/いがい]のともだちも　ほしいので。",
+    "french": "Je veux des amis autres que des Télémir.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "[同僚/どうりょう]にナイショで　[魂/こん]カツはじめました。",
+    "french": "Je me suis inscrit en cachette de mes collègues.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "チャームポイントは　ズバリ[足/あし]です！",
+    "french": "Mon point fort ? Mes pieds, évidemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "[割/わ]れモノ[注意/ちゅうい]ってやつですね。",
+    "french": "Attention, fragile, comme on dit.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "どうでしょう　この[磨/みが]きあげたボディ！",
+    "french": "Alors, ce corps bien poli ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "[快適/かいてき]なワープをお[約束/やくそく]します。",
+    "french": "Je garantis une téléportation agréable.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "ボクが[人体/じんたい]のすべてを[教/おし]えてあげるからね。",
+    "french": "Je vais tout t'apprendre sur le corps humain.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "パーツの[落/お]ちやすさが　チャームポイント。",
+    "french": "Mon charme : mes pièces qui tombent facilement.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "[筋肉/きんにく]　けっこうついてるんですよ。",
+    "french": "J'ai pas mal de muscles, tu sais.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "[脳/のう]を[見/み]られるのは　ちょっとはずかしい…。",
+    "french": "Qu'on voie mon cerveau, ça me gêne un peu…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]では　[肝/きも]がすわってると[思/おも]いますね。",
+    "french": "Je crois que j'ai du foie… pardon, du cran.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "[緊張/きんちょう]して　[胃/い]がキリキリしますね…！",
+    "french": "Je stresse, j'ai l'estomac noué… !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "ボクの[心臓/しんぞう]…　バクバクです！",
+    "french": "Mon cœur… il bat à tout rompre !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "[肺/ハーイ]!　よろしくね！",
+    "french": "Poumon ! Enchanté, à pleins poumons !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]の[長/なが]さは　[腸/ちょう][並/な]みですよ！",
+    "french": "Ma patience est aussi longue que mes intestins !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　お[前/まえ]さん　[運/うん]がいいでやすね。",
+    "french": "Hé… Vous avez de la chance, vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし][入/はい]っていた　お[茶/ちゃ]の[味/あじ]が[忘/わす]れられやせん。",
+    "french": "Je n'oublie pas le goût du thé que je contenais.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "あったか～いおしるこ[缶/かん]に　あこがれてやす。",
+    "french": "Je rêve des canettes de shiruko bien chaudes.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "ジュースはやっぱり　[炭酸/たんさん]でやんす！",
+    "french": "Le jus, c'est gazeux ou rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "[朝/あさ]はブラックコーヒーで　シブく[決/き]めやす。",
+    "french": "Le matin, café noir, pour la classe.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "…いちごミルクが　[好/す]きなんでやす。",
+    "french": "… En fait, j'adore le lait à la fraise.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "[紅茶/こうちゃ]には　ちょっとコダワリがありやすぜ。",
+    "french": "Le thé, j'ai mes petites exigences.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "[転/ころ]がるままに　[旅/たび]する[空/あ]き[缶/かん]でやす。",
+    "french": "Une canette vide qui voyage au gré du vent.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "[世捨/よす]て[人/びと]ならぬ　[世捨/よす]てカンでございやす。",
+    "french": "Pas un ermite, mais une canette ermite.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "けっこう[器用/きよう]だって　[言/い]われるチョキね。",
+    "french": "On dit que je suis plutôt adroit, chok.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "オイラのハサミは　[切/き]れ[味/あじ][抜群/ばつぐん]チョキ～♪",
+    "french": "Mes pinces coupent super bien, chok ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "[貯金/ちょきん]が[趣味/しゅみ]チョキン。",
+    "french": "Mon passe-temps : épargner, chok.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "[実家/じっか]の[浜辺/はまべ]は　いいところチョキよ～♪",
+    "french": "La plage de mes parents est géniale, chok ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "ジャンケン[勝負/しょうぶ]は　[苦手/にがて]チョキ～。",
+    "french": "Je suis nul à pierre-feuille-ciseaux, chok.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "チョキチョキ[切/き]るなら　オイラの[出番/でばん]！",
+    "french": "Pour couper, chok chok, c'est moi qu'il faut !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "なかよしになれると　うれしいチョキ…。",
+    "french": "Je serais content qu'on s'entende bien, chok…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "いいご[縁/えん]が　あるといいチョキ～。",
+    "french": "Pourvu que je fasse une belle rencontre, chok.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "マヨネーズ　いっぱいかけて[食/た]べよ～。",
+    "french": "Avec plein de mayonnaise, miam !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "お[肉/にく]の[脂身/あぶらみ]　[食/た]べてあげよっか～？",
+    "french": "Je te mange le gras de ta viande ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "ラーメンのスープ　[全部/ぜんぶ][飲/の]んじゃうんだぁ。",
+    "french": "Je bois tout le bouillon des ramen.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "ジューシーな[脂/あぶら]に　ときめいちゃう～！",
+    "french": "La graisse juteuse me fait craquer !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "おいしそうに[食/た]べるねって　[言/い]われるよ～！",
+    "french": "On me dit que je mange avec appétit !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "あぶらっこい[物/もの]　なんでも[食/た]べてあげる～。",
+    "french": "Tout ce qui est gras, je te le mange.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "ボクといっしょに　[食/た]べ[歩/ある]きしようよ！",
+    "french": "Viens faire une tournée gourmande avec moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "ボクのお[気/き]に[入/い]りのハム　[食/た]べてみる？",
+    "french": "Tu veux goûter mon jambon préféré ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "[幼/おさな]い[息子/むすこ]と　[二匹/にひき]で[暮/く]らしています。",
+    "french": "Je vis seul avec mon jeune fils.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "[子育/こそだ]てについて　いっしょに[話/はな]しませんか？",
+    "french": "Parlons d'éducation ensemble ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "[子/こ]どもの[笑顔/えがお]を[見/み]るのが　[好/す]きなんです。",
+    "french": "J'aime voir les enfants sourire.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        176
+      ]
+    ]
+  },
+  {
+    "source": "がんばるお[父/とう]さんです。",
+    "french": "Un papa qui fait de son mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "うちの[子/こ]　とってもかわいいんですよ。",
+    "french": "Mon petit est trop mignon, vous savez.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "[木彫/きぼ]りの[温/あたた]かさがチャームポイントです！",
+    "french": "Mon charme : la chaleur du bois sculpté !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "[趣味/しゅみ]は　[子/こ]どもとの　ゆび[相撲/ずもう]です！",
+    "french": "Mon passe-temps : le bras de fer pouce avec mon fils !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "[息子/むすこ]がいるから　[強/つよ]くなれるんです。",
+    "french": "C'est grâce à mon fils que je suis fort.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[闇/やみ]を　[味/あじ]わいたい[者/もの]はおるかのう。",
+    "french": "Qui veut goûter à mes ténèbres ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "[太陽/たいよう]の[光/ひかり]は　[苦手/にがて]なのじゃ…。",
+    "french": "Je n'aime pas la lumière du soleil…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]の[星/ほし]を[数/かぞ]えるのが　[好/す]きなのじゃ。",
+    "french": "J'aime compter les étoiles la nuit.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        184
+      ]
+    ]
+  },
+  {
+    "source": "フフ　[私/わたし]が[地獄/じごく]を[案内/あんない]してやるぞ。",
+    "french": "Hé hé, je vais te faire visiter l'Enfer.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        185
+      ]
+    ]
+  },
+  {
+    "source": "ひとりでは　[退屈/たいくつ]なのじゃ。",
+    "french": "Tout seul, je m'ennuie.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        186
+      ]
+    ]
+  },
+  {
+    "source": "おいしいものが[食/た]べたいのじゃ！",
+    "french": "Je veux manger des bonnes choses !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        187
+      ]
+    ]
+  },
+  {
+    "source": "[闇/やみ]に[包/つつ]まれるのも　[心地/ここち]よいぞ…？",
+    "french": "Être enveloppé de ténèbres, c'est agréable… non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        188
+      ]
+    ]
+  },
+  {
+    "source": "[駄菓子/だがし]を[集/あつ]めているのじゃ。",
+    "french": "Je collectionne les bonbons.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "[夏/なつ]の[夜/よる]は…　[誰/だれ]かと[月見/つきみ]をするのも[悪/わる]くない。",
+    "french": "Les nuits d'été… admirer la lune à deux, pas mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[興味/きょうみ]をひく[者/もの]はいるのでしょうかね。",
+    "french": "Quelqu'un saura-t-il éveiller mon intérêt ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "[暇/ひま]つぶしにはなりそうですね。",
+    "french": "Ça pourrait faire passer le temps.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "この[私/わたし]に[見合/みあ]う　[強/つよ]き[者/もの]がいるかな…？",
+    "french": "Y a-t-il quelqu'un d'assez fort pour moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "[冷/つめ]たいうどんが　おいしい[季節/きせつ]ですよ。",
+    "french": "C'est la saison des udon froids.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        194
+      ]
+    ]
+  },
+  {
+    "source": "たまには[人/ひと]と[過/す]ごすのも[悪/わる]くないでしょう。",
+    "french": "Passer du temps avec les gens, de temps en temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        195
+      ]
+    ]
+  },
+  {
+    "source": "[望/のぞ]むなら　[私/わたし]が[手/て]を[貸/か]しましょう。",
+    "french": "Si vous le voulez, je vous aiderai.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        196
+      ]
+    ]
+  },
+  {
+    "source": "[強/つよ]く[気高/けだか]くあることが　[私/わたし]の[誇/ほこ]りです。",
+    "french": "Ma fierté : rester forte et noble.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        197
+      ]
+    ]
+  },
+  {
+    "source": "[品/ひん]のない[方/かた]は　お[断/ことわ]りですよ。",
+    "french": "Les gens sans manières, non merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        198
+      ]
+    ]
+  },
+  {
+    "source": "[水/みず]のトラブルなら　まかせてくれ！",
+    "french": "Pour les problèmes de plomberie, compte sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        199
+      ]
+    ]
+  },
+  {
+    "source": "[安心/あんしん]したまえ！　こう[見/み]えて[最新型/さいしんがた]だ！",
+    "french": "Rassure-toi ! Malgré les apparences, dernier modèle !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        200
+      ]
+    ]
+  },
+  {
+    "source": "むむっ！？　[助/たす]けを[呼/よ]ぶ[声/こえ]がするぞ！",
+    "french": "Hmm ?! J'entends un appel à l'aide !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        201
+      ]
+    ]
+  },
+  {
+    "source": "ホコリめ！　[部屋/へや]のスミに[逃/に]げても[無駄/むだ]だ！",
+    "french": "Poussière ! Inutile de fuir dans les coins !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        202
+      ]
+    ]
+  },
+  {
+    "source": "２４[時間/じかん]　[完全/かんぜん]サポートするぞ！",
+    "french": "Assistance complète 24 h/24 !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        203
+      ]
+    ]
+  },
+  {
+    "source": "お[部屋/へや]のお[掃除/そうじ]か？　[望/のぞ]むところだ！",
+    "french": "Le ménage de ta chambre ? Avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        204
+      ]
+    ]
+  },
+  {
+    "source": "[美/うつく]しい…　やはりキレイなお[部屋/へや]が[一番/いちばん]だ！",
+    "french": "Magnifique… Une chambre propre, rien de mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        205
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が[来/き]たからには　もう[安心/あんしん]だ！",
+    "french": "Maintenant que je suis là, plus d'inquiétude !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        206
+      ]
+    ]
+  },
+  {
+    "source": "[地震/じしん]！　[雷/かみなり]！　[火事/かじ]オトン！！",
+    "french": "Séisme ! Tonnerre ! Incendie… papa !!",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        207
+      ]
+    ]
+  },
+  {
+    "source": "[根性/こんじょう]のあるヤツが[好/す]きじゃのう！",
+    "french": "J'aime les gens qui ont du cran !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        208
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]は　[盆栽/ぼんさい]が[楽/たの]しくてな。",
+    "french": "Ces temps-ci, les bonsaïs m'amusent.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        209
+      ]
+    ]
+  },
+  {
+    "source": "[年寄/としよ]りあつかい　するんじゃないぞ。",
+    "french": "Ne me traite pas comme un vieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        210
+      ]
+    ]
+  },
+  {
+    "source": "ビリビリに　シビれるヤツはおらんか？",
+    "french": "Quelqu'un qui me fera des étincelles ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        211
+      ]
+    ]
+  },
+  {
+    "source": "だてに[長生/ながい]きはしとらんぞ。",
+    "french": "Je n'ai pas vécu aussi longtemps pour rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        212
+      ]
+    ]
+  },
+  {
+    "source": "わからんことは　[何/なん]でも[聞/き]くがよい。",
+    "french": "Si tu ne sais pas quelque chose, demande.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        213
+      ]
+    ]
+  },
+  {
+    "source": "[新/あたら]しい[着物/きもの]でも[仕立/した]てるかのう。",
+    "french": "Je vais peut-être me faire faire un nouveau kimono.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        214
+      ]
+    ]
+  },
+  {
+    "source": "このヒゲは　わしの[自慢/じまん]じゃ。",
+    "french": "Cette barbe, c'est ma fierté.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        215
+      ]
+    ]
+  },
+  {
+    "source": "ボクのこと　[見/み]つけられる～？",
+    "french": "Tu arriveras à me trouver ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        216
+      ]
+    ]
+  },
+  {
+    "source": "[遊/あそ]んでくれるひと　いないかな～！",
+    "french": "Il n'y a personne pour jouer avec moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        217
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　ほら　[遊/あそ]ぼうよ…。",
+    "french": "Dis, allez, on joue…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        218
+      ]
+    ]
+  },
+  {
+    "source": "かくれんぼなら　[負/ま]けないよ！",
+    "french": "À cache-cache, je ne perds jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        219
+      ]
+    ]
+  },
+  {
+    "source": "おばあちゃんが[大好/だいす]きなんだ～！",
+    "french": "J'adore ma mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        220
+      ]
+    ]
+  },
+  {
+    "source": "だれか～　ボクも[仲間/なかま]に[入/い]れてよ～！",
+    "french": "Hé ! Laissez-moi jouer avec vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        221
+      ]
+    ]
+  },
+  {
+    "source": "どこに　かくれようかな～？",
+    "french": "Où est-ce que je vais me cacher ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        222
+      ]
+    ]
+  },
+  {
+    "source": "かくれるのも[見/み]つけるのも[得意/とくい]だよ！",
+    "french": "Je suis doué pour me cacher et pour trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        223
+      ]
+    ]
+  },
+  {
+    "source": "ちうちうちうちう…　ぢゅううううっ！",
+    "french": "Tchou-tchou-tchou… slurrrp !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        224
+      ]
+    ]
+  },
+  {
+    "source": "おいしい[妖気/ようき]の[持/も]ち[主/ぬし]はどこかなぁ～。",
+    "french": "Où est quelqu'un à l'énergie Yo-kai savoureuse ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        225
+      ]
+    ]
+  },
+  {
+    "source": "[妖気/ようき]をたらふく　[吸/す]いに[行/い]こうっちう～。",
+    "french": "Allons aspirer plein d'énergie Yo-kai, tchou !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        226
+      ]
+    ]
+  },
+  {
+    "source": "[布/ぬの]にくるまれるのが　だいすきっちう～。",
+    "french": "J'adore être emmitouflé dans un tissu, tchou.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        227
+      ]
+    ]
+  },
+  {
+    "source": "ちうちう…　ドキドキしちゃうね。",
+    "french": "Tchou-tchou… mon cœur s'emballe.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        228
+      ]
+    ]
+  },
+  {
+    "source": "[一緒/いっしょ]に　お[布団/ふとん]にくるまるちう？",
+    "french": "On s'emmitoufle ensemble dans la couette, tchou ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        229
+      ]
+    ]
+  },
+  {
+    "source": "ぴったり　くっついてたいね～。",
+    "french": "Je veux rester collé à toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        230
+      ]
+    ]
+  },
+  {
+    "source": "ちうちうするのは[愛情表現/あいじょうひょうげん]だよ～。",
+    "french": "Faire tchou-tchou, c'est une marque d'affection.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        231
+      ]
+    ]
+  },
+  {
+    "source": "ぼくが[集/あつ]めた[妖気/ようき]をプレゼントちう～！",
+    "french": "Je t'offre l'énergie Yo-kai que j'ai récoltée, tchou !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        232
+      ]
+    ]
+  },
+  {
+    "source": "この[世/よ]のすべては　[儚/はかな]いものだな…。",
+    "french": "Tout en ce monde est éphémère…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        233
+      ]
+    ]
+  },
+  {
+    "source": "[友/とも]を[求/もと]めるのは　いたしかたなし…。",
+    "french": "Chercher des amis… c'est inévitable…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        234
+      ]
+    ]
+  },
+  {
+    "source": "[一期一会/いちごいちえ]も　いたしかたなし…。",
+    "french": "Les rencontres uniques… c'est inévitable…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        235
+      ]
+    ]
+  },
+  {
+    "source": "そば[屋/や]めぐりが　[拙者/せっしゃ]の[趣味/しゅみ]だ。",
+    "french": "Mon passe-temps : la tournée des restos de soba.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        236
+      ]
+    ]
+  },
+  {
+    "source": "[剣/けん]の[手入/てい]れには　ちぃと[自信/じしん]があるぞ。",
+    "french": "Pour l'entretien d'un sabre, j'ai du savoir-faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        237
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]いは　あまり[好/す]かぬのだ…。",
+    "french": "Je n'aime guère le combat…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        238
+      ]
+    ]
+  },
+  {
+    "source": "[拙者/せっしゃ]　[無駄/むだ]な[殺生/せっしょう]はしないと[決/き]めている。",
+    "french": "Je me suis juré de ne pas tuer inutilement.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        239
+      ]
+    ]
+  },
+  {
+    "source": "[争/あらそ]いもまた　[世/よ]の[常/つね]であるか…。",
+    "french": "Le conflit est aussi le lot de ce monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        240
+      ]
+    ]
+  },
+  {
+    "source": "[情/なさ]けは[人/ひと]の[為/ため]ならず。",
+    "french": "Qui fait le bien en reçoit en retour.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        241
+      ]
+    ]
+  },
+  {
+    "source": "はぁ！？　ちょんまげじゃないわよ！",
+    "french": "Quoi ?! C'est pas un chignon de samouraï !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        242
+      ]
+    ]
+  },
+  {
+    "source": "アタシより[強/つよ]いやつ　いるかしら！",
+    "french": "Y a quelqu'un de plus fort que moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        243
+      ]
+    ]
+  },
+  {
+    "source": "[稽古/けいこ]の[相手/あいて]をさがしてるの！",
+    "french": "Je cherche un partenaire d'entraînement !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        244
+      ]
+    ]
+  },
+  {
+    "source": "[勝負/しょうぶ]なら　いつだって[受/う]けて[立/た]つ！",
+    "french": "Un duel ? J'accepte quand tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        245
+      ]
+    ]
+  },
+  {
+    "source": "どんな[相手/あいて]でも　ぜったい[勝/か]つ！",
+    "french": "Quel que soit l'adversaire, je gagne !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        246
+      ]
+    ]
+  },
+  {
+    "source": "[剣/けん]の[道/みち]は　[奥/おく]が[深/ふか]いわよ。",
+    "french": "La voie du sabre est profonde.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        247
+      ]
+    ]
+  },
+  {
+    "source": "この[鈴飾/すずかざ]り　けっこう[気/き]に[入/い]ってるの。",
+    "french": "J'aime bien cette décoration à grelots.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        248
+      ]
+    ]
+  },
+  {
+    "source": "だれが[相手/あいて]だって　[真剣勝負/しんけんしょうぶ]よ！",
+    "french": "Contre n'importe qui, c'est un vrai duel !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        249
+      ]
+    ]
+  },
+  {
+    "source": "アタシの[一本/いっぽん]は　[重/おも]いわよ！",
+    "french": "Mes coups, ils sont lourds !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        250
+      ]
+    ]
+  },
+  {
+    "source": "すべて　[闇/やみ]に[消/き]えればいい…。",
+    "french": "Que tout disparaisse dans les ténèbres…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        251
+      ]
+    ]
+  },
+  {
+    "source": "[影/かげ]の[中/なか]でしか　[生/い]きたことがない…。",
+    "french": "Je n'ai jamais vécu que dans l'ombre…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        252
+      ]
+    ]
+  },
+  {
+    "source": "[光/ひかり]あるところに　[影/かげ]もあるものだ…。",
+    "french": "Là où il y a de la lumière, il y a de l'ombre…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        253
+      ]
+    ]
+  },
+  {
+    "source": "[影/かげ]もまた　[光/ひかり]が[必要/ひつよう]なのかもしれない…。",
+    "french": "L'ombre aussi a peut-être besoin de lumière…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        254
+      ]
+    ]
+  },
+  {
+    "source": "[明/あか]るいところは　オレにはまぶしい…。",
+    "french": "Les endroits éclairés m'éblouissent…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        255
+      ]
+    ]
+  },
+  {
+    "source": "なぜ　みんな[暗闇/くらやみ]を[恐/おそ]れる…？",
+    "french": "Pourquoi tout le monde a peur du noir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        256
+      ]
+    ]
+  },
+  {
+    "source": "[影/かげ]はいつでも　お[前/まえ]の[傍/そば]にいる。",
+    "french": "L'ombre est toujours à tes côtés.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        257
+      ]
+    ]
+  },
+  {
+    "source": "こんなオレに　[友/とも]ができるのだろうか…。",
+    "french": "Quelqu'un comme moi peut-il avoir un ami…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        258
+      ]
+    ]
+  },
+  {
+    "source": "カツオぶしは　[好/す]きでござるか？",
+    "french": "Aimez-vous les copeaux de bonite ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        259
+      ]
+    ]
+  },
+  {
+    "source": "[背中/せなか]を[預/あず]けられる　[友/とも]がほしいでござるな。",
+    "french": "Je cherche un ami qui couvre mes arrières.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        260
+      ]
+    ]
+  },
+  {
+    "source": "サムライ[魂/だましい]は　[不滅/ふめつ]でござるよ…。",
+    "french": "L'âme du samouraï est immortelle…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        261
+      ]
+    ]
+  },
+  {
+    "source": "[俳句/はいく]を[詠/よ]むのが　[好/す]きでござる。",
+    "french": "J'aime composer des haïkus.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        262
+      ]
+    ]
+  },
+  {
+    "source": "[猫/ねこ]じゃらしには　[弱/よわ]いのでござる…。",
+    "french": "Je suis faible face aux plumeaux à chat…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        263
+      ]
+    ]
+  },
+  {
+    "source": "それがし　[友/とも]を[求/もと]めているでござる！",
+    "french": "Je cherche des amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        264
+      ]
+    ]
+  },
+  {
+    "source": "[居合斬/いあいぎ]りが　[得意/とくい]でござるよ。",
+    "french": "Le iaijutsu, c'est ma spécialité.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        265
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　ちょっと[人見知/ひとみし]りでござる…。",
+    "french": "En fait, je suis un peu timide…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        266
+      ]
+    ]
+  },
+  {
+    "source": "[吾輩/わがはい]の[相棒/あいぼう]となる[者/もの]をさがしている。",
+    "french": "Je cherche quelqu'un pour être mon partenaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        267
+      ]
+    ]
+  },
+  {
+    "source": "まっちんぐ　というのはよくわからぬ。",
+    "french": "Le « matching », je ne comprends pas bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        268
+      ]
+    ]
+  },
+  {
+    "source": "[袖/そで][振/ふ]り[合/あ]うも…　[多少/たしょう]の[縁/えん]だな。",
+    "french": "Toute rencontre a sa raison d'être.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        269
+      ]
+    ]
+  },
+  {
+    "source": "[昔/むかし]ながらの[物/もの]が[好/す]きだ。",
+    "french": "J'aime les choses d'autrefois.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        270
+      ]
+    ]
+  },
+  {
+    "source": "[故/ふる]きを[温/たず]ねて[新/あたら]しきを[知/し]るべし…。",
+    "french": "Étudier le passé pour comprendre le présent…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        271
+      ]
+    ]
+  },
+  {
+    "source": "こうした[出会/であ]いも　[悪/わる]くはないかもしれん。",
+    "french": "Ce genre de rencontre n'est peut-être pas si mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        272
+      ]
+    ]
+  },
+  {
+    "source": "[吾輩/わがはい]の[力/ちから]を[欲/ほっ]する[者/もの]がいるのか？",
+    "french": "Quelqu'un désire mon pouvoir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        273
+      ]
+    ]
+  },
+  {
+    "source": "そばの[香/かお]りが[好/す]きなのだ。",
+    "french": "J'aime le parfum du soba.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        274
+      ]
+    ]
+  },
+  {
+    "source": "ハッピーラッキーカムカムだよ～♪",
+    "french": "Bonheur, chance, venez, venez ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        275
+      ]
+    ]
+  },
+  {
+    "source": "[四葉/よつば]のクローバーさがしにいこうよ！",
+    "french": "Allons chercher des trèfles à quatre feuilles !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        276
+      ]
+    ]
+  },
+  {
+    "source": "おみくじは　いつも[大吉/だいきち]なんだ～！",
+    "french": "Aux oracles, je tire toujours la grande chance !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        277
+      ]
+    ]
+  },
+  {
+    "source": "だれかが[幸/しあわ]せそうだと　ボクも[幸/しあわ]せ～。",
+    "french": "Quand quelqu'un est heureux, moi aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        278
+      ]
+    ]
+  },
+  {
+    "source": "だれかに　[幸/しあわ]せを[届/とど]けに[行/い]きたいな♪",
+    "french": "Je veux aller apporter du bonheur à quelqu'un ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        279
+      ]
+    ]
+  },
+  {
+    "source": "ボクといると　[幸/しあわ]せがおとずれるんだって？",
+    "french": "Il paraît qu'avec moi, le bonheur arrive ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        280
+      ]
+    ]
+  },
+  {
+    "source": "[幸運/こううん]は　[自分/じぶん]でつかむものなんだって。",
+    "french": "La chance, il faut la saisir soi-même.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        281
+      ]
+    ]
+  },
+  {
+    "source": "パワースポットって[行/い]ってみたいね！",
+    "french": "J'aimerais visiter des hauts lieux d'énergie !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        282
+      ]
+    ]
+  },
+  {
+    "source": "お[守/まも]り　たくさん[集/あつ]めてるんだ～♪",
+    "french": "Je collectionne plein de porte-bonheur ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        283
+      ]
+    ]
+  },
+  {
+    "source": "[晴/は]れた[日/ひ]は　[水/みず]あびしてえな。",
+    "french": "Les jours de soleil, j'ai envie de me baigner.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        284
+      ]
+    ]
+  },
+  {
+    "source": "[芯/しん]の[強/つよ]いやつは　かっこいいよな。",
+    "french": "Les gens au caractère fort, c'est classe.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        285
+      ]
+    ]
+  },
+  {
+    "source": "ゲコッ　オレと[遊/あそ]びたいやついるか？",
+    "french": "Croâ ! Qui veut jouer avec moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        286
+      ]
+    ]
+  },
+  {
+    "source": "オレの[自慢/じまん]は　この[髪/かみ]だね！",
+    "french": "Ma fierté, c'est ma coiffure !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        287
+      ]
+    ]
+  },
+  {
+    "source": "オレを[選/えら]ばないなんて　[損/そん]するぜ？",
+    "french": "Pas me choisir, c'est perdre au change !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        288
+      ]
+    ]
+  },
+  {
+    "source": "…[実/じつ]は　[夜/よる]のほうが[得意/とくい]なんだぜ。",
+    "french": "… En fait, je suis plus à l'aise la nuit.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        289
+      ]
+    ]
+  },
+  {
+    "source": "オレと[一緒/いっしょ]に　[日向/ひなた]ぼっこでもするか？",
+    "french": "On fait la sieste au soleil ensemble ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        290
+      ]
+    ]
+  },
+  {
+    "source": "[泳/およ]ぎなら　いくらでもいけるぜ！",
+    "french": "Nager, je peux le faire à l'infini !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        291
+      ]
+    ]
+  },
+  {
+    "source": "[毎日/まいにち]　[稽古/けいこ]をしているぞ！　どや～っ！",
+    "french": "Je m'entraîne tous les jours ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        292
+      ]
+    ]
+  },
+  {
+    "source": "[好/す]き[嫌/きら]いはあまりしないぞ！　どや～っ！",
+    "french": "Je ne fais pas trop le difficile ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        293
+      ]
+    ]
+  },
+  {
+    "source": "[業物/わざもの]の[剣/けん]を[見/み]せてやろう！　どや～っ！",
+    "french": "Je vais te montrer ma lame de maître ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        294
+      ]
+    ]
+  },
+  {
+    "source": "ふかふかの[尻尾/しっぽ]が[自慢/じまん]だぞ！　どや～っ！",
+    "french": "Ma queue toute douce, c'est ma fierté ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        295
+      ]
+    ]
+  },
+  {
+    "source": "おれの[剣技/けんぎ]を[見/み]せてやろう！　どや～っ！",
+    "french": "Je vais te montrer ma technique ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        296
+      ]
+    ]
+  },
+  {
+    "source": "み…　[耳/みみ]はもふもふするなよ！　どや…！",
+    "french": "Ne c… caresse pas mes oreilles ! Et… toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        297
+      ]
+    ]
+  },
+  {
+    "source": "おれがいれば[百人力/ひゃくにんりき]だぞ！　どや～っ！",
+    "french": "Avec moi, on vaut cent hommes ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        298
+      ]
+    ]
+  },
+  {
+    "source": "[立派/りっぱ]なマユゲだろう！　どや～っ！",
+    "french": "De beaux sourcils, hein ! Et toc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        299
+      ]
+    ]
+  },
+  {
+    "source": "カリコリカリコリカリコリカリコリ…。",
+    "french": "Cric-croc cric-croc cric-croc cric-croc…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        300
+      ]
+    ]
+  },
+  {
+    "source": "たくさん　けずってあげるカリ～！",
+    "french": "Je vais t'en tailler plein, cric !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        301
+      ]
+    ]
+  },
+  {
+    "source": "えんぴつ　[持/も]ってないカリ？",
+    "french": "Tu n'as pas de crayon, cric ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        302
+      ]
+    ]
+  },
+  {
+    "source": "あんまり　カリカリしちゃダメコリ。",
+    "french": "Faut pas trop t'énerver, croc.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        303
+      ]
+    ]
+  },
+  {
+    "source": "[濃/こ]い[目/め]のえんぴつが　おいしいカリ。",
+    "french": "Les crayons bien gras, c'est bon, cric.",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        304
+      ]
+    ]
+  },
+  {
+    "source": "[指/ゆび]なんか[入/い]れたら　[絶対/ぜったい]ダメだコリ！",
+    "french": "Surtout, ne mets pas tes doigts dedans, croc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        305
+      ]
+    ]
+  },
+  {
+    "source": "シャーペンけずって　[怒/おこ]られたカリ…。",
+    "french": "J'ai taillé un critérium, on m'a grondé, cric…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        306
+      ]
+    ]
+  },
+  {
+    "source": "とがったえんぴつには　[注意/ちゅうい]カリ！",
+    "french": "Attention aux crayons bien pointus, cric !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        307
+      ]
+    ]
+  },
+  {
+    "source": "カリカリ[怒/おこ]っちゃダメコリ～！",
+    "french": "Faut pas s'énerver, croc !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        308
+      ]
+    ]
+  },
+  {
+    "source": "[修羅/しゅら]の[国/くに]から　やってきたぜ！",
+    "french": "Je viens du pays des démons !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        309
+      ]
+    ]
+  },
+  {
+    "source": "ほとばしる[運命/うんめい]を[感/かん]じるぜ！",
+    "french": "Je sens un destin bouillonnant !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        310
+      ]
+    ]
+  },
+  {
+    "source": "[熱/あつ]い[心/こころ]で　しゅらっと[行/い]くぜ！",
+    "french": "Avec un cœur brûlant, je fonce !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        311
+      ]
+    ]
+  },
+  {
+    "source": "[熱/あつ]いヤツと　ともだちになるぜ！",
+    "french": "Je veux devenir ami avec des gens passionnés !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        312
+      ]
+    ]
+  },
+  {
+    "source": "[燃/も]え[上/あ]がるようなヤツと[出会/であ]いたいぜ！",
+    "french": "Je veux rencontrer quelqu'un d'enflammé !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        313
+      ]
+    ]
+  },
+  {
+    "source": "ニラんでるわけじゃないんだぜ…！",
+    "french": "Je ne te fusille pas du regard… !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        314
+      ]
+    ]
+  },
+  {
+    "source": "[暑/あつ]さには　めっぽう[強/つよ]いぜ！",
+    "french": "Je résiste super bien à la chaleur !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        315
+      ]
+    ]
+  },
+  {
+    "source": "この[熱/あつ]い[思/おも]い　[受/う]けとってほしいぜ！",
+    "french": "Je veux que tu reçoives ces sentiments brûlants !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        316
+      ]
+    ]
+  },
+  {
+    "source": "ルールって　[本当/ほんとう]にいいものですね…。",
+    "french": "Les règles, c'est vraiment bien…",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        317
+      ]
+    ]
+  },
+  {
+    "source": "ルールは[守/まも]ってこそ　ルールなんです！",
+    "french": "Une règle n'en est une que si on la respecte !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        318
+      ]
+    ]
+  },
+  {
+    "source": "[遅刻/ちこく]はダメですよ！　[時間/じかん]は[守/まも]りましょう！",
+    "french": "Pas de retard ! Soyons ponctuels !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        319
+      ]
+    ]
+  },
+  {
+    "source": "ピーマン[残/のこ]すなんて　ダメですよ！",
+    "french": "Laisser les poivrons, c'est interdit !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        320
+      ]
+    ]
+  },
+  {
+    "source": "[横断歩道/おうだんほどう]は　[手/て]をあげてわたりましょうね！",
+    "french": "On traverse au passage piéton en levant la main !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        321
+      ]
+    ]
+  },
+  {
+    "source": "[廊下/ろうか]は[走/はし]らない！　ダメ！　[絶対/ぜったい]！",
+    "french": "On ne court pas dans les couloirs ! Interdit !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        322
+      ]
+    ]
+  },
+  {
+    "source": "[歩/ある]きスマホは[危険/きけん]です！　ダメったらダメ！",
+    "french": "Le téléphone en marchant, c'est dangereux ! Interdit !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        323
+      ]
+    ]
+  },
+  {
+    "source": "[立入禁止/たちいりきんし]の[場所/ばしょ]に[入/はい]ったらダメですからね！",
+    "french": "Pas question d'entrer dans les zones interdites !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        324
+      ]
+    ]
+  },
+  {
+    "source": "[意味/いみ]なく[火災報知器/かさいほうちき]を[鳴/な]らしたらダメです！",
+    "french": "Ne déclenchez pas l'alarme incendie pour rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        325
+      ]
+    ]
+  },
+  {
+    "source": "べっべっ　べべべー　べっちゃ～ぁ～ん♪",
+    "french": "Splotch, splotch, splooooootch ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        326
+      ]
+    ]
+  },
+  {
+    "source": "べちゃ…　いっしょに　あそぼう～！",
+    "french": "Splotch… viens jouer avec moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        327
+      ]
+    ]
+  },
+  {
+    "source": "べべ…　どろんこ[遊/あそ]びが　[大好/だいす]きなんだ～♪",
+    "french": "Sp… J'adore jouer dans la boue ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        328
+      ]
+    ]
+  },
+  {
+    "source": "たくさんがんばったら　ホメてくれる？",
+    "french": "Si je fais de mon mieux, tu me féliciteras ?",
+    "review": "manual",
+    "locations": [
+      [
+        "konkatsu_text.cfg.bin",
+        329
+      ]
+    ]
+  }
+]

@@ -1,0 +1,453 @@
+[
+  {
+    "source": "お[前/まえ]たちの[絆/きずな]の[力/ちから]　しかと[見/み]せてもらった。",
+    "french": "J'ai bien vu la force de votre lien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…やはり　[人間/にんげん]というのは[興味深/きょうみぶか]い。",
+    "french": "… Les humains sont vraiment fascinants.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[身/み]で　これ[以上研究/いじょうけんきゅう]に\n[励/はげ]むことができないのが[残念/ざんねん]だ。",
+    "french": "Dommage que, dans cet état,\nje ne puisse plus poursuivre mes recherches.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "その[人間/にんげん]に[生/う]まれ[変/か]わったってこと\n[忘/わす]れてない？",
+    "french": "Tu n'oublies pas que tu t'es justement\nréincarné en humain ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふっ　そうだったな。",
+    "french": "Hmph, c'est vrai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ハハハッ。",
+    "french": "Hahaha.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ふっ…　それにしても　[宝剣殿/ほうけんでん]とは[懐/なつ]かしい。",
+    "french": "Hmph… quand même, le pavillon de l'épée, ça me rappelle des souvenirs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[懐/なつ]かしいって…\nここって　そんなに[昔/むかし]からある[場所/ばしょ]だったのか…！",
+    "french": "Des souvenirs… ?\nCet endroit existe depuis si longtemps… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が　まだ[研究者/けんきゅうしゃ]として[駆/か]け[出/だ]しのころ\n[寝食/しんしょく]を[忘/わす]れて　[研究/けんきゅう]に[没頭/ぼっとう]した。",
+    "french": "Quand je débutais comme chercheur,\nj'en oubliais de manger et de dormir, plongé dans mes recherches.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "いわば[研究者/けんきゅうしゃ]としての\n[基礎/きそ]を[身/み]につけた[場所/ばしょ]だな。",
+    "french": "C'est en quelque sorte l'endroit où j'ai acquis\nles bases du chercheur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[朱雀/すざく]たちと[出会/であ]ったのも\nそのころだったな。",
+    "french": "D'ailleurs, c'est aussi à cette époque\nque j'ai rencontré Suzaku et les autres.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "え！？　[朱雀/すざく]って[剣武魔神/けんぶまじん]の？",
+    "french": "Hein ?! Suzaku, le dieu guerrier ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "でも[彼/かれ]らは[妖聖剣/ようせいけん]の[守護者/しゅごしゃ]なんじゃ…。",
+    "french": "Mais ce sont les gardiens des épées sacrées…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　そのあたりのことも\nお[前/まえ]には[話/はな]しておいた[方/ほう]がよいだろうな。",
+    "french": "Je vois… il vaut mieux que je te raconte\naussi cette partie de l'histoire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[朱雀/すざく]　[玄武/げんぶ]　[白虎/びゃっこ]　[阿修羅/あしゅら]　[不動明王/ふどうみょうおう]の[五人/ごにん]は\nもともとは　ふつうの[妖怪/ようかい]であったのだ。",
+    "french": "Suzaku, Genbu, Byakko, Azura et Fudo-Myou, tous les cinq,\nétaient à l'origine des Yo-kai ordinaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が[指揮/しき]する[隊/たい]に[所属/しょぞく]していて\n[幾度/いくど]となく　ともに[戦場/せんじょう]を[駆/か]け[回/まわ]った。",
+    "french": "Ils faisaient partie de l'unité que je commandais,\net nous avons combattu ensemble sur bien des champs de bataille.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]が５[人/にん]そろってる[部隊/ぶたい]か…。\nきっと　とんでもなく[活躍/かつやく]したんだろうね。",
+    "french": "Une unité avec les cinq dieux guerriers…\nIls ont dû accomplir des exploits incroyables.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　[一人/ひとり]ひとりが[勇敢/ゆうかん]な[将/しょう]だったこともあり\n[数々/かずかず]の[武功/ぶこう]を[挙/あ]げたものだ…。",
+    "french": "Oui, chacun était un général courageux,\net ils ont accompli de nombreux faits d'armes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そして[私/わたし]の[死後/しご]　その[想/おも]いを[継/つ]いでくれたのだろう。",
+    "french": "Et après ma mort, ils ont sans doute repris mon vœu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[呪/のろ]われた[妖聖剣/ようせいけん]に\n[空亡/そらなき]を[封/ふう]じる[役目/やくめ]を[担/にな]ってくれたようだ。",
+    "french": "Ils ont pris sur eux la mission de sceller Mavrilyos\ndans les épées sacrées maudites.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ヤツらにも　[感謝/かんしゃ]しなければな…。",
+    "french": "Je dois aussi les remercier…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "そうか…！　だから[僕/ぼく]は　[妖聖剣/ようせいけん]を[操/あやつ]り\n[剣武魔神/けんぶまじん]を[憑依/ひょうい]させることができたのか…！",
+    "french": "Je vois… ! C'est pour ça que je pouvais manier les épées sacrées\net me convesprit avec les dieux guerriers… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>よ。　あらためてだが\n[友/とも]を[呪縛/じゅばく]から[解放/かいほう]してくれたこと　[感謝/かんしゃ]している。",
+    "french": "<NAME_TOUMA_888>. Une fois encore,\nmerci d'avoir libéré mes amis de leur malédiction.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうな。",
+    "french": "Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]だけの[力/ちから]じゃないよ。",
+    "french": "Ce n'est pas seulement grâce à moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]が[強/つよ]い[想/おも]いで　[生/う]まれ[変/か]わってでも\nともだちを[救/すく]いたいと[願/ねが]ったから…。",
+    "french": "C'est parce que tu as souhaité si fort sauver tes amis,\nau point de te réincarner pour ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "そんな[君/きみ]の[姿/すがた]を\nずっと[近/ちか]くで[見/み]てきた[不動明王/ふどうみょうおう]たちがいて…",
+    "french": "qu'il y avait Fudo-Myou et les autres,\nqui t'ont toujours vu de près…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "その[遺志/いし]を[継/つ]いだからこそ\n[僕/ぼく]たちは　[成/な]し[遂/と]げることができたんだ。",
+    "french": "et c'est parce que nous avons repris leur volonté\nque nous avons pu y arriver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]が[願/ねが]い　[剣武魔神/けんぶまじん]たちが[繋/つな]いで\n[僕/ぼく]がその[想/おも]いを[受/う]け[継/つ]いだ。",
+    "french": "Tu as fait un vœu, les dieux guerriers l'ont transmis,\net moi, j'ai hérité de ce sentiment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "そして　みんなが[力/ちから]をあわせたから\n[君/きみ]の[大事/だいじ]なともだちを　[取/と]り[戻/もど]せたんだよ。",
+    "french": "Et parce que tout le monde a uni ses forces,\non a pu retrouver tes amis si précieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "あぁ…　あぁ　そうだな。",
+    "french": "Oui… oui, c'est vrai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>。\n[朱夏様/しゅかさま]のこと　[頼/たの]んだぞ。",
+    "french": "<NAME_TOUMA_888>.\nJe te confie dame Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[生/う]まれ[変/か]わった[先/さき]が　お[前/まえ]でよかった。",
+    "french": "Je suis heureux de m'être réincarné en toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "その[様子/ようす]だと　ちゃんと[会/あ]えたみたいだな。",
+    "french": "À voir ta tête, tu as pu le rencontrer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "…うん。",
+    "french": "… Oui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "どうだった？　[玄冬/げんとう]と[会/あ]ってみて。",
+    "french": "Alors ? Ça t'a fait quoi, de rencontrer Cyanta ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "そうだね…。",
+    "french": "Voyons…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[静/しず]かで…　だけど\nとても[熱/あつ]い[人/ひと]だって[感/かん]じたな。",
+    "french": "Calme… mais j'ai senti\nque c'était quelqu'un de très passionné.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "そっか。　なんだか\n<NAME_TOUMA_888>が　もう[一人/ひとり]いるみたいだな。",
+    "french": "Je vois. On dirait\nqu'il y a un deuxième <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "うん！　すっごく[心強/こころづよ]い！",
+    "french": "Oui ! C'est super rassurant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[玄冬/げんとう]…。",
+    "french": "Merci, Cyanta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2200.cfg.bin",
+        42
+      ]
+    ]
+  }
+]

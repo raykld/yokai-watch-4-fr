@@ -1,0 +1,130 @@
+# Chapitre 9 — ouverture du tournoi d'Enma, éliminatoires, Lux (ev09_1000 à ev09_1450)
+# 紫炎 = Lux ; ゲンマ将軍 = Bushidos ; 黒鬼 = Orqanos
+
+@ev09_1000
+0 Ah, quelle belle matinée !\nJ'ai bien mangé, je suis prêt !!
+1 Quand même, il vous en est arrivé, des choses…
+2 Le seigneur Enma du futur qui disparaît…\nOn va chercher un moyen de faire quelque chose, nous aussi !
+3 Oui, merci, tout le monde !
+4 Protéger le monde et sauver les âmes de tout le monde…\nOn ne va pas chômer !
+5 Si on unit nos forces, on y arrivera !\nFaisons de notre mieux tous ensemble !!
+6 Bon, allez,\non file au tournoi d'Enma !!
+7 … Tiens, Antony n'est pas là.
+8 Il n'est pas venu dans notre chambre hier non plus.\nOù est-ce qu'il traîne, et qu'est-ce qu'il fabrique…
+9 Waaah ! C'est quoi, ce truc ?!
+10 Hmph… Vous m'avez appelé, alors je suis venu.\nVous pourriez au moins être reconnaissants.
+11 Enfin, Sakami !\nSi tu apparais d'un coup, tout le monde va avoir peur !
+12 Hein ? C'est lui, Antony Sakami ?!\nC'est clairement un Yo-kai !!
+13 Pardonnez-moi, princesse…\nÀ l'avenir, je ferai très attention quand j'apparaîtrai.
+14 C'est vraiment Antony… ?
+15 Haha… Bon, tout le monde est là,\nalors on y va ?
+16 Je n'ai pas l'intention de suivre votre rythme…\nmais si vous avez besoin de ma force, appelez-moi.
+17 Il est bizarre, Sakami !\n… Mais il a l'air d'aller mieux, alors c'est bien, je crois.
+18 Dis, <NAME_TOUMA_888>,\nde quoi vous avez parlé, hier, tous les deux ?
+19 Rien de spécial.\nOn s'est juste dit qu'on allait faire de notre mieux ensemble.
+20 Allez, dépêchons-nous d'aller au [CR2]tournoi d'Enma[C], nous aussi.
+
+@ev09_1020
+0 Silence, tout le monde !\nNous allons procéder à la cérémonie d'ouverture du tournoi d'Enma.
+1 Pour l'ouverture, nous allons écouter\nle grand roi Enma, souverain du monde des Yo-kai.
+2 Yo-kai du monde entier !\nLe jour est enfin venu de choisir le nouveau grand roi.
+3 Au plus fort, à celui qui remportera ce tournoi d'Enma,\nje transmettrai le nom de « grand roi Enma » !!
+4 Toutefois ! Ce n'est pas forcément le plus fort\nqui mérite d'être roi.
+5 Celui qui soigne les blessures de ses compagnons… Celui qui les guide par sa stratégie…\nCes talents-là aussi permettent de mener les autres.
+6 C'est pourquoi, cette fois, les équipes sont autorisées !\nUnissez vos forces avec vos compagnons pour relever ce défi.
+7 Ce qu'est la vraie « force », et comment l'utiliser…\nTrouvez la réponse, en tant que roi qui régnera sur tous les Yo-kai.
+8 Je déclare maintenant le tournoi d'Enma ouvert !!\nBonne chance à tous !!
+9 Unir ses forces avec ses compagnons ?\nTu es devenu bien tendre, grand roi Enma…
+10 C'est moi qui monterai sur le trône du prochain « grand roi Enma ».\nJe ne laisserai personne se mettre en travers de mon chemin…
+
+@ev09_1040
+0 Allez ! Les éliminatoires vont commencer !\nOn se motive, tout le monde !!
+1 Dis, l'organisateur m'a dit que\nles éliminatoires, c'était trois combats d'affilée sans pause.
+2 Autant de combats d'un coup ?!\nC'est dur, il faut bien se préparer… !!
+3 Il n'y a que des gars qui ont l'air costauds.\nVérifions notre équipement et tout ce qu'il nous faut.
+4 Une fois prêts, allons à l'accueil.\nÇa va aller, on va y arriver.
+
+@ev09_1100
+0 Et c'est parti pour le tournoi d'Enma !\nVoici l'affiche du premier tour des éliminatoires du bloc Est !!
+1 Ils protègent la paix des mondes humain et Yo-kai ?!\nLes porteurs de miroir magique, les « détectives Yo-kai » !
+2 Face à eux, enfin réunis : les Yo-kai du chaud et du froid !\nL'« Armée unifiée chaud-froid », menée par Bushidos !!
+3 On m'avait dit que des humains participeraient…\nmais je ne pensais pas les affronter dès le premier tour !!
+4 Pas question de perdre aux éliminatoires !\nOn se motive à fond !!
+5 Mééééraaa !!\n(C'est nous qui allons gagner !!)
+6 Les deux équipes sont sur le terrain !\nVous êtes prêts ? Vous êtes prêts !!
+7 Allons-y, premier tour des éliminatoires…\nQue ce combat brûlant commence !!
+
+@ev09_1200
+0 Incroyable !!\nLe premier tour est remporté par les « détectives Yo-kai » !!
+1 Place au deuxième tour !\nFace aux « détectives Yo-kai », l'équipe qui a aussi passé le premier tour…
+2 L'« Équipe d'élite des Yo-kai », menée par Hovernyan !!\nVoici l'élite des Yo-kai !!
+3 <NAME_KETA_8888>… <NAME_SHIN_8888>…\nVous êtes donc venus, vous aussi.
+4 Pfff, quel dommage.\nNous voilà déjà face à eux, si tôt.
+5 Non… Nous étions destinés à nous affronter.\nLe moment est juste arrivé un peu plus tôt…
+6 Détectives Yo-kai… En garde… !
+7 Les deux équipes sont sur le terrain !\nVous êtes prêts ? Vous êtes prêts !!
+8 Allons-y, deuxième tour des éliminatoires…\nFight !!!!
+
+@ev09_1300
+0 Génial, génial !!\nLe deuxième tour est remporté par les « détectives Yo-kai » !!
+1 Voici enfin la finale des éliminatoires du bloc Est !\nFace aux « détectives Yo-kai », en pleine forme, l'équipe…
+2 Les « Gardiens de l'enfer », menés par Orqanos !!\nL'armée oni infranchissable qui fait taire même les enfants qui pleurent !!
+3 Groon ! Je ne pensais pas que vous iriez aussi loin !\nMais ne croyez pas que vous allez nous passer dessus !!
+4 Vous n'irez pas plus loin, c'est pas permiiiis !!\nOn va vous montrer la force des onis qui gardent le palais d'Enma !!
+5 Grand roi Enma, regardez nos exploits !\nAhouuuuu !!
+6 Les deux équipes sont sur le terrain !\nVous êtes prêts ? Vous êtes prêts !!
+7 Voici la finale des éliminatoires !\nQui va gagner ?!
+
+@ev09_1400
+0 Bravo pour les éliminatoires, tout le monde !
+1 Merci, Colette !\nLa suite, c'est encore des combats d'affilée, il faut bien se préparer.
+2 Pour l'instant, le tournoi se passe bien…\nMais notre but, ce n'est pas de devenir Enma.
+3 On doit absolument trouver, dans ce tournoi d'Enma,\nle Yo-kai qui a volé l'âme de ma sœur et des autres !
+4 Mais parmi les Yo-kai qu'on a affrontés jusqu'ici,\naucun n'a l'air de voler des âmes…
+5 Oui, j'en connaissais beaucoup…
+6 Et on n'a toujours pas d'indice pour faire revenir le seigneur Enma…\nJ'aimerais récolter des infos avant le début du tournoi principal.
+7 Ngh… J'ai menacé quelques Yo-kai pour les faire parler,\nmais je n'ai rien obtenu d'important… C'est lamentable…
+8 Sa… Sakami ?!\nTu n'as pas besoin de faire ce genre de chose… !
+9 Hii… V… Vous !!\nQu'est-ce que vous faites ici ?!
+10 Toi… Scolo-pendre ?!
+11 Qu'est-ce que tu fais ici ?!\nNe me dis pas que tu as encore apporté des âmes à ce méchant Yo-kai ?!
+12 Hé, Scolo-pendre !! Les âmes que tu récoltais,\nà qui tu les donnes ? Dis-le !!
+13 C… Ça, je ne peux pas le dire !!
+14 Zut, elle s'enfuit vite !\nPoursuivons-la, tout le monde !!
+15 C'est une renarde qui se déguise même en humain !\nPrincesse ! Soyez très prudente !!
+
+@ev09_1450
+0 On t'a déjà démasquée une fois, et tu reprends la même apparence ?!\nOn te voit à des kilomètres !!
+1 Grrraaah !! Quelle bande de pots de colle !!\nJe n'ai absolument rien à vous dire !!
+2 Même si tu ne veux pas, on va te faire parler !!\nDis-nous gentiment à quel Yo-kai tu as envoyé les âmes !!
+3 Moi aussi, je tiens à la vie !\nJe ne peux pas vous dire ça !
+4 On participe au tournoi d'Enma pour le trouver…\nSi tu nous le dis, ça nous suffit !
+5 Hein ? Vous…\nvous participez au tournoi d'Enma ?!
+6 Ha… Hahahaha !!\nElle est bien bonne !!
+7 Aller vous faire battre par « Lui » en face !\nJe ne pensais pas que vous étiez aussi bêtes !!
+8 Quoi ?!\nTu crois qu'on va perdre contre lui ?!
+9 Oui, c'est évident.\nHé hé… Dans ce cas, je vais vous le dire.
+10 « Lui », c'est le propre fils du grand roi Enma !\nSon nom, c'est…
+11 Gyaaaaaaaah !!
+12 Aaah, non… !!\nMon corps… Mon corps !!
+13 Non ! Scolo-pendre est devenue une âme !!
+14 Toi qui ne sais pas tenir ta langue… tu en prends trop à ton aise…
+15 Je vous en supplie ! Épargnez-moi !!\nJe n'ai jamais eu l'intention de vous trahir !
+16 Pitoyable… Même dans cet état, tu implores pour ta vie.\nTa vie appartient à ton maître, c'est-à-dire à moi !!
+17 Le maître de Scolo-pendre ?!\nAlors c'est lui… !!
+18 Le Yo-kai qui a volé l'âme de la mère de <NAME_SHIN_8888>\net de la grande sœur de Daniel… !
+19 Vous fouinez partout pour me trouver,\net vous ne connaissez même pas mon nom… Pathétique.
+20 Mon nom est Lux…\nJe vais remporter le tournoi d'Enma et devenir le prochain Enma.
+21 Lux !!\nC'est toi qui as fait ça à ma sœur… !!
+22 C'est vous que le grand roi a autorisés à participer…\nQue viennent faire de simples humains dans le monde des Yo-kai ?
+23 On est venus pour t'affronter !\nTu vas nous rendre l'âme de ma sœur et de tout le monde !!
+24 Imbéciles… Vous croyez que les âmes humaines\nsont plus importantes que le trône d'Enma… ?
+25 Qu'est-ce que ça a de bizarre ?!
+26 Plutôt que de vous débattre inutilement dans vos courtes vies,\nil serait bien plus utile de devenir ma force…
+27 Ne te moque pas de nous ! Nos vies nous appartiennent !\nOn ne te laissera pas en faire ce que tu veux !!
+28 Les humains sont vraiment des créatures irréfléchies…\nJe corrigerai vos idées au tournoi d'Enma.
+29 Montez jusqu'en finale. Moi, Lux,\nen tant que nouvel Enma, je vous jugerai.
+30 C… C'est ce type-là qui va devenir grand roi Enma ?!
+31 On aurait dit qu'il se prenait\ndéjà pour le roi…
+32 Lux… Je vais le battre, quoi qu'il arrive !!
+33 Tout le monde, ça va peut-être être un combat difficile…\nmais prêtez-nous votre force !

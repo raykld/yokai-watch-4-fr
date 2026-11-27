@@ -1,0 +1,117 @@
+# Scènes ev40 — fin de l'affaire de Marmitor
+# アッカンベーカリー = Boulangerie La Malice ; ジンタ = Morgan'ique ; アーク = Sésame ; 鍋人間 = homme-marmite
+
+@ev40_8600
+0 Ah, bienvenue ! Qu'est-ce que je vous sers ?
+1 Hé hé, écoutez-moi ça !\nFigurez-vous que je viens d'avoir un bébé !
+2 Entouré de ma fille adorée et de ma femme adorée,\nje déborde de bonheur tous les jours !
+3 Alors, une tranche de chashu offerte sur tous les plats !\nUne portion de bonheur à partager, une !
+4 Hi hi, vous vous entendez bien\navec votre femme !
+5 Et comment !\nOn était dans la même classe au collège. Coup de foudre.
+6 Mon père a été muté, j'allais changer d'école, alors je lui ai écrit une lettre.\nMais j'ai hésité longtemps à la lui donner.
+7 C'était déjà la veille de mon départ,\nquand un garçon est venu me parler.
+8 « Même si tu échoues, tu t'aimeras plus\nd'avoir osé faire le premier pas. » Voilà ce qu'il m'a dit.
+9 Et… vous avez pu\nlui remettre cette lettre ?
+10 Oui, ces mots m'ont donné\nle courage qu'il me fallait.
+11 Je suis reconnaissant envers ce garçon.\nUn vrai beau gosse, c'est ça !
+13 D'ailleurs, toi…\ntu lui ressembles un peu, à ce garçon.
+14 J'ai l'impression que c'est le destin.\nC'est la maison qui offre ! Mangez donc !
+16 Ah !\nMangez bien et remplissez-vous de bonheur !
+17 Tant mieux pour le patron.\nGrâce à cette lettre… il s'est même marié !
+18 <NAME_AKINORI_8>,\nc'est grâce à toi !
+19 Hé hé hé ! Pas vrai ?
+20 Merci infiniment, les enfants !\nTout ça, c'est grâce à vous !
+21 Mais tu sais,\nMarmitor…
+22 C'est ton envie d'aider le patron\nqui nous a donné envie d'agir, nous aussi.
+23 C'est ton dévouement qui a traversé le temps\npour que cette lettre arrive à destination !
+24 <NAME_AKINORI_8>… !
+25 Snif, merci !\nVoici mon Sésame ! Prends-le !
+26 Dis donc, <NAME_AKINORI_8>,\ntu dis drôlement de bonnes choses cette fois ?
+27 Hé hé hé !\nPas vrai ? Pas vrai ? Pas vraiiiii ?
+28 Oui ! <NAME_AKINORI_8>, tu es génial !\nLe patron avait l'air si heureux !
+29 Ah, mais non, voyons, pas du tout !
+30 Ha ha ha ha ha ha ha ha ha ha !
+31 … Il voulait juste se faire\nmousser devant Iris.
+32 Ouf ! Les ramen étaient délicieux,\ntout le monde déborde de bonheur, et l'affaire est résolue !
+
+@ev40_8610
+0 Hmmm… J'ai sommeil…
+1 Hein ? Le message sur les Enquêtes ?\nOui, c'est moi qui l'ai écrit.
+2 Ah, vous êtes peut-être les fameux détectives ?\nCeux qui résolvent les affaires des Enquêtes !
+3 … Vous ne me croirez peut-être pas,\nmais vous voulez bien écouter mon histoire ?
+4 Euh… C'était vers [CR2]le soir[C], je crois.\nJe rentrais de mon cours, seule, par le Sentier d'Encens…
+5 J'étais un peu en retard,\nalors je me dépêchais de rentrer…
+6 Et soudain, un [CR2]« homme-marmite »[C] est apparu !!
+7 Une marmite avec des sortes de bras et de jambes,\nqui m'a foncé dessus en criant « Waaah ! »…
+8 J'ai cru que c'était fini pour moi, mais il m'a\nfixé le visage avec insistance, puis il est parti.
+9 Depuis, j'ai tellement peur…\nque je n'arrive presque plus à dormir…
+10 Haa… J'ai encore sommeil aujourd'hui…
+11 Une fille de mon école, Maud,\na aussi croisé l'[CR2]« homme-marmite »[C].
+12 Elle doit être à l'école primaire aujourd'hui aussi.
+
+@ev40_8620
+0 Tiens, les amis de la grande sœur de Nolan !\nQu'est-ce qui se passe ?
+1 Oui, Maud, c'est moi…\nIl y a un problème ?
+2 Tiens, la grande sœur de Nolan !\nQu'est-ce qui se passe ?
+3 Hein ? C'est à propos de l'[CR2]« homme-marmite »[C] ?
+4 Euh… C'était il y a quelque temps,\nje marchais seule au [CR2]Sentier d'Encens[C]…
+5 Tout à coup, un être fait d'une marmite avec des jambes est apparu devant moi,\net il a foncé vers moi à toute vitesse.
+6 J'ai eu tellement peur que je me suis effondrée par terre…\nmais il s'est mis à me fixer le visage…
+7 Au bout d'un moment,\nil a disparu d'un coup, pouf…
+8 Il ne m'a rien fait, mais il avait une allure si sinistre…\nDepuis, j'ai peur d'aller au Sentier d'Encens…
+9 Haa… S'il avait été aussi mignon que Morgan'ique,\nça ne m'aurait pas dérangée du tout.
+10 La rumeur dit qu'on voit souvent l'« homme-marmite » ces temps-ci…\nsurtout le [CR2]soir[C], paraît-il.
+11 Le [CR2]soir[C], vous feriez mieux\nde ne pas aller au [CR2]Sentier d'Encens[C] !
+
+@ev40_8630
+0 Haa… Quelle galère…
+1 Oups, ça va pas, ça ! Un client !\nBienvenue, qu'est-ce que je vous sers ?
+2 Euh… Vous aviez l'air soucieux.\nQu'est-ce qui vous arrive ?
+3 Inquiéter mes clients, quelle honte…
+4 En fait… J'ai retrouvé une lettre\nque j'ai écrite il y a très longtemps. J'étais au collège.
+5 Hé hé… Ça ne me ressemble pas, mais\nc'était une lettre pour une fille que j'aimais.
+6 Mais finalement…\nje n'ai pas eu le courage de la lui donner.
+7 … À la cantine, quand elle mangeait,\nson sourire si heureux était tellement mignon.
+8 C'est pour ça que je suis devenu cuisinier de ramen.\nJe voulais voir mes clients manger avec plaisir.
+9 Cette fille… aidait souvent à la boulangerie familiale,\nalors j'allais jeter un œil en douce dans la boutique.
+10 Comment elle s'appelait, déjà…\nJe crois que c'était la [CR2]Boulangerie La Malice[C].
+11 La Boulangerie La Malice…
+12 Oups, ça va pas, ça ! Je me suis lancé dans un long discours.\nMerci de m'avoir écouté !
+
+@ev40_8640
+0 Bienvenue !\nUn bon pain tout chaud, ça vous dit ?
+1 Excusez-moi…\nNous cherchons la fille de cette photo…
+2 Oh, c'est la photo de ma petite sœur !\nVous êtes dans la même école qu'elle ?
+3 Il est tard, elle est déjà rentrée à la maison…\nRepassez demain, de bonne heure !
+4 Bon, moi, je tiens la boutique !
+5 Je l'ai envoyée chercher des fleurs pour décorer la boutique…\nElle doit être chez le fleuriste du quartier.
+
+@ev40_8810
+0 En fait… moi aussi, ces derniers temps,\nj'ai l'impression que quelqu'un me fixe…
+1 Quoiii ?! C'est impardonnable !\nJe protégerai Iris !
+2 C'était au [CR]parc de Sakura Motomachi[C], non ?\nAllez, vite, on y va !
+
+@ev40_8820
+0 Hmmm, je m'inquièèète !!\nTu vas vraiment servir d'appât ?!
+1 J'ai un peu peur, mais…\nvous êtes tous là, alors ça va aller ♪
+2 L'« homme-marmite » apparaît\nle [CR]soir[C] au [CR]Sentier d'Encens[C], c'est ça !
+
+@ev40_8825
+0 C'est lui, l'homme-marmite !\nComment as-tu osé t'en prendre à Iris !
+1 <NAME_AKINORI_8> !\nJe vais bien, moi !
+2 C'était vraiment un Yo-kai marmite.\nFaites attention, tout le monde !
+
+@ev40_8830
+0 Le Kasumi Ramen du Sentier d'Encens,\nMamie et moi, on y va depuis toujours !
+1 Ah, le petit tout rond\nqui venait toujours avec sa grand-mère !
+2 Hé, oh !\nComment ça, « tout rond » ?!
+
+@ev40_8835
+0 La [CR]Boulangerie La Malice[C]…\nil y a une boutique comme ça, non ?
+1 Oui, dans notre ville,\nil y a une boulangerie du même nom !
+2 C'est foooorcément là-bas !\nAllons à notre époque !
+
+@ev40_8840
+0 On dirait que la lettre a bien été remise.\nRetournons au restaurant de ramen !
+1 Mais normalement, le patron\nn'avait pas pu remettre sa lettre, non ?
+2 Comment a-t-il fini\npar la remettre lui-même ?

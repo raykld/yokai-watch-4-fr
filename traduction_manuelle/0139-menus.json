@@ -1,0 +1,758 @@
+[
+  {
+    "source": "はぁい　どれになさいますかっ？",
+    "french": "Bonjouuur, qu'est-ce qui vous ferait plaisir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        39
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]　[足/た]りないみたいですね…？",
+    "french": "On dirait qu'il vous manque de l'argent… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        42
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[客様/きゃくさま]っ　[持/も]ち[切/き]れないですよぉ！",
+    "french": "Vous ne pourrez pas tout porter !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        43
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ありがとうございます♪\n[気/き]を[付/つ]けて　お[持/も]ちくださいねっ！",
+    "french": "Merci beaucoup ♪\nFaites attention en les portant !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        44
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ちょっと　お[代/だい]が[足/た]りませんね…。",
+    "french": "Il vous manque un peu d'argent…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        48
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そんなに　[持/も]ち[切/き]れませんよね…？",
+    "french": "Vous ne pourrez pas en porter autant… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        49
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[今/いま]あるのは　この[辺/へん]だね。",
+    "french": "En ce moment, j'ai tout ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        50
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はい　いくつ[買/か]うの？",
+    "french": "Voilà, combien tu en prends ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        51
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]をためて　また[来/き]てくれよ。",
+    "french": "Mets de l'argent de côté et reviens me voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        53
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そんなに[持/も]ってるなら　[売/う]れないよ。",
+    "french": "Si tu en as déjà autant, je ne peux pas t'en vendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        54
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はい　ありがとう。\n[大事/だいじ]にしてね。",
+    "french": "Voilà, merci.\nPrends-en soin.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        55
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どれにするんだい？",
+    "french": "Lequel tu prends ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        56
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そんなに[持/も]ってちゃ　[売/う]れないよ。",
+    "french": "Avec tout ce que tu as déjà, je ne peux pas t'en vendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        60
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ほい　まいどあり！\nいい[買/か]い[物/もの]したね！",
+    "french": "Et voilà, merci bien !\nTu as fait une bonne affaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        61
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さあ　なんにする？",
+    "french": "Alors, qu'est-ce que ce sera ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        74
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ちょっとは[食/く]ってから[買/か]ってくれよぉ。",
+    "french": "Mange un peu avant d'en racheter, quand même.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        78
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "なにを　おさがしですか？",
+    "french": "Que cherchez-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        80
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつ　お[引/ひ]き[取/と]りしましょう？",
+    "french": "Combien dois-je vous en reprendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        83
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[最高/さいこう]の[味/あじ]…　そろっているぜぇ！",
+    "french": "Le meilleur goût… tout est là !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        142
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "…[金/かね]がなきゃあ　[売/う]れねぇなあ。",
+    "french": "… Pas d'argent, pas de vente.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        145
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[伸/の]びちまうだろ！　[食/く]ってから[買/か]えよ！",
+    "french": "Ça va ramollir ! Mange avant d'en racheter !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        146
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はぁ～あ　そりゃ[持/も]ちすぎだな！",
+    "french": "Haaa, là, t'en as beaucoup trop !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        152
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どうぞ　[見/み]てくっす！",
+    "french": "Allez-y, regardez !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        154
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "[買取/かいと]りっすか？　いいっすよ！",
+    "french": "Vous voulez vendre ? Pas de problème !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        155
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "いくつ[引/ひ]き[取/と]るっすか？",
+    "french": "Combien je vous en reprends ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        157
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これはちょっと　[引/ひ]き[取/と]れないっすね！",
+    "french": "Ça, je ne peux pas vous le reprendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        161
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "まいどありっす！　どうぞっす！",
+    "french": "Merci bien ! Tenez !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        162
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これですねっ　おいくつですか？",
+    "french": "Celui-ci ? Combien vous en voulez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        164
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[金/かね]　ジミーに[足/た]りてませんね…。",
+    "french": "Il vous manque discrètement de l'argent…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        166
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そんなにあるなら　[買/か]わなくてもぉ…。",
+    "french": "Avec tout ce que vous avez, pas besoin d'en acheter…",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        167
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ありがとうございます。\nこちら　[商品/しょうひん]です～。",
+    "french": "Merci beaucoup.\nVoici votre article~.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        168
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "バン？　ババァ～ン？\n（これ？　いくつ[欲/ほ]しいんだい？）",
+    "french": "Ban ? Babaaan ?\n(Celui-là ? Combien t'en veux ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        170
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ババァ～ン…。\n（アンタ　お[金/かね][持/も]ってないだろ…）",
+    "french": "Babaaan…\n(T'as pas d'argent, toi…)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        172
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ババッ…　ババァ～ン！\n（[持/も]ちすぎじゃないか　[売/う]らないよ！）",
+    "french": "Baba… Babaaan !\n(T'en as trop, je vends pas !)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        173
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "メラメラ～？\n（[何個/なんこ][買/か]うんだ？）",
+    "french": "Flamboya~ ?\n(Combien t'en achètes ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        176
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "メラァ～…。\n（そんなに[持/も]ってるなら　[売/う]らないぞ）",
+    "french": "Flambooo…\n(Avec tout ça, je vends pas)",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        179
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "はいは～い　どれがいい～？",
+    "french": "Ouiii~, lequel tu veux~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        181
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これねっ　いくつ[要/い]るぅ～？",
+    "french": "Celui-là ? T'en veux combien~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        182
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "マネェ？　そんなに[持/も]てないっしょ～？",
+    "french": "Nan ? Tu pourras pas en porter autant~ ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        185
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "お[買/か]い[上/あ]げ～っ！\nハイ　どうぞー。",
+    "french": "Vendu~ !\nTiens, voilà.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        186
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "うふっ　ゆっくりしていって？",
+    "french": "Hihi, prends ton temps ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        187
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "そう…　おいくつ？",
+    "french": "Ah… combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        188
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "こんなに[持/も]ってるなら　[売/う]らないわよ？",
+    "french": "Avec tout ce que tu as, je ne vends pas, d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        191
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これでいいかしら。\nふふっ　ありがとうね♪",
+    "french": "Ça te va ?\nHihi, merci ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        192
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これ　いくつほしいの？",
+    "french": "Tu en veux combien ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        194
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それは　[今/いま]ないの～。　ごめんね？",
+    "french": "Je n'en ai plus en ce moment~. Désolée ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        195
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ありがとなの！\nこれ　どーぞなの！",
+    "french": "Merci-nou !\nTiens, voilà-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        198
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どれにするボーノ？",
+    "french": "Lequel tu prends, bono ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        207
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どれがいいか[選/えら]んでね。",
+    "french": "Choisis celui qui te plaît.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        219
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "おいくつ　いるかしら？",
+    "french": "Combien vous en faut-il ?",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        220
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それ[以上/いじょう]は　[持/も]てないジュヴァーン。",
+    "french": "Tu ne peux pas en porter plus, juvan.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        223
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "どんなお[薬/くすり]がいいの？\nぜんぶオススメなの！",
+    "french": "Quel remède tu veux ?\nJe les recommande tous-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        225
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それは　[今/いま]ないの～。\nまた[今度/こんど]　お[薬/くすり]つくっておくの！",
+    "french": "Je n'en ai plus en ce moment~.\nJe préparerai des remèdes la prochaine fois-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        226
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "これ[以上/いじょう]は　[持/も]てないみたいなの。\n[用法/ようほう]と[用量/ようりょう]は　ちゃんと[守/まも]ってねなの！",
+    "french": "On dirait que tu ne peux pas en porter plus-nou.\nRespecte bien la posologie-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        228
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ありがとなの！\nお[薬/くすり]スイーツ　おいしく[食/た]べてなの！",
+    "french": "Merci-nou !\nRégale-toi avec les douceurs-remèdes-nou !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        229
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "もう　[持/も]てないみたいよぉ。",
+    "french": "Tu ne peux plus en porter, on dirait~.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        234
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "まいどありぃっ！\nおいしいうちに　[食/く]ってくんなぁ！",
+    "french": "Merci bien !\nMange-les tant qu'ils sont bons !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        238
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "さぁ　[見/み]ていくといい。\nとっておきの　[甘味/かんみ]もあるぞ。",
+    "french": "Allez, regarde donc.\nJ'ai aussi des douceurs exceptionnelles.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        239
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "それ[以上/いじょう]は　[持/も]てぬぞ。",
+    "french": "Tu ne peux pas en porter plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        243
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "まじかよ！　いくつ[売/う]っちゃうのよ！",
+    "french": "Sérieux ! Tu en vends combien ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        248
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "なんだよ！\n[持/も]ち[切/き]れないじゃーん！",
+    "french": "Quoi !\nTu ne peux pas tout porter !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        251
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "ええ～　それは[買/か]い[取/と]れないって！",
+    "french": "Hein~, ça, je ne peux pas te le racheter !",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        252
+      ]
+    ],
+    "remplacer_equipe": true
+  },
+  {
+    "source": "べっちゃ！\nそんなに　[持/も]てないよ。",
+    "french": "Splatch !\nTu ne peux pas en porter autant.",
+    "review": "manual",
+    "locations": [
+      [
+        "shop_serif_text.cfg.bin",
+        258
+      ]
+    ],
+    "remplacer_equipe": true
+  }
+]

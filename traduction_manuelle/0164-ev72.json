@@ -1,0 +1,673 @@
+[
+  {
+    "source": "この[度/たび]の[戦/たたか]いぶり…\n[実/じつ]に　[見事/みごと]であったぞ！",
+    "french": "Votre façon de combattre cette fois…\nétait vraiment remarquable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[戦場/いくさば]とは　ただ[腕/うで]が[良/よ]いだけでは[勝/か]てぬ…。\n[困難/こんなん]に[耐/た]えうる　[心/こころ]の[強/つよ]さも[肝心/かんじん]である。",
+    "french": "Sur le champ de bataille, l'habileté seule ne suffit pas à vaincre…\nLa force d'âme pour endurer l'adversité est essentielle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]いの[中/なか]で　お[前/まえ]たちが[見/み]せた　[心/こころ]の[強/つよ]さ…\n[私/わたし]が[認/みと]めるに[足/た]る　[見事/みごと]なものだった…！",
+    "french": "La force d'âme dont vous avez fait preuve au combat…\nétait assez remarquable pour que je la reconnaisse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[勇敢/ゆうかん]なる[戦士/せんし]たちよ！\nこの[賢神/けんしん]アマテラスの[力/ちから]　[授/さず]けよう！",
+    "french": "Braves guerriers !\nJe vous confère la puissance du Roi Solis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちと[共/とも]に[戦/たたか]えることを　[誇/ほこ]りに[思/おも]う。\n[我/わ]が[力/ちから]で　[勝利/しょうり]へと[導/みちび]いてみせよう！",
+    "french": "Je suis fier de combattre à vos côtés.\nMon pouvoir vous mènera à la victoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_0100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ふふ…　やるではないか！\nここまで[満足/まんぞく]させてくれるとは！",
+    "french": "Hé hé… Vous n'êtes pas mauvais !\nMe satisfaire à ce point !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "わらわは　[正義感/せいぎかん]の[強/つよ]い[者/もの]が[好/す]きでな。\nそなたらのことも　[気/き]に[入/い]ったぞ！",
+    "french": "J'aime les êtres au sens de la justice aiguisé.\nVous me plaisez, vous aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わらわと　そなたらバスターズは…\n[実/じつ]のところ　[似/に]た[者/もの][同士/どうし]なのかもしれんな…。",
+    "french": "Moi et vous, les Blasters…\nnous nous ressemblons peut-être, au fond…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_1100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[守/まも]るべきもののため　[悪/あく]を[浄化/じょうか]する。\nそれが　わらわの[力/ちから]…　[月/つき]の[加護/かご]。",
+    "french": "Purifier le mal pour protéger ce qui doit l'être.\nTel est mon pouvoir… la protection de la lune.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_1100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わらわも[守護神/しゅごしん]として　[一肌/ひとはだ][脱/ぬ]ごう。\nこの[月神/げっしん]ツクヨミの[力/ちから]…　[受/う]け[取/と]るがいい！",
+    "french": "En tant que divinité protectrice, je vais vous prêter main-forte.\nRecevez le pouvoir de la Reine Lunam !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_1100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[助/たす]けがほしくば　いつでも[呼/よ]ぶのだぞ？\n[悪/あく]の[手/て]から　そなたらを[守/まも]ってやる。",
+    "french": "Si vous avez besoin d'aide, appelez-moi quand vous voulez.\nJe vous protégerai des griffes du mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_1100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ニャハハ～ッ♪\nお[前/まえ]たち　なかなかやるニャン！\n",
+    "french": "Nya ha ha ♪\nVous êtes pas mauvais, nyan !\n",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_3100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　まだ[頼/たよ]りないとこもあるニャン？\nだからぁ…　しかたないニャンね～。",
+    "french": "Mais vous êtes encore un peu tendres, nyan ?\nAlors bon… j'ai pas le choix, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_3100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イケてるスーツでキメた　オレっちが！\nいっしょに[戦/たたか]ってやるのニャーン！",
+    "french": "Moi, avec mon costume trop classe !\nJe vais me battre avec vous, nyaaan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_3100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　オレっちも　いっしょに[連/つ]れてくニャ～ン！",
+    "french": "Allez, emmenez-moi avec vous, nyaaan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_3100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[出番/でばん]まで　オレっちはゴロゴロしてるニャン。\n『[指示/しじ]があるまで[待機/たいき]』ってヤツだニャン！",
+    "french": "En attendant mon tour, je fais la sieste, nyan.\nC'est ce qu'on appelle « en attente d'ordres », nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_3100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もんげぇ～～！　[大活躍/だいかつやく]ズラね～！\nどれだけ[特訓/とっくん]しているのか　[気/き]になるズラ…！",
+    "french": "Ouaaah ! Vous avez fait des merveilles !\nJe me demande combien vous vous entraînez… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この　オラのもんげ～スーツにかけても\n[負/ま]けるわけに　いかないズラね！",
+    "french": "Avec mon super costume,\nje ne peux pas me permettre de perdre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…あっ！\nいいこと[思/おも]いついたズラ！！",
+    "french": "… Ah !\nJ'ai eu une super idée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オラもいっしょに　[戦/たたか]わせてほしいズラ！\nいっしょなら　きっと[楽/たの]しいズラ～！",
+    "french": "Laissez-moi me battre avec vous !\nEnsemble, ce sera sûrement trop chouette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いっぱい　がんばるズラよ！",
+    "french": "Je vais faire de mon mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いつでも[呼/よ]んでほしいズラ～。\nバスターズの[実力/じつりょく]を[見/み]せるズラよ！",
+    "french": "Appelez-moi quand vous voulez.\nJe vais montrer ce que valent les Blasters !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ユーたち　なかなかやるダニね。\nミーはちょっとだけ　[感心/かんしん]したダニ！",
+    "french": "Vous vous débrouillez pas mal.\nJe suis un tout petit peu impressionné !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[孤高/ここう]の[戦士/せんし]のミーが　[腕/うで]を[認/みと]めるんダニ。\nま　ちょっとは[自信/じしん]を[持/も]つダニ！",
+    "french": "C'est moi, le guerrier solitaire, qui reconnais votre talent.\nBon, vous pouvez prendre un peu confiance en vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_5100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　もしや…\nミーの[力/ちから]を[借/か]りたいダニ？　そうダニ？",
+    "french": "Ah, ne me dites pas…\nque vous voulez mon aide ? C'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_5100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "し　しかたないダニね～。\nこの[Ｂ/ビー]‐[ＵＳＡ/うさ]ピョンが　[力/ちから]を[貸/か]してやるダニ！",
+    "french": "B… bon, d'accord, j'ai pas le choix.\nB-Usapyon va vous prêter main-forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_5100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…[別/べつ]に　さみしかったとかじゃないダニよ！？",
+    "french": "… C'est pas du tout parce que je me sentais seul, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_5100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[用/よう]があったら　[呼/よ]びだすダニ。\nミーの[力/ちから]をたっぷり[見/み]せてやるダニ！",
+    "french": "Si vous avez besoin de moi, appelez-moi.\nJe vais vous montrer tout ce que je sais faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_5100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]は　[不動明王/ふどうみょうおう]・[界/かい]…。\n[我/われ]を[破/やぶ]るとは　[実/じつ]に[見事/みごと]だ…！",
+    "french": "Je suis Fudo-Myou des mondes…\nMe vaincre… C'est vraiment remarquable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "『[界/かい]』…！\n[不動明王/ふどうみょうおう]の…　[新/あたら]しい[力/ちから]…。",
+    "french": "« Des mondes »… !\nUn… nouveau pouvoir de Fudo-Myou…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これは　お[主/ぬし]たち[全員/ぜんいん]で　[引/ひ]き[出/だ]した[力/ちから]だ。",
+    "french": "C'est un pouvoir que vous avez tous fait naître ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]と[妖怪/ようかい]とが　[共/とも]に[戦/たたか]い[抜/ぬ]くことによってな。",
+    "french": "Parce qu'humains et Yo-kai\nont combattu jusqu'au bout côte à côte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]たち[全員/ぜんいん]が…　[引/ひ]き[出/だ]した…。",
+    "french": "Nous tous… l'avons fait naître…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そして　この[究極/きゅうきょく]の[力/ちから]にさえ[打/う]ち[勝/か]ったのだ。",
+    "french": "Et vous avez même triomphé de ce pouvoir ultime.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]と[妖怪/ようかい]たち…　[全員/ぜんいん]を[認/みと]め　この[力/ちから]を[託/たく]そう。\n",
+    "french": "Je reconnais les détectives et les Yo-kai… tous autant que vous êtes,\net je vous confie ce pouvoir.\n",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "では　<NAME_TOUMA_888>…　[受/う]け[取/と]れ。",
+    "french": "Alors, <NAME_TOUMA_888>… Prends-le.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[強大/きょうだい]な[力/ちから]だが　お[主/ぬし]ならば　[正/ただ]しく[扱/あつか]えよう…。",
+    "french": "C'est un pouvoir immense, mais toi,\ntu sauras l'utiliser à bon escient…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ああ…！　ありがとう　[不動明王/ふどうみょうおう]…！",
+    "french": "Oui… ! Merci,\nFudo-Myou… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>　この[力/ちから]はな…\n",
+    "french": "<NAME_TOUMA_888>, ce pouvoir…\n",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "『オレ』だけじゃねぇ。\n『オレとみんな』で[到達/とうたつ]した[力/ちから]だ。  ",
+    "french": "C'est pas « moi » tout seul.\nC'est un pouvoir qu'on a atteint « moi et tout le monde ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]も…　バスターズも…\n[僕/ぼく]たちみんなでつかんだ[力/ちから]…だね…！",
+    "french": "Les détectives… les Blasters…\nC'est un pouvoir qu'on a saisi tous ensemble… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！　\n[最高/さいこう]なお[前/まえ]たちがいてこそ　オレ[様/さま]は[最強/さいきょう]なんだぜ！",
+    "french": "Exactement !\nC'est parce que vous êtes géniaux que je suis le plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>も　みんなも…\nこれからもよろしく[頼/たの]むぜ！",
+    "french": "<NAME_TOUMA_888>, et vous tous…\nje compte sur vous pour la suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　みんなでがんばろう！",
+    "french": "Oui ! Faisons de notre mieux tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　ちゃんと[装備/そうび]しないと　[力/ちから]は[使/つか]えねぇぞ！\n[忘/わす]れねーようにしろよな！",
+    "french": "Ah ! Si tu ne l'équipes pas, tu ne pourras pas utiliser ce pouvoir !\nN'oublie pas, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_6100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "やはり…　お[前/まえ]たちには[勝/か]てぬというのか…。\nこれが　[憎/にく]しみに[飲/の]みこまれた[魂/たましい]の[末路/まつろ]…。",
+    "french": "Je ne peux donc pas vous vaincre…\nVoilà le destin d'une âme engloutie par la haine…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]の[悪/あ]しき[魂/たましい]…　ここにいたのか。",
+    "french": "L'âme mauvaise de Lux…\nAlors elle était ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イツキ…　どういうこと？\nなんで[紫炎/しえん]は[復活/ふっかつ]したの…？",
+    "french": "Daniel… Comment ça ?\nPourquoi Lux est revenu à la vie… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]の『[良/よ]き[心/こころ]』は　[今/いま]もオレの[中/なか]にある。\n[一方/いっぽう]で『[悪/あ]しき[心/こころ]』は　[地獄/じごく]をさまよっていた。",
+    "french": "Le « bon cœur » de Lux est toujours en moi.\nLe « mauvais cœur », lui, errait en Enfer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だが…　[地獄/じごく]の[釜/かま]が[人間界/にんげんかい]とつながったことで\nさまよっていた[魂/たましい]が　[解/と]き[放/はな]たれたってワケだ。",
+    "french": "Mais… quand les marmites de l'Enfer ont été reliées au monde humain,\nles âmes errantes ont été libérées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "……[私/わたし]はもう　ここまでのようだ。\n[悪/あ]しき[魂/たましい]は　[消/き]えゆくさだめか…。",
+    "french": "…… Il semble que mon heure soit venue.\nUne âme mauvaise est-elle condamnée à disparaître…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ってよ　[紫炎/しえん]！",
+    "french": "Attends, Lux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "いくら[悪/わる]い[魂/たましい]だっていっても…\nこのまま[消/き]えるのは…　ちがうと[思/おも]う。",
+    "french": "Même si c'est une âme mauvaise…\nje ne crois pas qu'elle doive disparaître comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なにを[言/い]う…。\n[私/わたし]に[情/なさ]けをかけるつもりか？",
+    "french": "Que dis-tu…\nTu comptes me prendre en pitié ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のお[前/まえ]は　[悪/あ]しき[心/こころ]だけじゃない。\n[憎/にく]しみに[飲/の]まれたときの　[悔/く]いが[残/のこ]ってる。",
+    "french": "Tu n'es plus seulement un mauvais cœur.\nIl te reste des regrets de l'époque où la haine t'a englouti.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "だから　[地獄/じごく]でさまよっていたんだろ。\n[罪/つみ]を[償/つぐな]いたいなら　まだやり[直/なお]せる。",
+    "french": "C'est pour ça que tu errais en Enfer.\nSi tu veux expier tes fautes, tu peux encore te racheter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[罪/つみ]を[償/つぐな]う…？　この[私/わたし]が…。",
+    "french": "Expier mes fautes… ? Moi… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[紫炎/しえん]　オレたちといっしょに[行/い]こう。\n[消/き]えるべき[魂/たましい]なんて　ないんだから！",
+    "french": "Lux, viens avec nous.\nAucune âme ne mérite de disparaître !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ふん…　[甘/あま]いな…。\nこれが[人間/にんげん]というものか…。",
+    "french": "Hmpf… Quelle naïveté…\nC'est donc ça, les humains…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちと　なれ[合/あ]う[気/き]はない。\nあくまで[罪滅/つみほろ]ぼしのためだ。",
+    "french": "Je n'ai pas l'intention de copiner avec vous.\nC'est uniquement pour expier mes fautes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うん　それでもいいんだ。\nよろしく　[紫炎/しえん]！",
+    "french": "Oui, ça me va.\nRavi de t'avoir avec nous, Lux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev72_7100.cfg.bin",
+        15
+      ]
+    ]
+  }
+]

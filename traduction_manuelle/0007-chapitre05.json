@@ -1,0 +1,1680 @@
+[
+  {
+    "source": "ダメ！　[強/つよ]すぎる！",
+    "french": "Ça ne va pas ! Ils sont trop forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[大将２人/たいしょうふたり]に　カイラ[様/さま]のお[付/つ]きまで…！\nフクロウのやつ　[前/まえ]はここまでじゃなかったのに！",
+    "french": "Les deux chefs, et même les serviteurs d'Ananta… !\nOwl n'avait pas un tel pouvoir avant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おぉ～～い！　みなさぁーん！！",
+    "french": "Hééé ! Tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "イナホさん！？\n[今/いま]こっちに[来/き]たら[危/あぶ]ないって！",
+    "french": "Ariane ?!\nN'approche pas, c'est dangereux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　スペシャルゲストをつれてきました！\nなんと！　[新/あら]たなウォッチ[使/つか]いですよっ！！",
+    "french": "Justement, j'ai amené une invitée exceptionnelle !\nUne nouvelle porteuse de Watch, rien que ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ええっ　[新/あら]たなウォッチ[使/つか]い！？",
+    "french": "Quoi ? Une nouvelle porteuse de Watch ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃん！！？",
+    "french": "<NAME_FUMI_8888> ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]って\n<NAME_KETA_8888>くんたちだったの…！？",
+    "french": "Les détectives Yo-kai…\nC'était vous, <NAME_KETA_8888>… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "エエッ！？　[知/し]り[合/あ]いなんですか！？\nでも　だったら[話/はなし]がはやいですね！",
+    "french": "Quoi ?! Vous vous connaissez ?!\nAlors, ça simplifie les présentations !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "（あの[子/こ]…　[昔/むかし]のお[母/かあ]さんだよね！\nお[母/かあ]さんも　ウォッチ[使/つか]いだったんだ…！）",
+    "french": "(C'est… Maman quand elle était petite !\nElle aussi, elle avait une Watch… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ってわけで　ヒーローは[遅/おく]れてやってくる！\n<NAME_FUMI_8888>さん＆[未空/みそら]イナホ　ただいま[参戦/さんせん]！",
+    "french": "Les héros arrivent toujours à la dernière seconde !\n<NAME_FUMI_8888> et Ariane Célestin entrent en scène !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "わたし　ジーたんにお[願/ねが]いされて\nみんなを[助/たす]けに[来/き]たの。",
+    "french": "Junyor m'a demandé\nde venir vous aider.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチを[使/つか]い[始/はじ]めたばっかりで\nまだ　あんまり[分/わ]かんないけど…",
+    "french": "Je viens tout juste de recevoir ma Watch,\nalors je ne sais pas encore très bien m'en servir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "みんなで　いっしょに[戦/たたか]おう…！！",
+    "french": "Mais battons-nous tous ensemble… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[使/つか]イ[物/もの]に…　なラナい　ヤツラ……！\nこれデハ…　[姫/ひめ]ガ　[探/さが]せナイ…　[姫/ひめ]ヲ……！",
+    "french": "Bons… à rien… !\nComme ça… Impossible… de trouver… la princesse… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あなたは……\nあのときの…　お[兄/にい]さん…？",
+    "french": "Vous êtes…\nLe jeune homme de tout à l'heure… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]…　だったんだ……。\nでも…　どうして　こんなことをするの…？",
+    "french": "Vous êtes un Yo-kai…\nMais… Pourquoi faites-vous ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ドウして　ですッテ……？",
+    "french": "Pourquoi… tu demandes… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "アナタは…　[知/し]って　いル　デショウ！\n[私/わたし]ガ　[主/あるじ]ノ…　[役/やく]ニ[立/た]チタイ…　ダケトイウコト…ッ！",
+    "french": "Tu le sais… pourtant !\nJe veux seulement… servir… mon maître… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ダカラ…　[姫/ひめ]ヲ[見/み]ツケ　ナケレバ…　[姫/ひめ]ヲ　[姫/ひめ]ヲ…！\nワガ[主/あるじ]ノ…　[求/もと]メル[者/もの]ヲ　[見/み]ツケナケレバ……！",
+    "french": "Alors… Il faut trouver… la princesse… la princesse… !\nTrouver… celle que mon maître… recherche… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ダレモ…　ツカイモノ　ニ　ナラナイ…　ナラ\nワタシ　ガ…　ツカマエ…　ニ　イクシカ　ナイ…！",
+    "french": "Si… personne… ne sert… à rien…\nAlors… je dois… la capturer… moi-même… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[兄/にい]さん…！",
+    "french": "Attendez… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ウソだろ…　フクロウが\nあんなバケモノになるなんて…！",
+    "french": "C'est pas vrai… Owl s'est changé\nen un monstre pareil… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あんなの[放/ほう]っておいたら　[絶対/ぜったい]にヤバいよ！\n[追/お]いかけて[止/と]めなくちゃ！",
+    "french": "Si on le laisse faire, ça va être une catastrophe !\nIl faut le suivre et l'arrêter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[行/い]こう！！\nあのお[兄/にい]さん…　ぜったいに[助/たす]けなきゃ…！",
+    "french": "Oui ! Allons-y !\nIl faut absolument le sauver… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "オオオオオオ…　ヒメハ…！\nヒメハ…　ドコニ…！！",
+    "french": "OOOOOH… LA PRINCESSE… !\nOÙ EST… LA PRINCESSE… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ひ　[姫/ひめ]…！？　ワタシのこと…！？",
+    "french": "La… princesse… ?! Vous parlez de moi… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "じゃなかった！\nそっちこそ　[ＵＳＡ/うさ]ピョンを[返/かえ]してくださいっ！！",
+    "french": "Ah non, c'est vrai !\nRendez-moi plutôt Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…って　あんな[様子/ようす]じゃあ\n[答/こた]えてくれそうもないですねぇ…。",
+    "french": "… Enfin, dans cet état,\nil ne risque pas de nous répondre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あの[声/こえ]…　とても[悲/かな]しそう…。\nなんとかしてあげなくちゃ……。",
+    "french": "Sa voix… Elle est si triste…\nIl faut faire quelque chose pour lui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "イナホさん　<NAME_FUMI_8888>ちゃん\n[危/あぶ]ないって[思/おも]ったら　すぐに[逃/に]げてね。",
+    "french": "Ariane, <NAME_FUMI_8888>…\nSi ça devient trop dangereux, fuyez tout de suite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "いやいや！　[逃/に]げたりしませんよ！\nこういうときのための　とっておきがあるんです！",
+    "french": "Pas question de fuir !\nJ'ai justement une botte secrète pour ce genre de situation !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "バトルのサポートは　このワタシにおまかせあれ！\nあんなデッカい[口/くち]の[妖怪/ようかい]なら　アレが[使/つか]えるかも…！",
+    "french": "Comptez sur moi pour vous soutenir au combat !\nContre un Yo-kai avec une bouche aussi grande, ça pourrait marcher… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "グッフッフ…！",
+    "french": "Hé hé hé… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "（うわっ…　[今度/こんど]は[何/なに]するつもりなんだろう…）",
+    "french": "(Oh non… Qu'est-ce qu'elle prépare, cette fois… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…<NAME_KETA_8888>くんたちって\nいつもこんな[風/ふう]に　[妖怪/ようかい]と[戦/たたか]ってるの？",
+    "french": "… <NAME_KETA_8888>, vous affrontez toujours\ndes Yo-kai comme ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…　いつもじゃないけど\nたまに　こういうことに[巻/ま]き[込/こ]まれる…　かな。",
+    "french": "Euh… Pas toujours, non…\nMais parfois, on se retrouve mêlés à ce genre d'histoires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ…　[怖/こわ]くないの？",
+    "french": "Je vois… Tu n'as pas peur ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん　ともだち[妖怪/ようかい]がいるからね。",
+    "french": "Non, mes amis Yo-kai sont là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "おやおや！\nうれしいことを[言/い]ってくれますねぇ～！",
+    "french": "Oh, voilà\nqui nous fait chaud au cœur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>は　<NAME_FUMI_8888>ちゃんに\nいいとこ[見/み]せたいだけだニャン！",
+    "french": "<NAME_KETA_8888> veut seulement\nimpressionner <NAME_FUMI_8888>, miaou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ…　<NAME_KETA_8888>くん　すごいね。\n<NAME_KETA_8888>くんと[一緒/いっしょ]なら　なんとかなるかも！",
+    "french": "Hé hé… Tu es courageux, <NAME_KETA_8888>.\nAvec toi, <NAME_KETA_8888>, je suis sûre qu'on peut y arriver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさん…！\nいま　[助/たす]けるから…！！",
+    "french": "Owl… !\nOn va vous sauver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "やった…！　もとの[姿/すがた]に[戻/もど]った！",
+    "french": "On a réussi… ! Il a retrouvé sa forme normale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "か　[解放/かいほう]された…？\nあのドス[黒/ぐろ]い　[妙/みょう]な[力/ちから]…　[黒/くろ]い…　[怨念/おんねん]の…。",
+    "french": "Je… suis libéré… ?\nCette étrange force noire… Cette sombre… rancœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]い…　[怨念/おんねん]…？",
+    "french": "Une sombre… rancœur… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "はは…　このまま[消/き]えゆく[運命/うんめい]…　か…\nさいごまで…　[役立/やくた]たずのままで…！",
+    "french": "Ha ha… Je suis donc condamné à disparaître…\nInutile… jusqu'au bout… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさん！　[待/ま]って！！\nあきらめちゃだめだよ！",
+    "french": "Owl ! Attendez !\nVous ne devez pas abandonner !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "こ　こういうとき…　どうしたら…！",
+    "french": "Qu… Qu'est-ce que je peux faire… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃん…。",
+    "french": "<NAME_FUMI_8888>…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        6
+      ],
+      [
+        "event/ev10_0200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうだ！\nこのウォッチの[力/ちから]があれば…！",
+    "french": "Mais oui !\nAvec le pouvoir de cette Watch… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "これは…。",
+    "french": "Ce pouvoir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        8
+      ],
+      [
+        "event/ev24_7200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いやしの[力/ちから]…　だと…？\n[私/わたし]なんかを[生/い]かして　どうするつもりなんです…。",
+    "french": "Un pouvoir de guérison… ?\nQue comptez-vous faire en me gardant en vie… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　どうするつもりとか\nそういうコトじゃなくて……。",
+    "french": "Hein ? Je ne compte rien faire\nde particulier…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ただ　フクロウさんには\nあのまま　[消/き]えてほしくないなって…。",
+    "french": "Je n'ai simplement pas envie\nde vous voir disparaître comme ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "だって　フクロウさんは\n[姫/ひめ]を　さがさないといけないんでしょ？",
+    "french": "Et puis, vous devez encore\nretrouver la princesse, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "もう…　いいんですよ。\n[私/わたし]の[事情/じじょう]なんて　[気/き]にかけなくとも。",
+    "french": "C'est… terminé.\nNe vous souciez plus de mes problèmes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "あなたのおかげで　[主/あるじ]には\n[私/わたし]の[想/おも]いだけは　[伝/つた]えることができたんです。",
+    "french": "Grâce à vous, j'ai au moins pu\ndire à mon maître ce que je ressentais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "…まぁ　[結果/けっか]は　この[通/とお]りですが。",
+    "french": "… Même si le résultat est celui que vous voyez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "…ハッ！　[ＵＳＡ/うさ]ピョン！\n[ＵＳＡ/うさ]ピョンさがしてたんだった！！",
+    "french": "… Ah ! Usapyon !\nOn cherchait Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　うちの[ＵＳＡ/うさ]ピョンを\nどこにやったんですか！！",
+    "french": "Hé ! Où avez-vous\nemmené mon Usapyon ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ヒッ！？\nあ…　あの　[小動物/しょうどうぶつ]の[妖怪/ようかい]ですか？",
+    "french": "Aïe !\nLe… Le petit Yo-kai qui ressemble à un animal ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]はあれから　[記憶/きおく]があいまいで…\nどこかに　[置/お]いてきたような[気/き]はしますが……。",
+    "french": "Mes souvenirs sont assez flous depuis tout à l'heure…\nJ'ai l'impression de l'avoir laissé quelque part…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "えぇ～～！　ノーヒントっすか～！？",
+    "french": "Quoi ?! Pas le moindre indice ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "まいっか！\nそれじゃワタシは　[ＵＳＡ/うさ]ピョン[捜索/そうさく]を[再開/さいかい]しますね！",
+    "french": "Tant pis !\nJe repars à la recherche d'Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ってろ[ＵＳＡ/うさ]ピョン…！\nゼッタイにゼッタイに　[見/み]つけ[出/だ]してやるから！！",
+    "french": "Tiens bon, Usapyon… !\nJe te retrouverai, c'est promis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あっ…！　[行/い]っちゃった…！",
+    "french": "Oh… ! Elle est partie… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　フクロウのこと　まかせてもいいかな？\n[私/わたし]は　[他/ほか]の[妖怪/ようかい]たちを[見/み]てくるから。",
+    "french": "Vous pouvez vous occuper d'Owl ?\nJe vais voir comment vont les autres Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "わかった…　[気/き]をつけてね！",
+    "french": "D'accord… Fais attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "それと…　<NAME_KETA_8888>くんは\n<NAME_FUMI_8888>ちゃんのこと　よろしく！",
+    "french": "Et <NAME_KETA_8888>…\nJe te confie <NAME_FUMI_8888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチ[使/つか]いになったばかりだし\n<NAME_FUMI_8888>ちゃんだけ　[残/のこ]せないからね。",
+    "french": "Elle vient tout juste de recevoir sa Watch,\non ne peut pas laisser <NAME_FUMI_8888> seule.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "う　うん！　まかせて！！",
+    "french": "O… Oui ! Compte sur moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "よくぞ　あの[場/ば]をおさめてくれた。",
+    "french": "Vous avez remarquablement maîtrisé la situation.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なかなか　[見/み]どころのあるウォッチ[使/つか]いだ。",
+    "french": "Voilà une porteuse de Watch très prometteuse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フフン　すごいでしょ？",
+    "french": "Hé hé, impressionnante, pas vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうして　お[前/まえ]が[自慢/じまん]げなんだ…？",
+    "french": "Pourquoi est-ce toi qui sembles si fier… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子様/しゅてんどうじさま]…！？",
+    "french": "Seigneur Sodartha… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あなたも　[妖怪/ようかい]…？",
+    "french": "Vous êtes aussi un Yo-kai… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "フハハハッ…！　フクロウも\n[最後/さいご]の[最後/さいご]で　[役/やく]に[立/た]ったじゃないか！",
+    "french": "Ha ha ha ! Finalement, Owl\naura tout de même servi à quelque chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ひょっとして　あなたが\nフクロウさんが[言/い]ってた…　アルジさん…？",
+    "french": "Vous seriez…\nLe maître dont parlait Owl… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "しかと[見/み]ました。\n[妖怪/ようかい]たちを[救/すく]い　[統率/とうそつ]するそのお[力/ちから]…！",
+    "french": "J'ai tout vu.\nCe pouvoir qui vous permet de sauver et de guider les Yo-kai… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あなたこそが　[姫/ひめ]に[違/ちが]いない！",
+    "french": "Vous êtes forcément la princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えっ！？",
+    "french": "Hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        10
+      ],
+      [
+        "event/ev25_1100.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]…　では…　ない…　だと！？",
+    "french": "Ce n'est… pas…\nla princesse… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あの…？",
+    "french": "Euh… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "…[洞潔/どうけつ]　[撤収/てっしゅう]だ。",
+    "french": "… Yoros. On se retire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…はい。",
+    "french": "… Bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "な　なんだったの…？",
+    "french": "Qu… Qu'est-ce qui vient de se passer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2550.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うぉっち[使/つか]いとやらが　[力/ちから]をあわせると\nこうも　[大/おお]きな[力/ちから]となるのか…。",
+    "french": "Quand les porteurs de Watch unissent leurs forces,\nils deviennent donc aussi puissants…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "しかし　トビラってのが[開/ひら]いたのも\nオレたちの[暴走/ぼうそう]も　みんなコイツのせいか？",
+    "french": "Mais l'ouverture de cette porte, notre perte de contrôle…\nTout ça, c'était à cause de lui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "トビラは…　[私/わたし]ではありません…。\n[暴走/ぼうそう]させる[力/ちから]に…　ついては……。",
+    "french": "La porte… Ce n'était pas moi…\nQuant au pouvoir de vous faire perdre le contrôle…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カイラさまの　[話/はなし]じゃ\nコイツに　そんなチカラ　なかったはずだ。",
+    "french": "D'après le roi Ananta,\nil ne possédait pas un tel pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "スキをつかれた　とはいえ\n[迷惑/めいわく]を　かけてしまったな。",
+    "french": "On nous a pris au dépourvu, mais…\nNous vous avons causé bien des soucis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いや　われらのユダン　だけではない。\nもっと　[邪悪/じゃあく]なチカラを　[感/かん]じる…。",
+    "french": "Non, notre manque de vigilance n'explique pas tout.\nJe sens une puissance bien plus maléfique…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そのとおりだ　[雷神/らいじん]。",
+    "french": "Tu as raison, Élecrick.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "この[一連/いちれん]の[事件/じけん]は\nたしかに　[酒呑童子/しゅてんどうじ]たちが[発端/ほったん]だ。",
+    "french": "Cette série d'incidents\na bien commencé avec Sodartha et ses complices.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]！",
+    "french": "Roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        8
+      ],
+      [
+        "event/ev26_0200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[連中/れんちゅう]が　[無理/むり]にトビラをこじあけたことで\n[事情/じじょう]を[知/し]らない[妖怪/ようかい]が　まぎれこむ[事態/じたい]となった。",
+    "french": "Ils ont forcé l'ouverture de la porte,\npermettant à des Yo-kai qui ignoraient tout de s'y aventurer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[世界/せかい]のトビラについては　[厳重/げんじゅう]に[管理/かんり]させてもらう。\n[今回/こんかい]のような[騒動/そうどう]が　もうおきないようにな。",
+    "french": "Les portes des mondes seront désormais étroitement surveillées,\nafin d'éviter qu'une telle agitation se reproduise.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "よかった…　[未来妖怪/みらいようかい]トラブルが[続/つづ]いたら\nオレたちだけじゃ　どうしようにもないしね。",
+    "french": "Ouf… Si les Yo-kai du futur continuaient à semer la pagaille,\non n'arriverait pas à tout gérer seuls.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "しかし…　[酒呑童子/しゅてんどうじ]たちは\nトビラを[操作/そうさ]する[力/ちから]を　[手/て]にしてしまった。",
+    "french": "Cependant… Sodartha et ses complices\nont acquis le pouvoir de manipuler les portes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[他/ほか]にも[存在/そんざい]するであろう『トビラ』を[使/つか]い\n[再/ふたた]び[世界/せかい]を[超/こ]えて　[厄介事/やっかいごと]をおこすかもしれない。",
+    "french": "Ils pourraient en utiliser d'autres, traverser à nouveau les mondes\net provoquer de nouveaux incidents.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "も～…　ハタ[迷惑/めいわく]なヤツらなんだから。\nこれからも　[気/き]をつけないと！",
+    "french": "Pfff… Ils n'arrêtent pas de causer des ennuis !\nIl va falloir rester sur nos gardes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ところで　そこの[少女/しょうじょ]。",
+    "french": "Au fait, jeune fille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[新/あら]たなウォッチ[使/つか]いとして　[目覚/めざ]めたようだな。\nその[手/て]にあるのは『エルダ』か…。",
+    "french": "Tu sembles avoir éveillé tes talents de porteuse de Watch.\nTu portes une Elda…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "エルダに[選/えら]ばれし[者/もの]もまた　いくつもの[世界/せかい]を[超/こ]えて\n[世界/せかい]に　[光/ひかり]を[取/と]りもどす[役目/やくめ]を[持/も]っている。",
+    "french": "Les élus de l'Elda doivent eux aussi parcourir les mondes\npour y ramener la lumière.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[予言/よげん]にある　[伝説/でんせつ]のウォッチ[使/つか]い。\nお[前/まえ]も　そのひとりなのだろう。",
+    "french": "Les légendaires porteurs de Watch de la prophétie…\nTu dois être l'une d'entre eux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "カイラさま　[予言書/よげんしょ]にあった\n[新/あら]たなるサイヤク　というのは…。",
+    "french": "Roi Ananta, le nouveau fléau\nannoncé par le livre des prophéties…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "それって　おれたちがなった\nあの　ボウソウのことか？",
+    "french": "Ce serait cette fureur\nqui s'est emparée de nous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おそらくはな。　[新/あら]たなる[災厄/さいやく]の[目覚/めざ]め…\nこれは　[酒呑童子/しゅてんどうじ]たちが[原因/げんいん]ではない。",
+    "french": "Probablement. L'éveil d'un nouveau fléau…\nSodartha et les siens n'en sont pas responsables.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　お[前/まえ]にも\nそのような[力/ちから]が[無/な]いことなど　[分/わ]かっている。",
+    "french": "Et je sais bien\nque toi non plus, tu n'as pas un tel pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "…ここより[未来/みらい]の[世界/せかい]で　[私/わたし]は[見/み]たのです。\nまがまがしい『[黒/くろ]い[怨念/おんねん]』のような　[何/なに]かを…。",
+    "french": "… Je l'ai vu, dans le monde du futur.\nQuelque chose de sinistre, comme une « sombre rancœur »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "それを[見/み]てから…\n[私/わたし]は　おかしくなってしまったのです…。",
+    "french": "Après l'avoir vu…\nJ'ai commencé à perdre la raison…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[力/ちから]を[得/え]る[代/か]わりに　[心/こころ]の[制御/せいぎょ]も[失/うしな]う…\nあのときの[私/わたし]は　そのような[状態/じょうたい]だったのです…。",
+    "french": "J'ai gagné en puissance, mais perdu le contrôle de mon esprit…\nVoilà ce qui m'arrivait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[黒/くろ]い[怨念/おんねん]だと…。\nやはり　[予言書/よげんしょ]の……。",
+    "french": "Une sombre rancœur…\nAlors, c'est bien ce que le livre des prophéties…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]は　その[存在/そんざい]に[利用/りよう]されただけかもしれない。\nだが　このような[騒/さわ]ぎをおこした　その[罪/つみ]は[重/おも]い。",
+    "french": "… Tu n'as peut-être été qu'un instrument pour cette entité.\nMais tu as provoqué de graves troubles, et cela reste un crime.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]への[反逆行為/はんぎゃくこうい]として\nお[前/まえ]に　[厳重/げんじゅう]なる[処罰/しょばつ]を……",
+    "french": "Pour ces actes de rébellion contre le monde des Yo-kai,\ntu recevras une lourde sanction…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]ってください！",
+    "french": "Attendez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "あ…　あのっ…！　このひとの…\nフクロウさんの[処罰/しょばつ]を　やめられませんか…！？",
+    "french": "Euh… S'il vous plaît… !\nVous ne pourriez pas épargner cette punition à Owl… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "…ほう。\n[大王/だいおう]たる[私/わたし]に　[意見/いけん]するか。",
+    "french": "… Tiens donc.\nTu oses contester la décision du grand roi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "え！　えっと…　このひとが　おかしくなる[前/まえ]に\nすこし　お[話/はなし]をしたんです。",
+    "french": "Ah ! Euh… J'ai parlé avec lui\nun peu avant qu'il perde le contrôle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "[自分/じぶん]が[仕/つか]えているひとの　[役/やく]に[立/た]ちたいって。\nそのひとは　[悪/わる]い[妖怪/ようかい]だったのかもしれないけど……",
+    "french": "Il voulait être utile à la personne qu'il servait.\nCette personne était peut-être un mauvais Yo-kai, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[大切/たいせつ]なひとのために　[一生懸命/いっしょうけんめい]がんばるのって\nぜったいに　[悪/わる]いことじゃないと[思/おも]うんです…！",
+    "french": "Faire de son mieux pour quelqu'un qui compte pour nous,\nje suis sûre que ce n'est pas une mauvaise chose… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "カイラさん　お[願/ねが]いします！\nフクロウさんを　[許/ゆる]してもらえませんか？",
+    "french": "Ananta, je vous en prie !\nNe pourriez-vous pas pardonner à Owl ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "しかし　そういうわけにもいかない。",
+    "french": "Je ne peux malheureusement pas faire cela.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[罪/つみ]は[罪/つみ]だ。\nたとえ　その[想/おも]いが[悪/あく]ではなかったとしてもな。",
+    "french": "Un crime reste un crime,\nmême si l'intention n'était pas mauvaise.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "そんな…！",
+    "french": "Mais… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと　キビしすぎるよ…！\nみんな[大変/たいへん]だったけど　なんとかなったじゃん…！",
+    "french": "C'est quand même trop sévère… !\nOn a tous eu des ennuis, mais on s'en est sortis… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "おまえたち　しつこいぞ！",
+    "french": "Vous insistez trop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "カイラさまが　きめたことは　ゼッタイだ！",
+    "french": "Les décisions du roi Ananta sont sans appel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "ああ　いくらウォッチ[使/つか]いの[頼/たの]みでも\nこの[者/もの]への[処罰/しょばつ]は　くつがえることはない！",
+    "french": "Oui. Même à la demande des porteurs de Watch,\nla sanction de cet individu ne sera pas annulée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "…もう　[十分/じゅうぶん]です。\nウォッチ[使/つか]いのみなさん。",
+    "french": "… Vous en avez assez fait,\nchers porteurs de Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "どのみち…\n[私/わたし]にはもう　[行/ゆ]くあてがありません。",
+    "french": "De toute façon…\nJe n'ai plus nulle part où aller.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[処罰/しょばつ]により　[消/け]されてしまうなら…\nせめて[罪/つみ]をつぐなってから　…[消/き]えたいのですが。",
+    "french": "Si mon châtiment est de disparaître…\nJe voudrais au moins réparer mes fautes… avant la fin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "おい　いったい[誰/だれ]が　お[前/まえ]を[消/け]すといった？",
+    "french": "Hé. Qui a dit que j'allais te faire disparaître ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "…え？",
+    "french": "… Pardon ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        47
+      ],
+      [
+        "event/ev21_9640.cfg.bin",
+        2
+      ],
+      [
+        "event/ev21_9660.cfg.bin",
+        1
+      ],
+      [
+        "event/ev22_5200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たちは　お[前/まえ]の[暴走/ぼうそう]をうながした\n『[黒/くろ]い[怨念/おんねん]』とやらの[正体/しょうたい]を　[調/しら]べる[必要/ひつよう]がある。",
+    "french": "Nous devons découvrir la nature de cette « sombre rancœur »\nqui t'a fait perdre le contrôle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "[直接/ちょくせつ]とりつかれたお[前/まえ]は　[貴重/きちょう]な[手/て]がかりだ。\n[調査員/ちょうさいん]として[協力/きょうりょく]しろ。　それも[処罰/しょばつ]のひとつだ。",
+    "french": "Puisque tu as été directement possédé, ton témoignage est précieux.\nTu participeras à l'enquête. Cela fera partie de ta peine.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]で　いくらでもこき[使/つか]ってやる。\n[覚悟/かくご]するんだな。",
+    "french": "Nous te ferons travailler sans relâche dans le monde des Yo-kai.\nPrépare-toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "[命/いのち]を…　[助/たす]けてくれるのですか？",
+    "french": "Vous allez… m'épargner ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "よ　よかった～…！",
+    "french": "Q… Quel soulagement… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "カイラさん　ありがとうございます！",
+    "french": "Merci beaucoup, Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "フン…　[感謝/かんしゃ]などいらん。\nそれがこの[者/もの]にとっての　つぐないというだけだ。",
+    "french": "Hmpf… Inutile de me remercier.\nC'est simplement ainsi qu'il expiera ses fautes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "フクロウさん　わたし[応援/おうえん]してます…！\nだから…　[妖魔界/ようまかい]でも　がんばってください！",
+    "french": "Owl, je suis de tout cœur avec vous… !\nAlors… Faites de votre mieux dans le monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう…　ありがとうございます…。\n…<NAME_FUMI_8888>さん。",
+    "french": "Merci… Merci infiniment…\n… <NAME_FUMI_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "それでは　[失礼/しつれい]する。\n３０[年前/ねんまえ]の[妖怪/ようかい]たちよ　さらばだ。",
+    "french": "Sur ce, nous allons nous retirer.\nAdieu, Yo-kai d'il y a trente ans.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "せわになったな！",
+    "french": "Merci pour tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "おたっしゃで！",
+    "french": "Portez-vous bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　[達者/たっしゃ]でな。",
+    "french": "Oui… Vous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]は　みやげを[持/も]って[遊/あそ]びにこいよな！",
+    "french": "La prochaine fois, venez nous rendre visite avec des cadeaux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev05_2600.cfg.bin",
+        61
+      ]
+    ]
+  }
+]

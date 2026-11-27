@@ -1,0 +1,61 @@
+# Carte t202 (Mont Sylvestre) — dialogues de PNJ
+# ドクターラッパー = Sodiabolo ; 妖緑茶 = Thé de l'âme ; ヨキシマムゴッド = VoltXtrême ; 紅茶貴族 = Thé Aristo
+# こはる保育園 = Maternelle des Poucets ; コンブさん = Wakapoeira ; まねまねキンキン = « Je t'ai eu ! »
+
+@map/t202_npc_text
+2 Euh, tes fesses, ça va ?\nTu ne t'es pas fait mal… ?
+3 Tu es un ami de <NAME_KETA_8888>, c'est ça ?\nC'est bien, on dirait un grand frère.
+4 Merci ! Ça va très bien !\n(Maman était déjà gentille quand elle était petite~)
+5 La Porte n'a pas l'air de vouloir se fermer.\nAttention à ne pas entrer dedans par mégarde !
+6 À force de regarder une Porte ouverte,\nça donne envie d'y entrer, hein !
+7 L'éclat de cette porte mystérieuse…\nJe pourrais la regarder toute la journée.
+10 La Porte, c'est nous qui la surveillons !\nVa vite régler les problèmes !
+11 Les Yo-kai du futur… qu'ils viennent quand ils veulent !\nJe les chasserai !
+12 Rien à signaler à la Porte aujourd'hui.\nJe surveille tranquillement en mangeant un donut…
+15 Désolé, mais je n'ai pas\nle temps de m'occuper de vous.
+16 C'est une urgence.\nJ'ai décidé d'emprunter la force de ces deux-là.
+23 Franchement, dans quelle histoire\non s'est embarqués…
+24 C'est nous qui les avons fait venir dans cette ville.\nCette fois, c'est encore plus compliqué que d'habitude.
+25 Ne t'approche pas des berges en pleine nuit.\nNous allons régler cette affaire nous-mêmes.
+26 Selon la façon dont l'adversaire agit,\nil faudra réagir en conséquence.
+28 Quand même, vous étiez forts, croâ !\nVous êtes bien les amis du frangin, croâ !
+29 Mon petit frère a vécu une bonne expérience.\nJe vous remercie.
+30 Laissez-moi m'occuper du reste…
+34 Pour trinquer, rien ne vaut\nun Thé Aristo.
+35 Tu ne fais pas partie des invités, toi.\nTu t'es perdu ? Hi hi.
+36 Puisque je t'aide,\nil va falloir que tu donnes tout.
+37 Ah, attention ! Il y a une fête en ce moment !\nMerci de ne pas déranger !
+38 (Ils ont l'air de s'amuser…\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer ?)
+39 (Ils ont l'air de s'amuser…\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer.)
+40 (Ils ont l'air de s'amuser !\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer !)
+42 (Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête…)
+43 (Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête…)
+44 (Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête.)
+45 C'était une fête géniale !\nHeureusement que <NAME_KETA_8888> est venu !
+46 Pour trinquer, rien ne vaut\nune limonade !
+47 Je t'ai eu !\nLà, c'est la fête !
+48 Je t'ai eu !\nOn refait une fête bientôt !
+49 Pour trinquer, rien ne vaut\nun Sodiabolo !
+50 Une épreuve ? De quoi tu parles ?\nLà, c'est la fête !
+51 Je n'ai pas trop compris cette histoire d'épreuve,\nmais tant mieux si tout s'est bien passé !
+52 Pour trinquer, rien ne vaut\nun Thé de l'âme, moti !
+53 Ouaaaiiis, tu t'amuses bien, moti ?
+54 D'avoir bougé,\nj'ai encore faim, moti.
+55 Pour trinquer, il faut absolument\ndu VoltXtrême !
+56 Une épreuve ? De quoi tu parles ?\nPlutôt que ça, la fête !
+57 Mavrilyos ne me fait pas peur !
+58 Hmmm… Ce n'est pas si facile\nde tirer le gros lot…
+59 Moi, j'ai tiré ça ! Tant qu'à faire,\nprenez-le, <NAME_KETA_8888> !
+60 Nyan… J'ai rien eu de bien, nyan…
+61 Puisque c'est comme ça, je refais la queue pour ma revanche, nyan !
+62 Moi non plus, rien…\nY a-t-il vraiment des gagnants…
+63 Il fait tellement chaud que je viens me rafraîchir.\nC'est drôle, il fait super frais rien que par ici !
+68 C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher…
+69 C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher…
+70 C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Faut vite la chercher…
+71 Avec ça, j'ai [CR2]trinqué[C] avec tout le monde…\nAllons le dire à Wakapoeira.
+72 Plus loin : sanctuaire du Mont Sylvestre.\nSoixante-dix-huit marches sur le chemin.
+
+@map/t202last_npc_text
+0 Une énergie Yo-kai maléfique émane de l'arbre sacré…\nSi on brise cette barrière, il n'y aura plus de retour possible.
+1 Briser la barrière de Mavrilyos\net avancer ?<SEL0001/0/1>

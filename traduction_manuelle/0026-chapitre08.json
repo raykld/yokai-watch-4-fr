@@ -1,0 +1,1113 @@
+[
+  {
+    "source": "ふう～　あとどれくらいあるのかな～。",
+    "french": "Pfiou… Il en reste encore beaucoup ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だいぶ　[奥/おく]まで[進/すす]んできたよね…。",
+    "french": "On est déjà allés drôlement loin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[全然/ぜんぜん][見/み]かけないけど　ホントに[白虎/びゃっこ]がいるの～？\nもしかして　[留守/るす]だったりして。",
+    "french": "On ne le voit nulle part… Il y a vraiment un Byakko ici ?\nIl n'est peut-être pas chez lui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ハ～ッハッハッハ！\nきっと　この[私/わたし]に[恐/おそ]れをなして[逃/に]げたのだな！",
+    "french": "Hahahaha !\nIl a sûrement fui, terrifié par ma présence !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さん！\nこのミッチーがいるからには　[安心/あんしん]ですぞ！",
+    "french": "<NAME_NATSUME_8> !\nAvec Typ à vos côtés, vous ne risquez rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ナ～ッハッハッハッハ～！！",
+    "french": "Ahahahahaha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとミッチー！\nあんまり[大/おお]きな[声/こえ][出/だ]さないでよ！",
+    "french": "Hé, Typ !\nNe parle pas si fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "だ～いじょうぶですよ　<NAME_NATSUME_8>さん！\nここまで[来/き]ても　[虎/とら]のうなり[声/こえ]ひとつ　[聞/き]こえな…",
+    "french": "Mais non, tout va bien, <NAME_NATSUME_8> !\nOn est arrivés jusqu'ici sans entendre le moindre grognement de tig…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "グルルルルル…。",
+    "french": "Grrrrrrr…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "まずい…！　[隠/かく]れよう！",
+    "french": "Oh non… ! Cachons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はひん？",
+    "french": "Hiin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ガルルルッ！！",
+    "french": "Grraaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "な　なんだ！？　[白虎/びゃっこ]か！？",
+    "french": "Qu… Quoi ?! C'est Byakko ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ウガアアアアアアッ！！",
+    "french": "RAAAAAAAH !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "はひ～～～～～～ん！",
+    "french": "Hiiiiiiiin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[白/しろ]い[虎/とら]…　あれが　[白虎/びゃっこ]か…。",
+    "french": "Un tigre blanc… C'est donc ça, Byakko…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ミッチーさん　[大丈夫/だいじょうぶ]かな…？",
+    "french": "Est-ce que Typ va bien… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "へーきへーき　ミッチーは[妖怪/ようかい]だし。",
+    "french": "T'inquiète, Typ est un Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あのスピード…\nたしかに[見/み]つかったら　[一瞬/いっしゅん]でやられちゃうね。",
+    "french": "Cette vitesse…\nC'est vrai que s'il nous repère, on est fichus en un instant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うん…　あんな[牙/きば]でかまれたら　あの[世/よ][行/い]きね…。",
+    "french": "Oui… Si on se fait mordre par ces crocs, direct dans l'au-delà…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "まあ　この[妖魔界/ようまかい]なんて\nあの[世/よ]みたいなもんだけどな…。",
+    "french": "Remarque, le monde des Yo-kai,\nc'est un peu l'au-delà…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "それは　そうだけどっ！",
+    "french": "Oui, enfin, c'est pas la question !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ふう…　できるだけ[見/み]つからないように\n[岩/いわ]にかくれて　[先/さき]へ[進/すす]みましょう…！",
+    "french": "Ouf… Avançons en nous cachant derrière les rochers,\npour nous faire repérer le moins possible… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "おい　<NAME_TOUMA_888>！\nどうしたん…",
+    "french": "Hé, <NAME_TOUMA_888> !\nQu'est-ce qui t'arr…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "シーッ！　<NAME_AKINORI_8>　[静/しず]かに…！",
+    "french": "Chut ! <NAME_AKINORI_8>, pas de bruit… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あそこに…　[白虎/びゃっこ]がいる。",
+    "french": "Là-bas… il y a Byakko.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ど　どうしよっか…？",
+    "french": "Qu… Qu'est-ce qu'on fait… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あのさ…",
+    "french": "Dites…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あそこの[岩/いわ]にかくれたら…\nなんとか　[進/すす]めないかな…？",
+    "french": "Si on se cache derrière ces rochers…\non pourrait peut-être avancer… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[白虎/びゃっこ]が　[水/みず]を[飲/の]んでる[間/あいだ]なら\nいけるかもしれない…！",
+    "french": "Pendant que Byakko boit de l'eau,\nça pourrait marcher… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ええっ！？\nホ　ホントに[大丈夫/だいじょうぶ]かな…。",
+    "french": "Quoi ?!\nT… Tu es sûr que ça va aller…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]！　[見/み]つかっちゃっても\nきっと　ミッチーがオトリになってくれるし！",
+    "french": "Ça va aller ! Même si on se fait repérer,\nTyp servira sûrement d'appât !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "はひん！？",
+    "french": "Hiin ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[先/さき]に[進/すす]もう…！",
+    "french": "Allez, avançons… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[岩/いわ]に[刺/さ]さった　[大/おお]きな[槍/やり]…。\nこれが　『ビャッコ[大霊槍/だいれいそう]』か…！",
+    "french": "Une grande lance plantée dans un rocher…\nC'est donc ça, la « Lame raphia »… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふう…\nここまで[来/く]るのも　ひと[苦労/くろう]だったな…。",
+    "french": "Ouf…\nOn en a bavé pour arriver jusqu'ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ホントだよ！\nおっかなすぎるよ　あのトラ～！！",
+    "french": "Tu l'as dit !\nIl fait trop peur, ce tigre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これで　ついに[妖聖剣/ようせいけん]が[全部/ぜんぶ]そろう……！",
+    "french": "Avec ça, on aura enfin toutes les épées sacrées……!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "な　なんだ……！？",
+    "french": "Qu… Qu'est-ce que… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　[勝手/かって]に[持/も]っていくつもりか～？",
+    "french": "Hé, hé, vous comptez la prendre sans demander ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "へえ…　[人間/にんげん]と[妖怪/ようかい]に　[鬼族/おにぞく]の[兄/にい]ちゃんまでいるのか。\nずいぶん[変/か]わった[組/く]み[合/あ]わせだなぁ！",
+    "french": "Tiens… Des humains, des Yo-kai, et même un gars du clan des onis.\nDrôle d'équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "オレが[見張/みは]ってたってのに\nよくここまで　たどり[着/つ]いたもんだ。",
+    "french": "Moi qui montais la garde,\nvous avez quand même réussi à arriver jusqu'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "だが　これ[以上/いじょう]はダメだぜ。",
+    "french": "Mais vous n'irez pas plus loin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]って！　[私/わたし]たち　どうしても\n『ビャッコ[大霊槍/だいれいそう]』が[必要/ひつよう]なんです！",
+    "french": "Attends ! On a absolument besoin\nde la « Lame raphia » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[嬢/じょう]ちゃんには　[悪/わる]いけど…\nこいつは「ハイどうぞ」とは[渡/わた]せないな！",
+    "french": "Désolé, ma petite…\nmais je ne vais pas te la donner comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "この[剣武魔神/けんぶまじん]・[白虎/びゃっこ]より　[強/つよ]いヤツしか\n『ビャッコ[大霊槍/だいれいそう]』は[使/つか]いこなせないぜ！",
+    "french": "Seul quelqu'un de plus fort que moi, Byakko, le dieu guerrier,\npeut maîtriser la « Lame raphia » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そんなこと[言/い]われても\n[私/わたし]たちにだって　[退/ひ]けないワケがあるんだから！",
+    "french": "Tu peux dire ce que tu veux,\nnous aussi, on a nos raisons de ne pas reculer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[朱雀/すざく]や[玄武/げんぶ]だって　[認/みと]めてくれた。\nもう　[僕/ぼく]たちだけの[力/ちから]じゃないんだ！",
+    "french": "Suzaku et Genbu nous ont reconnus.\nCe n'est plus seulement notre force à nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "みんなの[力/ちから]で　[空亡/そらなき]から[世界/せかい]を[守/まも]るんだ…！",
+    "french": "Avec la force de tout le monde, on va protéger le monde de Mavrilyos… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "へえ　[空亡/そらなき]か…　なるほどね。",
+    "french": "Tiens, Mavrilyos… Je vois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あの[朱雀/すざく]や　[玄武/げんぶ]のおっちゃんが[認/みと]めるとは\nちょっとは　[腕/うで]が[立/た]ちそうだな！",
+    "french": "Si Suzaku et le vieux Genbu vous ont reconnus,\nvous devez savoir vous battre un minimum !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "フン　お[前/まえ]らの[力/ちから]などいらん。\nオレだけで　[十分/じゅうぶん]だ！",
+    "french": "Hmph, je n'ai pas besoin de vous.\nJe suffis amplement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[同胞/どうほう]　[洞潔/どうけつ]の[死/し]に[報/むく]いるため…\nそして　[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]を　[達成/たっせい]するためにも…",
+    "french": "Pour venger la mort de mon compagnon Yoros…\net pour accomplir le vœu le plus cher de notre clan des onis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "その『ビャッコ[大霊槍/だいれいそう]』　[渡/わた]してもらうぞ…！",
+    "french": "Tu vas me donner cette « Lame raphia »… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ヘヘ　[鬼族/おにぞく]の[兄/にい]ちゃんも　やる[気/き]まんまんだな。\nいいぜ　このオレの[試練/しれん]　[受/う]けてみろよ！",
+    "french": "Hé hé, le gars du clan des onis est motivé.\nD'accord, passez mon épreuve !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "どうしても　こいつがほしいっていうなら\nお[前/まえ]ら　みんなまとめてかかってきな！",
+    "french": "Si vous la voulez vraiment,\nattaquez-moi tous en même temps !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "このオレより[強/つよ]いかどうか　[見定/みさだ]めてやるぜ！",
+    "french": "Je vais voir si vous êtes plus forts que moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2600.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "は…　[速/はや]すぎて　[全然/ぜんぜん][追/お]いつけないよ！\nなんとかならないの　あれ！？",
+    "french": "Il… Il est trop rapide, on n'arrive pas à le suivre !\nOn ne peut rien faire contre ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "くっ　ちょこまかと[動/うご]き[回/まわ]って[厄介/やっかい]だな…。",
+    "french": "Ngh, il gigote dans tous les sens, c'est pénible…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふーん　お[前/まえ]ら　[思/おも]ったよりはやるじゃねーか。",
+    "french": "Hmm, vous vous débrouillez mieux que je pensais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "でも　この『ビャッコ[大霊槍/だいれいそう]』の[使/つか]い[手/て]としては\nまだまだ…",
+    "french": "Mais comme porteurs de la « Lame raphia »,\nvous êtes encore loin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[認/みと]められねえな…！！",
+    "french": "… d'être à la hauteur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うわああっ！！",
+    "french": "Waaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "くっ…！\n[最後/さいご]の[妖聖剣/ようせいけん]は　[目/め]の[前/まえ]なのに…！",
+    "french": "Ngh… !\nLa dernière épée sacrée est juste devant nous…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そんな…　ここまで[来/き]て…！",
+    "french": "Non… Après être arrivés jusqu'ici… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]に…　もっと[力/ちから]があれば…！",
+    "french": "Si seulement… j'étais plus fort… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[願/ねが]いだ　[不動明王/ふどうみょうおう]…\nみんなを[守/まも]れる[力/ちから]を　[僕/ぼく]にかしてくれ！",
+    "french": "Je t'en prie, Fudo Myou…\nprête-moi la force de protéger tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お？　なんだぁ？",
+    "french": "Oh ? Qu'est-ce que c'est ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "まさか　フドウ[雷鳴剣/らいめいけん]が[復活/ふっかつ]したのか…！？",
+    "french": "Ne me dis pas que la Lame foudroyante est revenue à la vie… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "やった！\n<NAME_TOUMA_888>の[声/こえ]に　[応/こた]えてくれたんだね！",
+    "french": "Ouais !\nElle a répondu à l'appel de <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ふあ～～～　よく[寝/ね]たぜ！",
+    "french": "Waaaah… Qu'est-ce que j'ai bien dormi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "…………へっ？",
+    "french": "………… Hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[不動明王/ふどうみょうおう]が\nちっちゃくなっちゃってるんですけど！？",
+    "french": "Euh… Fudo Myou est devenu\ntout petit, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]は……？",
+    "french": "Tu es… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "へへ　オレ[様/さま]は　[超/ちょう]ウルトラスーパー[最強/さいきょう]の\nフドウ[雷鳴剣/らいめいけん]から[生/う]まれた　[不動明王様/ふどうみょうおうさま]だ！",
+    "french": "Hé hé, je suis le grand Fudo Myou, né de la super ultra\nmégapuissante Lame foudroyante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "いやいやいや！　ちっちゃいし！\nぜんぜん　[不動明王/ふどうみょうおう]じゃないし！",
+    "french": "Non non non ! T'es tout petit !\nT'as rien d'un Fudo Myou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！\nまさか　お[前/まえ]…　[不動明王/ふどうみょうおう]なのか！？",
+    "french": "Hé ! Ne me dis pas que…\nc'est toi, Fudo Myou ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ああっ！　お[前/まえ]　[白虎/びゃっこ]じゃねーか！",
+    "french": "Ah ! Mais t'es Byakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あらま　お[知/し]り[合/あ]いみたいね。",
+    "french": "Oh, on dirait qu'ils se connaissent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "まあ　おたがい[剣武魔神/けんぶまじん]どうしだもんな。",
+    "french": "Bah, ce sont deux dieux guerriers, après tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ハハハッ　なんだよ　その[姿/すがた]～！！",
+    "french": "Hahaha, c'est quoi, cette apparence ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "そんなんじゃ　[戦/たたか]えないんじゃないか？\n[残念/ざんねん]だぜ　ベイビーちゃん。",
+    "french": "Tu ne vas pas pouvoir te battre comme ça !\nDommage, bébé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "オレ[様/さま]は　ベイビーなんかじゃねえええっ！！",
+    "french": "Je suis pas un bébéééé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ん～　まあ[赤/あか]ちゃんではないけど…",
+    "french": "Hmm, c'est pas vraiment un bébé, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "なんつーか…　[不動明王/ふどうみょうおう]のちっこい[版/ばん]だから\n[不動明王/ふどうみょうおう]ジュニアとか　[不動明王/ふどうみょうおう]ボーイって[感/かん]じだな。",
+    "french": "Comment dire… C'est un Fudo Myou en miniature,\nalors un genre de Fudo Myou junior.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "おおー！　[不動明王/ふどうみょうおう]ボーイ！！\nクールなオレ[様/さま]に　ぴったりの[名前/なまえ]だぜ！",
+    "french": "Ooh ! Fudo-Myou Jr !!\nUn nom parfait pour un gars cool comme moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "そんじゃ　オレ[様/さま]のことは\nこれから　[不動明王/ふどうみょうおう]ボーイ[様/さま]って[呼/よ]べ！",
+    "french": "Alors à partir de maintenant,\nappelez-moi le grand Fudo-Myou Jr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "そ…　それでいいんだ…。",
+    "french": "C'est… C'est bon pour lui, ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "ボーイもベイビーも　[変/か]わんねーけど\nあのカタブツの[不動明王/ふどうみょうおう]が　こうなるとはな～！",
+    "french": "Jr ou bébé, c'est pareil, mais je n'aurais jamais cru\nque ce vieux rabat-joie de Fudo Myou finirait comme ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[無理矢理/むりやり]　フドウ[雷鳴剣/らいめいけん]を[使/つか]おうとしたから\n[不完全/ふかんぜん]な[子/こ]どもの[姿/すがた]になっちゃったのかな～…。",
+    "french": "Comme il a voulu utiliser la Lame foudroyante de force,\nil a peut-être pris une forme d'enfant incomplète…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "そういうものなのかな…？",
+    "french": "C'est comme ça que ça marche… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "でも　フドウ[雷鳴剣/らいめいけん]の[石化/せきか]は[解/と]けたみたいだ。",
+    "french": "En tout cas, la pétrification de la Lame foudroyante semble levée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　[不動明王/ふどうみょうおう]ボーイ。",
+    "french": "Dis, Fudo-Myou Jr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "ビャッコ[大霊槍/だいれいそう]を[手/て]に[入/い]れるために\n[僕/ぼく]たちに　[力/ちから]を[貸/か]してくれないかな？",
+    "french": "Tu veux bien nous prêter ta force\npour obtenir la Lame raphia ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　さすがにベイビーちゃんに\n[負/ま]けるほど　オレは[弱/よわ]くないぜ～？",
+    "french": "Hé, hé, je ne suis quand même pas assez faible\npour perdre contre un bébé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "なんだとー！！\nお[前/まえ]　いつも[玄武/げんぶ]にゲンコツ[食/く]らってたくせにー！",
+    "french": "Quoi ?!\nToi qui te prenais toujours des coups de poing de Genbu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "どんだけ[前/まえ]の[話/はなし]をしてるんだよ！",
+    "french": "Ça remonte à quand, ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "おい！　[最強/さいきょう]のオレ[様/さま]の[力/ちから]をかしてやる！",
+    "french": "Hé ! Je vais vous prêter ma force, à moi, le plus fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]しやがれ　[白虎/びゃっこ]！\nオレ[様/さま]の[本気/ほんき]を[見/み]せてやらあ！",
+    "french": "Prépare-toi, Byakko !\nJe vais te montrer de quoi je suis capable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "へっ　ベイビーだからって[手加減/てかげん]はしないぜ？",
+    "french": "Hé, même si t'es un bébé, je ne vais pas te ménager !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "さあ　かかってこいよ！",
+    "french": "Allez, viens !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        45
+      ]
+    ]
+  }
+]

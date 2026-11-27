@@ -1,0 +1,1102 @@
+[
+  {
+    "source": "う…　うう…。",
+    "french": "Ou… ouh…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　それでも[大王/だいおう]の[使/つか]いか。\n[風神雷神/ふうじんらいじん]の[力/ちから]が　その[程度/ていど]とはな。",
+    "french": "Et vous vous dites envoyés du grand roi ?\nLe pouvoir de Ventonile et Élecrick, ce n'est que ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]にその[力/ちから]を[示/しめ]さねば\n[CG2][七色/なないろ]の[羽/はね][C]の[在/あ]りかは　[教/おし]えられぬぞ。",
+    "french": "Si vous ne me montrez pas ce pouvoir,\nje ne vous dirai pas où se trouve la [CG2]plume aux sept couleurs[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さすがは　[剣武魔神/けんぶまじん]…\nそのちから　みごとである…。",
+    "french": "C'est bien un dieu guerrier…\nsa force est remarquable…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "われらふたり　[風神雷神/ふうじんらいじん]になれれば\nコワイものはないというのに…。",
+    "french": "Si seulement on pouvait devenir Ventonile et Élecrick,\non n'aurait peur de rien…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うわ～　[朱雀/すざく]ってば[容赦/ようしゃ]ないね…。",
+    "french": "Ouah, Suzaku ne fait vraiment pas de cadeau…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "たいへん！　[朱雀/すざく]さん[相手/あいて]じゃ…！",
+    "french": "Oh non ! Contre Suzaku… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あちゃ～　[朱雀/すざく]ったら[容赦/ようしゃ]ないわね…。",
+    "french": "Aïe aïe aïe, Suzaku ne fait pas de cadeau…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[朱雀/すざく]が[相手/あいて]か…　さすがに[厳/きび]しそうだ。",
+    "french": "Contre Suzaku… ça a l'air vraiment difficile.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ったく　[朱雀/すざく]も[手加減/てかげん]しろよな！",
+    "french": "Franchement, Suzaku pourrait y aller doucement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うわ～　[朱雀/すざく]が[相手/あいて]なのか…。",
+    "french": "Ouah, c'est Suzaku, l'adversaire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "フウくん！　ライちゃん！\nあとは　オレたちにまかせて！",
+    "french": "Démoni ! Onirick !\nLaissez-nous faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フウくん　ライちゃん！\nあとは　わたしたちにまかせて！",
+    "french": "Démoni, Onirick !\nLaissez-nous faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "フウくん　ライちゃん！\nあとは　[私/わたし]たちにまかせて！",
+    "french": "Démoni, Onirick !\nLaissez-nous faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "フウ！　ライ！\nあとは　[僕/ぼく]たちにまかせて！",
+    "french": "Démoni ! Onirick !\nLaissez-nous faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "フウ！　ライ！\nあとは　オレたちにまかせとけ！",
+    "french": "Démoni ! Onirick !\nLaissez-nous faire, on s'en charge !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "フウくん　ライちゃん！\nあとは　オレたちにまかせてよ！",
+    "french": "Démoni, Onirick !\nLaissez-nous faire, d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "かたじけない！",
+    "french": "Merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "すけだち　カンシャする！",
+    "french": "Merci pour le renfort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "おや　[探偵団/たんていだん]か。\nよかろう　みなまとめて[来/く]るがよい！",
+    "french": "Oh, les détectives.\nSoit, venez donc tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "フフ　さすがは[探偵団/たんていだん]と[大王/だいおう]の[使/つか]いか。\n[久/ひさ]しぶりに　[思/おも]いきり[我/わ]が[力/ちから]をふるわせてもらったぞ。",
+    "french": "Hé hé, vous êtes bien les détectives et les envoyés du grand roi.\nCela faisait longtemps que je n'avais pas pu déployer toute ma force.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よかろう　お[前/まえ]たちの[力/ちから]を[認/みと]め\nこの[CG2][七色/なないろ]の[羽/はね][C]をさずけよう！",
+    "french": "Bien, je reconnais votre force\net vous confie cette [CG2]plume aux sept couleurs[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "しかし　[風神/ふうじん]　[雷神/らいじん]よ…\nなにゆえ　そのように[小/ちい]さき[姿/すがた]のままなのだ？",
+    "french": "Mais Ventonile, Élecrick…\npourquoi gardez-vous une forme aussi petite ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "う　これにはいろいろと…",
+    "french": "Euh, c'est que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うむ　フクザツな[事情/じじょう]があるのだ…！",
+    "french": "Oui, c'est une histoire compliquée… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "（だらけてたせいとは　[言/い]えないよね…）",
+    "french": "(On ne peut pas dire que c'est parce qu'ils se sont ramollis…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "（だらけてたせいとは　[言/い]えないわよね…）",
+    "french": "(On ne peut pas dire que c'est parce qu'ils se sont ramollis…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "（だらけてたせいとは　[言/い]えないか…）",
+    "french": "(On ne peut pas dire que c'est parce qu'ils se sont ramollis…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まあよい。　[大王/だいおう]によろしくたのむぞ。",
+    "french": "Peu importe. Mes salutations au grand roi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ふう　[戦/たたか]ったらおなかすいてきたな！",
+    "french": "Ouf, de m'être battu, j'ai faim !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なんか　ヤキトリいっぱいたべたくなったな！\nなんでだろうな！",
+    "french": "J'ai trop envie de manger plein de brochettes de poulet !\nJe me demande bien pourquoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "よし！\nカイラさまのもとに　もどるぞ！",
+    "french": "Bon !\nRetournons auprès du roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0600.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "う…　うう…　おなかすいた…。",
+    "french": "Ou… ouh… on a faim…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もう　これ[以上/いじょう]はうごけぬ…。",
+    "french": "On ne peut plus bouger…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]はラクショウだったが…。",
+    "french": "L'épreuve était facile, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ちからをつかいすぎて　[空腹/くうふく]じゃ…。",
+    "french": "On a utilisé trop de force, on a l'estomac vide…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おれ　[CG2]シャケおにぎり[C]があれば\nゲンキがでるのに…。",
+    "french": "Moi, avec un [CG2]Riz au saumon[C],\nje retrouverais des forces…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うう…　おれは…\n[CG2]いくらおにぎり[C]があれば…。",
+    "french": "Ouh… moi…\nsi j'avais un [CG2]Riz aux œufs[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[残念/ざんねん]だけど\n[今/いま]は　もってないな～…。",
+    "french": "Hmm, dommage,\nmais je n'en ai pas sur moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[残念/ざんねん]だけど\n[今/いま]は　もってないみたい…。",
+    "french": "Hmm, dommage,\nmais on dirait que je n'en ai pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[残念/ざんねん]だけど\n[今/いま]は　もってないみたいね…。",
+    "french": "Hmm, dommage,\nmais on dirait que je n'en ai pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[残念/ざんねん]だけど\n[今/いま]は　もってないみたいだ…。",
+    "french": "Hmm, dommage,\nmais on dirait que je n'en ai pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[残念/ざんねん]だけど\n[今/いま]は　もってないな…。",
+    "french": "Hmm, dommage,\nmais j'en ai pas sur moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]のとちゅうで…",
+    "french": "En pleine épreuve…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うう…　むねんである…。",
+    "french": "Ouh… quel regret…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うう…　めがまわる…。",
+    "french": "Ouh… la tête me tourne…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あうう…　おれもだ……。",
+    "french": "Aouh… moi aussi……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こたびの[試練/しれん]もラクショウだったが…。",
+    "french": "Cette épreuve aussi était facile, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ちからをつかいすぎて　おなかがペコペコじゃ…。",
+    "french": "On a utilisé trop de force, on meurt de faim…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ああ　おれの[大好/だいす]きな\n[CG2][鴨/かも]せいろそば[C]がたべたい…。",
+    "french": "Ah, je voudrais manger mes\n[CG2]Nouilles au canard[C] préférées…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うう…　おれは[大/だい]こうぶつの\n[CG2][大海老天/おおえびてん]うどん[C]がたべたい…。",
+    "french": "Ouh… moi, je voudrais mon plat favori,\nun [CG2]Udon au tempura[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "え～っ　また～？",
+    "french": "Quoiii, encore ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あれ？　またお[腹/なか]すいちゃったの？",
+    "french": "Hein ? Vous avez encore faim ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あらら　またお[腹/なか]すいちゃったの？",
+    "french": "Oh là là, vous avez encore faim ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えっ　またお[腹/なか]すいたの？",
+    "french": "Hein ? Vous avez encore faim ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "おいおい　またかよ～？",
+    "french": "Hé, encore ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "え～っ　またなの～？",
+    "french": "Quoiii, encore ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ぐ～…。",
+    "french": "Grrrooo…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[腹/はら]の[虫/むし]が…　ないておる…。",
+    "french": "Mon ventre… gargouille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おなかがすきすぎて\nおれ　もうだめだ…。",
+    "french": "J'ai tellement faim\nque je n'en peux plus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おれも　もう[空腹/くうふく]で\nしんでしまいそうだ…。",
+    "french": "Moi aussi, j'ai tellement faim\nque je vais en mourir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おれ　さいごに…\nおなかいっぱいの　[CR2]お[寿司/すし][C]がたべたかったな…。",
+    "french": "Avant de mourir… j'aurais voulu\nmanger plein de [CR2]sushis[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うう…　おれもさいごに…\n[極上/ごくじょう]の[CR2]お[寿司/すし][C]を　たらふくたべたい[人生/じんせい]であった…。",
+    "french": "Ouh… moi aussi, avant de mourir…\nj'aurais voulu me régaler de [CR2]sushis[C] de luxe…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]はお[寿司/すし]！？\nオレが[食/た]べたいくらいなんですけど！",
+    "french": "Des sushis, maintenant ?!\nC'est moi qui en voudrais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]はお[寿司/すし]？\nいいなぁ　わたしも[食/た]べたくなってきちゃった！",
+    "french": "Des sushis, maintenant ?\nTrop bien, moi aussi, ça me donne envie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　[今度/こんど]はお[寿司/すし]ね…\nだんだん　イイモノねだってくるわね…。",
+    "french": "Hmm, des sushis, maintenant…\nIls réclament des choses de plus en plus chères…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "お[寿司/すし]か…。\n[僕/ぼく]は　[最後/さいご]に[食/た]べるならピザがいいなぁ。",
+    "french": "Des sushis…\nMoi, si c'était mon dernier repas, je prendrais une pizza.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[今度/こんど]はお[寿司/すし]か！？\nオレだって　お[寿司/すし]たらふく[食/た]べたいぜ～！",
+    "french": "Des sushis, maintenant ?!\nMoi aussi, je veux me gaver de sushis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "え～っ　[今度/こんど]はお[寿司/すし]！？\nオレなんて　[全然/ぜんぜん][食/た]べたことないのに～！",
+    "french": "Quoiii, des sushis, maintenant ?!\nMoi, j'en ai jamais mangé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[極上/ごくじょう]の[CR2]お[寿司/すし][C]かぁ。\n[今/いま]は　もってないな～…。",
+    "french": "Hmm, des [CR2]sushis[C] de luxe…\nJe n'en ai pas sur moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[極上/ごくじょう]の[CR2]お[寿司/すし][C]ね～。\n[今/いま]は　もってないみたい…。",
+    "french": "Hmm, des [CR2]sushis[C] de luxe…\nOn dirait que je n'en ai pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[極上/ごくじょう]の[CR2]お[寿司/すし][C]ねぇ。\n[今/いま]は　もってないみたい…。",
+    "french": "Hmm, des [CR2]sushis[C] de luxe…\nOn dirait que je n'en ai pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うーん　[極上/ごくじょう]の[CR2]お[寿司/すし][C]か。\n[今/いま]は　もってないみたいだ…。",
+    "french": "Hmm, des [CR2]sushis[C] de luxe.\nOn dirait que je n'en ai pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[極上/ごくじょう]の[CR2]お[寿司/すし][C]～？\n[今/いま]は　もってないな…。",
+    "french": "Des [CR2]sushis[C] de luxe ?\nJ'en ai pas sur moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[極上/ごくじょう]の[CR2]お[寿司/すし][C]なんて\nオレ　もってないよ～！",
+    "french": "Des [CR2]sushis[C] de luxe ?\nJ'en ai pas, moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0630.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "おれたちと　[勝負/しょうぶ]するか？",
+    "french": "Tu veux nous affronter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "われら[風神雷神/ふうじんらいじん]の\n[真/しん]のちから　みせてやるぞ！<SEL0001/0/1>",
+    "french": "On va te montrer le vrai pouvoir\nde Ventonile et Élecrick !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よかろう！　ゆくぞ　[雷神/らいじん]！",
+    "french": "Très bien ! Allons-y, Élecrick !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうか　ざんねんである。",
+    "french": "Je vois, c'est dommage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いつでも　[待/ま]っておるぞ。",
+    "french": "On t'attend quand tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ふう　たのしかったぞ！\nお[前/まえ]たち　やはりなかなかの[実力/じつりょく]だな！",
+    "french": "Ouf, c'était amusant !\nVous êtes vraiment forts !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いっぱい[動/うご]いたら　おなかすいたな！\nおなかいっぱい[食/た]べたら　またあそぼうな！",
+    "french": "À force de bouger, on a faim !\nQuand on aura bien mangé, on rejouera !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　もっとちからをつけてきたら\nわれら[風神雷神/ふうじんらいじん]も　ホンキをだそう！",
+    "french": "Quand vous serez encore plus forts,\nnous, Ventonile et Élecrick, nous nous battrons pour de vrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うむ　アツイ[戦/たたか]いをたのしみにしている！\nわれらも　たらふく[食/た]べて[待/ま]っているぞ！",
+    "french": "Oui, on a hâte d'un combat endiablé !\nNous aussi, on va bien manger en vous attendant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ホンキのわれらをも[打/う]ち[負/ま]かすとは…\nさすがは　[探偵団/たんていだん]である！",
+    "french": "Battre même notre vraie puissance…\nvous êtes bien les détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[世界/せかい]をすくった　そのちから　みごとであった！\nわれらの[完敗/かんぱい]だ！",
+    "french": "La force qui a sauvé le monde, elle est remarquable !\nC'est notre défaite totale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "われら　ふたりも\nお[前/まえ]たちとともに　[世界/せかい]をみまもってゆこう。",
+    "french": "Nous deux aussi,\nnous veillerons sur le monde avec vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "われらのちからが[必要/ひつよう]なときは\nいつでも[呼/よ]ぶがよい！",
+    "french": "Quand vous aurez besoin de notre force,\nappelez-nous quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　フウくん　ライちゃん。\nこれからもよろしくね！",
+    "french": "Merci, Démoni, Onirick.\nOn compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ありがとね　フウくん　ライちゃん。\nこれからもよろしくね！",
+    "french": "Merci, Démoni, Onirick.\nOn compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　フウ　ライ。\nこれからもよろしくね。",
+    "french": "Merci, Démoni, Onirick.\nOn compte sur vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ありがとな　フウ！　ライ！\nこれからも　よろしくたのむぜ！",
+    "french": "Merci, Démoni ! Onirick !\nOn compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　フウくん　ライちゃん。\nこれからもよろしくな！",
+    "french": "Merci, Démoni, Onirick.\nOn compte sur vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うむ　よろしくたのむぞ！\nおなかいっぱいなら　われらに[敵/てき]なしだ！",
+    "french": "Oui, on compte sur vous aussi !\nLe ventre plein, personne ne peut nous battre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[全力/ぜんりょく]をだせるように　たらふく[食/た]べておくからな！\nいっしょに　たたかうのを[楽/たの]しみにしているぞ！",
+    "french": "On va bien manger pour donner toute notre force !\nOn a hâte de se battre avec vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]よ　フウとライをたのんだぞ。\nあまり　おやつは[与/あた]えすぎないようにな…。",
+    "french": "Détectives, je vous confie Démoni et Onirick.\nNe leur donnez pas trop de goûters…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0900.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　[何/なに]を[隠/かく]そう！　[我/われ]の\n[幻獣姿/げんじゅうすがた]の[羽/はね]こそが　[CG][七色/なないろ]の[羽/はね][C]だ！",
+    "french": "Hé hé… je vais vous le dire !\nLes plumes de ma forme bestiale sont les [CG]plumes aux sept couleurs[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0910.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]に[勝/か]てば　お[前/まえ]たちに\n[CG][七色/なないろ]の[羽/はね][C]を[授/さず]けよう！",
+    "french": "Si vous me battez, je vous confierai\nune [CG]plume aux sept couleurs[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0910.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なっ　なんだって～！？\nじゃあ[朱雀/すざく]からむしるのか！？",
+    "french": "Q… Quoiii ?!\nAlors on va devoir plumer Suzaku ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0910.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>…　そこは\n[自然/しぜん]に[抜/ぬ]け[落/お]ちた[羽/はね]で[頼/たの]む…。",
+    "french": "<NAME_AKINORI_8>… pour ça,\nune plume tombée naturellement, s'il te plaît…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_0910.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

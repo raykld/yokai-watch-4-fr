@@ -1,0 +1,157 @@
+# Menus — noms des boutiques, messages système (anglais de l'équipe), répliques communes
+# ヨロズマート = Tout pour Tous ; 龍見川端 = Émerade ; 香住台 = Sentier d'Encens ; 新元町 = Quartier d'Excellence ; さくら元町 = Granval du Passé
+
+@shop_text
+4 Émerade nord – Confiserie
+5 Émerade nord – Burger miam
+6 Tout pour Tous (Quartier d'Excellence)
+7 Quartier d'Excellence – Restaurant familial
+8 Quartier d'Excellence – Glacier
+9 Quartier d'Excellence – Donuts
+10 Quartier d'Excellence – Boutique d'objets
+11 Quartier d'Excellence – Pharmacie
+12 Tout pour Tous (Sentier d'Encens)
+13 Sentier d'Encens – Ramen
+14 Sentier d'Encens – M. Junk
+15 Émerade sud – Udon et soba
+16 Tout pour Tous (Hauts de Granval)
+17 Boulangerie La Malice
+18 Poissonnerie Dumat
+19 Hauts de Granval – Ayu grillé au sel
+20 Granval du Passé – Bazar
+21 Granval du Passé – Ōbanyaki
+22 Granval du Passé – Pharmacie
+23 Granval du Passé – Primeur
+24 Granval du Passé – Laiterie
+25 Granval du Passé – Vendeur de Triangles moelleux
+26 Monde des Yo-kai – Ramen
+27 Monde des Yo-kai – Sushi, sukiyaki, tempura
+28 Monde des Yo-kai – Kiosque
+29 Monde des Yo-kai – Pharmacie
+30 Monde des Yo-kai – Pâtisserie
+31 Monde des Yo-kai – Boucherie
+32 Monde des Yo-kai – Équipement
+33 Monde des Yo-kai – Bar d'Angélik
+34 Monde des Yo-kai – Stand A
+35 Monde des Yo-kai – Stand B
+36 Boutique d'après-jeu (présent)
+37 Boutique des âmes
+38 Boutique ambulante de Marcognito
+39 Boutique du sumo
+40 Échanges du sumo
+41 Échanges d'Orboss
+42 Herboristerie
+43 Tout pour Tous (Coteau Fleuri)
+44 Coteau Fleuri – Confiserie
+45 Enfers – Paradis Gourmand
+46 Enfers – Pâtisserie japonaise
+47 Enfers – Boutique louche
+48 Enfers – Mets étranges
+
+@!system_text
+270 Je veux qu'on me parle\nde [CR2]« Lux »[C] !
+272 Je veux qu'on me parle\nde « Lux »… !
+275 Je veux connaître le secret\ndu [CR2]« fils d'Enma »[C]…
+276 Je veux connaître le secret\ndu « fils d'Enma »…
+283 1 Ce numéro est l'ordre\n  d'apparition des choix
+287 1 Ce numéro est l'ordre\n  d'apparition des choix 3 choix
+290 1 Ce numéro est l'ordre\n  d'apparition des choix 2 choix
+314 <NAME_KETA_8888> peut maintenant utiliser une nouvelle\nattaque spéciale : [CR2]« Aller mes amis ! céleste »[C] !
+315 <NAME_FUMI_8888> peut maintenant utiliser une nouvelle\nattaque spéciale : [CR2]« Aller mes amis ! spectral »[C] !
+316 [CG2]<ITEM_NAME>[C] a retrouvé son pouvoir !\nTu peux faire un Conversprit avec [CG2]Fudo-Myou, dieu guerrier[C] !
+317 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant invoquer [CG2]Dragô azur, bête mythique[C] !
+318 <NAME_SHIN_8888> peut maintenant utiliser une nouvelle\nattaque spéciale : [CR2]« Invocation de Suzano »[C] !
+319 Tu as arrosé les épées sacrées avec le [CG2]Pistolet Genbu[C] !
+320 Tu as arrosé Yoros avec le [CG2]Pistolet Genbu[C] !
+333 Tu as confié les [CG2]Yo-kai Watch[C]\nde tout le monde à Mamie !
+334 Pour le combat du Grand Prix H-1,\ntu vas faire équipe avec [CG2]Serpentin[C] !
+338 Tu peux maintenant affronter [CG2]Ventonile et Élecrick[C] !
+339 Il vaut mieux laisser Sodartha s'occuper de la suite…\nMets [CG2]Sodartha[C] dans l'[CR2]équipe principale[C] et examine la porte.
+346 Tu as obtenu le [CG2]Chocolat-remède[C]\nmarqué du sceau de Pâquerette !
+347 Pâquerette, le cœur battant, a offert\nle [CG2]Chocolat-remède[C] à Owl !
+348 Tu peux maintenant acheter\ndes [CG2]Douceurs-remèdes[C] à Pâquerette !
+349 Tu as obtenu [CG2]<ITEM_NAME>[C] !\nEnma peut maintenant se transformer en [CG2]Enma ténébreux[C] !
+350 Grâce au [CG2]Sabre Kurikara de Fudo[C], tu peux faire un Conversprit\navec [CG2]Fudo-Myou des mondes, dieu guerrier[C] !
+352 Grâce au pouvoir de Soleille et Pleurine, tu peux changer\nà volonté la [CR2]météo du futur et du présent[C] !
+354 Tu peux maintenant utiliser des [CR]raccourcis[C] en maintenant [$gaiji_bt05_s000] !\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000] : [CG]changer de Watcheur[C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000] : [CG]équipement et techniques[C]  [$gaiji_bt05_s000]+[$gaiji_key_rt_s000] : [CG]Télémir[C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000] : [CG]changer de Yo-kai compagnon[C]
+579 Communication impossible : le mode avion est activé.\nDésactive le mode avion\npuis réessaie.
+583 La session a été dissoute.
+584 Ton correspondant semble indisponible.\nFin de la communication.
+585 Avec la personne qui échange des Sésames,\ntu envoies et reçois\nles surnoms de tes Yo-kai.
+745 Ce Watcheur ne peut pas\nchanger de tenue !
+753 La communication infrarouge a échoué.\nÉteins la console\npuis réessaie.
+759 L'« application Sésame de Yo-kai Watch 4++ » a été fermée.\nRetour à l'écran principal du Yo-kai Pad.
+760 En présentant plus de Sésames de la même couleur,\nil pourrait se passer quelque chose…
+763 En attente de connexion du smartphone.\nLance l'« application Sésame de Yo-kai Watch 4++ ».\n[CR]Pour quitter l'attente,\nchoisis « Annuler ».[C]
+765 Veux-tu vraiment arrêter la liaison Sésame ?\n[CR]La communication avec le smartphone sera coupée.[C]
+789 Ça n'a pas l'air d'être un trésor…
+790 Ton titre de chasseur de trésors\ndevient « Collectionneur de trésors » !
+791 Ton titre de chasseur de trésors\ndevient « Artisan de la trouvaille » !
+792 Ton titre de chasseur de trésors\ndevient « Tireur d'élite des trésors » !
+793 Ton titre de chasseur de trésors\ndevient « Possédé par les trésors » !
+794 Ton titre de chasseur de trésors\ndevient « Chasseur de trésors légendaire » !
+844 Tu n'as pas assez d'Orbes Ultra pour défier le boss !
+849 Grâce à un pouvoir mystérieux,\nl'expérience semble augmenter un peu !
+850 Grâce à un pouvoir mystérieux,\nl'expérience semble augmenter pas mal !
+851 Grâce à un pouvoir mystérieux,\nl'expérience semble augmenter beaucoup !
+852 Grâce à un pouvoir mystérieux,\ntu sembles gagner un peu plus d'argent !
+853 Grâce à un pouvoir mystérieux,\ntu sembles gagner pas mal plus d'argent !
+854 Grâce à un pouvoir mystérieux,\ntu sembles gagner beaucoup plus d'argent !
+855 Grâce à un pouvoir mystérieux,\nles Yo-kai semblent un peu plus t'apprécier !
+856 Grâce à un pouvoir mystérieux,\nles Yo-kai semblent bien plus t'apprécier !
+857 Grâce à un pouvoir mystérieux,\nles Yo-kai semblent t'adorer !
+956 Pour l'instant, la « liste complète »\nde l'application d'équipe n'est pas disponible.
+957 Pour l'instant, impossible\nde « changer » de Watcheur.
+959 Pour l'instant, impossible de changer\n« l'équipement et les techniques » du Watcheur.
+964 Pour l'instant, impossible de\n« se séparer » de ce membre.
+966 Ce membre fait partie de l'équipe des Blasters,\nimpossible de « s'en séparer ».
+1014 Définir [CR2]« <SKILL_NAME> »[C]\ncomme Animaximum de combat ?<SEL0001/0/1>
+1069 Amanohana
+1363 Place de la Bifurcation
+
+@common_talk_text
+15 Ce sera à peu près aussi lent que ça, ouiss
+16 Ce sera à peu près à cette vitesse normale, ouiss
+17 Ce sera à peu près aussi rapide que ça, ouiss
+20 ……… Forme de vie… détectée.
+21 Au cours de la procédure d'échantillonnage,\nun « Humain » semble avoir été récupéré.
+22 De même, « Yo-kai » détecté.\nDébut du contact.
+23 …… Vous êtes une forme de vie de cette planète, n'est-ce pas ?\nBienvenue au [CR2]« Salon Yo-ourt »[C].
+24 Nous sommes le peuple Alien.
+25 Vous êtes venu ici par hasard.\nMais nous vous souhaitons la bienvenue.
+26 « Humains » et « Yo-kai » nous intéressent.\nTous unis, tous amis.
+27 Et nous avons une requête pour vous.\nNous voulons du [CG2]Yo-ourt[C], qu'on trouve sur cette planète.
+28 C'est… très important pour nous.
+29 Pour que vous compreniez facilement,\nc'est notre [CR2]idée[C] et notre [CR2]âme[C].
+30 Si vous nous donnez du [CG2]Yo-ourt[C],\nnous vous offrirons notre technologie.
+31 Une étrange énergie Yo-kai émane de la porte mystérieuse…\nOuvrir la porte et continuer ?<SEL0001/0/1>
+32 Princesse… on ne sait pas ce qui peut arriver derrière cette porte…\nAjoutez-moi, [CG2]Sodartha[C], à l'[CR2]équipe de combat[C].
+33 On ne sait pas ce qui peut arriver derrière cette porte.\nAjoute-moi, [CG2]Sodartha[C], à l'[CR2]équipe de combat[C].
+34 Derrière la porte mystérieuse, [CG2]Sodartha[C] semble t'accompagner.\nOuvrir la porte et continuer ?<SEL0001/0/1>
+35 La porte mystérieuse semble mener au monde d'origine.\nOuvrir la porte et retourner au pavillon de l'épée ?<SEL0001/0/1>
+36 La porte mystérieuse semble mener à l'endroit d'où tu viens.\nOuvrir la porte et revenir ?<SEL0001/0/1>
+37 Une énergie Yo-kai effroyable émane de la porte mystérieuse…\nOuvrir la porte et continuer ?<SEL0001/0/1>
+38 Je vous présente les Yo-kai\ninscrits dans notre établissement.
+39 Je vais faire ressortir les capacités\nde vos amis Yo-kai.
+40 En échange des matériaux nécessaires,\nje vous prépare toutes sortes d'équipements.
+41 Je m'occupe de vérifier vos âmes\net de les échanger.
+42 Y a-t-il quelqu'un\nqui vous intéresse ?
+43 Oh ? Il semble que vous ne puissiez\npas avoir plus d'amis Yo-kai.
+44 Voici les personnes que je peux vous présenter.\nPrenez bien le temps de réfléchir.
+45 C… choisir cette personne, vous avez l'œil !
+46 Mais voyons ! Je n'ai pas encore fait les présentations !
+47 Je fais les présentations avec l'[CG]âme[C] de tout à l'heure.\nExceptionnellement, c'est [CR]gratuit[C] !
+48 De qui dois-je améliorer les capacités ?\nOn peut aussi relancer.
+49 Voici la liste de vos âmes.\nVous pouvez aussi les changer pour une autre.
+50 Je regroupe [CR]<ITEM_NUM1>[C] [CG]<ITEM_NAME1>[C]\nen [CR]<ITEM_NUM2>[C] [CG]<ITEM_NAME2>[C].
+51 Je sépare [CR]<ITEM_NUM1>[C] [CG]<ITEM_NAME1>[C]\nen [CR]<ITEM_NUM2>[C] [CG]<ITEM_NAME2>[C].
+52 Bien, je commence ! Ouki !!
+53 Si vous m'apportez des âmes et des matériaux,\nje fabrique des équipements.
+54 Quel équipement\ndois-je améliorer ?
+55 L'équipement de qui\ndois-je améliorer ?
+56 Cet équipement\nsemble pouvoir être amélioré.
+57 Celui-ci est déjà\nparfaitement amélioré !
+58 Choisissez le tournoi\nauquel vous voulez participer !
+59 Vous ne semblez pas remplir les conditions de participation…
+60 Bilan actuel : <WIN_NUM> victoires, <LOSE_NUM> défaites !
+61 Pour participer à ce tournoi,\nvous devez d'abord abandonner !

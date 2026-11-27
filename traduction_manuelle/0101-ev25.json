@@ -1,0 +1,541 @@
+[
+  {
+    "source": "ふんふーん♪\nやっぱり[相撲/すもう]は　[手/て]に[汗/あせ]にぎるねぇ～。",
+    "french": "La la la ♪\nLe sumo, ça donne toujours des sueurs froides~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "んげぇっ！？　[忘/わす]れもしないその[顔/かお]は…！？",
+    "french": "Gnééé ?! Ce visage que je n'oublierai jamais… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "タマモ！？　[生/い]きてたのか！",
+    "french": "Scolo-pendre ?! Tu es vivante ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こんなところで　なにをやってるんだ！",
+    "french": "Qu'est-ce que tu fais ici ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "わ　[私/わたし]はただ[相撲/すもう]を[見/み]にきただけさ…！",
+    "french": "J… je suis juste venue voir le sumo… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]まで[悪/わる]さばっかりしてきたからね…\n[妖怪/ようかい]の[姿/すがた]だと　[怪/あや]しまれるんだよ…。",
+    "french": "J'ai fait tellement de mauvais coups jusqu'ici…\nsous ma forme de Yo-kai, on se méfie de moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[普通/ふつう]に[相撲/すもう]を[見/み]にきただけ…？",
+    "french": "Tu es juste venue voir le sumo… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "というか　ここじゃ[人間/にんげん]の[姿/すがた]でも\n[怪/あや]しまれそうだけど…。",
+    "french": "Enfin, ici, même sous forme humaine,\non dirait qu'on se méfierait de toi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それは…　この[人間/にんげん]の[姿/すがた]が[気/き]に[入/い]ってるんだ！\n[言/い]わせるんじゃないよ　ハズかしいっ。",
+    "french": "C'est que… j'aime bien cette forme humaine !\nNe me fais pas dire ça, c'est gênant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[別/べつ]に[言/い]わせてないけど…。",
+    "french": "Je ne t'ai rien fait dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "また[悪/わる]さをしようと　[考/かんが]えてるんじゃないのか？",
+    "french": "Tu ne prépares pas encore un mauvais coup ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "…[紫炎様/しえんさま]がいない[今/いま]　なにも[企/たくら]んじゃいないよ。\n[信/しん]じられないと[思/おも]うけどね。",
+    "french": "… Maintenant que le seigneur Lux n'est plus là, je ne manigance rien.\nTu ne me croiras sûrement pas, mais bon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "アンタの[方/ほう]は　[私/わたし]が[前/まえ]におそった[娘/むすめ]と…\nエンマ[様/さま]といっしょみたいだね…。",
+    "french": "Toi, tu es avec la fille que j'ai attaquée autrefois…\net avec le seigneur Enma, on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "…って　エンマ[様/さま]！？\nアンタ　どんな[付/つ]き[合/あ]いしてんだい！？",
+    "french": "… Le seigneur Enma ?!\nMais quel genre d'amis tu as, toi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "う～ん　[説明/せつめい]すると[長/なが]くなるしなぁ…。",
+    "french": "Hmm~, ce serait long à expliquer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "…そういえば　たしか[紫炎/しえん]はイツキと[合体/がったい]した[後/あと]\n[今/いま]のエンマとしての[姿/すがた]になったんだっけ…。",
+    "french": "… D'ailleurs, il me semble que Lux, après avoir fusionné avec Daniel,\nest devenu l'Enma d'aujourd'hui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ねぇタマモ…　もし[紫炎/しえん]の[生/う]まれ[変/か]わりがいたとしたら\nやっぱり　[話/はな]したいって[思/おも]う？",
+    "french": "Dis, Scolo-pendre… s'il existait une réincarnation de Lux,\ntu aurais envie de lui parler ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "……[紫炎様/しえんさま]の[生/う]まれ[変/か]わり？",
+    "french": "…… La réincarnation du seigneur Lux ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "…いや　[私/わたし]が[仕/つか]えていたのは\nあのときの[紫炎様/しえんさま]だからね…。",
+    "french": "… Non, celui que je servais,\nc'était le seigneur Lux de cette époque…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "もし[生/う]まれ[変/か]わりなんてのが　いるとしたら\n[次/つぎ]は[幸/しあわ]せになってほしい…　そう[願/ねが]うだけさ。",
+    "french": "S'il existait une réincarnation,\nje voudrais juste qu'elle soit heureuse… c'est tout ce que je souhaite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　わかった。",
+    "french": "Je vois… d'accord.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "…[今/いま]さらだけど　アンタたちには\n[悪/わる]さばっかりして　すまなかったよ。",
+    "french": "… C'est un peu tard, mais pardon\npour tous les mauvais coups que je vous ai faits.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "タマモ……",
+    "french": "Scolo-pendre……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…もう[終/お]わったことだし　[許/ゆる]す！！\nってことで　この[話/はなし]はおしまい！",
+    "french": "… C'est du passé, je te pardonne !!\nDonc, on n'en parle plus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[相撲/すもう]を[見/み]にきたんだろ？\nもっと[前/まえ]で[見/み]ようぜ！",
+    "french": "Tu es venue voir le sumo, non ?\nAllons regarder plus près !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　ありがとう…。",
+    "french": "Oui… merci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "おわびと[言/い]ったら　ヘンだけど…\nこれ　もらってくれるかい。",
+    "french": "C'est bizarre de dire que c'est pour m'excuser…\nmais tu veux bien accepter ceci ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　[広/ひろ]い[会場/かいじょう]だねぇ…\nいったい[何人/なんにん]はいるんだか。",
+    "french": "Quand même, il est immense, ce stade…\nCombien de personnes peut-il bien contenir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6660.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "あれ　[猫又/ねこまた]！　ここでなにしてるの？",
+    "french": "Tiens, Abyssinyan ! Qu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ニャ？　<NAME_SHIN_8888>かニャン。",
+    "french": "Nya ? C'est toi, <NAME_SHIN_8888>, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレっちたち　たまにこうして[集/あつ]まってるニャン。\nま　くされ[縁/えん]ってやつニャン。",
+    "french": "On se réunit comme ça de temps en temps, nyan.\nBah, on ne peut pas se débarrasser les uns des autres, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうなんだ！　[仲/なか]いいんだね！",
+    "french": "Ah bon ! Vous vous entendez bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "それにしても　[妖魔界/ようまかい]は[居心地/いごこち]がいいニャンね～。\nなんだか　ふるさとに[帰/かえ]ってきた[感/かん]じがするニャン。",
+    "french": "En tout cas, on est bien dans le monde des Yo-kai, nyan~.\nJ'ai l'impression d'être revenu au pays, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～　[猫又/ねこまた]って[妖魔界/ようまかい]で[生/う]まれたの？",
+    "french": "Ah bon~, Abyssinyan, tu es né dans le monde des Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それは[知/し]らないニャン。",
+    "french": "Ça, j'en sais rien, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あ　そうなの…。",
+    "french": "Ah, d'accord…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "でも　なんだか\nなつかしいニオイがするニャン。",
+    "french": "Mais ça sent\nun parfum nostalgique, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ニオイ…？　そんなニオイするかな。",
+    "french": "Un parfum… ? Ça sent quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "……クンクン。",
+    "french": "…… Snif snif.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "…ってクサ！　またオナラしたでしょ！？",
+    "french": "… Pouah, ça pue ! Tu as encore pété, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ニャハッ♥　<NAME_SHIN_8888>にとっては\nこれも　なつかしいニオイニャンね！",
+    "french": "Nyahah ♥ Pour toi, <NAME_SHIN_8888>,\nça aussi, c'est une odeur nostalgique, nyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "こんなクサイなつかしさ　いらないって～…。",
+    "french": "Je me passerais bien d'une nostalgie qui pue~…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は[他/ほか]のメンバーは\nいっしょじゃないニャン？",
+    "french": "Aujourd'hui, les autres\nne sont pas avec toi, nyan ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6670.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "いや～　やはり[相撲/すもう]というのはいいものですね。",
+    "french": "Ah~, le sumo, c'est vraiment quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6674.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]も　[河童/かっぱ]の[血/ち]がさわぐと[言/い]いますか…\n[若/わか]いころを[思/おも]い[出/だ]してしまいます。",
+    "french": "Mon sang de kappa s'agite, si je puis dire…\nça me rappelle ma jeunesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6674.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こう[見/み]えて　[田舎/いなか]じゃ[地元最強/じもとさいきょう]だったんですよ！",
+    "french": "Je n'en ai pas l'air, mais dans mon village, j'étais le plus fort du coin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6674.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ンフッ　[力士/りきし]ってボクとは[違/ちが]った[魅力/みりょく]があるね。",
+    "french": "Nfu, les lutteurs ont un charme différent du mien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6676.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "パワーとスピードを[兼/か]ね[備/そな]えた　あの[肉体美/にくたいび]…\nまるで[美/うつく]しさと[可愛/かわい]さをあわせ[持/も]つ　ボクみたいだ。",
+    "french": "Ce corps magnifique qui allie puissance et vitesse…\nc'est comme moi, qui allie beauté et mignonnerie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6676.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…ということは　ボクが[力士/りきし]としてデビューしたら\n[究極/きゅうきょく]の[存在/そんざい]になっちゃうんじゃない！？",
+    "french": "… Ça veut dire que si je débutais comme lutteur,\nje deviendrais un être ultime, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6676.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

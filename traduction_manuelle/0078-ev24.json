@@ -1,0 +1,1201 @@
+[
+  {
+    "source": "あれ　タエちゃんだ。\nこんなところで　[何/なに]してるの？",
+    "french": "Tiens, Colette.\nQu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれ　タエ。\nこんなところで　[何/なに]してんだ？",
+    "french": "Tiens, Colette.\nQu'est-ce que tu fais là ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ　タエ。\nこんなところで　[何/なに]してるんだ？",
+    "french": "Ben alors, Colette.\nQu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれ　みんなも[来/き]てたんだ。",
+    "french": "Tiens, vous êtes venus aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　[臼田/うすた]さんが　お[買/か]い[物/もの]にいくからって\nここで　[留守番/るすばん]を[頼/たの]まれたの。",
+    "french": "En fait, M. Wictotum partait faire des courses,\nalors il m'a demandé de garder la maison.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　せっかく[来/き]たんだから\nみんなも　ちょっと[休/やす]んでいきなよ。",
+    "french": "Dites, puisque vous êtes là,\nreposez-vous un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　ちょっと[休/やす]んでいこうかな。",
+    "french": "Bon, je vais me reposer un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　ちょっと[休/やす]んでいくよ。",
+    "french": "Bon, je me repose un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　ちょっと[休/やす]んでいこうかな！",
+    "french": "Bon, je vais me reposer un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "じゃ　ちょっと[休/やす]んでいくかな。",
+    "french": "Bon, je vais souffler un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "やった！　[留守番/るすばん]で[退屈/たいくつ]してたの！\n[一緒/いっしょ]にお[話/はな]ししましょ！",
+    "french": "Super ! Je m'ennuyais toute seule à garder la maison !\nOn va discuter ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あら　ざんねん…。",
+    "french": "Oh, dommage…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[話/はな]し[相手/あいて]になってくれると[思/おも]ったのに…。\n[留守番/るすばん]って　[退屈/たいくつ]なのよね～。",
+    "french": "Moi qui pensais avoir quelqu'un avec qui parler…\nGarder la maison, c'est vraiment ennuyeux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "すみません　このあたりで\n[顔/かお]の[白/しろ]い　[執事/しつじ]っぽい[人/ひと]を[見/み]かけませんでしたか？",
+    "french": "Excusez-moi, vous n'auriez pas vu dans le coin\nquelqu'un au visage blanc, qui ressemble à un majordome ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[顔/かお]の[白/しろ]い？　　あぁ　[臼田/うすた]さんのことね！\n[高城邸/たかしろてい]の[執事/しつじ]さんでしょ？",
+    "french": "Un visage blanc ? Ah, vous parlez de M. Wictotum !\nLe majordome de la maison Bouchka, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（[臼田/うすた]さんのこと　[町/まち]の[人/ひと]も[知/し]ってるんだ…）",
+    "french": "(Même les gens du quartier connaissent M. Wictotum…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "（[臼田/うすた]さんのこと　[町/まち]の[人/ひと]も[知/し]ってるのか…）",
+    "french": "(Même les gens du quartier connaissent M. Wictotum ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "（[臼田/うすた]さんのこと　[町/まち]の[人/ひと]も[知/し]ってんのか…）",
+    "french": "(Même les gens du quartier connaissent M. Wictotum…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あの[人/ひと]　いつもここの[大判焼/おおばんや]き[屋/や]で\nあんこだけを　[山盛/やまも]りに[買/か]っていくんだよ。",
+    "french": "Ce monsieur achète toujours à la pâtisserie d'ici\ndes montagnes de pâte de haricots rouges, et rien d'autre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そのあと　[決/き]まって　[CR2]そこの[通/とお]りを[南側/みなみがわ]に[行/い]くんだ。[C]\n[何/なに]をしに[行/い]っているのかは　[知/し]らないけどね。",
+    "french": "Ensuite, il part toujours [CR2]vers le sud par cette rue.[C]\nPar contre, je ne sais pas ce qu'il va y faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]そこの[通/とお]りを[南側/みなみがわ]か…[C]\n[行/い]ってみよう！",
+    "french": "[CR2]Vers le sud par cette rue…[C]\nAllons voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]そこの[通/とお]りを[南側/みなみがわ]か…[C]\n[行/い]ってみよう。",
+    "french": "[CR2]Vers le sud par cette rue…[C]\nAllons voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[CR2]そこの[通/とお]りを[南側/みなみがわ]か…[C]\n[行/い]ってみるか！",
+    "french": "[CR2]Vers le sud par cette rue…[C]\nOn y va !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　このあたりで\n[顔/かお]の[白/しろ]い　[執事/しつじ]っぽい[人/ひと]を[見/み]なかった？",
+    "french": "Dis, tu n'aurais pas vu dans le coin\nquelqu'un au visage blanc, qui ressemble à un majordome ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　このあたりで\n[顔/かお]の[白/しろ]い　[執事/しつじ]っぽい[人/ひと]を[見/み]なかったか？",
+    "french": "Dis, t'aurais pas vu dans le coin\nquelqu'un au visage blanc, qui ressemble à un majordome ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]たよ！\n『あんこ[大好/だいす]き[臼田/うすた]さん』でしょ？",
+    "french": "Si, je l'ai vu !\nC'est « Wictotum-qui-adore-les-haricots-rouges », c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "（[変/へん]なあだ[名/な]までついてる！）",
+    "french": "(Il a même un surnom bizarre !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "（[変/へん]なあだ[名/な]までついてる…）",
+    "french": "(Il a même un surnom bizarre…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "でも　ちょっかい[出/だ]してやろうと[思/おも]って\nこっそり　[後/うし]ろをつけてきたんだけど…",
+    "french": "Mais je voulais lui faire une blague,\nalors je l'ai suivi en cachette, et…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "このあたりで　[臼田/うすた]さんが\n[CR2][突然/とつぜん]　いなくなっちゃった！[C]",
+    "french": "c'est dans le coin que M. Wictotum\na [CR2]soudain disparu ![C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "おかしいなぁ　ちゃんと\n[後/うし]ろをつけてると　[思/おも]ったんだけど…。",
+    "french": "C'est bizarre… J'étais sûr\nde bien le suivre, pourtant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[突然/とつぜん]いなくなるなんて　おかしい…。",
+    "french": "Disparaître d'un coup, c'est bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "この[近/ちか]くに　[CR2][隠/かく]れられるような[場所/ばしょ][C]があるのかも…。\n[怪/あや]しい[場所/ばしょ]を　[探/さが]してみよう！",
+    "french": "Il y a peut-être un [CR2]endroit où se cacher[C] près d'ici…\nCherchons un endroit suspect !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "この[近/ちか]くに　[CR2][隠/かく]れられるような[場所/ばしょ][C]があるのか…。\n[怪/あや]しい[場所/ばしょ]を　[探/さが]してみるか！",
+    "french": "Il y a peut-être un [CR2]endroit où se cacher[C] près d'ici…\nCherchons un endroit suspect !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "この[近/ちか]くに　[CR2][隠/かく]れられるような[場所/ばしょ][C]があるのかな…。\n[怪/あや]しい[場所/ばしょ]を　[探/さが]してみよう！",
+    "french": "Il y aurait un [CR2]endroit où se cacher[C] près d'ici… ?\nCherchons un endroit suspect !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "シュポ～～！　いらっしゃい！\n[鳴釜/なりがま]の　お[米屋/こめや]さんナリ！",
+    "french": "Tchou-tchouuu ! Bienvenue !\nC'est la rizerie de Shaucho, nari !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[米屋/こめや]さん？\nこんなところで　お[米/こめ]を[売/う]ってるんだ。",
+    "french": "Une rizerie ?\nTu vends du riz ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[米屋/こめや]さん？\nこんなところで　お[米/こめ]を[売/う]ってるのか！",
+    "french": "Une rizerie ?\nTu vends du riz dans un endroit pareil ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうナリ！　[頭/あたま]のお[釜/かま]で[炊/た]いたお[米/こめ]を\n[他/ほか]の[妖怪/ようかい]たちに[売/う]っているナリ。",
+    "french": "Exactement, nari ! Je vends aux autres Yo-kai\nle riz que je cuis dans la marmite sur ma tête.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふっくら　ほかほか　おいしいナリよ。\nお[前/まえ]もいるナリか？",
+    "french": "Il est moelleux, tout chaud, délicieux, nari.\nTu en veux aussi, nari ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね　[今日/きょう]はお[米/こめ]を\n[買/か]いに[来/き]たんじゃなくて　[人/ひと][探/さが]しに[来/き]たんだ。",
+    "french": "Désolé, aujourd'hui je ne suis pas venu\nacheter du riz, je cherche quelqu'un.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね　[今日/きょう]はお[米/こめ]を\n[買/か]いに[来/き]たんじゃなくて　[人/ひと][探/さが]しに[来/き]たの。",
+    "french": "Désolée, aujourd'hui je ne suis pas venue\nacheter du riz, je cherche quelqu'un.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ごめん…　[今日/きょう]はお[米/こめ]を\n[買/か]いに[来/き]たんじゃなくて　[人/ひと][探/さが]しに[来/き]たんだ。",
+    "french": "Désolé… aujourd'hui je ne suis pas venu\nacheter du riz, je cherche quelqu'un.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ごめんな　[今日/きょう]はお[米/こめ]を\n[買/か]いに[来/き]たんじゃなくて　[人/ひと][探/さが]しに[来/き]たんだ。",
+    "french": "Désolé, aujourd'hui je suis pas venu\nacheter du riz, je cherche quelqu'un.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "このあたりで　[顔/かお]の[白/しろ]い\n[執事/しつじ]っぽい[人/ひと]を[見/み]なかった？",
+    "french": "Tu n'aurais pas vu dans le coin quelqu'un\nau visage blanc, qui ressemble à un majordome ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "このあたりで　[顔/かお]の[白/しろ]い\n[執事/しつじ]っぽい[人/ひと]を[見/み]なかったか？",
+    "french": "T'aurais pas vu dans le coin quelqu'un\nau visage blanc, qui ressemble à un majordome ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[顔/かお]の[白/しろ]い…？\nあぁ　[臼田/うすた]さん！　さっきまでいたナリよ。",
+    "french": "Un visage blanc… ?\nAh, M. Wictotum ! Il était là il y a un instant, nari.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さんは　[常連/じょうれん]さんだから。\nボクのお[店/みせ]に　よく[来/き]てくれるナリ。",
+    "french": "M. Wictotum est un habitué.\nIl vient souvent dans ma boutique, nari.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ついさっきも　[CR2]もち[米/ごめ][C]を[買/か]ってくれて…\n[CR2]その[後/あと]は[屋敷/やしき]に[戻/もど]る[C]って[言/い]ってたナリ。",
+    "french": "Tout à l'heure, il m'a acheté du [CR2]riz gluant[C]…\net il a dit qu'[CR2]ensuite, il rentrait à la demeure[C], nari.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[入/い]れ[違/ちが]いになっちゃったかな…\n[屋敷/やしき]に[戻/もど]ろう！　ありがとう　[鳴釜/なりがま]！",
+    "french": "On s'est croisés sans se voir…\nRentrons à la demeure ! Merci, Shaucho !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[入/い]れ[違/ちが]いになっちゃったかな…\n[屋敷/やしき]に[戻/もど]ろう…　ありがとう　[鳴釜/なりがま]。",
+    "french": "On s'est croisés sans se voir…\nRentrons à la demeure… Merci, Shaucho.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[入/い]れ[違/ちが]いになっちまったか…\n[屋敷/やしき]に[戻/もど]るか！　ありがとう　[鳴釜/なりがま]！",
+    "french": "On s'est loupés, hein…\nOn rentre à la demeure ! Merci, Shaucho !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "シュポ～～！　またのおこしを！",
+    "french": "Tchou-tchouuu ! Revenez quand vous voulez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6640.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さん　[見/み]つけた！",
+    "french": "Monsieur Wictotum, trouvé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "「[見/み]つけた！」って　[言/い]われましても…\n[私/わたくし]を　[探/さが]していたでウッス？",
+    "french": "« Trouvé ! », vous dites…\nVous me cherchiez, ouss ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　いやそれは…。",
+    "french": "Ah, euh, c'est que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "まーまー　ともかく　[長旅/ながたび]でお[疲/つか]れでしょう。\n[少/すこ]し　[休/やす]んでいってくださいませ。",
+    "french": "Allons, allons, en tout cas, vous devez être fatigués de ce long voyage.\nReposez-vous un peu, je vous prie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[変/へん]な[人/ひと]だな　とは[思/おも]ってたけど\nやっぱり　[変/へん]な[人/ひと]だった…。",
+    "french": "Je me disais bien que c'était quelqu'un de bizarre,\net c'est bien quelqu'un de bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[変/へん]な[執事/しつじ]　という[点/てん]では\nウィスパーも[同/おな]じニャン。",
+    "french": "Pour ce qui est des majordomes bizarres,\nWhisper n'est pas mieux, nyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[突然/とつぜん]　なに[言/い]い[出/だ]しやがる！\nこの　ジバ[野郎/やろう]がっ！",
+    "french": "Qu'est-ce qui te prend de dire ça d'un coup ?!\nEspèce de sale matou !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あんこだけを[買/か]うなんて\nいったい　[何/なに]がしたいんだろ。",
+    "french": "Acheter seulement de la pâte de haricots rouges…\nqu'est-ce qu'il peut bien vouloir en faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[腹/はら]が[減/へ]ってるなら\n[大判焼/おおばんや]きで　[十分/じゅうぶん]だよな。",
+    "french": "S'il a faim,\nun ōbanyaki suffit largement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]に[不思議/ふしぎ]な[人/ひと]だな\n[臼田/うすた]さんって。",
+    "french": "Il est vraiment mystérieux,\nce M. Wictotum.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[臼田/うすた]さん　[思/おも]った[以上/いじょう]に\n[町/まち]になじんでるね。",
+    "french": "M. Wictotum s'est fondu dans le quartier\nbien plus que je ne le pensais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あんなに　[怪/あや]しい\n[見/み]た[目/め]なのに…。",
+    "french": "Avec une allure\naussi louche, pourtant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[意外/いがい]に　[憎/にく]めない[人/ひと]だからな。\nある[意味/いみ]　[才能/さいのう]かも…。",
+    "french": "C'est quelqu'un qu'on ne peut pas détester.\nDans un sens, c'est peut-être un talent…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あんこの[次/つぎ]は　もち[米/ごめ]か…。",
+    "french": "Après les haricots rouges, le riz gluant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "グルメなのかな？",
+    "french": "C'est un gourmet ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だからって　こんな\nところにまで[来/こ]なくても…。",
+    "french": "Même comme ça, pas besoin\nde venir jusqu'ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_6840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うおおぉぉぉぉーーーーーー！！！！",
+    "french": "Ouooooooooooooh !!!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これが…　[不動明王/ふどうみょうおう]の[新/あら]たな[姿/すがた]…！！",
+    "french": "Voici… la nouvelle forme de Fudo-Myou… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]・[天/てん]…　[参/まい]る！！",
+    "french": "Fudo-Myou céleste… en garde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[力/ちから]　[越/こ]えてみせるがいい！",
+    "french": "Ce pouvoir, essaie donc de le surpasser !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　やっぱりやるな！\nさすがはオレ[様/さま]が　[見込/みこ]んだ[男/おとこ]だぜ！",
+    "french": "Hé hé, t'es vraiment doué !\nT'es bien celui que j'ai choisi, moi, le grand Fudo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すごいパワーだった…\n[今/いま]のが　キミの[新/あたら]しい[力/ちから]なんだね。",
+    "french": "Quelle puissance…\nC'était ça, ton nouveau pouvoir ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　スッゲーだろ！？",
+    "french": "Ouais ! Trop fort, hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…それと　お[前/まえ]の[力/ちから]でもあるんだぜ？",
+    "french": "… Et c'est aussi ton pouvoir à toi, tu sais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "『[不動/ふどう]のケンジャク』だ。\nそれさえあれば　お[前/まえ]もあの[姿/すがた]になれる。",
+    "french": "La « Corde de Fudo ».\nAvec elle, toi aussi, tu pourras prendre cette forme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]が　あの[力/ちから]を…？",
+    "french": "Moi… ce pouvoir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あれは　『オレたち』の[力/ちから]だ。\n…オレ[様/さま]だけじゃ　[到達/とうたつ]できなったろうぜ。",
+    "french": "C'est « notre » pouvoir.\n… Tout seul, je n'y serais jamais arrivé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[不動明王/ふどうみょうおう]…。",
+    "french": "Fudo-Myou…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>！　お[前/まえ]は[最高/さいこう]だ！\nこれからも[頼/たの]むぜ！",
+    "french": "<NAME_TOUMA_888> ! T'es le meilleur !\nOn continue ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "……！！　ああ　もちろん！\nこちらこそ　[頼/たの]んだよ！",
+    "french": "…… !! Oui, bien sûr !\nC'est moi qui compte sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あ～！　[早/はや]くこの[力/ちから]を\nつえぇヤツで　[試/ため]してぇなあ！！",
+    "french": "Aaah ! J'ai trop hâte d'essayer ce pouvoir\ncontre un adversaire costaud !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>！　[事件/じけん]だ！\nどっかに[事件/じけん]をさがしに[行/い]くぞ！",
+    "french": "<NAME_TOUMA_888> ! Une affaire !\nOn part chercher une affaire quelque part !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あんまり　[事件/じけん]は[起/お]きてほしくないかな…。",
+    "french": "Je préférerais qu'il n'y ait pas trop d'affaires…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "よぉ　<NAME_TOUMA_888>！\nどうやら　メキメキ[強/つよ]くなってるみたいだな！",
+    "french": "Salut, <NAME_TOUMA_888> !\nOn dirait que tu deviens vachement fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おかげさまで。\n[僕/ぼく]　[１人/ひとり]だけの[力/ちから]で[強/つよ]くなれたわけじゃないけどね。",
+    "french": "Grâce à vous tous.\nJe ne suis pas devenu plus fort tout seul.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ははっ！　お[前/まえ]はあいかわらずだな。",
+    "french": "Haha ! T'as pas changé, toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]たち　[探偵団/たんていだん]の[成長/せいちょう]に[共鳴/きょうめい]して\nどうやらオレ[様/さま]も　[真/しん]の[力/ちから]を[発揮/はっき]できそうだぜ。",
+    "french": "… En résonance avec la progression de votre équipe de détectives,\non dirait que je vais pouvoir libérer mon vrai pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[力/ちから]…？",
+    "french": "Ton vrai pouvoir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　[今/いま]のオレ[様/さま]より\nさらに[数段階/すうだんかい]　[強/つよ]くなるぜ？",
+    "french": "Ouais ! Je vais devenir encore\nplusieurs crans plus fort qu'en ce moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "どうせなら　[戦/たたか]いの[中/なか]で[見/み]せてやるよ！\n<NAME_TOUMA_888>！　オレ[様/さま]とバトルしろ！",
+    "french": "Tant qu'à faire, je vais te le montrer en combat !\n<NAME_TOUMA_888> ! Affronte-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[力/ちから]か…\nうん　それは[気/き]になるね。",
+    "french": "Ton vrai pouvoir…\nOui, ça m'intrigue.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "へへっ！　そうこなくっちゃな！",
+    "french": "Hé hé ! Voilà qui me plaît !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　[外/そと]で[待/ま]ってるぜ！\nすぐ[来/こ]いよ！",
+    "french": "Bon, je t'attends dehors !\nViens vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なんだよー　つまんねえなー！",
+    "french": "Quoi ? T'es pas drôle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "オレ[様/さま]は　いつでもいいからよ！\n[気/き]が[向/む]いたら　[言/い]えよな！",
+    "french": "Moi, je suis prêt quand tu veux !\nQuand t'en as envie, dis-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[来/き]たか　<NAME_TOUMA_888>！",
+    "french": "Te voilà, <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よっしゃ！　じゃあさっそく[始/はじ]めるか！\nオレの[真/しん]の[力/ちから]　[見/み]せてやるぜ！",
+    "french": "C'est parti ! On commence tout de suite !\nJe vais te montrer mon vrai pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[覚悟/かくご]はできてるか？<SEL0001/0/1>",
+    "french": "T'es prêt ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ああ…！　いつでもいいよ！",
+    "french": "Oui… ! Quand tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だと[思/おも]ったぜ！　いくぞ！！",
+    "french": "Je m'en doutais ! C'est parti !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　まだ[準備/じゅんび]できてないのか？\n[早/はや]くしろよなー！",
+    "french": "Quoi, t'es pas encore prêt ?\nDépêche-toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ここで[待/ま]っててやるから\n[準備/じゅんび]ができたら　[話/はな]しかけろよ！",
+    "french": "Je t'attends ici,\nalors parle-moi quand tu seras prêt !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[外/そと]で[待/ま]ってるって[言/い]ってたけど\n[CR][神社/じんじゃ]の[方/ほう][C]かな？",
+    "french": "Il a dit qu'il m'attendait dehors…\n[CR]du côté du sanctuaire[C], peut-être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[真/しん]の[力/ちから]…\nいったい　どんな[力/ちから]だろう。",
+    "french": "Son vrai pouvoir…\nqu'est-ce que ça peut bien être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CG][不動/ふどう]のケンジャク[C]は\n[CR][忘/わす]れずに[装備/そうび][C]しろよ！",
+    "french": "N'oublie pas de [CR]t'équiper[C]\nde la [CG]Corde de Fudo[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "じゃないと　さっきの[力/ちから]は\n[使/つか]えないからな！",
+    "french": "Sinon, tu ne pourras pas\nutiliser le pouvoir de tout à l'heure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_7820.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

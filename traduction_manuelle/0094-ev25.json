@@ -1,0 +1,629 @@
+[
+  {
+    "source": "ひさしぶりだな　じいちゃん。",
+    "french": "Ça fait longtemps, grand-père.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "……うむ。",
+    "french": "…… Oui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[時代/じだい]には　まだ[生/う]まれて[来/き]ていないが\nその[魂/たましい]…　[間違/まちが]いないな。",
+    "french": "À mon époque, tu n'es pas encore né,\nmais cette âme… c'est bien toi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…[妖怪大相撲/ようかいおおずもう]　[見/み]に[来/き]てくれたんだな。",
+    "french": "… Tu es venu voir les Tournois Sumo Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ああ　カイラ[王/おう]から[招待/しょうたい]を[受/う]けてな。",
+    "french": "Oui, le roi Ananta m'a invité.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "へえ…　あいつが…！",
+    "french": "Ah bon… lui… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "オレのことは[心配/しんぱい]いらないぜ。\n[楽/たの]しくやってるからよ！",
+    "french": "Ne t'inquiète pas pour moi.\nJe m'amuse bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そのようだな。",
+    "french": "Oui, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ま　たまには[顔/かお][見/み]せるさ！\nじいちゃんも　[達者/たっしゃ]でやれよ！",
+    "french": "Bah, je passerai te voir de temps en temps !\nPrends soin de toi, grand-père !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]に　エンマ[様/さま]のご[活躍/かつやく]を\n[見/み]せられる[日/ひ]が[来/く]るとは…。",
+    "french": "Dire qu'un jour viendrait où je pourrais montrer\nles exploits du seigneur Enma au roi Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]の[血/ち]を[引/ひ]いているとはいえ \nこれほどに　ご[立派/りっぱ]になられているとは…！",
+    "french": "Il a beau être du sang du roi Enma,\nje ne pensais pas qu'il deviendrait aussi remarquable… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ふう…　[話/はなし]には[聞/き]いていたが\n[直接/ちょくせつ][会/あ]うのは[初/はじ]めてだったな　[未来/みらい]の[私/わたし]よ。",
+    "french": "Ouf… on m'avait parlé de toi,\nmais c'est la première fois qu'on se rencontre, moi du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[共闘/きょうとう]も[悪/わる]くなかったぞ　[過去/かこ]の[私/わたし]よ。",
+    "french": "Oui, combattre ensemble n'était pas si mal, moi du passé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うむ　さすがは[未来/みらい]の[私/わたし]だ。\n[今/いま]も[大王様/だいおうさま]の[一族/いちぞく]に[仕/つか]えているのだな　[未来/みらい]の[私/わたし]よ。",
+    "french": "Hmm, c'est bien moi du futur.\nTu sers toujours la famille du grand roi, moi du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[一時/いっとき][迷/まよ]いも[生/しょう]じたが…　この[命/いのち]ある[限/かぎ]り\nエンマ[様/さま]とその[一族/いちぞく]にお[仕/つか]えするさ　[過去/かこ]の[私/わたし]よ。",
+    "french": "Oui, j'ai eu un moment de doute… mais tant que je vivrai,\nje servirai le seigneur Enma et sa famille, moi du passé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]の[活躍/かつやく]を[見/み]る[限/かぎ]り　[未来/みらい]は[明/あか]るいようだ。\n[頼/たの]んだぞ　[未来/みらい]の[私/わたし]よ。",
+    "french": "À voir les exploits du seigneur Enma, l'avenir semble radieux.\nJe compte sur toi, moi du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "どっちがどっちだか　ややこしいな！\nていうか　[服/ふく]くらい[変/か]えろよ！",
+    "french": "On ne sait plus qui est qui !\nEt puis changez au moins de vêtements !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "しかし　このような[形/かたち]で\nもう[一度/いちど]　あなた[様/さま]にお[会/あ]いできるとは…。",
+    "french": "Mais vous revoir encore une fois\nde cette façon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]にお[仕/つか]えした[日々/ひび]…\n[懐/なつ]かしい[思/おも]いでいっぱいです。",
+    "french": "Les jours où je servais le roi Enma…\nj'en suis plein de nostalgie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[至/いた]らぬ[我/わ]が[身/み]ながら　このぬらり　[力/ちから]を[尽/つ]くし\nエンマ[様/さま]に　お[仕/つか]えする[所存/しょぞん]でございます。",
+    "french": "Malgré mes imperfections, moi, Zazel, je ferai de mon mieux\npour servir le seigneur Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "どうか[過去/かこ]にお[戻/もど]りになっても\nご[安心/あんしん]なさってください。",
+    "french": "Même de retour dans le passé,\nsoyez rassuré, je vous en prie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]でも[我/われ]らに[仕/つか]えておるのか…　[大儀/たいぎ]である。\nお[前/まえ]に[任/まか]せていれば　エンマは[大丈夫/だいじょうぶ]だろう。",
+    "french": "Tu nous sers donc aussi dans le futur… je te remercie de tes efforts.\nTant que tu seras là, Enma sera entre de bonnes mains.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ありがたき　お[言葉/ことば]…。",
+    "french": "Merci pour ces paroles…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりよ…　エンマを[頼/たの]んだぞ。",
+    "french": "Zazel… je te confie Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[御意/ぎょい]！　[閻魔大王様/えんまだいおうさま]のご[命令/めいれい]とあれば\nいっそう[厳/きび]しくせねば…！！",
+    "french": "À vos ordres ! Puisque c'est un ordre du roi Enma,\nje vais me montrer encore plus sévère… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "おい　ぬらり…。",
+    "french": "Hé, Zazel…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[探偵団/たんていだん]よ　お[前/まえ]たちの[協力/きょうりょく]にも[感謝/かんしゃ]するぞ。\n[私/わたし]の[力/ちから]が[必要/ひつよう]なときは[手/て]を[貸/か]そう。",
+    "french": "Détectives, je vous remercie aussi de votre aide.\nQuand vous aurez besoin de ma force, je vous prêterai main-forte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "えっ　いいの！？\nぬらりひょんがいたら　[心強/こころづよ]いよ！",
+    "french": "Hein, c'est vrai ?!\nAvec Zazel, on sera rassurés !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そのかわりといっては[何/なん]だが…\n[過去/かこ]の[妖魔界/ようまかい]を[訪/たず]ねるときは　[私/わたし]を[同行/どうこう]させてくれ。",
+    "french": "Oui, en échange, si je puis dire…\nquand vous irez dans le monde des Yo-kai du passé, emmenez-moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[世界/せかい]のトビラが[開/ひら]いているなら　[公務/こうむ]のあいだに\nエンマ[様/さま]の[様子/ようす]を　ご[報告/ほうこく]にあがりましょう。",
+    "french": "Tant que la Porte des mondes est ouverte, entre deux tâches,\nj'irai vous rendre compte de ce que fait le seigneur Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "フフ…　よい[知/し]らせを[楽/たの]しみにしている。\nだが　あまり[次元/じげん]に[干渉/かんしょう]しすぎてはならんぞ。",
+    "french": "Hé hé… j'attends de bonnes nouvelles.\nMais n'interviens pas trop dans les autres dimensions.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[私/わたし]よ　[感謝/かんしゃ]する。\n[我々/われわれ]もレプリカを[使/つか]って　また[訪問/ほうもん]しよう。",
+    "french": "Merci, moi du futur.\nNous reviendrons aussi, grâce à la réplique.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]と[私/わたし]も　たまには…\n[公務/こうむ]を[休/やす]み　[息抜/いきぬ]きをするのも[悪/わる]くないだろう。",
+    "french": "Le roi Enma et moi, de temps en temps…\nfaire une pause dans nos devoirs pour souffler, ce n'est pas si mal.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　そうすると[私/わたし]にも『[代/か]わり』がいるな…。",
+    "french": "Hmm, dans ce cas, il me faudrait aussi un « remplaçant »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！\nまたレプリカっていうのは[勘弁/かんべん]してくれよ！",
+    "french": "Hé, hé !\nPas encore une réplique, pitié !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんさんが\nこれ[以上/いじょう][増/ふ]えたら　[大混乱/だいこんらん]だよ！！",
+    "french": "S'il y avait encore plus de Zazel,\nce serait la pagaille totale !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5500.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[探偵団/たんていだん]か。\nすまないが　[今/いま]はちょっと[手/て]が[離/はな]せないのだ。",
+    "french": "Ah, les détectives.\nDésolé, mais je suis un peu occupé en ce moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょん\nこんなところで[何/なに]してるの？",
+    "french": "Zazel,\nqu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんさん\nこんなところで[何/なに]してるの？",
+    "french": "Monsieur Zazel,\nqu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんさん\nこんなところで[何/なに]してるんですか？",
+    "french": "Monsieur Zazel,\nqu'est-ce que vous faites ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょんさん\nこんなところで[何/なに]してるんだ？",
+    "french": "Monsieur Zazel,\nqu'est-ce que tu fabriques ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いや　ある[計画/けいかく]を[進/すす]めるために\n[予算/よさん]や　スケジュールの[調整/ちょうせい]などをだな…",
+    "french": "Eh bien, pour faire avancer un certain projet,\nje m'occupe du budget et du calendrier…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ああ　そうか\n[妖怪探偵団/ようかいたんていだん]に[頼/たの]むという[手/て]があったか…。",
+    "french": "Ah, c'est vrai,\nje pourrais demander aux détectives Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　すまないが\n[物資/ぶっし]の[調達/ちょうたつ]を[手伝/てつだ]ってはもらえないだろうか。",
+    "french": "Désolé de vous le demander,\nmais pourriez-vous m'aider à me procurer du matériel ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ワケあって　[閻魔宮殿/えんまきゅうでん]の[者/もの]たちには\n[内密/ないみつ]に[事/こと]を[進/すす]めたいのだ…。",
+    "french": "Pour certaines raisons, je voudrais faire ça\nen secret, sans que ceux du palais d'Enma le sachent…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "もちろん　[相応/そうおう]の[礼/れい]はする。\nどうだ？　[引/ひ]き[受/う]けてはくれないか？",
+    "french": "Bien sûr, je vous récompenserai comme il se doit.\nQu'en dites-vous ? Acceptez-vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "おお　[引/ひ]き[受/う]けてくれるか！",
+    "french": "Oh, vous acceptez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいよ！\n[何/なに]を[持/も]ってきたらいいの？",
+    "french": "Oui, d'accord !\nQu'est-ce qu'il faut rapporter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "うん　いいわよ！\n[何/なに]を[持/も]ってきたらいいの？",
+    "french": "Oui, d'accord !\nQu'est-ce qu'il faut rapporter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "うん　まかせてください。\n[何/なに]を[持/も]ってきたらいいんですか？",
+    "french": "Oui, comptez sur nous.\nQu'est-ce qu'il faut rapporter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ　いいぜ！\n[何/なに]を[持/も]ってきたらいいんだ？",
+    "french": "Ouais, OK !\nQu'est-ce qu'il faut rapporter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[実/じつ]は　あるモノを[作/つく]るために\n[大量/たいりょう]の[CG2]みがわり[人形/にんぎょう][C]が[必要/ひつよう]なのだが…。",
+    "french": "Oui, en fait, pour fabriquer quelque chose,\nil me faut une grande quantité de [CG2]Poupées de fuite[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あちこちから[集/あつ]めたが　[数/かず]が[足/た]りなくてな。\n[CG2]みがわり[人形/にんぎょう][C]が　あと[CR2]１０[個/こ][C][必要/ひつよう]なのだ。",
+    "french": "J'en ai rassemblé un peu partout, mais il n'y en a pas assez.\nIl me faut encore [CR2]10[C] [CG2]Poupées de fuite[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "すまないが　どこかで[調達/ちょうたつ]してきてほしい。",
+    "french": "Désolé, mais trouvez-en quelque part, s'il vous plaît.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "なんとしても　[間/ま]に[合/あ]わせなければ…\nできるだけ　[急/いそ]ぎでたのむぞ。",
+    "french": "Il faut absolument que ce soit prêt à temps…\nFaites aussi vite que possible.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そうか…\nお[前/まえ]たちにも　[都合/つごう]があるだろう。",
+    "french": "Je vois…\nVous avez sans doute vos propres affaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　やはり[何/なん]とかするしかないか…。",
+    "french": "Hmm, je n'ai pas le choix, je dois me débrouiller…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_5610.cfg.bin",
+        20
+      ]
+    ]
+  }
+]

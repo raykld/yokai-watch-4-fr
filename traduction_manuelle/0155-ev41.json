@@ -1,0 +1,959 @@
+[
+  {
+    "source": "うっぷ…　[気持/きも]ち[悪/わる]い…。\nん？　なんだい　キミたちは？",
+    "french": "Beurk… J'ai mal au cœur…\nHm ? Vous êtes qui, vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "「[真夏/まなつ]のおしるこ[地獄/じごく]」？\nああ　たしかに　その[投稿/とうこう]をしたのはボクだよ。",
+    "french": "« L'enfer du shiruko en plein été » ?\nAh oui, c'est bien moi qui ai posté ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "つい[最近/さいきん]の[事/こと]さ。\nボクが[散歩/さんぽ]してたらさ…。",
+    "french": "C'était il y a peu.\nJe me promenais, quand…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[自動販売機/じどうはんばいき]の[怪物/かいぶつ]みたいなのが\nいきなり　[襲/おそ]いかかってきたんだ！",
+    "french": "une espèce de monstre-distributeur automatique\nm'a attaqué d'un coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そして　おびえるボクに　なぜか\nあつ～いおしるこ[缶/かん]を　[押/お]し[付/つ]けてきたんだ…。",
+    "french": "Et alors que j'étais terrifié, il m'a,\nje ne sais pas pourquoi, refilé une canette de shiruko brûlante…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そこから　この[真夏/まなつ]に　あつ～い　おしるこ[缶/かん]を\nエンドレスで　[飲/の]まされ[続/つづ]けたんだよ…。",
+    "french": "Et ensuite, en plein été, il m'a fait boire\ndes canettes de shiruko brûlantes, sans fin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "（うわぁ…　ぜったいイヤだよ　それ…。）",
+    "french": "(Beurk… Moi, je refuserais net…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "（うわぁ…　[大変/たいへん]そう…。）",
+    "french": "(Ouh là… Ça a l'air terrible…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "（[想像/そうぞう]しただけで　げんなりするわね…。）",
+    "french": "(Rien que de l'imaginer, ça m'écœure…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "（[舌/した]を　やけどしないのかな…？）",
+    "french": "(Il ne s'est pas brûlé la langue… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "（うわあ…　どんな[罰/ばつ]ゲームだよ…。）",
+    "french": "(Ouah… C'est quoi, ce gage ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "（それは…　かなり[辛/つら]そうだね…。）",
+    "french": "(Ça… ça a l'air vraiment pénible…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あまい…　[熱/あつ]い…　あまい…　[熱/あつ]い…　あまい…\n[熱/あつ]い…　あまい…　[熱/あつ]い…　あまい…　[熱/あつ]い…！",
+    "french": "Sucré… Brûlant… Sucré… Brûlant… Sucré…\nBrûlant… Sucré… Brûlant… Sucré… Brûlant… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ああもうっ！\n[今/いま]では　[夢/ゆめ]にまで　おしるこが[出/で]てくる[始末/しまつ]さ！",
+    "french": "Ah, ça suffit !\nMaintenant, je vois même du shiruko dans mes rêves !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ええと…\nその[怪物/かいぶつ]が[出/で]た[場所/ばしょ]って　どこなの？",
+    "french": "Euh…\nOù est-ce que ce monstre est apparu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "その[怪物/かいぶつ]が[出/で]た[場所/ばしょ]って\nどこなのか　[覚/おぼ]えてますか？",
+    "french": "Vous vous souvenez de l'endroit\noù ce monstre est apparu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "その[怪物/かいぶつ]って　どこで[出/で]たのか\n[教/おし]えてもらえませんか？",
+    "french": "Vous pourriez nous dire\noù ce monstre est apparu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "その[怪物/かいぶつ]は　どこで[出/で]たのか\n[覚/おぼ]えてはいませんか？",
+    "french": "Vous ne vous souvenez pas\nd'où ce monstre est apparu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "その[怪物/かいぶつ]は　どこで[出/で]たのか\n[教/おし]えてもらっても　いいですか？",
+    "french": "Est-ce que vous pourriez nous dire\noù ce monstre est apparu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "その[怪物/かいぶつ]が[出/で]た[場所/ばしょ]って\nどこだか[覚/おぼ]えてない？",
+    "french": "Tu te souviens de l'endroit\noù ce monstre est apparu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うろ[覚/おぼ]えだけど\n[中学校/ちゅうがっこう]の[北側/きたがわ]の[通/とお]り…　だったかな。",
+    "french": "C'est un souvenir vague, mais c'était la rue\nau nord du collège… je crois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "キミたちも　[気/き]をつけなよ？\nあんな[想/おも]いをするのは　ボクだけで[十分/じゅうぶん]だ。",
+    "french": "Faites attention, vous aussi.\nJe suis le seul à devoir vivre ça, c'est bien assez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "（[中学校/ちゅうがっこう]の[方/ほう]か…　よし！　[行/い]ってみよう！）",
+    "french": "(Du côté du collège… Bon ! Allons-y !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "（[中学校/ちゅうがっこう]の[方/ほう]ね…　よし！　[行/い]ってみましょう！）",
+    "french": "(Du côté du collège… Bon ! Allons-y !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "（[中学校/ちゅうがっこう]の[方/ほう]ね…　[行/い]ってみましょうか）",
+    "french": "(Du côté du collège… Allons voir.)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "（[中学校/ちゅうがっこう]の[方/ほう]ね…　[行/い]ってみようか）",
+    "french": "(Du côté du collège… Allons voir.)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "（[中学校/ちゅうがっこう]の[方/ほう]か…　よし　[行/い]ってみるかね！）",
+    "french": "(Du côté du collège… Bon, allons-y voir !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "（[中学校/ちゅうがっこう]の[方/ほう]か…　[行/い]ってみよう！）",
+    "french": "(Du côté du collège… Allons-y !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ジッハァ～ン！\nおしるこ…　おしるこ[飲/の]めえぇぇぇぇえ！",
+    "french": "Distribuuuuh !\nShiruko… Bois du shirukooooo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "う～　[寒/さむ]い[寒/さむ]い…。\nなにか　[温/あった]まるモノでもないかな～。",
+    "french": "Brr… Qu'il fait froid…\nIl n'y aurait pas un truc pour se réchauffer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "え？　あったか～い　おしるこ[缶/かん]？\nそんなのがあるの！？　[買/か]うよ！　[買/か]う[買/か]う！",
+    "french": "Hein ? Une canette de shiruko bien chaude ?\nÇa existe ?! J'achète ! J'achète, j'achète !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　いや～　[渡/わた]りに[船/ふね]だったよ。",
+    "french": "Merci ! Vous tombez à pic !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なに？　おしるこ[缶/かん]はいらないかって？\nあっ！　ほしい　ほしい！",
+    "french": "Quoi ? Vous me proposez une canette de shiruko ?\nAh ! J'en veux, j'en veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あたし　おしるこ[大好/だいす]きなのよ！\n[寒/さむ]いときの　おしるこって　もう[最高/さいこう]よね！",
+    "french": "J'adore le shiruko !\nQuand il fait froid, c'est vraiment le top !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　だいじに[飲/の]むわね♪",
+    "french": "Merci ! Je vais le savourer ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～　おしるこ[缶/かん]ね…。\nいいぜ　おこづかいも[入/はい]ったし　[買/か]ってやるよ！",
+    "french": "Tiens, une canette de shiruko…\nOK, j'ai eu mon argent de poche, je t'en achète une !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　さっき[大判/おおばん][焼/や]きも[食/く]ったけど\nちょっと　[物足/ものた]りなかったんだよな。",
+    "french": "Hé hé, j'ai mangé un gâteau fourré tout à l'heure,\nmais j'avais encore un petit creux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おっ　アツアツだな　コレ！\nこいつはウマそうだ…　ありがとよ！",
+    "french": "Oh, elle est bouillante, celle-là !\nÇa a l'air bon… Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おしるこ[缶/かん]は　いらないかって？\nへぇ～　イマドキはそんな[物/もの]もあるのね～。",
+    "french": "Une canette de shiruko, ça me dirait ?\nTiens, ça existe de nos jours ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3660.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "せっかくだし　いただこうかしら？\n[寒/さむ]いし　ちょうどいいしね。",
+    "french": "Puisque c'est l'occasion, pourquoi pas ?\nIl fait froid, ça tombe bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3660.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おしるこなんて　[何年/なんねん]ぶりかしら？\nありがとう　[味/あじ]わって[飲/の]むわね。",
+    "french": "Du shiruko, ça fait combien d'années ?\nMerci, je vais le savourer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3660.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なんだね　[君/きみ]たちは？\nなに？　おしるこ[缶/かん]…？",
+    "french": "Qu'est-ce que vous voulez, vous ?\nQuoi ? Une canette de shiruko… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3670.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そんな[商品/しょうひん]　[聞/き]いたこともないが…\nまあいい　[買/か]ってみようじゃないか。",
+    "french": "Je n'ai jamais entendu parler de ce produit…\nBah, soit, essayons-en une.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3670.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょうど　[小腹/こばら]が[空/す]いていたところだ。\nまあ　[腹/はら]の[足/た]しにはなるだろう…。",
+    "french": "J'avais justement un petit creux.\nÇa me calera toujours un peu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3670.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あら？　[私/わたし]になにか[用/よう]かしら？",
+    "french": "Oh ? Vous me voulez quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なになに…？　おしるこ[缶/かん]を[売/う]るために\n[閻魔武闘会/えんまぶとうかい]の[会場/かいじょう]で　[私/わたし]とバトルしたいと…。",
+    "french": "Voyons… ? Pour vendre des canettes de shiruko, vous voulez\nm'affronter dans l'arène du tournoi d'Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[確/たし]かに　[会場/かいじょう]を[寒/さむ]くすれば　おしるこも[売/う]れるかもね。\nおまけに　お[客/きゃく]さんも[集/あつ]められて　[一石二鳥/いっせきにちょう]と…。",
+    "french": "C'est vrai qu'en refroidissant l'arène, le shiruko se vendrait.\nEt en plus, ça attirerait les spectateurs : d'une pierre deux coups…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おもしろそうね。\nその[話/はなし]　[乗/の]ってあげてもいいわ。",
+    "french": "Amusant.\nJe veux bien accepter votre proposition.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ただ　[一/ひと]つだけ[条件/じょうけん]があるの。\n[試合/しあい]のときに　このお[店/みせ]の[宣伝/せんでん]をさせてほしいのよ。",
+    "french": "Mais j'ai une condition.\nPendant le match, laissez-moi faire la publicité de ce bar.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あなたたちは　おしるこ[缶/かん]を[売/う]れてハッピーで\n[私/わたし]は　[自分/じぶん]のお[店/みせ]を[宣伝/せんでん]できてハッピーってことね。",
+    "french": "Vous, vous êtes heureux de vendre vos canettes de shiruko,\net moi, je suis heureuse de faire connaître mon bar.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　どうかしら？<SEL0001/0/1>",
+    "french": "Alors, qu'en dites-vous ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ[決/き]まりね。",
+    "french": "Alors, c'est décidé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "せっかくだし　[他/ほか]の[妖怪/ようかい]にも[声/こえ]をかけてみるわね。\nいい[子/こ]を[集/あつ]めてくるから　[楽/たの]しみにしててちょうだい♪",
+    "french": "Tant qu'à faire, je vais aussi inviter d'autres Yo-kai.\nJe vais réunir des gens bien, réjouissez-vous ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "これから　[会場/かいじょう]の[受付/うけつけ]に　[試合/しあい]のお[願/ねが]いに[行/い]くんでしょ？\nそこで[待/ま]ち[合/あ]わせしましょう。",
+    "french": "Vous allez maintenant à l'accueil de l'arène pour demander le match ?\nRetrouvons-nous là-bas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "さっそく　[私/わたし]は　[妖怪/ようかい]を[集/あつ]めてくるわね。\nじゃあ　また　あとで[会/あ]いましょう。",
+    "french": "De mon côté, je vais tout de suite réunir des Yo-kai.\nÀ tout à l'heure.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "そう？\nいい[提案/ていあん]だと[思/おも]ったんだけれど。",
+    "french": "Ah bon ?\nJe trouvais pourtant que c'était une bonne idée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3680.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あら　なにかご[用/よう]かしら？",
+    "french": "Oh, je peux vous aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へえ～　おしるこ[缶/かん]を[売/う]るために\nふぶき[姫/ひめ]さんたちと　[試合/しあい]ねぇ～…。",
+    "french": "Tiens donc, un match contre Blizzaria et les autres\npour vendre des canettes de shiruko…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わかったわ　[是非/ぜひ]ともやってちょうだい。\n[会場/かいじょう]は　[使/つか]えるようにしておくわ～。",
+    "french": "Entendu, faites-le donc.\nJe vais rendre l'arène disponible.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やった！　ありがとう！",
+    "french": "Génial ! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やったぁ！　ありがとう！",
+    "french": "Super ! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ほんとですか！？\nありがとうございます！",
+    "french": "C'est vrai ?!\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます。\n[助/たす]かります。",
+    "french": "Merci beaucoup.\nVous nous rendez service.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ほんとにいいの！？\nありがとうございます！",
+    "french": "C'est vraiment possible ?!\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ほんとに！？　ありがとう！",
+    "french": "Vrai de vrai ?! Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "どういたしまして♥",
+    "french": "Je vous en prie ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[偉/えら]い[人/ひと]からも　[妖魔界/ようまかい]を[盛/も]りあげるイベントは\nドシドシやってくれって　お[願/ねが]いされてるの。",
+    "french": "Les hautes sphères m'ont demandé d'organiser à fond\ndes événements qui animent le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "こちらとしても　ちょうどよかったわ～。",
+    "french": "Ça tombe donc très bien pour nous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　ふぶき[姫/ひめ]さんたちも\nエントランスに[来/き]てるみたいね～。",
+    "french": "À propos, Blizzaria et les autres\nsont arrivés dans le hall, apparemment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[試合/しあい][前/まえ]に　[打/う]ち[合/あ]わせでもしてきたらどうかしら？\nその[間/あいだ]に　こっちで　[会場/かいじょう]の[準備/じゅんび]をしておくわね～。",
+    "french": "Pourquoi ne pas aller vous concerter avant le match ?\nPendant ce temps, je prépare l'arène.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3690.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[受付/うけつけ]も[無事/ぶじ]にできたようね。\n[私/わたし]たちも　いつでもはじめられるわ。",
+    "french": "On dirait que l'inscription s'est bien passée.\nNous pouvons commencer quand vous voulez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[缶太郎/かんたろう]くんも　[準備万端/じゅんびばんたん]みたい。\n[全力/ぜんりょく]で　おしるこを[売/う]るって　はりきっているわ。",
+    "french": "Canettrouille a l'air fin prêt, lui aussi.\nIl est tout excité à l'idée de vendre son shiruko à fond.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あとは　[私/わたし]たちが　[思/おも]いっきり\n[会場/かいじょう]を[盛/も]りあげて　おしるこ[缶/かん]を[売/う]るだけよ！",
+    "french": "Il ne nous reste plus qu'à mettre le feu à l'arène\net à vendre les canettes de shiruko !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　[準備/じゅんび]はいいかしら？<SEL0001/0/1>",
+    "french": "Alors, vous êtes prêts ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　[決/き]まりね。\nじゃあ　いい[試合/しあい]にしましょうね。",
+    "french": "Hi hi, c'est décidé.\nFaisons un beau match.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "わかったわ\nじゃあ　[準備/じゅんび]ができたら[声/こえ]をかけてちょうだい。",
+    "french": "Entendu.\nAlors, quand vous serez prêts, faites-moi signe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "この[真夏/まなつ]に　おしるこって…\nほとんど[罰/ばつ]ゲームみたいね…。",
+    "french": "Du shiruko en plein été…\nC'est presque un gage…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よくわからないけど…\nとにかく[話/はなし]を[聞/き]きいてみよう。",
+    "french": "Je ne comprends pas trop…\nmais allons toujours l'interroger.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　[過去/かこ]に[行/い]って\nおしるこを[売/う]りましょうか！",
+    "french": "Bon, allons dans le passé\nvendre du shiruko !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[夜/よる]じゃない[方/ほう]がいいんだよね？\n[気/き]をつけないと…。",
+    "french": "Il vaut mieux éviter la nuit, c'est ça ?\nFaisons attention…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みんな！　[今日/きょう]は\n[見/み]に[来/き]てくれてありがとう！",
+    "french": "Tout le monde ! Merci d'être venus\nnous voir aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "「スナックゆきおんな」！\nよろしくお[願/ねが]いしま～す！",
+    "french": "Le « bar d'Angélik » !\nVenez nombreux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[客席/きゃくせき]で　あったか～い\nおしるこ[缶/かん]も　[売/う]ってます！",
+    "french": "Dans les gradins, on vend aussi\ndes canettes de shiruko bien chaudes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぜひ　[買/か]ってくださいね！",
+    "french": "N'hésitez pas à en acheter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3830.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いい[試合/しあい]だったわね♪\nおつかれさま！",
+    "french": "C'était un beau match ♪\nBravo à tous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふぶき[姫/ひめ]さん　ありがとう！\nおしるこ　うれてるかな…？",
+    "french": "Merci, Blizzaria !\nLe shiruko se vend bien, tu crois… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　きっと[大丈夫/だいじょうぶ]よ。\nじゃあ　もどりましょうか。",
+    "french": "Hi hi, ça ira sûrement.\nAllez, retournons-y.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_3840.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

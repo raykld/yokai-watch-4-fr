@@ -1,0 +1,15 @@
+[
+  {
+    "source": "アヤメ",
+    "french": "Iris",
+    "remplacer_equipe": true,
+    "review": "manual",
+    "note": "Harmonisé avec les dialogues et le menu de vote (Iris Hime) ; l équipe avait mis Isabelle.",
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        25
+      ]
+    ]
+  }
+]

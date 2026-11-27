@@ -1,0 +1,849 @@
+[
+  {
+    "source": "ははっ　お[前/まえ]ら[強/つよ]いな～！\n[気/き]に[入/い]ったぜ！",
+    "french": "Haha, vous êtes forts, vous !\nVous me plaisez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ベイビーちゃんとはいえ\n[不動明王/ふどうみょうおう]が　[認/みと]めただけのことはあるな。",
+    "french": "Même en bébé,\nFudo Myou ne vous a pas reconnus pour rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "だ～か～ら～　オレ[様/さま]は\nベイビーじゃなくて　ボーイだっての！",
+    "french": "Je te le ré-pè-te,\nje suis pas un bébé, je suis Jr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あんま[変/か]わんない[気/き]がするけどな…。",
+    "french": "J'ai l'impression que ça ne change pas grand-chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ま　[白虎/びゃっこ]との[勝負/しょうぶ]の[決着/けっちゃく]もついたし\nオレ[様/さま]は　[帰/かえ]るとするぜ！",
+    "french": "Bon, mon combat contre Byakko est réglé,\nalors je rentre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ふわああ～。\nなーんか　ひと[暴/あば]れして[眠/ねむ]くなってきたな…。",
+    "french": "Waaaah…\nAprès m'être défoulé, j'ai sommeil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "よーし　じゃあなー！",
+    "french": "Bon, salut !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あ　[妖聖剣/ようせいけん]に[戻/もど]ったんだね…。",
+    "french": "Ah, il est redevenu une épée sacrée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[剣武魔神/けんぶまじん]・[白虎/びゃっこ]…\n[空亡/そらなき]を[倒/たお]すために　[力/ちから]を[貸/か]してほしい。",
+    "french": "Byakko, dieu guerrier…\nPrête-nous ta force pour vaincre Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "おう　いいぜ！　お[前/まえ]ら[強/つよ]いし！\n[玄武/げんぶ]のおっちゃんや[朱雀/すざく]も　[認/みと]めてるみたいだしな。",
+    "french": "Ouais, d'accord ! Vous êtes forts !\nEt le vieux Genbu et Suzaku vous ont reconnus, apparemment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[白虎/びゃっこ]…！",
+    "french": "Merci, Byakko… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "それに…　[空亡/そらなき]のウワサは\nオレたちの[耳/みみ]にも[入/はい]って[来/き]てるしな。",
+    "french": "Et puis… les rumeurs sur Mavrilyos\nsont arrivées jusqu'à nos oreilles.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]でも　[空亡/そらなき]の[動/うご]きが[活発/かっぱつ]になってきてるからな。\nいつもより[厳/きび]しく　[侵入者/しんにゅうしゃ]を[見張/みは]ってたんだ。",
+    "french": "Dans le monde des Yo-kai aussi, Mavrilyos se fait de plus en plus actif.\nC'est pour ça que je surveillais les intrus plus sévèrement que d'habitude.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]…　もう[人間界/にんげんかい]も　この[妖魔界/ようまかい]も\nこれ[以上/いじょう]　[好/す]きにはさせられないわ…。",
+    "french": "Mavrilyos… On ne peut plus le laisser faire ce qu'il veut,\nni dans le monde des humains, ni dans celui des Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ　お[前/まえ]たちの\n[世界/せかい]を[守/まも]りたいっていう[気持/きも]ちはわかった。",
+    "french": "Ouais, j'ai compris\nque vous vouliez protéger votre monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[守/まも]るべきものがあるから　[強/つよ]くなれる。\nオレはお[前/まえ]たちを　[新/あら]たな[力/ちから]の[使/つか]い[手/て]と[認/みと]めよう！",
+    "french": "C'est parce qu'on a des choses à protéger qu'on devient forts.\nJe vous reconnais comme les nouveaux porteurs de mon pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[力/ちから]の[封印/ふういん]を[解/と]き[放/はな]ち　[真/しん]の[使/つか]い[手/て]に[宿/やど]さん！\nいでよ『ビャッコ[大霊槍/だいれいそう]』！！",
+    "french": "Je libère le sceau de mon pouvoir pour le confier\nà son véritable porteur ! Apparais, « Lame raphia » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ビャッコ[大霊槍/だいれいそう]…！",
+    "french": "La Lame raphia… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "そこの[兄/にい]ちゃんは　アニマス[天承鏡/てんじょうきょう]の[使/つか]い[手/て]だな。\nオレの[幻獣/げんじゅう]の[力/ちから]…　お[前/まえ]に[預/あず]けるぜ！",
+    "french": "Toi, là, tu es le porteur de la Yo-kai Watch Anima.\nJe te confie mon pouvoir de bête légendaire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "おおっ　あの[大/おお]きなトラの[姿/すがた]か！　[頼/たの]もしいな！\nありがとう　[白虎/びゃっこ]！",
+    "french": "Oh, la forme du grand tigre ! Super !\nMerci, Byakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ついに　[五本/ごほん]の[妖聖剣/ようせいけん]がそろったんだ…！",
+    "french": "On a enfin réuni les cinq épées sacrées… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "これで　<NAME_NATSUME_8>を[覚醒/かくせい]させられるな！",
+    "french": "Avec ça, on peut éveiller <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "んで　[覚醒/かくせい]させるには　どうしたらいいんだ？",
+    "french": "Et donc, comment on fait pour l'éveiller ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "『[天/てん]にまこと[近/ちか]き　[霊鳥/れいちょう]の[住/す]まう[双角/そうかく]の[山/やま]の[頂/いただき]にて\n[五/いつ]つの[宝剣/ほうけん]を[捧/ささ]げ　[解放/かいほう]の[儀/ぎ]をおこなうべし』",
+    "french": "« Au sommet du mont aux deux cornes, si près du ciel, où réside l'oiseau sacré,\noffrez les cinq épées précieuses et accomplissez le rituel de libération. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "…と　[鬼姫/おにひめ]に[関/かん]する[書物/しょもつ]には[書/か]かれていた。",
+    "french": "… Voilà ce qui est écrit dans les livres sur la princesse oni.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[場所/ばしょ]はおそらく　[妖魔界/ようまかい]にある[双剣山/そうけんざん]のことだ。",
+    "french": "L'endroit est sans doute le Mont Zéphyr, dans le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]か…。　でも[山/やま]はふたつあるよね？\n[宝剣/ほうけん]…　[妖聖剣/ようせいけん]を[捧/ささ]げるのは　どっちだろう。",
+    "french": "Le Mont Zéphyr…  Mais il y a deux sommets, non ?\nOn doit offrir les épées sacrées sur lequel ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[霊鳥/れいちょう]とは　[朱雀/すざく]のことだろう。",
+    "french": "L'oiseau sacré, c'est sûrement Suzaku.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "スザク[蒼天斬/そうてんざん]が[封/ふう]じられていた　[CR2][東/ひがし]の[頂/いただき][C]が\n[儀式/ぎしき]の[場所/ばしょ]で　[間違/まちが]いないはずだ。",
+    "french": "Le [CR2]sommet est[C], où la Lame exaltante était scellée,\ndoit être le lieu du rituel.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]…　あそこに[行/い]けば\n[朱夏/しゅか]として　[覚醒/かくせい]することができる…。",
+    "french": "Le Mont Zéphyr… Si j'y vais,\nje pourrai m'éveiller en Kaïa…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[行/い]きましょう！",
+    "french": "Allons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "おっ　[急/いそ]いでるんだったら\n[霊剣林/れいけんりん]の[入/い]り[口/ぐち]まで　[送/おく]っていってやるよ！",
+    "french": "Oh, si vous êtes pressés, je vous ramène\njusqu'à l'entrée de la forêt Raphiakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "なんてったって　[俊足/しゅんそく]の[白虎様/びゃっこさま]だからな。\nあっという[間/ま]だぜ！",
+    "french": "Après tout, je suis Byakko le rapide.\nCe sera fait en un clin d'œil !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "おー！　[助/たす]かるぜー！\nでも　[途中/とちゅう]で[落/お]としたりはしないでくれよな！",
+    "french": "Oh ! Super, merci !\nMais ne nous fais pas tomber en route, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　お[願/ねが]いね　[白虎/びゃっこ]！",
+    "french": "Alors, on compte sur toi, Byakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2700.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "よーし　[到着/とうちゃく]！\nいっぱい　のぼったな～！",
+    "french": "Et voilà, on est arrivés !\nQu'est-ce qu'on a grimpé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "う～　[高/たか]いっ。\n[何回/なんかい][来/き]ても　[下/した]を[見/み]ちゃうとコワイわね。",
+    "french": "Ugh, c'est haut…\nMême après plusieurs fois, quand je regarde en bas, j'ai peur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ここ　[最初/さいしょ]にオレが[幻獣/げんじゅう]を[召喚/しょうかん]した[場所/ばしょ]か…。\n[思/おも]い[出/だ]すと　なつかしいな～。",
+    "french": "C'est ici que j'ai invoqué une bête légendaire pour la première fois…\nÇa me rappelle des souvenirs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれから　いろんな[世界/せかい]をめぐったね。",
+    "french": "Depuis, on a parcouru plein de mondes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うん　[仲間/なかま]もたくさん[増/ふ]えたしね！",
+    "french": "Oui, et on a plein de nouveaux amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "まさか　<NAME_KETA_8888>くんと\nこんな[冒険/ぼうけん]するとは[思/おも]わなかったな。",
+    "french": "Je n'aurais jamais cru vivre une aventure\ncomme ça avec <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "オレも　<NAME_FUMI_8888>ちゃんや　みんなと\n[世界/せかい]を[救/すく]うために[戦/たたか]うなんて　[思/おも]ってなかったよ。",
+    "french": "Moi non plus, je ne pensais pas me battre pour sauver le monde\navec <NAME_FUMI_8888> et vous tous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うん…！　この[妖怪/ようかい]ウォッチが\nみんなを[繋/つな]いでくれたんだね。",
+    "french": "Oui… ! C'est cette Yo-kai Watch\nqui nous a tous réunis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "…そういや　ここでスザク[蒼天斬/そうてんざん]を[手/て]に[入/い]れたとき\nまだハルヤは　[敵/てき]だったしな。",
+    "french": "… D'ailleurs, quand on a obtenu la Lame exaltante ici,\nAntony était encore notre ennemi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]を[手/て]に[入/い]れて　[帰/かえ]ろうと[思/おも]ったら\nいきなり[酒呑童子/しゅてんどうじ]と[洞潔/どうけつ]におそわれるんだもんな～！",
+    "french": "On avait l'épée sacrée et on allait rentrer,\nquand Sodartha et Yoros nous ont attaqués d'un coup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えっ　そんなことがあったの？",
+    "french": "Hein, il s'est passé ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うん　でも[今/いま]はもう\nいっしょに[戦/たたか]う[仲間/なかま]だもんね。",
+    "french": "Oui, mais maintenant,\non se bat ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "フン　[甘/あま]っちょろい[事/こと]を[言/い]うな。\nオレは　ただ[姫/ひめ]に[仕/つか]えているだけだ。",
+    "french": "Hmph, ne dites pas de niaiseries.\nJe ne fais que servir la princesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[亡/な]き[洞潔/どうけつ]の[意志/いし]を[継/つ]ぎ\n[鬼族/おにぞく]の[悲願/ひがん]を　[達成/たっせい]するためにも…な。",
+    "french": "Pour reprendre la volonté de feu Yoros\net accomplir le vœu le plus cher de notre clan… voilà tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[洞潔先生/どうけつせんせい]…。",
+    "french": "Professeur Yoros…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]に　もうこれ[以上/いじょう]　だれも[傷/きず]つけさせない…！",
+    "french": "Je ne laisserai plus Mavrilyos blesser qui que ce soit… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[姫/ひめ]…。",
+    "french": "Venez, princesse…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あまり[時間/じかん]がありません。\n[覚醒/かくせい]の[儀式/ぎしき]は　[私/わたし]がとりおこないます。",
+    "french": "Le temps presse.\nC'est moi qui vais accomplir le rituel d'éveil.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ご[覚悟/かくご]は　よろしいですか…？",
+    "french": "Êtes-vous prête… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うん…！　さぁ[始/はじ]めましょう！",
+    "french": "Oui… ! Allons-y !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2800.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[汝/なんじ]…　[妖魔界/ようまかい]を[統/す]べる[鬼族/おにぞく]の[姫/ひめ]　[朱夏/しゅか]。",
+    "french": "Toi… Kaïa, princesse du clan des onis qui règne sur le monde des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[我/われ]…　[今/いま]ここに　[五/いつ]つの[宝剣/ほうけん]を[用/もち]いて\n[汝/なんじ]の[魂/たましい]を　[解/と]き[放/はな]たん。",
+    "french": "Moi… En ce lieu, par les cinq épées précieuses,\nje vais libérer ton âme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[偉大/いだい]なる[宝剣/ほうけん]に[宿/やど]りし　[五人/ごにん]の[魔神/まじん]よ…\n[我/わ]が[姫/ひめ]のもとへ　[集/つど]え！",
+    "french": "Ô cinq dieux qui résidez dans les glorieuses épées précieuses…\nrassemblez-vous auprès de ma princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[時/とき]は[満/み]ちた…　[今/いま]こそ[永/なが]き[眠/ねむ]りより[目覚/めざ]めよ…　[朱夏/しゅか]！",
+    "french": "L'heure est venue… Éveille-toi enfin de ton long sommeil… Kaïa !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "その[剣/けん]を　[使/つか]うなァァァッ！！",
+    "french": "N'utilise pas ces épées !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[遅/おそ]かったか…！",
+    "french": "Trop tard… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "エンマ！？　[邪魔/じゃま]をするな！",
+    "french": "Enma ?! Ne te mets pas en travers de mon chemin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "その[剣/けん]では　[朱夏/しゅか]は[目覚/めざ]めない！",
+    "french": "Ces épées n'éveilleront pas Kaïa !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "すべては　[空亡/そらなき]による[偽/いつわ]りの[伝承/でんしょう]だったのだ…！",
+    "french": "Tout cela n'était qu'une fausse légende créée par Mavrilyos… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なん…　だと…！？",
+    "french": "Qu… Quoi… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "くっ　[空亡/そらなき]を[復活/ふっかつ]させるわけにはいかん！",
+    "french": "Ngh, je ne peux pas laisser Mavrilyos ressusciter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うおおおおおおおっ！！",
+    "french": "Raaaaaaaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]…！！",
+    "french": "Seigneur Enma… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_2850.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "くっ…[止/と]められなかったか…！",
+    "french": "Ngh… Je n'ai pas pu l'arrêter… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "だが…　まだだっ！！",
+    "french": "Mais… ce n'est pas fini !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[無駄/むだ]なことを…",
+    "french": "Peine perdue…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "この[時/とき]を[待/ま]っていた…",
+    "french": "J'attendais ce moment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あらゆる[世界/せかい]　あらゆる[妖怪/ようかい]が…",
+    "french": "Tous les mondes, tous les Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[思/おも]うがまま…！",
+    "french": "m'obéiront… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "させるかあああああああっ！！",
+    "french": "Je ne te laisserai paaaaas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[王/おう]ですら…　もはや[敵/てき]ではない",
+    "french": "Même le roi du monde des Yo-kai… n'est plus un adversaire pour moi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "エンマ…さま……？",
+    "french": "Seigneur… Enma… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev08_3000.cfg.bin",
+        8
+      ]
+    ]
+  }
+]

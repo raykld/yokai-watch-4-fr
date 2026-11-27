@@ -1,0 +1,772 @@
+[
+  {
+    "source": "<NAME_KETA_8888>くん！\nお[母/かあ]さまが　お[呼/よ]びですよ～！",
+    "french": "<NAME_KETA_8888> !\nVotre mère vous appelle !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんな[暑/あつ]い[日/ひ]に　[用/よう]もないのに\n[山/やま]なんて[登/のぼ]りたくないな～。",
+    "french": "Par une chaleur pareille, grimper une montagne\nsans raison, j'ai pas envie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　あやしい[気配/けはい]は\n[階段/かいだん]の[下/した]の[方/ほう]ですよ！",
+    "french": "Hé ! La présence suspecte\nest en bas de l'escalier !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あの[光/ひか]る[犬/いぬ]　[気/き]になるな…。\n[追/お]いかけてみよう…！",
+    "french": "Ce chien lumineux m'intrigue…\nSuivons-le… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そっち　ちがう！\n[学校/がっこう][通/とお]ってく！　だぜ！",
+    "french": "C'est pas par là !\nOn passe par l'école ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>くんの\n[家/いえ]には　[特/とく]に[用/よう]はないかな～。",
+    "french": "Je n'ai rien à faire\nchez <NAME_KETA_8888>, je crois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[ＵＳＡ/うさ]ピョンがいるのは\n[山/やま]のほうじゃないですよ～！",
+    "french": "Ce n'est pas du côté de la montagne\nqu'est Usapyon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[外/そと]に[出/で]るときは　ちゃーんと\n[玄関/げんかん]から[出/で]ましょうよ～。",
+    "french": "Pour sortir, passons bien\npar la porte d'entrée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あの[光/ひか]るワンちゃん　こっちには\n[行/い]きたがってないみたい…。",
+    "french": "Ce petit chien lumineux n'a pas l'air\nde vouloir aller par ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そっちは　[団々坂/だんだんさか]でうぃす！\n[今/いま]は　[用事/ようじ]はないハズですよ～。",
+    "french": "Par là, c'est le Coteau Fleuri, yo !\nOn n'a rien à y faire pour l'instant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_0950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここは[通/とお]っちゃダメなんです～！\nそういうルールなもので…！",
+    "french": "On n'a pas le droit de passer ici !\nC'est la règle, que voulez-vous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_1000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みんなを　ほったらかしにして\n[遠/とお]くには[行/い]けないよね…。",
+    "french": "Je ne peux pas partir loin\nen laissant tout le monde en plan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　どこ[行/い]くんです？\n[妖怪/ようかい]ガシャまわしましょうよ！",
+    "french": "Hein ! Vous allez où ?\nFaisons tourner le Bingo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　そちらへは\n[用/よう]はないはずですよ～！",
+    "french": "Vous n'avez rien à faire\npar là pour l'instant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンの[投票/とうひょう]しなきゃ！\nう～～～ん[誰/だれ]にしよう！？",
+    "french": "Je dois voter au Pri★Con !\nHmmm, pour qui je vote ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2350.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンも[終/お]わったし\nみんなのところに[戻/もど]らなきゃ！",
+    "french": "Le Pri★Con est fini,\nil faut retourner voir les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は<NAME_NATSUME_8>の\n[家/いえ]に[行/い]ってる[場合/ばあい]じゃないぞ！",
+    "french": "Ce n'est pas le moment d'aller\nchez <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんは　[屋上/おくじょう]だよな！？\nどうやって[行/い]くんだー！？",
+    "french": "Iris est sur le toit, c'est ça ?!\nComment on y monte ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くんは　おうぎ[公園/こうえん]で\n[待/ま]ってるんだよね…。",
+    "french": "Sakami attend\nau Parc Oval, c'est ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんとお[母/かあ]さんの[話/はなし]…\nちょっと　[聞/き]いてみたいな…。",
+    "french": "L'histoire de papa et maman…\nj'aimerais bien l'entendre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決戦前/けっせんまえ]に　みなさんと\nお[話/はなし]してみましょうよ。",
+    "french": "Avant le combat décisif,\nparlons un peu avec tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_2900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんに[声/こえ]をかけて\n[今日/きょう]はもう　[休/やす]みましょう！",
+    "french": "Parlons à Mamie\net reposons-nous pour aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これは…　[結界/けっかい]か…！？\n[先/さき]へは　[進/すす]めないようだな…。",
+    "french": "C'est… une barrière… ?!\nOn ne peut pas aller plus loin…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここからは　[出/で]られないな…。\nいったい　この[場所/ばしょ]は…？",
+    "french": "On ne peut pas sortir d'ici…\nQuel est cet endroit… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[結界/けっかい]が　[張/は]られている…。\nここからは　[出/で]られないか。",
+    "french": "Une barrière est dressée…\nOn ne peut pas sortir d'ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "チッ　いまいましい[場所/ばしょ]だ…。\n[今/いま]は　[洞潔/どうけつ]を[追/お]うか…。",
+    "french": "Tch, maudit endroit…\nPour l'instant, poursuivons Yoros…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　[魂/こん]カツに[行/い]きましょう！\nさあ！　[魂/こん]カツへ！！",
+    "french": "Pour l'instant, allons à l'application des âmes !\nAllez ! À l'application des âmes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "コマさんが[言/い]ってた[壁/かべ]を\nサーチしてみようぜ！",
+    "french": "Faisons une recherche sur le mur\ndont parlait Komasan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "く…　[妖気/ようき]の[糸/いと]で[入/い]れない…！\n[妖聖剣/ようせいけん]を[手/て]に[入/い]れないと！！",
+    "french": "Ugh… Les fils d'énergie Yo-kai m'empêchent d'entrer… !\nIl faut obtenir l'épée sacrée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばばが[呼/よ]んでるみたいだぞ？\n[心強/こころづよ]い[味方/みかた]って　[誰/だれ]だろうな！",
+    "french": "On dirait que Mamie nous appelle ?\nUn allié de taille… c'est qui, à ton avis ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_3800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[大/おお]きなお[屋敷/やしき]ですねぇ～。\n[勝手/かって]に[入/はい]っちゃダメですよ？",
+    "french": "Quel grand manoir !\nOn n'entre pas sans permission, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ほらほら　イツキくんが\nすぐそこで　お[待/ま]ちですよ！",
+    "french": "Allez, allez, Daniel\nvous attend juste là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "イツキくんの[屋敷/やしき]には　まだ\n[入/はい]らない[方/ほう]が[良/よ]さそうですよ！",
+    "french": "Mieux vaut ne pas encore entrer\ndans le manoir de Daniel !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここはオレの[部屋/へや]じゃないぞ。\n２[階/かい]の[西側/にしがわ]に[行/い]くんだ。",
+    "french": "Ce n'est pas ma chambre.\nVa à l'aile ouest du 1er étage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここはオレの[部屋/へや]じゃないぞ。\nこの　すぐとなりの[部屋/へや]だ。",
+    "french": "Ce n'est pas ma chambre.\nC'est la pièce juste à côté.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "カギは　もう[手/て]に[入/い]れた。\nオレの[部屋/へや]に[戻/もど]るぞ！",
+    "french": "J'ai déjà la clé.\nRetournons dans ma chambre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4550.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[外/そと]は[危険/きけん]だ！　[部屋/へや]の[中/なか]で\n[妖怪/ようかい]ウォッチをさがすぞ！",
+    "french": "C'est dangereux dehors ! Cherchons\nla Yo-kai Watch dans la chambre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>くんたちは\n[橋/はし]の[東側/ひがしがわ]にいるはずですよ！",
+    "french": "<NAME_SHIN_8888> et les autres\ndevraient être à l'est du pont !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4750.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　[鳥/とり]さんが[入口/いりぐち]まで\n[送/おく]ってくれるみたいですよ！",
+    "french": "Hé ! On dirait que l'oiseau\nva nous ramener jusqu'à l'entrée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょ！　タマモが[逃/に]げたのは\nそっちじゃないですよ！！",
+    "french": "Hé ! Ce n'est pas par là\nque Scolo-pendre s'est enfuie !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_4900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "このトビラ　[何/なん]だろ…？\n[入/はい]らない[方/ほう]がよさそう…。",
+    "french": "Cette porte, c'est quoi… ?\nMieux vaut ne pas entrer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさんは　[他/ほか]の[世界/せかい]には\nいるはずないって！！",
+    "french": "Iris ne peut pas être\ndans un autre monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_6200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]！　お[疲/つか]れのご[様子/ようす]ですから\n[今日/きょう]はご[自宅/じたく]に[戻/もど]りましょう！",
+    "french": "Princesse ! Vous semblez fatiguée,\nrentrons chez vous pour aujourd'hui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_6300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さすがに　[酒呑/さかみ]くんでも\nこの[先/さき]までは[行/い]かないかな。",
+    "french": "Même Sakami n'irait pas\nplus loin que ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_6350.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フクロウを[追/お]いつめたんです！\n[他/ほか]の[世界/せかい]は　また[今度/こんど]ですよ！",
+    "french": "On a acculé Owl !\nLes autres mondes, ce sera pour une autre fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_6400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くんが　[夢/ゆめ]の[正体/しょうたい]を…？\n[私/わたし]　[行/い]かなきゃ…。",
+    "french": "Sakami connaîtrait la vérité sur le rêve… ?\nIl faut que j'y aille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]！　うんがい[鏡/きょう]など[使/つか]わず\n[私/わたし]に[見送/みおく]らせてください…！",
+    "french": "Princesse ! N'utilisez pas Télémir,\nlaissez-moi vous raccompagner… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[緊急事態/きんきゅうじたい]だそうですよ！？\n[探偵事務所/たんていじむしょ]に[急/いそ]ぎませんと！",
+    "french": "Il paraît que c'est une urgence ?!\nIl faut se dépêcher d'aller au bureau des détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>さんを\n[何/なん]とかしないと[休/やす]めませんよ！",
+    "french": "Tant qu'on n'a pas aidé <NAME_NATSUME_8>,\non ne peut pas se reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[早/はや]く　ケースケきゅんの\n[様子/ようす]を[見/み]に　[戻/もど]りましょう！",
+    "french": "Retournons vite voir\ncomment va mon petit Nolan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　のんびり[休/やす]んでないで\n[帰/かえ]る[方法/ほうほう]をさがしましょうよ！",
+    "french": "Ne vous prélassez pas maintenant,\ncherchons un moyen de rentrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は[高城邸攻略作戦/たかしろていこうりゃくさくせん]だ！\n[休/やす]んでる[場合/ばあい]じゃないぜ！",
+    "french": "Aujourd'hui, c'est l'opération d'assaut du manoir Bouchka !\nCe n'est pas le moment de se reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ひとまず　[世界/せかい]のトビラを\n[見/み]に[行/い]ってみましょうよ！",
+    "french": "Pour l'instant, allons voir\nla Porte des mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えーっ！　いま[休/やす]むんです！？\nな…なんとダイタンな…。",
+    "french": "Quoi ! Vous vous reposez maintenant ?!\nQ… quelle audace…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんな[時間/じかん]に　お[外/そと]で[休/やす]むのは\nちょっと　あぶないよね…。",
+    "french": "Se reposer dehors à cette heure-ci,\nc'est un peu dangereux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フクロウを[追/お]いつめたんです！\n[休/やす]んでる[場合/ばあい]じゃないですよ！",
+    "french": "On a acculé Owl !\nCe n'est pas le moment de se reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おや？　[急/いそ]いで[中学校/ちゅうがっこう]に[行/い]って\nプール[掃除/そうじ]をするのでは？",
+    "french": "Hm ? Vous ne deviez pas filer au collège\npour nettoyer la piscine ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_8900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[商店街/しょうてんがい]のイベント　[休/やす]んでたら\n[終/お]わっちゃいますよ～！",
+    "french": "Si vous vous reposez, l'événement\ndu quartier commerçant sera terminé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　プリ★コンの[真/ま]っ[最中/さいちゅう]！\n[休/やす]んでる[場合/ばあい]じゃないですよ！",
+    "french": "Le Pri★Con bat son plein !\nCe n'est pas le moment de se reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[休/やす]んでる[時間/じかん]なんてないぞ！\nアヤメさんを　さがさないと！",
+    "french": "On n'a pas le temps de se reposer !\nIl faut trouver Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[休/やす]んでる[場合/ばあい]じゃないですよ！\n[目指/めざ]すは　[橋/はし]を[渡/わた]った[先/さき]です！",
+    "french": "Ce n'est pas le moment de se reposer !\nNotre destination, c'est de l'autre côté du pont !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9250.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[高城邸/たかしろてい]にもどって　イツキ[君/くん]の\nお[話/はなし]を[聞/き]きましょうか。",
+    "french": "Retournons au manoir Bouchka\nécouter ce que Daniel a à dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9260.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]に[行/い]く[方法/ほうほう]をさがしに\n[今/いま]は　[未来/みらい]に[戻/もど]りましょう！",
+    "french": "Pour chercher un moyen d'aller dans le monde des Yo-kai,\nrevenons au futur pour l'instant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9270.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]！　こんな[場所/ばしょ]で　お[休/やす]みに\nなられてはいけません！！",
+    "french": "Princesse ! Vous ne devez pas\nvous reposer dans un endroit pareil !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おや…　お[休/やす]みしたら\n[朝/あさ]になってしまいますよ！",
+    "french": "Oh… Si vous vous reposez,\nce sera déjà le matin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]は　イツキくんのお[屋敷/やしき]で\nお[休/やす]みになるんですよね？",
+    "french": "Aujourd'hui, vous dormez au manoir\nde Daniel, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[休/やす]めそうだけど…\n[今/いま]は　[酒呑/さかみ]くんをさがそう。",
+    "french": "On pourrait se reposer un peu…\nmais pour l'instant, cherchons Sakami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9550.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここで[休/やす]むと　[深夜/しんや]の[集会/しゅうかい]で\n[見/み]つかっちゃいますよ！",
+    "french": "Si vous vous reposez ici, on vous trouvera\npendant l'assemblée de minuit !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ガシャ　またこんど！\n[探偵団/たんていだん]たすける！　だぜ！",
+    "french": "Bingo-kai, une autre fois !\nAider les détectives ! Ouais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おつかいはコンビニでうぃす！\nジュース[買/か]っちゃダメですよ！",
+    "french": "La course, c'est à la supérette, yo !\nPas question d'acheter du jus !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev85_9900.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

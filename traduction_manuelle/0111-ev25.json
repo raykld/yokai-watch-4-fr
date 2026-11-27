@@ -1,0 +1,618 @@
+[
+  {
+    "source": "バレ～♪　おじゃましてるリーナ♪",
+    "french": "Ta-daa~ ♪ Je me suis invitée, -ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>ちゃんの[部屋/へや]に\nなんか　いるんだけど…！？",
+    "french": "Il y a un truc dans la chambre\nde <NAME_FUMI_8888>… !?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わぁ　かわいい[妖怪/ようかい]…！\nでも　どうしてわたしの[部屋/へや]に…？",
+    "french": "Waouh, un Yo-kai trop mignon… !\nMais pourquoi est-il dans ma chambre… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっと　きみは…。\n<NAME_FUMI_8888>ちゃんのともだち…？",
+    "french": "Euh, toi…\ntu es une amie de <NAME_FUMI_8888>… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "かわいいお[部屋/へや]だから　[気/き]に[入/い]ったリーナ♪\nちょっと　くつろがせてもらってるリーナ♪",
+    "french": "La chambre est trop mignonne, elle m'a plu, -ina ♪\nJe me détends un peu, -ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そういえば　[妖怪探偵団/ようかいたんていだん]のみんなって…\nたくさん[活躍/かつやく]してるって[話題/わだい]になってるリーナ！",
+    "french": "D'ailleurs, tout le monde parle des exploits\ndes détectives Yo-kai, -ina !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "これだけ[戦/たたか]ってたら　かなり[強/つよ]くなってそうリーナ！\nレベルも９９まで　ちゃんとあげてるリーナ？",
+    "french": "Avec tous ces combats, vous devez être très forts, -ina !\nVous êtes bien montés jusqu'au niveau 99, -ina ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それくらいレベル[高/たか]かったら　バトルの[達人/たつじん]リーナ。\nでも[実/じつ]は…　[上/うえ]には[上/うえ]があるリーナ！",
+    "french": "À ce niveau-là, vous êtes des maîtres du combat, -ina.\nMais en fait… on peut faire encore mieux, -ina !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ここだけの[話/はなし]…　みんなのレベルは\nレベル９９で[終/お]わりじゃないリーナ！",
+    "french": "Entre nous… le niveau de tout le monde\nne s'arrête pas au niveau 99, -ina !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えっ…！　そうなんだ！？",
+    "french": "Hein… ! C'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "えっ…　そうなんだ！",
+    "french": "Hein… c'est vrai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "えっ…！　そうなの！？",
+    "french": "Hein… ! C'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "えっ…　そうなんだ。",
+    "french": "Hein… c'est vrai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "えっ…！　そうなのか！？",
+    "french": "Hein… ! C'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "もっともっと　レベルアップする[秘密/ひみつ]…\n[知/し]りたいリーナ？",
+    "french": "Le secret pour monter encore plus de niveaux…\ntu veux le connaître, -ina ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うん！\nレベルアップの[秘密/ひみつ]…　[知/し]りたい！",
+    "french": "Oui !\nLe secret pour monter de niveau… je veux le connaître !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うん！\nレベルアップの[秘密/ひみつ]…　[教/おし]えて！",
+    "french": "Oui !\nLe secret pour monter de niveau… dis-le-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "うん。\nレベルアップの[秘密/ひみつ]…　[知/し]りたいな。",
+    "french": "Oui.\nLe secret pour monter de niveau… j'aimerais le connaître.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ああ！\nレベルアップの[秘密/ひみつ]…　[教/おし]えてくれ！",
+    "french": "Ouais !\nLe secret pour monter de niveau… dis-le-moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うふふっ！\nじゃあ　[教/おし]えてあげリーナ♪",
+    "french": "Hé hé !\nAlors je vais te le dire-ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "レベル９９より[強/つよ]くなるには…\n[妖怪/ようかい]ウォッチの[力/ちから]を　[解放/かいほう]するリーナ！",
+    "french": "Pour devenir plus fort qu'au niveau 99…\nil faut libérer le pouvoir de la Yo-kai Watch, -ina !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ネタバレすると…　[力/ちから]を[解放/かいほう]する[方法/ほうほう]は\n[CR2]チョーシ[堂/どう]の[店主/てんしゅ]さん[C]なら[知/し]ってるリーナ！",
+    "french": "Petit spoiler… le moyen de libérer ce pouvoir,\nle [CR2]patron de l'Horlogerie Chōshi[C] le connaît, -ina !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "チョーシ[堂/どう]は　[CR2][団々坂/だんだんざか][C]にあるお[店/みせ]だリーナ！\nさくらニュータウンの　[西側/にしがわ]から[行/い]けるとこリーナ♪",
+    "french": "L'Horlogerie Chōshi, c'est une boutique du [CR2]Coteau Fleuri[C], -ina !\nOn y va par l'ouest des Hauts de Granval, -ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あら～　[聞/き]きたくないリーナ？",
+    "french": "Oh~, tu ne veux pas savoir, -ina ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "もったいないリーナ！\nいつでも[話/はな]してあげリーナ♪",
+    "french": "Quel dommage, -ina !\nJe te le dirai quand tu voudras-ina ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃい　…って　おいおい！\nずいぶん　[妖怪/ようかい]ウォッチ[使/つか]いが[多/おお]いじゃないか！",
+    "french": "Bienvenue… hé, ho !\nÇa en fait, des porteurs de Yo-kai Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いや～　こりゃおどろいた。\nこんなに[色/いろ]んな[妖怪/ようかい]ウォッチがあるとはなぁ。",
+    "french": "Eh ben~, ça me surprend.\nJe ne savais pas qu'il existait autant de Yo-kai Watch différentes.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "チョーシ[堂/どう]のおじさん！\n[妖怪/ようかい]ウォッチにくわしいといえば　この[人/ひと]だよね。",
+    "french": "Le patron de l'Horlogerie Chōshi !\nPour tout ce qui touche à la Yo-kai Watch, c'est lui qu'il faut voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　チョーシ[堂/どう]のおじさん　すごい…！\n[妖怪/ようかい]ウォッチのことも[知/し]ってるんだね…！",
+    "french": "Hein ! Le patron de l'Horlogerie Chōshi, c'est trop fort… !\nIl connaît même la Yo-kai Watch… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチを[知/し]ってるなんて…\nただの[時計屋/とけいや]さんじゃないのね！",
+    "french": "Il connaît la Yo-kai Watch…\nce n'est pas un simple horloger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチを[知/し]ってるなんて…\nただの[時計屋/とけいや]さんじゃないんだね。",
+    "french": "Il connaît la Yo-kai Watch…\nce n'est pas un simple horloger.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチを[知/し]ってるなんて…\nただの[時計屋/とけいや]さんじゃないのか！",
+    "french": "Il connaît la Yo-kai Watch…\nce n'est pas un simple horloger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチを[知/し]ってるなんて…\nただの[時計屋/とけいや]さんじゃないんだ！",
+    "french": "Il connaît la Yo-kai Watch…\nce n'est pas un simple horloger !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ワシに[用/よう]があるんだろ？\nさしずめ　[妖怪/ようかい]ウォッチの[強化/きょうか]…　って…",
+    "french": "Vous avez besoin de moi, non ?\nJe parie que c'est pour améliorer votre Yo-kai Watch… mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　もう[Ｓ/エス]ランクじゃないか！\nだったら　ワシにできることはないぞ。",
+    "french": "Quoi, elle est déjà au rang S !\nAlors je ne peux rien faire de plus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それが…　ウォッチの[力/ちから]を[解放/かいほう]すれば\nレベル９９より[強/つよ]くなれるんだって。",
+    "french": "C'est que… en libérant le pouvoir de la Watch,\non pourrait devenir plus fort qu'au niveau 99.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あのね…　ウォッチの[力/ちから]を[解放/かいほう]すれば\nレベル９９より[強/つよ]くなれるんだって。",
+    "french": "Vous savez… en libérant le pouvoir de la Watch,\non pourrait devenir plus fort qu'au niveau 99.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "それが…　ウォッチの[力/ちから]を[解放/かいほう]すれば\nレベル９９より[強/つよ]くなれるらしいんだ。",
+    "french": "C'est que… en libérant le pouvoir de la Watch,\nil paraît qu'on peut devenir plus fort qu'au niveau 99.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "それが…　ウォッチの[力/ちから]を[解放/かいほう]すれば\nレベル９９より[強/つよ]くなれるみたいでさ！",
+    "french": "C'est que… en libérant le pouvoir de la Watch,\non dirait qu'on peut devenir plus fort qu'au niveau 99 !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[限界突破/げんかいとっぱ]のことか。\nそれなら…　[特別/とくべつ]な[力/ちから]を[借/か]りる[必要/ひつよう]がある。",
+    "french": "Ah, tu parles du dépassement des limites.\nPour ça… il faut emprunter un pouvoir spécial.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "ウワサだと…　かつての[妖魔界/ようまかい]には\n[人/ひと]や[妖怪/ようかい]の『[秘/ひ]めた[力/ちから]』を[引/ひ]きだす[神様/かみさま]がいたらしい。",
+    "french": "D'après la rumeur… autrefois, dans le monde des Yo-kai, il existait un dieu\nqui faisait ressortir le « pouvoir caché » des humains et des Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "もし　[CR2][昔/むかし]の[妖魔界/ようまかい][C]にタイムスリップできるなら\nその[神様/かみさま]の[力/ちから]で　ウォッチの[力/ちから]を[解放/かいほう]できるだろうな。",
+    "french": "Si on pouvait voyager dans le temps jusqu'au [CR2]monde des Yo-kai d'autrefois[C],\non pourrait libérer le pouvoir de la Watch grâce à ce dieu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…まあ　そいつはさすがに[無理/むり]かもしれんが。",
+    "french": "… Bon, ça, c'est sans doute impossible.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "<no_lip_sync>（あっ…！　オレたちなら[世界/せかい]のトビラで\n[過去/かこ]の[妖魔界/ようまかい]にも[行/い]けるよね…！）",
+    "french": "<no_lip_sync>(Ah… ! Nous, avec la Porte des mondes,\non peut aller dans le monde des Yo-kai du passé… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "<no_lip_sync>（あっ…！　わたしたちなら[世界/せかい]のトビラで\n[過去/かこ]の[妖魔界/ようまかい]にも[行/い]けるよね…！）",
+    "french": "<no_lip_sync>(Ah… ! Nous, avec la Porte des mondes,\non peut aller dans le monde des Yo-kai du passé… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "<no_lip_sync>（あっ…！　[私/わたし]たちなら[世界/せかい]のトビラで\n[過去/かこ]の[妖魔界/ようまかい]にも[行/い]けるわね…！）",
+    "french": "<no_lip_sync>(Ah… ! Nous, avec la Porte des mondes,\non peut aller dans le monde des Yo-kai du passé… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "<no_lip_sync>（あっ…　[僕/ぼく]たちなら[世界/せかい]のトビラで\n[過去/かこ]の[妖魔界/ようまかい]にも[行/い]ける…！）",
+    "french": "<no_lip_sync>(Ah… nous, avec la Porte des mondes,\non peut aller dans le monde des Yo-kai du passé… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "<no_lip_sync>（あっ…！　オレたちなら[世界/せかい]のトビラで\n[過去/かこ]の[妖魔界/ようまかい]にも[行/い]けるよな…！）",
+    "french": "<no_lip_sync>(Ah… ! Nous, avec la Porte des mondes,\non peut aller dans le monde des Yo-kai du passé… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "ワシが[知/し]ってるのは　これだけだ。\nあまり[力/ちから]になれなくてすまないな。",
+    "french": "C'est tout ce que je sais.\nDésolé de ne pas pouvoir vous aider davantage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ううん　すごく[助/たす]かったよ！\nありがとう　おじさん！",
+    "french": "Non, ça m'aide beaucoup !\nMerci, monsieur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ううん　すごく[助/たす]かりました！\nありがとうございます！",
+    "french": "Non, ça m'aide beaucoup !\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "いえ　すごく[助/たす]かりました。\nありがとうございます。",
+    "french": "Non, ça m'aide beaucoup.\nMerci beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　すごく[助/たす]かりました！\nありがとうございます！",
+    "french": "Mais si, ça m'aide beaucoup !\nMerci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "おっ　そりゃあよかった。\nなにか[心当/こころあ]たりがあるって[顔/かお]だな。",
+    "french": "Oh, tant mieux.\nTu as l'air d'avoir une idée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "そうだ　[神様/かみさま]は『[CR2][妖魔界/ようまかい]の[地獄/じごく][C]』が\n[気/き]に[入/い]っていて　よく[君臨/くんりん]してたらしいぞ。",
+    "french": "Ah oui, il paraît que ce dieu aimait bien\nles « [CR2]Enfers du monde des Yo-kai[C] » et y régnait souvent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[地獄/じごく]にわざわざ[行/い]く[神様/かみさま]って…　[変/か]わり[者/もの]だよな。",
+    "french": "Un dieu qui va exprès aux Enfers… c'est un drôle de type.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_8620.cfg.bin",
+        30
+      ]
+    ]
+  }
+]

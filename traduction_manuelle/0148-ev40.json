@@ -1,0 +1,1025 @@
+[
+  {
+    "source": "おう　らっしゃい！　[何/なん]にするかい？",
+    "french": "Ah, bienvenue ! Qu'est-ce que je vous sers ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　[聞/き]いてくれよ～！\n[実/じつ]は　[最近/さいきん]　[赤/あか]ん[坊/ぼう]が[生/う]まれてよ！",
+    "french": "Hé hé, écoutez-moi ça !\nFigurez-vous que je viens d'avoir un bébé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "かわいい[娘/むすめ]と　かわいい[奥/おく]さんに[囲/かこ]まれて\nもう　[毎日/まいにち]　[幸/しあわ]せモリモリよ！",
+    "french": "Entouré de ma fille adorée et de ma femme adorée,\nje déborde de bonheur tous les jours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "っつーわけで　どれでもチャーシュー１[枚/まい]サービスだ！\n[幸/しあわ]せモリモリ　おすそ[分/わ]け[一丁/いっちょう]！",
+    "french": "Alors, une tranche de chashu offerte sur tous les plats !\nUne portion de bonheur à partager, une !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ふふ　[奥様/おくさま]と[仲良/なかよ]しなんですね！",
+    "french": "Hi hi, vous vous entendez bien\navec votre femme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "おうよ！\n[中学/ちゅうがく]の[同級生/どうきゅうせい]でな　オレの[一目/ひとめ]ぼれさ。",
+    "french": "Et comment !\nOn était dans la même classe au collège. Coup de foudre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[親父/おやじ]の[仕事/しごと]で[転校/てんこう]が[決/き]まって　[手紙/てがみ]を[書/か]いたんだよ。\nでも　[渡/わた]すかどうか　ずーっと[迷/まよ]っててなぁ。",
+    "french": "Mon père a été muté, j'allais changer d'école, alors je lui ai écrit une lettre.\nMais j'ai hésité longtemps à la lui donner.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ついに　[転校前日/てんこうぜんじつ]になっちまったんだが\nそんとき　[声/こえ]かけてくれた[兄/にい]ちゃんがいてよ。",
+    "french": "C'était déjà la veille de mon départ,\nquand un garçon est venu me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "「たとえ[失敗/しっぱい]しても　[一歩/いっぽ][踏/ふ]み[出/だ]した\n[自分/じぶん]のほうが　きっと[好/す]きになれる」…ってな。",
+    "french": "« Même si tu échoues, tu t'aimeras plus\nd'avoir osé faire le premier pas. » Voilà ce qu'il m'a dit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それで…　そのお[手紙/てがみ]は[渡/わた]せたんですか？",
+    "french": "Et… vous avez pu\nlui remettre cette lettre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ああ　その[言葉/ことば]に[背中/せなか]を[押/お]されてな。",
+    "french": "Oui, ces mots m'ont donné\nle courage qu'il me fallait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "あんときの[兄/にい]ちゃんには　[感謝/かんしゃ]してるぜ。\nイケメンっつーのは　ああいうのを[言/い]うんだな！",
+    "french": "Je suis reconnaissant envers ce garçon.\nUn vrai beau gosse, c'est ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そういや　そこの…\nあんときの[兄/にい]ちゃんに　ちょっと[似/に]てるな。",
+    "french": "D'ailleurs, toi…\ntu lui ressembles un peu, à ce garçon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なんだか[縁/えん]を[感/かん]じるぜ。\nこいつぁ　サービスだ！　[食/く]っていきな！",
+    "french": "J'ai l'impression que c'est le destin.\nC'est la maison qui offre ! Mangez donc !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "おう！\nガッツリ[食/た]べて　[幸/しあわ]せモリモリになってくれよ！",
+    "french": "Ah !\nMangez bien et remplissez-vous de bonheur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[店主/てんしゅ]さん　よかったね。\nあの[手紙/てがみ]のおかげで…　まさか[結婚/けっこん]しちゃうなんて！",
+    "french": "Tant mieux pour le patron.\nGrâce à cette lettre… il s'est même marié !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>　お[手柄/てがら]じゃない！",
+    "french": "<NAME_AKINORI_8>,\nc'est grâce à toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "へっへっへ～！　だろ？",
+    "french": "Hé hé hé ! Pas vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]にありがとう　[少年/しょうねん]たち！\nなにもかも[全部/ぜんぶ]　キミたちのおかげだ！",
+    "french": "Merci infiniment, les enfants !\nTout ça, c'est grâce à vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "でもさ　[寸胴丸/ずんどうまる]。",
+    "french": "Mais tu sais,\nMarmitor…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[店主/てんしゅ]さんのために[何/なん]とかしたいっていう\nお[前/まえ]の[気持/きも]ちが　オレたちも[動/うご]かしたんだぜ。",
+    "french": "C'est ton envie d'aider le patron\nqui nous a donné envie d'agir, nous aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]のその[気持/きも]ちが\n[時間/じかん]を[超/こ]えて　あの[手紙/てがみ]を[届/とど]けたんだ！",
+    "french": "C'est ton dévouement qui a traversé le temps\npour que cette lettre arrive à destination !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>…っ！",
+    "french": "<NAME_AKINORI_8>… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "うっ　ありがとうよ！\nこれは[私/わたし]のアークだ！　[受/う]け[取/と]ってくれ！",
+    "french": "Snif, merci !\nVoici mon Sésame ! Prends-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "なーんか　<NAME_AKINORI_8>\nやけに[今回/こんかい]は　イイコト[言/い]うじゃない？",
+    "french": "Dis donc, <NAME_AKINORI_8>,\ntu dis drôlement de bonnes choses cette fois ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "へっへっへ～！\nだろ？　だろ？　だろ～～～？",
+    "french": "Hé hé hé !\nPas vrai ? Pas vrai ? Pas vraiiiii ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "うん！　<NAME_AKINORI_8>くん　すごいね！\n[店主/てんしゅ]さん　とっても[幸/しあわ]せそうだった！",
+    "french": "Oui ! <NAME_AKINORI_8>, tu es génial !\nLe patron avait l'air si heureux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "いや～　そんなことないですよ！",
+    "french": "Ah, mais non, voyons, pas du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "あっはははははははははは！",
+    "french": "Ha ha ha ha ha ha ha ha ha ha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "…アヤメちゃんに　イイトコ[見/み]せたかっただけか。",
+    "french": "… Il voulait juste se faire\nmousser devant Iris.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ふう！　ラーメンもおいしかったし\nみーんな[幸/しあわ]せモリモリで　[怪奇案件/かいきあんけん]は[解決/かいけつ]ね！",
+    "french": "Ouf ! Les ramen étaient délicieux,\ntout le monde déborde de bonheur, et l'affaire est résolue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8600.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "うーん……　ねむいなぁ…。",
+    "french": "Hmmm… J'ai sommeil…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "えっ？　あの　うすらぬらの[書/か]き[込/こ]み？\nうん　わたしが[書/か]いたよ。",
+    "french": "Hein ? Le message sur les Enquêtes ?\nOui, c'est moi qui l'ai écrit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　もしかして　ウワサの[探偵団/たんていだん]の[人/ひと]？\nうすらぬらの[事件/じけん]を　[解決/かいけつ]していってるっていう！",
+    "french": "Ah, vous êtes peut-être les fameux détectives ?\nCeux qui résolvent les affaires des Enquêtes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…[信/しん]じてもらえないかもしれないけど\nわたしの[話/はなし]　[聞/き]いてくれる？",
+    "french": "… Vous ne me croirez peut-être pas,\nmais vous voulez bien écouter mon histoire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　[CR2][夕方/ゆうがた][C]くらいだったかな。\nおけいこの[帰/かえ]りに　[香住台/かすみだい]をひとりで[歩/ある]いてたの…。",
+    "french": "Euh… C'était vers [CR2]le soir[C], je crois.\nJe rentrais de mon cours, seule, par le Sentier d'Encens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[帰/かえ]りが[遅/おそ]くなっちゃって\n[急/いそ]いで　おうちのほうに[向/む]かってたら…",
+    "french": "J'étais un peu en retard,\nalors je me dépêchais de rentrer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[突然/とつぜん]　[CR2]『[鍋人間/なべにんげん]』[C]があらわれたの！！",
+    "french": "Et soudain, un [CR2]« homme-marmite »[C] est apparu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "お[鍋/なべ]に　[手/て]とか[足/あし]みたいなのが[生/は]えてて\nウワア～ッて　わたしにぶつかってきて…。",
+    "french": "Une marmite avec des sortes de bras et de jambes,\nqui m'a foncé dessus en criant « Waaah ! »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わたし　もうだめだって[思/おも]ったんだけど\nその[人/ひと]　わたしの[顔/かお]をジーッと[見/み]て　いなくなったの。",
+    "french": "J'ai cru que c'était fini pour moi, mais il m'a\nfixé le visage avec insistance, puis il est parti.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あれからずっと　[怖/こわ]くて[怖/こわ]くて…\nあんまり　ねむれなくなっちゃって…。",
+    "french": "Depuis, j'ai tellement peur…\nque je n'arrive presque plus à dormir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はあ……　[今日/きょう]もねむいなぁ…。",
+    "french": "Haa… J'ai encore sommeil aujourd'hui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[同/おな]じ[学校/がっこう]の　マナミちゃんって[子/こ]も\n[CR2]『[鍋人間/なべにんげん]』[C]に[会/あ]ったって[言/い]ってたよ。",
+    "french": "Une fille de mon école, Maud,\na aussi croisé l'[CR2]« homme-marmite »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "たぶん　[今日/きょう]も[小学校/しょうがっこう]にいるんじゃないかな。",
+    "french": "Elle doit être à l'école primaire aujourd'hui aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　ケースケくんのお[姉/ねえ]さんのおともだち！\nどうしたんですか？",
+    "french": "Tiens, les amis de la grande sœur de Nolan !\nQu'est-ce qui se passe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はい　マナミは[私/わたし]ですけど…\nどうかしましたか？",
+    "french": "Oui, Maud, c'est moi…\nIl y a un problème ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　ケースケくんのお[姉/ねえ]さん！\nどうしたんですか？",
+    "french": "Tiens, la grande sœur de Nolan !\nQu'est-ce qui se passe ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "え？　[CR2]『[鍋人間/なべにんげん]』[C]のお[話/はなし]ですか？",
+    "french": "Hein ? C'est à propos de l'[CR2]« homme-marmite »[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっと…　ちょっと[前/まえ]に　[CR2][香住台/かすみだい][C]を\nひとりで　[歩/ある]いてたときのことなんですけど…。",
+    "french": "Euh… C'était il y a quelque temps,\nje marchais seule au [CR2]Sentier d'Encens[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[突然/とつぜん]　[目/め]の[前/まえ]に　お[鍋/なべ]に[足/あし]がついた[人/ひと]が[現/あらわ]れて\nものすごい[勢/いきお]いで　[私/わたし]の[方/ほう]に[向/む]かってきたんです。",
+    "french": "Tout à coup, un être fait d'une marmite avec des jambes est apparu devant moi,\net il a foncé vers moi à toute vitesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]　[怖/こわ]くて　その[場/ば]に[座/すわ]り[込/こ]んじゃったんですけど…\nその[人/ひと]　ジ～ッって[私/わたし]の[顔/かお]を[見/み]てきて…",
+    "french": "J'ai eu tellement peur que je me suis effondrée par terre…\nmais il s'est mis à me fixer le visage…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "しばらくしたら\nポシュンッて[消/き]えちゃったんです…。",
+    "french": "Au bout d'un moment,\nil a disparu d'un coup, pouf…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]もされなかったけど　すっごくブキミな[見/み]た[目/め]で…\nあれから　[香住台/かすみだい]に[行/い]くのが[怖/こわ]くて…。",
+    "french": "Il ne m'a rien fait, mais il avait une allure si sinistre…\nDepuis, j'ai peur d'aller au Sentier d'Encens…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "はあ…　ジンタくんみたいにカワイイ[見/み]た[目/め]だったら\nぜんぜん[大丈夫/だいじょうぶ]だったんだけどな。",
+    "french": "Haa… S'il avait été aussi mignon que Morgan'ique,\nça ne m'aurait pas dérangée du tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]よく『[鍋人間/なべにんげん]』が[出/で]たってウワサが[流/なが]れてて…\nとくに　[CR2][夕方/ゆうがた][C]に[現/あらわ]れるって[言/い]われてるみたいです。",
+    "french": "La rumeur dit qu'on voit souvent l'« homme-marmite » ces temps-ci…\nsurtout le [CR2]soir[C], paraît-il.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][夕方/ゆうがた][C]になったら\n[CR2][香住台/かすみだい][C]には[行/い]かない[方/ほう]がいいですよ！",
+    "french": "Le [CR2]soir[C], vous feriez mieux\nde ne pas aller au [CR2]Sentier d'Encens[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "はあ…　まいったな…。",
+    "french": "Haa… Quelle galère…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おっと　いけねぇ！　お[客/きゃく]さんか！\nいらっしゃい　[何/なん]にするかい？",
+    "french": "Oups, ça va pas, ça ! Un client !\nBienvenue, qu'est-ce que je vous sers ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あの～　[何/なに]か[悩/なや]んでるみたいだったけど\nどうしたんですか？",
+    "french": "Euh… Vous aviez l'air soucieux.\nQu'est-ce qui vous arrive ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お[客/きゃく]さんに[心配/しんぱい]かけちまうとは[情/なさ]けねぇな…。",
+    "french": "Inquiéter mes clients, quelle honte…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は…　ずっと[昔/むかし]に[書/か]いた[手紙/てがみ]を[見/み]つけてよ。\nオレが[中学生/ちゅうがくせい]のときだったな。",
+    "french": "En fait… J'ai retrouvé une lettre\nque j'ai écrite il y a très longtemps. J'étais au collège.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "へへ…　[柄/がら]にもないんだが\nそのとき　[好/す]きだった[女/おんな]の[子/こ]に[書/か]いた[手紙/てがみ]でな。",
+    "french": "Hé hé… Ça ne me ressemble pas, mais\nc'était une lettre pour une fille que j'aimais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "でも　[結局/けっきょく]…\n[勇気/ゆうき]が[出/で]なくて　[手紙/てがみ]は[渡/わた]せなかったんだ。",
+    "french": "Mais finalement…\nje n'ai pas eu le courage de la lui donner.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…[給食/きゅうしょく]の[時間/じかん]にさ　その[子/こ]が[食/た]べてるときの\n[本当/ほんとう]に[幸/しあわ]せそうな[笑顔/えがお]が　かわいくってな。",
+    "french": "… À la cantine, quand elle mangeait,\nson sourire si heureux était tellement mignon.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それでオレ　ラーメン[屋/や]になったんだ。\nお[客/きゃく]さんが[幸/しあわ]せそうに[食/た]べてくれる[姿/すがた]が[見/み]たくてさ。",
+    "french": "C'est pour ça que je suis devenu cuisinier de ramen.\nJe voulais voir mes clients manger avec plaisir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "その[子/こ]…　よく[家/いえ]のパン[屋/や]を[手伝/てつだ]ってたから\nこっそり[店/みせ]をのぞいたりしたもんだ。",
+    "french": "Cette fille… aidait souvent à la boulangerie familiale,\nalors j'allais jeter un œil en douce dans la boutique.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なんて[言/い]ったっけな…\n[CR2]アッカンベーカリー[C]って[名前/なまえ]だったと[思/おも]うんだけど。",
+    "french": "Comment elle s'appelait, déjà…\nJe crois que c'était la [CR2]Boulangerie La Malice[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "アッカンベーカリー…。",
+    "french": "La Boulangerie La Malice…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "っと　いけねぇ！　[長話/ながばなし]になっちまったな。\n[聞/き]いてくれてありがとよ！",
+    "french": "Oups, ça va pas, ça ! Je me suis lancé dans un long discours.\nMerci de m'avoir écouté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "いらっしゃいませ～！\n[焼/や]きたてのパンは　いかがですか～？",
+    "french": "Bienvenue !\nUn bon pain tout chaud, ça vous dit ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すみません…\nこの[写真/しゃしん]の[子/こ]を[探/さが]してるんですけど…。",
+    "french": "Excusez-moi…\nNous cherchons la fille de cette photo…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あら　[妹/いもうと]の[写真/しゃしん]ね！\nあなたたち　[同/おな]じ[学校/がっこう]の[子/こ]かしら？",
+    "french": "Oh, c'est la photo de ma petite sœur !\nVous êtes dans la même école qu'elle ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今日/きょう]はもう[遅/おそ]いから　[家/いえ]に[帰/かえ]っちゃってて…\nまた[明日/あした]　[早/はや]い[時間/じかん]に[来/き]てみてね！",
+    "french": "Il est tard, elle est déjà rentrée à la maison…\nRepassez demain, de bonne heure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　[私/わたし]はお[店番/みせばん]っと！",
+    "french": "Bon, moi, je tiens la boutique !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "いま　お[店/みせ]にかざる[花/はな]を[取/と]りにいってもらってて…\nたぶん[近所/きんじょ]のお[花屋/はなや]さんにいるわよ。",
+    "french": "Je l'ai envoyée chercher des fleurs pour décorer la boutique…\nElle doit être chez le fleuriste du quartier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は…　[私/わたし]も　[最近/さいきん]だれかに\nジッと[見/み]られてる[気/き]がして…。",
+    "french": "En fait… moi aussi, ces derniers temps,\nj'ai l'impression que quelqu'un me fixe…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんだって～！？　[許/ゆる]せん！\nアヤメさんは　オレが[守/まも]る！",
+    "french": "Quoiii ?! C'est impardonnable !\nJe protégerai Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CR]さくら[元町公園/もとまちこうえん][C]だったよな？\nさあ　[早/はや]く[行/い]こう！",
+    "french": "C'était au [CR]parc de Sakura Motomachi[C], non ?\nAllez, vite, on y va !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うう～ん　[心配/しんぱい]だ～！！\n[本当/ほんとう]に　オトリ[捜査/そうさ]やるの！？",
+    "french": "Hmmm, je m'inquièèète !!\nTu vas vraiment servir d'appât ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[不安/ふあん]はあるけど…\nみんなもいるし　[大丈夫/だいじょうぶ]だよ♪",
+    "french": "J'ai un peu peur, mais…\nvous êtes tous là, alors ça va aller ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "『[鍋人間/なべにんげん]』が[現/あらわ]れるのは\n[CR][夕方/ゆうがた][C]の[CR][香住台/かすみだい][C]だったよね！",
+    "french": "L'« homme-marmite » apparaît\nle [CR]soir[C] au [CR]Sentier d'Encens[C], c'est ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "こいつが　[鍋人間/なべにんげん]か！\nよくもアヤメさんを～っ！",
+    "french": "C'est lui, l'homme-marmite !\nComment as-tu osé t'en prendre à Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8825.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>くん…！\n[私/わたし]は　[大丈夫/だいじょうぶ]だからっ！",
+    "french": "<NAME_AKINORI_8> !\nJe vais bien, moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8825.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]にお[鍋/なべ]の[妖怪/ようかい]だったわね。\nみんな　[気/き]をつけて！",
+    "french": "C'était vraiment un Yo-kai marmite.\nFaites attention, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8825.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[香住台/かすみだい]の[霞/かすみ]ラーメンは　[昔/むかし]から\nオレもおばばも[常連/じょうれん]なんだぜ！",
+    "french": "Le Kasumi Ramen du Sentier d'Encens,\nMamie et moi, on y va depuis toujours !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　いつも[丸/まる]っこいのが\nおばあさんと[来/き]ていたな！",
+    "french": "Ah, le petit tout rond\nqui venait toujours avec sa grand-mère !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おいおい！\n[丸/まる]っこいってなんだよ！！",
+    "french": "Hé, oh !\nComment ça, « tout rond » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CR]アッカンベーカリー[C]って…\nそんなお[店/みせ]　あったよね？",
+    "french": "La [CR]Boulangerie La Malice[C]…\nil y a une boutique comme ça, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8835.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　わたしたちの[町/まち]に　[同/おな]じ\n[名前/なまえ]の　パン[屋/や]さんがあるの！",
+    "french": "Oui, dans notre ville,\nil y a une boulangerie du même nom !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8835.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ぜ～ったい　あそこだよ！\nオレたちの[時代/じだい]に[行/い]こう！",
+    "french": "C'est foooorcément là-bas !\nAllons à notre époque !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8835.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[無事/ぶじ]に[手紙/てがみ]も[渡/わた]せたみたいだし\nラーメン[屋/や]に[戻/もど]ってみましょ！",
+    "french": "On dirait que la lettre a bien été remise.\nRetournons au restaurant de ramen !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "でも　[店主/てんしゅ]さんは[本当/ほんとう]なら\n[手紙/てがみ]を[渡/わた]せずにいたんだよね？",
+    "french": "Mais normalement, le patron\nn'avait pas pu remettre sa lettre, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どうして　[自分/じぶん]で\n[手紙/てがみ]を[渡/わた]せたのかな？",
+    "french": "Comment a-t-il fini\npar la remettre lui-même ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev40_8840.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

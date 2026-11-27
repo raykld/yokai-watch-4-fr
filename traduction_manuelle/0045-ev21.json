@@ -1,0 +1,860 @@
+[
+  {
+    "source": "おぬしたち　がんばっているようじゃの！\nそろそろ　ウォッチを[強化/きょうか]しても　いい[頃/ころ]かもしれん！",
+    "french": "Vous travaillez dur, à ce que je vois !\nIl serait peut-être temps d'améliorer vos Watch !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ただ　そのことで\nちいっとばかし　おぬしたちに[相談/そうだん]があっての…。",
+    "french": "Seulement, à ce sujet,\nj'aurais un petit service à vous demander…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "じつは…　[強化/きょうか]をしようにも\nウォッチが[多/おお]すぎて　[困/こま]っておるんじゃ。",
+    "french": "En fait… je voudrais bien les améliorer,\nmais il y a beaucoup trop de Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そこでウォッチ[強化作業/きょうかさぎょう]に　[役立/やくだ]ちそうなものを\nおぬしたちで　[探/さが]してきてほしいんじゃ。",
+    "french": "Alors j'aimerais que vous me trouviez quelque chose\nqui m'aide pour ce travail d'amélioration.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[頼/たの]めるかの？",
+    "french": "Je peux compter sur vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そうねえ…\nたしかに[多/おお]いわよね　ウォッチ…。",
+    "french": "C'est vrai…\nÇa fait beaucoup de Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "この[間/あいだ]は　ノリと[気合/きあ]いで　なんとかしたが\nこれ[以上/いじょう]は　さすがのわしでも　[限界/げんかい]じゃ…。",
+    "french": "La dernière fois, je m'en suis sortie avec de l'énergie et de la volonté,\nmais là, même moi, j'arrive à mes limites…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のまま　[無理/むり]やり　がんばるとすると\nすごーく[長/なが]い[間/あいだ]　ウォッチを[預/あず]かることになるのう。",
+    "french": "Si je m'acharne comme ça,\nje vais devoir garder vos Watch très, très longtemps.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それは　さすがに[困/こま]るな…。",
+    "french": "Ça, ça nous embêterait vraiment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "うーん…\nおばばさんのためにも　[何/なん]とかできないかな？",
+    "french": "Hmm…\nOn ne peut pas faire quelque chose pour aider Mamie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふ～♪",
+    "french": "Hé hé hé ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "こんなこともあろうかと。\n[調/しら]べておきましたよ　みなさん。",
+    "french": "J'avais prévu le coup.\nJ'ai fait des recherches, tout le monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "こういうときは\n[CG2]ロボニャン[C]に[助/たす]けを　もとめてはいかがでしょう？",
+    "french": "Dans ces cas-là, pourquoi ne pas\ndemander de l'aide à [CG2]Robonyan[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "はるか[未来/みらい]からやってきた[彼/かれ]ならば\n[超未来/ちょうみらい]のテクノロジーで　[力/ちから]になってくれるでしょう。",
+    "french": "Lui qui vient d'un futur lointain\npourra nous aider avec sa technologie ultra-futuriste.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "それになんたって　ロボです。\n[機械/きかい]には　メチャつよいに[決/き]まってますとも。",
+    "french": "Et puis, c'est un robot.\nLes machines, c'est forcément son truc.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うーん…　[他/ほか]にアテもなさそうだし\nひとまず　それで[行/い]ってみようか？",
+    "french": "Hmm… On n'a pas d'autre piste,\nalors on essaie ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうね　とにかく１[回/かい]あたってみましょうか。",
+    "french": "Oui, allons toujours le voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "では　[決/き]まりですね。\n[調/しら]べましたところ…。",
+    "french": "C'est décidé, alors.\nD'après mes recherches…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ロボニャンは　<NAME_KETA_8888>くんの[時代/じだい]の\n[河川敷/かせんじき]のあたりにいるようですね。",
+    "french": "Robonyan se trouve près des berges du fleuve,\nà l'époque de <NAME_KETA_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "では　さっそく[行/い]ってみましょうか。",
+    "french": "Allons-y tout de suite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　この　[可憐/かれん]で　いたいけな\nおばばの　[相談/そうだん]を　ことわるというのか…。",
+    "french": "Je vois… Vous refusez la demande\nde cette mamie si fragile et si attendrissante…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ふーんだ！\nそんなこと[言/い]うと　わしも　スネてしまうぞい？",
+    "french": "Pfff ! Si c'est comme ça,\nmoi aussi, je vais bouder !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "オッ　オイ…！\nこいつら　[強/つよ]すぎんだろガチで…！",
+    "french": "Hé… Hé… !\nIls sont beaucoup trop forts, sérieux… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おっ　おぼえてやがれよ～！",
+    "french": "Vous allez me le payer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ようし　これでもう[悪/わる]さはしないだろ！",
+    "french": "Bien, ils ne feront plus de bêtises !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これで　おしおき[完了/かんりょう]かな？",
+    "french": "La punition est terminée, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そうね！\nじゃあ　ロボニャンのところへ[戻/もど]りましょうか！",
+    "french": "Oui !\nAlors retournons voir Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[見事/みごと]に　おしおきを[成功/せいこう]させてくれたようだな。\nきみたち　[礼/れい]を[言/い]うぞ。",
+    "french": "Vous avez parfaitement réussi la punition.\nJe vous remercie, les enfants.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "では[約束/やくそく]どおり　これを[渡/わた]そう。",
+    "french": "Comme promis, voici ce que je vous dois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これでウォッチの[強化/きょうか]も　うまくいくだろう。\nロボニャン[印/じるし]の[特注品/とくちゅうひん]だ　[安心/あんしん]して[使/つか]うがいい。",
+    "french": "Avec ça, l'amélioration de vos Watch devrait bien se passer.\nC'est une commande spéciale signée Robonyan, utilisez-la sans crainte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やったあ！\nありがとう　ロボニャン！",
+    "french": "Super !\nMerci, Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "やったね！\nありがとう　ロボニャン！",
+    "french": "Génial !\nMerci, Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　ロボニャン！\nたすかったわ！",
+    "french": "Merci, Robonyan !\nTu nous sauves !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　ロボニャン。\nたすかるよ。",
+    "french": "Merci, Robonyan.\nÇa nous aide beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "おおっ！\nありがとうな　ロボニャン！",
+    "french": "Oh !\nMerci, Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "やった！\nありがとう　ロボニャン！",
+    "french": "Super !\nMerci, Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "では　サラバだ！\nアイル・ビー・バック！",
+    "french": "Alors, adieu !\nI'll be back !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん！　はいコレ！\nロボニャンから　もらって[来/き]たよ！",
+    "french": "Mamie ! Tiens !\nRobonyan nous a donné ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふむ　どれどれ…。\nほほう　『[超便利/ちょうべんり]！[全自動作業/ぜんじどうさぎょう]キット』か。",
+    "french": "Hmm, voyons voir…\nOh, le « Kit super pratique tout automatique ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ビミョーに　[不安/ふあん]な[名前/なまえ]じゃが…\nまあ　とりあえず[使/つか]って　[試/ため]してみるかの。",
+    "french": "Le nom est un peu inquiétant…\nmais bon, essayons-le toujours.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "では　おぬしたち\nわしに　ウォッチを[預/あず]けてくれるか？",
+    "french": "Alors, les enfants,\nvous voulez bien me confier vos Watch ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "はい！　おばばさん！",
+    "french": "Oui, Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "では　[試/ため]してくるでな。\nしばし[待/ま]っておれ…。",
+    "french": "Je vais essayer.\nAttendez un peu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うーん　ホントに[大丈夫/だいじょうぶ]かな…？",
+    "french": "Hmm, ça va vraiment marcher… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]ですよ。\nなんたって　かのロボニャン[印/じるし]の[特注品/とくちゅうひん]です！",
+    "french": "Mais oui ! C'est une commande spéciale\nsignée du célèbre Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "とりあえず[待/ま]ってみよう。\nおばばさんなら　きっとやってくれるよ。",
+    "french": "Attendons.\nMamie va sûrement y arriver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あ！　おばばさん　お[帰/かえ]りなさい！\nどうでした？",
+    "french": "Ah ! Te revoilà, Mamie !\nAlors ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "スッゲー！\n[未来/みらい]の[技術/ぎじゅつ]…　マジでスッゲー！",
+    "french": "Trop fort !\nLa technologie du futur… c'est trop fort, sérieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おばば　おばば！\nなんか　[口調/くちょう]が[変/へん]になってるぞ！？",
+    "french": "Mamie, Mamie !\nTu parles bizarrement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おおっと！　すまぬ！\nわしとしたことが　[完全/かんぜん]に　[我/われ]を[忘/わす]れておったわ！",
+    "french": "Oh là ! Pardon !\nJe me suis complètement laissé emporter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "いやはや　これはホントにスゴイ！",
+    "french": "Ma foi, c'est vraiment incroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "あっという[間/ま]に\nすべてのウォッチの[強化/きょうか]が　[終/お]わってしまったわい！",
+    "french": "En un rien de temps,\ntoutes les Watch ont été améliorées !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "えっ？　まだほとんど　[時間/じかん]もたってませんよ？",
+    "french": "Hein ? Mais il ne s'est presque\npas écoulé de temps ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "いやいや　ホントなんじゃって！\nほれ！　この[通/とお]りじゃ！",
+    "french": "Si, si, c'est vrai !\nTenez ! Regardez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "こまかい[部分/ぶぶん]は　さすがにわしがやったが\n[他/ほか]は　[完全/かんぜん]カンペキにフォローしてくれたわい！",
+    "french": "Pour les petits détails, c'est moi qui m'en suis chargée,\nmais pour le reste, il m'a parfaitement aidée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "いやホント！　『[超便利/ちょうべんり]！[全自動作業/ぜんじどうさぎょう]キット』[様様/さまさま]！\nそして　ロボニャン[様様/さまさま]じゃな！",
+    "french": "Vraiment ! Vive le « Kit super pratique tout automatique » !\nEt vive Robonyan !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "ふっふっふ…\nロボニャンを[推薦/すいせん]したのは　この[私/わたくし]ですよ。",
+    "french": "Hé hé hé…\nC'est moi qui ai recommandé Robonyan.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "まさに！　この[天才妖怪執事/てんさいようかいしつじ]の　ファインプレイ！\nもっと　ホメてくれてもいいんですからね？",
+    "french": "Exactement ! Une action décisive du génial majordome Yo-kai !\nVous pouvez me féliciter davantage, vous savez ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "はいはい…　また[今度/こんど]ね。",
+    "french": "Oui, oui… Une autre fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "なーんか　[投/な]げやりじゃありません！？",
+    "french": "Ce n'est pas un peu bâclé, ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　これでウォッチの[強化完了/きょうかかんりょう]ね！",
+    "french": "En tout cas, l'amélioration des Watch est terminée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "これからは　もっともっと\nつよい[妖怪/ようかい]とも　[出会/であ]うことになるじゃろう。",
+    "french": "À partir de maintenant, vous allez rencontrer\ndes Yo-kai de plus en plus forts.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[注意一秒/ちゅういいちびょう]！　[怪我一生/けがいっしょう]じゃ！\nゆめゆめ　[油断/ゆだん]するでないぞ？",
+    "french": "Un instant d'inattention peut coûter cher !\nNe baissez jamais la garde, d'accord ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "むっ…\nきみたち　この[私/わたし]に　なんの[用/よう]だ？",
+    "french": "Hm…\nQue me voulez-vous, les enfants ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふむふむ　なるほど…\nウォッチの[強化/きょうか]のために　[力/ちから]を[貸/か]してほしいと…。",
+    "french": "Hmm, je vois…\nVous voulez que je vous aide à améliorer vos Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ならば　ちょうどいいスペシャルなマシーンがあるぞ。\nその[名/な]もズバリ！　『[超便利/ちょうべんり]！[全自動作業/ぜんじどうさぎょう]キット』だ！",
+    "french": "Dans ce cas, j'ai une machine spéciale parfaite.\nSon nom : le « Kit super pratique tout automatique » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "これを　きみたちにやってもいいが…\nひとつ　[条件/じょうけん]がある。",
+    "french": "Je peux vous le donner…\nà une condition.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[河川敷/かせんじき]の[北/きた]でさわいでいる　グレるりんたちに\n[私/わたし]に[代/か]わって　おしおきをしてほしいのだ。",
+    "french": "Je voudrais que vous punissiez à ma place\nles Loubarbare qui font du bruit au nord des berges.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "やつら　ここのところ\nず～っと　あそこに[居座/いすわ]っていてな。",
+    "french": "Ces derniers temps,\nils squattent cet endroit en permanence.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "とにもかくにも　[非常/ひじょう]にうるさいのだ。\nご[近所/きんじょ]のみなさまも[私/わたし]も　とっても[迷惑/めいわく]している。",
+    "french": "Et surtout, ils sont extrêmement bruyants.\nLe voisinage et moi en avons assez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ランク[Ｃ/シー]に[上/あ]がるための　[力試/ちからだめ]しだと[思/おも]ってくれ。\nやつらならば　ちょうどいい[相手/あいて]だろう。",
+    "french": "Considérez ça comme un test pour passer au rang C.\nCe sont des adversaires parfaits pour vous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "では　おしおきの[件/けん]　まかせたぞ。",
+    "french": "Alors, je vous confie cette punition.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "オウ　オウ　オウッ！\nなんだあ　お[前/まえ]たちは？",
+    "french": "Oh, oh, oh !\nC'est qui, vous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なに？　さわぐのを　[今/いま]すぐやめろ？\nみんな　うるさくてメーワクしてるだって？",
+    "french": "Quoi ? On doit arrêter de faire du bruit tout de suite ?\nOn dérange tout le monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ほーう…　オレたちの\nお[楽/たの]しみタイムを　[邪魔/じゃま]しようたぁ　いい[度胸/どきょう]だ！",
+    "french": "Tiens donc… Vous osez gâcher\nnotre moment de détente ? Vous avez du cran !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そこまで[言/い]うなら　いいぜぇ…？\nやめてやってもよぉ…。",
+    "french": "Puisque vous insistez, d'accord…\non veut bien arrêter…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ただし…。",
+    "french": "Mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "オレたちに　[勝/か]てたらだけどなぁ！！！",
+    "french": "Seulement si vous nous battez !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev21_6620.cfg.bin",
+        5
+      ]
+    ]
+  }
+]

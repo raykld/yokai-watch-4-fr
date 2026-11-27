@@ -1,0 +1,1113 @@
+[
+  {
+    "source": "なぁ　[聞/き]いてくれよ…。",
+    "french": "Hé, écoute-moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[最近/さいきん]　[新/あたら]しい[妖怪/ようかい]がどんどん[登場/とうじょう]してさ…。\nオレの[出番/でばん]が　[減/へ]ってきてるんだよな…。",
+    "french": "Ces derniers temps, plein de nouveaux Yo-kai arrivent…\nOn me voit de moins en moins…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]　[心配/しんぱい]しないで。\nあなたにしかできないことが　きっとあるから。",
+    "french": "Ne t'inquiète pas.\nIl y a sûrement des choses que toi seul peux faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　[優/やさ]しいっすねぇ…。\nこっちの[世界/せかい]の　ふぶき[姫/ひめ]とは　[大違/おおちが]いっす。",
+    "french": "Ah, qu'elle est gentille…\nRien à voir avec la Blizzaria de notre monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "オレ　[今日/きょう]から\n[未来/みらい]のふぶき[姫/ひめ]のファンになるぜ！",
+    "french": "À partir d'aujourd'hui,\nje suis fan de la Blizzaria du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "オレもっす！",
+    "french": "Moi aussi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うふふ！　ありがとう。",
+    "french": "Hi hi ! Merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あの[妖怪/ようかい]たちは　こっちの[世界/せかい]のふぶき[姫/ひめ]の\nファンクラブのメンバーですね。",
+    "french": "Ces Yo-kai sont membres du fan-club\nde la Blizzaria de notre monde.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "こっちの[世界/せかい]の？",
+    "french": "De notre monde ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ええ！　[未来/みらい]の[世界/せかい]にふぶき[姫/ひめ]がいるように\nこっちの[世界/せかい]にも　ふぶき[姫/ひめ]はいるのです！",
+    "french": "Oui ! De même qu'il y a une Blizzaria dans le monde du futur,\nil y a aussi une Blizzaria dans notre monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "これがまた　かわいくって\nファンも[多/おお]いんでうぃっす！",
+    "french": "Et elle est trop mignonne,\nelle a plein de fans !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "たった[今/いま]　[目/め]の[前/まえ]で\nそのファンが　うばわれているけど…。",
+    "french": "Sauf que là, sous nos yeux,\non est en train de lui voler ses fans…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]のふぶき[姫/ひめ]も「[困/こま]ってる」って[言/い]うわりに\nぜんぜん[困/こま]ってる[感/かん]じがしないね…。",
+    "french": "La Blizzaria du futur dit qu'elle a un problème,\nmais elle n'a pas du tout l'air embêtée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あっ　そうだ。",
+    "french": "Ah, j'ai une idée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]のふぶき[姫/ひめ]は　[周/まわ]りの[妖怪/ようかい]に\n[離/はな]れてほしいんだよね？",
+    "french": "La Blizzaria du futur veut que les Yo-kai\nautour d'elle la laissent tranquille, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　こっちの[世界/せかい]のふぶき[姫/ひめ]を[連/つ]れてこよう！\nファンのみんなの[目/め]が[覚/さ]めて　[離/はな]れてくれるかも！",
+    "french": "Alors amenons la Blizzaria de notre monde !\nSes fans vont peut-être revenir à la raison et la laisser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なるほど！　それはいいかも！",
+    "french": "Bonne idée ! Ça pourrait marcher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "でも　ちょっと　いやな[予感/よかん]が…。",
+    "french": "Mais j'ai un mauvais pressentiment…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "ふぶき[姫/ひめ]ファンサイトによれば　この[季節/きせつ]は\n[CG2]おおもり[山/やま][C]にいることが[多/おお]いそうですよ！",
+    "french": "D'après le site des fans de Blizzaria, à cette saison,\nelle est souvent au [CG2]Mont Sylvestre[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "ファンサイトまであるんだ…。\nもしかして　ウィスパーもふぶき[姫/ひめ]の…。",
+    "french": "Il y a même un site de fans…\nWhisper, ne me dis pas que toi aussi, tu es fan de…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　[細/こま]かいことは[気/き]にせずに\nレッツゴーでうぃす～！",
+    "french": "Allez, ne nous attardons pas sur les détails,\net en route !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "あら　みんな[楽/たの]しそうじゃない。",
+    "french": "Oh, vous avez l'air de bien vous amuser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふ　ふぶき[姫/ひめ]っ！？\nどどど　どうしてここに！？",
+    "french": "Bl… Blizzaria ?!\nQu… Qu'est-ce que tu fais là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[話/はなし]は[聞/き]いたわよ　[私/わたし]のファンをやめるとかなんとか…\nどういうことか　[説明/せつめい]してくれるかしら！？",
+    "french": "J'ai entendu dire que vous ne vouliez plus être mes fans…\nTu peux m'expliquer ce que ça veut dire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そ　それはっ！\nちょっとした[誤解/ごかい]っすよ！　ね！？",
+    "french": "C… C'est juste\nun petit malentendu ! Pas vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "メ　メラッ…！",
+    "french": "F… Feuu… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もぉーーーっ！！！",
+    "french": "Rhaaaaa !!!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ひどいよみんな！\n[他/ほか]の[妖怪/ようかい]のファンになっちゃうなんて！",
+    "french": "Vous êtes horribles !\nDevenir fans d'un autre Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]だって　みんなのこと\n[大事/だいじ]に[想/おも]ってるんだからね！",
+    "french": "Moi aussi, je tiens\nbeaucoup à vous tous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "だって　[未来/みらい]のふぶき[姫/ひめ]のほうが[優/やさ]しいから…。",
+    "french": "Mais la Blizzaria du futur est plus gentille…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なんですってぇーーーっ！？",
+    "french": "Quoiiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あらあら　そんなことないわよ～。\n[私/わたし]だって　[怒/おこ]ると[怖/こわ]いんだから。",
+    "french": "Oh là là, mais pas du tout !\nMoi aussi, je fais peur quand je me fâche.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "またまた～\nいったい　[何/なに]を[言/い]いだすっすか～！",
+    "french": "Allons, allons,\nqu'est-ce que tu racontes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ほんとよ～。\n[仕方/しかた]がないから　[見/み]せてあげるわ。",
+    "french": "C'est vrai, tu sais.\nPuisque c'est comme ça, je vais vous montrer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[我/わ]が[氷/こおり]の[息吹/いぶき]で　[永遠/えいえん]に[凍/こお]りつくがよい！",
+    "french": "Que mon souffle glacé vous gèle pour l'éternité !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "えぇぇぇーっ！？\n[変身/へんしん]したぁぁぁ！？",
+    "french": "Quoiii ?!\nElle s'est transformée ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[話/はな]し[方/かた]も[変/か]わってるーっ！\nあの[優/やさ]しいふぶき[姫/ひめ]は　どこへいったっすか！？",
+    "french": "Et elle parle différemment !\nOù est passée la gentille Blizzaria ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[来/く]る…！？\nみんな　バトルの[準備/じゅんび]よ！",
+    "french": "Elle arrive… ?!\nTout le monde, préparez-vous au combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]のふぶき[姫/ひめ]　[怒/おこ]ると　[超/ちょう]　[怖/こわ]かったです。\nやっぱりオレ　こっちのふぶき[姫/ひめ]のファンがいい…。",
+    "french": "La Blizzaria du futur fait super peur quand elle se fâche.\nFinalement, je préfère être fan de notre Blizzaria…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "メラメラァ…。",
+    "french": "Feuuuu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "わかればよろしい！",
+    "french": "À la bonne heure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "いろいろあったけど\nもとに[戻/もど]ったって[感/かん]じだね。",
+    "french": "Il s'en est passé, des choses,\nmais tout est revenu comme avant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あらあら　[私/わたし]　フラれちゃったみたい。",
+    "french": "Oh là là, on dirait que je me suis fait plaquer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　こういう[展開/てんかい]になるように\nわざと[怒/おこ]ったフリをしたの？",
+    "french": "Tu as fait semblant de te fâcher exprès,\npour que ça se termine comme ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "さぁ　なんのことかしら　うふふっ…。",
+    "french": "Qui sait… Hi hi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ごめんなさい　みんなが\nあなたに[迷惑/めいわく]をかけちゃったみたい。",
+    "french": "Désolée, mes fans\nt'ont causé des ennuis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "いいのよ…　おかげさまで\nとっても　おもしろい[体験/たいけん]ができたしね。",
+    "french": "Ce n'est rien… Grâce à eux,\nj'ai vécu une expérience très amusante.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なるほど　これからの[時代/じだい]は\nこういうのがいいのね。",
+    "french": "Je vois, à l'avenir,\nc'est ce style-là qui plaît.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "カワイイ[系/けい]よりキレイ[系/けい]で　おしとやかな[感/かん]じにして\nちょっと[背/せ]も[伸/の]ばそうかしら…。",
+    "french": "Moins mignonne, plus élégante, plus distinguée…\net je pourrais grandir un peu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[何/なん]の[話/はなし]をしているの？",
+    "french": "De quoi tu parles ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ううん　こっちの[話/はなし]！　うふふっ！",
+    "french": "Non, rien, je parlais toute seule ! Hi hi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あら　あなた　[私/わたし]のことが[見/み]えるのね。",
+    "french": "Oh, tu arrives à me voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[名前/なまえ]は　[CG2]ふぶき[姫/ひめ][C]。\n[未来/みらい]の[世界/せかい]からやってきた[妖怪/ようかい]よ。",
+    "french": "Je m'appelle [CG2]Blizzaria[C].\nJe suis un Yo-kai venu du monde du futur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[街/まち]に[不思議/ふしぎ]なトビラが[現/あらわ]れて\n[調査/ちょうさ]のために[中/なか]へ[入/はい]ったら　ここへたどりついたの。",
+    "french": "Une porte mystérieuse est apparue en ville,\nje suis entrée pour enquêter et je suis arrivée ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そしたら　いきなり\nこの[妖怪/ようかい]たちに[囲/かこ]まれちゃってね…。",
+    "french": "Et là, d'un coup,\nces Yo-kai m'ont encerclée…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なかなか[離/はな]してくれなくて　[元/もと]の[世界/せかい]に[戻/もど]れないの。\nあなたたち　どうにかできないかしら？",
+    "french": "Ils ne me lâchent pas, je ne peux pas retourner dans mon monde.\nVous ne pourriez pas faire quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あら　そう…。\n[困/こま]ったわね～。",
+    "french": "Ah bon…\nC'est embêtant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　こんなところで　[何/なに]やってるの？",
+    "french": "Dis, qu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　こんなところで　[何/なに]やってんだ？",
+    "french": "Hé, qu'est-ce que tu fais ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あんまり[暑/あつ]いから　[涼/すず]みに[来/き]てるんだ。\nなんか　この[辺/へん]だけ　とっても[涼/すず]しいんだよね！",
+    "french": "Il fait tellement chaud que je viens me rafraîchir.\nIl fait super frais, juste par ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]われてみれば　たしかに…。",
+    "french": "Maintenant que tu le dis, c'est vrai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　このあたりに\n[CG2]ふぶき[姫/ひめ][C]がいるのかも…　サーチしてみよう！",
+    "french": "Peut-être que [CG2]Blizzaria[C] est dans le coin…\nFaisons une recherche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もしかしたら　このあたりに\n[CG2]ふぶき[姫/ひめ][C]がいるのかも…　サーチしてみるか！",
+    "french": "Peut-être que [CG2]Blizzaria[C] est dans le coin…\nOn fait une recherche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた　ふぶき[姫/ひめ]だ！　さがしたよ！",
+    "french": "Trouvée, c'est Blizzaria ! On t'a cherchée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた　ふぶき[姫/ひめ]だ…　さがしたよ。",
+    "french": "Trouvée, c'est Blizzaria… On t'a cherchée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた　ふぶき[姫/ひめ]だ！　さがしたぜ！",
+    "french": "Trouvée, c'est Blizzaria ! On t'a cherchée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あらっ　[私/わたし]の[新/あたら]しいファンクラブ[会員/かいいん]かしら？\nごめんなさい　[今日/きょう]は　プライベートなの。",
+    "french": "Oh, un nouveau membre de mon fan-club ?\nDésolée, aujourd'hui, c'est privé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "いや　そうじゃなくて…。\n[実/じつ]は　ふぶき[姫/ひめ]にお[願/ねが]いがあるんだけど…。",
+    "french": "Non, ce n'est pas ça…\nEn fait, on a un service à te demander…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ええと　そうじゃなくて…。\n[実/じつ]は　ふぶき[姫/ひめ]にお[願/ねが]いがあるんだけど…。",
+    "french": "Euh, non, ce n'est pas ça…\nEn fait, on a un service à te demander…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ふぶき[姫/ひめ]のファンのみんなが\n[別/べつ]の[妖怪/ようかい]の　ファンになっちゃったみたいで…。",
+    "french": "Tes fans sont devenus\nfans d'un autre Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "その[妖怪/ようかい]が　[困/こま]っているみたいなんだ！\n[助/たす]けてあげられないかな？",
+    "french": "Et ce Yo-kai a des ennuis !\nTu ne pourrais pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "その[妖怪/ようかい]が　[困/こま]っているみたいなの！\n[助/たす]けてあげられないかな？",
+    "french": "Et ce Yo-kai a des ennuis !\nTu ne pourrais pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "その[妖怪/ようかい]が　[困/こま]っているみたいなんだ。\n[助/たす]けてあげられないかな？",
+    "french": "Et ce Yo-kai a des ennuis.\nTu ne pourrais pas l'aider ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…なんですって？",
+    "french": "… Qu'est-ce que tu dis ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あぁそう　[別/べつ]の[妖怪/ようかい]のファンに。\nふ～ん　そうなんだ～。",
+    "french": "Ah, je vois, fans d'un autre Yo-kai.\nHmm, tiens donc.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "いつもは　「あなたに[一生/いっしょう]ついていきます！」とか\n[言/い]ってるくせに　そんなに[簡単/かんたん]に[寝返/ねがえ]るんだ～。",
+    "french": "D'habitude, ils me disent « Je te suivrai toute ma vie ! »,\net ils changent de camp aussi facilement.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "（あれ　なんだか[様子/ようす]が…）",
+    "french": "(Hein, on dirait qu'elle…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[教/おし]えてくれてありがとう。\nあとは　[私/わたし]にまかせておいて…。",
+    "french": "Merci de m'avoir prévenue.\nLaisse-moi m'occuper du reste…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うふふっ…　ふふっ…。\nふふふふふっ…！",
+    "french": "Hi hi… Hi hi…\nHi hi hi hi hi… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "（[言/い]ってはいけないことを　[言/い]ってしまったかも…）",
+    "french": "(J'ai peut-être dit ce qu'il ne fallait pas…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "（こうなると　グレるりんたちが[心配/しんぱい]だな…\n[CR2][一度/いちど][戻/もど]って　[様子/ようす]を[見/み]に[行/い]こう…[C]）",
+    "french": "(Maintenant, je m'inquiète pour les Loubarbare…\n[CR2]Retournons voir comment ça se passe…[C])",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "（こうなると　グレるりんたちが[心配/しんぱい]だよ…\n[CR2][一度/いちど][戻/もど]って　[様子/ようす]を[見/み]に[行/い]こう…[C]）",
+    "french": "(Maintenant, je m'inquiète pour les Loubarbare…\n[CR2]Retournons voir comment ça se passe…[C])",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0630.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "あの～　[未来/みらい]のふぶき[姫/ひめ]も[困/こま]ってるみたいだし\nそのへんにしてあげたらどうかな？",
+    "french": "Euh, la Blizzaria du futur a l'air embêtée,\nvous ne voudriez pas arrêter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええと　[未来/みらい]のふぶき[姫/ひめ]も[困/こま]ってるみたいだし\nそのへんにしてあげたほうが　いいんじゃないかな？",
+    "french": "Euh, la Blizzaria du futur a l'air embêtée,\nvous devriez peut-être arrêter, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[未来/みらい]のふぶき[姫/ひめ]も[困/こま]ってるみたいだし\nそのへんにしといてあげたら？",
+    "french": "Dites, la Blizzaria du futur a l'air embêtée,\nvous pourriez arrêter, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あの…　[未来/みらい]のふぶき[姫/ひめ]も[困/こま]ってるみたいだし\nそのへんにしてあげたらどうかな？",
+    "french": "Euh… la Blizzaria du futur a l'air embêtée,\nvous ne voudriez pas arrêter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なぁ　[未来/みらい]のふぶき[姫/ひめ]も[困/こま]ってるみたいだし\nそのへんにしといてやったらどうだ？",
+    "french": "Hé, la Blizzaria du futur a l'air embêtée,\nvous pourriez la laisser tranquille, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[未来/みらい]のふぶき[姫/ひめ]も[困/こま]ってるみたいだし\nそのへんにしてあげたらどうかな？",
+    "french": "Dites, la Blizzaria du futur a l'air embêtée,\nvous ne voudriez pas arrêter ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "やだね！　オレ　[今日/きょう]から\nこっちのふぶき[姫/ひめ]のファンになるから！",
+    "french": "Pas question ! À partir d'aujourd'hui,\nje suis fan de cette Blizzaria !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[前/まえ]の　ふぶき[姫/ひめ]のことなんて\n[知/し]ったことじゃねーぜ！",
+    "french": "L'ancienne Blizzaria,\nje m'en fiche !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]いことは[言/い]わないから\nいますぐ　その[言葉/ことば]を[取/と]り[消/け]した[方/ほう]が…！",
+    "french": "Crois-moi,\nretire ce que tu viens de dire tout de suite…!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]いことは[言/い]わないから\nいますぐ　その[言葉/ことば]を[取/と]り[消/け]した[方/ほう]がいい…。",
+    "french": "Crois-moi,\ntu ferais mieux de retirer ce que tu viens de dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[悪/わる]いことは[言/い]わないから\nいますぐ　その[言葉/ことば]を[取/と]り[消/け]したほうがいいぞ…！",
+    "french": "Crois-moi,\ntu ferais mieux de retirer ça tout de suite… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "な　なんだよ　その[悲/かな]しそうな[目/め]は！？\nオレのことは　[放/ほう]っておいてくれよ！",
+    "french": "Qu… Qu'est-ce que c'est que ce regard triste ?!\nLaisse-moi tranquille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0640.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "さっきの[妖怪/ようかい]\n[優/やさ]しそうだったね。",
+    "french": "Le Yo-kai de tout à l'heure\navait l'air gentil.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "オレも　[悩/なや]み[相談/そうだん]とか\nしてみようかなぁ。",
+    "french": "Moi aussi, je pourrais peut-être\nlui confier mes soucis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[悩/なや]みがないことが\n[悩/なや]みとか？",
+    "french": "Ton souci, c'est\nde ne pas avoir de soucis ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おっ　よくわかったな！\n…って　ほっといてくれよ！",
+    "french": "Oh, bien vu !\n… Hé, laisse-moi tranquille !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0810.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なんだか[急/きゅう]に[涼/すず]しくなったね。\nこれが　ふぶき[姫/ひめ]の[力/ちから]…！",
+    "french": "Il fait soudain plus frais.\nC'est le pouvoir de Blizzaria… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たぶん　この[涼/すず]しさは\nふぶき[姫/ひめ]の[力/ちから]というより…。",
+    "french": "Je crois que cette fraîcheur\nvient moins du pouvoir de Blizzaria que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　[元/もと]の[場所/ばしょ]に\n[戻/もど]ってみよう…。",
+    "french": "En tout cas,\nretournons là-bas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_0820.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

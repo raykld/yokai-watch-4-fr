@@ -1,0 +1,1080 @@
+[
+  {
+    "source": "[久/ひさ]しいな　[妖怪探偵団/ようかいたんていだん]。\nその[節/せつ]では　[世話/せわ]になった。",
+    "french": "Cela faisait longtemps, détectives Yo-kai.\nMerci encore pour votre aide.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]の[件/けん]も[解決/かいけつ]し　[妖魔界/ようまかい]に[平穏/へいおん]が[戻/もど]った。\nお[前/まえ]たち　[伝説/でんせつ]のウォッチ[使/つか]いのおかげだ。",
+    "french": "L'affaire Mavrilyos est réglée, la paix est revenue dans le monde des Yo-kai.\nC'est grâce à vous, porteurs de Watch légendaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "いえいえ…　なんてことありませんよ。",
+    "french": "Non, non… Ce n'était rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うわぁ　<NAME_AKINORI_8>\nなんか　カッコつけてる～！",
+    "french": "Waouh, <NAME_AKINORI_8>,\nil fait son beau !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "う　うるせーやいっ！",
+    "french": "L… La ferme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…お[前/まえ]たちに　[大事/だいじ]な[話/はなし]があるんだ。",
+    "french": "… J'ai quelque chose d'important à vous dire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ど…　どんなお[話/はなし]なんでしょう。\nまさか　また[何/なに]か　[悪/わる]い[妖怪/ようかい]が？",
+    "french": "Q… Qu'est-ce que c'est ?\nNe me dites pas qu'il y a encore un méchant Yo-kai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うむ　[話/はなし]というのはだな…。",
+    "french": "Hmm, voici de quoi il s'agit…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちに\n[褒美/ほうび]を[与/あた]えたいと[思/おも]っているのだ。",
+    "french": "Je voudrais\nvous récompenser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[本来/ほんらい]であれば　[妖魔界/ようまかい]での[高/たか]い[地位/ちい]をあたえるなど\nいろいろな[計/はか]らいができるのだが…。",
+    "french": "Normalement, je pourrais vous accorder un haut rang\ndans le monde des Yo-kai, ou d'autres faveurs…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちは　[人間界/にんげんかい]に[生/い]きる[者/もの]だ。\nそういったものは[不要/ふよう]であろうな。",
+    "french": "Mais vous vivez dans le monde des humains.\nCe genre de chose ne vous servirait à rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "だが　[欲/ほ]しい[物/もの]を[用意/ようい]することならばできる。\nなにかあれば[言/い]ってほしい。",
+    "french": "En revanche, je peux vous offrir ce que vous voulez.\nSi vous avez une envie, dites-le.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "さっすが　カイラ[様/さま]ですねぇ～！\nワタクシは　[新型/しんがた]の[妖怪/ようかい]パッドと……。",
+    "french": "C'est bien le roi Ananta !\nMoi, je voudrais un nouveau Yo-kai Pad et…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっとウィスパー！",
+    "french": "Hé, Whisper !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[気持/きも]ちは　うれしいですけど…\n[私/わたし]は　[受/う]け[取/と]れません！",
+    "french": "Je suis touchée, mais…\nje ne peux pas accepter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]も　<NAME_NATSUME_8>と[同/おな]じ[考/かんが]えです。",
+    "french": "Je pense comme <NAME_NATSUME_8>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "そうですよ！　『[妖怪探偵団/ようかいたんていだん]』として\n[当然/とうぜん]のことをしただけですから！",
+    "french": "C'est vrai ! On n'a fait que notre devoir\nde « détectives Yo-kai » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "オレたち　お[礼/れい]が[目当/めあ]てで\n[戦/たたか]ったわけじゃないからね。",
+    "french": "On ne s'est pas battus\npour une récompense.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[気持/きも]ちだけ　[受/う]け[取/と]っておきます！",
+    "french": "On accepte seulement l'intention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そっ　そうそう！\n（お[礼/れい]　ちょっとほしかったかも…！）",
+    "french": "O… Oui, voilà !\n(J'aurais bien aimé une petite récompense…!)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちはそう[言/い]うだろうと　[予想/よそう]はしていた…\nしかし[大王/だいおう]として　[礼/れい]をしないわけにもいかん。",
+    "french": "Je me doutais que vous diriez cela…\nMais en tant que grand roi, je ne peux pas ne pas vous remercier.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "そこでだ！",
+    "french": "Alors !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちの[妖怪/ようかい]ウォッチ…\nランク[Ｓ/エス]にするという[礼/れい]ならどうだ？",
+    "french": "Que diriez-vous de faire passer\nvos Yo-kai Watch au rang S ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちのウォッチランクは\n[見/み]たところ[Ａ/エー]のようだしな。",
+    "french": "À ce que je vois,\nvos Watch sont au rang A.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチの　ランクアップは\n[妖怪探偵団/ようかいたんていだん]の[活動/かつどう]にも[大/おお]いに[役立/やくだ]つだろう。",
+    "french": "Passer vos Yo-kai Watch au rang supérieur\nservira beaucoup aux activités des détectives Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ただし[形式/けいしき]として　[試練/しれん]は[受/う]けてもらうぞ。\nどうだ　やってみるか？",
+    "french": "Mais pour la forme, il faudra passer une épreuve.\nAlors, voulez-vous essayer ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "そういうことなら　[受/う]けるしかないっしょ！\nだよな　みんな！？",
+    "french": "Si c'est ça, on ne peut que dire oui !\nHein, tout le monde ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[決/き]まりだな。",
+    "french": "C'est décidé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "それでは　ランク[Ｓ/エス]の[試練/しれん]をおこなう[場所/ばしょ]は\n[CR2][霊剣林/れいけんりん][C]としよう。",
+    "french": "L'épreuve du rang S\naura lieu dans la [CR2]forêt Raphiakko[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[先/さき]に[行/い]っておいてくれ。\nこちらも　[準備/じゅんび]があるのでな。",
+    "french": "Allez-y devant.\nJ'ai des préparatifs à faire.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[待/ま]ってください！\nカイラ[様/さま]からの[試練/しれん]って　[心/こころ]の[準備/じゅんび]がいるので…！",
+    "french": "Attendez !\nUne épreuve du roi Ananta, ça demande de se préparer mentalement… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "む…？　そうか。\nそれならば　またいつでも[声/こえ]をかけてくれ。",
+    "french": "Hm… ? Je vois.\nAlors, revenez me parler quand vous voudrez.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4100.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "つ　[強/つよ]かった～…！",
+    "french": "Ils… Ils étaient forts… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばばの[試練/しれん]より　チョ～[大変/たいへん]だったな…。\nでも　これで　ウォッチがランク[Ｓ/エス]になるぞ！",
+    "french": "Bien plus dur que l'épreuve de Mamie…\nMais comme ça, la Watch va passer au rang S !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ミッション　コンプリート…！",
+    "french": "Mission accomplie… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おまえたち　なかなかやるな！",
+    "french": "Vous êtes plutôt forts, vous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "だが　これで[終/お]わりでは　ないぞ！",
+    "french": "Mais ce n'est pas fini !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]！？",
+    "french": "Roi Ananta ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[風神/ふうじん]と[雷神/らいじん]に[勝利/しょうり]したということは…\nウォーミングアップは　[済/す]んだようだな？",
+    "french": "Si vous avez battu Ventonile et Élecrick…\nl'échauffement est terminé, on dirait ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ウォーミングアップって　もしかして…！",
+    "french": "L'échauffement ? Ne me dites pas que… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "まさか…　ランク[Ｓ/エス]の[試練/しれん]は\nまだ[終/お]わってないってこと？",
+    "french": "Ne me dites pas… que l'épreuve du rang S\nn'est pas encore terminée ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "そこから[間違/まちが]えているぞ。　\n[試練/しれん]は　[始/はじ]まってすらいない！",
+    "french": "Tu te trompes dès le départ.\nL'épreuve n'a même pas commencé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　まさか…\n[本当/ほんとう]のランク[Ｓ/エス]の[試練/しれん]の[相手/あいて]は…！",
+    "french": "Alors… le véritable adversaire\nde l'épreuve du rang S, c'est… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[無論/むろん]！　この[私/わたし]だ！",
+    "french": "Évidemment ! C'est moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "え…　ええ～っ！！？\nカイラ[様/さま]が[相手/あいて]～～！？",
+    "french": "Q… Quoiii ?!!\nLe roi Ananta est notre adversaire ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "では　[試練/しれん]をはじめたくなったら\n[私/わたし]に[声/こえ]をかけるがいい。",
+    "french": "Alors, quand vous voudrez commencer l'épreuve,\nvenez me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "フフフッ…。",
+    "french": "Hé hé hé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "フハハハ！　いい[戦/たたか]いだった！",
+    "french": "Hahaha ! Beau combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]…　\nあれだけ[戦/たたか]ったあとなのに　もう[元気/げんき]じゃん…！",
+    "french": "Roi Ananta…\nAprès un tel combat, vous êtes déjà en forme… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あの　ウォッチランクの[試練/しれん]の[結果/けっか]って…？",
+    "french": "Euh, et le résultat de l'épreuve du rang… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]うまでもないだろう。\n[合格/ごうかく]だ！",
+    "french": "Inutile de le préciser.\nVous l'avez réussie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "よかったぁ～！",
+    "french": "Ouf !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちも\n[試練/しれん]に[付/つ]き[合/あ]ってくれて　ありがとう。",
+    "french": "Merci à vous aussi\nde m'avoir aidé pour l'épreuve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんてことはない！",
+    "french": "Ce n'était rien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おやすいごよう！",
+    "french": "Avec plaisir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "では　[妖怪/ようかい]ウォッチの\nランクアップに　とりかかろう。",
+    "french": "Bien, attaquons-nous\nau passage de rang de vos Yo-kai Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[作業/さぎょう]のために　[閻魔宮殿/えんまきゅうでん]に[戻/もど]る[必要/ひつよう]がある。\n[私/わたし]たちは　[先/さき]に[行/い]っているぞ。",
+    "french": "Pour le travail, je dois retourner au palais d'Enma.\nNous partons devant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "カイラさまを　おまたせするなよ！",
+    "french": "Ne faites pas attendre le roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "すみやかに　[来/こ]い！",
+    "french": "Venez vite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "はぁ～…　すっごい[試練/しれん]だったな…。",
+    "french": "Haaa… Quelle épreuve…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[豪華/ごうか]な[試練/しれん]だったね。",
+    "french": "Une épreuve de luxe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ[閻魔宮殿/えんまきゅうでん]に　もどろっか！",
+    "french": "Bon, retournons au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4300.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[戻/もど]ってきたな。\nそれでは　さっそく[作業/さぎょう]にとりかかろう。",
+    "french": "Vous voilà.\nMettons-nous au travail tout de suite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチを　こちらに！",
+    "french": "Les Watch, par ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "たしかに　あずかったぞ！",
+    "french": "Bien reçu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[改良/かいりょう]はすぐに[済/す]む。\nそこで　しばらく[待/ま]っていてくれ。",
+    "french": "L'amélioration sera vite faite.\nAttendez un moment ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "はい！\nよろしくお[願/ねが]いします　カイラ[様/さま]！",
+    "french": "Oui !\nOn compte sur vous, Roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]たせたな　お[前/まえ]たち。\nさあ　[受/う]け[取/と]ってくれ。",
+    "french": "Merci de votre patience.\nTenez, prenez-les.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "やったぁ～！　ついに…\nついに　ランク[Ｓ/エス]になったんだ～！",
+    "french": "Ouais ! Enfin…\nOn est enfin au rang S !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんか　[達成感/たっせいかん]あるな！",
+    "french": "On a vraiment l'impression d'avoir accompli quelque chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]と[戦/たたか]ったから　なおさらじゃない？\n[感動/かんどう]も　ひとしおってやつ！",
+    "french": "Encore plus parce qu'on a affronté le roi Ananta, non ?\nL'émotion est d'autant plus forte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]　とっても[強/つよ]かったもんね…。",
+    "french": "Le roi Ananta était vraiment très fort…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[勝/か]てなかったら　どうしようかと[思/おも]ったー！",
+    "french": "J'ai eu peur qu'on ne gagne pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちなら　[試練/しれん]を[達成/たっせい]できると\n[確信/かくしん]していたぞ。",
+    "french": "J'étais certain que vous\nréussiriez l'épreuve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "それに　[先/さき]の[戦/たたか]いは\n[私/わたし]も　[楽/たの]しませてもらったしな。",
+    "french": "Et puis ce combat\nm'a beaucoup amusé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "（やっぱり[息抜/いきぬ]きだったんだ…）",
+    "french": "(C'était donc bien pour se détendre…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たち　[妖怪探偵団/ようかいたんてい]の[活躍/かつやく]\nこれからも　[期待/きたい]しているぞ。",
+    "french": "Détectives Yo-kai, je compte sur vos exploits\nà l'avenir aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "はい！　がんばります！　",
+    "french": "Oui ! On va faire de notre mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "また　[手合/てあ]わせする[機会/きかい]があれば\n[次/つぎ]は　[全力/ぜんりょく]で[戦/たたか]ってみたいものだな。",
+    "french": "Si l'occasion de nous mesurer se représente,\nj'aimerais me battre à pleine puissance.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あ　あれで[全力/ぜんりょく]じゃなかったの～っ！？",
+    "french": "Qu… Ce n'était pas votre pleine puissance ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]は　どんだけ[強/つよ]いんだ…！？",
+    "french": "Il est fort à quel point, en vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "やっと　きたか！",
+    "french": "Enfin, vous voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おまえたちの[強/つよ]さ　\nわれらに　ショウメイするのだ！",
+    "french": "Prouvez-nous\nvotre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[戦/たたか]うじゅんびは　できているな？<SEL0001/0/1>",
+    "french": "Vous êtes prêts à vous battre ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あい　わかった！\nでは　[戦/たたか]うとしよう！",
+    "french": "Entendu !\nAlors, battons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "われら[風神/ふうじん]　[雷神/らいじん]…\nいざ　まいる！！",
+    "french": "Nous, Ventonile et Élecrick…\nen garde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "むっ　[戦/たたか]わぬのか…\nわれらは　じゅんびバッチリなのに…！",
+    "french": "Hmm, vous ne vous battez pas…\nNous qui sommes fin prêts… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "カクゴができてから　\nまた　くるがよい！",
+    "french": "Quand vous serez décidés,\nrevenez !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]を[開始/かいし]しても　よいのだな？<SEL0001/0/1>",
+    "french": "Je peux commencer l'épreuve ?<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よし　では[始/はじ]めるとしよう。",
+    "french": "Bien, commençons.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちが　ランク[Ｓ/エス]にふさわしいか…\nその[力/ちから]　[私/わたし]にみせるがいい！",
+    "french": "Êtes-vous dignes du rang S…\nmontrez-moi votre force !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そうか…　[慎重派/しんちょうは]だな。\n[準備/じゅんび]がととのったら　[声/こえ]をかけてくれ。",
+    "french": "Je vois… Vous êtes prudents.\nQuand vous serez prêts, venez me parler.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]が　ウォッチの\nランクアップしてくれるんだ！",
+    "french": "C'est le roi Ananta qui va faire\npasser nos Watch au rang supérieur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[機械/きかい]いじり　できるのかな。\nなんか[意外/いがい]だね…。",
+    "french": "Il sait bricoler les machines ?\nC'est surprenant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[機械/きかい]いじりなら\nおばばも　やってたからなぁ。",
+    "french": "Mamie aussi\nbricole bien les machines.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]さ…　[戦/たたか]ってるとき\nなんか　[楽/たの]しそうだったよね？",
+    "french": "Le roi Ananta… pendant le combat,\nil avait l'air de s'amuser, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[言/い]われてみれば\n[生/い]き[生/い]きしてたような…。",
+    "french": "Maintenant que tu le dis,\nil avait l'air plein d'entrain…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]　[忙/いそが]しいみたいだし\n[息抜/いきぬ]きしたかったのかもね。",
+    "french": "Le roi Ananta a l'air très occupé,\nil voulait peut-être se changer les idées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev24_4820.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

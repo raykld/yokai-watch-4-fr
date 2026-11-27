@@ -1,0 +1,684 @@
+[
+  {
+    "source": "[妖魔界/ようまかい]のみんなのためにも\nはやく　[力/ちから]を[手/て]に[入/い]れなきゃ！",
+    "french": "Pour tous ceux du monde des Yo-kai,\nil faut vite obtenir ce pouvoir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええ！　[私/わたくし]たちで　[妖魔界/ようまかい]を\n[守/まも]りに[行/い]きましょう！！",
+    "french": "Oui ! Allons protéger\nle monde des Yo-kai !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みなさん　まだお[休/やす]みには\nなっていないようですねぇ。",
+    "french": "On dirait que personne\nn'est encore couché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ホントだ…。\nみんな　[何/なに]してるのかな？",
+    "french": "C'est vrai…\nQu'est-ce qu'ils font tous ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "みなさんも　[眠/ねむ]れなくって\n[起/お]きてたんですねぇ…。",
+    "french": "Les autres non plus\nn'arrivaient pas à dormir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん　そうみたい。\nなんか　[安心/あんしん]しちゃったな。",
+    "french": "Oui, on dirait.\nÇa m'a un peu rassuré.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたくし]たちも　そろそろ[寝/ね]ましょ！\nおばばさんが　[待/ま]ってますよ。",
+    "french": "Allons nous coucher, nous aussi !\nLa grand-mère vous attend.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]は　ぜったいに[空亡/そらなき]に\n[渡/わた]したりしない！！",
+    "french": "On ne laissera jamais\nle monde des Yo-kai à Mavrilyos !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　オレたちの[底力/そこぢから]\n[空亡/そらなき]に[見/み]せつけてやろうぜ！！",
+    "french": "Ouais ! Montrons à Mavrilyos\nde quoi on est capables !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]…！　[妖魔界/ようまかい]を…\nみんなを　[返/かえ]してもらうわよ！",
+    "french": "Mavrilyos… ! Rends-nous le monde des Yo-kai…\net tous nos amis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか][様/さま]…　[何/なに]があろうと\n[我/われ]らが　[必/かなら]ずお[守/まも]りします！！",
+    "french": "Dame Kaïa… Quoi qu'il arrive,\nnous vous protégerons !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]のなに…？\nなんか　[変/へん]な[感/かん]じだったね…。",
+    "french": "C'était quoi, ça… ?\nC'était bizarre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ビビってるヒマなんてないぞ！\nどんどん[行/い]こうぜ！！",
+    "french": "On n'a pas le temps d'avoir peur !\nAvançons !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔宮殿/えんまきゅうでん]って　こんなに\n[長/なが]い[道/みち]　あったっけ…？",
+    "french": "Le palais d'Enma avait\nun couloir aussi long… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たしかに…。\n[前/まえ]は　もっと[短/みじか]かったかも…。",
+    "french": "C'est vrai…\nAvant, il était plus court, je crois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はぁ　はぁ…　この[広/ひろ]さ…\nさすがに　おかしくないか！？",
+    "french": "Haaa, haaa… Un endroit aussi grand…\nC'est pas normal, si ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうしても　[私/わたし]たちを\n[先/さき]に[進/すす]ませたくないのね…！",
+    "french": "Il ne veut absolument pas\nnous laisser avancer… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[回廊/かいろう]の[謎/なぞ]を[解/と]かない[限/かぎ]り…\n[閻魔宮殿/えんまきゅうでん]の[奥/おく]には　[進/すす]めない！",
+    "french": "Tant qu'on n'aura pas percé le mystère de ce couloir…\non ne pourra pas aller au fond du palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どっかに　[抜/ぬ]け[出/だ]す[手/て]がかりが\nあるはずだ…　さがそうぜ！！",
+    "french": "Il doit y avoir un indice pour en sortir\nquelque part… Cherchons !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんと！　[妖気汚染/ようきおせん]に\n[CR][真魔妖怪/しんまようかい][C]がひそんでいるとは！",
+    "french": "Incroyable ! Un [CR]Yo-kai Milyos[C] se cache\ndans l'énergie Yo-kai polluée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7950.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "この[妖気/ようき]…　ヤツの[結界/けっかい]と\nなにか[関係/かんけい]がありそうだな…！",
+    "french": "Cette énergie… semble avoir un lien\navec sa barrière… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_7950.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]の[音/おと]…　さっきの[扉/とびら]のほうから\n[聞/き]こえてきたみたいだ！",
+    "french": "Ce bruit… il venait\nde la porte de tout à l'heure !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうやら[CR][真魔妖怪/しんまようかい][C]が　あの[結界/けっかい]の\n[CR]『[力/ちから]の[源/みなもと]』[C]ってことらしいな。",
+    "french": "On dirait que le [CR]Yo-kai Milyos[C] est la\n[CR]« source de pouvoir »[C] de la barrière.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "よーし！\n[扉/とびら]のほうに　[行/い]ってみよう！",
+    "french": "Bon !\nAllons voir du côté de la porte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8000.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうやら　この[妖怪/ようかい]も\n[空亡/そらなき]に[操/あやつ]られているようだな…。",
+    "french": "On dirait que ce Yo-kai aussi\nest manipulé par Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みんなを[助/たす]けるためにも\nはやくこの[結界/けっかい]を[抜/ぬ]けなくちゃ！",
+    "french": "Pour sauver tout le monde,\nil faut vite franchir cette barrière !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8050.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　[CR][真魔妖怪/しんまようかい]を[倒/たお]して[C]\n[空亡/そらなき]の[結界/けっかい]を[破/やぶ]るぞ！！",
+    "french": "Oui… [CR]Battons les Yo-kai Milyos[C]\net brisons la barrière de Mavrilyos !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8050.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "また　[音/おと]が[聞/き]こえたよ！\n[行/い]ってみよう　みんな！",
+    "french": "Encore un bruit !\nAllons voir, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[手/て]ごたえアリだな！\nどんどん[進/すす]もうぜ！！",
+    "french": "Ouais, ça marche !\nOn continue !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれ…　[真魔妖怪/しんまようかい]を[倒/たお]したのに\nなんにも[起/お]きないよ…？",
+    "french": "Hein… On a battu le Yo-kai Milyos,\net il ne se passe rien… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8150.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まだなにか　[隠/かく]れているのかも…\nもっと　さがしてみましょ！",
+    "french": "Il y a peut-être encore quelque chose de caché…\nCherchons encore !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8150.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんか…　さっきまでと\nちょっと[違/ちが]う[感/かん]じがしたかも。",
+    "french": "J'ai eu l'impression que quelque chose\navait un peu changé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "そうね…　[一度/いちど]　[扉/とびら]のほうに\n[行/い]ってみようか？",
+    "french": "C'est vrai… On retourne\nvoir du côté de la porte ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]　[目/め]を[覚/さ]まして！\n[空亡/そらなき]なんかに[負/ま]けちゃダメ！！",
+    "french": "Roi Ananta, réveillez-vous !\nNe vous laissez pas vaincre par Mavrilyos !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ひぃ～っ　[聞/き]いてくれるような\n[状況/じょうきょう]じゃありませんよ～！",
+    "french": "Hiii, ce n'est pas le genre de situation\noù il va nous écouter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "とにかく[今/いま]は　[戦/たたか]うしか\nないでうぃす～っ！！",
+    "french": "En tout cas, pour l'instant,\nil faut se battre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]を[助/たす]けられなかった…\nくそっ　[空亡/そらなき]め…！",
+    "french": "On n'a pas pu sauver le roi Ananta…\nBon sang, Mavrilyos… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]らの[手/て]で　[空亡/そらなき]を[止/と]めよう\n…[絶対/ぜったい]に！！",
+    "french": "Arrêtons Mavrilyos de nos propres mains…\nquoi qu'il arrive !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[感/かん]じる…　この[先/さき]にいる！\n[私/わたし]たちが[倒/たお]すべき[敵/てき]が！！",
+    "french": "Je le sens… Il est juste devant !\nL'ennemi que nous devons abattre !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]…　そして[愚/おろ]かな[従者/じゅうしゃ]よ…\nお[前/まえ]たちは　[繰/く]り[返/かえ]すのだ！",
+    "french": "Kaïa… et vous, serviteurs stupides…\nVous allez répéter l'histoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "かつての[悲劇/ひげき]を　[憎/にく]しみを！！\nさあ　[絶望/ぜつぼう]するがいい！！",
+    "french": "La tragédie d'autrefois, la haine !!\nAllez, désespérez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やった…のか…？\nオレたち…！",
+    "french": "On a… réussi… ?\nNous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]は　[消/き]えた…\nけど　なにかがおかしい…！",
+    "french": "Mavrilyos a disparu…\nmais quelque chose cloche… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[予言/よげん]の[災厄/さいやく]に[決着/けっちゃく]がついた…。\n[長/なが]い[戦/たたか]いだったな…。",
+    "french": "Le fléau de la prophétie est vaincu…\nQuel long combat…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]に　なにもかも\n[終/お]わったんだね…。",
+    "french": "Tout est vraiment\nterminé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ　オレたちの[勝利/しょうり]だ！\n[凱旋/がいせん]と[行/い]こうぜ！！",
+    "french": "Oui, c'est notre victoire !\nRentrons en triomphe !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうして　わたしたちの[世界/せかい]に\n[空亡/そらなき]が…！？",
+    "french": "Pourquoi Mavrilyos est-il\ndans notre monde… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[奴/やつ]は　この[世界/せかい]にあふれる[妖気/ようき]を\n[求/もと]めてやってきたのだ…。",
+    "french": "Il est venu chercher l'énergie Yo-kai\nqui déborde de ce monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おおもり[山/やま]の[神木/しんぼく]…　[奴/やつ]は\nそこに　[引/ひ]き[寄/よ]せられている。",
+    "french": "L'arbre sacré du Mont Sylvestre…\nil y est attiré.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8800.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[急/いそ]ごう　みんな！\n[空亡/そらなき]を[止/と]めなくっちゃ！！",
+    "french": "Dépêchons-nous, tout le monde !\nIl faut arrêter Mavrilyos !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8800.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "グッ…　[空亡/そらなき]め…！！\nイザナの[力/ちから]を　[封/ふう]じる[気/き]か…！",
+    "french": "Ngh… Mavrilyos… !!\nIl veut sceller le pouvoir des Izana… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8850.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すまない…　[私/わたし]の[力/ちから]は\nここから[先/さき]　[通/つう]じぬようだ…。",
+    "french": "Désolé… Mon pouvoir\nne fonctionne plus au-delà de ce point…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8850.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]…　この[決戦/けっせん]は\nお[前/まえ]たちにたくすぞ…！",
+    "french": "Détectives Yo-kai… je vous confie\nce combat décisif… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8850.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あれは…　[空亡/そらなき]の[結界/けっかい]か。",
+    "french": "C'est… la barrière de Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8900.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]が[解/と]くわ…。\nみんな　[覚悟/かくご]を[決/き]めて…。",
+    "french": "Je vais la briser…\nTout le monde, préparez-vous…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_8900.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[貴様/きさま]が[私/わたし]の[物/もの]にならぬのなら\nこの[世界/せかい]ごと　[消/け]し[飛/と]ばす！",
+    "french": "Si tu refuses d'être à moi,\nje détruirai ce monde avec toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]などという　くだらぬ[命/いのち]に\n[転生/てんせい]した[事/こと]を　[悔/く]いるがいい！",
+    "french": "Regrette de t'être réincarnée\nen une vie aussi misérable qu'un humain !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こ　これは…\nなんということでしょう！？",
+    "french": "Ce… C'est…\nIncroyable !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ご[神木/しんぼく]のガシャが\nこんなに　[光/ひか]り[輝/かがや]いて…！！",
+    "french": "Le Gacha de l'arbre sacré\nbrille de mille feux… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[何故/なぜ]だ…　[何故/なぜ]エンマがいる！？\n[貴様/きさま]は　[未来/みらい]に[閉/と]じ[込/こ]めたはず！！",
+    "french": "Pourquoi… Pourquoi Enma est-il ici ?!\nJe t'avais enfermé dans le futur !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ハッ　この[時代/じだい]の『エンマ[大王/だいおう]』に\n[会/あ]うのは[初/はじ]めてか！？",
+    "french": "Ha, c'est la première fois que tu rencontres\nle « grand roi Enma » de cette époque ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[王/おう]　カイラよ！\n[王/おう]の[力/ちから]を　[魔導鏡使/まどうきょうつか]いに[注/そそ]ぐぞ！！",
+    "french": "Roi du futur, Ananta !\nVersons le pouvoir des rois dans les porteurs de miroir !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev10_9200.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "source": "あん？　このような[場所/ばしょ]に\n[人/ひと]の[子/こ]が[何/なん]の[用/よう]だ？",
+    "french": "Hein ? Qu'est-ce qu'un enfant humain\nvient faire dans un endroit pareil ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ここはワシらにとって　[特別/とくべつ]な[場所/ばしょ]。\n[気安/きやす]く　[立/た]ち[入/い]って[良/よ]いところではないぞ。",
+    "french": "C'est un lieu spécial pour nous.\nOn n'y entre pas à la légère.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[宝剣殿/ほうけんでん]が…？\nそうだったの？",
+    "french": "Hein, le pavillon de l'épée… ?\nC'est vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[宝剣殿/ほうけんでん]が…？\nそうだったんですか？",
+    "french": "Hein, le pavillon de l'épée… ?\nC'est vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[宝剣殿/ほうけんでん]が…？\nそうだったのか？",
+    "french": "Hein, le pavillon de l'épée… ?\nC'est vrai ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "む？　[鬼/おに]を[見/み]ても[逃/に]げださんとは…\nいいだろう。　[教/おし]えてやろう。",
+    "french": "Hm ? Tu ne t'enfuis pas en voyant un oni…\nSoit. Je vais te l'apprendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ここには　かつて[朱夏様/しゅかさま]を[守護/しゅご]せし[近衛騎士/このえきし]\n『[玄冬様/げんとうさま]の[像/ぞう]』が[祀/まつ]ってあるのだ。",
+    "french": "Ici, on honore la « statue du seigneur Cyanta »,\nle chevalier de la garde qui protégeait autrefois dame Kaïa.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬様/げんとうさま]はな　[騎士/きし]の[身/み]でありながら\n[多/おお]くの[研究成果/けんきゅうせいか]を[遺/のこ]した　[鬼族/おにぞく]の[偉人/いじん]なのだ。",
+    "french": "Le seigneur Cyanta était un grand homme du clan des onis,\nqui, tout chevalier qu'il était, a laissé de nombreux travaux de recherche.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]でも『[妖魔界/ようまかい]の[学/まな]びの[父/ちち]』として\n[広/ひろ]く[語/かた]り[継/つ]がれておる。",
+    "french": "Aujourd'hui encore, on le célèbre partout\ncomme le « père du savoir du monde des Yo-kai ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "とくに[医学/いがく]への[貢献/こうけん]はすさまじいほどでな。",
+    "french": "Sa contribution à la médecine, surtout, est immense.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬様/げんとうさま]によって[救/すく]われた[命/いのち]は\n[数/かぞ]え[切/き]れないほどだったという[話/はなし]じゃ。",
+    "french": "On dit que les vies sauvées par le seigneur Cyanta\nsont innombrables.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬様/げんとうさま]を[祀/まつ]る[像/ぞう]が[建/た]てられても\n[不思議/ふしぎ]ではあるまい？",
+    "french": "Rien d'étonnant à ce qu'on ait érigé\nune statue en son honneur, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "へぇ。　[見/み]てみたいなぁ。",
+    "french": "Ah bon. J'aimerais bien la voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "すごい！　[見/み]てみたいなぁ…！",
+    "french": "Trop fort ! J'aimerais bien la voir… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "へぇ。　やっぱり[玄冬/げんとう]に[似/に]てるのかしら？\nどんな[像/ぞう]なのか　[見/み]てみたいわ。",
+    "french": "Ah bon. Il ressemble à Cyanta, je me demande ?\nJ'aimerais voir à quoi ressemble cette statue.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "へぇ。　[玄冬/げんとう]の[像/ぞう]か…。\n[見/み]てみたいな。",
+    "french": "Ah bon. La statue de Cyanta…\nJ'aimerais bien la voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "へぇ。　[玄冬/げんとう]ってすげー[立派/りっぱ]だったんだなぁ！\nオレも　その[像/ぞう]　[見/み]てみたい！",
+    "french": "Ah bon. Cyanta était vraiment quelqu'un d'admirable !\nMoi aussi, je veux voir cette statue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ははっ！　そうか[見/み]たいか！",
+    "french": "Haha ! Tu veux la voir, hein !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]は　[心/こころ]なき[者/もの]から[守/まも]るため\n[鬼族/おにぞく]にしか[見/み]えぬ　[仕掛/しか]けになっておるが…",
+    "french": "Pour la protéger des malveillants, la statue\nest faite pour n'être visible que des onis, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]たちは　なにやら\n[強/つよ]き[鬼/おに]の[力/ちから]に[守/まも]られているようだな。",
+    "french": "vous semblez protégés\npar la force d'un oni puissant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "その[力/ちから]があれば　[見/み]つけられるかもしれんな。\nどうする？　[像/ぞう]をさがしてみるか？",
+    "french": "Avec cette force, vous pourriez la trouver.\nAlors ? Vous voulez chercher la statue ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "うむ。　よい[心/こころ]がけだ。",
+    "french": "Bien. Voilà une bonne attitude.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬様/げんとうさま]の[像/ぞう]は　[目立/めだ]たぬ[場所/ばしょ]に\n[建/た]てられておるからな。",
+    "french": "La statue du seigneur Cyanta a été érigée\ndans un endroit discret.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "[無事/ぶじ]に　[像/ぞう]が[見/み]つかるよう\nお[前/まえ]たちに　まじないをかけてやろう。",
+    "french": "Pour que vous trouviez la statue sans encombre,\nje vais vous jeter un charme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "では　[気/き]をつけて[行/い]けよ。\n[迷子/まいご]になって　[真/ま]っ[青/さお]にならんようにな。",
+    "french": "Allez, faites attention.\nNe vous perdez pas au point d'en devenir tout bleus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\n[注意/ちゅうい]して　さがしてみるよ！",
+    "french": "Merci !\nOn va chercher prudemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "ありがとうございます！\n[注意/ちゅうい]して　さがしてみます！",
+    "french": "Merci beaucoup !\nOn va chercher prudemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！\n[注意/ちゅうい]して　さがしてみるわ！",
+    "french": "Merci !\nOn va chercher prudemment !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう。\n[注意/ちゅうい]して　さがしてみるよ。",
+    "french": "Merci.\nOn va chercher prudemment.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]を[見/み]つけたら\n<NAME_TOUMA_888>に[代/か]わろう！",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[像/ぞう]を[見/み]つけたら\n<NAME_TOUMA_888>くんに[代/か]わろう！",
+    "french": "Quand on trouvera la statue,\non laissera la place à <NAME_TOUMA_888> !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]なら　[玄冬/げんとう]の[像/ぞう]から\n[何/なに]かを[感/かん]じ[取/と]れるかもしない…。",
+    "french": "Moi, je pourrais peut-être ressentir\nquelque chose venant de la statue de Cyanta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　[宝剣殿/ほうけんでん]は[迷/まよ]いやすいからな。\n[人/ひと]の[子/こ]が[無理/むり]することもあるまい。",
+    "french": "Bah, on se perd facilement dans le pavillon de l'épée.\nUn enfant humain n'a pas à se forcer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "さがしたくなったら\nまた　ワシを[訪/たず]ねるがいい。",
+    "french": "Si l'envie te prend de la chercher,\nreviens me voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2610.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]って　これかな？",
+    "french": "La statue de Cyanta, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]って　これよね？",
+    "french": "La statue de Cyanta, c'est bien ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]かが　[訴/うった]えかけてくるような\n[感/かん]じがする…。",
+    "french": "J'ai l'impression que quelque chose\ns'adresse à moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[玄冬/げんとう]の[像/ぞう]って　これだよな？",
+    "french": "La statue de Cyanta, c'est bien ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>だったら\n[何/なに]かわかるかもしれない。",
+    "french": "<NAME_TOUMA_888> pourrait peut-être\ncomprendre quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>くんだったら\n[何/なに]かわかるかもしれない。",
+    "french": "<NAME_TOUMA_888> pourrait peut-être\ncomprendre quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>だったら\n[何/なに]か[感/かん]じるはず…。",
+    "french": "<NAME_TOUMA_888> devrait\nressentir quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[間違/まちが]いない。\nさがしてたのは　この[像/ぞう]だ…！",
+    "french": "Pas de doute.\nC'est bien la statue que je cherchais… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>だったら\n[何/なに]か[感/かん]じるはずだ…。",
+    "french": "<NAME_TOUMA_888> devrait\nressentir quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "こんなところに　[玄冬/げんとう]の[像/ぞう]が\nあるとは[思/おも]わなかったわね。",
+    "french": "Je ne pensais pas qu'il y aurait\nune statue de Cyanta ici.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[学/まな]びの[父/ちち]…。\nそんなすごい[人/ひと]だったのか…。",
+    "french": "Le père du savoir du monde des Yo-kai…\nC'était quelqu'un d'aussi incroyable…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "こういう[静/しず]かな[場所/ばしょ]って\nいかにも　[玄冬/げんとう]らしいな！",
+    "french": "Un endroit calme comme ça,\nc'est tout à fait Cyanta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[本気/ほんき]でいくぞ！\nはぁぁあああっ！！",
+    "french": "Je ne retiens rien !\nHaaaaaah !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ものすごい[気迫/きはく]だ…。\nこれが　[鬼族/おにぞく]の[近衛騎士/このえきし]の[力/ちから]…。",
+    "french": "Quelle énergie impressionnante…\nVoilà la force d'un chevalier de la garde du clan des onis…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[気圧/けお]されている[余裕/よゆう]はないぞ！\n[月/つき][浪/なみ]<NAME_TOUMA_888>！",
+    "french": "Tu n'as pas le temps de te laisser impressionner !\n<NAME_TOUMA_888> Tsukinami !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2820.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ハァ　ハァ…\n[勝負/しょうぶ]あり…　だね…。",
+    "french": "Haa, haa…\nC'est fini… on dirait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ふむ…　これが[絆/きずな]の[力/ちから]か…！\n[見事/みごと]だったぞ　<NAME_TOUMA_888>。",
+    "french": "Hmm… voilà donc la force du lien… !\nC'était remarquable, <NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]の[見立/みた]ては\n[間違/まちが]っていなかったようだな。",
+    "french": "On dirait que mon intuition\nne m'avait pas trompé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2830.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "うれしそうだな！\n<NAME_TOUMA_888>。",
+    "french": "Tu as l'air content !\n<NAME_TOUMA_888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "な～に？\nめずらしく　ニヤニヤしてる。",
+    "french": "Quoi~ ?\nTu souris, pour une fois.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2840.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あらためて…　[前世/ぜんせ]が[鬼/おに]って\nカッコいいなって…。",
+    "french": "Je me dis encore une fois… qu'avoir un oni\ncomme vie antérieure, c'est la classe…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2840.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そこかよ！",
+    "french": "C'est ça qui te fait plaisir ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev26_2840.cfg.bin",
+        3
+      ]
+    ]
+  }
+]

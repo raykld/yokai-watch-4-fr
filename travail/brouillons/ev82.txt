@@ -1,0 +1,134 @@
+# Scènes ev82 — tutoriels de combat et commentaires des Tournois Sumo
+# 妖気ピコハン = Marteau magique ; ターゲットピン = épingle de ciblage ; グレート化 = Éveil ; ひっさつわざ = Amultime
+# ぶっとばし = expulsion ; のこった = « Tiens bon ! »
+
+@ev82_0100
+0 Allez, <NAME_KETA_8888> !\nOn se bat ensemble, nyan !!
+1 Avec <CMD_NORMAL_ATTACK>, utilise le [CR]Marteau magique[C], nyan !\nAttaque à fond, nyaaan !
+@ev82_0200
+0 Avec <CMD_SKILL>, tu déclenches une [CR]« technique »[C] !\nC'est une attaque puissante !
+1 Chaque pression sur <CMD_SKILL_SELECT>\n[CR]change[C] de « technique » !
+2 Quand vos PM baissent, [CR]maintenez[C] <CMD_VACUUM>\npour aspirer l'énergie Yo-kai !
+@ev82_0300
+0 Pour combattre avec un Yo-kai,\nchangez avec <CMD_CHARA_CHANGE_U><CMD_CHARA_CHANGE_D> !
+1 Vous pouvez changer de cible\navec <CMD_TARGET_L><CMD_TARGET_R> !
+@ev82_0400
+0 Les attaques ennemies font mal, yo !\nAvec <CMD_AVOID>, vous pouvez [CR]esquiver[C] vite !
+@ev82_0500
+0 Vos PM baissent !\nAllez, [CR]Absorption magique[C] !
+1 [CR]Maintenez[C] <CMD_VACUUM> vers l'ennemi\npour aspirer ses PM !
+@ev82_0600
+0 Attentiooon !!\nÉvitez bien les attaques ennemies !
+@ev82_0700
+0 Pour bien viser un ennemi,\nutilisez le [CR]« ciblage »[C] avec <CMD_AIM> !
+1 En maintenant <CMD_AIM>, appuyez sur <CMD_PIN_THROW>\npour lancer une [CR]épingle de ciblage[C] !
+2 Vos Yo-kai alliés concentreront\nleurs attaques sur la cible visée !
+@ev82_1000
+0 C'est le moment d'utiliser\nles Amultimes de vos Yo-kai, yo !
+1 <CMD_SUPECIAL_SKILL> pour l'Éveil !\nEncore <CMD_SUPECIAL_SKILL> pour l'Amultime !
+
+@ev82_2000
+0 Et voilà ! Alors ?!\nLe combat bascule nettement !
+@ev82_2010
+0 Le combat bascule nettement !\nLe dénouement est-il proche ?!
+@ev82_2020
+0 Allez ! Ça pousse, ça pousse !\nVa-t-il l'emporter sur sa lancée ?!
+@ev82_2030
+0 L'écart de forces se creuse ?!\nAllez ! Que va-t-il se passer ?!
+@ev82_2040
+0 L'écart de forces se creuse… !\nEst-ce que ça va se terminer comme ça ?!
+@ev82_2100
+0 Et c'est fait !\nUne expulsion qui fend les airs !
+@ev82_2110
+0 Magnifiiique !!\nL'expulsion est réussie !
+@ev82_2120
+0 C'est faiiit !!\nUne expulsion spectaculaire !!
+@ev82_2130
+0 Quelle puissance !\nUn coup terrible a porté !
+@ev82_2140
+0 C'est faiiit !\nLe stade explose de joie !
+@ev82_2150
+0 Spectaculaire !\nIl tombe la tête la première hors du dohyo !
+@ev82_2160
+0 C'est faiiit !\nUne envolée phénoménale !!
+@ev82_2200
+0 Spectaculaire !\nIl n'y résiste pas, il est dehors !
+@ev82_2210
+0 Quel coup magnifique !\nUne expulsion spectaculaire !
+@ev82_2220
+0 Un coup terrible a porté !\nIl ne résiste pas et sort du cercle !
+@ev82_2230
+0 Oh là là ! Il ne tient pas !\nIl est éjecté hors du dohyo !!
+@ev82_2300
+0 L'adversaire est étourdi !\nC'est le moment !
+@ev82_2310
+0 Ça marche !!\nAllez ! Continuez comme ça !!
+@ev82_2320
+0 Ça y eeest !\nL'adversaire chancelle !
+@ev82_2330
+0 Bien joué, yo !\nPlacez une expulsion, yo !
+@ev82_2340
+0 Ouaiiis !\nVoilà notre chance, yo !!
+@ev82_2350
+0 L'adversaire est étourdi !\nAchevez-le maintenant, yo !
+@ev82_2400
+0 Aaah !\nÊtre étourdi, c'est mauvais !
+@ev82_2410
+0 C'est mauvais, yo !\nUn allié est étourdi !
+@ev82_2420
+0 Il est tout étourdi,\nc'est la catastrophe, yo !!
+@ev82_2430
+0 C'est mauvais !!\nIl est tout étourdi !!
+@ev82_2440
+0 C'est grave, yo !\nIl ne peut plus bouger !
+@ev82_2450
+0 C'est grave !!\nIl est étourdi, gros danger !
+@ev82_2500
+0 Un coup terrible a porté !\nTiens bon !! Tiens boooon !!
+@ev82_2510
+0 Allez !!\nIl tient bon au bord du dohyo !
+@ev82_2520
+0 Tiens bon ! Tiens bon !\nIl parvient à résister !
+@ev82_2530
+0 Tiens bon, tiens bon !!\nIl résiste de justesse au bord du dohyo !
+@ev82_2540
+0 Un coup critiiique !!\nIl est en grand danger au bord du dohyo !
+@ev82_2600
+0 Le voilààà !\nUne grosse technique explose ici !
+@ev82_2610
+0 La voilààà !\nUn Amultime de toutes ses forces !
+@ev82_2620
+0 Le voilààà !!\nL'Amultime maintenant !!
+@ev82_2630
+0 Le voilààà !\nUn Amultime d'une violence inouïe !
+@ev82_2640
+0 Ça arrive, ça arrive, ça arrive !\nUn Amultime fracassant !
+@ev82_2650
+0 C'est un Amultiiime !\nVa-t-il faire basculer le combat ?!
+@ev82_2700
+0 C'est terminé !!\nCe combat bouillant trouve enfin son issue !
+@ev82_2710
+0 C'est fait !\nLe combat est terminé !!
+@ev82_2720
+0 Et voilà !\nFin… du… combat !!
+@ev82_2730
+0 C'est faiiit !!\nLes feux d'artifice de la victoire, boum boum !
+@ev82_2740
+0 Le combat est terminé !!\nLes feux d'artifice de la victoire illuminent le stade !
+@ev82_2750
+0 C'est terminééé !\nArrêtez !!
+@ev82_3000
+0 Qu… qu'est-ce qui se passe, yo ?!\nOn l'aurait mis en colère… ?
+1 Tout le monde, attention !\nMéfiez-vous de ses attaques !
+@ev82_3010
+0 Yooo ?!\nL'ambiance devient franchement dangereuse !
+1 Tenez bon, tout le monde !\nSoignez-vous régulièrement !
+@ev82_3020
+0 Il se passe quelque chose… !\nÇa sent le danger !!
+1 Il n'y a plus qu'à encaisser !\nTenez bon, tout le monde !
+@ev82_3030
+0 Il n'est clairement plus\ncomme tout à l'heure… !
+1 Situation d'urgence !\nProtégeons-nous les uns les autres !
+@ev82_3040
+0 Aaaaah !\nOn l'a vraiment mis en colère, yo !
+1 Vous avez encore assez de PV ?!\nSurmontons ça tous ensemble !

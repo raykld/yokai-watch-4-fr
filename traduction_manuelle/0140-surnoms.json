@@ -1,0 +1,2158 @@
+[
+  {
+    "source": "みらいのしつじ",
+    "french": "Majordome du futur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ファイナルしつじ",
+    "french": "Majordome final",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "エンドオブしつじ",
+    "french": "Majordome ultime",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "エレガントしつじ",
+    "french": "Majordome élégant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "エタニティしつじ",
+    "french": "Majordome éternel",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "トップオブしつじ",
+    "french": "Majordome suprême",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "カンペキしつじ",
+    "french": "Majordome parfait",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "デラックスしつじ",
+    "french": "Majordome de luxe",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "よねだふくお",
+    "french": "Fulbert",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "めしだ",
+    "french": "Mangeard",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ごはんたべろう",
+    "french": "Bouffetout",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "みのる",
+    "french": "Mimi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "しげお",
+    "french": "Gégé",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "むじんぞう",
+    "french": "Sans-Fond",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "パクさま",
+    "french": "Sire Miam",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "パクパク",
+    "french": "Miam-Miam",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "しょっくん",
+    "french": "Croquette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "おハチ",
+    "french": "Bolbol",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "タニくん",
+    "french": "Tanou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ハチやん",
+    "french": "Goulu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "モグちゃん",
+    "french": "Mâchouille",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "みどり",
+    "french": "Verdine",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ホイホイ",
+    "french": "Hop-Hop",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "こがれちゃん",
+    "french": "Flamme d'amour",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "コイコちゃん",
+    "french": "Cœurette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "キュンキュン",
+    "french": "Toc-Toc",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "らぶりん",
+    "french": "Lovely",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "きゅんしぃ",
+    "french": "Pâquerine",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "おキュン",
+    "french": "Doudoucœur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "おとめ",
+    "french": "Demoiselle",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "ドッキン",
+    "french": "Boum-Boum",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "キューちゃん",
+    "french": "Mimicœur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "ミソラ",
+    "french": "Ciel bleu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ハレりん",
+    "french": "Soleillette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "アカリ",
+    "french": "Lumi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "ひなたちゃん",
+    "french": "Rayonne",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "しえる",
+    "french": "Céleste",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "サニー",
+    "french": "Sunny",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "はるこ",
+    "french": "Printanière",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "サン",
+    "french": "Sol",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "あさひ",
+    "french": "Aurore",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "スナックママさん",
+    "french": "Patronne",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "ひややっこ",
+    "french": "Glaçon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "スノウ",
+    "french": "Snow",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "あやの",
+    "french": "Givrine",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "ゆきあねご",
+    "french": "Grande sœur Neige",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "おゆき",
+    "french": "Flocon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "みゆき",
+    "french": "Blanche-Neige",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "おしず",
+    "french": "Frimas",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "かえんおう",
+    "french": "Roi des flammes",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "メラン",
+    "french": "Flambi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "ねっけつまる",
+    "french": "Sang-Chaud",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        54
+      ]
+    ]
+  },
+  {
+    "source": "メーすけ",
+    "french": "Braisou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        55
+      ]
+    ]
+  },
+  {
+    "source": "ホノオ",
+    "french": "Flammèche",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        56
+      ]
+    ]
+  },
+  {
+    "source": "あかじし",
+    "french": "Lion rouge",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        57
+      ]
+    ]
+  },
+  {
+    "source": "レッド",
+    "french": "Red",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        58
+      ]
+    ]
+  },
+  {
+    "source": "アッくん",
+    "french": "Brûlot",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        59
+      ]
+    ]
+  },
+  {
+    "source": "ファイヤー",
+    "french": "Fire",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        60
+      ]
+    ]
+  },
+  {
+    "source": "へびライダー",
+    "french": "Serpent motard",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        61
+      ]
+    ]
+  },
+  {
+    "source": "スネークマン",
+    "french": "Snakeman",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        62
+      ]
+    ]
+  },
+  {
+    "source": "じゃのみち",
+    "french": "Voie du serpent",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        63
+      ]
+    ]
+  },
+  {
+    "source": "クチナワ",
+    "french": "Ophidien",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        64
+      ]
+    ]
+  },
+  {
+    "source": "ガラ",
+    "french": "Crotale",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        65
+      ]
+    ]
+  },
+  {
+    "source": "オロにい",
+    "french": "Grand frère Orochi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        66
+      ]
+    ]
+  },
+  {
+    "source": "ニシキさん",
+    "french": "M. Python",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        67
+      ]
+    ]
+  },
+  {
+    "source": "ジャクソン",
+    "french": "Jackson",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        68
+      ]
+    ]
+  },
+  {
+    "source": "スシキング",
+    "french": "Roi des sushis",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        69
+      ]
+    ]
+  },
+  {
+    "source": "ホンマさん",
+    "french": "M. Thon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        70
+      ]
+    ]
+  },
+  {
+    "source": "マグやん",
+    "french": "Thonthon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        71
+      ]
+    ]
+  },
+  {
+    "source": "リアルツナ",
+    "french": "Vrai thon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        72
+      ]
+    ]
+  },
+  {
+    "source": "ウナバラ",
+    "french": "Grand large",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        73
+      ]
+    ]
+  },
+  {
+    "source": "イッカン",
+    "french": "Maki",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        74
+      ]
+    ]
+  },
+  {
+    "source": "すしおとこ",
+    "french": "Homme-sushi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        75
+      ]
+    ]
+  },
+  {
+    "source": "にぎりのダンナ",
+    "french": "Monsieur Nigiri",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "サビヌキ",
+    "french": "Sans wasabi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        77
+      ]
+    ]
+  },
+  {
+    "source": "なのかっち",
+    "french": "Sept-Jours",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        78
+      ]
+    ]
+  },
+  {
+    "source": "セミジワッチ",
+    "french": "Cigalou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        79
+      ]
+    ]
+  },
+  {
+    "source": "ミンツク",
+    "french": "Stridule",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        80
+      ]
+    ]
+  },
+  {
+    "source": "ショート",
+    "french": "Shorty",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        81
+      ]
+    ]
+  },
+  {
+    "source": "セミンミ",
+    "french": "Cicadou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        82
+      ]
+    ]
+  },
+  {
+    "source": "コロンちゃん",
+    "french": "Coquillette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        83
+      ]
+    ]
+  },
+  {
+    "source": "セミすけ",
+    "french": "Cigalin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        84
+      ]
+    ]
+  },
+  {
+    "source": "ロコロコ",
+    "french": "Loco-Loco",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        85
+      ]
+    ]
+  },
+  {
+    "source": "ミゼラブル",
+    "french": "Misérable",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        86
+      ]
+    ]
+  },
+  {
+    "source": "ボス",
+    "french": "Boss",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        87
+      ]
+    ]
+  },
+  {
+    "source": "バンカラくん",
+    "french": "Caïd",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        88
+      ]
+    ]
+  },
+  {
+    "source": "バンチ",
+    "french": "Baston",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        89
+      ]
+    ]
+  },
+  {
+    "source": "チョーたろう",
+    "french": "Chef Taro",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        90
+      ]
+    ]
+  },
+  {
+    "source": "オラッチョ",
+    "french": "Ouesh",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        91
+      ]
+    ]
+  },
+  {
+    "source": "バンバン",
+    "french": "Bang-Bang",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        92
+      ]
+    ]
+  },
+  {
+    "source": "おやぶん",
+    "french": "Parrain",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        93
+      ]
+    ]
+  },
+  {
+    "source": "リーダー",
+    "french": "Leader",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        94
+      ]
+    ]
+  },
+  {
+    "source": "バンちゃん",
+    "french": "Petit caïd",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        95
+      ]
+    ]
+  },
+  {
+    "source": "セイロン",
+    "french": "Ceylan",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        96
+      ]
+    ]
+  },
+  {
+    "source": "たっつん",
+    "french": "Dragounet",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        97
+      ]
+    ]
+  },
+  {
+    "source": "タツミ",
+    "french": "Tatsumi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        98
+      ]
+    ]
+  },
+  {
+    "source": "ナガレ",
+    "french": "Courant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        99
+      ]
+    ]
+  },
+  {
+    "source": "セイくん",
+    "french": "Seiou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        100
+      ]
+    ]
+  },
+  {
+    "source": "ぐんじょう",
+    "french": "Outremer",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        101
+      ]
+    ]
+  },
+  {
+    "source": "ロンさん",
+    "french": "M. Long",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        102
+      ]
+    ]
+  },
+  {
+    "source": "シュゴシン",
+    "french": "Dieu gardien",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        103
+      ]
+    ]
+  },
+  {
+    "source": "イノいちばん",
+    "french": "Sanglier n°1",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        104
+      ]
+    ]
+  },
+  {
+    "source": "うりんこ",
+    "french": "Marcassin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        105
+      ]
+    ]
+  },
+  {
+    "source": "ウリまる",
+    "french": "Groin-Groin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        106
+      ]
+    ]
+  },
+  {
+    "source": "ササうりん",
+    "french": "Bambou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        107
+      ]
+    ]
+  },
+  {
+    "source": "ボンちゃん",
+    "french": "Bonbon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        108
+      ]
+    ]
+  },
+  {
+    "source": "ウリたろう",
+    "french": "Marcassou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        109
+      ]
+    ]
+  },
+  {
+    "source": "モサッサ",
+    "french": "Touffu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        110
+      ]
+    ]
+  },
+  {
+    "source": "ころすけ",
+    "french": "Boulot",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        111
+      ]
+    ]
+  },
+  {
+    "source": "まるぼう",
+    "french": "Boulette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        112
+      ]
+    ]
+  },
+  {
+    "source": "ゆきつねさん",
+    "french": "Renard des neiges",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        113
+      ]
+    ]
+  },
+  {
+    "source": "ふるぎつね",
+    "french": "Vieux renard",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        114
+      ]
+    ]
+  },
+  {
+    "source": "センコ",
+    "french": "Millénaire",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        115
+      ]
+    ]
+  },
+  {
+    "source": "サコン",
+    "french": "Sakon",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        116
+      ]
+    ]
+  },
+  {
+    "source": "ここのえ",
+    "french": "Neuf-Queues",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        117
+      ]
+    ]
+  },
+  {
+    "source": "フォックス",
+    "french": "Fox",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        118
+      ]
+    ]
+  },
+  {
+    "source": "キュウ",
+    "french": "Kyu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        119
+      ]
+    ]
+  },
+  {
+    "source": "オキツネ",
+    "french": "Renardine",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        120
+      ]
+    ]
+  },
+  {
+    "source": "ケッターマン",
+    "french": "Pédaleur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        121
+      ]
+    ]
+  },
+  {
+    "source": "チャリンコ",
+    "french": "Bécane",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        122
+      ]
+    ]
+  },
+  {
+    "source": "ペダろう",
+    "french": "Pédalou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        123
+      ]
+    ]
+  },
+  {
+    "source": "ちゃりオット",
+    "french": "Chariot",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        124
+      ]
+    ]
+  },
+  {
+    "source": "ホイるん",
+    "french": "Rouli",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        125
+      ]
+    ]
+  },
+  {
+    "source": "おチャリくん",
+    "french": "Petit vélo",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        126
+      ]
+    ]
+  },
+  {
+    "source": "チャリンスキー",
+    "french": "Vélowski",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        127
+      ]
+    ]
+  },
+  {
+    "source": "かいそく",
+    "french": "Rapide",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        128
+      ]
+    ]
+  },
+  {
+    "source": "ローリング",
+    "french": "Rolling",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        129
+      ]
+    ]
+  },
+  {
+    "source": "ズン・マスカラス",
+    "french": "Zun Mascara",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        130
+      ]
+    ]
+  },
+  {
+    "source": "ずん",
+    "french": "Zun",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        131
+      ]
+    ]
+  },
+  {
+    "source": "どう",
+    "french": "Dô",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        132
+      ]
+    ]
+  },
+  {
+    "source": "まるお",
+    "french": "Rondou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        133
+      ]
+    ]
+  },
+  {
+    "source": "まるズン",
+    "french": "Zun-Rond",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        134
+      ]
+    ]
+  },
+  {
+    "source": "アツアツおとこ",
+    "french": "Homme brûlant",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        135
+      ]
+    ]
+  },
+  {
+    "source": "ビッグズン",
+    "french": "Gros Zun",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        136
+      ]
+    ]
+  },
+  {
+    "source": "メンマン",
+    "french": "Nouillman",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        137
+      ]
+    ]
+  },
+  {
+    "source": "ヤカンのあにき",
+    "french": "Grand frère Bouilloire",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        138
+      ]
+    ]
+  },
+  {
+    "source": "ミラーイ",
+    "french": "Mirroir",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        139
+      ]
+    ]
+  },
+  {
+    "source": "はこびや",
+    "french": "Porteur",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        140
+      ]
+    ]
+  },
+  {
+    "source": "ゆがみカガミ",
+    "french": "Miroir tordu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        141
+      ]
+    ]
+  },
+  {
+    "source": "うんＧＵＹ",
+    "french": "Mira-Guy",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        142
+      ]
+    ]
+  },
+  {
+    "source": "キョウちゃん",
+    "french": "Reflet",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        143
+      ]
+    ]
+  },
+  {
+    "source": "ミラン",
+    "french": "Milan",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        144
+      ]
+    ]
+  },
+  {
+    "source": "ガイン",
+    "french": "Gaïn",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        145
+      ]
+    ]
+  },
+  {
+    "source": "ミラージュ",
+    "french": "Mirage",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        146
+      ]
+    ]
+  },
+  {
+    "source": "うんちゃん",
+    "french": "Télémi",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        147
+      ]
+    ]
+  },
+  {
+    "source": "ごぞうろっぷ",
+    "french": "Cinq-Organes",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        148
+      ]
+    ]
+  },
+  {
+    "source": "ジンくん",
+    "french": "Anatole",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        149
+      ]
+    ]
+  },
+  {
+    "source": "ジンジン",
+    "french": "Jin-Jin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        150
+      ]
+    ]
+  },
+  {
+    "source": "ジョン",
+    "french": "John",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        151
+      ]
+    ]
+  },
+  {
+    "source": "カラダくん",
+    "french": "M. Corps",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        152
+      ]
+    ]
+  },
+  {
+    "source": "ハートマン",
+    "french": "Heartman",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        153
+      ]
+    ]
+  },
+  {
+    "source": "ジンのすけ",
+    "french": "Jinou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        154
+      ]
+    ]
+  },
+  {
+    "source": "ジョニー",
+    "french": "Johnny",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        155
+      ]
+    ]
+  },
+  {
+    "source": "ジャンボ",
+    "french": "Jumbo",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        156
+      ]
+    ]
+  },
+  {
+    "source": "アルキミング",
+    "french": "Canette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        157
+      ]
+    ]
+  },
+  {
+    "source": "カンすけ",
+    "french": "Canou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        158
+      ]
+    ]
+  },
+  {
+    "source": "カーン",
+    "french": "Clang",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        159
+      ]
+    ]
+  },
+  {
+    "source": "アッキー",
+    "french": "Alu",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        160
+      ]
+    ]
+  },
+  {
+    "source": "カランコロン",
+    "french": "Cling-Clang",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        161
+      ]
+    ]
+  },
+  {
+    "source": "ヤンス",
+    "french": "Yansou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        162
+      ]
+    ]
+  },
+  {
+    "source": "カンカン",
+    "french": "Can-Can",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        163
+      ]
+    ]
+  },
+  {
+    "source": "アルミン",
+    "french": "Alumin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        164
+      ]
+    ]
+  },
+  {
+    "source": "たろちゃん",
+    "french": "Taro",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        165
+      ]
+    ]
+  },
+  {
+    "source": "ちょきお",
+    "french": "Clic-Clac",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        166
+      ]
+    ]
+  },
+  {
+    "source": "はさみん",
+    "french": "Ciseau",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        167
+      ]
+    ]
+  },
+  {
+    "source": "ちょきのすけ",
+    "french": "Pinçou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        168
+      ]
+    ]
+  },
+  {
+    "source": "カーニバル",
+    "french": "Carnaval",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        169
+      ]
+    ]
+  },
+  {
+    "source": "かにっちょ",
+    "french": "Crabou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        170
+      ]
+    ]
+  },
+  {
+    "source": "ハッサン",
+    "french": "Hassan",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        171
+      ]
+    ]
+  },
+  {
+    "source": "グーチョキ",
+    "french": "Pierre-Ciseaux",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        172
+      ]
+    ]
+  },
+  {
+    "source": "かにみそ",
+    "french": "Crabichou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        173
+      ]
+    ]
+  },
+  {
+    "source": "ぼよよん",
+    "french": "Boing-Boing",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        174
+      ]
+    ]
+  },
+  {
+    "source": "はむっち",
+    "french": "Hammy",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        175
+      ]
+    ]
+  },
+  {
+    "source": "はむまる",
+    "french": "Hamsterou",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        176
+      ]
+    ]
+  },
+  {
+    "source": "ぶーちゃん",
+    "french": "Grassouillet",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        177
+      ]
+    ]
+  },
+  {
+    "source": "もぐたろう",
+    "french": "Taupin",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        178
+      ]
+    ]
+  },
+  {
+    "source": "はむすけ",
+    "french": "Hamtaro",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        179
+      ]
+    ]
+  },
+  {
+    "source": "ハムーン",
+    "french": "Hamoune",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        180
+      ]
+    ]
+  },
+  {
+    "source": "ブーニー",
+    "french": "Bouny",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        181
+      ]
+    ]
+  },
+  {
+    "source": "ほりくま",
+    "french": "Ours sculpté",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        182
+      ]
+    ]
+  },
+  {
+    "source": "くまださん",
+    "french": "M. Ourson",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        183
+      ]
+    ]
+  },
+  {
+    "source": "もっくん",
+    "french": "Mokku",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        184
+      ]
+    ]
+  },
+  {
+    "source": "きぼりん",
+    "french": "Boisdour",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        185
+      ]
+    ]
+  },
+  {
+    "source": "だいごろう",
+    "french": "Daigoro",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        186
+      ]
+    ]
+  },
+  {
+    "source": "くまっこ",
+    "french": "Oursonnet",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        187
+      ]
+    ]
+  },
+  {
+    "source": "きぐま",
+    "french": "Ours de bois",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        189
+      ]
+    ]
+  },
+  {
+    "source": "クロバラ",
+    "french": "Rose noire",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        190
+      ]
+    ]
+  },
+  {
+    "source": "クロユリ",
+    "french": "Lys noir",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "むらさき",
+    "french": "Violette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        192
+      ]
+    ]
+  },
+  {
+    "source": "ももか",
+    "french": "Pêchette",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        193
+      ]
+    ]
+  },
+  {
+    "source": "ひゃくね",
+    "french": "Centenaire",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        194
+      ]
+    ]
+  },
+  {
+    "source": "ききょう",
+    "french": "Campanule",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        195
+      ]
+    ]
+  },
+  {
+    "source": "クロエ",
+    "french": "Chloé",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        196
+      ]
+    ]
+  },
+  {
+    "source": "つきよ",
+    "french": "Nuit de lune",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        197
+      ]
+    ]
+  },
+  {
+    "source": "ましろのきみ",
+    "french": "Dame immaculée",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        198
+      ]
+    ]
+  },
+  {
+    "source": "しろがね",
+    "french": "Argentée",
+    "review": "manual",
+    "locations": [
+      [
+        "chara_nickname_text.cfg.bin",
+        199
+      ]
+    ]
+  }
+]

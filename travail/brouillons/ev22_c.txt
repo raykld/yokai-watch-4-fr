@@ -1,0 +1,99 @@
+# Scènes ev22 — Chauvekipeut, Grand Prix S-1 des serpents
+# ジャー坊 = Serpentin ; オロチ = Octorgone ; シャドウサイド = forme Crépusculaire ; Ｈ－１ = S-1
+
+@ev22_1610
+0 Ah… Bonsoir, excusez-moi.\nJe gère Yo-kai Recrutement.
+1 Vous avez découvert que j'avais fait une porte\ndans le jardin de <NAME_KETA_8888>.
+2 En fait… j'ai déjà cherché pourquoi vous venez.\nC'est pour le nouveau membre de l'agence de détectives de l'étrange, non ?
+3 Hein ! Comment tu le sais ?
+4 Hein, comment tu le sais ?
+5 Hein ! Comment tu le sais ?
+6 J'ai entendu tout à l'heure la rumeur\nqu'Ariane cherchait un nouveau membre…
+7 Je vais chercher des candidats…\nRevenez [CR2]une nuit à partir de demain[C].
+8 Merci ! Je reviendrai.
+9 Merci ! Je reviendrai.
+10 Merci. Je reviendrai.
+11 Merci ! Je reviendrai !
+
+@ev22_1620
+0 Franchement, aucun candidat\nne m'épate…
+1 Si tu ne peux pas me présenter d'autres candidats,\nje n'abandonnerai que si tu me bats en combat.
+2 Alors, on se bat ?<SEL0001/0/1>
+3 Bon, on se bat.
+4 Je suis un client,\nalors vas-y doucement, hein.
+5 Quoi, on ne se bat pas ?\nÇa ne m'épate pas…
+
+@ev22_1810
+0 Il faisait ça dans le jardin,\net je ne m'en étais pas du tout rendu compte…
+1 Pas la peine de s'en faire,\nmiaou !
+2 En tout cas, quand il fera nuit,\nallons voir !
+
+@ev22_1820
+0 On a vraiment\npu entrer… !
+1 Ça veut sûrement dire\nque tout le monde est le bienvenu, miaou !
+
+@ev22_1830
+0 Revenons\ndemain soir !
+1 Contrairement à un certain majordome nul,\nil travaille vite, miaou !
+2 Comment ?!\nTu veux te battre, sale matou ?!
+
+@ev22_1840
+1 Mais il n'y a\npersonne, miaou…
+2 Revenons ce soir.
+
+@ev22_3100
+0 Grâce à vous, on est arrivés\npile à l'heure pour le début !
+1 <NAME_NATSUME_8> !\nVous êtes venue me voir… Quel honneur !!
+2 Non non, qu'est-ce que tu fais là, Typ ?!
+3 Bonne… Excellente question !!
+4 C'est que je suis l'organisateur de la grande fête des Yo-kai serpents,\nle « Grand Prix S-1 » !!
+5 La grande fête des Yo-kai serpents ?!
+6 Je vous explique !\nLe « Grand Prix S-1 », c'est…
+7 un tournoi de combat organisé par Typ pour réunir\nles personnages serpents par-delà le passé et le futur !
+8 Les participants sont prestigieux !\nÀ commencer par moi, le super-héros Typ…
+9 Octorgone, le Yo-kai serpent qu'on ne présente plus !\nEt Serpentin, la nouvelle star du monde des serpents !
+10 Le monde des Yo-kai serpents…
+11 Vous dites des Yo-kai serpents,\nmais ils ont tous forme humaine, non ?
+12 Dans le monde des Yo-kai serpents,\nles jambes sont à la mode !
+13 Les jambes…
+14 Serpents avec ou sans jambes, tous sont les bienvenus !\nCe « Grand Prix S-1 »…
+15 c'est l'occasion de se battre tous ensemble, de faire connaissance\net de bien s'amuser !
+16 Ça a l'air amusant !\nOn ne pourrait pas participer, nous aussi ?
+17 Je suis ravi que vous ayez envie de participer,\nmais une équipe sans aucun serpent, quand même…
+18 Alors faites équipe avec moi !\nComme ça, il y aura un serpent !
+19 C'est vrai ? Merci, Serpentin !
+20 Typ ! Avec Serpentin,\non peut participer, non ?
+21 … Très bien ! Par mon pouvoir d'organisateur,\nje vous y autorise ex-cep-tion-nel-le-ment !!
+22 Super ! Merci, Typ !
+23 Hahahaha !\nPour <NAME_NATSUME_8>, c'est un plaisir !
+24 Alors unissons nos forces\net gagnons, quoi qu'il arrive !
+25 Bien, tout le monde !\nLe premier tour va bientôt commencer !
+26 Votre premier adversaire est prêt et plein d'entrain !\nQuand vous serez prêts, adressez-vous à lui !
+
+@ev22_3200
+0 Serpentin, et toi, porteur de Watch… Superbe combat.\nVous êtes les vainqueurs du « Grand Prix S-1 » !
+1 Merci, tout le monde !\nC'est grâce à vous qu'on a gagné !
+2 Non, merci à toi aussi, Serpentin,\nd'avoir fait équipe avec nous !
+3 Bien… Nous voudrions procéder à la remise des prix,\nmais il y a un problème.
+4 Regardez ça.
+5 Hiiiin…
+6 Éliminé au premier tour,\nil est complètement abattu.
+7 Oh là là, Typ… !
+8 Avec un organisateur dans cet état, impossible de faire la remise des prix.\nDésolé, mais pourriez-vous remonter le moral de Typ ?
+9 Bon, il n'y a pas le choix…
+10 Laissez-nous faire !
+
+@ev22_3300
+0 Allez, Typ, courage !\nIl ne reste plus que la remise des prix !
+1 C'est vrai ! Ça ne te ressemble pas\nd'être déprimé comme ça !
+2 Haha, moi aussi, comme tout le monde…\nenfin, comme tout serpent, il m'arrive d'être déprimé……
+3 En fait, je comptais vous montrer en finale\ncontre vous, <NAME_NATSUME_8>…!
+4 Ce corps musclé, sculpté par un entraînement intensif,\net encore plus puissant… !
+5 Hein ?!!\nNon, ce n'est pas la peine… !!
+6 Tant pis, ici, ça ira ! Ici même, je vais montrer\nmes muscles d'acier à ma chère <NAME_NATSUME_8> !!
+7 Gyororooooon !
+8 Waaah !\nLe voilàààà ?!
+9 Typ ?!\nPourquoi tu prends ta forme Crépusculaire ?!
+10 Le grand match d'exhibi-serpent !!\n<NAME_NATSUME_8>, désolé de vous avoir fait attendre !!
+11 Quoiii !!\nOn n'a vraiment pas d'autre choix que de se battre ?!!
+12 Je vais vous aider !\nDans ces moments-là, il faut savoir s'amuser !

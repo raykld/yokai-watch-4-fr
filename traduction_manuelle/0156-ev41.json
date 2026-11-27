@@ -1,0 +1,1179 @@
+[
+  {
+    "source": "これは　どんどろじゃな。",
+    "french": "C'est un Potofeu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばば　[知/し]ってるのか？",
+    "french": "Mamie, tu connais ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ああ　[知/し]っているとも。\nどんどろとは　[古来/こらい]より[伝/つた]わる[巨大/きょだい]な[釜/かま]の[妖怪/ようかい]じゃ。",
+    "french": "Oui, bien sûr que je connais.\nLe Potofeu est un Yo-kai de marmite géante, connu depuis des temps anciens.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[大/おお]きな[戦/たたか]いが[起/お]こった[時/とき]　[戦場/せんじょう]で[散/ち]った\n[妖怪/ようかい]たちの[魂/たましい]が[集/あつ]まり　[生/う]まれると[言/い]われておる。",
+    "french": "On dit qu'il naît lors des grandes batailles,\nquand se rassemblent les âmes des Yo-kai tombés au combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "じゃが　どんどろは[古/いにしえ]の[妖怪/ようかい]…。\n[時代/じだい]とともに　[徐々/じょじょ]に[力/ちから]が[失/うしな]われているようじゃの…。",
+    "french": "Mais le Potofeu est un Yo-kai d'autrefois…\nIl semble perdre peu à peu ses forces avec le temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[弱/よわ]った[体/からだ]を　[休/やす]ませるために\nこの[屋敷/やしき]に[流/なが]れ[着/つ]いたんじゃろう。",
+    "french": "Il a dû échouer dans ce manoir\npour reposer son corps affaibli.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そんな！　かわいそう…　なんとかならないの？",
+    "french": "Non ! Le pauvre…\nOn ne peut rien faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "うーむ…　[方法/ほうほう]は　なくはないんじゃが…。\nしかたがない　おぬしたちにコレをやろう。",
+    "french": "Hmm… Il y a bien un moyen…\nTant pis, je vais vous donner ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "なんだ　このボロボロの[紙切/かみき]れ？",
+    "french": "C'est quoi, ce bout de papier tout abîmé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それは　どんどろの[作/つく]り[方/かた]を[記/しる]した[古/ふる]い[書物/しょもつ]じゃ。\n[要/よう]するに　[説明書/せつめいしょ]みたいなもんじゃのう。",
+    "french": "C'est un vieux grimoire qui explique comment fabriquer un Potofeu.\nEn gros, c'est une sorte de mode d'emploi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そこに[書/か]かれた[通/とお]りのものを　[釜/かま]に[入/い]れて[煮込/にこ]めば…\nあるいは　どんどろは[復活/ふっかつ]するかもしれん。",
+    "french": "Si on met dans la marmite ce qui est écrit dessus et qu'on fait mijoter…\nle Potofeu pourrait bien revenir à la vie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なーんだ！　あるんじゃない　こういうの！",
+    "french": "Ben voilà !\nIl existe, ce genre de truc !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ただし　[扱/あつか]いには[十分/じゅうぶん]　[気/き]をつけることじゃ。",
+    "french": "Mais manipule-le avec beaucoup de précautions.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "どんどろとは　たくさんの[魂/たましい]が\n[混/ま]ざりあっている　[不安定/ふあんてい]な[存在/そんざい]…。",
+    "french": "Le Potofeu est un être instable\noù se mêlent de nombreuses âmes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そこに　また[何/なに]かを[加/くわ]えるとなると\nどんなことが[起/お]きるのか　わしにもわからん。",
+    "french": "Y ajouter encore quelque chose…\nmême moi, je ne sais pas ce qui pourrait arriver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "まして　[CR2][説明書/せつめいしょ]を[無視/むし]して　[好/す]き[勝手/かって]に[物/もの]を[入/い]れる[C]など\n[絶対/ぜったい]にやってはならんぞ！",
+    "french": "Et surtout, [CR2]ignorer le mode d'emploi et y mettre n'importe quoi[C],\nil ne faut absolument pas le faire !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "よいか！　[CR2][絶対/ぜったい]に　[説明書/せつめいしょ][通/どお]りに[作/つく]るんじゃぞ！[C]",
+    "french": "Compris ! [CR2]Il faut absolument suivre le mode d'emploi à la lettre ![C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…どろっ！",
+    "french": "… Dorop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どろどろどろどろっ！",
+    "french": "Doro-doro-doro-dorop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぽんっ！",
+    "french": "Pop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]の[中/なか]から　[何/なに]か[出/で]てきた！\nせっかくだし　もらっちゃおうっと！",
+    "french": "Quelque chose est sorti de la marmite !\nTant qu'à faire, je le prends !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]の[中/なか]から　[何/なに]か[出/で]てきた…。\nせっかくだし　もらっておこう…。",
+    "french": "Quelque chose est sorti de la marmite…\nTant qu'à faire, je le prends…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]の[中/なか]から　[何/なに]か[出/で]てきた！\nせっかくだし　もらっちまおう！",
+    "french": "Quelque chose est sorti de la marmite !\nTant qu'à faire, je le garde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "さて　[次/つぎ]にやることは　[何/なに]かな…。",
+    "french": "Bon, qu'est-ce qu'il faut faire ensuite…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "どろどろどろどろっ！　どろどろどろどろっ！",
+    "french": "Doro-doro-doro-dorop ! Doro-doro-doro-dorop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぽぽぽーっんっ！",
+    "french": "Pop-pop-pooop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]の[中/なか]から　いろんなものが[出/で]てきた！\nラッキー！",
+    "french": "Plein de trucs sont sortis de la marmite !\nQuelle chance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]の[中/なか]から　いろんなものが[出/で]てきた…。\nやった…！",
+    "french": "Plein de trucs sont sortis de la marmite…\nGénial… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[釜/かま]の[中/なか]から　いろんなものが[出/で]てきたぞ！\nラッキー！",
+    "french": "Plein de trucs sont sortis de la marmite !\nQuelle chance !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…ごほっ！",
+    "french": "… Kof !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ごほごほっ！　げほげほげほっ！",
+    "french": "Kof kof ! Keuf keuf keuf !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　ごめん！\n[変/へん]なものを　[釜/かま]に[入/い]れちゃった！",
+    "french": "Ah, pardon !\nJ'ai mis un truc bizarre dans la marmite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　ごめん…。\n[変/へん]なものを　[釜/かま]に[入/い]れちゃったかな。",
+    "french": "Ah, pardon…\nJ'ai peut-être mis un truc bizarre dans la marmite.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あぁ　ごめん！\n[変/へん]なものを　[釜/かま]に[入/い]れちまった！",
+    "french": "Ah, pardon !\nJ'ai mis un truc bizarre dans la marmite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…ん？\n[釜/かま]の[中/なか]で　[何/なに]か[動/うご]いているような…。",
+    "french": "… Hm ?\nOn dirait que quelque chose bouge dans la marmite…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ぽーっんっ！",
+    "french": "Pooop !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "どろ～ん♪　どろ～ん♪",
+    "french": "Dorooon ♪ Dorooon ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おぬしたち　やるじゃないか。\nどんどろを[元気/げんき]にしてやれるとは…。",
+    "french": "Vous êtes doués, dites donc.\nRedonner la forme à un Potofeu…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[想像/そうぞう][以上/いじょう]に　[大変/たいへん]だったぜ…。\nもう　どんどろの[世話/せわ]はこりごりだ。",
+    "french": "C'était bien plus dur que je l'imaginais…\nS'occuper d'un Potofeu, j'en ai ma claque.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "だから　[最初/さいしょ]に[言/い]ったじゃろうが。\n[何/なに]が[起/お]こるかわからんと。",
+    "french": "Je te l'avais bien dit dès le début.\nQu'on ne savait pas ce qui pouvait arriver.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも　[元気/げんき]になってよかったね！",
+    "french": "Mais tant mieux s'il a retrouvé la forme !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "どろ～ん♪　どんどろろ～ん♪",
+    "french": "Dorooon ♪ Potofeu-dorooon ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "おや…　どんどろのやつ\nおぬしたちのことが　[気/き]に[入/い]ったようじゃぞ。",
+    "french": "Oh… On dirait que le Potofeu\nvous a pris en affection.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "なんだよ～！\nまだ　オレたちに[世話/せわ]をさせるつもりか？",
+    "french": "Quoi ?!\nIl compte encore nous faire faire du baby-sitting ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そういわず　かわいがってやれ。\nほれ　よく[見/み]てみると　[愛/あい]らしい[顔/かお]をしとるじゃろ？　",
+    "french": "Ne dis pas ça, sois gentil avec lui.\nAllez, regarde-le bien, il a une bouille adorable, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "どんどろは　しばらくこの[屋敷/やしき]に[残/のこ]るようじゃ。\nたまに[顔/かお]を[出/だ]して　[遊/あそ]んでやるとよい。",
+    "french": "Le Potofeu va rester un moment dans ce manoir.\nPasse de temps en temps jouer avec lui.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[地道/じみち]に[相手/あいて]をしてやれば　そのうち\n[CR2][魂/こん]カツが　できるようになるかもしれんからの。[C]",
+    "french": "Si tu t'en occupes patiemment, un jour peut-être,\n[CR2]tu pourras l'invoquer avec l'application des âmes.[C]",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "どっろ～ん♪♪♪",
+    "french": "Dorooooon ♪♪♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4500.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あはは　うれしそう！",
+    "french": "Ha ha, il est content !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　うれしそうにしてるね。",
+    "french": "Oui, il a l'air content.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おぉ！　うれしそうにしてるな！",
+    "french": "Oh ! Il a l'air content !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "どろぉぉぉ～～～ん♪♪♪",
+    "french": "Dorooooooon ♪♪♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べた[後/あと]は　[遊/あそ]びたいって？\nしょうがないな　[一緒/いっしょ]に[遊/あそ]ぼうか！",
+    "french": "Après avoir mangé, tu veux jouer ?\nBon, d'accord, on joue ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べた[後/あと]は　[遊/あそ]びたいって？\nそれじゃあ　[一緒/いっしょ]に[遊/あそ]ぼうか！",
+    "french": "Après avoir mangé, tu veux jouer ?\nAlors jouons ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べた[後/あと]は　[遊/あそ]びたいって？\nしょうがないな　[一緒/いっしょ]に[遊/あそ]ぼうか。",
+    "french": "Après avoir mangé, tu veux jouer ?\nBon, d'accord, jouons ensemble.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[食/た]べた[後/あと]は　[遊/あそ]びたいって？\nしょうがないな　[一緒/いっしょ]に[遊/あそ]ぶか！",
+    "french": "Après avoir mangé, tu veux jouer ?\nBon, d'accord, on joue !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "どろぉぉぉぉぉぉぉぉ～～～ん♪♪♪",
+    "french": "Doroooooooooooooon ♪♪♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4600.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "どろん…。",
+    "french": "Doron…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どうしたんだろう　この[妖怪/ようかい]…。\n[元気/げんき]がなさそうだな…。",
+    "french": "Qu'est-ce qu'il a, ce Yo-kai… ?\nIl n'a pas l'air en forme…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どうしたんだろう　この[妖怪/ようかい]…。\n[元気/げんき]がなさそうだね…。",
+    "french": "Qu'est-ce qu'il a, ce Yo-kai… ?\nIl n'a pas l'air en forme…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんに[聞/き]いてみよう…。\n[何/なに]か　[知/し]っているかもしれない。",
+    "french": "Demandons à Mamie…\nElle sait peut-être quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おばばに[聞/き]いてみるか…。\n[何/なに]か　[知/し]っているかもしれないし。",
+    "french": "Je vais demander à Mamie…\nElle sait peut-être quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "よし　さっそく　[説明書/せつめいしょ]を[見/み]てみよう。\nなになに…　はじめにやることは…。",
+    "french": "Bon, regardons tout de suite le mode d'emploi.\nVoyons voir… La première chose à faire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "『[妖怪/ようかい]の[魂/こん]の[代/か]わりとして　こけしを[CG2]３[個/こ][C]ほど[与/あた]える。\n[CG2][銀/ぎん]でできている[C]ものが　[望/のぞ]ましい』",
+    "french": "« À la place d'âmes de Yo-kai, donner [CG2]trois[C] poupées.\nDe préférence [CG2]en argent[C]. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]を　あげようかな？<SEL1510/0/3>",
+    "french": "Qu'est-ce que je lui donne ?<SEL1510/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ごめんね…\nまた[今度/こんど]　あげるから…。",
+    "french": "Désolé…\nJe t'en donnerai une autre fois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ごめんな…\nまた[今度/こんど]　あげるから…。",
+    "french": "Désolé…\nJe t'en donnerai une autre fois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…と　[思/おも]ったけど\nあげられるものを　[持/も]ってなかった…。",
+    "french": "… C'est ce que je pensais faire,\nmais je n'ai rien à lui donner…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "また　[今度/こんど]にしよう…。",
+    "french": "Ce sera pour une autre fois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "また　[今度/こんど]にするか…。",
+    "french": "Ce sera pour une autre fois…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "どろん！　どろん！",
+    "french": "Doron ! Doron !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとだけ　[元気/げんき]が[出/で]てきたね！\nさて　[次/つぎ]にやることは…　なになに…。",
+    "french": "Il a repris un peu de forces !\nBon, la suite… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっとだけ　[元気/げんき]が[出/で]てきたね。\nさて　[次/つぎ]にやることは…　なになに…。",
+    "french": "Il a repris un peu de forces.\nBon, la suite… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "お　ちょっと[元気/げんき]が[出/で]てきたな！\nさて　[次/つぎ]にやることは…　なになに…。",
+    "french": "Oh, il a repris un peu de forces !\nBon, la suite… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "『[魂/たましい]へのお[供/そな]え[物/もの]として\n[CG2][甘/あま]い[焼/や]き[菓子/がし][C]を[CG2]３[個/こ][C][与/あた]える』",
+    "french": "« En offrande aux âmes,\ndonner [CG2]trois[C] [CG2]pâtisseries sucrées[C]. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]を　あげようかな？<SEL1511/0/3>",
+    "french": "Qu'est-ce que je lui donne ?<SEL1511/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4630.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "どろ～ん！　どろ～ん！",
+    "french": "Dorooon ! Dorooon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ますます　[元気/げんき]が[出/で]てきたね！\nさて　[次/つぎ]にやることは…　なになに…。",
+    "french": "Il est de plus en plus en forme !\nBon, la suite… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ますます　[元気/げんき]が[出/で]てきたみたい。\nさて　[次/つぎ]にやることは…　なになに…。",
+    "french": "On dirait qu'il est de plus en plus en forme.\nBon, la suite… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ますます　[元気/げんき]が[出/で]てきたな！\nさて　[次/つぎ]にやることは…　なになに…。",
+    "french": "Il est de plus en plus en forme !\nBon, la suite… Voyons voir…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "『[CG2][山盛/やまも]り[C]の　[CG2][極上/ごくじょう]の[肉/にく][C]を[与/あた]える』",
+    "french": "« Donner [CG2]une montagne[C]\nde [CG2]viande de premier choix[C]. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]を　あげようかな？<SEL1512/0/3>",
+    "french": "Qu'est-ce que je lui donne ?<SEL1512/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4640.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あははっ　もう[元気/げんき]いっぱいだね！\n[作業/さぎょう]も　そろそろ[仕上/しあ]げかな？",
+    "french": "Ha ha, il pète la forme !\nOn arrive bientôt à la fin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あははっ　もう[元気/げんき]いっぱいだね。\n[作業/さぎょう]も　そろそろ[仕上/しあ]げかな？",
+    "french": "Ha ha, il pète la forme.\nOn arrive bientôt à la fin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あははっ　もう[元気/げんき]いっぱいだ！\n[作業/さぎょう]も　そろそろ[仕上/しあ]げかな？",
+    "french": "Ha ha, il pète la forme !\nOn arrive bientôt à la fin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "さて　[最後/さいご]にやることは…　なになに…？",
+    "french": "Bon, la dernière chose à faire… Voyons voir… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "『[元気/げんき]になったどんどろと　[命/いのち]がけで[遊/あそ]んであげる』",
+    "french": "« Jouer au péril de sa vie avec le Potofeu revigoré. »",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…[命/いのち]がけ？",
+    "french": "… Au péril de sa vie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "どろ～ん♪　どろ～ん♪　どろ～ん♪",
+    "french": "Dorooon ♪ Dorooon ♪ Dorooon ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4650.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "こんにちは　どんどろ！",
+    "french": "Salut, Potofeu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4660.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "どろ～ん…　どろ～ん…。",
+    "french": "Dorooon… Dorooon…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4660.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "どうしたの？　おなかがすいたの？",
+    "french": "Qu'est-ce qu'il y a ? Tu as faim ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4660.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうした？　おなかがすいたのか？",
+    "french": "Qu'est-ce qu'il y a ? T'as faim ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4660.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]を　あげようかな？<SEL1513/0/3>",
+    "french": "Qu'est-ce que je lui donne ?<SEL1513/0/3>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4660.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…と[思/おも]ったけど\nアイテムを[持/も]っていなかった！",
+    "french": "… C'est ce que je pensais faire,\nmais je n'ai aucun objet !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4680.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…と[思/おも]ったけど\nアイテムを[持/も]ってねーよ！",
+    "french": "… C'est ce que je pensais faire,\nmais j'ai pas d'objet !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4680.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "はい　そろそろおしまい！",
+    "french": "Allez, c'est bientôt fini !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "はい　そろそろおしまい。",
+    "french": "Allez, c'est bientôt fini.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お[礼/れい]にくれるの？　ありがとう！",
+    "french": "Tu me le donnes pour me remercier ? Merci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4700.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あぶなかった…！\nまさか　[釜/かま]の[中/なか]から[妖怪/ようかい]が[出/で]てくるなんて…。",
+    "french": "C'était moins une… !\nUn Yo-kai qui sort de la marmite, je n'aurais jamais cru…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あぶなかった…！\nまさか　[釜/かま]の[中/なか]から[妖怪/ようかい]が[出/で]てくるとは…！",
+    "french": "C'était moins une… !\nUn Yo-kai qui sort de la marmite, j'en reviens pas… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "このうわさって…\nオレの[家/いえ]じゃねーか！",
+    "french": "Cette rumeur…\nmais c'est chez moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[灯台下暗/とうだいもとくら]しってやつだね…。",
+    "french": "C'est ce qu'on appelle ne pas voir\nce qu'on a sous le nez…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[屋敷/やしき]の[中/なか]を\n[CR]サーチ[C]してみよう。",
+    "french": "Faisons une [CR]recherche[C]\ndans le manoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やるなって[言/い]われると\nやりたくなるよな…。",
+    "french": "Quand on te dit de ne pas faire un truc,\nça donne encore plus envie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[注意/ちゅうい]されたそばから\nなんてことを！",
+    "french": "Juste après avoir été prévenu,\nquelle idée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "とにかく　もう[一度/いちど]\nどんどろを[調/しら]べてみよう。",
+    "french": "En tout cas, examinons encore\nune fois le Potofeu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_4820.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

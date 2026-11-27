@@ -1,0 +1,87 @@
+# Chapitre 8 — Lame raphia, rituel au Mont Zéphyr, Enma (ev08_2700 à ev08_3000)
+# 双剣山 = Mont Zéphyr
+
+@ev08_2700
+0 Haha, vous êtes forts, vous !\nVous me plaisez !
+1 Même en bébé,\nFudo Myou ne vous a pas reconnus pour rien.
+2 Je te le ré-pè-te,\nje suis pas un bébé, je suis Jr !
+3 J'ai l'impression que ça ne change pas grand-chose…
+4 Bon, mon combat contre Byakko est réglé,\nalors je rentre !
+5 Waaaah…\nAprès m'être défoulé, j'ai sommeil…
+6 Bon, salut !
+7 Ah, il est redevenu une épée sacrée…
+8 Byakko, dieu guerrier…\nPrête-nous ta force pour vaincre Mavrilyos.
+9 Ouais, d'accord ! Vous êtes forts !\nEt le vieux Genbu et Suzaku vous ont reconnus, apparemment.
+10 Merci, Byakko… !
+11 Et puis… les rumeurs sur Mavrilyos\nsont arrivées jusqu'à nos oreilles.
+12 Dans le monde des Yo-kai aussi, Mavrilyos se fait de plus en plus actif.\nC'est pour ça que je surveillais les intrus plus sévèrement que d'habitude.
+13 Mavrilyos… On ne peut plus le laisser faire ce qu'il veut,\nni dans le monde des humains, ni dans celui des Yo-kai…
+14 Ouais, j'ai compris\nque vous vouliez protéger votre monde.
+15 C'est parce qu'on a des choses à protéger qu'on devient forts.\nJe vous reconnais comme les nouveaux porteurs de mon pouvoir !
+16 Je libère le sceau de mon pouvoir pour le confier\nà son véritable porteur ! Apparais, « Lame raphia » !
+17 La Lame raphia… !
+18 Toi, là, tu es le porteur de la Yo-kai Watch Anima.\nJe te confie mon pouvoir de bête légendaire !
+19 Oh, la forme du grand tigre ! Super !\nMerci, Byakko !
+20 On a enfin réuni les cinq épées sacrées… !
+21 Avec ça, on peut éveiller <NAME_NATSUME_8> !
+22 Et donc, comment on fait pour l'éveiller ?
+23 « Au sommet du mont aux deux cornes, si près du ciel, où réside l'oiseau sacré,\noffrez les cinq épées précieuses et accomplissez le rituel de libération. »
+24 … Voilà ce qui est écrit dans les livres sur la princesse oni.
+25 L'endroit est sans doute le Mont Zéphyr, dans le monde des Yo-kai.
+26 Le Mont Zéphyr…  Mais il y a deux sommets, non ?\nOn doit offrir les épées sacrées sur lequel ?
+27 L'oiseau sacré, c'est sûrement Suzaku.
+28 Le [CR2]sommet est[C], où la Lame exaltante était scellée,\ndoit être le lieu du rituel.
+29 Le Mont Zéphyr… Si j'y vais,\nje pourrai m'éveiller en Kaïa…
+30 Allons-y !
+31 Oh, si vous êtes pressés, je vous ramène\njusqu'à l'entrée de la forêt Raphiakko !
+32 Après tout, je suis Byakko le rapide.\nCe sera fait en un clin d'œil !
+33 Oh ! Super, merci !\nMais ne nous fais pas tomber en route, hein !
+34 Alors, on compte sur toi, Byakko !
+
+@ev08_2800
+0 Et voilà, on est arrivés !\nQu'est-ce qu'on a grimpé !
+1 Ugh, c'est haut…\nMême après plusieurs fois, quand je regarde en bas, j'ai peur.
+2 C'est ici que j'ai invoqué une bête légendaire pour la première fois…\nÇa me rappelle des souvenirs.
+3 Depuis, on a parcouru plein de mondes.
+4 Oui, et on a plein de nouveaux amis !
+5 Je n'aurais jamais cru vivre une aventure\ncomme ça avec <NAME_KETA_8888>.
+6 Moi non plus, je ne pensais pas me battre pour sauver le monde\navec <NAME_FUMI_8888> et vous tous.
+7 Oui… ! C'est cette Yo-kai Watch\nqui nous a tous réunis.
+8 … D'ailleurs, quand on a obtenu la Lame exaltante ici,\nAntony était encore notre ennemi.
+9 On avait l'épée sacrée et on allait rentrer,\nquand Sodartha et Yoros nous ont attaqués d'un coup !
+10 Hein, il s'est passé ça ?
+11 Oui, mais maintenant,\non se bat ensemble.
+12 Hmph, ne dites pas de niaiseries.\nJe ne fais que servir la princesse.
+13 Pour reprendre la volonté de feu Yoros\net accomplir le vœu le plus cher de notre clan… voilà tout.
+14 Professeur Yoros…
+15 Je ne laisserai plus Mavrilyos blesser qui que ce soit… !
+16 Venez, princesse…
+17 Le temps presse.\nC'est moi qui vais accomplir le rituel d'éveil.
+18 Êtes-vous prête… ?
+19 Oui… ! Allons-y !
+
+@ev08_2850
+0 Toi… Kaïa, princesse du clan des onis qui règne sur le monde des Yo-kai.
+1 Moi… En ce lieu, par les cinq épées précieuses,\nje vais libérer ton âme.
+2 Ô cinq dieux qui résidez dans les glorieuses épées précieuses…\nrassemblez-vous auprès de ma princesse !
+3 L'heure est venue… Éveille-toi enfin de ton long sommeil… Kaïa !
+4 N'utilise pas ces épées !!
+5 Trop tard… !
+6 Enma ?! Ne te mets pas en travers de mon chemin !
+7 Ces épées n'éveilleront pas Kaïa !
+8 Tout cela n'était qu'une fausse légende créée par Mavrilyos… !
+9 Qu… Quoi… ?!
+10 Ngh, je ne peux pas laisser Mavrilyos ressusciter !
+11 Raaaaaaaaah !!
+12 Seigneur Enma… !!
+
+@ev08_3000
+0 Ngh… Je n'ai pas pu l'arrêter… !
+1 Mais… ce n'est pas fini !!
+2 Peine perdue…
+3 J'attendais ce moment…
+4 Tous les mondes, tous les Yo-kai…
+5 m'obéiront… !
+6 Je ne te laisserai paaaaas !!
+7 Même le roi du monde des Yo-kai… n'est plus un adversaire pour moi.
+8 Seigneur… Enma… ?

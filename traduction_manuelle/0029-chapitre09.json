@@ -1,0 +1,1267 @@
+[
+  {
+    "source": "[鬼族/おにぞく]の[姫/ひめ]『[朱夏/しゅか]』の[力/ちから]があれば\n[世界/せかい]から　[空亡/そらなき]ウイルスを[消/け]すことができる…",
+    "french": "Avec le pouvoir de « Kaïa », la princesse du clan des onis,\non pourrait effacer le virus Mavrilyos du monde…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[朱夏/しゅか]の[生/う]まれ[変/か]わりである[少女/しょうじょ]は\nその[力/ちから]の[覚醒/かくせい]を　[急/いそ]いでいた",
+    "french": "La jeune fille, réincarnation de Kaïa,\ns'empressait d'éveiller ce pouvoir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[鬼姫/おにひめ]の[力/ちから]を[復活/ふっかつ]させるために[必要/ひつよう]なのは\n[五/いつ]つの[妖聖剣/ようせいけん]",
+    "french": "Pour faire renaître le pouvoir de la princesse oni,\nil fallait les cinq épées sacrées.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[多/おお]くの[困難/こんなん]を[乗/の]り[越/こ]え　ついに\nその[全/すべ]てを[手/て]に[入/い]れた　[妖怪探偵団/ようかいたんていだん]は…",
+    "french": "Après avoir surmonté bien des épreuves,\nles détectives Yo-kai les obtinrent enfin toutes…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[集/あつ]めた[妖聖剣/ようせいけん]を[天/てん]にかかげ\n[鬼姫復活/おにひめふっかつ]の[儀式/ぎしき]をとりおこなった",
+    "french": "Ils levèrent les épées sacrées vers le ciel\net accomplirent le rituel de renaissance de la princesse oni.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "だが　この[儀式/ぎしき]は　[空亡/そらなき]の[恐/おそ]るべきワナであった…",
+    "french": "Mais ce rituel était un terrible piège de Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]は　[自/みずか]らの[封印/ふういん]を[解/と]くために\n[鬼姫復活/おにひめふっかつ]という　[真/ま]っ[赤/か]なウソの[伝承/でんしょう]を[広/ひろ]めたのだ",
+    "french": "Pour briser son propre sceau, Mavrilyos avait répandu\nune légende mensongère sur la renaissance de la princesse oni.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そうして　まんまと[力/ちから]を[取/と]り[戻/もど]した[空亡/そらなき]は\nまたたく[間/ま]に　[巨大/きょだい]な[姿/すがた]となってよみがえり",
+    "french": "Ayant ainsi récupéré son pouvoir, Mavrilyos\nressuscita aussitôt sous une forme gigantesque,",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[立/た]ち[向/む]かってきたエンマ[様/さま]に\n[邪悪/じゃあく]な[妖術/ようじゅつ]を　[撃/う]ち[放/はな]った",
+    "french": "et lança un sortilège maléfique\nsur le seigneur Enma, venu l'affronter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "それは　[時/とき]を[超/こ]え　あらゆる[時代/じだい]から\n『エンマ』という[妖怪/ようかい]の[存在/そんざい]を[消/け]し[去/さ]ってしまうという",
+    "french": "Ce sortilège traversait le temps et effaçait\nde toutes les époques l'existence du Yo-kai nommé « Enma ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[次元/じげん]を[超越/ちょうえつ]する　[圧倒的/あっとうてき]パワーの[妖術/ようじゅつ]であった…",
+    "french": "Un sortilège d'une puissance écrasante,\nqui transcende les dimensions…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "やはり　エンマ[様/さま]の[気配/けはい]は\nどの[時代/じだい]からも[消/き]えうせている…。",
+    "french": "Je ne sens plus la présence du seigneur Enma,\nà aucune époque…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あらゆる[妖怪/ようかい]の[頂点/ちょうてん]に[立/た]つ　あのエンマ[様/さま]が\nこうも[簡単/かんたん]に　やられてしまうとは…！",
+    "french": "Le seigneur Enma, qui règne sur tous les Yo-kai,\nvaincu aussi facilement… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "マズい[事態/じたい]になったな。",
+    "french": "La situation est grave.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "『[朱/あか]き[光/ひかり]は　[集/つど]いし[守護者/しゅごしゃ]と[共/とも]に\nミカドとイザナの[王/おう]を[束/たば]ね　[絆/きずな]の[光/ひかり]は[強/つよ]く[煌/きら]めく』…",
+    "french": "« La lumière écarlate, avec les gardiens réunis, unira\nles rois Mikado et Izana, et la lumière du lien brillera avec force. »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "あの[予言/よげん]に[書/か]かれた　ミカドの[王/おう]とは\nエンマの[一族/いちぞく]の　[古/ふる]き[呼/よ]び[名/な]だ。",
+    "french": "Le roi Mikado de cette prophétie,\nc'est l'ancien nom de la famille d'Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "だが　ミカド[族/ぞく]の[生/い]き[残/のこ]りであるエンマが[消/き]えた[今/いま]\n[私/わたし]たちに　[空亡/そらなき]の[怨念/おんねん]を[止/と]める[手段/しゅだん]はない…。",
+    "french": "Mais maintenant qu'Enma, le dernier des Mikado, a disparu,\nnous n'avons plus aucun moyen d'arrêter la rancœur de Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]が…　[倒/たお]せないなんて…。",
+    "french": "On ne peut pas… vaincre Mavrilyos…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子/しゅてんどうじ]…！　[貴様/きさま]が　[鬼姫/おにひめ]の[力/ちから]など\n[求/もと]めさえしなければ…！！",
+    "french": "Sodartha… ! Si tu n'avais pas convoité\nle pouvoir de la princesse oni… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "オレは…　ただ　[姫/ひめ]の[力/ちから]を…\n[全/すべ]てを　[取/と]り[戻/もど]すつもりで…！",
+    "french": "Je voulais seulement… retrouver le pouvoir\nde la princesse… et tout le reste… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]を[倒/たお]すには　エンマの[力/ちから]が[必要/ひつよう]だ。\nならば　[我/われ]らのすべきことは[決/き]まっている。",
+    "french": "Pour vaincre Mavrilyos, il nous faut le pouvoir d'Enma.\nAlors ce que nous devons faire est clair.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "エンマを[消/け]した　[空亡/そらなき]の[術/じゅつ]の[謎/なぞ]を[解/と]き[明/あ]かし\n[再/ふたた]び　エンマをこの[世界/せかい]に[復活/ふっかつ]させるのだ！！",
+    "french": "Percer le mystère du sortilège de Mavrilyos qui a effacé Enma,\net ramener Enma dans ce monde !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]の[存在/そんざい]を[消/け]してしまうほどの\n[暗黒妖術/あんこくようじゅつ]の[正体/しょうたい]　か…。",
+    "french": "La nature d'une magie noire capable\nd'effacer l'existence du seigneur Enma, hein…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あれっ　そういえば…　『[存在/そんざい]が[消/き]える』ってヤツ\nオレたち　[前/まえ]に[見/み]たことあるよね…？",
+    "french": "Hé, au fait… « disparaître de l'existence »,\non a déjà vu ça, non… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ほら　<NAME_NATSUME_8>さんとケースケが\nオレのせいで　[消/き]えかけちゃったとき！！",
+    "french": "Tu sais, quand <NAME_NATSUME_8> et Nolan\nont failli disparaître à cause de moi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "なんだと…？\nその[話/はなし]　くわしく[聞/き]かせてみせよ。",
+    "french": "Comment… ?\nRaconte-moi ça en détail.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うん！　あのね…",
+    "french": "Oui ! En fait…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…　[未来/みらい]の[世界/せかい]にとどまり[続/つづ]けたことで\n[娘/むすめ]たちの[存在/そんざい]が　[消/き]えかけたというのか。",
+    "french": "Je vois… En restant dans le futur,\nl'existence de tes enfants a failli s'effacer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "うん！　でもオレが<NAME_FUMI_8888>ちゃんに[会/あ]ったら\n<NAME_NATSUME_8>さんもケースケも　[元/もと]に[戻/もど]れたんだ。",
+    "french": "Oui ! Mais quand j'ai retrouvé <NAME_FUMI_8888>,\n<NAME_NATSUME_8> et Nolan sont redevenus normaux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "なんで[戻/もど]れたのかは\nよくわかんないんだけど…。",
+    "french": "Je ne sais pas trop\npourquoi ils sont revenus…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんは　オレたちが\n『キズナをつなぐ[者/もの]』だって[言/い]ってたよ。",
+    "french": "Mamie a dit qu'on était\n« ceux qui relient les liens ».",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>が[生/う]まれるはずの[世界/せかい]では\nお[前/まえ]たちふたりのキズナが　[続/つづ]いていたのだろう。",
+    "french": "Dans le monde où <NAME_NATSUME_8> devait naître,\nle lien entre vous deux continuait sans doute.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "[変/か]わろうとしていた[過去/かこ]を　[元/もと]に[戻/もど]すことで\n[娘/むすめ]の[未来/みらい]が[正/ただ]しい[状態/じょうたい]に[戻/もど]った…　ということだな。",
+    "french": "En remettant en ordre le passé qui allait changer,\nl'avenir de ta fille est revenu à la normale… voilà tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "『キズナをつなぐ[者/もの]』か…。",
+    "french": "« Ceux qui relient les liens »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]が[消/き]えた[理由/りゆう]として\n[考/かんが]えてみるのも　[悪/わる]くないかもしれぬが…。",
+    "french": "Comme piste pour expliquer la disparition du seigneur Enma,\nça mérite peut-être réflexion…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ぬらりひょん　お[前/まえ]は　エンマが[生/う]まれる[前/まえ]から\n[大王/だいおう]の[側近/そっきん]をつとめていたのだったな。",
+    "french": "Zazel, tu étais déjà le conseiller du grand roi\navant même la naissance d'Enma, n'est-ce pas ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "ならば　エンマの[出生/しゅっせい]について\nくわしいことを　[知/し]っているのではないか？",
+    "french": "Alors tu dois connaître\nles détails de la naissance d'Enma ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "エンマ[様/さま]は　いまから１００[年/ねん][近/ちか]く[前/まえ]\n[先代閻魔大王/せんだいえんまだいおう]の[孫/まご]として　お[生/う]まれになった。",
+    "french": "Le seigneur Enma est né il y a près de cent ans,\npetit-fils du précédent grand roi Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "だが…　エンマ[様/さま]のお[父上/ちちうえ]も　お[母上/ははうえ]も\n[私/わたし]にはどうしても　[思/おも]い[出/だ]せぬのだ。",
+    "french": "Mais… le père et la mère du seigneur Enma,\nimpossible de m'en souvenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "なんだと…　どういうことだ？",
+    "french": "Comment… ? Qu'est-ce que ça veut dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "それだけではない　エンマ[様/さま]が[生/う]まれた[日/ひ]のことは\nなぜかどれも　[記憶/きおく]があいまいなのだ。",
+    "french": "Et ce n'est pas tout : tous mes souvenirs\ndu jour de sa naissance sont flous, je ne sais pourquoi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "それも[空亡/そらなき]の[術/じゅつ]が　[関係/かんけい]しているのかもしれんな…。",
+    "french": "Le sortilège de Mavrilyos y est peut-être pour quelque chose…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "[唯一/ゆいいつ]　[私/わたし]が[確実/かくじつ]に[覚/おぼ]えているのは…　あの[日/ひ]あの[場所/ばしょ]で\n[CR2]『[閻魔武闘会/えんまぶとうかい]』[C]が[行/おこな]われていたというコトだ。",
+    "french": "La seule chose dont je me souviens avec certitude… c'est que ce jour-là,\nà cet endroit, se tenait le [CR2]« tournoi d'Enma »[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]！？\n[次/つぎ]の[閻魔大王/えんまだいおう]を[決/き]めるっていう　あの…！？",
+    "french": "Le tournoi d'Enma ?!\nCelui qui désigne le prochain grand roi Enma… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "なに…　[知/し]っているのか　お[前/まえ]たち！",
+    "french": "Comment… Vous le connaissez ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "[知/し]ってるもなにも　オレたち\nその[大会/たいかい]に　[出/で]るつもりなんだ！！",
+    "french": "Bien sûr, on compte même\nparticiper à ce tournoi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "オレの[母/かあ]ちゃんや　イツキの[姉/ねえ]ちゃんの[魂/たましい]を[奪/うば]った\nヤツが　[閻魔大王/えんまだいおう]の[座/ざ]も[奪/うば]おうとしている…。",
+    "french": "Celui qui a volé l'âme de ma mère et de la sœur de Daniel\nveut aussi s'emparer du trône du grand roi Enma…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "オレたちは　そいつに[勝/か]って\n[魂/たましい]を[取/と]り[戻/もど]さなくちゃいけないんだ！！",
+    "french": "On doit le battre\net récupérer les âmes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "[消/き]えたエンマ[様/さま]　そして[人間/にんげん]の[魂/たましい]…。\nあの[日/ひ]の[出来事/できごと]と　[関係/かんけい]があるのだろうか…？",
+    "french": "La disparition du seigneur Enma, et les âmes humaines…\nOnt-elles un lien avec les événements de ce jour-là… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "それを[突/つ]き[止/と]めるためにも\n[閻魔武闘会/えんまぶとうかい]に　[探偵団/たんていだん]を[向/む]かわせるしかあるまい。",
+    "french": "Pour le découvrir,\nil faut envoyer les détectives au tournoi d'Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "エンマを[心配/しんぱい]する[気持/きも]ちもわかるが\n[我々/われわれ]は　[空亡/そらなき]に[立/た]ち[向/む]かう[兵/へい]を[集/あつ]めよう。",
+    "french": "Je comprends ton inquiétude pour Enma, mais nous,\nrassemblons des soldats pour affronter Mavrilyos.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        39
+      ]
+    ]
+  },
+  {
+    "source": "ああ…　そうだな。",
+    "french": "Oui… Tu as raison.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]は　[本来/ほんらい]　[人間/にんげん]が[出/で]ることはできぬ[大会/たいかい]。\nゆえに　お[前/まえ]たちにこれを[渡/わた]しておく。",
+    "french": "Normalement, les humains ne peuvent pas participer au tournoi d'Enma.\nC'est pourquoi je vous confie ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        41
+      ]
+    ]
+  },
+  {
+    "source": "これで　[閻魔武闘会/えんまぶとうかい]に[出/だ]してもらえるの！？",
+    "french": "Avec ça, on pourra participer au tournoi d'Enma ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        42
+      ]
+    ]
+  },
+  {
+    "source": "[残念/ざんねん]だが　そこまではできん。\nこれはあくまでも　[閻魔宮殿/えんまきゅうでん]に[入/はい]るための[許可証/きょかしょう]だ。",
+    "french": "Hélas, je ne peux pas aller jusque-là.\nCe n'est qu'un laissez-passer pour entrer au palais d'Enma.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "これをもって　[閻魔宮殿/えんまきゅうでん]にいらっしゃる\n[閻魔大王/えんまだいおう]に　[大会/たいかい]の[参加/さんか]を[直談判/じかだんぱん]するがいい。",
+    "french": "Avec ceci, allez voir le grand roi Enma au palais d'Enma\net demandez-lui en personne de participer au tournoi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        44
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ…　[空亡/そらなき]がエンマを[消/け]した[術/じゅつ]の[正体/しょうたい]は\n[我々/われわれ]にもわからぬ　[謎/なぞ]に[包/つつ]まれている。",
+    "french": "Détectives Yo-kai… Le sortilège par lequel Mavrilyos a effacé Enma\nreste un mystère, même pour nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        45
+      ]
+    ]
+  },
+  {
+    "source": "だが　[数多/かずおお]くの[怪奇案件/かいきあんけん]を[解決/かいけつ]してきた\nお[前/まえ]たちなら　きっと[突/つ]き[止/と]められるはずだ！",
+    "french": "Mais vous, qui avez résolu tant d'affaires étranges,\nvous finirez sûrement par le percer à jour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        46
+      ]
+    ]
+  },
+  {
+    "source": "[行/ゆ]くぞ　ぬらりひょん。\n[妖魔界中/ようまかいじゅう]の[強者/つわもの]を[集/あつ]め　[戦/たたか]いにそなえねば。",
+    "french": "Allons-y, Zazel.\nIl faut rassembler les guerriers de tout le monde des Yo-kai et se préparer au combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        47
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　ぬらりひょん　カイラ[様/さま]！\nオレたち　がんばってくるよ！！",
+    "french": "Merci, Zazel, Roi Ananta !\nOn va faire de notre mieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        48
+      ]
+    ]
+  },
+  {
+    "source": "オレたちのお[願/ねが]い　ちゃんと[閻魔大王様/えんまだいおうさま]に[話/はな]せば\n[分/わ]かってもらえるよね。",
+    "french": "Si on explique bien notre demande au grand roi Enma,\nil comprendra, hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        49
+      ]
+    ]
+  },
+  {
+    "source": "きっと[大丈夫/だいじょうぶ]だよ。\nイツキやタエちゃんも[呼/よ]んで　みんなでお[願/ねが]いしよう！",
+    "french": "Ça va aller, c'est sûr.\nOn n'a qu'à appeler Daniel et Colette et demander tous ensemble !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        50
+      ]
+    ]
+  },
+  {
+    "source": "おお　おぬしら！\nその[前/まえ]に　ちょっと[来/き]なさい！！",
+    "french": "Oh, vous autres !\nAvant ça, venez par ici !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        51
+      ]
+    ]
+  },
+  {
+    "source": "[心強/こころづよ]～い[味方/みかた]が　[来/き]てくれたぞい！\nとにかく　こっちで[話/はなし]を[聞/き]くのじゃ！！",
+    "french": "Un allié de poids est venu nous rejoindre !\nEn tout cas, venez écouter !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        52
+      ]
+    ]
+  },
+  {
+    "source": "オレたちに　[味方/みかた]…？\nみんな　[行/い]ってみよう！",
+    "french": "Un allié… pour nous ?\nAllons voir, tout le monde !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0200.cfg.bin",
+        53
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん　オレたちの[味方/みかた]って　どんな[人/ひと]！？",
+    "french": "Mamie, c'est qui, notre allié ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うむ　それはな…",
+    "french": "Eh bien, c'est…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "へへへっ　オレ[様/さま]だぜ！",
+    "french": "Hé hé, c'est moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "なっ　[不動明王/ふどうみょうおう]ボーイ！？",
+    "french": "Qu… Fudo-Myou Jr ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[白虎/びゃっこ]の[戦/たたか]いのあと　[見/み]なかったけど…\nまた[出/で]てきてくれたんだ！",
+    "french": "On ne l'avait plus vu depuis le combat contre Byakko…\nIl est revenu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "へへっ　すげー[戦/たたか]いのニオイがしてきたから\nオレ[様/さま]の[出番/でばん]なんじゃないかと[思/おも]ってさ！！",
+    "french": "Hé hé, ça sentait le gros combat,\nalors je me suis dit que c'était mon tour !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]は[復活/ふっかつ]してしまったが\n[落/お]ち[込/こ]むばかりが[人生/じんせい]ではない　ということじゃな！",
+    "french": "Mavrilyos est ressuscité, mais dans la vie,\nil ne faut pas que se lamenter, voilà !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あの…　ちょっといいかな？",
+    "french": "Euh… Je peux te poser une question ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]は　あのフドウ[雷鳴剣/らいめいけん]の[剣武魔神/けんぶまじん]…\n[不動明王/ふどうみょうおう]　なんだよね？",
+    "french": "Tu es le dieu guerrier de la Lame foudroyante…\nFudo Myou, c'est bien ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あったりめーだろ！\n[正真正銘/しょうしんしょうめい]　[不動明王様/ふどうみょうおうさま]だぜ！！",
+    "french": "Évidemment !\nLe seul, le vrai, le grand Fudo Myou !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それじゃ　[質問/しつもん]なんだけど…\nどうして　[妖聖剣/ようせいけん]で[空亡/そらなき]が[復活/ふっかつ]しちゃったの？",
+    "french": "Alors voilà ma question…\nPourquoi les épées sacrées ont-elles ressuscité Mavrilyos ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "えっ　そんなの　オレ[様/さま]が[知/し]るわけないじゃん！",
+    "french": "Hein ? Comment je le saurais, moi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "なんで！？　[知/し]らないの！？\n[妖聖剣/ようせいけん]を[司/つかさど]る　[剣武魔神/けんぶまじん]なのに！？",
+    "french": "Pourquoi ?! Tu ne sais pas ?!\nT'es le dieu guerrier qui veille sur les épées sacrées !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "そういうの　よく[覚/おぼ]えてねーんだよな…。\nまっ　しばらくしたら　[思/おも]い[出/だ]すだろ！",
+    "french": "Ce genre de truc, je m'en souviens pas trop…\nBah, ça me reviendra sûrement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　うん。\nありがとう　[不動明王/ふどうみょうおう]ボーイ。",
+    "french": "Je vois… D'accord.\nMerci, Fudo-Myou Jr.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "さっ　[面倒/めんどう]くさい[話/はなし]はおしまいだ！\nこれからは　オレ[様/さま]がお[前/まえ]たちを[守/まも]ってやるぜ！！",
+    "french": "Allez, fini les discussions compliquées !\nÀ partir de maintenant, c'est moi qui vous protège !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]にはずっと　チカラ[貸/か]してやれなかったからさ…\nこれからは　いっぱい[呼/よ]んでくれよな！！",
+    "french": "Je n'ai pas pu te prêter ma force pendant longtemps…\nalors à partir de maintenant, appelle-moi souvent !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう　[不動明王/ふどうみょうおう]ボーイ。\nこれからも　よろしくね！",
+    "french": "Merci, Fudo-Myou Jr.\nOn compte sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "まかせとけ！　[空亡/そらなき]だかウソ[泣/な]きだか　[知/し]らねーけど\nこのオレ[様/さま]が　ボッコボコにしてやるっつーの！！",
+    "french": "Compte sur moi ! Mavrilyos ou Mavri-pleurnichard,\nje m'en fiche, je vais le réduire en miettes !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "なにはともあれ　いい[感/かん]じに\nボーイが[仲間/なかま]になったというワケじゃな！",
+    "french": "En tout cas, le Jr s'est joint à vous,\nc'est une bonne chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "さっ　[引/ひ]きとめて[悪/わる]かったな　おぬしら。\nイツキたちに[会/あ]いに　[CR2][過去/かこ]の[世界/せかい][C]へ[行/い]ってくるがよい！",
+    "french": "Bon, désolée de vous avoir retenus.\nAllez voir Daniel et les autres dans le [CR2]monde du passé[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0250.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "おう　お[前/まえ]たち！\n…って　なんか[見/み]ないうちに　[仲間/なかま][増/ふ]えたな！？",
+    "french": "Salut, vous !\n… Tiens, vous êtes plus nombreux que la dernière fois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そこの[新入/しんい]り　あやしいな…　[何/なに]モンだ！",
+    "french": "Le nouveau, là, il a l'air louche… Qui es-tu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]ハルヤだ…。",
+    "french": "Antony Sakami…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ハルヤはさ　ちょっと[前/まえ]まで[敵/てき]だったんだけど…\nいろいろあって　[仲間/なかま]になったんだ！",
+    "french": "Antony était notre ennemi il n'y a pas longtemps…\nmais il s'est passé plein de choses, et il est avec nous maintenant !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なに？　[敵/てき]だって！？",
+    "french": "Quoi ? Un ennemi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…まあ　[仲間/なかま]は[多/おお]いほうがいいさ。\nお[前/まえ]たちが[連/つ]れてきたヤツだし　[認/みと]めてやるよ。",
+    "french": "… Bah, plus on est nombreux, mieux c'est.\nC'est vous qui l'avez amené, alors je l'accepte.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　イツキ！\nそれよりほら　[武闘会/ぶとうかい]の[話/はなし]！！",
+    "french": "Dis, Daniel !\nParle-leur plutôt du tournoi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "そうだった！　マズいことになってきたぞ！\n[閻魔武闘会/えんまぶとうかい]の[開催日/かいさいび]まで　もう[時間/じかん]がないんだ！！",
+    "french": "C'est vrai ! On a un problème !\nIl ne reste presque plus de temps avant le tournoi d'Enma !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]たち　[何度/なんど]も[閻魔宮殿/えんまきゅうでん]に[行/い]ってるのに\nちっとも[閻魔様/えんまさま]に[会/あ]わせてもらえないの！！",
+    "french": "On est allés plein de fois au palais d'Enma,\nmais on ne nous laisse jamais voir le seigneur Enma !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そのことなら　[心配/しんぱい]いらないよ！\nこれから[閻魔大王/えんまだいおう]に　[直接/ちょくせつ]お[願/ねが]いしに[行/い]こう！",
+    "french": "Pour ça, pas d'inquiétude !\nOn va aller demander directement au grand roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おい　お[前/まえ]　[話/はなし][聞/き]いてたか…？\nオレたち　[何度/なんど]も[頼/たの]みに[行/い]ってるんだぞ？",
+    "french": "Hé, tu as écouté ce qu'on vient de dire… ?\nOn est allés le demander plein de fois, je te signale !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "いいから　いいから！\nさあ　もう[一度/いちど]　[CR2][閻魔宮殿/えんまきゅうでん][C]に[行/い]くよ！！",
+    "french": "C'est bon, c'est bon !\nAllez, on retourne au [CR2]palais d'Enma[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0300.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "くろぉ～～ん！！",
+    "french": "Groooon !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まったく　こりないヤツらだな！\n[何度/なんど][来/き]ても　ここを[通/とお]すわけにはいかんのだ！！",
+    "french": "Franchement, vous ne vous lassez jamais !\nVous pouvez revenir autant que vous voulez, je ne vous laisserai pas passer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ほら　やっぱりな！\nオレたちの[事情/じじょう]も[説明/せつめい]したのに　[聞/き]いちゃくれねえ！",
+    "french": "Tu vois, je te l'avais dit !\nOn a déjà expliqué notre situation, il ne veut rien entendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "まあまあ　イツキ！\nいいから　ちょっと[見/み]ててよ！",
+    "french": "Allons, Daniel !\nRegarde un peu !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[門番/もんばん]さん　[見/み]てくれ！\n[今日/きょう]のオレたちには　コレがあるんだ。",
+    "french": "Monsieur le gardien, regardez !\nAujourd'hui, on a ceci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なっ…！　それはもしや\nぬらりひょん[様/さま][直筆/じきひつ]の[許可証/きょかしょう]！？",
+    "french": "Qu… ! Ne serait-ce pas…\nun laissez-passer écrit de la main du seigneur Zazel ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "「[閻魔大王様/えんまだいおうさま]　[直属/ちょくぞく]の[護衛/ごえい]として\nこの[者/もの]たちの[面会/めんかい]を　[許可/きょか]する」…とな！？",
+    "french": "« Je les autorise à rencontrer le grand roi Enma\nen tant que gardes personnels de Sa Majesté »… Hein ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ウソ～ッ！　いつの[間/ま]に　そんなエラい[妖怪/ようかい]と\n[知/し]り[合/あ]いになったの！？",
+    "french": "Sérieux ?! Depuis quand vous connaissez\nun Yo-kai aussi important ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おい…　スゲーじゃねえか\nお[前/まえ]たち！！",
+    "french": "Hé… C'est super fort,\nvous autres !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えへへっ　ちょっと[未来/みらい]で　いろいろあってね！",
+    "french": "Hé hé, il s'est passé plein de choses dans le futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "さあ　[門番/もんばん]さん　ここを[通/とお]してもらおうか！\nオレたちは　[閻魔大王様/えんまだいおうさま]に　[直談判/じかだんぱん]しにいくんだ！",
+    "french": "Allez, monsieur le gardien, laissez-nous passer !\nOn va demander en personne au grand roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "くろぉ～ん…　お[前/まえ]たちの[苦労話/くろうばなし]は\n[毎日/まいにち]イヤというほど　[聞/き]かされてきたが…。",
+    "french": "Groon… Vos histoires de galère,\nje les entends tous les jours…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そんなお[前/まえ]たちが　どういうワケか\nぬらりひょん[様/さま]まで　[味方/みかた]につけたとは！",
+    "french": "Et vous voilà, je ne sais comment,\navec le seigneur Zazel de votre côté !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]のガキも　[大/たい]したもんだな！！\nウワッハッハッハ！！",
+    "french": "Ces gamins humains sont drôlement forts !!\nWahahaha !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王様/えんまだいおうさま]との　お[目通/めどお]りを[許/ゆる]してやる！\nさあ　[通/とお]るがいい！！",
+    "french": "Je vous autorise à rencontrer le grand roi Enma !\nAllez, passez !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "やった！　ありがとう　[門番/もんばん]さん！",
+    "french": "Super ! Merci, monsieur le gardien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "フン！　ワシの[名前/なまえ]は　[黒鬼/くろおに]じゃ！\nそこんとこ　[覚/おぼ]えておけ！！",
+    "french": "Hmph ! Je m'appelle Orqanos !\nRetiens-le bien !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev09_0400.cfg.bin",
+        16
+      ]
+    ]
+  }
+]

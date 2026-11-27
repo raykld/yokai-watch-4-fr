@@ -1,0 +1,552 @@
+[
+  {
+    "source": "ぐっ…　はあっ…　さすがは…　[妖怪探偵団/ようかいたんていだん]…\nこれが…　[世界/せかい]を[救/すく]った[力/ちから]…！",
+    "french": "Ngh… haa… vous êtes bien… les détectives Yo-kai…\nVoilà donc… la force qui a sauvé le monde… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "やはりカイラ[様/さま]が[頼/たよ]りにするわけですね。\nそれに[比/くら]べて…　[私/わたし]は…。",
+    "french": "Je comprends pourquoi le roi Ananta compte sur vous.\nEt moi, à côté… je…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そんなことない！\nフクロウさん　すっごく[強/つよ]かったよ！",
+    "french": "Mais non ! Owl,\ntu étais super fort !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "だよなー！\n[修行/しゅぎょう]してた[成果/せいか]　ちゃんと[出/で]てるんじゃないか？",
+    "french": "C'est clair !\nTon entraînement porte ses fruits, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "でも…　いくら[修行/しゅぎょう]しても　こんなに[弱/よわ]いままでは\nきっとカイラ[様/さま]のお[役/やく]には　[立/た]てませんね…。",
+    "french": "Mais… si je reste aussi faible malgré l'entraînement,\nje ne pourrai sûrement jamais être utile au roi Ananta…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "うーん…　あのさ　そんなに[気/き]にするなら\n[本人/ほんにん]に[聞/き]いてみたらいいんじゃないの？",
+    "french": "Hmm… dis, si ça t'inquiète autant,\npourquoi tu ne lui demandes pas directement ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "へっ？",
+    "french": "Hein ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[召喚/しょうかん]！\nオレのともだち　[出/で]てこい　カイラ[様/さま]！",
+    "french": "Invocation !\nMon ami, viens à moi, roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おっ　おいおい！\nそんなカンタンに[呼/よ]んじゃうのか！？",
+    "french": "H… hé, hé !\nTu l'appelles aussi facilement que ça ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]よ　なにか[用/よう]か？\n[私/わたし]はこれから　フウとライの[食事/しょくじ]の[準備/じゅんび]を…",
+    "french": "Détectives Yo-kai, que me voulez-vous ?\nJe m'apprêtais à préparer le repas de Démoni et Onirick…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ん？　フクロウもいるのか。\nめずらしい[組/く]み[合/あ]わせだな。",
+    "french": "Hm ? Owl est là aussi ?\nVoilà une drôle d'équipe.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　カイラ[様/さま]。\nフクロウが[聞/き]きたいことがあるんだって。",
+    "french": "Dites, roi Ananta.\nOwl a une question à vous poser.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "ふむ？\nかまわん　[申/もう]してみよ。",
+    "french": "Hmm ?\nSoit, parle.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "えっ　あっ　えっと…",
+    "french": "Hein, ah, euh…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]…　その…　[私/わたし]は…",
+    "french": "Roi Ananta… euh… est-ce que je…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は　[足手/あしで]まといではないでしょうか…っ！",
+    "french": "Est-ce que je suis un poids pour vous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "あのとき…　[結界/けっかい]を[守/まも]りきれなかったせいで…\n[街/まち]が[壊/こわ]されたのは…　[私/わたし]のせいです…！",
+    "french": "Ce jour-là… parce que je n'ai pas réussi à protéger la barrière…\nsi la ville a été détruite… c'est ma faute… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[街/まち]の[結界/けっかい]という[最重要任務/さいじゅうようにんむ]を\n[足手/あしで]まといなどに　[任/まか]せると[思/おも]うのか？",
+    "french": "Crois-tu que je confierais la mission capitale\nde la barrière de la ville à un poids ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]が[自/みずか]らの[罪/つみ]をつぐなおうと　[妖魔界/ようまかい]に[尽/つ]くす[心/こころ]…\n[風神/ふうじん]と[雷神/らいじん]も　[宮殿/きゅうでん]の[者/もの]たちも[認/みと]めている。",
+    "french": "Ta volonté de te consacrer au monde des Yo-kai pour racheter tes fautes…\nVentonile et Élecrick, comme les gens du palais, la reconnaissent.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "それに　[結界/けっかい]も[予想/よそう]よりはるかに[長/なが]く[守/まも]ってくれた。\nおかげで　[多/おお]くの[妖怪/ようかい]たちが[避難/ひなん]できたのだ。",
+    "french": "Et puis, la barrière a tenu bien plus longtemps que prévu.\nGrâce à cela, beaucoup de Yo-kai ont pu se mettre à l'abri.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "よくやったな　フクロウ。",
+    "french": "Tu as bien travaillé, Owl.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]……。",
+    "french": "Roi Ananta……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "でも　カイラ[様/さま]を[召喚/しょうかん]して　[直接/ちょくせつ][聞/き]いちゃうなんて\nお[父/とう]さんってば　ダイタンね～。",
+    "french": "Mais invoquer le roi Ananta pour lui demander directement,\npapa, t'es drôlement culotté~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あの…　[探偵団/たんていだん]のみなさん。\nいろいろと　ありがとうございました。",
+    "french": "Euh… les détectives.\nMerci pour tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "ううん　わたしたちは\n[何/なん]にもしてないですよ！",
+    "french": "Non, nous,\non n'a rien fait du tout !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "いえ　<NAME_FUMI_8888>さんに　[命/いのち]を[救/すく]われ…\nカイラ[様/さま]には　[私/わたし]の[居場所/いばしょ]をいただきました。",
+    "french": "Si, <NAME_FUMI_8888> m'a sauvé la vie…\net le roi Ananta m'a donné une place.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]は…　もっともっと[強/つよ]くなって\nみなさんのお[役/やく]に[立/た]ちたい…！",
+    "french": "Je… veux devenir encore plus fort\npour vous être utile à tous… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "だからどうか…　[私/わたし]を\nあなた[方/がた]の　おともだちにしてください…！",
+    "french": "Alors, s'il vous plaît…\nlaissez-moi devenir votre ami… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "なーに[言/い]ってんだよ！\n[当/あ]たり[前/まえ]だろ～！",
+    "french": "Qu'est-ce que tu racontes !\nC'est évident, voyons~ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ…　もうとっくに　おともだちだよ！\nこれからもよろしくね　フクロウさん！",
+    "french": "Hé hé… on est amis depuis longtemps déjà !\nOn compte sur toi, Owl !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "あっ　ありがとうございます！",
+    "french": "Ah, merci beaucoup !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "フッ　[探偵団/たんていだん]との[修行/しゅぎょう]なら　[鍛/きた]えられそうだな。\nさあ　そろそろ[宮殿/きゅうでん]に[戻/もど]るぞ。",
+    "french": "Hmph, en s'entraînant avec les détectives, il devrait s'endurcir.\nAllez, rentrons au palais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "はやく[戻/もど]らねば…\nフウとライが　[空腹/くうふく]で[暴/あば]れていそうだ…。",
+    "french": "Il faut vite rentrer…\nDémoni et Onirick doivent être en train de tout casser, affamés…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "あっ　それでは　みなさん。\nまた[宮殿/きゅうでん]にも　ぜひお[越/こ]しくださいね。",
+    "french": "Ah, eh bien, tout le monde.\nVenez aussi nous rendre visite au palais.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9400.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "ウィスパー！\nちょっと　カイラ[様/さま][呼/よ]んでみてよ！",
+    "french": "Whisper !\nAppelle un peu le roi Ananta !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9450.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "うぃす～！？　[私/わたくし]がですか！？",
+    "french": "Ouisss~ ?! Moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9450.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "もう…　[執事/しつじ]づかいが[荒/あら]いんですから…",
+    "french": "Franchement… vous exploitez trop votre majordome…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9450.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "でも　カイラ[様/さま]を[呼/よ]んで　[直接/ちょくせつ][聞/き]いちゃうなんて\nお[父/とう]さんってば　ダイタンね～。",
+    "french": "Mais appeler le roi Ananta pour lui demander directement,\npapa, t'es drôlement culotté~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9450.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]　お[怪我/けが]はありませんか？",
+    "french": "Princesse, vous n'êtes pas blessée ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑/さかみ]くん　[見/み]てたの？\nただの[修行/しゅぎょう]だもん　[大丈夫/だいじょうぶ]だよ。",
+    "french": "Sakami, tu regardais ?\nCe n'était qu'un entraînement, ça va.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…まぁ　あのフクロウが[相手/あいて]なら\n[心配/しんぱい]など[無用/むよう]ですね。",
+    "french": "… Bah, contre Owl,\ninutile de s'inquiéter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…ねえ　フクロウって\nずっと　[酒呑/さかみ]くんたちと[一緒/いっしょ]にいたんでしょ？",
+    "french": "… Dis, Owl était\ntoujours avec vous, Sakami, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "カイラ[様/さま]と[行/い]っちゃって\nちょっと[寂/さみ]しいんじゃない？",
+    "french": "Maintenant qu'il est parti avec le roi Ananta,\ntu ne te sens pas un peu seul ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ハッ…　まさか　ご[冗談/じょうだん]を。",
+    "french": "Hah… Vous plaisantez, voyons.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "しかし　まさかアイツがあんな[根性見/こんじょうみ]せるとはねぇ。",
+    "french": "Mais je ne pensais pas qu'il montrerait autant de cran.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "フン…　[弱/よわ]いことに[変/か]わりはないでしょう。",
+    "french": "Hmph… Il reste faible, ça ne change rien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "だがまぁ…　[少/すこ]し[見/み]ぬ[間/あいだ]に\n[多少/たしょう]は　マシになったようですな。",
+    "french": "Mais bon… en peu de temps,\nil semble s'être un peu amélioré.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ピーピー[鳴/な]いてた\n[泣/な]き[虫/むし]フクロウは　[卒業/そつぎょう]かねぇ。",
+    "french": "Le pleurnichard qui piaillait sans arrêt,\nc'est peut-être du passé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ　アークももらったし\nこれで　フクロウも[一緒/いっしょ]に[戦/たたか]えるね。",
+    "french": "Hé hé, on a eu son Sésame,\nmaintenant Owl peut aussi se battre avec nous.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "…これ　[姫/ひめ]の[命令/めいれい]だからっ！",
+    "french": "… C'est un ordre de la princesse !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_9500.cfg.bin",
+        11
+      ]
+    ]
+  }
+]

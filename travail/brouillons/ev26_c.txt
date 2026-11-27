@@ -1,0 +1,85 @@
+# Scènes ev26 — après le tournoi d'Enma ténébreux ; filature du roi Ananta
+# 闇エンマ武闘会 = tournoi d'Enma ténébreux ; 玉座 = trône
+
+@ev26_0600
+0 Hmph… je ne pensais pas que vous iriez aussi loin…
+1 Vaincre même les deux rois qui gouvernent le monde des Yo-kai…\nvous êtes… vraiment impressionnants.
+2 Non, Daniel.\nCe n'est pas seulement notre force.
+3 Oui ! C'est grâce à nos amis Yo-kai\net à tous ceux qui nous ont prêté leur force !
+4 Ceux qui guident tout le monde… vers un avenir\noù Yo-kai et humains se donnent vraiment la main…
+5 Je crois comprendre pourquoi\nla Yo-kai Watch vous a choisis.
+6 Daniel…… ?
+7 Merci.\nJe suis vraiment content de vous avoir rencontrés.
+8 Je vous confie aussi mon pouvoir.
+9 Je compte sur vous, à l'avenir aussi… détectives Yo-kai.
+
+@ev26_0610
+0 Ah, les détectives !\nBienvenue au palais d'Enma.
+1 Ah, <NAME_FUMI_8888>… !\nBienvenue au palais d'Enma.
+2 Haaa……
+3 Owl, qu'est-ce qu'il y a ?
+4 Owl, qu'est-ce qui se passe ?
+5 Non… en fait… ces derniers temps,\nle roi Ananta est un peu bizarre…
+6 Il a l'air plus soucieux de jour en jour…\nTout le monde au palais s'inquiète.
+7 Hein, le roi Ananta ?
+8 Oui… j'espère que je m'inquiète pour rien,\nmais il s'est peut-être passé quelque chose…
+9 Mais quand on lui pose la question,\nle roi Ananta répond seulement « ce n'est rien ».
+10 Je suis vraiment désolé\nde vous demander ça, mais…
+11 si vous le voulez bien, pourriez-vous essayer\nde découvrir discrètement ce qui arrive au roi Ananta ?
+12 Oui, d'accord !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !
+13 Oui, d'accord !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !
+14 Oui, bien sûr.\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça.
+15 Ouais, OK !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !
+16 Oui, d'accord !\nS'il s'agit du roi Ananta, on ne peut pas le laisser comme ça !
+17 M… merci beaucoup !
+18 Je pense qu'à vous, les détectives,\nil acceptera sûrement de parler !
+19 Le roi Ananta devrait être\ndu côté du [CR2]trône[C], en ce moment.
+20 Je ne sais pas ce qui s'est passé…\nmais je vous en prie, prenez soin du roi Ananta.
+21 Je vois…\nMais l'état du roi Ananta n'est vraiment pas normal.
+22 Quand vous aurez un moment,\nlaissez-moi vous en reparler…
+
+@ev26_0620
+0 Oh, vous voilà !
+1 Alors, vous relevez le défi du [CR2]tournoi d'Enma ténébreux[C] ?\nAnanta et moi serons vos adversaires !<SEL0001/0/1>
+2 Voilà qui me plaît !\nHé hé… je vais me défouler avec Ananta !
+3 Quoi, vous ne voulez pas ?\nOn vous attend quand vous voulez !
+
+@ev26_0700
+0 Vous êtes bien les détectives Yo-kai !\nJe me suis bien amusé !
+1 Mais pour me pousser à me battre pour de vrai,\nil vous manque encore un peu de feu, non ?
+2 Quand vous aurez acquis une force capable de me dépasser,\nje pourrai vous confier « ce pouvoir » qui a maîtrisé les ténèbres !
+3 Allez ! La prochaine fois, donnez tout ce que vous avez !
+
+@ev26_0810
+0 Owl…\navait l'air super inquiet.
+1 Qu'est-il arrivé au roi Ananta ?\nEn tout cas, allons le voir !
+
+@ev26_0820
+0 Dis ! Là-bas !\nCe n'est pas le roi Ananta ?!
+1 Tiens, le roi Ananta…\na [CR]laissé tomber quelque chose[C], on dirait.
+2 Chut, ne fais pas de bruit en marchant…\ncontinuons à le suivre prudemment.
+
+@ev26_0830
+0 Ah, regardez !\nLe roi Ananta, repéré !
+1 Chut, <NAME_KETA_8888>,\nsi on ne se tait pas, il va nous voir !
+
+@ev26_0840
+0 Ah, tout le monde !\nLe roi Ananta est là-bas !
+1 On dirait qu'il ne nous\na pas encore remarqués.
+2 Pas repérés jusqu'ici,\non a peut-être un talent pour la filature~ !
+
+@ev26_0850
+0 Tiens, le roi Ananta…\nqu'est-ce qu'il fait là-bas ?
+1 Il y a une ambiance inquiétante…\nAllons voir de plus près.
+
+@ev26_0860
+0 Roi Ananta !\nQu'est-ce qui vous arrive ?!
+1 Il a perdu la raison…\nCe ne serait pas le virus Mavrilyos ?!
+2 Non, ce n'est pas Mavrilyos…\nEn tout cas, il faut l'arrêter !
+
+@ev26_0870
+0 Ngh… roi Ananta… !\nVotre pouvoir est hors de contrôle… ?!
+
+@ev26_0880
+0 Ouisss~~~ ?!\nMais qu'est-ce que c'est que cette apparence ?!
+1 Hmph, les détails, ce sera pour plus tard !\nAllez… le voilà… !

@@ -1,0 +1,1410 @@
+[
+  {
+    "source": "ふふふ [明日/あした]から\nいよいよ[待/ま]ちに[待/ま]った[夏休/なつやす]み！",
+    "french": "Hi hi, à partir de demain,\nce sont enfin les vacances d'été tant attendues !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まずは[何/なに]しよっかな？\nなーんか[考/かんが]えてるだけでも[楽/たの]しい～♪",
+    "french": "Qu'est-ce que je fais en premier ?\nRien que d'y penser, c'est trop bien ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ん？　アキノリから…？\n[何/なん]の[用/よう]だろ？",
+    "french": "Hm ? Un message de Bruno… ?\nQu'est-ce qu'il veut ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あ～っ　[忘/わす]れてた！\n『[怪奇案件/かいきあんけん]』の[調査/ちょうさ]っ！！",
+    "french": "Aaah, j'avais oublié !\nL'enquête sur les « affaires étranges » !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なあ　ナツメ。\n[今日/きょう]の[調査/ちょうさ]だけどさ…。",
+    "french": "Dis, Alizée.\nPour l'enquête d'aujourd'hui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ゴメン！　[今思/いまおも]い[出/だ]したとこ！\nで　どこに[集/あつ]まるんだっけ…？",
+    "french": "Pardon ! Je viens juste de m'en souvenir !\nEt on se retrouve où, déjà… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えー　[忘/わす]れちゃったのかよ～。\n[CR]おうぎ[公園/こうえん][C]で[集合/しゅうごう]だよ！",
+    "french": "Quoi, t'as oublié ?\nOn se retrouve au [CR]Parc Oval[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "オレ　ちょっと[遅/おく]れていくから\n[先/さき]にトウマと[合流/ごうりゅう]してくれ！",
+    "french": "Moi, j'arriverai un peu en retard,\nalors rejoins d'abord Thomas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ナツメ　[急/いそ]いで[来/こ]れる？\n[緊急事態/きんきゅうじたい]が[発生/はっせい]した！",
+    "french": "Alizée, tu peux venir vite ?\nIl y a une urgence !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あまり[時間/じかん]がなさそうなんだ。\nできるだけ[早/はや]く[来/き]てくれ！",
+    "french": "On n'a pas beaucoup de temps.\nViens le plus vite possible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　[一体/いったい]なにが…\n…って　もう[切/き]れてるし！",
+    "french": "Hé ! Qu'est-ce qui se pas…\n… et il a déjà raccroché !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ナツメさん！　[目的地/もくてきち]の[公園/こうえん]は\n[CR]ミニマップ[C]で　ご[確認/かくにん]を！",
+    "french": "Alizée ! Le parc où vous devez aller,\nvérifiez-le sur la [CR]mini-carte[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "トウマ！　[一体/いったい]どうしたの！？\n[緊急事態/きんきゅうじたい]って…！？",
+    "french": "Thomas ! Qu'est-ce qui se passe ?!\nUne urgence… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[僕/ぼく]といっしょに　この[子/こ]…\nマナミちゃんを[守/まも]ってほしいんだ。",
+    "french": "Je voudrais que tu m'aides à protéger\ncette petite… Maud.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[誰/だれ]かが　じぃ～っと[私/わたし]のこと[見/み]てくるの。\nお[外/そと]で[遊/あそ]んでても　お[家/うち]にいても　ずっと…。",
+    "french": "Quelqu'un n'arrête pas de me fixer.\nQuand je joue dehors comme à la maison, tout le temps…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "マナミちゃんに　[妖怪/ようかい]ウォッチが\n[強/つよ]く[反応/はんのう]した…。",
+    "french": "Ma Yo-kai Watch a fortement\nréagi en présence de Maud…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "つまり　[妖怪/ようかい]のしわざってワケね！\nうん！　たしかに[緊急事態/きんきゅうじたい]かも…！！",
+    "french": "Donc c'est un coup de Yo-kai !\nOui ! C'est peut-être bien une urgence… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "この[気配/けはい]…！　\nやはり　まだ[近/ちか]くにいるみたいだ。",
+    "french": "Cette présence… !\nIl est encore tout près, on dirait.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ナツメ　ここは[君/きみ]の[妖魔/ようま]レーダーで\n[妖怪/ようかい]の[居場所/いばしょ]を[突/つ]き[止/と]めてくれ！",
+    "french": "Alizée, trouve l'endroit où se cache le Yo-kai\navec ton Détecteur Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "わかった　やってみる！！",
+    "french": "D'accord, je vais essayer !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]つけた…！　あそこね！！",
+    "french": "Trouvé… ! Il est là !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "よし　あとは[僕/ぼく]にまかせて！\nマナミちゃんのこと　[頼/たの]んだよ。",
+    "french": "Bien, laisse-moi faire maintenant !\nOccupe-toi de Maud.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0400.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "そこにいるのは　[分/わ]かってるぞ！\nさあ　[出/で]てこい！",
+    "french": "Je sais que tu es là !\nAllez, sors de là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なっ…　こいつ[人体模型/じんたいもけい]か！！\nなぜマナミちゃんを…！？",
+    "french": "Qu… C'est un mannequin anatomique !!\nPourquoi Maud… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0500.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "きゃっ　[丸見/まるみ]えになっちゃった！\nお　お[前/まえ]…　[許/ゆる]さないぞ！！",
+    "french": "Kya, on me voit tout entier !\nT… toi… je ne te pardonnerai pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0500.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "やったね　トウマ！\nこれで　ひと[安心/あんしん]だね！！",
+    "french": "Bravo, Thomas !\nOn peut souffler !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ああ　みんなのおかげだよ。\nとにかく　[無事/ぶじ]にすんでよかった。",
+    "french": "Oui, c'est grâce à tout le monde.\nEn tout cas, heureusement que tout va bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ！\n[逃/に]げちゃった！？",
+    "french": "Ah !\nIl s'est enfui ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あの[子/こ]は…！\nねぇ　ちょっと[待/ま]ってー！！",
+    "french": "Ce Yo-kai… !\nDis, attends un peu !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "マナミちゃんまで！？　どこ[行/い]くのー！！",
+    "french": "Maud aussi ?! Où tu vas ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　さっきの[妖怪/ようかい]のこと\n[知/し]っていたのか…？",
+    "french": "Elle connaissait peut-être\nle Yo-kai de tout à l'heure… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "かもしれない…　でも　[今/いま]はとにかく\nマナミちゃんを[追/お]いかけないと！",
+    "french": "Peut-être… Mais pour l'instant,\nil faut suivre Maud !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0600.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "さっきの[妖怪/ようかい]が　[向/む]かったのは\n[CR]さくら[元町小学校/もとまちしょうがっこう][C]の[方/ほう]だな。",
+    "french": "Le Yo-kai de tout à l'heure est parti\nvers [CR]l'école primaire de Granval[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんだか　[嫌/いや]な[予感/よかん]がする…。\nトウマ　[急/いそ]ごう！　",
+    "french": "J'ai un mauvais pressentiment.\nThomas, dépêchons-nous !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あっ　[見/み]つけた！",
+    "french": "Ah, je l'ai trouvé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[待/ま]って　ナツメ！\nなにかがおかしい…！",
+    "french": "Attends, Alizée !\nQuelque chose cloche… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_0800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "これ…　シャドウサイド！？\nなんて[大/おお]きさなの…！！",
+    "french": "C'est… la forme Crépuscule ?!\nQuelle taille… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1050.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ものすごい[妖気/ようき]だ…\nでも　[今/いま]は[戦/たたか]うしかない！",
+    "french": "Quelle énergie Yo-kai incroyable…\nMais pour l'instant, il faut se battre !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1050.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "トウマ　おつかれさま！\nこれで[一件落着/いっけんらくちゃく]だね！！",
+    "french": "Bravo, Thomas !\nL'affaire est réglée !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あれ　[解決/かいけつ]しちゃったの！？\nじゃあ　オレの[出番/でばん]は～？",
+    "french": "Quoi, c'est déjà résolu ?!\nEt mon heure de gloire, alors ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "マ…ナミ…さん…　ごめんなさい。\nボクのせいで　[怖/こわ]い[思/おも]いをさせてしまって…。",
+    "french": "Mau… Maud… pardon.\nÀ cause de moi, tu as eu peur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ううん　[私/わたし]のほうこそ…。\nとても[大事/だいじ]なこと　[忘/わす]れちゃってたの。",
+    "french": "Non, c'est plutôt moi…\nJ'avais oublié quelque chose de très important.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えっ…？　",
+    "french": "Hein… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あなたは　[理科室/りかしつ]にいた\n[人体模型/じんたいもけい]くん…　だよね？",
+    "french": "Tu es le mannequin anatomique\nde la salle de sciences… c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[放課後/ほうかご]　ひとりで[落/お]ち[込/こ]んでいた\n[私/わたし]の[話/はなし]を　だまってそばで[聞/き]いてくれた…",
+    "french": "Après l'école, quand j'étais toute seule et triste,\ntu restais près de moi et tu m'écoutais sans rien dire…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[私/わたし]…　[思/おも]い[出/だ]したの。",
+    "french": "Je… je m'en suis souvenue.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "とても[大切/たいせつ]な『ともだち』だって…",
+    "french": "Que tu es un « ami » très précieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ううう…　マナミさん…\nありがとう…。",
+    "french": "Ouin… Maud…\nMerci…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あれ？　[妖怪/ようかい]ウォッチエルダが…",
+    "french": "Hein ? La Yo-kai Watch Ancestrale…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]かに[反応/はんのう]している…！？",
+    "french": "réagit à quelque chose… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_1200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[君/きみ]は…",
+    "french": "Tu es…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_2000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もしかして…",
+    "french": "Se pourrait-il…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_2000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[公園/こうえん]で　なにかあったのかな？\n[早/はや]くトウマと[合流/ごうりゅう]しなくちゃ！",
+    "french": "Il s'est passé quelque chose au parc ?\nIl faut vite rejoindre Thomas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_3100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]は　こっちに[用/よう]はないな…。\n[怪/あや]しい[妖気/ようき]を[調/しら]べてみないと！",
+    "french": "Je n'ai rien à faire par ici pour l'instant…\nIl faut examiner cette énergie Yo-kai suspecte !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_3200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "トウマくーん！　[怪/あや]しい[反応/はんのう]は\nそっちじゃないですよ！",
+    "french": "Thomaaas ! Le signal suspect\nn'est pas par là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_3300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "すぐ[近/ちか]くに[妖気反応/ようきはんのう]が[出/で]てる！\n[気/き]を[付/つ]けて[調/しら]べてね　トウマ！",
+    "french": "Il y a un signal d'énergie Yo-kai tout près !\nFais attention en cherchant, Thomas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_3400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[遠回/とおまわ]りをする[余裕/よゆう]はない…。\nマナミちゃんを[追/お]いかけよう！",
+    "french": "Pas le temps de faire un détour…\nSuivons Maud !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_3500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[学校/がっこう]から　[強/つよ]い[妖気/ようき][反応/はんのう]…！\nトウマ　[調/しら]べに[行/い]こう！！",
+    "french": "Un fort signal d'énergie Yo-kai vient de l'école… !\nThomas, allons voir !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_3600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ウガ…？\nナンカ　[落/お]ッコチタ…？",
+    "french": "Grr… ?\nQuelque chose… est tombé… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ムムッ！？　[攻撃/こうげき]すると\n[CR][内臓/ないぞう]がポロリ[C]するようです！",
+    "french": "Hmm ?! On dirait que quand on l'attaque,\n[CR]ses organes tombent[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[肺/はい]が[落/お]ちた！　もう[片方/かたほう]も\n[狙/ねら]っていくぞ！！",
+    "french": "Un poumon est tombé ! Visons\nl'autre aussi !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うわー！　[CR][肺/はい][C]が[落/お]ちた！？\n[大/おお]きいね　やっぱり…。",
+    "french": "Ouah ! Un [CR]poumon[C] est tombé ?!\nC'est grand, quand même…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[落/お]ちたのは[CR][肺/はい][C]か…！\nこんなに[真/ま]っ[青/さお]なのか…？",
+    "french": "C'est un [CR]poumon[C] qui est tombé… !\nIl est aussi bleu que ça… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5130.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[肝臓/かんぞう]が[落/お]ちた！　けどアイツ\nまだ[倒/たお]れないみたいだ…！",
+    "french": "Le foie est tombé ! Mais lui,\nil n'a toujours pas l'air de tomber… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][肝臓/かんぞう][C][落/お]ちたよー！　まだまだ\n[相手/あいて]も[元気/げんき]みたいね…！",
+    "french": "Le [CR]foie[C] est tombé ! L'adversaire\na encore de l'énergie, on dirait… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5210.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][肝臓/かんぞう][C]が[落/お]ちてきたぞ！！\nこれはイカンゾー…　ってな！",
+    "french": "Le [CR]foie[C] est tombé !!\nÇa va lui faire une crise de foie… ha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5230.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "これ　[横隔膜/おうかくまく]…だっけ？\nちょっと[自信/じしん]ないけど…。",
+    "french": "Ça, c'est le diaphragme… c'est ça ?\nJe n'en suis pas trop sûr…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "こんな[内臓/ないぞう]も[付/つ]いてるなんて\nさすが　[人体模型/じんたいもけい]だな…！",
+    "french": "Il a même ce genre d'organe…\nC'est bien un mannequin anatomique… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なんか[変/へん]なのが[落/お]ちたわ！\nあっ　[CR][横隔膜/おうかくまく][C]…！？",
+    "french": "Un truc bizarre est tombé !\nAh, le [CR]diaphragme[C]… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5310.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "しゃっくりの[時/とき]に\nケイレンするんだってね。",
+    "french": "Il paraît que c'est lui qui se contracte\nquand on a le hoquet.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5310.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　[落/お]ちたのは[何/なん]だ！？\nム…　[CR][横隔膜/おうかくまく][C]と[言/い]うのか！",
+    "french": "Qu'est-ce qui vient de tomber ?!\nHm… On appelle ça le [CR]diaphragme[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5330.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よし　[胃腸/いちょう]が[取/と]れた！\nいい[調子/ちょうし]だ！！",
+    "french": "Bien, l'estomac est parti !\nC'est bien parti !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ　[CR][胃袋/いぶくろ][C]が[落/お]ちた！\nなんかイメージ[通/どお]りの[形/かたち]！",
+    "french": "Ah, l'[CR]estomac[C] est tombé !\nIl a bien la forme que j'imaginais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5410.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おっと！\n[CR][胃袋/いぶくろ][C]が[落/お]ちてきたぞ！",
+    "french": "Oh là !\nL'[CR]estomac[C] est tombé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5430.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[遺産/いさん]は[入/はい]っていないか？\n[胃酸/いさん]だけにな！　ハハハッ！",
+    "french": "Il n'y a pas un trésor dedans ?\nUn trésor d'acidité ! Ha ha ha !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5430.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "アレが[大腸/だいちょう]…　[人体模型/じんたいもけい]でも\nなんとなく　イヤだな…。",
+    "french": "Ça, c'est le gros intestin… Même sur un mannequin,\nça me met un peu mal à l'aise…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][大腸/だいちょう][C]が[落/お]ちてきた…！？\nうわっ　ながーい！",
+    "french": "Le [CR]gros intestin[C] est tombé… ?!\nOuah, qu'il est loooong !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5510.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][大腸/だいちょう][C]が[落/お]ちてきたぞ！\nムッ！　ぐねぐねだな！！",
+    "french": "Le [CR]gros intestin[C] est tombé !\nHm ! Il est tout tortillé !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5530.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[小腸/しょうちょう]が[落/お]ちた！\nこの[調子/ちょうし]でいこう！！",
+    "french": "L'intestin grêle est tombé !\nContinuons comme ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][小腸/しょうちょう][C]いただき！！\nいけるよ　この[調子/ちょうし]！！",
+    "french": "L'[CR]intestin grêle[C], c'est fait !!\nOn y est, continuons comme ça !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]ましたか　ナツメさん！\n[CR][小腸/　しょうちょう][C]　ゲットしましたー！！",
+    "french": "Vous avez vu, Alizée ?\nOn a récupéré l'[CR]intestin grêle[C] !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[見/み]えてきた！\nあれがヤツの[弱点/じゃくてん]…！！",
+    "french": "Je le vois !\nC'est son point faible… !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よし…　[狙/ねら]いは[決/き]まった！\nこっちに[CR][引/ひ]き[寄/よ]せて[C]やる！",
+    "french": "Bien… J'ai ma cible !\nJe vais [CR]l'attirer[C] vers moi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あれって　[CR][心臓/しんぞう][C]…！？\n[絶対弱点/　ぜったいじゃくてん]だよね！？",
+    "french": "Ça, c'est son [CR]cœur[C]… ?!\nC'est forcément son point faible, non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5710.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ねえねえ　あの[CR][心臓/しんぞう][C]って\n[CR]スイトール[C]できないの！？",
+    "french": "Dis, dis, ce [CR]cœur[C],\non ne peut pas l'[CR]aspirer[C] ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5710.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "トウマ[君/くん]！　やりました！\n[敵/てき]の[弱点/じゃくてん]がモロ[見/み]えです！",
+    "french": "Thomas ! On a réussi !\nLe point faible de l'ennemi est à découvert !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5720.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あの[CR][心臓/しんぞう][C]　もしかして\n[CR]スイトール[C]できちゃいます？",
+    "french": "Ce [CR]cœur[C], on pourrait\npeut-être l'[CR]aspirer[C] ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5720.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "やったな　トウマ！\n[敵/てき]の[弱点/じゃくてん]が[丸見/まるみ]えだぞ！！",
+    "french": "Bravo, Thomas !\nLe point faible de l'ennemi est à découvert !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5730.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ　ヤツの[CR]ハート[C]…\n[CR]スイトール[C]できるのでは！？",
+    "french": "Allez, son [CR]cœur[C]…\non pourrait l'[CR]aspirer[C], non ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5730.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "オレノ　[CR][心臓/しんぞう][C]ガッ…！！\nオマエラ　[絶対/ぜったい]ニ　[触/さわ]ルナ！",
+    "french": "Mon [CR]cœur[C]… !!\nVous, ne le touchez surtout pas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5800.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][心臓/しんぞう][C]ダケハ　[絶対/ぜったい]ニ…\n[絶対/ぜったい]ニ　[CR][攻撃/こうげき][C]スルナヨ！！",
+    "french": "Mon [CR]cœur[C], surtout…\nsurtout, ne l'[CR]attaquez[C] pas !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_5800.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "お！　[目/め]から[涙/なみだ]でしょうか！？\n[目玉/めだま]も…[少/すこ]し[飛/と]び[出/で]てません？",
+    "french": "Oh ! Des larmes qui coulent de ses yeux ?!\nSon œil… ne sort pas un peu ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_6000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "もしかして　あの[CR][目玉/めだま][C]\n[CR]スイトール[C]できるんじゃ…？",
+    "french": "Cet [CR]œil[C], on pourrait\npeut-être l'[CR]aspirer[C]… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_6000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "な…なんということでしょう！\n[元気/げんき]な[CR]めだまん[坊/ぼう][C]の[誕生/たんじょう]です！",
+    "french": "Mais… c'est incroyable !\nUn [CR]Globulœil[C] plein d'énergie vient de naître !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_6100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[絶対/ぜったい]に[CR]アレが[弱点/じゃくてん][C]です！！\n[追/お]いかけて　[倒/たお]しましょうっ！",
+    "french": "[CR]C'est forcément son point faible[C] !!\nPoursuivons-le et battons-le !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_6100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]に[向/む]かって[$btn_r04_s03][CR][長押/ながお]し[C]して\nＹＰを[吸/す]いと～るのです！",
+    "french": "[CR]Maintenez[C] [$btn_r04_s03] vers l'ennemi\npour aspirer ses PM !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7000.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "トウマ[君/くん]！　[今/いま]こそ\n[CR][憑依/ひょうい]・[不動明王/ふどうみょうおう][C]です！",
+    "french": "Thomas ! C'est le moment\ndu [CR]Conversprit avec Fudo-Myou[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CR][$btn_r03_s03]と[$btn_r01_s03][同時/どうじ][押/お]し[C]で\n[力/ちから]を[解/と]き[放/はな]つのでうぃす！",
+    "french": "[CR]Appuyez en même temps sur [$btn_r03_s03] et [$btn_r01_s03][C]\npour libérer ce pouvoir, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "もう[一度/いちど][$btn_r03_s03]と[$btn_r01_s03][同時/どうじ][押/お]しで\n[CR]『[雷鳴鉄槌斬/らいめいてっついぎ]り』[C][発動/はつどう]です！",
+    "french": "Appuyez encore en même temps sur [$btn_r03_s03] et [$btn_r01_s03]\npour déclencher l'[CR]« Égruge foudroyant »[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "『[鬼/おに]の[手/て]』キター！！\n[$btn_r03_s03][CR][攻撃/こうげき][C]がパワーアップです！",
+    "french": "Le « Bras oni » est là !!\nVos [CR]attaques[C] [$btn_r03_s03] sont renforcées !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]の[攻撃/こうげき]がキツイでうぃす！\n[$btn_r02_s03]でクルンと[CR][回避/かいひ][C]です！",
+    "french": "Les attaques ennemies font mal, yo !\nAvec [$btn_r02_s03], faites une roulade pour [CR]esquiver[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7400.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "とにかく\n敵を全員倒すのよ！",
+    "french": "En tout cas,\nbattez tous les ennemis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7500.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さあ！　[妖怪/ようかい]たちと\nいっしょに[戦/たたか]いましょう！",
+    "french": "Allez ! Combattons\naux côtés des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7600.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[$btn_r03_s03]で[CR][妖気拳/ようきけん][C]を[使/つか]えますよ！\nガンガン[攻撃/こうげき]でうぃっす！",
+    "french": "Avec [$btn_r03_s03], utilisez le [CR]Poing magique[C] !\nAttaquez à fond, yo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7600.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[$btn_r06_s03]で[CR]『わざ』[C][発動/はつどう]！\n[強力/　きょうりょく]な[攻撃/　こうげき]ができますよ！",
+    "french": "Avec [$btn_r06_s03], déclenchez une [CR]« technique »[C] !\nC'est une attaque puissante !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "『わざ』は[$btn_r05_s03]を[押/お]すたびに\n[CR][切/き]り[替/か]え[C]ができますよ！",
+    "french": "Chaque pression sur [$btn_r05_s03]\n[CR]change[C] de « technique » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]から　[少/すこ]し[離/はな]れてから\n[切/き]り[替/か]えるのがオススメ！",
+    "french": "Il est conseillé de changer\nen s'éloignant un peu de l'ennemi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]をよ～く[狙/ねら]いたいときは\n[$btn_l06_s03]の[CR]『ねらう』[C]です！",
+    "french": "Pour bien viser un ennemi,\nutilisez le [CR]« ciblage »[C] avec [$btn_l06_s03] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7700.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[$btn_l06_s03][押/お]しながら[$btn_r01_s03]で\n[CR]ターゲットピン[C][発射/はっしゃ]です！",
+    "french": "En maintenant [$btn_l06_s03], appuyez sur [$btn_r01_s03]\npour lancer une [CR]épingle de ciblage[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7700.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[味方/みかた]の[妖怪/ようかい]たちが　１[体/たい]に\n[集中攻撃/　　しゅうちゅうこうげき]してくれますよ！",
+    "french": "Vos Yo-kai alliés concentreront\nleurs attaques sur une seule cible !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_7700.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[手強/てごわ]い[相手/あいて]だ…。\n[気/き]を[引/ひ]きしめないと！",
+    "french": "Un adversaire coriace…\nIl faut rester concentré !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8000.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "なんて[手強/てごわ]い[敵/てき]なの…。\n[気/き]を[付/つ]けて　トウマ！",
+    "french": "Quel ennemi coriace…\nFais attention, Thomas !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8010.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "トウマ[君/くん]　[危/あぶ]ないでうぃす！\n[敵/てき]の[攻撃/こうげき]は[避/よ]けてっ！",
+    "french": "Attention, Thomas, yo !\nÉvitez les attaques ennemies !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8020.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[大丈夫/だいじょうぶ]か　トウマ！\n[敵/てき]も　なかなかやるな…！",
+    "french": "Ça va, Thomas ?!\nL'ennemi est costaud… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8030.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]が[危/あぶ]ない…！\nすぐ[助/たす]ける！　[耐/た]えてくれ！",
+    "french": "Mes amis sont en danger… !\nJe viens vous aider ! Tenez bon !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みんな　[大丈夫/だいじょうぶ]！？\nトウマ　[回復/かいふく]してあげて！",
+    "french": "Ça va, tout le monde ?!\nThomas, soigne-les !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8110.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]がピンチでうぃす！\n[回復/かいふく]してあげてくださ～い！",
+    "french": "Vos amis sont en danger, yo !\nSoignez-les !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8120.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]の[危機/きき]だ！\nトウマ　[回復/かいふく]を[頼/たの]む！",
+    "french": "Nos amis sont en danger !\nThomas, je compte sur toi pour les soigner !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8130.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]ならいける！\n[必殺技/ひっさつわざ]を　[叩/たた]き[込/こ]むぞ！！",
+    "french": "C'est le moment !\nJe vais placer mon Amultime !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[必殺技/ひっさつわざ]　[準備/じゅんび]オッケーね！\nガツンといっちゃえ！！",
+    "french": "L'Amultime est prêt !\nVas-y à fond !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8210.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "よし　[今/いま]だ！！\n[必殺技/ひっさつわざ]をキメてやれ！！",
+    "french": "Bien, maintenant !!\nPlace ton Amultime !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8230.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "みんな　ヤツから[離/はな]れろ！\nなにか[仕掛/しか]ける[気/き]だ！",
+    "french": "Tout le monde, éloignez-vous de lui !\nIl prépare quelque chose !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[敵/てき]から[離/はな]れて！！\nすごい[攻撃/こうげき]が[来/き]そう！！",
+    "french": "Éloignez-vous de l'ennemi !!\nUne attaque terrible arrive !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8310.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[回避/かいひ]してくださ～い！！\nヤバそうな[攻撃/こうげき]が[来/き]ます！",
+    "french": "Esquivez !!\nUne attaque dangereuse arrive !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8320.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "マズい　[回避/かいひ]だ！！\nヤツの[攻撃/こうげき]が[来/く]るぞ！！",
+    "french": "Mauvais, esquivez !!\nSon attaque arrive !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_8330.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "テスト2です",
+    "french": "Test 2",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_9999.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[長/なが]い[文字/もじ]のテスト[長/なが]い[文字/もじ]のテスト",
+    "french": "Test de texte long test de texte long",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_9999.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "トウマテスト",
+    "french": "Test Thomas",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev90_9999.cfg.bin",
+        2
+      ]
+    ]
+  }
+]

@@ -1,0 +1,673 @@
+[
+  {
+    "source": "ばあちゃん[妖怪/ようかい]のヤマンバァが\n[大切/たいせつ]なモノを[守/まも]るために[大変身/だいへんしん]。\n[鬼気/きき][迫/せま]る　[山姥/やまんば]の[姿/すがた]になった。\n[好/す]きな　おはぎのタイプは\nこしあんの『みなごろし』だ。",
+    "french": "Pour protéger ce qui lui est cher,\nla mamie Yo-kai Ma-mimou s'est\ntransformée en terrible Babouchka.\nSes ohagi préférés : ceux à la\npâte lisse « massacre ».",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        242
+      ]
+    ]
+  },
+  {
+    "source": "[人間界/にんげんかい]で　[多/おお]くの[魂/たましい]を[奪/うば]った\n[妖怪/ようかい]タマモが　[変化/へんげ]した[姿/すがた]。\n[妖術/ようじゅつ][師/し]の[魂/たましい]を　[取/と]り[込/こ]むことで\nタマモの[姿/すがた]よりも　[格段/かくだん]に\n[妖力/ようりょく]がパワーアップしている。",
+    "french": "La forme transformée du Yo-kai\nScolo-pendre, qui a volé de\nnombreuses âmes humaines.\nAvec l'âme d'une magicienne,\nson pouvoir a beaucoup augmenté.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        243
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]ウイルスに[侵/おか]された[洞潔/どうけつ]。\n[鬼族/おにぞく]の[悲願達成/ひがんたっせい]への[執念/しゅうねん]が\n[暴走/ぼうそう]して　[主/あるじ]である[酒呑童子/しゅてんどうじ]に\n[襲/おそ]いかかった。[最後/さいご]は　[自/みずか]らの\n[意志/いし]で　[主/あるじ]の[手/て]により[葬/ほうむ]られた。",
+    "french": "Yoros, contaminé par le virus\nde Mavrilyos. Son obsession pour\nle rêve des oni l'a poussé à\nattaquer son maître Sodartha,\nqui l'a vaincu à sa demande.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        244
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]の　[実/じつ]の[息子/むすこ]であり\n[妖魔界/ようまかい]に[多/おお]くの[手下/てした]を[持/も]つ[妖怪/ようかい]。\n[幼/おさな]い[頃/ころ]から　[過酷/かこく]な[修行/しゅぎょう]を[積/つ]み\nすさまじい[実力/じつりょく]をつけてきたが\n[心/こころ]には　[暗/くら]い[炎/ほのお]が[燃/も]えている…。",
+    "french": "Le vrai fils du grand roi Enma,\nà la tête de nombreux sbires.\nEntraîné durement depuis\nl'enfance, il est très puissant,\nmais une flamme noire le ronge…",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        245
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]によって　すべての[仲間/なかま]の\n[記憶/きおく]を[封/ふう]じられた　[蛇王/じゃおう]カイラ。\n[閻魔宮殿/えんまきゅうでん]を[守/まも]り[抜/ぬ]くという\n[王/おう]としての[強/つよ]い[決意/けつい]が[暴走/ぼうそう]し\n[妖怪探偵団/ようかいたんていだん]に　[刃/やいば]を[向/む]けた。",
+    "french": "Ananta, dont Mavrilyos a scellé\nles souvenirs de ses amis.\nSa volonté de roi de protéger\nle palais d'Enma s'est emballée\net l'a dressée contre eux.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        246
+      ]
+    ]
+  },
+  {
+    "source": "[数千年前/すうせんねんまえ]　[鬼/おに][族/ぞく]の[王/おう]・[朱夏/しゅか]と\n[激/はげ]しい[戦/たたか]いを[繰/く]り[広/ひろ]げた[大妖怪/だいようかい]。\n[恨/うら]みや[憎/にく]しみの[感情/かんじょう]に[染/そ]まった\nその[姿/すがた]は『[黒/くろ]い[怨念/おんねん]』そのもの。　\n[虚空/こくう]より[現/あらわ]れ　[絶望/ぜつぼう]へと[導/みちび]く。",
+    "french": "Le grand Yo-kai qui affronta\nKaïa, roi des oni, il y a des\nmillénaires. Teinté de haine,\nil est la « rancune noire » faite\nYo-kai, surgie du néant.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        247
+      ]
+    ]
+  },
+  {
+    "source": "[鬼/おに][族/ぞく]の[王/おう]・[朱夏/しゅか]を[討/う]つために\n[人/ひと]の[世/よ]に[舞/ま]い[降/お]りた　[闇/やみ]の[騎士/きし]。\n[我/わ]が[身/み]をつらぬいた　[妖聖剣/ようせいけん]を\n[闇/やみ]の[力/ちから]によって[再現/さいげん]しており\nその[剣技/けんぎ]さえも　[会得/えとく]している。",
+    "french": "Le chevalier des ténèbres venu\nchez les hommes pour abattre Kaïa.\nIl reproduit par les ténèbres\nl'épée sacrée qui l'a transpercé,\njusqu'à sa technique même.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        248
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]の[伝説/でんせつ]を[築/きず]いた\n[未曾有/みぞう]の[大横綱/だいよこづな]　[雷電龍/らいでんりゅう]。\nその[戦/たたか]う[姿/すがた]は　まさに[雷撃/らいげき]。\n[息/いき]もつかせぬほど[技/わざ]を[炸裂/さくれつ]させ\n[相手/あいて]を[圧倒/あっとう]し　ふき[飛/と]ばすのだ。",
+    "french": "Bossumo, le grand champion sans\npareil, légende des Tournois\nSumo Yo-kai. Il combat comme\nla foudre, enchaîne ses coups\net balaie ses adversaires.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        249
+      ]
+    ]
+  },
+  {
+    "source": "[銭湯/せんとう]を[愛/あい]してやまないブタ[妖怪/ようかい]。\n[好/この]みのお[湯/ゆ]の[温度/おんど]がすごく[熱/あつ]く\n[他/ほか]の[人/ひと]に[構/かま]わずどんどん[温度/おんど]を\n[上/あ]げるので　いっしょに[入/はい]ると\nすぐに　のぼせてしまう。",
+    "french": "Un Yo-kai cochon fou des bains\npublics. Il aime l'eau brûlante\net monte la température sans\npenser aux autres : à ses côtés,\non a vite la tête qui tourne.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        250
+      ]
+    ]
+  },
+  {
+    "source": "ブランド[子/こ]ブタ[妖怪/ようかい]が\n[地獄/じごく]の[妖怪/ようかい]を[煮出/にだ]した[妖怪汁/ようかいじる]を\n[飲/の]み[続/つづ]けた[結果/けっか]　すさまじい\n[強/つよ]さと　[余分/よぶん]なぜい[肉/にく]を\n[兼/か]ねそなえた[今/いま]の[姿/すがた]となった。",
+    "french": "Un cochonnet de grande marque\nqui a bu sans arrêt une soupe\nfaite de Yo-kai de l'Enfer :\nle voilà d'une force terrible\net bien enrobé de graisse.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        251
+      ]
+    ]
+  },
+  {
+    "source": "イザナの[憎/にく]しみの[歴史/れきし]に[囚/とら]われ\n[闇/やみ]へと[沈/しず]んだ　かつてのカイラ。\n[長/なが]く[虐/しいた]げられ[非業/ひごう]の[死/し]を[遂/と]げた\n[一族/いちぞく]の[亡霊/ぼうれい]たちに　[惑/まど]わされ\nイザナに[仇/あだ]なす[者/もの]に[刃/やいば]を[向/む]ける。",
+    "french": "L'Ananta d'autrefois, prisonnière\nde la haine des Izana et sombrée\ndans les ténèbres. Égarée par\nles fantômes de son clan, elle\nattaque les ennemis des Izana.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        252
+      ]
+    ]
+  },
+  {
+    "source": "[傷/きず]ついたものを[癒/いや]す[力/ちから]を[持/も]つ\n[慈愛/じあい]に[満/み]ち[溢/あふ]れた[幻魔/げんま]。\n[空中高/くうちゅうたか]くに[舞/ま]い　[扇子/せんす]で[宙/ちゅう]を\nあおげば　[町/まち]の[生/い]き[物/もの][全/すべ]てを\nまるごと[癒/いや]してしまうという。",
+    "french": "Une bête mythique pleine de\ncompassion qui soigne les blessés.\nQuand elle s'élève dans les airs\net agite son éventail, elle soigne\ntous les êtres de la ville.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        253
+      ]
+    ]
+  },
+  {
+    "source": "[並外/なみはず]れた[知力/ちりょく]を[武器/ぶき]にする[幻魔/げんま]。\nきわめて[冷静沈着/れいせいちんちゃく]な[性格/せいかく]で\nどんな[窮地/きゅうち]にも　[自身/じしん]の[知力/ちりょく]を\n[遺憾/いかん]なく[発揮/はっき]し　いかなる[謎/なぞ]も\nすぐに[解/かい]を[見/み]つけてしまう。",
+    "french": "Une bête mythique à l'intellect\nhors du commun. Calme et posée,\nelle déploie toute son intelligence\ndans les pires situations et\nrésout aussitôt toute énigme.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        254
+      ]
+    ]
+  },
+  {
+    "source": "[戦場/せんじょう]を[舞/ま]うがごとく[駆/か]け[抜/ぬ]け\n[多/おお]くの[敵/てき]を[打/う]ち[破/やぶ]る　[武/ぶ]の[幻魔/げんま]。\n[冴/さ]えわたる[精神/せいしん]は[白刃/はくじん]のごとし。\nどれほどの[強豪/きょうごう]を[相手取/あいてど]ろうと\nその[太刀筋/たちすじ]が[乱/みだ]れることはない。",
+    "french": "La bête mythique guerrière qui\nfend les champs de bataille\net terrasse les ennemis. Son esprit\nest affûté comme une lame : face\nà tout rival, son sabre reste sûr.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        255
+      ]
+    ]
+  },
+  {
+    "source": "[鉄壁/てっぺき]の[守護/しゅご]の[力/ちから]を[持/も]つ[幻魔/げんま]。\n[共/とも]に[戦/たたか]う[仲間/なかま]たちを[守/まも]るため\n[不退/ふたい]の[誓/ちか]いを[胸/むね]に[宿/やど]している。\nたとえ[千/せん]の[弓矢/ゆみや]に[貫/つらぬ]かれようと\n[決/けっ]して[屈服/くっぷく]しないという。",
+    "french": "Une bête mythique au pouvoir\nprotecteur infaillible. Elle a juré\nde ne jamais reculer pour protéger\nses alliés. Même percée de mille\nflèches, elle ne cède jamais.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        256
+      ]
+    ]
+  },
+  {
+    "source": "『フドウ[雷鳴剣/らいめいけん]』に[封印/ふういん]された\n[激/はげ]しい[力/ちから]を[持/も]つ　[剣武魔神/けんぶまじん]。\n[手/て]に[入/い]れようとする[者/もの]の[心/こころ]に\n[問/と]いかけ　[自/みずか]らの[力/ちから]を[貸/か]すのに\n[相応/ふさわ]しい[者/もの]かを[見定/みさだ]めてくる。",
+    "french": "Le dieu guerrier au pouvoir\nféroce, scellé dans la « Lame\nfoudroyante ». Il interroge le\ncœur de ceux qui la veulent pour\njuger s'ils sont dignes de lui.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        257
+      ]
+    ]
+  },
+  {
+    "source": "[仲間/なかま]たちの[成長/せいちょう]に　[共鳴/きょうめい]して\n[不動明王/ふどうみょうおう]が　[覚醒/かくせい]をとげた[姿/すがた]。\nその[魂/たましい]は　[熱/あつ]い[友情/ゆうじょう]に[燃/も]え\n『フドウ[雷鳴剣/らいめいけん]』の[使/つか]い[手/て]に\n[絶大/ぜつだい]な[力/ちから]をもたらすという。",
+    "french": "Fudo-Myou éveillé en écho\nà la croissance de ses amis.\nSon âme brûle d'une amitié\nardente et offre un immense\npouvoir au porteur de la Lame.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        258
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]と[妖怪/ようかい]の　[深/ふか]い[絆/きずな]によって\n[究極/きゅうきょく]の[力/ちから]に[目覚/めざ]めた　[不動明王/ふどうみょうおう]。\n『フドウ[雷鳴剣/らいめいけん]』の[使/つか]い[手/て]と\n[共/とも]に[経験/けいけん]を[積/つ]んで[来/き]たからこそ\nたどり[着/つ]けた　[最終到達点/さいしゅうとうたつてん]。",
+    "french": "Fudo-Myou éveillé à la puissance\nultime grâce au lien profond\nentre humains et Yo-kai. Son but\nfinal, atteint avec le porteur\nde la « Lame foudroyante ».",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        259
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]『スザク[蒼天斬/そうてんざん]』の\n[番人/ばんにん]である　[気高/けだか]い[剣武魔神/けんぶまじん]。\n[優雅/ゆうが]で[洗練/せんれん]された[身/み]のこなしで\n[美/うつく]しい[双剣/そうけん]を[翼/つばさ]のように[操/あやつ]り\n[戦場/せんじょう]に[烈風/れっぷう]を[巻/ま]き[起/お]こす。",
+    "french": "Le noble dieu guerrier gardien\nde l'épée sacrée « Lame exaltante ».\nAvec élégance et raffinement,\nil manie ses deux lames comme\ndes ailes et soulève des tempêtes.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        260
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』の\n[使/つか]い[手/て]に　[力/ちから]を[与/あた]える[剣武魔神/けんぶまじん]。\n[剣武魔神/けんぶまじん]の[中/なか]では　[最年長/さいねんちょう]。\n[妖聖剣/ようせいけん]の[絶大/ぜつだい]な[力/ちから]を[求/もと]める[者/もの]に\n[厳/きび]しく[裁定/さいてい]をくだしてきた。",
+    "french": "Le dieu guerrier qui donne sa force\nau porteur de la « Hache abîmale ».\nLe doyen des dieux guerriers, il\njuge sévèrement ceux qui veulent\nle pouvoir des épées sacrées.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        261
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]『アシュラ[豪炎丸/ごうえんまる]』に\n[宿/やど]る　[勇/いさ]ましく[豪快/ごうかい]な[剣武魔神/けんぶまじん]。\n[妖聖剣/ようせいけん]を[守/まも]る　[剣武魔神/けんぶまじん]の[中/なか]で\n[唯一/ゆいいつ]　[鬼/おに][族/ぞく]の[手/て]に[渡/わた]っており\n[戦/たたか]いの[行/ゆ]く[末/すえ]を[見守/みまも]っていた。",
+    "french": "Le dieu guerrier vaillant et\nfougueux de la « Lame flamboyante ».\nSeul gardien d'épée sacrée tombé\nentre les mains des oni, il veillait\nsur l'issue du combat.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        262
+      ]
+    ]
+  },
+  {
+    "source": "[妖聖剣/ようせいけん]『ビャッコ[大霊槍/だいれいそう]』を\n[守護/しゅご]する　[俊足/しゅんそく]の[剣武魔神/けんぶまじん]。\n[剣武魔神/けんぶまじん]の[中/なか]では　[一番/いちばん][若/わか]く\nやや[好戦的/こうせんてき]なところがあるが\nいつも[玄武/げんぶ]にいさめられている。",
+    "french": "Le dieu guerrier rapide qui\nprotège la « Lame raphia ». Le plus\njeune des dieux guerriers, un peu\nbagarreur, il se fait sans cesse\nrappeler à l'ordre par Genbu.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        263
+      ]
+    ]
+  },
+  {
+    "source": "はるかなる[霊峰/れいほう]　[双剣山/そうけんざん]で\n[妖聖剣/ようせいけん]・スザク[蒼天斬/そうてんざん]を[守/まも]る\n[気高/けだか]い[幻獣/げんじゅう]。[双剣山/そうけんざん]に[暮/く]らす\n[多/おお]くの[妖怪/ようかい]たちの[師匠/ししょう]でもあり\n[厳/きび]しい[修練/しゅうれん]を[課/か]している。",
+    "french": "La noble bête mythique qui garde\nla Lame exaltante au lointain\nmont sacré Bi-frog. Maître de\nnombreux Yo-kai du mont, elle\nleur impose un dur entraînement.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        264
+      ]
+    ]
+  },
+  {
+    "source": "[霊験/れいげん]あらたかな[竹林/ちくりん]　[霊剣林/れいけんりん]で\n[妖聖剣/ようせいけん]・ビャッコ[大霊槍/だいれいそう]を[守/まも]る\n[荒々/あらあら]しい[野性/やせい]の[力/ちから]を[持/も]った[幻獣/げんじゅう]。\n[研/と]ぎ[澄/す]まされた[直感/ちょっかん]と　[強靭/きょうじん]な\n[肉体/にくたい]を[武器/ぶき]に　[戦場/せんじょう]を[駆/か]ける。",
+    "french": "La bête mythique sauvage qui garde\nla Lame raphia dans la forêt de\nbambous sacrée des épées. Elle\nfonce au combat avec son instinct\naiguisé et son corps robuste.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        265
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の[湖底/こてい]に[沈/しず]む　[宝剣/ほうけん][殿/でん]で\nゲンブ[法典斧/ほうてんふ]を[守護/しゅご]する[幻獣/げんじゅう]。\nこの[世/よ]の[秩序/ちつじょ]を　[重/おも]んじており\n[妖聖剣/ようせいけん]の[強大/きょうだい]な[力/ちから]を[封/ふう]じるため\n[自/みずか]ら　[宝剣殿/ほうけんでん]の[番人/ばんにん]を[願/ねが]い[出/で]た。",
+    "french": "La bête mythique qui garde la\nHache abîmale au pavillon de\nl'épée, au fond d'un lac. Attachée\nà l'ordre du monde, elle a voulu\nsceller le pouvoir des épées.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        266
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]の[頂上/ちょうじょう]をおとずれた[者/もの]に\n[試練/しれん]を[課/か]す[幻獣/げんじゅう]。[圧倒的/あっとうてき]な\n[素早/すばや]さは　はやてのごとし。\n[同/おな]じ[幻獣/げんじゅう]である[朱雀/すざく]は　いつも\nスピード[勝負/しょうぶ]をするライバルだ。",
+    "french": "La bête mythique qui éprouve\nceux qui gravissent le Bi-frog.\nSa vitesse écrasante égale\nl'ouragan. Suzaku est son rival\nde toujours dans ses courses.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        267
+      ]
+    ]
+  },
+  {
+    "source": "[龍見川/たつみがわ]の[精霊妖怪/せいれいようかい]・[青龍/せいりゅう]が\n[水神/すいじん]の[力/ちから]に[目覚/めざ]め　[幻獣/げんじゅう]へと\n[格上/かくあ]げされた。[仲間/なかま]を[守/まも]る\nことこそが　[自/みずか]らの[使命/しめい]と\n[信/しん]じる　もっとも[清/きよ]き[幻獣/げんじゅう]。",
+    "french": "Dragô, esprit de la rivière\nd'Émerade, éveillé au pouvoir du\ndieu de l'eau et élevé au rang\nde bête mythique. La plus pure,\nvouée à protéger ses amis.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        268
+      ]
+    ]
+  },
+  {
+    "source": "[守護霊妖怪/しゅごれいようかい]　スーさんが\n[守護神/しゅごしん]の[力/ちから]を　[取/と]り[戻/もど]した[姿/すがた]。\nその[勇/いさ]ましさと　[大/おお]らかな[心/こころ]で\n[仲間/なかま]を[支/ささ]え　[数/かぞ]え[切/き]れぬほどの\n[修羅場/しゅらば]を[切/き]り[抜/ぬ]けてきたという。",
+    "french": "Le Yo-kai esprit gardien Sussan\naprès avoir retrouvé son pouvoir\nde divinité. Avec bravoure et\nbon cœur, il a aidé ses amis\nà franchir d'innombrables périls.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        269
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチオーガの[使/つか]い[手/て]。\n[頭脳派/ずのうは]で　[分析力/ぶんせきりょく]に[長/た]けるが\n[性格/せいかく]は　やや[天然/てんねん]でのんびり。\n[何/なに]よりも[探偵団/たんていだん]を[大事/だいじ]に[思/おも]い\n[仲間/なかま]のために　[全力/ぜんりょく]を[尽/つ]くす。",
+    "french": "Porteur de l'Ogr-kai Watch.\nCérébral et doué pour l'analyse,\nmais un peu rêveur et tranquille.\nIl tient aux détectives plus qu'à\ntout et se donne à fond pour eux.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        270
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチエルダの[使/つか]い[手/て]。\n[困/こま]っている[人/ひと]を[放/ほう]っておけず\n[自分/じぶん]よりも[周/まわ]りを[優先/ゆうせん]しがち。\n[明/あか]るく　[面倒見/めんどうみ]のよい[性格/せいかく]で\n[探偵団/たんていだん]の　お[姉/ねえ]さん[的/てき]な[存在/そんざい]。",
+    "french": "Porteuse de la Yo-kai Watch\nAncestrale. Incapable d'ignorer\nqui est en difficulté, elle passe\nles autres avant elle. Joyeuse et\nattentionnée, la grande sœur du groupe.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        271
+      ]
+    ]
+  },
+  {
+    "source": "[鬼族最強/おにぞくさいきょう]の[王/おう]である[朱夏/しゅか]の[力/ちから]を\n[完全/かんぜん]に[覚醒/かくせい]させ　[変身/へんしん]した[姿/すがた]。\n[空亡/そらなき]から[世界/せかい]を[守/まも]りたいという\n[強/つよ]い[想/おも]いにより　[魂/たましい]が[呼応/こおう]して\n[過去/かこ]の[記憶/きおく]が[呼/よ]び[起/お]こされた。",
+    "french": "La forme où Kaïa, le plus fort\nroi des oni, s'est pleinement\néveillé. Son désir de protéger\nle monde de Mavrilyos a fait\nressurgir ses souvenirs passés.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        272
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチアニマスの[使/つか]い[手/て]。\n[代々妖術/だいだいようじゅつ]をあつかう[有星家/ありほしけ]の\n[生/う]まれで　[妖怪/ようかい]のことに[詳/くわ]しい。\n[常/つね]に[明/あか]るく　[周/まわ]りを[元気/げんき]づける\n[妖怪探偵団/ようかいたんていだん]のムードメーカー。",
+    "french": "Porteur de la Yo-kai Watch Anima.\nNé dans la famille Arihoshi, qui\npratique la magie depuis toujours,\nil connaît bien les Yo-kai. Toujours\njoyeux, il met l'ambiance.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        273
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチエルダ[零/ゼロ]の[使/つか]い[手/て]。\n[素直/すなお]で[心優/こころやさ]しい　がんばり[屋/や]。\n[妖怪/ようかい]にうばわれた[母親/ははおや]の[魂/たましい]を\n[取/と]り[戻/もど]すため　イツキやタエと\n[協力/きょうりょく]して　[妖怪退治/ようかいたいじ]にのりだす。",
+    "french": "Porteur de la Yo-kai Watch\nAncestrale Zéro. Franc, gentil et\nbosseur. Pour reprendre l'âme de\nsa mère volée par un Yo-kai, il\nchasse les Yo-kai avec ses amis.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        274
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチの[使/つか]い[手/て]。\n[多/おお]くの[妖怪/ようかい]と　ともだちになり\nたくさんの[冒険/ぼうけん]をしてきた。\n『[伝説/でんせつ]のウォッチ[使/つか]い』として\n[未来/みらい]に[語/かた]り[継/つ]がれている…！？",
+    "french": "Porteur de la Yo-kai Watch.\nIl s'est fait plein d'amis\nYo-kai et a vécu mille aventures.\nOn parlera de lui dans le futur\ncomme du « Maître légendaire » !?",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        275
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチの[使/つか]い[手/て]。\n[元気/げんき]で[明/あか]るい　クラスの[人気者/にんきもの]。\n[霊感/れいかん]があり　[妖怪/ようかい]ウォッチを\n[手/て]にする[前/まえ]からも　ときどき\n[妖怪/ようかい]らしきモノが[見/み]えていた。",
+    "french": "Porteuse de la Yo-kai Watch.\nPleine d'énergie, populaire\nen classe. Douée d'un sixième\nsens, elle voyait parfois des\nYo-kai avant d'avoir la Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        276
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>のお[父/とう]さん。\n[愛妻家/あいさいか]で　[家族/かぞく]が[何/なに]よりも[大事/だいじ]。\nとある[少年/しょうねん]の３０[年後/ねんご]の[姿/すがた]で\nフツーすぎる[性格/せいかく]とツンツンの\n[髪型/かみがた]は　[今/いま]も[変/か]わらないようだ。",
+    "french": "Le père de <NAME_NATSUME_8>.\nIl adore sa femme et sa famille.\nC'est un certain garçon trente ans\nplus tard : son caractère banal\net ses épis n'ont pas changé.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        277
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>のお[母/かあ]さん。\nいつも[優/やさ]しく　[家族/かぞく]を[見守/みまも]る。\nとある[少女/しょうじょ]の３０[年後/ねんご]の[姿/すがた]で\nかつてのトレードマークだった\nポニーテールが[今/いま]もよく[似合/にあ]う。",
+    "french": "La mère de <NAME_NATSUME_8>.\nToujours douce, elle veille sur\nsa famille. C'est une certaine fille\ntrente ans plus tard : sa queue\nde cheval lui va toujours bien.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        278
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>の[弟/おとうと]。\n[怖/こわ]がりで　オバケは[苦手/にがて]だが\nなぜか[妖怪/ようかい]が[見/み]えてしまう。\nともだち[思/おも]いで　[誰/だれ]かのために\n[行動/こうどう]しがちな[性格/せいかく]は　[姉/あね]ゆずり。",
+    "french": "Le petit frère de <NAME_NATSUME_8>.\nPeureux, il déteste les fantômes,\nmais voit pourtant les Yo-kai.\nIl pense à ses amis et agit pour\nles autres, comme sa sœur.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        279
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>の[祖母/そぼ]。\n[有星家/ありほしけ]の[長/おさ]でスゴウデの[妖術師/ようじゅつし]。\n[妖魔/ようま]レーダーを[自作/じさく]するほどに\n[機械/きかい]いじりが[得意/とくい]で　いつも\n[何/なに]かと[探偵団/たんていだん]を[助/たす]けてくれる。",
+    "french": "La grand-mère de <NAME_AKINORI_8>.\nChef des Arihoshi, magicienne de\ntalent. Douée en bricolage au point\nde fabriquer le Détecteur Yo-kai,\nelle aide souvent les détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        280
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]２[年/ねん][Ｂ/ビー][組/ぐみ]の\n[担任/たんにん]の[先生/せんせい]で　[担当科目/たんとうかもく]は[体育/たいいく]。\n[穏/おだ]やかで[生徒/せいと]からの[人気/にんき]も[高/たか]い。\n[洞潔/どうけつ]が『[姫/ひめ]』をさがすために\n[人間/にんげん]に[化/ば]けた　いつわりの[姿/すがた]。",
+    "french": "Le professeur principal de la 2e B\nau collège n° 2, prof de sport.\nDoux, très apprécié des élèves.\nC'est le faux visage humain pris\npar Yoros pour chercher la « princesse ».",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        281
+      ]
+    ]
+  },
+  {
+    "source": "ケースケのクラスメイト。\nノリがよく　ツッコミ[役/やく]だが\nキレはあったりなかったり…。\n[身体/からだ]も[心/こころ]も　ビッグサイズで\nめったなことじゃ[怒/おこ]らない。",
+    "french": "Un camarade de classe de Nolan.\nToujours partant, il fait le clown\navec plus ou moins de réussite…\nGrand par le corps et le cœur,\nil ne se fâche presque jamais.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        282
+      ]
+    ]
+  },
+  {
+    "source": "ケースケのクラスメイト。\nややお[調子者/ちょうしもの]で　ケースケや\nタンクから　よくいじられる。\nマナミに[恋/こい]しているが　[緊張/きんちょう]で　\nいつも[空回/からまわ]りしてしまっている。",
+    "french": "Un camarade de classe de Nolan.\nUn peu farceur, Nolan et Baptiste\nse moquent souvent de lui.\nAmoureux de Maud, il perd tous\nses moyens à cause du trac.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        283
+      ]
+    ]
+  },
+  {
+    "source": "[酒呑童子/しゅてんどうじ]が『[姫/ひめ]』をさがすため\n[化/ば]けた[姿/すがた]で　[人間/にんげん]の[体/からだ]ながら\nすさまじい[妖力/ようりょく]を[秘/ひ]めている。\n[実/じつ]は　[洞潔/どうけつ]が[学校/がっこう]の[先生/せんせい]として\n[苦労/くろう]する[様子/ようす]を[楽/たの]しんでいる。",
+    "french": "La forme prise par Sodartha pour\nchercher la « princesse ». Dans\nun corps humain, il cache un\npouvoir Yo-kai terrible. Il s'amuse\nde voir Yoros peiner en professeur.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        284
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]の[転校生/てんこうせい]で\nプリ★コンに[優勝/ゆうしょう]した[美少女/びしょうじょ]。\n[妖怪/ようかい]が[見/み]える[体質/たいしつ]で　[悪/あ]しき\n[女郎蜘蛛/じょろうぐも]にとりつかれていたが\n[妖怪探偵団/ようかいたんていだん]に　[命/いのち]を[救/すく]われた。",
+    "french": "Une élève transférée au collège\nn° 2 qui a gagné le Pri★Con.\nElle voit les Yo-kai : envoûtée\npar la maléfique Inamygal, elle a\nété sauvée par les détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        285
+      ]
+    ]
+  },
+  {
+    "source": "[謎/なぞ]の[執事/しつじ]・[臼田/うすた]さんとともに\n[大豪邸/だいごうてい]に[住/す]む　お[坊/ぼっ]ちゃま。\n[姉/あね]の[魂/たましい]をうばわれて　[妖怪/ようかい]を\n[憎/にく]んでいたが　[探偵団/たんていだん]と[出会/であ]い\n[悪/わる]い[妖怪/ようかい]だけではないと[知/し]った。",
+    "french": "Le jeune maître qui vit dans un\ngrand manoir avec le mystérieux\nM. Wictotum. L'âme de sa sœur\nvolée, il haïssait les Yo-kai, mais\nles détectives l'ont fait changer.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        286
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]に[詳/くわ]しい[家/いえ]に[生/う]まれた[少女/しょうじょ]。\nイツキたちとともに　[魂/たましい]を\nうばった　ケモノの[妖怪/ようかい]を[追/お]う。\n[素直/すなお]でおとなしいが　[意外/いがい]と\n[芯/しん]が[強/つよ]く　[気丈/きじょう]なところがある。",
+    "french": "Une fille née dans une famille\nqui connaît les Yo-kai. Avec\nDaniel, elle poursuit la bête\nqui vole les âmes. Douce et\nréservée, mais forte de caractère.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        287
+      ]
+    ]
+  },
+  {
+    "source": "イツキの[屋敷/やしき]に[仕/つか]える[執事/しつじ]。\nその[素性/すじょう]は　すべてがナゾに\n[包/つつ]まれており　いつから[屋敷/やしき]に\nいるのかは　イツキも[知/し]らない。\nだれかに[似/に]ているような[気/き]も…。",
+    "french": "Le majordome du manoir de Daniel.\nTout de lui est un mystère : même\nDaniel ignore depuis quand il\nest au manoir. On dirait qu'il\nressemble à quelqu'un…",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        288
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>のお[母/かあ]さん。\n[玉藻前/たまものまえ]に[魂/たましい]をうばわれていたが\n[探偵団/たんていだん]の[活躍/かつやく]で　[魂/たましい]を[取/と]り[戻/もど]す。\nさくら[元/もと][町/まち]に[戻/もど]ってきてからは\n[大判焼/おおばんや]き[屋/や]で　はたらいている。",
+    "french": "La mère de <NAME_SHIN_8888>.\nSon âme volée par Scolo-pendre a\nété récupérée par les détectives.\nDepuis son retour à Granval du\nPassé, elle vend des gâteaux fourrés.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        289
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>の[親友/しんゆう]。\nカンチとも　[仲/なか]が[良/よ]い。\n[単純/たんじゅん]な[性格/せいかく]だが　[仲間思/なかまおも]いで　　\nいざというときは[頼/たよ]りになる\nクラスの　ガキ[大将的/だいしょうてき]な[存在/そんざい]。",
+    "french": "Le meilleur ami de <NAME_KETA_8888>.\nIl s'entend bien aussi avec Matt.\nSimple mais attaché à ses amis,\nfiable dans les moments décisifs,\nc'est le petit caïd de la classe.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        290
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>の[親友/しんゆう]。\nいつも　クマといっしょにいる。\n[高級住宅街/こうきゅうじゅうたくがい]に[住/す]むお[坊/ぼっ]ちゃまで\n[新/あたら]しいゲームや[機械/きかい]に[目/め]がない。\n[常/つね]にヘッドフォンをつけている。",
+    "french": "Le meilleur ami de <NAME_KETA_8888>.\nToujours avec Balaise. Fils de\nfamille d'un quartier chic, fou\nde nouveaux jeux et gadgets.\nIl porte toujours un casque audio.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        291
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>のお[父/とう]さん。\n[穏/おだ]やかで　[家族/かぞく]を[大事/だいじ]にする。\nごくフツーのサラリーマンだが\n[実/じつ]は　[ＵＳＡ/ユーエスエー]に[転勤/てんきん]したことも\nある　かくれエリート（？）だ。",
+    "french": "Le père de <NAME_KETA_8888>.\nCalme, il tient à sa famille.\nSalarié tout ce qu'il y a de plus\nbanal, il a pourtant été muté aux\nUSA : une élite cachée (?).",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        292
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_KETA_8888>のお[母/かあ]さん。\nふだんは[優/やさ]しいが　しつけには\nわりと[厳/きび]しく　[怒/おこ]らせると[怖/こわ]い。\n[料理/りょうり]が[上手/じょうず]で　[得意料理/とくいりょうり]は\n[目玉焼/めだまや]きハンバーグである。",
+    "french": "La mère de <NAME_KETA_8888>.\nDouce d'habitude, mais plutôt\nstricte : fâchée, elle fait peur.\nBonne cuisinière, sa spécialité est\nle steak haché à l'œuf au plat.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        293
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチの[使/つか]い[手/て]…　だが\n[今/いま]は　なくしてしまっている…。\n[自称/じしょう]・[全方位/ぜんほうい]オタクで　いつも\n[相棒/あいぼう]の[ＵＳＡ/うさ]ピョンとともに\n[不思議/ふしぎ]な[事件/じけん]を[追/お]いかけている。",
+    "french": "Porteuse de la Yo-kai Watch…\nmais elle l'a perdue pour l'instant…\nOtaku de tout, comme elle se dit,\nelle enquête sur les affaires\nmystérieuses avec Usapyon.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        294
+      ]
+    ]
+  },
+  {
+    "source": "ケースケのクラスメイト。\nクラス[委員/いいん]をつとめており\n[授業/じゅぎょう]の[予習/よしゅう]も[欠/か]かさない[優等生/ゆうとうせい]。　\n[人体模型/じんたいもけい]をカワイイと[言/い]うなど\n[性格/せいかく]は　ちょっと[変/か]わっている。",
+    "french": "Une camarade de classe de Nolan.\nDéléguée de classe, élève modèle\nqui prépare toujours ses cours.\nElle trouve le mannequin anatomique\nmignon : un caractère original.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        295
+      ]
+    ]
+  },
+  {
+    "source": "さくら[元町/もとまち]の[大判焼/おおばんや]き[屋/や]の[店員/てんいん]。\n[実/じつ]は　[玉藻前/たまものまえ]が[化/ば]けた[姿/すがた]で\n[人間/にんげん]の[魂/たましい]をうばっていた[犯人/はんにん]。\n[自/みずか]らも[紫炎/しえん]に[魂/たましい]をとられるも\n[探偵団/たんていだん]のおかげで[復活/ふっかつ]した。",
+    "french": "La vendeuse de gâteaux fourrés\nde Granval du Passé. En fait,\nScolo-pendre déguisée, coupable\ndes vols d'âmes. Son âme prise par\nLux, elle a été sauvée par les détectives.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        296
+      ]
+    ]
+  },
+  {
+    "source": "[世界中/せかいじゅう]の[宝/たから]を[求/もと]めて[各地/かくち]を[巡/めぐ]る\nさすらいのトレジャーハンター。\nこの[世界/せかい]に[眠/ねむ]る　すべての[宝/たから]を\n[見/み]つけるまで[冒険/ぼうけん]は[終/お]わらない。\n[合言葉/あいことば]はレッツ・トレジャー！",
+    "french": "Un chasseur de trésors vagabond\nqui parcourt le monde. Son\naventure ne finira pas avant\nd'avoir trouvé tous les trésors.\nSa devise : Let's treasure !",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        297
+      ]
+    ]
+  },
+  {
+    "source": "[超/ちょう]エリート[学校/がっこう]　[Ｙ/ワイ][学園/がくえん]に\n『[ＹＳＰ/ワイエスピー][基準/きじゅん]』で[入学/にゅうがく]した[生徒/せいと]。\n[細/こま]かいことは[気/き]にしない[性格/せいかく]で\n[嫌/いや]なことは　[寝/ね]ればすぐ[忘/わす]れる。\nでも[正義/せいぎ]の[心/こころ]は[誰/だれ]よりも[強/つよ]い！",
+    "french": "Élève admis à l'Académie Y,\nécole d'élite, sur « critère YSP ».\nIl ne s'en fait pour rien et oublie\nses soucis en dormant. Mais son\nsens de la justice est sans égal !",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        298
+      ]
+    ]
+  },
+  {
+    "source": "イツキのお[姉/ねえ]さん。\n[玉藻前/たまものまえ]に[魂/たましい]をうばわれていたが\n[探偵団/たんていだん]の[活躍/かつやく]で　[魂/たましい]を[取/と]り[戻/もど]す。\n[幼/おさな]い[頃/ころ]に　[母/はは]を[亡/な]くしてから\nイツキと[二人/ふたり]で[支/ささ]え[合/あ]ってきた。",
+    "french": "La grande sœur de Daniel.\nSon âme volée par Scolo-pendre a\nété récupérée par les détectives.\nAyant perdu leur mère très tôt,\nelle et Daniel se sont soutenus.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        299
+      ]
+    ]
+  },
+  {
+    "source": "[団々坂/だんだんざか]に　[昔/むかし]からある　\n[時計/とけい]のチョーシ[堂/どう]の[店主/てんしゅ]。\nどんな[時計/とけい]にも　とても[詳/くわ]しく\nなぜか　[妖怪/ようかい]ウォッチのことも\nよく[知/し]っているようだ…。",
+    "french": "Le patron de l'Horlogerie Chōshi,\nau Coteau Fleuri depuis toujours.\nIl connaît toutes les montres\net semble, on ne sait pourquoi,\nbien connaître la Yo-kai Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        300
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>のパパ。\n[娘/むすめ]から　たまに[呆/あき]れられるほど\nママとはいつも　ラブラブ[全開/ぜんかい]。\n[愛/あい]する[家族/かぞく]のために　[日夜/にちや]\nバリバリ[働/はたら]く　サラリーマン。",
+    "french": "Le papa de <NAME_FUMI_8888>.\nToujours fou amoureux de maman,\nau point d'agacer parfois sa fille.\nUn salarié qui travaille dur jour\net nuit pour sa famille adorée.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        301
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>のママ。\nいつも　おっとりしていて\nめったな[事/こと]では　[怒/おこ]らない。\n[家族/かぞく]の[誕生日/たんじょうび]には　ケーキを\n[焼/や]くほど　お[菓子/かし][作/づく]りが[得意/とくい]。",
+    "french": "La maman de <NAME_FUMI_8888>.\nToujours calme et posée, elle ne\nse fâche presque jamais. Douée en\npâtisserie, elle fait un gâteau\npour chaque anniversaire.",
+    "review": "manual",
+    "locations": [
+      [
+        "dictionary_text.cfg.bin",
+        302
+      ]
+    ]
+  }
+]

@@ -1,0 +1,948 @@
+[
+  {
+    "source": "はい　これが[頼/たの]まれてたもの[全部/ぜんぶ]だよ。",
+    "french": "Tiens, voilà tout ce que tu nous avais demandé.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うむ　たしかに[受/う]けとったぞい。",
+    "french": "Hmm, bien reçu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチランクが　[Ｂ/ビー]になるんだよね。\nどんな[妖怪/ようかい]に[出会/であ]えるのか　とっても[楽/たの]しみ！",
+    "french": "La Watch va passer au rang B, c'est ça ?\nJ'ai trop hâte de voir quels Yo-kai on va rencontrer !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "では　[作業/さぎょう]を[始/はじ]めるとするかのう。\nすこし　[待/ま]っておれ。",
+    "french": "Bien, je me mets au travail.\nAttendez un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "よし　まずは[怪異/かいい]の[杖/つえ]じゃな。\n……うむ　なかなかイケるわい。",
+    "french": "Bon, d'abord la Baguette merveilleuse…\n… Hmm, pas mal du tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "そして　イボイボシールドをここに[置/お]き…\nおお！　[思/おも]ったとおりピッタリじゃ！！",
+    "french": "Ensuite, on pose le Bouclier verruqueux ici…\nOh ! Parfait, comme je le pensais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "…さて　[最後/さいご]の[仕上/しあ]げの[前/まえ]に\nいったんここで　[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェを…。",
+    "french": "… Bien, avant la touche finale,\nune petite pause avec le Parfait à la fraise…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチの[強化/きょうか]が　[終/お]わったぞい。",
+    "french": "L'amélioration de la Yo-kai Watch est terminée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "わあ！　ありがとうございます　おばばさん。",
+    "french": "Oh ! Merci beaucoup, Mamie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "あの[材料/ざいりょう]から　どんな[見/み]た[目/め]に[改造/かいぞう]されるのか\nヒヤヒヤしてたけど…　おばばさんってスゴイね！",
+    "french": "Je me demandais quelle tête elle aurait avec ces ingrédients,\nmais tu es incroyable, Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…もしかして　おばば。\n[集/あつ]めてきたもの　[改良/かいりょう]の[道具/どうぐ]じゃなかったとか？",
+    "french": "… Dis, Mamie, ce qu'on t'a rapporté,\nce n'était pas vraiment pour l'amélioration, si ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "ば　ばかを[申/もう]すな！\nバッチリ[使/つか]ったわい！",
+    "french": "N… Ne dis pas de bêtises !\nJe m'en suis parfaitement servie !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "『[怪異/かいい]の[杖/つえ]』は　[何/なに]に[使/つか]ったんだ？",
+    "french": "Et la « Baguette merveilleuse », tu en as fait quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "ウォッチの[内部/ないぶ]パーツをいじる[時/とき]に\nわしの[肩/かた]こりを[解消/かいしょう]するために[使/つか]ったのじゃ。",
+    "french": "Quand je manipulais les pièces internes de la Watch,\nje m'en suis servie pour soulager mes épaules.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "ただの[肩/かた]たたきの[道具/どうぐ]…？",
+    "french": "Juste pour te masser les épaules… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そうび[品/ひん]を　[肩/かた]たたきに[使/つか]うなんて\nさすが　おばばさん…　[大物/おおもの]だ…。",
+    "french": "Se servir d'un équipement pour se masser les épaules…\nC'est bien Mamie… Quelle classe…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "じ　じゃあ！\nイボイボシールドは…！？",
+    "french": "A… Alors !\nEt le Bouclier verruqueux… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[長/なが]く[座/すわ]っておると　[足/あし]が[冷/ひ]えるからのう。\n[足/あし]つぼマッサージとして[使/つか]ったわい。",
+    "french": "Quand on reste assise longtemps, on a froid aux pieds.\nJe m'en suis servie pour masser la plante de mes pieds.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "えっ！　あれって[健康/けんこう]グッズになるの？",
+    "french": "Hein ! Ça peut servir d'accessoire bien-être ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[盾/たて]だし　けっこう[痛/いた]そうだけど…。",
+    "french": "C'est un bouclier, et ça a l'air de faire mal…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "そして　[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェは…。",
+    "french": "Et le Parfait à la fraise…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "……どうせ　[食/た]べたんだろ？",
+    "french": "…… Tu l'as mangé, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "１[度/ど]　[食/た]べてみたいと[思/おも]っておったからのう。\n[作業/さぎょう]の[合間/あいま]に[食/た]べたが　[美味/びみ]じゃったぞ！",
+    "french": "Ça faisait longtemps que je voulais y goûter.\nJe l'ai mangé pendant une pause, c'était délicieux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "おぬしたちが　[持/も]ってきてくれたおかげで\nランクアップの[作業/さぎょう]が　はかどったわい！",
+    "french": "Grâce à ce que vous m'avez apporté,\nle travail de passage au rang supérieur a bien avancé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "オレたちが　わざわざ[集/あつ]めてきたものって\n『ランクアップに[必要/ひつよう]な[材料/ざいりょう]』じゃなくて…。",
+    "french": "Ce qu'on a pris la peine de réunir,\nce n'était pas « le matériel nécessaire au passage de rang »…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "『おばばが[快適/かいてき]に[作業/さぎょう]するために[必要/ひつよう]なグッズ』\nだったってことかよ～！？",
+    "french": "mais « les accessoires dont Mamie avait besoin\npour travailler confortablement » ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4100.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "うむ？　いったいどうしたのじゃ？\nそんな　[物/もの]ほしげな[顔/かお]をしおって…。",
+    "french": "Hmm ? Qu'est-ce qui t'arrive ?\nTu en fais, une tête de quémandeur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんに　お[願/ねが]いしたいことがあって…。",
+    "french": "J'ai un service à te demander, Mamie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あの　おばばさんに　お[願/ねが]いがあるんです。",
+    "french": "Euh, Mamie, j'ai un service à vous demander.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "えっと　おばばさんに　お[願/ねが]いしたくって…。",
+    "french": "Euh, j'aimerais vous demander un service, Mamie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おばばさんに　お[願/ねが]いしたいことが…。",
+    "french": "J'ai un service à vous demander, Mamie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[実/じつ]は　おばばに[頼/たの]みたいことがあってさ。",
+    "french": "En fait, j'ai un truc à te demander, Mamie.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ムッフッフ…　[皆/みな]まで[言/い]わんでもよいぞ！\n[妖怪/ようかい]ウォッチの[強化/きょうか]を　したいんじゃろ？",
+    "french": "Hé hé hé… Pas besoin d'en dire plus !\nTu veux améliorer ta Yo-kai Watch, c'est ça ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そろそろ　[話/はな]しかけてくるじゃろうと[思/おも]って\n[強化/きょうか]の[準備/じゅんび]を　しておったわい。",
+    "french": "Je me doutais que tu viendrais bientôt me parler,\nalors j'ai préparé l'amélioration.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おぬしの　[今/いま]のウォッチランクは[Ｃ/シー]…\n[次/つぎ]なるランクは　[Ｂ/ビー]じゃ！",
+    "french": "Ta Watch est actuellement au rang C…\nLe rang suivant, c'est le B !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "どうじゃ？　[妖怪/ようかい]ウォッチのランクアップの[試練/しれん]…\n[受/う]ける[覚悟/かくご]は　あるか！？",
+    "french": "Alors ? L'épreuve de passage au rang supérieur de la Yo-kai Watch…\nes-tu prêt à la relever ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "もちろん！　",
+    "french": "Bien sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "は　はい！　がんばります。",
+    "french": "O… Oui ! Je vais faire de mon mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "もちろん！　がんばります。",
+    "french": "Bien sûr ! Je vais faire de mon mieux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "はい　あります。",
+    "french": "Oui, je suis prêt.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "あったりまえだろー？\nそのつもりで　[頼/たの]んでるんだからさ！",
+    "french": "Évidemment !\nC'est pour ça que je te le demande !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "もちろん！",
+    "french": "Bien sûr !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ウム！　よい[返事/へんじ]じゃ。",
+    "french": "Hmm ! Bonne réponse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…しかし　[強化/きょうか]するためには\nあるものが[足/た]りなくてのう。",
+    "french": "… Seulement, pour l'amélioration,\nil me manque certaines choses.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "あるものって？",
+    "french": "Certaines choses ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "あるもの…？\nそれって　なんですか？",
+    "french": "Certaines choses… ?\nLesquelles ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "[材料/ざいりょう]を[集/あつ]めてくれば　いいんですね。\nどんなものが　[必要/ひつよう]なんですか？",
+    "french": "Il faut rapporter du matériel, c'est ça ?\nDe quoi avez-vous besoin ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "なるほど。\n[必要/ひつよう]なものが　あるんですね。",
+    "french": "Je vois.\nIl vous faut quelque chose.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "あるもの…？\nそれって　なんだよ？",
+    "french": "Certaines choses… ?\nC'est quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "あるものって…！？",
+    "french": "Certaines choses… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][怪異/かいい]の[杖/つえ][C]に　[CG2]イボイボシールド[C]…\nそして　[CG2][姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ[C]じゃ！",
+    "french": "Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C]…\net un [CG2]Parfait à la fraise[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "えっ　なんか[想像/そうぞう]つかないんですけど！？\n[本当/ほんとう]に　その３つが[必要/ひつよう]なんですか？",
+    "french": "Hein, je ne vois pas du tout !\nIl faut vraiment ces trois choses ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ　って\n[食/た]べ[物/もの]ですよね…　[何/なに]に[使/つか]うんですか？",
+    "french": "Le Parfait à la fraise,\nc'est à manger, non… ? Ça sert à quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]に　その３つでいいんですか？\n[完成形/かんせいけい]が　まったく[想像/そうぞう]できないんですけど…。",
+    "french": "Ces trois choses suffisent vraiment ?\nJe n'arrive pas du tout à imaginer le résultat…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ…？\nあの　どこに[使/つか]うんですか？",
+    "french": "Un Parfait à la fraise… ?\nEuh, ça sert à quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ちょ　ちょっと[待/ま]ってよ！\n[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェって　[何/なに]に[使/つか]うんだよ！？",
+    "french": "At… Attends !\nÀ quoi ça sert, un Parfait à la fraise ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ…？\nそんなの　[何/なに]に[使/つか]うんですか…！？",
+    "french": "Un Parfait à la fraise… ?\nÀ quoi ça peut bien servir… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "それは　[出来/でき]あがってからの　お[楽/たの]しみじゃ！",
+    "french": "Ça, tu le verras quand ce sera terminé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "ほれほれ　ランクアップしたいのなら\nいそいで　[集/あつ]めてくるがよい！",
+    "french": "Allez, allez, si tu veux passer au rang supérieur,\nva vite les chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "…と　[言/い]ってみたものの\nどうやら　[他/ほか]にやることがあるようじゃな？",
+    "french": "… Enfin, c'est ce que je dis,\nmais on dirait que tu as autre chose à faire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "やることを[済/す]ませてから　また[来/く]るがよい。\nわしは　ここにおるでな…。",
+    "french": "Termine ce que tu as à faire, puis reviens.\nJe serai ici…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4610.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][怪異/かいい]の[杖/つえ][C]は[妖魔界/ようまかい]にあるお[店/みせ]で[売/う]っておるらしいのう。\nあとは[CR2]そうびカスタム[C]でも[手/て]に[入/はい]るらしいぞ！",
+    "french": "La [CG2]Baguette merveilleuse[C] se vend dans une boutique du monde des Yo-kai.\nOn peut aussi l'obtenir par la [CR2]création d'équipement[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]イボイボシールド[C]も\n[CR2]そうびカスタム[C]で[入手可能/にゅうしゅかのう]じゃ。",
+    "french": "Le [CG2]Bouclier verruqueux[C] s'obtient aussi\npar la [CR2]création d'équipement[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ[C]は　[宝剣殿/ほうけんでん]などにいる\n[CG2]キュンシー[C]や[CG2]ズッキュンシー[C]が[落/お]とすぞい。",
+    "french": "Le [CG2]Parfait à la fraise[C] est lâché par [CG2]Pâquerette[C]\net [CG2]Cœurir[C], qu'on trouve notamment au pavillon de l'épée.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "わしは　ここにおるから\n[全部/ぜんぶ]もってきたら　また[話/はな]しかけるがよい。",
+    "french": "Je suis ici,\nreviens me parler quand tu auras tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おお　しっかり[材料/ざいりょう]を\n[持/も]ってきてくれたようじゃな…",
+    "french": "Oh, tu as bien rapporté\nle matériel…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "って　まだ[装備中/そうびちゅう]のアイテムもあるではないか！\nこういうのは　きちんと[外/はず]してくるもんじゃぞ。",
+    "french": "Mais tu as encore des objets équipés !\nCe genre de chose, il faut le déséquiper avant de venir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][怪異/かいい]の[杖/つえ][C]と[CG2]イボイボシールド[C]は\n[装備/そうび]していない[状態/じょうたい]で　１つずつ[用意/ようい]しておくれ。",
+    "french": "Prépare une [CG2]Baguette merveilleuse[C] et un [CG2]Bouclier verruqueux[C],\nnon équipés, un exemplaire de chaque.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "もちものアプリから　『そうび』を[選/えら]べば\n[誰/だれ]が[身/み]に[着/つ]けているのか　[分/わ]かりやすいぞい。",
+    "french": "Dans l'application Inventaire, si tu choisis « Équipement »,\ntu verras facilement qui porte quoi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん\n[言/い]われたものを　[持/も]ってきました！",
+    "french": "Mamie,\nj'ai apporté ce que tu m'as demandé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん\n[言/い]われたものを　[持/も]ってきたけど…。",
+    "french": "Mamie,\nj'ai apporté ce que vous m'avez demandé, mais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "おばば～！\n[言/い]われたもの　[持/も]ってきたぞ！",
+    "french": "Mamie !\nJ'ai apporté ce que tu m'as demandé !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おお　さすがじゃのう！",
+    "french": "Oh, bravo !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "これが[妖怪/ようかい]ウォッチの[強化/きょうか]に\n[使/つか]えるとは　[思/おも]えないんだけど…。",
+    "french": "Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "これが[妖怪/ようかい]ウォッチの[強化/きょうか]に\n[使/つか]えるとは　[思/おも]えないんですけど…。",
+    "french": "Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪/ようかい]ウォッチを[強化/きょうか]するのに\nこれが[必要/ひつよう]とは　[思/おも]えないんだけど…。",
+    "french": "Je ne crois pas qu'on ait besoin de ça\npour améliorer la Yo-kai Watch…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "なぁ～にを　[言/い]っとるか！　",
+    "french": "Qu'est-ce que tu racontes !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][怪異/かいい]の[杖/つえ][C]に　[CG2]イボイボシールド[C]\n[CG2][姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ[C]…。",
+    "french": "Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C],\nun [CG2]Parfait à la fraise[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "これらはマストアイテムなんじゃ！\nもったいぶらずに　[渡/わた]しとくれ！<SEL0001/0/1>",
+    "french": "Ce sont des objets indispensables !\nNe te fais pas prier, donne-les-moi !<SEL0001/0/1>",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "すみません…。\nやっぱり　もうちょっと[待/ま]ってください。",
+    "french": "Désolé…\nFinalement, attendez encore un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うーん…。\nやっぱり　もうちょっと[待/ま]ってください。",
+    "french": "Hmm…\nFinalement, attendez encore un peu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うーん…。\nやっぱり　あとで[渡/わた]すよ。",
+    "french": "Hmm…\nFinalement, je te les donnerai plus tard.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "なっ！？　[後/あと]でじゃと？\n[焦/じ]らすのう～…！",
+    "french": "Quoi ?! Plus tard ?\nTu me fais languir… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "まぁ　[心/こころ]の[準備/じゅんび]ができたら[渡/わた]しておくれ。\nそれがあれば　ウォッチランクをあげるからのう。",
+    "french": "Bon, donne-les-moi quand tu seras prêt.\nAvec ça, je ferai monter le rang de ta Watch.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4620.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "よ～し！　ちゃちゃっと[集/あつ]めて\nランクアップしてもらおうぜ！",
+    "french": "Bon ! On réunit tout ça vite fait\net on passe au rang supérieur !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "パフェは　[何/なに]に[使/つか]うんだろう。\nクリームでも[挟/はさ]むのか…？",
+    "french": "À quoi peut bien servir le parfait ?\nPour y mettre de la crème… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_4810.cfg.bin",
+        1
+      ]
+    ]
+  }
+]

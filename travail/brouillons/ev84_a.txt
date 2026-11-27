@@ -1,0 +1,262 @@
+# Scènes ev84 — missions spéciales des Blasters (1re partie)
+# 魂サル = Tâmarin ; なまはげ = Fouétar ; 赤鬼 = Gargaros ; ゴッドサイド = forme Divine ; 紫炎 = Lux
+# 団々坂 = Coteau Fleuri ; 釜ゆで地獄 = Fou'r-naiz ; 剣武魔神 = dieux guerriers ; ミツマタノヅチ = Triptyk
+
+@ev84_0010
+0 Début de la mission !\nD'abord, battez les ennemis devant vous !
+@ev84_0020
+0 Compris ?\nAllez, en avant ! Victoriaaaaan !
+@ev84_0030
+0 D'autres ennemis sont apparus !\nÉliminez-les à la chaîne !
+@ev84_0040
+0 C'est bien, continuez !\nBattez aussi les suivants !
+@ev84_0050
+0 C'est le moment de tenir bon !\nÀ la force de la volonté !!
+@ev84_0060
+0 Un gros ennemi est apparu\nà [CR2]l'école[C], on dirait !
+@ev84_0070
+0 Bien ! Tous les Yo-kai qui faisaient des bêtises\nont été vaincus, on dirait !
+1 Objectif atteint !\nRetour à la base !
+@ev84_0080
+0 Hé, oh !\nQu'est-ce que vous fichez !!
+1 Se faire battre dans une mission\naussi basique, c'est pas permis !
+2 Vous autres,\non recommence depuis le début !!
+@ev84_0090
+0 Ah !\nIl y a un Tâmarin là-bas !
+
+@ev84_0100
+0 Le moment est enfin venu… !\nVous autres ! Vous êtes prêts ?
+1 L'ennemi, c'est le plus luxueux des cochons :\nle cochon noir de grande marque…
+2 Si on le bat, notre longue guerre\ncontre les cochons sera terminée !
+3 Montrez-leur toute votre puissance !\nGO, les Blasters !!
+@ev84_0110
+0 Quelle chaleur !\nJe vous attendais, les Blasters !
+1 Je vais faire de ces lieux\nvotre tombeau !
+2 Dit près d'un temple,\nc'est pas drôle du tout, yo !!
+3 Hmpf, il en a, du culot…\nVous autres, faites-le-lui regretter !
+@ev84_0120
+0 Me pousser à bout comme ça… !\nAlors, place à mon arme secrète !!
+1 Quoi ! L'arme secrète, c'est de prendre la fuite ?!\nOn ne vous laissera pas filer !
+@ev84_0130
+0 Arrivé ! Gnark gnark… !\nJe vais leur en faire voir !
+1 Évidemment, les [CR]bains publics[C] !\nVous ne connaissez que ça, les cochons !
+@ev84_0135
+0 Mais… pourquoi les cochons\nfoncent-ils toujours vers les [CR]bains publics[C]… ?
+1 Hmm, il y a peut-être quelque chose\nqui attire les cochons… ?
+2 Inutile de se casser la tête !\nOn charge et on écrase le cochon noir !
+@ev84_0140
+0 Je suis le dernier rempart de mon clan… !\nJe ne perdrai jamais contre vous !
+1 C'est en fuyant que tu dis ça ?!\nReviens ici, sale cochon noir !
+@ev84_0150
+0 Quelle chaleur ! Goûtez donc à mon art secret\nd'un noir d'ébène, Blasters !
+1 Une énergie Yo-kai sans commune mesure\navec les précédents… !
+2 Vous autres ! C'est le combat décisif contre les cochons !\nDonnez absolument tout !!
+@ev84_0170
+0 Quelle chaleur ! Je ne suis pas encore vaincu !\nJe vais vous brûler jusqu'aux os !!
+1 Pas de précipitation ! Gardez votre calme !\nLa route de la victoire est en vue !
+@ev84_0180
+0 Bon sang ! Abattre les Blasters…\nnotre rêve le plus cher…
+1 Notre longue guerre contre les cochons\nprend fin ici ! Beau travail !
+2 Les combats sont toujours dans un bain,\nvous aussi, vous avez pris un coup de chaud ?
+3 Dans ces cas-là, rien de tel\nqu'un lait bien glacé ! C'est délicieux !
+4 N'en buvez pas trop, hein.\nBon, bravo.
+@ev84_0190
+0 Ugh, le nom de cochon noir de grande marque\nn'est pas usurpé… !
+1 La stratégie… on y réfléchira\nen prenant un bain…
+
+@ev84_0200
+0 La base des Blasters a reçu une invitation\nà une épreuve envoyée par les dieux !
+1 Autrement dit, une épreuve imposée\npar les dieux eux-mêmes nous attend !
+2 Hmpf… ! Ça me va très bien !\nVous autres, faites trembler les dieux !
+@ev84_0210
+0 Oh ! Il y a un gars thon !\nEnvoûtez-le et nagez à fond !
+1 Hm ? Il y a aussi des Thonrocs.\nDétruisons-les d'un grand coup !
+@ev84_0220
+0 Nya ha ha ha ! Halte-là !\nMesurez-vous à nous pour passer l'épreuve !
+1 On va voir si vous êtes dignes\nd'affronter les dieux !
+2 Admirez toute l'essence\ndes Yo-kai à forme Divine… !
+3 On ne les rencontre pas gratuitement, hein…\nVous autres, il faut passer coûte que coûte !
+@ev84_0230
+0 Pas mal ! Vous méritez bien\nvotre invitation à l'épreuve, nyan !
+1 Ouais, impossible de ne pas\nreconnaître votre force !
+2 Mais les dieux sont encore au-dessus…\nDonnez encore plus de vous-mêmes !
+3 Ils se font drôlement désirer,\nces dieux.
+@ev84_0240
+0 Magnifique ! Vous avez vaincu\nl'armée que j'ai envoyée.
+1 Je vous félicite\nd'être arrivés jusqu'ici.
+2 Quelle allure divine !\nVous autres, pas de trouille !
+3 Il se la pète pas un peu trop ?\nÉclatez-le !
+@ev84_0250
+0 Hé hé, quel plaisir !\nCe serait dommage d'en rester là.
+1 Alors, que diriez-vous de changer\nd'endroit pour une autre manche ?
+2 Oh, intéressant !\nEn avant, vers le monde des mythes !
+@ev84_0260
+0 Enfin le combat décisif contre les dieux…\nDans un baaaaain ?!
+1 Rien ne vaut un bain de magma.\nCette chaleur est irrésistible…
+2 Yo-kai ou humains, peu importe !\nAmusons-nous tous ensemble !
+3 Quoiii !! L'ambiance du combat décisif\nest complètement fichue, yo !!
+4 Hmpf, ne croyez pas que vous allez\nvous prélasser ! Vous autres, montrez-leur !
+@ev84_0265
+0 Venez ! Serviteurs des dieux !\nProfitez du bain des dieux !
+1 Hm ?! Des Yo-kai à forme Divine !\nÇa s'anime… !
+@ev84_0270
+0 Magnifique !\nJe n'aurais jamais cru à une telle force… !
+1 Hé, ça faisait longtemps que je ne m'étais pas donné à fond.\nVous êtes doués, vous autres !
+2 Victoriaaaaan !!\nBeau travail ! Grande victoire !
+3 Les Blasters qui ne craignent même pas les dieux !\nDe quoi vous donner une confiance inébranlable !
+4 Tiens, vous avez même passé\nl'épreuve des dieux… Pas mal.
+@ev84_0280
+0 Hé, oh ! Vous avez eu la trouille\nface aux dieux ?
+1 Peu importe l'adversaire,\nmontrez la fierté des Blasters !
+
+@ev84_0300
+0 Un défi lancé par les dieux guerriers ?!\nRelevons-le… !
+1 Bien, c'est une belle occasion !\nMontrez-leur ce que vous valez !
+2 Vous défiez sans crainte… Intéressant.\nJe serai votre premier adversaire ! En garde !
+@ev84_0310
+0 C'était un magnifique combat.\nN'oubliez pas cette noblesse !
+1 Parfait, vous autres !\nVous êtes sur une lancée irrésistible !
+@ev84_0315
+0 Vous avez confiance en votre force !\nC'est ce qui rend le combat intéressant !!
+1 Allez, venez !!\nSi vous supportez ma lame !
+@ev84_0320
+0 Magnifique !!\nJ'ai bien reçu votre détermination !
+1 Vous avez vaincu Genbu !\nL'expérience paie, comme on dit !
+@ev84_0325
+0 Oh, vous voilà enfin !\nMoi, je suis prêt quand vous voulez !
+1 Attention à ses mouvements rapides !\nLe nom de Byakko n'est pas usurpé !
+@ev84_0328
+0 Ha ha ha ! Allez, venez !\nMoi, je suis fin prêt !
+1 Quel tempérament bouillant !\nNe vous faites pas trop malmener !
+@ev84_0330
+0 Hé, pas mal ! Je vous ai sous-estimés !\nMais… vous êtes encore trop lents !
+1 Je vous affronterai une autre fois !\nLa prochaine, je ne perdrai pas !
+@ev84_0335
+2 Il ne reste plus que Fudo-Myou !\nLe lieu du combat décisif… c'est Fou'r-naiz !!
+@ev84_0340
+0 Pas mal du tout, vous autres !\nJ'aimerais recroiser le fer avec vous !
+1 Il avait une force démoniaque,\nmais on a réussi à gagner ! Bravo !
+@ev84_0355
+0 Vous êtes bien arrivés jusqu'ici,\nvous qui vous jetez dans la bataille.
+1 Surmontez ma plus grande, mon ultime épreuve,\net devenez de vrais champions !
+2 Qu… quelle est cette allure divine !\nSa puissance déborde… !
+3 Mais vous, vous pouvez y arriver !\nCroyez en votre force !!
+@ev84_0360
+0 Magnifique… !\nAlors, que dites-vous de ceci ?
+1 Mon épreuve ultime…\npourrez-vous la surmonter ?
+2 Quoiii ?!\nTous les dieux guerriers réunis ?!
+3 C'est bien une épreuve ultime.\nVous autres, donnez tout ce qui vous reste !!
+@ev84_0370
+0 Ouaaah ! Vous êtes incroyables, vous autres !\nC'est un exploit légendaire !!
+1 Ça alors ! C'était mon épreuve\nsuper ultra méga ultime, pourtant !
+2 Quoi ! C'est toi qui as\ninventé cette épreuve ?
+3 Yo… Pas étonnant que ce soit\naussi n'importe quoi…
+4 Mais c'était marrant, non ?!\nRevenez quand vous voulez !
+
+@ev84_0400
+0 Alerte ! On aurait aperçu Lux,\nqu'on appelait autrefois le roi démon !
+1 Quelqu'un qui devrait avoir été vaincu est là…\nQuelle histoire sinistre.
+2 Hiii ! Ce serait un fantôme… !\nComment c'est possible… ?
+3 Je ne sais pas, mais des Yo-kai déchaînés\nsont apparus en même temps !
+4 C'est peut-être l'influence de ce Lux…\nVous autres, vigilance MAXIMALE !
+@ev84_0410
+0 Des ennemis sont apparus,\nmais ils sont vraiment bizarres… ?
+1 Ils sont devenus enragés ?\nC'est le pouvoir du roi démon !
+@ev84_0420
+0 Hé ! Pourquoi il y a\nce tordu de Triptyk ?!
+1 Son obsession pour l'élue de son cœur\ns'est peut-être changée en rancune…
+2 C'est un type dangereux à plein d'égards !\nMettez-lui une bonne raclée !
+@ev84_0430
+0 Je ne perdrai pas… !\nJe ne… perdrai jamais… !!
+1 Aaargh ! Le voilààà !!\nC'est vraiment Lux, yo !
+2 Une rancune prisonnière de l'Enfer… ?\nVous autres, envoyez-le au repos éternel !
+@ev84_0440
+0 Un adversaire redoutable,\ndigne du titre de roi démon… !
+1 Mais ce n'est qu'une rancune, non ?\nOn ne gagne pas la vraie force comme ça.
+2 Le destin d'émotions négatives déchaînées…\nC'était peut-être un être triste.
+@ev84_0450
+0 Dommage, mais c'est fini…\nVous autres, repliez-vous !
+1 Allons, reprends-toi
+@ev84_0460
+0 Aujourd'hui encore, je vais prendre\nun bon bain brûlant
+1 Je veux un bain\nqui bout à gros bouillons…
+
+@ev84_0500
+0 Écoutez ! J'ai fait venir spécialement\nles meilleurs Blasters d'un autre monde !
+1 Ils ont accompli de nombreuses missions.\nCe sont pour ainsi dire vos aînés !
+2 On est vos aînés, nyan ?\nÇa me gêne un peu, nyaaan…
+3 C'est un combat contre vous-mêmes !\nAllez-y comme si vous leur demandiez une leçon !
+@ev84_0510
+0 Victoriaaaaan !\nVous êtes en forme, vous autres !
+1 C'est pas fini !\nLe combat ne fait que commencer !
+2 On réglera ça dans\n[CR]la cour de l'école primaire[C] !!
+3 La force acquise en m'entraînant en secret…\nJe vais vous la montrer maintenant, nyan !!
+@ev84_0520
+0 Ha ha ! Alors ?! Nous aussi,\non est devenus des Big Boss !!
+1 Géaaaant !\nC'est pas un peu trop grand, là ?!
+2 Ouah ! Beaucoup trop grand…\nQu'est-ce qui se passe, d'un coup ?
+3 J'ai utilisé mon pouvoir de Mégnyan !\nÇa fait vibrer, non ?
+@ev84_0530
+0 On a perdu, nyan !\nVous êtes tous forts, nyan !
+1 Moi aussi, je veux devenir plus fort !\nEn rentrant, j'en parle à Ariane !
+2 Perdre même en étant géants,\nc'est trop fort !
+3 Bref, être grand,\nça ne suffit pas.
+4 En tout cas ! Vous avez encore progressé !\nVous êtes les meilleurs Blasters !!
+@ev84_0540
+0 Alors, alors ?!\nC'est tout ce que vous valez ?
+1 Sans franchir ce mur,\nvous ne serez jamais de vrais Blasters !
+
+@ev84_0600
+0 Allez, patrouille au Coteau Fleuri !\nOh ! C'est un homme-cheval !
+1 Envoûtez-le avec adresse\net traversez le champ de bataille au galop !
+2 Allez, allez ♪\nSi vous gagnez, carottes en récompense !
+@ev84_0610
+0 Un nouvel adversaire ! Envoûtez l'homme-cheval\net envoyez-les valser !
+1 Hiiiii, yo !!\nAllons-y !
+@ev84_0620
+0 L'homme-cheval qui galope fièrement…\nJ'en suis resté admiratif !
+1 Bon, c'est un peu dégoûtant.\nBravo, hein.
+@ev84_0630
+0 Vous n'avez pas réussi à devenir\nle vent du Coteau Fleuri…
+1 Si vous échouez plusieurs fois,\npourquoi ne pas changer de méthode ?
+
+@ev84_1100
+0 Début de la mission !\nOh, il y a déjà des ennemis !
+@ev84_1110
+0 … Voilà !\nAllez, en avant ! Victoriaaaaan !
+@ev84_1120
+0 D'autres ennemis sont apparus, on dirait !\nÉliminez-les à la chaîne !
+@ev84_1130
+0 Continuez et battez aussi\nles renforts ennemis ! Restez vigilants !
+@ev84_1140
+0 C'est le moment de tenir bon !\nÀ la force de la volonté !!
+@ev84_1150
+0 Hm ! Un gros ennemi est apparu\ndans [CR]la cour de l'école primaire[C] !
+@ev84_1160
+1 Et voilà, objectif atteint !\nRetour à la base de l'Enfer !
+@ev84_1180
+0 Oh, il y a un Tâmarin !\nEnvoûtons-le !
+1 Il va sûrement se passer\nquelque chose de chouette ♪
+
+@ev84_2100
+0 Allez ! Donnez une bonne leçon\naux Yo-kai déchaînés !
+1 Apparemment, ils sont\nprès des feux de signalisation !
+2 Bonne route.\nBouclez ça vite, hein.
+@ev84_2110
+0 Toi aussi, t'es un vilain qui grille les feux !\nJe vais te donner une leçon !
+1 Ce sont eux, les Yo-kai déchaînés !\nIls sont dangereux ! Éliminons-les !
+@ev84_2120
+0 Zut ! Qu'est-ce qui pousse\nles Fouétar à ce point ?!
+1 Mais ça reste dangereux !\nÉliminez aussi les autres !
+@ev84_2130
+0 Victoriaaaaan !\nOn les a tous éliminés !
+1 Attendez… ! Il y a un signal\nd'énergie Yo-kai énorme… !
+2 C'est… Gargaros ?! Mauvais !\nArrêtez-le avant qu'il se déchaîne !
+@ev84_2140
+0 C'est toi qui as grillé le feu !\nC'est pas bieeeen !!
+1 Hein ? Bien sûr que non.\nBref, éclatez-le !
+@ev84_2150
+0 Bien joué ! Tous ces fauteurs\nde troubles bruyants sont éliminés !
+1 Mais il faut respecter les feux !\nVous le savez bien, évidemment ?
+@ev84_2160
+0 Hé, oh ! Ne vous écroulez pas\ndans un endroit pareil !

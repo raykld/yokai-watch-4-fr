@@ -1,0 +1,195 @@
+# Carte t105 (collège et environs) — dialogues de PNJ
+# 月浪 = Tsukinami ; 天野 = Adams ; 酒呑 = Sakami ; 洞潔 = Yoros ; ジャー坊 = Serpentin ; コンたん = Jeniflair
+# コンブさん = Wakapoeira ; チョッキー (« chok ») = Cratroce ; 宝剣殿 = pavillon de l'épée ; 妖獄国技館 = stade des Tournois Sumo
+# ジンタ = Morgan'ique ; 破邪 = purification ; 島之内先生 = M. Shimanouchi
+
+@map/t105_mob_npc_text
+0 Je suis venu au collège pour le club.\nLe collège pendant les vacances, ça fait bizarre.
+1 C'est les vacances, mais j'avais club aujourd'hui encore.\nBon, c'est parce que j'aime ça, alors ça va.
+2 Le club est fini, je fais quoi aujourd'hui ?\nAller m'amuser quelque part, c'est tentant.
+3 Pff… Des cours de rattrapage pendant les vacances, sérieux…\nSi j'avais su, j'aurais révisé.
+4 Encore et toujours le rattrapage ! Rattrapage ! Rattrapage !\nBon sang ! Je veux aller m'amuser !
+5 Ça y est, rattrapage terminé !\nJe vais rattraper le temps perdu en m'amusant à fond !
+6 Au collège, je suis secrétaire du conseil des élèves.\nAu final, c'est assez gratifiant.
+7 Aujourd'hui, j'ai une réunion du conseil des élèves.\nIl faut préparer dès maintenant les événements d'automne.
+8 Printemps, été, automne, hiver, le conseil des élèves est débordé.\nEn tant que secrétaire, je dois faire de mon mieux.
+9 Madame, excusez-moi…\nJe pourrais vous demander conseil ?
+10 Madame, en fait, j'aime une fille…\nJe voudrais lui avouer, mais je ne sais pas comment…
+11 Une lettre d'amour…!\nMerci beaucoup ! Je vais essayer !!!
+12 Ho ho ho, pour la santé, rien ne vaut l'exercice.\nIl fait un peu chaud, mais marcher comme ça, c'est essentiel.
+13 Ho ho ho, qu'il fait frais la nuit.\nMarcher, ça fait du bien.
+14 L'exercice quotidien, c'est le secret de la santé.\nMarcher ainsi tous les jours, c'est ma routine.
+15 Je fais une ronde de nuit, en guise d'exercice.\nVous aussi, rentrez vite chez vous.
+16 Hmm, rien ne vaut une promenade.\nTant qu'à faire, je vais manger des soba dans le coin.
+17 Allons, allons, les enfants ne traînent pas dehors à cette heure.\nVos parents vont s'inquiéter, rentrez vite.
+18 C'est loin, de chez moi au collège.\nJe vais peut-être me faire offrir un vélo.
+19 C'est loin, de chez moi au collège.\nQuand il pleut, mes chaussures sont trempées…
+20 J'ai demandé un vélo à maman, mais c'est non…\nPfff… Je vais continuer à pied…
+21 Je n'ai rien contre la marche…\nmais quand le collège est loin, franchement, c'est pénible.
+22 Quand on bavarde, on ne voit pas le temps passer.\nOn oublie l'heure, on est complètement absorbées.
+23 Oh, il est déjà si tard…\nHmm, on se laisse toujours emporter par la conversation.
+24 As-tu des amis avec qui tu es complètement à l'aise ?\nDes gens à qui tu peux tout dire sans retenue.
+25 Oh, il est déjà si tard.\nVous aussi, faites attention dans les rues la nuit.
+26 On devient proches, on se dispute, on se réconcilie…\nC'est ainsi qu'on renforce ses liens, non ?
+27 Il fait sombre, faites attention, vous aussi.\nNe vous éloignez pas de vos amis, hein ?
+28 Bavarder, c'est agréable.\nSurtout avec de bons amis.
+29 Oh là là, il est déjà si tard.\nTant pis, rentrons pour aujourd'hui.
+30 Même entre amis, on se dispute parfois.\nMais c'est justement parce qu'on est proches qu'on peut se parler franchement.
+31 Il fait déjà nuit…\nRentrez en passant par des rues éclairées.
+32 Vous parlez bien aux gens qui comptent pour vous ?\nOn l'oublie quand on est occupé, mais c'est très important.
+33 Il est déjà si tard…\nNous aussi, on va bientôt rentrer.
+34 Tout en rondeurs ♪ Tout en rondeurs ♪\nJe suis tout en rondeurs ♪ Hm ? Tu veux quelque chose ?
+35 Au collège, je suis connu comme le gars tout en rondeurs.\nPas gros, hein, tout en rondeurs. Fais attention !
+36 Hé hé, en fait, hier, on m'a fait une déclaration ♪\nLes gars tout en rondeurs ont la cote ! Oui !
+37 Comment dire… Les rivières, c'est bien…\nOn ne se lasse pas de les regarder…
+38 La rivière un jour de pluie, c'est bien aussi…\nÇa a un certain charme, voilà…
+39 Quand je regarde la rivière, j'ai parfois envie de plonger.\nDis, je peux plonger ?
+40 Quand je regarde la rivière, j'ai parfois envie de plonger.\nMais pas les jours de pluie, je risquerais de me noyer…
+41 La rivière… Quand je la regarde, je suis sous le charme…\nDis, je suis bizarre ?
+42 La rivière un jour de pluie, on ne s'en lasse pas…\nElle a un charme qu'elle n'a pas quand il fait beau.
+43 Hein ? Quoi, tu me veux quelque chose ?\nSi c'est rien, pousse-toi.
+44 Pff, je me suis disputé avec ma petite sœur hier…\nJ'suis de mauvaise humeur, franchement…
+45 Hé, les jours de pluie, approche-toi pas trop de la rivière.\nSi tu tombes, c'est vraiment dangereux.
+46 Pfiou… On s'est réconciliés, ma sœur et moi.\nComment dire… je suis soulagé…
+47 J'ai filé du bureau pour faire une petite pause.\nBah, ça fait du bien de souffler de temps en temps.
+48 Oh, il se met à pleuvoir…\nTant pis, je me résigne à retourner au bureau.
+49 Ma parole, il fait déjà nuit…\nQuand on fait une pause, le temps file.
+50 De la pluie la nuit…\nBah, rêvasser de temps en temps, ce n'est pas si mal.
+51 Waah… À rêvasser comme ça,\nça me donne sommeil…
+52 Oh, de la pluie…\nJe vais me réfugier dans une boutique.
+53 Oh, il fait déjà nuit…\nLes nuits d'été, c'est étrange, ça donne des frissons d'excitation.
+54 De la pluie…\nJe rentrerai quand ça m'arrangera.
+55 Je fais du démarchage pour pouvoir faire des pauses comme ça.\nT'inquiète, j'ai de bons chiffres de vente, malgré les apparences.
+56 Oh, de la pluie…\nAlors je vais faire du porte-à-porte.
+57 Bon, j'ai bien travaillé aujourd'hui, je rentre.\nOui ! Disons que j'ai beaucoup travaillé !
+58 Oh, de la pluie…\nAujourd'hui, je vais boire un verre avant de rentrer, ça fait longtemps.
+59 Pfiou, il fait chaud, je fais une pause ici.\nCe n'est pas une intrusion, hein ? Je fais partie du collège !
+60 Zut, de la pluie…\nJ'ai pas envie d'être trempé.
+61 Je suis un ancien élève de ce collège.\nAujourd'hui encore, je viens aider le club de mes cadets.
+62 Je suis un ancien élève de ce collège.\nAujourd'hui encore, je viens aider le club de mes cadets. Malgré la pluie.
+63 Je suis un ancien élève de ce collège.\nEntraîneur temporaire du club, c'est pas si mal.
+64 Je suis un ancien élève de ce collège.\nAujourd'hui encore, entraîneur temporaire. C'est gratifiant.
+65 Oh, qu'y a-t-il ?\nD'accord, si tu veux, je t'écoute.
+66 Je vois… Un chagrin d'amour.\nHmm, voyons… Dans ces cas-là…
+67 Si tu veux te déclarer, pourquoi pas une lettre d'amour ?\nC'est classique, mais ça fait toujours plaisir à recevoir.
+68 Bonjour, Adams.\nMoi, j'avais une réunion de club aujourd'hui.
+69 Bonjour, Tsukinami.\nTu fais partie d'un club, toi ?
+70 Bonjour. Tu visites le collège ?
+71 (Qu… qu'elle est mignonne !)
+72 (Qu… qu'elle est mignonne…)
+
+@map/t105_npc_text
+0 Vous avez trouvé la personne qui cherchait son objet perdu ?
+1 Ah, tu as pu le rapporter !\nTant mieux, tant mieux !
+3 Tiens, Tsukinami. Tu as quelque chose à faire au collège ?
+4 Tiens, <NAME_NATSUME_8>.\nNotre club fait relâche aujourd'hui !
+5 Je passais juste au collège !\nSans club, on n'y vient pas beaucoup, c'est un peu triste.
+6 Oui, je commence à me rouiller.\nJ'ai hâte au prochain jour de club !
+7 Moi aussi, je perds souvent des choses.
+8 Ah, Adams.\nJ'ai juste un truc à faire au collège.
+9 Ah, Tsukinami.\nJ'ai juste un truc à faire au collège.
+10 … Hm ? Tu me veux quelque chose ?\nJe suis occupé.
+11 Ah… !!\nCelle qui se tient derrière vous… serait-ce la princesse !!
+12 Vous autres, ne traînez pas trop la princesse partout.\nCette personne régnera un jour sur le monde… !
+13 (Sakami… Qu'est-ce qu'il raconte…)<no_lip_sync>
+14 (Ce garçon… Qu'est-ce qu'il raconte…)<no_lip_sync>
+15 Yoros est revenu, c'est bien, mais…\nil n'arrête pas de me répéter « tes devoirs, tes devoirs »…
+16 Yoros est revenu, c'est bien, mais…\nil n'arrête pas de me répéter « tes devoirs, tes devoirs »…
+17 Il a toujours été mon précepteur,\nalors il me sermonne sur tout, c'est pénible.
+18 Il a toujours été mon précepteur,\nalors il me sermonne sur tout, c'est pénible.
+19 Ah, Yoros était autrefois le subordonné de mon père.\nFranchement… j'en veux à mon père de l'avoir amené.
+20 Ah, Adams.\nVenir au collège pendant les vacances, c'est admirable.
+21 Ah, Tsukinami.\nVenir au collège pendant les vacances, c'est admirable.
+22 Ah, bonjour.\nTu es… élève d'un autre établissement ?
+23 Ah, tu me veux quelque chose ?\nJe réponds aux questions sur les devoirs, mais je ne donne pas les réponses.
+24 (Chuchote…\nMême pour la princesse, je ne fais pas les devoirs.)
+25 Monsieur Shimanouchi ! Il y a un truc que je ne comprends pas dans les devoirs…\nJe peux vous poser une question ?
+26 Vous avez arrêté le club du jour au lendemain, monsieur.\nTout le club s'inquiétait !
+27 Je suis trop contente que vous puissiez revenir au club !\nSans vous, c'était trop nul.
+28 Je suis bien arrivé à la salle, té !\nMerci !
+29 Vaudrait mieux pas entrer maintenant…\nÇa n'a pas l'air d'être l'ambiance du « Grand Prix H-1 », té.
+30 Vaudrait mieux pas entrer pour l'instant…\nMais si tu y tiens vraiment, je t'empêcherai pas… !
+31 Il paraît que tu as guidé Serpentin.\nMerci.
+33 Moi aussi, je vous rejoins quand je suis prêt !\nCommencez sans moi !
+34 Pourriez-vous aller à [CR2]Granval du Passé[C]\net vous rendre dans un [CR2]sanctuaire Inari[C] semblable à celui-ci ?
+39 Je suis Jeniflair, le Yo-kai renard\nqui habite ce sanctuaire…
+40 Enfant des hommes…\nSi tu as un souci, confie-le-moi ici.
+41 Je… Jeniflair… ?\nQu'est-ce qui t'arrive, cette façon de parler ?
+42 Je… Jeniflair… ?\nQu'est-ce qui t'arrive, cette façon de parler ?
+43 Je… Jeniflair… ?\nC'est quoi, cette façon de parler ?
+45 Je ne peux pas le dire trop fort…\nmais on m'a dit de faire comme ça…
+46 Elle a été parfaitement entraînée… !
+47 En tout cas, ne me parle pas comme ça pendant le travail !\nTu vas casser le personnage que je me suis construit !
+48 B… bon courage, Jeniflair !
+49 B… bon courage, Jeniflair !
+50 Allez, on va vite voir !
+51 Hein, une jolie fille ? Il y en a une juste ici, non ?\n… Quoi, tu ne parles pas de Jeniflair ??
+52 À part Jeniflair, aucune autre jolie fille\nn'est venue dans le coin !
+53 Hein, si j'ai vu une jolie fille ?\nHmm, ça ne me dit riiien.
+54 Si j'ai vu une jolie fille ?\nNon, pas par ici.
+55 Désolé de ne servir à rien…\nPourquoi ne pas chercher un peu plus loin… ?
+56 Si j'ai croisé une jolie fille ?\nOui, elle est passée par ici tout à l'heure. Une jolie fille.
+57 Mais elle m'a regardé avec une tête dégoûtée !\nBon sang !!
+58 Votre amie a disparu ?\nAh… Je dormais, je n'ai rien remarqué…
+59 Pourquoi ne pas faire le tour du collège ?\nOu préférez-vous vous téléporter quelque part ?<SEL0001/0/1>
+60 D'accord, alors reprenons…
+61 Slurp !\nJe vous emmène dans le monde du miroir.
+62 Bonne chance pour retrouver votre amie.\nJe vais aussi bien surveiller les environs.
+63 L'épreuve sacrée du pouvoir de purification… est en cours.\nJe n'ai affaire qu'à <NAME_AKINORI_8>…
+64 L'épreuve de purification… Ce qu'il faut vraiment surmonter,\nce sont peut-être ses propres limites…
+66 Vous cherchez une fille… ?\nJ'en ai vu une entrer par ce portail…
+67 Mais elle n'est pas encore ressortie, on dirait…\nJe reste ici… je surveillerai bien…
+69 En passant cette porte, on arrive au stade des Tournois Sumo, chok !\nBonne chance pour le sumo, chok !
+70 Qu'est-ce que tu fais, chok !\nSi tu veux passer la porte, affronte-moi, chok !
+71 Où est-ce qu'ils sont passés, ceux-là…\nIls ne décrochent toujours pas…
+72 J'envoie des messages, aucune réponse.\nÀ quoi ça sert d'avoir de quoi se joindre, franchement…
+73 Merci d'avoir retrouvé tout le monde !
+74 J'ai fait le malin en disant « Le téléphone, c'est pas sonnant ? »,\net je me suis fait copieusement engueuler.
+75 Bon, c'est aussi ma faute de pas avoir prévenu,\nmais il ne s'est rien passé, ils s'inquiètent un peu trop, non ?
+76 Rien du tout n'est apparu.\nC'était juste une rumeur, finalement.
+77 Ha ha… Comme prévu,\nje me suis fait drôlement gronder.
+78 … Le fait que j'aie regardé les lapins au lieu\nde faire l'épreuve de courage, c'est un secret, hein ?
+79 Le collège la nuit, ça a une chouette ambiance.\nJe reviendrai voir les lapins ?
+80 J'ai fait un vœu ici, et ma peau sèche,\nqui me désespérait, a guéri !
+81 Les sanctuaires d'aujourd'hui marchent aussi pour la beauté !\nIl faut bien entretenir le sanctuaire pour le remercier !
+82 Toi, tu connais la rumeur sur ce sanctuaire ?
+83 Il paraît que si on fait un vœu ici,\non entend une voix de femme dans sa tête.
+84 Une belle voix claire qui dit :\n« Si tu as un souci, confie-le-moi ici »…
+85 Ce doit être un Yo-kai renard magnifique…\nMoi aussi, je veux le rencontrer !
+86 Ce sanctuaire était calme il y a peu…\nMais d'un coup, il y a plein de monde.
+87 Parce que la rumeur dit que si on confie ses soucis ici,\nils sont toujours résolus.
+88 Bienvenue !\nOn fait aussi à emporter !<SEL5001/0/1>
+89 Voilà, c'est prêt !
+90 Prends ton temps pour choisir !\nNotre bouillon est délicieux !<SEL5001/0/1>
+91 Reviens nous voir !\nMerci d'être passé !
+92 On a trouvé les deux,\nmais il s'est passé pas mal de temps…
+93 On a trouvé les deux,\nmais il s'est passé pas mal de temps…
+94 On a trouvé les deux,\nmais il s'est passé pas mal de temps…
+95 On a trouvé les deux,\nmais il s'est passé pas mal de temps…
+96 Elle s'est peut-être souvenue de l'heure du rendez-vous\net elle est revenue.
+97 Elle s'est peut-être souvenue de l'heure du rendez-vous\net elle est revenue…
+98 Retournons à l'entrée principale.
+99 Trouvé !\nC'est le cœur du mannequin anatomique !
+100 Trouvé !\nC'est le cœur du mannequin anatomique.
+101 Trouvé !\nC'est le cœur de Morgan'ique !
+102 Trouvé.\nC'est le cœur de Morgan'ique.
+103 Trouvé !\nC'est le cœur de Morgan'ique !
+104 Trouvé !\nC'est le cœur du mannequin anatomique !
+105 Vite, rendons-le-lui…
+106 Rendre le [CG2]cœur en plastique[C]\nà Morgan'ique ?<SEL0001/0/1>
+108 Ouvrir la porte de l'épée scellée\net aller au pavillon de l'épée ?<SEL0001/0/1>
+109 Ouvrir la porte infernale\net aller au stade des Tournois Sumo ?<SEL0001/0/1>
+110 Ah ! Tu m'as trouvé !\nAlors, je te donne ça !
+111 Waah ! Qu'est-ce qui vous prend ?!\nVous m'avez fait peur, alors je me venge !
+112 Trouvé… !!\nÇa… prends… !!
+113 Grince… grince… !!\nToi… ne me dérange pas… !!
+114 Yeah ! C'est Wakapoeira !\nAllez, prends ça !
+115 Yeah ! C'est Wakapoeira !\nViens danser avec moi !
+116 Je t'ai eu !\nJ'ai ramassé un truc sympa, je te le donne !
+117 Zut ! Je suis repéré !\nPuisque c'est comme ça, combat !
+120 Flamme ! Bien joué de m'avoir trouvé !\nPrends ça !!
+121 Hé ! Battons-nous !\nFlamme flamme !!
+122 Flaaamme !!
+123 Flaaaaamme !!!
+124 Victoriaaan !\nAllez, prends ça !
+125 Ne te contente pas de m'avoir trouvé !\nAllez, entraîne-toi en combattant !

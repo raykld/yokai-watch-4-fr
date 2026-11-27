@@ -1,0 +1,1118 @@
+[
+  {
+    "source": "[$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0003_01]\n<NAME_NATSUME_8>たちと　[合流/ごうりゅう]した！",
+    "french": "[$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0003_01]\nTu as rejoint <NAME_NATSUME_8> et les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "さくらニュータウンで　[未来妖怪/みらいようかい]トラブル[発生/はっせい]！\n『[$gaiji_keyquest_01]キークエスト』をクリアして\nストーリーを[進/すす]めよう！",
+    "french": "Problème de Yo-kai du futur aux Hauts de Granval !\nTermine les « [$gaiji_keyquest_01]Quêtes Clés »\npour avancer dans l'histoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "イナホのサポートで　バトル[中/ちゅう]に\n[CG2]どろ～ん[C]の[宅配/たくはい]が　されるようになった！",
+    "french": "Grâce à l'aide d'Ariane, des [CG2]Dro-kai[C]\npeuvent maintenant être livrés en combat !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_FUMI_8888>は\n[CG2]<ITEM_NAME>[C]の[使/つか]い[手/て]として　[認/みと]められた！",
+    "french": "<NAME_FUMI_8888> a été reconnue\ncomme porteuse de [CG2]<ITEM_NAME>[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]オロチ[C]と[CG2]キュウビ[C]が\nしばらく　[力/ちから]を[貸/か]してくれることになった！",
+    "french": "[CG2]Orochi[C] et [CG2]Kyubi[C] vont\nte prêter main-forte pendant un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0008_01]\n<NAME_FUMI_8888>が　[妖怪探偵団/ようかいたんていだん]に[加/くわ]わった！",
+    "french": "[$gaiji_c0008_01]\n<NAME_FUMI_8888> rejoint les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[CG]うんがい[鏡/きょう][C]で　ワープができるようになった！\nマップ[画面/がめん]を[開/ひら]いて<CMD_FUNC3>で　[CG]ポケットうんがい[C]を[使/つか]おう！\n（[CR]ショートカット[操作/そうさ][C]：[$gaiji_bt05_s000]+[$gaiji_key_rt_s000]）",
+    "french": "Tu peux maintenant te téléporter avec le [CG]Télémir[C] !\nOuvre la carte et utilise <CMD_FUNC3> pour le [CG]Télémir de poche[C] !\n([CR]Raccourci[C] :[$gaiji_bt05_s000]+[$gaiji_key_rt_s000])",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c05_phase_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメに　[優勝賞品/ゆうしょうしょうひん]の\n[CG2]リゾートペアチケット[C]が　[手/て]わたされた！",
+    "french": "Iris Hime a reçu le prix du gagnant :\nune [CG2]paire de billets pour un séjour[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメに　『ドラッグファイン』の\n[CG2]３０００[円/えん][割引券/わりびきけん][C]が　[手/て]わたされた！",
+    "french": "Iris Hime a reçu un [CG2]bon de réduction de 3000 yens[C]\nde la « Drug Fine » !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメに　『ペンギン[堂/どう]』の\n[CG2]スペシャルソフトクリーム[引換券/ひきかえけん][C]が　[手/て]わたされた！",
+    "french": "Iris Hime a reçu un [CG2]bon pour une glace spéciale[C]\nde « Penguin-dô » !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメに　『[Ｍｓ/ミズ]．[Ｄｏｎｕｔ/ドーナツ]』の\n[CG2]ドーナツ１０[個/こ][無料券/むりょうけん][C]が　[手/て]わたされた！",
+    "french": "Iris Hime a reçu un [CG2]bon pour 10 donuts gratuits[C]\nde « Ms. Donut » !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[姫乃/ひめの]アヤメに　『[ｙｕｍｍｙ’ｓ/ヤミーズ]』の\n[CG2]ファミリーお[食事券/しょくじけん][C]が　[手/て]わたされた！",
+    "french": "Iris Hime a reçu un [CG2]bon repas pour la famille[C]\nde « yummy's » !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0005_01] [$gaiji_c0008_01]\n<NAME_NATSUME_8>たちと　[合流/ごうりゅう]した！",
+    "french": "[$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0005_01] [$gaiji_c0008_01]\nTu as rejoint <NAME_NATSUME_8> et les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][洞潔/どうけつ][C]が\nしばらく　[力/ちから]を[貸/か]してくれることになった！",
+    "french": "[CG2]Yoros[C] va\nte prêter main-forte pendant un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]を　[手/て]に[入/い]れた！\n[CG2][剣武魔神/けんぶまじん]・[玄武/げんぶ][C]を　[憑依召喚/ひょういしょうかん]できるようになった！",
+    "french": "Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant faire un Conversprit avec [CG2]Genbu, dieu guerrier[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]を　[手/て]に[入/い]れた！\n[CG2][幻獣/げんじゅう]・[玄武/げんぶ][C]を　[召喚/しょうかん]できるようになった！",
+    "french": "Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant invoquer [CG2]Genbu, bête mythique[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c06_phase_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]フユニャン[C]が\nしばらく　[力/ちから]を[貸/か]してくれることになった！",
+    "french": "[CG2]Hovernyan[C] va\nte prêter main-forte pendant un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c07_phase_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[妖魔界/ようまかい]で　タマモについての[情報収集/じょうほうしゅうしゅう]！\n『[$gaiji_keyquest_01]キークエスト』をクリアして\nストーリーを[進/すす]めよう！",
+    "french": "Recherche d'infos sur Scolo-pendre dans le monde des Yo-kai du passé !\nTermine les « [$gaiji_keyquest_01]Quêtes Clés »\npour avancer dans l'histoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c07_phase_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0004_01]\n<NAME_SHIN_8888>が　[妖怪探偵団/ようかいたんていだん]に[加/くわ]わった！",
+    "french": "[$gaiji_c0004_01]\n<NAME_SHIN_8888> rejoint les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c07_phase_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][酒呑童子/しゅてんどうじ][C]が\nしばらく　[姫/ひめ]の[護衛/ごえい]として[同行/どうこう]することになった！",
+    "french": "[CG2]Sodartha[C] accompagne\nla princesse comme garde du corps pendant un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c08_phase_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0001_01] [$gaiji_c0003_01] [$gaiji_c0005_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\n<NAME_KETA_8888>たちと　[合流/ごうりゅう]した！",
+    "french": "[$gaiji_c0001_01] [$gaiji_c0003_01] [$gaiji_c0005_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\nTu as rejoint <NAME_KETA_8888> et les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c08_phase_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]を　[手/て]に[入/い]れた！\n[CG2][剣武魔神/けんぶまじん]・[白虎/びゃっこ][C]を　[憑依召喚/ひょういしょうかん]できるようになった！",
+    "french": "Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant faire un Conversprit avec [CG2]Byakko, dieu guerrier[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c08_phase_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]を　[手/て]に[入/い]れた！\n[CG2][幻獣/げんじゅう]・[白虎/びゃっこ][C]を　[召喚/しょうかん]できるようになった！",
+    "french": "Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant invoquer [CG2]Byakko, bête mythique[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c08_phase_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]を\n[門番/もんばん]に[見/み]せた！",
+    "french": "Tu as montré [CG2]<ITEM_NAME>[C]\nau gardien !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c09_phase_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]<ITEM_NAME>[C]を　[手/て]に[入/い]れた！\n[CG2][剣武魔神/けんぶまじん]・[阿修羅/あしゅら][C]を　[憑依召喚/ひょういしょうかん]できるようになった！",
+    "french": "Tu as obtenu [CG2]<ITEM_NAME>[C] !\nTu peux maintenant faire un Conversprit avec [CG2]Azura, dieu guerrier[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c09_phase_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0002_01] [$gaiji_c0003_01] [$gaiji_c0005_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\n<NAME_KETA_8888>たちと　[合流/ごうりゅう]した！",
+    "french": "[$gaiji_c0002_01] [$gaiji_c0003_01] [$gaiji_c0005_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\nTu as rejoint <NAME_KETA_8888> et les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c09_phase_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][酒呑童子/しゅてんどうじ][C]が　メンバーから[外/はず]れて\nしばらく　バトルに[参加/さんか]できなくなった。",
+    "french": "[CG2]Sodartha[C] quitte l'équipe\net ne peut plus combattre pendant un moment.",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c09_phase_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][酒呑童子/しゅてんどうじ][C]が　メンバーに[戻/もど]ってきた！",
+    "french": "[CG2]Sodartha[C] revient dans l'équipe !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c09_phase_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[$gaiji_c0003_01] [$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\n<NAME_NATSUME_8>たちと　[合流/ごうりゅう]した！",
+    "french": "[$gaiji_c0003_01] [$gaiji_c0001_01] [$gaiji_c0002_01] [$gaiji_c0008_01] [$gaiji_c0004_01]\nTu as rejoint <NAME_NATSUME_8> et les autres !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c10_phase_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[CG2]エンマ[C]と[共/とも]に\n[空亡/そらなき]との[決戦/けっせん]に　[挑/いど]むことになった！",
+    "french": "Avec [CG2]Enma[C], tu vas livrer\nla bataille décisive contre Mavrilyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c10_phase_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[CG2][蛇王/じゃおう]カイラ[C]が\nしばらく　[力/ちから]を[貸/か]してくれることになった！",
+    "french": "[CG2]Ananta, le roi serpent[C], va\nte prêter main-forte pendant un moment !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c10_phase_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[試練/しれん]を[受/う]けて　[破邪/はじゃ]の[力/ちから]を[目覚/めざ]めさせよう！\n『[$gaiji_keyquest_01]キークエスト』をクリアして\nストーリーを[進/すす]めよう！",
+    "french": "Passe les épreuves et éveille le pouvoir de purification !\nTermine les « [$gaiji_keyquest_01]Quêtes Clés »\npour avancer dans l'histoire !",
+    "review": "manual",
+    "locations": [
+      [
+        "phase/c10_phase_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]に[行/い]こう！",
+    "french": "Va au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]に[行/い]こう！",
+    "french": "Va au Quartier d'Excellence !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[新元町商店街/しんもとまちしょうてんがい]を[見/み]てまわろう！",
+    "french": "Visite le Quartier d'Excellence !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コン[出場/しゅつじょう]の[申/もう]し[込/こ]みをしよう！",
+    "french": "Inscris-toi au Pri★Con !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "プリ★コンの[投票/とうひょう]をしよう！",
+    "french": "Vote au Pri★Con !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪探偵団/ようかいたんていだん]のみんなと[話/はな]そう！",
+    "french": "Parle avec les détectives Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "クエストアプリから　[調査/ちょうさ]を[始/はじ]めよう！",
+    "french": "Lance l'enquête depuis l'application des Quêtes !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]でアヤメをさがそう！",
+    "french": "Cherche Iris au collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "トビラをさがして　[宝剣殿/ほうけんでん]に[行/い]こう！",
+    "french": "Trouve la porte et va au pavillon de l'épée !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "（<CMD_RADAR>ボタン[押/お]し[込/こ]みで[妖魔/ようま]レーダー）",
+    "french": "(Appuie sur <CMD_RADAR> pour le Détecteur Yo-kai)",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        9
+      ],
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[宝剣殿/ほうけんでん]の　[最上層/さいじょうそう]を[目指/めざ]そう！",
+    "french": "Atteins le dernier étage du pavillon de l'épée !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "さくら[第二中学校/だいにちゅうがっこう]の[体育館/たいいくかん]に[行/い]こう！",
+    "french": "Va au gymnase du collège !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c06_purpose_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "おばばに　[黒/くろ]い[太陽/たいよう]について[聞/き]こう！",
+    "french": "Demande à Mamie ce qu'est le soleil noir !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]の　[高城邸/たかしろてい]に[行/い]こう！",
+    "french": "Va au manoir Bouchka du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        1
+      ],
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "（[昼/ひる]のあいだだけ）",
+    "french": "(Seulement pendant la journée)",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[出逢頭大橋/であいがしらおおはし]の[東側/ひがしがわ]に[行/い]こう！",
+    "french": "Va à l'est du Pont de Réunion !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[高城邸/たかしろてい]で[作戦会議/さくせんかいぎ]をしよう！",
+    "french": "Tiens un conseil de guerre au manoir Bouchka !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[世界/せかい]のトビラから　[未来/みらい]に[戻/もど]ろう！",
+    "french": "Retourne dans le futur par la Porte des mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[世界/せかい]のトビラから　[妖魔界/ようまかい]に[行/い]こう！",
+    "french": "Va dans le monde des Yo-kai par la Porte des mondes !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔宮殿/えんまきゅうでん]に[行/い]こう！",
+    "french": "Va au palais d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        7
+      ],
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "タマモの[情報/じょうほう]を[集/あつ]めよう！",
+    "french": "Rassemble des infos sur Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "タマモがいそうな[場所/ばしょ]に[行/い]こう！",
+    "french": "Va là où Scolo-pendre pourrait se trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "タマモを[追/お]いかけよう！",
+    "french": "Poursuis Scolo-pendre !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        10
+      ],
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "どこかに[逃/に]げたタマモをさがそう！",
+    "french": "Cherche Scolo-pendre, qui s'est enfuie !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c07_purpose_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[巻物/まきもの]について　おばばに[相談/そうだん]しよう！",
+    "french": "Demande conseil à Mamie au sujet du parchemin !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おうぎ[公園/こうえん]でハルヤと[会/あ]ってみよう…",
+    "french": "Va voir Antony au Parc Oval…",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[真魔妖怪/しんまようかい]をさがして　[退治/たいじ]しよう！",
+    "french": "Trouve et chasse les Yo-kai Milyos !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>の[家/いえ]に[帰/かえ]ろう！",
+    "french": "Rentre chez <NAME_NATSUME_8> !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "お[父/とう]さんとお[母/かあ]さんと[話/はな]してみよう…",
+    "french": "Parle avec papa et maman…",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[探偵事務所/たんていじむしょ]に[行/い]こう！",
+    "french": "Va à l'agence des détectives !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "トビラをさがして　[霊剣林/れいけんりん]に[行/い]こう！",
+    "french": "Trouve la porte et va dans la forêt Raphiakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "[霊剣林/れいけんりん]の[奥/おく]を[目指/めざ]そう！",
+    "french": "Avance au fond de la forêt Raphiakko !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[双剣山/そうけんざん]・[東/ひがし]の[山頂/さんちょう]に[行/い]こう！",
+    "french": "Va au sommet est du Mont Zéphyr !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c08_purpose_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "おばばに[話/はな]しかけよう！",
+    "french": "Parle à Mamie !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[過去/かこ]の[世界/せかい]の　[高城/たかしろ][邸/てい]に[行/い]こう！",
+    "french": "Va au manoir Bouchka du passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔大王/えんまだいおう]と[謁見/えっけん]しよう！",
+    "french": "Obtiens une audience avec le roi Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[高城邸/たかしろてい]で[休/やす]もう！",
+    "french": "Repose-toi au manoir Bouchka !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[高城邸/たかしろてい]の[外/そと]に[出/で]て　ハルヤをさがそう",
+    "french": "Sors du manoir Bouchka et cherche Antony",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[会場/かいじょう]に[行/い]こう！",
+    "french": "Va sur le lieu du tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "（ウォッチランク[Ａ/エー]で[出場可能/しゅつじょうかのう]）",
+    "french": "(Possible avec la Watch au rang A)",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[予選/よせん]に[出場/しゅつじょう]しよう！",
+    "french": "Participe aux qualifications du tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[本戦/ほんせん]に[出場/しゅつじょう]しよう！",
+    "french": "Participe au tournoi principal d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[閻魔武闘会/えんまぶとうかい]の[決勝戦/けっしょうせん]に[挑/いど]もう！",
+    "french": "Dispute la finale du tournoi d'Enma !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c09_purpose_text.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "『[破邪/はじゃ]の[力/ちから]』の５つの[試練/しれん]を[受/う]けよう！",
+    "french": "Passe les 5 épreuves du « pouvoir de purification » !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[決戦前/けっせんまえ]に　みんなと[話/はなし]をしよう！",
+    "french": "Parle avec tout le monde avant la bataille décisive !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おばばに[声/こえ]をかけて[休/やす]もう！",
+    "french": "Parle à Mamie pour te reposer !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[妖魔界/ようまかい]に[行/い]こう！",
+    "french": "Va dans le monde des Yo-kai du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[閻魔宮殿/えんまきゅうでん]・[最上階/さいじょうかい]に[行/い]こう！",
+    "french": "Va au dernier étage du palais d'Enma du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[結界/けっかい]の『[力/ちから]の[源/みなもと]』をさがそう！",
+    "french": "Cherche la « source du pouvoir » de la barrière !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[結界/けっかい]のかけられた[扉/とびら]に[戻/もど]ろう！",
+    "french": "Retourne à la porte protégée par la barrière !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[真魔妖怪/しんまようかい]を[倒/たお]して　[結界/けっかい]を[解除/かいじょ]しよう！",
+    "french": "Bats les Yo-kai Milyos pour lever la barrière !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[妖魔界/ようまかい]の　みんなの[様子/ようす]を[見/み]にいこう！",
+    "french": "Va voir comment vont tous ceux du monde des Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[空亡/そらなき]との[最終決戦/さいしゅうけっせん]に[挑/いど]もう！",
+    "french": "Affronte Mavrilyos dans la bataille finale !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c10_purpose_text.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "[未来/みらい]の[閻魔宮殿/えんまきゅうでん]に[行/い]こう！",
+    "french": "Va au palais d'Enma du futur !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c11_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[妖獄国技館/ようごくこくぎかん]へのトビラをさがそう！",
+    "french": "Cherche la porte du stade des Tournois Sumo !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c11_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]に[参加/さんか]しよう！",
+    "french": "Participe aux Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c11_purpose_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]で[横綱/よこづな]をめざそう！",
+    "french": "Deviens yokozuna aux Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c11_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]でエンマに[挑/いど]もう！",
+    "french": "Défie Enma aux Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c11_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[妖怪大相撲/ようかいおおずもう]で[雷電龍/らいでんりゅう]に[挑/いど]もう！",
+    "french": "Défie Bossumo aux Tournois Sumo Yo-kai !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c11_purpose_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[外/そと]に[出/で]かけよう！",
+    "french": "Sors te promener !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c90_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おうぎ[公園/こうえん]に[行/い]こう！",
+    "french": "Va au Parc Oval !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c90_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[隠/かく]れている[妖怪/ようかい]をさがそう！",
+    "french": "Cherche le Yo-kai caché !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c90_purpose_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "さくら[元町小学校/もとまちしょうがっこう]に[行/い]こう！",
+    "french": "Va à l'école primaire de Granval du Passé !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c90_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[家/いえ]の[外/そと]に[出/で]よう！",
+    "french": "Sors de la maison !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c91_purpose_text.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[光/ひか]る[犬/いぬ]を[追/お]いかけてみよう！",
+    "french": "Suis le chien lumineux !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c91_purpose_text.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[$btn_l06_s00]でサーチして　[妖怪/ようかい]をさがそう！",
+    "french": "Cherche le Yo-kai avec [$btn_l06_s00] !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c91_purpose_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "おおもり[山/やま]に[行/い]ってみよう！",
+    "french": "Va au Mont Sylvestre !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c91_purpose_text.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "おおもり[山/やま]のご[神木/しんぼく]の[方/ほう]に[行/い]こう！",
+    "french": "Va vers l'arbre sacré du Mont Sylvestre !",
+    "review": "manual",
+    "locations": [
+      [
+        "purpose/c91_purpose_text.cfg.bin",
+        4
+      ]
+    ]
+  }
+]

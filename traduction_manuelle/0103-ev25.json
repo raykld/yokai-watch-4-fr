@@ -1,0 +1,585 @@
+[
+  {
+    "source": "わっ！　ジーたん　[見/み]つかった　だぜ！",
+    "french": "Ouah ! Junyor s'est fait trouver, tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん！\nなんで[変身/へんしん]してたの？",
+    "french": "Junyor !\nPourquoi tu t'étais transformé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん　[変身/へんしん]の[練習/れんしゅう]してた　だぜ！",
+    "french": "Junyor s'entraînait à se transformer, tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[練習/れんしゅう]…？",
+    "french": "S'entraîner… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "もっと[練習/れんしゅう]して　いつか[人/ひと]に[変身/へんしん]する　だぜ！",
+    "french": "Junyor va s'entraîner encore et un jour se transformer en humain, tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "[人/ひと]に[変身/へんしん]…？\n[練習/れんしゅう]ってことは　[人/ひと]に[変身/へんしん]するのって[難/むずか]しいんだ。",
+    "french": "Se transformer en humain… ?\nS'il faut s'entraîner, c'est que c'est difficile.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ムズイ！　ジーたん　ニガテ！",
+    "french": "Trop dur ! Junyor, pas doué !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "あはは…　そうなんだ。\nところで　なんで[人/ひと]に[変身/へんしん]してみたいの？",
+    "french": "Haha… ah bon.\nEt pourquoi tu veux te transformer en humain ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん　もっと[人/ひと]の[世界/せかい]　[知/し]りたい。\nもっと　いろんな[人/ひと]と[遊/あそ]びたい！　だぜ！",
+    "french": "Junyor veut mieux connaître le monde des humains.\nJouer avec plein de gens différents ! Tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "なるほど…　だから[人/ひと]になりたかったんだね。",
+    "french": "Je vois… c'est pour ça que tu voulais devenir humain.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "よし！　じゃあオレが[協力/きょうりょく]する！\n[好/す]きなだけ　オレを[参考/さんこう]にしてよ！",
+    "french": "Bon ! Alors je vais t'aider !\nInspire-toi de moi autant que tu veux !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "……！！　<NAME_SHIN_8888>！　お[前/まえ]いいやつ！\nジーたん　<NAME_SHIN_8888>　マネする！　だぜ！",
+    "french": "…… !! <NAME_SHIN_8888> ! Toi, gentil !\nJunyor imite <NAME_SHIN_8888> ! Tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "あ　でもそのままのオレの[姿/すがた]にならないでね…？\nなんか　ハズかしいし…。",
+    "french": "Ah, mais ne prends pas exactement mon apparence, d'accord… ?\nC'est un peu gênant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "まかせろ！　[今/いま]の<NAME_SHIN_8888>　[古/ふる]くさい！\nジーたん　[今風/いまふう]にアレンジ！　だぜ！",
+    "french": "Compte sur moi ! <NAME_SHIN_8888> d'aujourd'hui, démodé !\nJunyor arrange à la mode ! Tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "え？　オレ　[古/ふる]くさいの？",
+    "french": "Hein ? Je suis démodé ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "これ　ジーたんの[感謝/かんしゃ]のしるし！　だぜ！",
+    "french": "Ça, merci de Junyor ! Tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ジーたん　チョーがんばる！　だぜー！",
+    "french": "Junyor fait trop d'efforts ! Tu voiiis !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[赤/あか]い[帽子/ぼうし]　[赤/あか]い[服/ふく]…\nこれなら[今風/いまふう]　だぜ！",
+    "french": "Casquette rouge, vêtements rouges…\ncomme ça, c'est à la mode, tu vois !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6710.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "おお　おぬしらか。　よく[来/き]たのう。",
+    "french": "Oh, c'est vous. Soyez les bienvenus.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "おばばさん！　こんにちは！",
+    "french": "Mamie ! Bonjour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "む！　そこの[娘/むすめ]…　どうやら\nあのときから　[修行/しゅぎょう]をおこたってないようじゃな！",
+    "french": "Hm ! Toi, la jeune fille… on dirait que\ntu n'as pas négligé ton entraînement depuis ce jour-là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[強/つよ]い『[気/き]』をビンビン[感/かん]じるわい！\nこれは　[一流/いちりゅう]の[妖術師/ようじゅつし]になる[日/ひ]も[近/ちか]いかもしれんのう。",
+    "french": "Je sens une forte « énergie » qui vibre !\nLe jour où tu deviendras une sorcière de premier ordre est peut-être proche.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]ですか！　やるなぁ　タエ。",
+    "french": "C'est vrai ? Bravo, Colette.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "なに　おぬしも[成長/せいちょう]しておるぞ。\n[前/まえ]よりも　いい[面構/つらがま]えになっておる。",
+    "french": "Toi aussi, tu as grandi.\nTu as meilleure allure qu'avant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "えっ　オレもですか！\nへへ…　ありがとうございます。",
+    "french": "Hein, moi aussi ?\nHé hé… merci beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "これも　エンマ[様/さま]…\nいや　おぬしの[友/とも]のおかげかもしれんな。",
+    "french": "C'est peut-être grâce au seigneur Enma…\nnon, grâce à ton ami.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それぞれの[存在/そんざい]が　お[互/たが]いを[高/たか]めあっておる…。\nいい[友/とも]をもったのう　<NAME_SHIN_8888>。",
+    "french": "Chacun aide l'autre à s'élever…\nTu as de bons amis, <NAME_SHIN_8888>.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "かけがえのない[友情/ゆうじょう]は　なによりの[財産/ざいさん]じゃ。\n[大切/たいせつ]にするんじゃよ。",
+    "french": "Une amitié irremplaçable est le plus précieux des trésors.\nPrends-en bien soin.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "はい！　[大切/たいせつ]にします！",
+    "french": "Oui ! J'en prendrai soin !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "うむ！　いい[返事/へんじ]じゃ。",
+    "french": "Bien ! Bonne réponse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "そうじゃ。　[気/き]が[向/む]いたら\nまたいつでも　[修行/しゅぎょう]をつけてやるからのう。",
+    "french": "Ah, c'est vrai. Si l'envie t'en prend,\nje t'entraînerai de nouveau quand tu voudras.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "いや！　あれはもういいです！",
+    "french": "Non ! Ça, plus jamais !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "こ…　これ！\nそこは　いい[返事/へんじ]をしなくていいんじゃ！",
+    "french": "Vo… voyons !\nLà, il ne fallait pas répondre aussi franchement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "うーむ…　あの[修行/しゅぎょう]が\n[一番/いちばん]　[効/き]くんじゃがのう…。",
+    "french": "Hmm… c'est pourtant cet entraînement\nqui est le plus efficace…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6720.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "アヤメさん　こんにちは！",
+    "french": "Bonjour, Iris !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ　<NAME_SHIN_8888>くん　こんにちは！",
+    "french": "Ah, <NAME_SHIN_8888>, bonjour !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "フフッ　みんなでおでかけ？　[仲/なか]いいねっ！",
+    "french": "Hé hé, vous sortez tous ensemble ? Vous vous entendez bien !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "へへ…　そうかな…。",
+    "french": "Hé hé… tu trouves…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "うん　すごいステキだと[思/おも]うよ！",
+    "french": "Oui, je trouve ça super chouette !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ここはどう？　<NAME_SHIN_8888>くんからしたら\nめずらしいものが　[多/おお]いんじゃない？",
+    "french": "Alors, ça te plaît ici ? Pour toi, <NAME_SHIN_8888>,\nil y a plein de choses rares, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "そうだね。　たしかにめずらしいものばかり…",
+    "french": "C'est vrai. Il n'y a que des choses rares…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "その[後/うし]ろにあるのって　なに？",
+    "french": "Et derrière toi, c'est quoi ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "これ？　これはクレーンゲームっていうの。\n[景品/けいひん]を[穴/あな]に[落/お]として　ゲットするんだよ。",
+    "french": "Ça ? C'est une machine à pinces.\nOn fait tomber un lot dans le trou pour le gagner.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "へぇ～…　[穴/あな]に[落/お]とすのか…。",
+    "french": "Ah bon… on le fait tomber dans le trou…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　それって[台/だい]を[傾/かたむ]ければ[簡単/かんたん]に…。",
+    "french": "Dis, si on penche la machine, c'est facile…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>くん\nそれやっちゃ　[絶対/ぜったい]にダメだからね。",
+    "french": "<NAME_SHIN_8888>,\nil ne faut surtout pas faire ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "は…　はい…。　わかりました…。",
+    "french": "D… d'accord… Compris…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6722.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "あちぃニャン…　なんでオレ[様/さま]がアイツらに\nついていかなきゃ　ならねぇニャン…。",
+    "french": "Il fait trop chaud, nyan… Pourquoi je devrais\nsuivre ces gens-là, moi, nyan…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6723.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まあまあ　いいではないですか～。",
+    "french": "Allons, allons, ce n'est pas si mal~.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6724.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たまにはお[外/そと]に[出/で]ないと\nブヨブヨになってしまいますよっ♪",
+    "french": "Si on ne sort pas de temps en temps,\non devient tout mou ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6724.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "まったく…　[本当/ほんとう]にお[前/まえ]は[正義感/せいぎかん]が[強/つよ]いのう。",
+    "french": "Franchement… toi, tu as vraiment un grand sens de la justice.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6725.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "まあ　それがお[前/まえ]らしいがのう。",
+    "french": "Bah, c'est bien toi, ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6725.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[兄/にい]つぁん！　[今度/こんど]はあっちにパトロールにいくゲロ！\nオラの[直感/ちょっかん]が　そう[言/い]ってるゲロ！",
+    "french": "Frangin ! Maintenant, on va patrouiller par là, croâ !\nMon intuition me le dit, croâ !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev25_6726.cfg.bin",
+        0
+      ]
+    ]
+  }
+]

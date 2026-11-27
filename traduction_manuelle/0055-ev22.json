@@ -1,0 +1,1278 @@
+[
+  {
+    "source": "ぐっ…！　なんなんだテメーら！？\nいきなり[来/き]て　なんの[用/よう]だぁ！？",
+    "french": "Ngh… ! C'est qui, vous ?!\nVous débarquez comme ça, vous voulez quoi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いきなり[襲/おそ]ってきたのは　お[前/まえ]のほうだろう。",
+    "french": "C'est toi qui nous as attaqués d'un coup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "…チッ！\n『タマモ』の[姐/あね]さんは[何/なに]してるんだ。",
+    "french": "… Tch !\nQu'est-ce qu'elle fabrique, la grande Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[今/いま]　タマモって！",
+    "french": "Il a dit « Scolo-pendre » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　どうやらアタリだったみたいだな。",
+    "french": "Hé… On dirait qu'on a vu juste.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]　タマモの[仲間/なかま]だな！？\nタマモは[今/いま]どこにいるんだ！",
+    "french": "Tu es un complice de Scolo-pendre ?!\nOù est-elle, maintenant ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あぁん？　なんだテメーら\n[姐/あね]さんの[知/し]り[合/あ]いかよ。",
+    "french": "Hein ? Vous êtes qui, vous ?\nVous connaissez la grande Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "どこにいるかなんてオレが[知/し]りてーな。\nオレは　[姐/あね]さんの[手伝/てつだ]いをしてるだけだ。",
+    "french": "Où elle est, j'aimerais bien le savoir.\nMoi, je ne fais que l'aider.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[手伝/てつだ]いだと…？\nお[前/まえ]たち[２人/ふたり]で　[人間/にんげん]の[魂/たましい]を[集/あつ]めていたってのか！？",
+    "french": "L'aider… ?\nVous récoltiez des âmes humaines à deux ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "な　なんだよ…！　オレたちはただ\n『あのお[方/かた]』の[命令/めいれい]に[従/したが]っているだけだ！",
+    "french": "Q… Quoi… ! On ne fait\nqu'obéir aux ordres de « Lui » !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "なるほどな…\nタマモの[裏/うら]に　さらに[大/おお]きな[存在/そんざい]がいるってことか。",
+    "french": "Je vois…\nIl y a donc quelqu'un d'encore plus important derrière Scolo-pendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "『あのお[方/かた]』は[力/ちから]を[求/もと]めてんだ。\n[人間/にんげん]の[魂/たましい]は　その[力/ちから]を[得/え]るのにうってつけなのさ。",
+    "french": "« Il » cherche la puissance.\nLes âmes humaines sont parfaites pour l'obtenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]の[魂/たましい]を　[力/ちから]に…！",
+    "french": "Les âmes humaines… pour la puissance… !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "（まさか　[姉/ねえ]ちゃんたちの[魂/たましい]は\nそいつの[手/て]に[渡/わた]ったってことか…？）",
+    "french": "(Ne me dites pas que les âmes de ma sœur et des autres\nsont entre les mains de ce type… ?)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "（…タエの[魂/たましい]は　まだ[無事/ぶじ]だといいが…）",
+    "french": "(… J'espère que l'âme de Colette est encore intacte…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "その『あのお[方/かた]』っていうのは　[誰/だれ]なの？",
+    "french": "Ce « Lui », c'est qui ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ケッ！　それだけは[言/い]えねーな！\nオレはそろそろ　トンズラこかせてもらうぜ！",
+    "french": "Pfff ! Ça, je ne le dirai pas !\nBon, moi, je file !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "[逃/に]げられたか…。",
+    "french": "Il s'est enfui…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "だが　[新/あら]たな[情報/じょうほう]もつかんだな。\nタマモを[影/かげ]から[操/あやつ]る[存在/そんざい]か…。",
+    "french": "Mais on a obtenu de nouvelles infos.\nQuelqu'un qui manipule Scolo-pendre dans l'ombre…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "そんなやつに　タエは[渡/わた]さない！\nオレたちで　[絶対/ぜったい]に[助/たす]けよう！",
+    "french": "Je ne laisserai pas Colette à un type pareil !\nOn va la sauver, quoi qu'il arrive !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "フッ…　そうだな！",
+    "french": "Hé… Oui !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ひとまず　この[件/けん]はかたづいた。\n[教/おし]えてくれたフゥミンに　[報告/ほうこく]しにいこう。",
+    "french": "Bon, cette affaire est réglée.\nAllons faire notre rapport à Insomnelle, qui nous a renseignés.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7100.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "なんだか[退屈/たいくつ]ねぇ～\nなにか　[面白/おもしろ]いことでも[起/お]きないかしら…。",
+    "french": "Je m'ennuie…\nSi seulement il se passait quelque chose d'amusant…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あら？　[私/わたし]になにか[用/よう]？",
+    "french": "Oh ? Tu me veux quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん　ちょっと[聞/き]きたいことがあって…\nタマモっていう[妖怪/ようかい]のこと　なにか[知/し]らないかな？",
+    "french": "Oui, j'ai une question…\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ああ　ちょっと[聞/き]きたいことがあってさ。\nタマモっていう[妖怪/ようかい]のこと　なにか[知/し]らないかな？",
+    "french": "Oui, j'ai une question.\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "タマモ…　ねえ…。",
+    "french": "Scolo-pendre… hmm…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ん～　ごめんなさい。\nちょっと　[聞/き]いたことないわねぇ…。",
+    "french": "Mmh, désolée.\nJe n'en ai jamais entendu parler…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "うーん　そっかー…。",
+    "french": "Hmm, d'accord…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "そっか…　しかたないね。",
+    "french": "D'accord… Tant pis.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "あ！　でもあやしいモノなら[見/み]かけたわ～。\n[妖気/ようき]の[塊/かたまり]みたいなものだったけど…。",
+    "french": "Ah ! Mais j'ai vu un truc louche.\nUne sorte de boule d'énergie Yo-kai…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[本当/ほんとう]！？",
+    "french": "Hein, c'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "…！　[本当/ほんとう]に…！？",
+    "french": "… ! C'est vrai… ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "えっ　[本当/ほんとう]か！？",
+    "french": "Hein, c'est vrai ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "（[妖気/ようき]の[塊/かたまり]って　[妖気汚染/ようきおせん]のことかな…\nもしかして　タマモはそこに[逃/に]げ[込/こ]んだのかも…！）",
+    "french": "(Une boule d'énergie Yo-kai, ce serait une Yo-krasse…\nScolo-pendre s'y est peut-être réfugiée… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "（[妖気/ようき]の[塊/かたまり]って　[妖気汚染/ようきおせん]のことかな…\nもしかして　そこに[逃/に]げ[込/こ]んだのかも…！）",
+    "french": "(Une boule d'énergie Yo-kai, ce serait une Yo-krasse…\nElle s'y est peut-être réfugiée… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "（[妖気/ようき]の[塊/かたまり]は　[妖気汚染/ようきおせん]のことかな…\nもしかして　そこに[逃/に]げ[込/こ]んだのか…！）",
+    "french": "(Une boule d'énergie Yo-kai, c'est une Yo-krasse…\nElle s'y serait réfugiée… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "（[妖気/ようき]の[塊/かたまり]って　[妖気汚染/ようきおせん]のことか？\nもしかして　そこに[逃/に]げ[込/こ]んだのかも…！）",
+    "french": "(Une boule d'énergie Yo-kai, ce serait une Yo-krasse ?\nElle s'y est peut-être réfugiée… !)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "ねぇ　[私/わたし]も[気/き]になるし[調/しら]べてきてくれない？\n[引/ひ]き[受/う]けてくれたら　[場所/ばしょ]を[教/おし]えてあげるわ～♪",
+    "french": "Dis, ça m'intrigue aussi, tu veux bien aller voir ?\nSi tu acceptes, je te dis où c'est ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "うん！　オレが[調/しら]べてくるよ！",
+    "french": "Oui ! Je vais aller voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "うん！　わたしが[調/しら]べてくるよ！",
+    "french": "Oui ! Je vais aller voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[私/わたし]が[調/しら]べてくるよ！",
+    "french": "Oui ! Je vais aller voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "うん　[僕/ぼく]が[調/しら]べてくるよ。",
+    "french": "Oui, je vais aller voir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　オレが[調/しら]べてくるよ！",
+    "french": "Ouais ! Je vais aller voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "ふふっ♪　そう[言/い]ってくれると[思/おも]ったわ～。\nそれじゃ　[場所/ばしょ]を[教/おし]えて　あ・げ・る♥",
+    "french": "Hi hi ♪ Je savais que tu dirais ça.\nAlors je te dis où c'est ♥",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "その[妖気/ようき]の[塊/かたまり]はね…\n[CR2][妖麺/ようめん][C]っていうお[店/みせ]の[近/ちか]くで　[見/み]かけたの～。",
+    "french": "Cette boule d'énergie Yo-kai, je l'ai vue\nprès d'un restaurant qui s'appelle [CR2]Yo-nouilles[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][妖麺/ようめん][C]か…　\nありがとう　[行/い]ってみる！",
+    "french": "[CR2]Yo-nouilles[C]…\nMerci, je vais voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][妖麺/ようめん][C]…　\nありがとう　[行/い]ってみるね！",
+    "french": "[CR2]Yo-nouilles[C]…\nMerci, je vais voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][妖麺/ようめん][C]か…\nありがとう　[行/い]ってみるよ！",
+    "french": "[CR2]Yo-nouilles[C]…\nMerci, je vais voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "[CR2][妖麺/ようめん][C]か…　\nありがとう　[行/い]ってみるぜ！",
+    "french": "[CR2]Yo-nouilles[C]…\nMerci, je vais voir !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "はいは～い　[気/き]をつけてね～。",
+    "french": "D'accord, fais attention !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "なに～？　なんでもないの？\nまあ　いいんだケド。",
+    "french": "Quoi ? Ce n'est rien ?\nBon, comme tu veux.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "どうだった～？\nなにか　わかったかしら？",
+    "french": "Alors ?\nTu as découvert quelque chose ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！　あの[妖気/ようき]の[塊/かたまり]には\nグレるりんが　[隠/かく]れていたんだ。",
+    "french": "Oui ! Dans cette boule d'énergie Yo-kai,\nil y avait un Loubarbare caché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うん！　あの[妖気/ようき]の[塊/かたまり]には\nグレるりんが　[隠/かく]れていたの。",
+    "french": "Oui ! Dans cette boule d'énergie Yo-kai,\nil y avait un Loubarbare caché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ああ。　あの[妖気/ようき]の[塊/かたまり]には\nグレるりんが　[隠/かく]れていたんだ。",
+    "french": "Oui. Dans cette boule d'énergie Yo-kai,\nil y avait un Loubarbare caché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ああ！　あの[妖気/ようき]の[塊/かたまり]には\nグレるりんが　[隠/かく]れていたんだ。",
+    "french": "Ouais ! Dans cette boule d'énergie Yo-kai,\nil y avait un Loubarbare caché.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "へぇ　なにか[悪/わる]だくみでもしてたのかしら？\nなんだか　ぶっそうねぇ～。",
+    "french": "Oh, il préparait un mauvais coup ?\nÇa n'a pas l'air rassurant.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "あっ　それとも[妖麺/ようめん]の[大/だい]ファンだから\nお[店/みせ]の[隣/となり]に　[引/ひ]っ[越/こ]してきたとか～？",
+    "french": "Ah, ou alors il est grand fan des Yo-nouilles\net il a emménagé à côté du restaurant ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[好/す]きなことがバレたくないから　[隠/かく]れてたのかしら…\nえ～　カワイイとこあるじゃない♪",
+    "french": "Il se cachait pour qu'on ne sache pas ce qu'il aime…\nOh, comme c'est mignon ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "え～っと…\nそんなカワイイ[感/かん]じじゃなかったかな…。",
+    "french": "Euh…\nCe n'était pas aussi mignon que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…\nそんなカワイイ[感/かん]じじゃなかったかな…。",
+    "french": "Hmm…\nCe n'était pas aussi mignon que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "う～ん…\nそんなカワイイ[感/かん]じじゃなかったな…。",
+    "french": "Hmm…\nCe n'était pas aussi mignon que ça…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "でもおかげで　いい[情報/じょうほう]が[手/て]に[入/はい]ったよ！\nありがとう！",
+    "french": "Mais grâce à toi, on a eu une bonne info !\nMerci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "でもおかげで　いい[情報/じょうほう]が[手/て]に[入/はい]ったよ。\nありがとう。",
+    "french": "Mais grâce à toi, on a eu une bonne info.\nMerci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "でもおかげで　いい[情報/じょうほう]が[手/て]に[入/はい]ったぜ！\nありがとうな！",
+    "french": "Mais grâce à toi, on a eu une bonne info !\nMerci !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "お[役/やく]に[立/た]てて　よかったわ～\nそれじゃ　[妖魔界/ようまかい]を[楽/たの]しんでねぇ～♪",
+    "french": "Contente d'avoir pu aider !\nAlors, profitez bien du monde des Yo-kai ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "[CR][妖麺/ようめん][C]って[言/い]ってましたね。\n[麺屋/めんや]さんでしょうか？",
+    "french": "Elle a dit [CR]Yo-nouilles[C].\nC'est un restaurant de nouilles ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あそこのラーメンは[絶品/ぜっぴん]だぞ！\n[一度/いちど]　[食/た]べてみるといい。",
+    "french": "Les ramen là-bas sont délicieux !\nTu devrais y goûter.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "あぁん！？　なんだテメーら！？\nオレの[事/こと]　かぎ[回/まわ]ってんのか！？",
+    "french": "Hein ?! C'est qui, vous ?!\nVous fouinez sur moi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7815.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "タマモ…　じゃない！？",
+    "french": "Ce n'est pas… Scolo-pendre ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7815.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "なにか[隠/かく]してるな…\n[話/はなし]を[聞/き]かせてもらうぞ！",
+    "french": "Il cache quelque chose…\nOn va le faire parler !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_7815.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "どうしたんだ？　まさか…。",
+    "french": "Qu'est-ce qu'il y a ? Ne me dis pas que…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "うーん　やっぱり[思/おも]い[出/だ]せないモチ！",
+    "french": "Hmm, je n'arrive vraiment pas à m'en souvenir, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あ～っと！　そうだモチ！\n[他/ほか]にも[欲/ほ]しいものが…",
+    "french": "Ah, voilà, mochi !\nIl y a aussi autre chose que je voudrais…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "…じゃなかった。\nもらえれば　すぐに[思/おも]い[出/だ]せそうなものがあったモチ！",
+    "french": "… Non, pardon.\nIl y a quelque chose qui m'aiderait sûrement à me souvenir, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "…[知/し]ってます？　[物忘/ものわす]れがひどい[時/とき]は\nちょっと　ぶっ[叩/たた]くと[思/おも]い[出/だ]すらしいですよ。",
+    "french": "… Vous savez ? Quand on a des trous de mémoire,\nil paraît qu'une bonne claque aide à se souvenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "え…？　ぶっ[叩/たた]く…？",
+    "french": "Hein… ? Une bonne claque… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…ああ　[聞/き]いたことある。\n[物忘/ものわす]れにはやっぱり[頭/あたま]にガツン　だよな。",
+    "french": "… Ah, j'en ai déjà entendu parler.\nPour les trous de mémoire, rien de tel qu'un bon coup sur la tête.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "え…？　[頭/あたま]にガツン…？",
+    "french": "Hein… ? Un coup sur la tête… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと[試/ため]してみる？",
+    "french": "On essaie ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "え！？　ちょっと！\nなにをする　つもりモチ！？",
+    "french": "Hein ?! Attendez !\nQu'est-ce que vous allez faire, mochi ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "なーに！　ちょっとバトルして\nぶつかり[合/あ]うだけだって！",
+    "french": "Rien du tout ! Juste un petit combat\npour se rentrer dedans !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "え～～～！？",
+    "french": "Quoiiiii ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8100.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "イタタタタ……。",
+    "french": "Aïe aïe aïe……",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ちょっと！　なにするモチ！　ひどいモチ！",
+    "french": "Hé ! Qu'est-ce qui vous prend ! C'est cruel, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "おや　まだ[思/おも]い[出/だ]せないようですねぇ。\nもう[一度/いちど]　バトルしてみるでうぃす？",
+    "french": "Oh, vous ne vous souvenez toujours pas ?\nOn refait un combat ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あ～～！！　お　[思/おも]い[出/だ]したモチ…！\nバトルは　もう[必要/ひつよう]ないモチ！",
+    "french": "Aaah !! J… Je me souviens, mochi… !\nPlus besoin de se battre, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "[本当/ほんとう]か～～？",
+    "french": "Vraiment… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ほ　[本当/ほんとう]モチ！",
+    "french": "V… Vraiment, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "タマモには　[人間/にんげん]の[魂/たましい]を[運/はこ]んでくれないかって\n[頼/たの]まれたモチ！",
+    "french": "Scolo-pendre m'a demandé de l'aider\nà transporter des âmes humaines, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "[人間/にんげん]の[魂/たましい]を　[運/はこ]ぶだと！？",
+    "french": "Transporter des âmes humaines ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[少/すこ]し[前/まえ]のことモチ。　オレの[力/ちから]に\n[目/め]をつけたタマモが　[声/こえ]をかけてきたモチ。",
+    "french": "C'était il y a peu, mochi. Scolo-pendre\na remarqué ma force et elle est venue me parler, mochi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "[大量/たいりょう]の[人間/にんげん]の[魂/たましい]を　[運/はこ]ぶ[手伝/てつだ]いをしてほしい…って。",
+    "french": "Elle voulait que je l'aide à transporter\nune grande quantité d'âmes humaines.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "それで　アナタはタマモを[手伝/てつだ]ったんですか？",
+    "french": "Et alors, vous avez aidé Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "いや　[今回/こんかい]みたく[欲/ほ]しい[物/もの]を…　じゃなくて\n[報酬/ほうしゅう]をおねだりしたら　[怒/おこ]ってどこか[行/い]っちゃって…。",
+    "french": "Non, j'ai demandé ce que je voulais… enfin, je veux dire,\nune récompense, et elle s'est fâchée et elle est partie…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "お[前/まえ]タマモにも　おにぎりをねだり[続/つづ]けたのか！\nよく[無事/ぶじ]でいたな…。",
+    "french": "Tu as réclamé des boulettes de riz à Scolo-pendre aussi ?!\nC'est un miracle que tu sois encore entier…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "[怒/おこ]ってどこか[行/い]っちゃったってことは\n[結局/けっきょく]　タマモの[手伝/てつだ]いはしてないんだね？",
+    "french": "Si elle s'est fâchée et qu'elle est partie,\nalors tu n'as finalement pas aidé Scolo-pendre ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そうだモチ。\nだから[詳/くわ]しいことも[知/し]らないモチ。",
+    "french": "Exactement, mochi.\nAlors je n'en sais pas plus, mochi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "そうなると　タマモが[人間/にんげん]の[魂/たましい]を\nどこに[運/はこ]ぼうとしていたのか　[気/き]になるな…。",
+    "french": "Du coup, je me demande où Scolo-pendre\nvoulait transporter les âmes humaines…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "うーーん…。",
+    "french": "Hmmm…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "あっ！　もしかしたら[知/し]ってるかもモチ！\nいくらおにぎりがあれば　[思/おも]い[出/だ]すかも…。",
+    "french": "Ah ! Je le sais peut-être, mochi !\nAvec un riz aux œufs, ça me reviendrait peut-être…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "もういいっての！！",
+    "french": "Ça suffit, maintenant !!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8200.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "…うーん　[思/おも]い[出/だ]せるかと[思/おも]ったけど\nバーガーおにぎりじゃダメだったみたいモチ。",
+    "french": "… Hmm, je pensais m'en souvenir,\nmais la galette de riz n'a pas suffi, mochi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ええ～　そんなぁ…。",
+    "french": "Quoi, non…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "えぇ…　そんな…。",
+    "french": "Hein… Non…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "そんな…。",
+    "french": "Non…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "ええ～　マジかよ…。",
+    "french": "Quoi, sérieux…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あ～　[CG2][大玉/おおだま]バクダンおにぎり[C]があれば\n[確実/かくじつ]に　[思/おも]い[出/だ]せそうな[気/き]がするモチ！",
+    "french": "Ah, avec un [CG2]Riz gourmand[C],\nje suis sûr que je m'en souviendrais, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "それなら　[最初/さいしょ]に[言/い]ってよ！",
+    "french": "Alors il fallait le dire tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "それなら　[最初/さいしょ]に[言/い]ってほしかったかな…。",
+    "french": "Alors il aurait fallu le dire tout de suite…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "それなら　[最初/さいしょ]に[言/い]えって！",
+    "french": "Alors il fallait le dire tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[CG2][大玉/おおだま]バクダンおにぎり[C]を[持/も]ってきたら\n[絶対/ぜったい]に[思/おも]い[出/だ]すんだね…？",
+    "french": "Alors si on t'apporte un [CG2]Riz gourmand[C],\ntu t'en souviendras, c'est sûr… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ[CG2][大玉/おおだま]バクダンおにぎり[C]を[持/も]ってきたら\n[絶対/ぜったい]に[思/おも]い[出/だ]すんだな！？",
+    "french": "Alors si on t'apporte un [CG2]Riz gourmand[C],\ntu t'en souviendras, c'est sûr ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "もちろんモチ！　[絶対/ぜったい]に[思/おも]い[出/だ]すモチ！",
+    "french": "Bien sûr, mochi ! Je m'en souviendrai, c'est sûr, mochi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "じゃ！　[頼/たの]んだモチ～♪",
+    "french": "Alors ! Je compte sur vous, mochi ♪",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev22_8300.cfg.bin",
+        12
+      ]
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+# Scènes ev24 — illusions de Yoros, M. Wictotum et les ohagi
+# 洞潔 = Yoros ; 臼田 = M. Wictotum ; 大判焼きのタマ屋 = pâtisserie Tama (ōbanyaki)
+
+@ev24_5610
+0 Je vous tiens… misérables humains…
+1 Pour mon maître… je dois obtenir les épées sacrées…
+
+@ev24_5615
+0 Hmph… ils m'ont échappé…
+1 La « Lame exaltante »… je m'en emparerai, coûte que coûte…
+
+@ev24_5620
+0 Cet éclat du cerisier Oni… la princesse est forcément tout près…
+1 Mais tout de même… venir à un tel spectacle…\nQue peut bien avoir en tête mon maître…
+
+@ev24_5630
+0 Les fils d'Inamygal… la Hache abîmale devrait pouvoir les trancher.
+1 Coûte que coûte… je dois sauver le seigneur Antony…
+
+@ev24_5640
+0 Seigneur Sodartha… le vœu le plus cher de notre clan des onis… je l'accomplirai…
+1 Pour mon maître… je donnerais ma vie…
+
+@ev24_5810
+0 On est au Mont Zéphyr… ?\nEt là… ! C'est Yoros ?!
+1 Professeur Yoros… !\nAllons voir de plus près…
+
+@ev24_5815
+0 Hein ?! Il a disparu ?!\nEt il y a un autre Yoros là-bas… !
+1 Trois professeurs Yoros… ?\nQu'est-ce qui se passe… ?
+2 Je ne sais pas, mais pour l'instant,\non essaie de lui parler… ?
+
+@ev24_5820
+0 Ici… c'est la rue commerçante ?
+1 Yoros est ici aussi…\nSuivons-le.
+2 Hein ? Au fond de la rue commerçante…\nil y a quelque chose… ?
+
+@ev24_5830
+0 Ici… c'est le gymnase ?!\nPourquoi il y a des fils d'Inamygal… ?
+1 Mais Inamygal…\nn'a pas l'air d'être là…
+
+@ev24_5840
+0 Cet endroit… ne me dis pas…
+
+@ev24_5850
+1 Ngh, c'est… comme ce jour-là…\nTout va se répéter… ?!
+2 Même si c'est toi mon adversaire…\nça ne changera rien, autant de fois qu'il le faudra…
+3 Pour le vœu le plus cher du clan des onis…\nje protégerai la princesse… !
+
+@ev24_5860
+0 Un distributeur automatique…\nOn dirait qu'il n'y a pas de courant.
+
+@ev24_5870
+0 Ce n'est pas le moment de se reposer.\nPour l'instant, suivons Yoros…
+
+@ev24_5880
+0 On ne peut pas entrer pour l'instant…\nIl faut plutôt suivre Yoros.
+
+@ev24_6100
+0 Quand même, c'est une sacrée grande demeure…
+1 Avec une maison aussi grande, rien que le ménage, c'est un travail de titan.\nÇa doit être dur pour M. Wictotum…
+2 M. Wictotum, hein…
+3 Que ça reste entre nous…
+4 M. Wictotum… n'est peut-être pas humain, en vrai.
+5 Parce que, sans être sorcier,\nil voit Abyssinyan comme si de rien n'était…
+6 On ne sait jamais quand il dort, il en sait étrangement long sur les Yo-kai,\net il a le tour des yeux tout noir, c'est bizarre…
+7 Et puis, d'après Daniel,\nM. Wictotum est bien majordome, c'est sûr, mais…
+8 d'où il vient, quel âge il a,\nce qu'il fait de ses journées, tout ça, c'est un mystère complet…
+9 Quoiii ?! Quelqu'un de complètement mystérieux\nvit dans la demeure ?!
+10 Daniel n'avait pas l'air de s'en soucier.
+11 De toute façon, la maison est pleine de Yo-kai,\nalors une personne de plus, ça ne change rien.
+12 Il a vraiment l'esprit large…
+13 Mais quand on me dit que tout est un mystère,\nje commence à me poser des questions sur M. Wictotum… !
+14 Si je me souviens bien, il est parti faire des courses.\nAllons voir ce que fait M. Wictotum.
+15 M. Wictotum va souvent faire ses courses\nà la [CG2]pâtisserie Tama[C], il paraît.
+16 La pâtisserie Tama, hein…\nBon, allons-y !
+
+@ev24_6200
+0 Vous voici tous réunis aujourd'hui…\nSoyez les bienvenus.
+1 Alors, vous avez besoin de moi pour quelque chose, ouss ?
+2 Euh… en fait…
+3 On vous suivait tous, Monsieur Wictotum.\nOn voulait savoir ce que vous faites d'habitude.
+4 Quoiii ?! Tu le lui dis ?!
+5 Ben, il est juste devant nous…\nLui demander directement, c'est plus rapide.
+6 Ah, ce n'était que ça, ouss !\nIl suffisait de me le demander franchement !
+7 Ce que je fais d'habitude…\nc'est, très exactement, des « ohagi » !
+8 … Des ohagi ?
+9 Exactement, ouss ! Voyez-vous, je raffole des douceurs !\nAlors je fais des ohagi par passion !
+10 Je les malaxe une par une, avec tout mon cœur…\nTout le voisinage dit qu'elles sont délicieuses !
+11 La prochaine fois, je vous en ferai, ouss !
+12 Non, ça ira…
+13 Et puis, un majordome, ça a plein d'autres choses à faire\nque des ohagi, non ? Le ménage ? La lessive ?
+14 Pour que le jeune maître grandisse, ce genre de choses,\nje laissais le jeune maître les faire lui-même !
+15 (Daniel… t'es plus admirable que je pensais…)
+16 Bref, si on résume M. Wictotum…
+17 C'est un monsieur qui se dit majordome, mais ne fait rien d'un majordome,\net malaxe des ohagi faites maison ?
+18 Ce n'est pas un nouveau genre de Yo-kai, au moins ?
+19 C'est encore plus effrayant qu'un Yo-kai… !
+20 Mais au final,\non ne sait toujours pas qui est vraiment M. Wictotum.
+21 Hmm, ça m'intrigue…
+22 Un majordome se doit de garder quelques secrets,\nc'est plus mystérieux, ouss !

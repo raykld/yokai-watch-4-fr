@@ -1,0 +1,772 @@
+[
+  {
+    "source": "あの～　すみません。\nここで　[何/なに]してるんですか？",
+    "french": "Euh… excusez-moi.\nQu'est-ce que vous faites ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あの　すみません。\nここで[何/なに]か　あったんですか？",
+    "french": "Euh, excusez-moi.\nIl s'est passé quelque chose ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ねえ　ちょっといい？\nここで　[変/か]わったことなかった？",
+    "french": "Dis, tu as une minute ?\nTu n'as rien remarqué de bizarre ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "あの　ちょっといいかな。\nここで[何/なに]か　[変/へん]なことは[起/お]きなかった？",
+    "french": "Euh, tu as une minute ?\nIl ne s'est rien passé d'étrange ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なあ　ちょっと[聞/き]きたいんだけどさ\nここで[何/なに]か　[変/か]わったこととかあった？",
+    "french": "Dis, je voudrais te demander un truc.\nIl s'est passé un truc bizarre ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "あのっ　すみません！\nここで[何/なに]か　[変/か]わったことは[起/お]きませんでしたか？",
+    "french": "Euh, excusez-moi !\nIl ne s'est rien passé d'inhabituel ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "ん？　もしかしてキミも\n[例/れい]のウワサを[聞/き]いて　[肝/きも][試/だめ]しにきたのか？",
+    "french": "Hm ? Toi aussi, t'as entendu la fameuse rumeur\net t'es venu tester ton courage ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "ほら　[最近/さいきん][話題/わだい]になってる『うすらぬら』の…\n[CR2][人体模型/じんたいもけい]の[不気味/ぶきみ]な[質問/しつもん][C]ってヤツさ！",
+    "french": "Tu sais, le truc dont tout le monde parle sur les Enquêtes…\nles [CR2]questions sinistres du mannequin anatomique[C] !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "おれは　ともだちといっしょに\n[肝試/きもだめ]しのついでに　ウワサを[確/たし]かめにきたんだ。",
+    "french": "Moi, je suis venu avec des amis faire une épreuve de courage\net vérifier la rumeur au passage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "けど　なーんも[現/あらわ]れなくってさぁ\nもう[遅/おそ]いし　そろそろ[帰/かえ]ろうと[思/おも]うんだよね。",
+    "french": "Mais rien du tout n'est apparu,\net il est tard, alors je pensais rentrer.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "あれ？\nともだちって　まだ[学校/がっこう]にいるんじゃ…？",
+    "french": "Hein ?\nMais tes amis ne sont pas encore à l'école… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        10
+      ]
+    ]
+  },
+  {
+    "source": "おともだちは　どうするんですか？\n[学校/がっこう]に　[残/のこ]ってるんじゃ…。",
+    "french": "Et vos amis, alors ?\nIls ne sont pas restés à l'école… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "え？　でも…　ともだちは？\n[学校/がっこう]に[残/のこ]ってるんだよね。",
+    "french": "Hein ? Mais… et tes amis ?\nIls sont restés à l'école, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "でも　ともだちが[学校/がっこう]にいるんじゃ…？",
+    "french": "Mais si tes amis sont à l'école… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        13
+      ]
+    ]
+  },
+  {
+    "source": "そっかぁ～　でも…　ともだちはどうすんだ？\nまだ　[学校/がっこう]にいるんだろ？",
+    "french": "D'accord… Mais… et tes amis ?\nIls sont encore à l'école, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "えっ…　[学校/がっこう]に[残/のこ]ってる　ともだちは\nどうするんですか…？",
+    "french": "Hein… Et vos amis\nrestés à l'école, alors… ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "[何/なに]も[見/み]つかんなかったときのために\n[調査/ちょうさ]をやめて　もどってくる[時間/じかん]を[決/き]めてたんだ。",
+    "french": "Au cas où on ne trouverait rien,\non avait fixé une heure pour arrêter et revenir.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "…で　[今/いま]がその[集合時間/しゅうごうじかん]なんだけど\nオレ[以外/いがい]　だーれもきてないってワケ。",
+    "french": "… Et c'est l'heure du rendez-vous,\nmais à part moi, personne n'est venu.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        17
+      ]
+    ]
+  },
+  {
+    "source": "[何度/なんど]も[電話/でんわ]したんだけど　\nさがすのに[夢中/むちゅう]になってんのか　[出/で]ないんだよね。",
+    "french": "Je les ai appelés plein de fois,\nmais ils sont tellement absorbés qu'ils ne répondent pas.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "[呼/よ]びにいこうにも　[移動/いどう]してるかもしれないし…\n[行/い]き[違/ちが]いになったら　ヤバいだろ？",
+    "french": "Je pourrais aller les chercher, mais ils se sont peut-être déplacés…\nSi on se rate, ce serait la galère, non ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        19
+      ]
+    ]
+  },
+  {
+    "source": "…とはいえ　このままでいるのもなぁ。\nやっぱ　さがしにいったほうがいいと[思/おも]う？",
+    "french": "… Mais je ne vais pas rester planté là non plus.\nTu crois que je ferais mieux d'aller les chercher ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "だったら[代/か]わりに　さがしてきてあげるよ！\n（[怪奇案件/かいきあんけん]も　[起/お]きてるし…）",
+    "french": "Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "それなら　わたしたちが[代/か]わりに　さがしてきます。\n（[怪奇案件/かいきあんけん]も[起/お]きてて　[危/あぶ]ないし…）",
+    "french": "Dans ce cas, nous allons les chercher à votre place.\n(Avec cette affaire étrange, c'est dangereux…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "じゃあ　[私/わたし]たちが[代/か]わりに　さがしてあげる！\n（[怪奇案件/かいきあんけん]も　[起/お]きてるしね…）",
+    "french": "Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "なら　[僕/ぼく]たちが[代/か]わりに　さがしてくるよ。\n（[怪奇案件/かいきあんけん]も[起/お]きていて　[危/あぶ]ないしね…）",
+    "french": "Alors nous irons les chercher à ta place.\n(Avec cette affaire étrange, c'est dangereux…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "オレが[代/か]わりに　さがしてこようか？\n[最近/さいきん]　このあたり[危/あぶ]ないみたいだからさ。",
+    "french": "Je vais les chercher à ta place ?\nIl paraît que c'est dangereux par ici ces temps-ci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        25
+      ]
+    ]
+  },
+  {
+    "source": "それじゃあ　オレが[代/か]わりに　さがしてきます！\n（[怪奇案件/かいきあんけん]に[巻/ま]き[込/こ]んじゃったら　[大変/たいへん]だし…）",
+    "french": "Alors je vais les chercher à votre place !\n(S'ils se retrouvaient mêlés à l'affaire étrange, ce serait grave…)",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        26
+      ]
+    ]
+  },
+  {
+    "source": "えっ　マジで？\n[悪/わる]いな～　[助/たす]かるぜ！",
+    "french": "Hein, sérieux ?\nDésolé, ça m'aide vachement !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "[学校/がっこう]に[残/のこ]ってるともだちは　[全部/ぜんぶ]で[CR2]３[人/にん][C]だよ。",
+    "french": "Il y a [CR2]trois[C] amis\nrestés à l'école en tout.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "[１人目/ひとりめ]は[野球部/やきゅうぶ]の[男子/だんし]で　[CR2][校庭/こうてい][C]を[調/しら]べに[行/い]ったと[思/おも]う。\n[移動/いどう]してなければ　だけどな…。",
+    "french": "Le premier, c'est un garçon du club de baseball. Il est allé voir\nla [CR2]cour de l'école[C], je crois. S'il n'a pas bougé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "[２人目/ふたりめ]は　[動物/どうぶつ]が[好/す]きな[女子/じょし]だから\n[CR2][動物/どうぶつ]のいるところ[C]に　いるかもしれない…。",
+    "french": "La deuxième, c'est une fille qui adore les animaux,\nalors elle est peut-être [CR2]là où il y a des animaux[C]…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "３[人/にん][目/め]は…　ごめん　[CR2]まったく[予想/よそう]つかない[C]んだ。\nすっごく[気/き]まぐれな[女子/じょし]だからさ。",
+    "french": "La troisième… désolé, je n'en ai [CR2]aucune idée[C].\nC'est une fille super imprévisible.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        31
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうなんですね…。\nわかりました　[呼/よ]んできます！",
+    "french": "A… ah bon…\nD'accord, je vais les chercher !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        32
+      ]
+    ]
+  },
+  {
+    "source": "そ　そうなんですね…。\nわかりました　ありがとうございます。",
+    "french": "A… ah bon…\nD'accord, merci beaucoup.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        33
+      ]
+    ]
+  },
+  {
+    "source": "そ　そっか…。\nそれじゃ　その３[人/にん]を[呼/よ]んでくるね。",
+    "french": "Ah… d'accord.\nAlors on va chercher ces trois-là.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        34
+      ]
+    ]
+  },
+  {
+    "source": "そ…　そうなんだ…。\nわかったよ　ありがとう。",
+    "french": "Ah… d'accord…\nCompris, merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        35
+      ]
+    ]
+  },
+  {
+    "source": "ふたりの[居場所/いばしょ]は　ほぼわかんないってことか。\n[大丈夫/だいじょうぶ]！　[絶対/ぜったい]に[見/み]つけて　[呼/よ]んでくるよ！",
+    "french": "Donc on ne sait presque pas où sont les deux filles.\nPas de souci ! On les trouvera et on les ramènera !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        36
+      ]
+    ]
+  },
+  {
+    "source": "う　う～ん…。\nとにかく　その３[人/にん]を[見/み]つけてきます！",
+    "french": "Eu… euh…\nEn tout cas, je vais trouver ces trois-là !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        37
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　よろしく[頼/たの]んだぜ！",
+    "french": "Merci ! Je compte sur toi !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2610.cfg.bin",
+        38
+      ]
+    ]
+  },
+  {
+    "source": "ん？　オレに[何/なん]か[用/よう]？\n[今/いま]　[肝試/きもだめ]ししてんだよね。",
+    "french": "Hm ? Tu me veux quelque chose ?\nLà, je fais une épreuve de courage.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…え　もう[集合時間/しゅうごうじかん]？\nやばっ　すっかり[忘/わす]れてた！",
+    "french": "… Hein, c'est déjà l'heure du rendez-vous ?\nZut, j'avais complètement oublié !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[肝試/きもだめ]しにきたはいいけど　なーんも[出/で]なくってさ\nグラウンドを[見/み]てまわってたんだけど…。",
+    "french": "On est venus pour l'épreuve de courage, mais rien n'est apparu,\nalors je faisais le tour du terrain…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[気/き]づいたら　いつものクセで\nマウンドに[立/た]ってたんだよな。",
+    "french": "Et sans m'en rendre compte, par habitude,\nje me suis retrouvé sur le monticule.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "なんていうか　ここに[立/た]つとさ…\n[自分/じぶん]の[心/こころ]の[強/つよ]さが　[試/ため]される[気/き]がするんだ。",
+    "french": "Comment dire… Quand je suis ici…\nj'ai l'impression qu'on met ma force mentale à l'épreuve.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "みんなの[期待/きたい]を[背負/せお]って[投/な]げる　１[球/きゅう]の[重/おも]さ…\nピッチャーの[責任/せきにん]ってやつだよな。",
+    "french": "Le poids d'un lancer qui porte les espoirs de toute l'équipe…\nC'est ça, la responsabilité du lanceur.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "まあ　オレは[補欠/ほけつ]なんだけど。",
+    "french": "Bon, je suis remplaçant, cela dit.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "……って　こんな[話/はなし]をしてる[場合/ばあい]じゃなかったな！",
+    "french": "…… Mais c'est pas le moment\nde raconter tout ça !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "[伝言/でんごん]　ありがとな！\nオレも　[戻/もど]るとするよ。",
+    "french": "Merci pour le message !\nJe vais rentrer, moi aussi.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2620.cfg.bin",
+        8
+      ]
+    ]
+  },
+  {
+    "source": "きゃっ　だれ！？",
+    "french": "Kya ! Qui est là ?!",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2630.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "…はぁ　よかった。\nオバケかと[思/おも]っちゃった。",
+    "french": "… Pfiou, ouf.\nJ'ai cru que c'était un fantôme.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2630.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "かわいいウサちゃんを[見/み]てたら\n[時間/じかん]なんて　あっという[間/ま]にすぎてくんだよね～。",
+    "french": "Quand je regarde les petits lapins tout mignons,\nle temps passe à toute vitesse.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2630.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "…って！　そうだ　[肝/きも][試/だめ]しにきてたんだった！\nしかも　[集合時間/しゅうごうじかん]すぎてるしぃ～！",
+    "french": "… Oh ! Mais oui, je suis venue pour l'épreuve de courage !\nEt l'heure du rendez-vous est passée !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2630.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "え？　そのことを[伝/つた]えに\nキミたちが　[呼/よ]びにきてくれたの？",
+    "french": "Hein ? Vous êtes venus\nme chercher pour me le dire ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2630.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "ありがとう！　すぐに[行/い]くよ～。",
+    "french": "Merci ! J'y vais tout de suite !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2630.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "う…？\nこの[感覚/かんかく]　ひょっとして…。",
+    "french": "Hein… ?\nCette sensation… se pourrait-il…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2640.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あのぅ　[愛/あい]…　じゃなかった\n[CR2]ハート[C]をボクに…　ください…。",
+    "french": "Euh… l'amour… non, pardon,\nton [CR2]cœur[C]… donne-le-moi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2640.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "そんなぁ…　\nボクのハート　うばわれちゃった…。",
+    "french": "Non… Mon cœur…\non me l'a volé…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2640.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "でも　[女/おんな]の[子/こ]にうばわれちゃったなら\n[悪/わる]くないかも…　ウフフ…。",
+    "french": "Mais si c'est une fille qui me l'a volé,\nce n'est peut-être pas si mal… Hi hi…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2640.cfg.bin",
+        3
+      ]
+    ]
+  },
+  {
+    "source": "そんなぁ…\nボクのハートを　うばうなんて…。",
+    "french": "Non…\nMe voler mon cœur…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2640.cfg.bin",
+        4
+      ]
+    ]
+  },
+  {
+    "source": "……ポッ。\nちょっと　ドキドキしちゃう…。　",
+    "french": "…… *rougit*\nÇa me fait un peu chavirer…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2640.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "……[男/おとこ]は　いいや。",
+    "french": "…… Les garçons, non merci.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2650.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "ええ～っ！？\n[未来/みらい]では[人体模型/じんたいもけい]が[動/うご]くの？",
+    "french": "Quoiii ?!\nDans le futur, les mannequins anatomiques bougent ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2810.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "いや～　[妖怪/ようかい]のしわざでしょ。",
+    "french": "Mais non, c'est un coup de Yo-kai.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2810.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "[動/うご]く[人体模型/じんたいもけい]か。\nいや　まさかね…。",
+    "french": "Un mannequin anatomique qui bouge.\nNon, quand même pas…",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2810.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "ぜんぶで３[人/にん]だったな。\nがんばって　[見/み]つけるぞー！",
+    "french": "Ils sont trois en tout.\nAllez, on va les trouver !",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2820.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "[怪奇案件/かいきあんけん]も　[起/お]きてるし\n[放/ほう]っておけないもんね。",
+    "french": "Avec l'affaire étrange en cours,\non ne peut pas les laisser comme ça.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2820.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "テニスコートの[部室棟/ぶしつとう]って\nここで　いいのかな？",
+    "french": "Le bâtiment des clubs près des courts de tennis,\nc'est bien ici ?",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2830.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "たしか　そうだったはず！\nさっそく[CR]サーチ[C]してみよう。",
+    "french": "Il me semble que oui !\nFaisons tout de suite une [CR]recherche[C].",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2830.cfg.bin",
+        1
+      ]
+    ]
+  },
+  {
+    "source": "この[辺/へん]に　ありそうな[予感/よかん]！\n[近/ちか]くをさがしてみよう。",
+    "french": "J'ai l'impression qu'il est par ici !\nCherchons dans les environs.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2840.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "うん！　[心臓/しんぞう]は[大事/だいじ]だもん。\n[早/はや]く[返/かえ]してあげなくちゃ。",
+    "french": "Oui ! Le cœur, c'est important.\nIl faut vite le lui rendre.",
+    "review": "manual",
+    "locations": [
+      [
+        "event/ev41_2840.cfg.bin",
+        1
+      ]
+    ]
+  }
+]
