@@ -1,7 +1,7 @@
 [
   {
     "source": "えっと　おしり[大丈夫/だいじょうぶ]でしたか？\nケガとか　してませんか…？",
-    "french": "Euh, tes fesses, ça va ?\nTu ne t'es pas fait mal… ?",
+    "french": "Euh, tes fesses, ça va ?\nTu ne t'es pas fait mal... ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "あのふしぎなトビラのかがやき\n[一日中/いちにちじゅう]ながめていても　[飽/あ]きないですね～…。",
-    "french": "L'éclat de cette porte mystérieuse…\nJe pourrais la regarder toute la journée.",
+    "french": "L'éclat de cette porte mystérieuse...\nJe pourrais la regarder toute la journée.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[未来/みらい]の[妖怪/ようかい]たち…　[来/く]るならいつでも[来/こ]いダニ！\nミーが[追/お]っ[払/ぱら]ってやるダニ～！！",
-    "french": "Les Yo-kai du futur… qu'ils viennent quand ils veulent !\nJe les chasserai !",
+    "french": "Les Yo-kai du futur... qu'ils viennent quand ils veulent !\nJe les chasserai !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[今日/きょう]もトビラは　[異常/いじょう]なしダニ。\nドーナツでも[食/た]べながら　のんびり[見張/みは]るダニ…。",
-    "french": "Rien à signaler à la Porte aujourd'hui.\nJe surveille tranquillement en mangeant un donut…",
+    "french": "Rien à signaler à la Porte aujourd'hui.\nJe surveille tranquillement en mangeant un donut...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "まったく　とんでもないことに\nなったもんだねぇ…。",
-    "french": "Franchement, dans quelle histoire\non s'est embarqués…",
+    "french": "Franchement, dans quelle histoire\non s'est embarqués...",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[彼/かれ]らを　この[町/まち]に[呼/よ]んだのはボクたちさ。\n[今回/こんかい]は　いつにもまして[厄介/やっかい]なことになってるからね。",
-    "french": "C'est nous qui les avons fait venir dans cette ville.\nCette fois, c'est encore plus compliqué que d'habitude.",
+    "french": "C'est nous qui les avons fait venir ici.\nCette fois, c'est plus compliqué que d'habitude.",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "あとは　[私/わたし]にまかせておいて…。",
-    "french": "Laissez-moi m'occuper du reste…",
+    "french": "Laissez-moi m'occuper du reste...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "（[楽/たの]しそうなことを　やっているな…\n[CR2][他/ほか]のだれか[C]だったら　[参加/さんか]できるのかな？）",
-    "french": "(Ils ont l'air de s'amuser…\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer ?)",
+    "french": "(Ils ont l'air de s'amuser... Avec [CR2]quelqu'un d'autre[C],\nje pourrais peut-être participer ?)",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "（[楽/たの]しそうなことを　やっているな…\n[CR2][他/ほか]のだれか[C]だったら　[参加/さんか]できるのかな）",
-    "french": "(Ils ont l'air de s'amuser…\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer.)",
+    "french": "(Ils ont l'air de s'amuser... Avec [CR2]quelqu'un d'autre[C],\nje pourrais peut-être participer.)",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "（[楽/たの]しそうなことを　やっているな！\n[CR2][他/ほか]のだれか[C]だったら　[参加/さんか]できるのかも）",
-    "french": "(Ils ont l'air de s'amuser !\nAvec [CR2]quelqu'un d'autre[C], je pourrais peut-être participer !)",
+    "french": "(Ils ont l'air de s'amuser ! Avec [CR2]quelqu'un d'autre[C],\nje pourrais peut-être participer !)",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "（パーティーに[参加/さんか]している\n<NAME_KETA_8888>くんに[替/か]わってあげよう…）",
-    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête…)",
+    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête...)",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "（パーティーに[参加/さんか]している\n<NAME_KETA_8888>に[替/か]わってあげよう…）",
-    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête…)",
+    "french": "(Je vais laisser la place à <NAME_KETA_8888>,\nqui participe à la fête...)",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "むむむ…　そう[簡単/かんたん]に\nアタリは[出/で]ませんねぇ…。",
-    "french": "Hmmm… Ce n'est pas si facile\nde tirer le gros lot…",
+    "french": "Hmmm... Ce n'est pas si facile\nde tirer le gros lot...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "ニャーン…　いいヤツ[出/で]なかったニャン…。",
-    "french": "Nyan… J'ai rien eu de bien, nyan…",
+    "french": "Nyan... J'ai rien eu de bien, nyan...",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "こうなったら　もう１[回/かい][並/なら]んでリベンジするニャン！",
-    "french": "Puisque c'est comme ça, je refais la queue pour ma revanche, nyan !",
+    "french": "Puisque c'est comme ça,\nje refais la queue pour ma revanche, nyan !",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[私/わたくし]もダメでした…\n[本当/ほんとう]にアタリはあるのでしょうか…。",
-    "french": "Moi non plus, rien…\nY a-t-il vraiment des gagnants…",
+    "french": "Moi non plus, rien...\nY a-t-il vraiment des gagnants...",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "[CR2]さくらニュータウン[C]の[CR2]こはる[保育園/ほいくえん][C]だったよね。\n[私/わたし]たちも　[早/はや]くさがしてあげないと…。",
-    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher…",
+    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[CR2]さくらニュータウン[C]の[CR2]こはる[保育園/ほいくえん][C]だったよね。\n[僕/ぼく]たちも　[早/はや]くさがしてあげないと…。",
-    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher…",
+    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Il faut vite la chercher...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[CR2]さくらニュータウン[C]の[CR2]こはる[保育園/ほいくえん][C]だったよな。\nオレたちも　[早/はや]くさがしてあげないと…。",
-    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Faut vite la chercher…",
+    "french": "C'était la [CR2]Maternelle des Poucets[C]\naux [CR2]Hauts de Granval[C]. Faut vite la chercher...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "これでみんなと　[CR2]カンパイ[C]したかな…\nコンブさんに[報告/ほうこく]しよう。",
-    "french": "Avec ça, j'ai [CR2]trinqué[C] avec tout le monde…\nAllons le dire à Wakapoeira.",
+    "french": "Avec ça, j'ai [CR2]trinqué[C] avec tout le monde...\nAllons le dire à Wakapoeira.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "ご[神木/しんぼく]の[方/ほう]から　[禍々/まがまが]しい[妖気/ようき]が[伝/つた]わってくる…。\nこの[結界/けっかい]を[解/と]けば　もう　[後/あと]には[戻/もど]れない。",
-    "french": "Une énergie Yo-kai maléfique émane de l'arbre sacré…\nSi on brise cette barrière, il n'y aura plus de retour possible.",
+    "french": "Une énergie maléfique émane de l'arbre sacré...\nBriser cette barrière, c'est ne plus pouvoir revenir.",
     "review": "manual",
     "locations": [
       [

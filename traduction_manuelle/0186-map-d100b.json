@@ -12,7 +12,7 @@
   },
   {
     "source": "[立派/りっぱ]な[建物/たてもの]でござるなぁ…。\n[拙者/せっしゃ]も　ワクワクしてきたでござる！",
-    "french": "Quel bâtiment imposant…\nJe commence à être tout excité !",
+    "french": "Quel bâtiment imposant...\nJe commence à être tout excité !",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "でも　あんなに[激/はげ]しいバトル…　\nゼッタイ[汗/あせ]かいちゃうから　[座敷的/ざしきてき]にはキビしめ～！",
-    "french": "Mais des combats aussi intenses…\nça fait forcément transpirer, c'est pas mon truc !",
+    "french": "Mais des combats aussi intenses...\nça fait forcément transpirer, c'est pas mon truc !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "ニャニャー！　おっきい[建物/たてもの]ニャン！\nオレっち　[相撲/すもう]を[生/なま]で[見/み]るのは　はじめてニャン！",
-    "french": "Nya nya ! C'est un grand bâtiment, nyan !\nC'est la première fois que je vois du sumo en vrai, nyan !",
+    "french": "Nya nya ! C'est un grand bâtiment, nyan ! C'est\nla première fois que je vois du sumo en vrai, nyan !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "うふふふ　[私/わたし]　[実/じつ]は[相撲/すもう]の[大/だい]ファンでして…！\nまさか　[未来/みらい]の[妖獄国技館/ようごくこくぎかん]に[来/こ]られる[日/ひ]がくるとは！",
-    "french": "Hi hi hi, en fait, je suis un grand fan de sumo… !\nJe n'aurais jamais cru venir un jour au stade des Tournois Sumo du futur !",
+    "french": "Hi hi hi, en fait, je suis fan de sumo... !\nVenir un jour au stade de sumo du futur !",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[私/わたし]は　『[横綱/よこづな]』の[力強/ちからづよ]い[取組/とりくみ]を\n[見/み]るのも　もちろん[好/す]きなんですが…",
-    "french": "J'adore évidemment regarder\nles combats puissants des « yokozuna »…",
+    "french": "J'adore évidemment regarder\nles combats puissants des « yokozuna »...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[若/わか]き『[序/じょ]ノ[口/くち]』や『[幕下/まくした]』が[成長/せいちょう]して\n[昇進/しょうしん]していくのを[見/み]るのも　[胸/むね]が[熱/あつ]くなります…！",
-    "french": "mais voir les jeunes « jonokuchi » et « makushita » progresser\net monter en grade, ça me réchauffe aussi le cœur… !",
+    "french": "mais voir les jeunes « jonokuchi » et « makushita »\nprogresser, ça me réchauffe le cœur... !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]は　[楽/たの]しんでるニャン？\nどすこいパワーが　いっぱい[集/あつ]まるといいニャンね～。",
-    "french": "Tu t'amuses bien aux Tournois Sumo Yo-kai, nyan ?\nJ'espère qu'on récoltera plein de puissance DoSKOI, nyan.",
+    "french": "Tu t'amuses bien au sumo, nyan ?\nJ'espère qu'on aura plein de puissance DoSKOI, nyan.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "ニャ？　[言/い]っとくけど　オレっちは[観戦専門/かんせんせんもん]ニャン！\nチョコボーでも[食/た]べながら　[見/み]させてもらうニャン！",
-    "french": "Nya ? Je te préviens, moi, je ne fais que regarder, nyan !\nJe vais regarder en mangeant une barre chocolatée, nyan !",
+    "french": "Nya ? Moi, je ne fais que regarder, nyan !\nEn mangeant une barre chocolatée, nyan !",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "なんと！　[妖怪大相撲/ようかいおおずもう]で[手/て]に[入/はい]るＧＰは\nこの[先/さき]のお[店/みせ]で　アイテムと[交換/こうかん]できるそうですよ！",
-    "french": "Ça alors ! Les PS gagnés aux Tournois Sumo Yo-kai\npeuvent s'échanger contre des objets à la boutique plus loin !",
+    "french": "Ça alors ! Les PS gagnés au sumo\ns'échangent contre des objets à la boutique plus loin !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "ズラ…？\n[家/いえ]じゃないズラ？",
-    "french": "Hein… ?\nC'est pas une maison ?",
+    "french": "Hein... ?\nC'est pas une maison ?",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]か…。\nバスターズの[修行/しゅぎょう]にぴったりの[場所/ばしょ]だな！",
-    "french": "Les Tournois Sumo Yo-kai…\nL'endroit idéal pour l'entraînement des Blasters !",
+    "french": "Les Tournois Sumo Yo-kai...\nL'endroit idéal pour l'entraînement des Blasters !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "いろんな[強/つよ]いヤツとも[会/あ]えそうだし\nフッ…[燃/も]えてきたぜ！",
-    "french": "On va pouvoir croiser plein de costauds…\nHé… Ça me motive !",
+    "french": "On va pouvoir croiser plein de costauds...\nHé... Ça me motive !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "いよいよ[開幕/かいまく]か…\nこんなに[胸/むね]が[躍/おど]るのは　いつぶりかな…。",
-    "french": "Ça commence enfin…\nÇa fait combien de temps que mon cœur n'a pas autant battu…",
+    "french": "Ça commence enfin... Ça fait combien\nde temps que mon cœur n'a pas autant battu...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "ノガッパは　[妖怪大相撲/ようかいおおずもう]を[見/み]るのは　はじめてか？ \nなら　オレが[少/すこ]し[解説/かいせつ]してやろう。",
-    "french": "Kappacap, c'est la première fois que tu vois les Tournois Sumo Yo-kai ?\nAlors, je vais t'expliquer un peu.",
+    "french": "Kappacap, c'est ta première fois aux Tournois Sumo ?\nAlors, je vais t'expliquer un peu.",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "いいか？　[取組/とりくみ]…つまり[相撲/すもう]バトルには\nいつものバトルとは　ちがうところがある。",
-    "french": "Écoute bien. Les combats, c'est-à-dire les combats de sumo,\nsont différents des combats habituels.",
+    "french": "Écoute bien. Les combats, c'est-à-dire les combats\nde sumo, sont différents des combats habituels.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "どんな[攻撃/こうげき]を[受/う]けても　ノックバック…\nつまり　[身体/からだ]が[後/うし]ろに[押/お]されちまうのさ。",
-    "french": "Quelle que soit l'attaque reçue, il y a du recul…\nautrement dit, le corps est repoussé en arrière.",
+    "french": "Quelle que soit l'attaque reçue, il y a du recul...\nautrement dit, le corps est repoussé en arrière.",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[土俵/どひょう]って　そんなに[広/ひろ]くなさそうっすもんね…。\n[油断/ゆだん]したら　あっという[間/ま]に[場外/じょうがい]になりそうっす！",
-    "french": "Le dohyo n'a pas l'air bien grand…\nSi on se relâche, on est éjecté en un rien de temps !",
+    "french": "Le dohyo n'a pas l'air bien grand...\nSi on se relâche, on est éjecté en un rien de temps !",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "なるほど！　[一発逆転/いっぱつぎゃくてん]の[大/だい]チャンスってわけっすね！\nそんなことまで[知/し]ってるなんて　さすが[先輩/せんぱい]っす！",
-    "french": "Je vois ! Une grosse chance de renverser la situation !\nVous savez même ça, senpai, trop fort !",
+    "french": "Je vois ! Une grosse chance de renverser\nla situation ! Vous savez même ça, senpai, trop fort !",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "[先輩/せんぱい]！　[土俵際/どひょうぎわ]のせめぎあいって　[見/み]ものっすよね！\nどっちに[軍配/ぐんばい]が[上/あ]がるのか　[目/め]が[離/はな]せないっす！",
-    "french": "Senpai ! Les luttes au bord du dohyo, c'est un sacré spectacle !\nOn ne peut pas quitter des yeux qui va l'emporter !",
+    "french": "Senpai ! Les luttes au bord du dohyo, quel spectacle !\nImpossible de lâcher des yeux le combat !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "ああ　[妖怪大相撲/ようかいおおずもう]の[醍醐味/だいごみ]のひとつだよな。",
-    "french": "Oui, c'est l'un des grands plaisirs des Tournois Sumo Yo-kai.",
+    "french": "Oui, c'est l'un des grands plaisirs\ndes Tournois Sumo Yo-kai.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[土俵際/どひょうぎわ]まで　[追/お]い[詰/つ]められた[相手/あいて]は\n[落/お]とされまいと　[全身/ぜんしん]に[力/ちから]を[込/こ]める…。",
-    "french": "L'adversaire acculé au bord du dohyo\nmet toute sa force pour ne pas tomber…",
+    "french": "L'adversaire acculé au bord du dohyo\nmet toute sa force pour ne pas tomber...",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "エンマ[様/さま]も[粋/いき]なことをしてくれる…。\nここまで[大々的/だいだいてき]に『[妖怪大相撲/ようかいおおずもう]』を[開催/かいさい]しようとは！",
-    "french": "Sire Enma a eu une idée élégante…\nOrganiser des « Tournois Sumo Yo-kai » d'une telle ampleur !",
+    "french": "Sire Enma a eu une idée élégante... Organiser\ndes « Tournois Sumo Yo-kai » d'une telle ampleur !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[先々代/せんせんだい]の[大王様/だいおうさま]も\nきっと　よろこばれているに[違/ちが]いない…。",
-    "french": "Le grand roi d'avant le précédent\ndoit sûrement s'en réjouir…",
+    "french": "Le grand roi d'avant le précédent\ndoit sûrement s'en réjouir...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[大横綱/だいよこづな]『[雷電龍/らいでんりゅう]』の[取組/とりくみ]。\nしかと　この[眼/まなこ]に[焼/や]き[付/つ]けておかなければ…！",
-    "french": "Le combat du grand champion « Bossumo ».\nJe dois le graver dans mes yeux… !",
+    "french": "Le combat du grand champion « Bossumo ».\nJe dois le graver dans mes yeux... !",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "きっと[激/はげ]しい[鍛錬/たんれん]を[積/つ]んできたのだろう…。\n[俺/おれ]も　[負/ま]けては　いられないな！",
-    "french": "Vous avez dû vous entraîner durement…\nMoi non plus, je ne vais pas me laisser distancer !",
+    "french": "Vous avez dû vous entraîner durement...\nMoi non plus, je ne vais pas me laisser distancer !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[勝/か]っても[敗/ま]けても　[得/え]られた『どすこいパワー』は\n[等/ひと]しく　[妖魔界/ようまかい]を[立/た]て[直/なお]すのに　[役立/やくだ]てられる。",
-    "french": "Qu'on gagne ou qu'on perde, la « puissance DoSKOI » récoltée\nsert à parts égales à reconstruire le monde des Yo-kai.",
+    "french": "Gagné ou perdu, la « puissance DoSKOI » récoltée\nsert à reconstruire le monde des Yo-kai.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "どうした？　[取組/とりくみ]で[上手/うま]く[戦/たたか]えぬのか？\nいつものバトルとは　[勝手/かって]が[異/こと]なるからな…。",
-    "french": "Qu'y a-t-il ? Tu n'arrives pas à bien te battre ?\nCe n'est pas comme les combats habituels…",
+    "french": "Qu'y a-t-il ? Tu n'arrives pas à bien te battre ?\nCe n'est pas comme les combats habituels...",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "よもや　あのエンマ[様/さま]を　[倒/たお]してしまうとはな！\nお[主/ぬし]たちこそ　[真/まこと]の[力士/りきし]よ！！",
-    "french": "Vaincre sire Enma… !\nC'est vous, les vrais lutteurs !!",
+    "french": "Vaincre sire Enma... !\nC'est vous, les vrais lutteurs !!",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "[雷電龍/らいでんりゅう]を[倒/たお]したようだが\n[妖怪大相撲/ようかいおおずもう]は　まだまだこれからよ！",
-    "french": "Vous avez vaincu Bossumo,\nmais les Tournois Sumo Yo-kai ne font que commencer !",
+    "french": "Vous avez vaincu Bossumo, mais les Tournois\nSumo Yo-kai ne font que commencer !",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "『[妖怪大相撲/ようかいおおずもう]』による　[妖魔界/ようまかい]の[立/た]て[直/なお]しとは…\nさすがはエンマ[様/さま]！　おいどんは　[感動/かんどう]したでごわす！",
-    "french": "Reconstruire le monde des Yo-kai grâce aux « Tournois Sumo Yo-kai »…\nC'est bien sire Enma ! J'en suis tout ému !",
+    "french": "Reconstruire le monde grâce au sumo Yo-kai...\nC'est bien sire Enma ! J'en suis tout ému !",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "[大王/だいおう]の[座/ざ]を　[退/しりぞ]いたとはいえ　やはり[妖魔界/ようまかい]のことを\n[親身/しんみ]に[考/かんが]えているのでごわすなぁ…。",
-    "french": "Même après avoir quitté le trône,\nil pense toujours sincèrement au monde des Yo-kai…",
+    "french": "Même après avoir quitté le trône,\nil pense toujours sincèrement au monde des Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "エンマ[様/さま]ご[自身/じしん]のアークを　チラつかせるとは…\n[相変/あいか]わらず　[豪快/ごうかい]なお[方/かた]でごわすなぁ！",
-    "french": "Faire miroiter son propre Sésame…\nIl est toujours aussi audacieux !",
+    "french": "Faire miroiter son propre Sésame...\nIl est toujours aussi audacieux !",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "かつて[妖怪大相撲界/ようかいおおずもうかい]に[君臨/くんりん]した　[伝説/でんせつ]の[大横綱/だいよこづな]が\nまさか　[帰/かえ]ってくるとは[思/おも]わなかったでごわす。",
-    "french": "Le grand champion légendaire qui régnait autrefois sur les Tournois Sumo Yo-kai…\nje n'aurais jamais cru qu'il reviendrait.",
+    "french": "Le champion légendaire des Tournois Sumo d'antan...\nje n'aurais jamais cru qu'il reviendrait.",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "それもこれも　お[主/ぬし]たち　[妖怪探偵団/ようかいたんていだん]が\n[雷電龍/らいでんりゅう]の[心/こころ]に　[火/ひ]をつけてくれたおかげ…。",
-    "french": "Tout ça, c'est grâce à vous, les détectives Yo-kai,\nqui avez rallumé la flamme dans le cœur de Bossumo…",
+    "french": "Tout ça, c'est grâce à vous, les détectives Yo-kai,\nqui avez rallumé la flamme dans le cœur de Bossumo...",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "おいどんは　[感動/かんどう]して[感動/かんどう]して…\n[思/おも]わず　[目頭/めがしら]が　[熱/あつ]くなったでごわすよぉ…！",
-    "french": "J'en suis tellement ému…\nque j'en ai les larmes aux yeux… !",
+    "french": "J'en suis tellement ému...\nque j'en ai les larmes aux yeux... !",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "グエッヘッヘッヘ…。\nお[前/まえ]らは　[無理/むり]して[出場/しゅつじょう]することないんだぜぇ。",
-    "french": "Gnehehe…\nVous n'êtes pas obligés de participer, vous.",
+    "french": "Gnehehe...\nVous n'êtes pas obligés de participer, vous.",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "アークを[手/て]に[入/い]れれば　エンマ[様/さま]をコキ[使/つか]い[放題/ほうだい]か…。\nグエッヘッヘ…　[悪/わる]いこと[考/かんが]えちまうなぁ。",
-    "french": "Avec le Sésame, on pourrait faire trimer sire Enma autant qu'on veut…\nGnehehe… J'ai de mauvaises pensées.",
+    "french": "Avec le Sésame, on ferait trimer sire Enma à volonté...\nGnehehe... J'ai de mauvaises pensées.",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "へッ！　[雷電龍/らいでんりゅう]ねぇ…。",
-    "french": "Hé ! Bossumo, hein…",
+    "french": "Hé ! Bossumo, hein...",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "いかにもな[強者/つわもの]が\n[当/あ]たり[前/まえ]に[勝/か]つのも[悪/わる]くはないのだがなぁ…。",
-    "french": "Que les costauds gagnent comme prévu,\nce n'est pas mal, mais…",
+    "french": "Que les costauds gagnent comme prévu,\nce n'est pas mal, mais...",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "よもや　あのような[小/ちい]さき[少女/しょうじょ]が　[勝/か]ちあがるとは…。\nいやー[痛快/つうかい]！　これでこそ[妖怪大相撲/ようかいおおずもう]よ！",
-    "french": "Qu'une si petite fille gagne ainsi…\nQuel plaisir ! Voilà les Tournois Sumo Yo-kai !",
+    "french": "Qu'une si petite fille gagne ainsi...\nQuel plaisir ! Voilà les Tournois Sumo Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "<NAME_FUMI_8888>[殿/どの]。\n[大関/おおぜき]への[昇進/しょうしん]　[心/こころ]から[祝福/しゅくふく]いたす！　[実/じつ]にめでたい！",
-    "french": "Dame <NAME_FUMI_8888>.\nJe vous félicite de tout cœur pour votre promotion au rang d'ōzeki !",
+    "french": "Dame <NAME_FUMI_8888>. Je vous félicite de tout cœur\npour votre promotion au rang d'ôzeki !",
     "review": "manual",
     "locations": [
       [
@@ -1013,7 +1013,7 @@
   },
   {
     "source": "しかし　ひとつ[悩/なや]みがあってな…\n[応援団/おうえんだん]をもっと[大/おお]きくしたいのだが…。",
-    "french": "Mais j'ai un souci…\nJe voudrais agrandir le club de supporters…",
+    "french": "Mais j'ai un souci...\nJe voudrais agrandir le club de supporters...",
     "review": "manual",
     "locations": [
       [
@@ -1068,7 +1068,7 @@
   },
   {
     "source": "[土俵/どひょう]の[中/なか]の[勇/いさ]ましいお[姿/すがた]は\nこの[目/め]に　[焼/や]きついております…！",
-    "french": "Votre allure vaillante sur le dohyo\nest gravée dans mes yeux… !",
+    "french": "Votre allure vaillante sur le dohyo\nest gravée dans mes yeux... !",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "[戦/たたか]う[姿/すがた]は　[武将/ぶしょう]のように[雄々/おお]しくも\n[勝/か]ったときの[笑顔/えがお]は　まるで[桜/さくら]のように[美/うつく]しい…。",
-    "french": "Au combat, vaillante comme un général,\net au moment de la victoire, un sourire beau comme un cerisier…",
+    "french": "Au combat, vaillante comme un général, et au moment\nde la victoire, un sourire beau comme un cerisier...",
     "review": "manual",
     "locations": [
       [
@@ -1156,7 +1156,7 @@
   },
   {
     "source": "あの<NAME_FUMI_8888>って[女/おんな]の[子/こ]\nすげぇ[活躍/かつやく]だな…。",
-    "french": "Cette fille, <NAME_FUMI_8888>,\nelle assure grave…",
+    "french": "Cette fille, <NAME_FUMI_8888>,\nelle assure grave...",
     "review": "manual",
     "locations": [
       [
@@ -1167,7 +1167,7 @@
   },
   {
     "source": "…つ　[次/つぎ]の[取組/とりくみ]も　がが　がんばれよ！\n[応援/おうえん]してっからよ！",
-    "french": "… P… pour le prochain combat, b-b-bonne chance !\nJe l'encourage !",
+    "french": "... P... pour le prochain combat, b-b-bonne chance !\nJe l'encourage !",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "ここまで[魅/み]せられちゃ　[黙/だま]っていられねぇな！\nこりゃ[本腰/ほんごし][入/い]れて[応援/おうえん]しねぇと！",
-    "french": "Après un spectacle pareil, je peux pas rester sans rien faire !\nFaut que je l'encourage sérieusement !",
+    "french": "Après un spectacle pareil, je peux pas rester sans\nrien faire ! Faut que je l'encourage sérieusement !",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "も　もう[大関/おおぜき]かよ…　すげーな。 \nけど 　[気/き]ぃ[抜/ぬ]くとアブねぇぞ。",
-    "french": "D… déjà ōzeki ? Trop fort.\nMais si elle se relâche, c'est dangereux.",
+    "french": "D... déjà ôzeki ? Trop fort.\nMais si elle se relâche, c'est dangereux.",
     "review": "manual",
     "locations": [
       [
@@ -1211,7 +1211,7 @@
   },
   {
     "source": "なんかよぉ　[応援団/おうえんだん]の[勧誘/かんゆう]がうまくいかねぇんだよ…。\nこれって　やっぱアレなんじゃねぇかなぁ。",
-    "french": "Le recrutement du club de supporters marche pas…\nC'est peut-être à cause de ça…",
+    "french": "Le recrutement du club de supporters marche pas...\nC'est peut-être à cause de ça...",
     "review": "manual",
     "locations": [
       [
@@ -1222,7 +1222,7 @@
   },
   {
     "source": "[油断/ゆだん]が　ケガに[繋/つな]がるっつーからな。\nお　[落/お]ち[着/つ]いてだな…　つ　[次/つぎ]もがんばれよっ。",
-    "french": "Il paraît que le relâchement mène aux blessures.\nR… reste calme… et b-bonne chance pour la suite.",
+    "french": "Il paraît que le relâchement mène aux blessures.\nR... reste calme... et b-bonne chance pour la suite.",
     "review": "manual",
     "locations": [
       [
@@ -1233,7 +1233,7 @@
   },
   {
     "source": "[俺/おれ]らの[顔/かお]だよ。　まあ[将軍/しょうぐん]に[番長/ばんちょう]だもんなぁ…。\nやっぱ　おっかねぇのかなぁ…　ハァ…。",
-    "french": "Nos têtes. Bah, un général et un chef de bande…\nOn doit faire peur… Pfff…",
+    "french": "Nos têtes. Bah, un général et un chef de bande...\nOn doit faire peur... Pfff...",
     "review": "manual",
     "locations": [
       [
@@ -1244,7 +1244,7 @@
   },
   {
     "source": "え～っと　あのよぅ…\nまぁ　その　なんつーか…",
-    "french": "Euh… dis donc…\nBah… comment dire…",
+    "french": "Euh... dis donc...\nBah... comment dire...",
     "review": "manual",
     "locations": [
       [
@@ -1266,7 +1266,7 @@
   },
   {
     "source": "そ　そこそこ　がんばったんじゃねぇか？\n[横綱/よこづな]になっちまうなんてよ！",
-    "french": "E… elle s'est pas mal débrouillée, non ?\nDevenir yokozuna, quand même !",
+    "french": "E... elle s'est pas mal débrouillée, non ?\nDevenir yokozuna, quand même !",
     "review": "manual",
     "locations": [
       [
@@ -1277,7 +1277,7 @@
   },
   {
     "source": "そういや[聞/き]いたぜ！　フクロウって[妖怪/ようかい]を[助/たす]けるために\nあのカイラ[様/さま]に　[直談判/じかだんぱん]までしたそうじゃねぇか！",
-    "french": "Au fait, j'ai appris ! Pour sauver un Yo-kai appelé Owl,\nelle est même allée négocier directement avec dame Ananta !",
+    "french": "Au fait ! Pour sauver un Yo-kai appelé Owl,\nelle a négocié directement avec dame Ananta !",
     "review": "manual",
     "locations": [
       [
@@ -1288,7 +1288,7 @@
   },
   {
     "source": "かっこよかったぜ　<NAME_FUMI_8888>ちゃん…。",
-    "french": "T'étais trop classe, <NAME_FUMI_8888>…",
+    "french": "T'étais trop classe, <NAME_FUMI_8888>...",
     "review": "manual",
     "locations": [
       [
@@ -1332,7 +1332,7 @@
   },
   {
     "source": "ひさしぶりに[開催/かいさい]されるんだって！\n[盛/も]り[上/あ]がるといいねっ♪",
-    "french": "Il paraît que c'est la première édition depuis longtemps !\nJ'espère que ce sera animé ♪",
+    "french": "Il paraît que c'est la première édition depuis\nlongtemps ! J'espère que ce sera animé ♪",
     "review": "manual",
     "locations": [
       [
@@ -1365,7 +1365,7 @@
   },
   {
     "source": "え！？　もう[十両/じゅうりょう]っていうのになったの？\nそれって　すごいことなんじゃない？",
-    "french": "Quoi ?! Tu es déjà jūryō ?\nC'est génial, ça, non ?",
+    "french": "Quoi ?! Tu es déjà jûryô ?\nC'est génial, ça, non ?",
     "review": "manual",
     "locations": [
       [
@@ -1387,7 +1387,7 @@
   },
   {
     "source": "さすが　[伝説/でんせつ]のウォッチ[使/つか]い！\nあ～…[早/はや]くお[父/とう]さんたちにも　[教/おし]えてあげたいっ！",
-    "french": "C'est bien le Maître légendaire de la Yo-kai Watch !\nAh… j'ai hâte de le dire à papa et maman !",
+    "french": "C'est bien le Maître légendaire de la Yo-kai Watch !\nAh... j'ai hâte de le dire à papa et maman !",
     "review": "manual",
     "locations": [
       [
@@ -1398,7 +1398,7 @@
   },
   {
     "source": "うふふっ　[自分/じぶん]のコトじゃないのに\nこんなにうれしいなんて…なんだか[不思議/ふしぎ]な[気分/きぶん]。",
-    "french": "Hi hi, ce n'est pas moi,\net pourtant ça me rend si heureuse… c'est bizarre.",
+    "french": "Hi hi, ce n'est pas moi,\net pourtant ça me rend si heureuse... c'est bizarre.",
     "review": "manual",
     "locations": [
       [
@@ -1409,7 +1409,7 @@
   },
   {
     "source": "<NAME_KETA_8888>くん　[大関/おおぜき]になったんだよね？\nわぁ～！　おめでとう！！",
-    "french": "<NAME_KETA_8888>, tu es devenu ōzeki ?\nOuah ! Félicitations !!",
+    "french": "<NAME_KETA_8888>, tu es devenu ôzeki ?\nOuah ! Félicitations !!",
     "review": "manual",
     "locations": [
       [
@@ -1420,7 +1420,7 @@
   },
   {
     "source": "[大関/おおぜき]か～。　<NAME_KETA_8888>くんすごいなぁ。",
-    "french": "Ōzeki… <NAME_KETA_8888>, tu es génial.",
+    "french": "Ôzeki... <NAME_KETA_8888>, tu es génial.",
     "review": "manual",
     "locations": [
       [
@@ -1442,7 +1442,7 @@
   },
   {
     "source": "だって　[応援/おうえん]してるみんなの[心/こころ]が\n[明/あか]るく[晴/は]れ[渡/わた]っていくのが[分/わ]かるんだもの！",
-    "french": "Parce que je voyais le cœur de tous ceux qui t'encouragent\ns'illuminer !",
+    "french": "Parce que je voyais le cœur de tous\nceux qui t'encouragent s'illuminer !",
     "review": "manual",
     "locations": [
       [
@@ -1475,7 +1475,7 @@
   },
   {
     "source": "<NAME_KETA_8888>くんも[晴/は]れて[横綱/よこづな]か～。\nすごすぎて　なんだか[実感/じっかん]がわかないなぁ…ふふっ。",
-    "french": "<NAME_KETA_8888> est enfin yokozuna…\nC'est tellement fou que je n'y crois pas encore… hi hi.",
+    "french": "<NAME_KETA_8888> est enfin yokozuna...\nC'est tellement fou que je n'y crois pas encore... hi hi.",
     "review": "manual",
     "locations": [
       [
@@ -1508,7 +1508,7 @@
   },
   {
     "source": "だから　おめでとうだけじゃなくて…ありがとう！\n[私/わたし]はずっと　<NAME_KETA_8888>くんのファンだよ！",
-    "french": "Alors, pas seulement félicitations… merci !\nJe serai toujours ta fan, <NAME_KETA_8888> !",
+    "french": "Alors, pas seulement félicitations... merci !\nJe serai toujours ta fan, <NAME_KETA_8888> !",
     "review": "manual",
     "locations": [
       [
@@ -1530,7 +1530,7 @@
   },
   {
     "source": "いつもはクールで　スラっとしていて…\nでも　たまに[見/み]せる[笑顔/えがお]がステキな[方/かた]がいいです。",
-    "french": "Quelqu'un de toujours cool, élancé…\nmais qui sourit parfois avec charme.",
+    "french": "Quelqu'un de toujours cool, élancé...\nmais qui sourit parfois avec charme.",
     "review": "manual",
     "locations": [
       [
@@ -1541,7 +1541,7 @@
   },
   {
     "source": "あっ！　<NAME_TOUMA_888>さん！\nすごいですね！　こんなに[早/はや]く[十両/じゅうりょう]になるなんて！",
-    "french": "Ah ! <NAME_TOUMA_888> !\nIncroyable ! Devenir jūryō aussi vite !",
+    "french": "Ah ! <NAME_TOUMA_888> !\nIncroyable ! Devenir jûryô aussi vite !",
     "review": "manual",
     "locations": [
       [
@@ -1563,7 +1563,7 @@
   },
   {
     "source": "[興奮/こうふん]のあまり　[前/まえ]で[見/み]ていたお[客/きゃく]さんの[頭/あたま]を\n[思/おも]わず　パックン…といってしまうところでした！",
-    "french": "J'étais si excitée que j'ai failli croquer\nla tête du spectateur devant moi… !",
+    "french": "J'étais si excitée que j'ai failli croquer\nla tête du spectateur devant moi... !",
     "review": "manual",
     "locations": [
       [
@@ -1585,7 +1585,7 @@
   },
   {
     "source": "[大関/おおぜき]なんてすごいです！　<NAME_TOUMA_888>さん！\nステキすぎて　[悪/わる]い[虫/むし]がよってこないか[心配/しんぱい]ですよ！",
-    "french": "Ōzeki, c'est incroyable ! <NAME_TOUMA_888> !\nIl est si charmant que j'ai peur que des parasites s'approchent !",
+    "french": "Ôzeki, c'est incroyable ! <NAME_TOUMA_888> ! Il est si charmant\nque j'ai peur que des parasites s'approchent !",
     "review": "manual",
     "locations": [
       [
@@ -1596,7 +1596,7 @@
   },
   {
     "source": "<NAME_TOUMA_888>さんも　ついに[大関/おおぜき]ですね！\nきっとファンクラブみんなの[応援/おうえん]が　[届/とど]いたんですよ！",
-    "french": "<NAME_TOUMA_888> est enfin ōzeki !\nLes encouragements de tout le fan-club ont dû lui parvenir !",
+    "french": "<NAME_TOUMA_888> est enfin ôzeki ! Les encouragements\nde tout le fan-club ont dû lui parvenir !",
     "review": "manual",
     "locations": [
       [
@@ -1673,7 +1673,7 @@
   },
   {
     "source": "[開幕/かいまく]のときから　[他/ほか]の[選手/せんしゅ]とは[輝/かがや]きが[違/ちが]いましたから！\nそう　まるで[新鮮/しんせん]なお[水/みず]のように！",
-    "french": "Depuis l'ouverture, il brillait plus que les autres lutteurs !\nOui, comme de l'eau fraîche !",
+    "french": "Depuis l'ouverture, il brillait plus que les autres\nlutteurs ! Oui, comme de l'eau fraîche !",
     "review": "manual",
     "locations": [
       [
@@ -1695,7 +1695,7 @@
   },
   {
     "source": "えへへ…　うれしいです♪\nもっともっと　[応援/おうえん]しなきゃですね！",
-    "french": "Hé hé… Je suis contente ♪\nIl faut encore plus l'encourager !",
+    "french": "Hé hé... Je suis contente ♪\nIl faut encore plus l'encourager !",
     "review": "manual",
     "locations": [
       [
@@ -1728,7 +1728,7 @@
   },
   {
     "source": "[物静/ものしず]かなんだけど　[本当/ほんとう]は[熱/あつ]い[思/おも]いを[秘/ひ]めてるような\nそんな[選手/せんしゅ]　いないかなぁ？",
-    "french": "Calme, mais qui cache une passion ardente…\nIl n'y aurait pas un lutteur comme ça ?",
+    "french": "Calme, mais qui cache une passion ardente...\nIl n'y aurait pas un lutteur comme ça ?",
     "review": "manual",
     "locations": [
       [
@@ -1750,7 +1750,7 @@
   },
   {
     "source": "ねぇ　[鬼/おに]の[力/ちから]をもつ[人間/にんげん]がいるって[本当/ほんとう]？\nしかもすごく[強/つよ]いんだって。　あなたのおともだち？",
-    "french": "Dis, c'est vrai qu'il y a un humain avec le pouvoir des oni ?\nEt qu'il est super fort ? C'est ton ami ?",
+    "french": "Dis, c'est vrai qu'il y a un humain avec le pouvoir\ndes oni ? Et qu'il est super fort ? C'est ton ami ?",
     "review": "manual",
     "locations": [
       [
@@ -1761,7 +1761,7 @@
   },
   {
     "source": "[取組中/とりくみちゅう]も　すごくクールだったし\nなんだか[気/き]になっちゃうなぁ…。",
-    "french": "Pendant le combat aussi, il était super cool…\nJe crois qu'il m'intrigue…",
+    "french": "Pendant le combat aussi, il était super cool...\nJe crois qu'il m'intrigue...",
     "review": "manual",
     "locations": [
       [
@@ -1772,7 +1772,7 @@
   },
   {
     "source": "あっ　<NAME_TOUMA_888>くん[聞/き]いたよ。\n[大関/おおぜき]になったんだってね。　おめでとう！",
-    "french": "Ah, <NAME_TOUMA_888>, j'ai appris.\nTu es devenu ōzeki. Félicitations !",
+    "french": "Ah, <NAME_TOUMA_888>, j'ai appris.\nTu es devenu ôzeki. Félicitations !",
     "review": "manual",
     "locations": [
       [
@@ -1805,7 +1805,7 @@
   },
   {
     "source": "[会報/かいほう]つくったり　グッズを[考/かんが]えたりしてると\n[彼/かれ]を[応援/おうえん]したい[気持/きも]ちが　もっと[強/つよ]くなるの。",
-    "french": "Faire le bulletin, imaginer des goodies…\nça me donne encore plus envie de l'encourager.",
+    "french": "Faire le bulletin, imaginer des goodies...\nça me donne encore plus envie de l'encourager.",
     "review": "manual",
     "locations": [
       [
@@ -1893,7 +1893,7 @@
   },
   {
     "source": "[妖怪力士/ようかいりきし]たちは　みな[百戦錬磨/ひゃくせんれんま]の[猛者/もさ]と[聞/き]く。\n[不安/ふあん]に[思/おも]うのも[当然/とうぜん]だろう…！",
-    "french": "Les lutteurs Yo-kai sont tous des guerriers aguerris, paraît-il.\nC'est normal d'être inquiet… !",
+    "french": "Les lutteurs Yo-kai sont tous des guerriers aguerris,\nparaît-il. C'est normal d'être inquiet... !",
     "review": "manual",
     "locations": [
       [
@@ -1904,7 +1904,7 @@
   },
   {
     "source": "だが　[安心/あんしん]したまえ！　[私/わたし]のスペッシャルで\nマァグナムな[応援/おうえん]が　キミたちを[勝利/しょうり]に[導/みちび]くだろう！",
-    "french": "Mais rassurez-vous ! Mes encouragements spéééciaux\net magnums vous mèneront à la victoire !",
+    "french": "Mais rassurez-vous ! Mes encouragements\nspéééciaux et magnums vous mèneront à la victoire !",
     "review": "manual",
     "locations": [
       [
@@ -1948,7 +1948,7 @@
   },
   {
     "source": "[新/あら]たな[伝説/でんせつ]が[誕生/たんじょう]した[瞬間/しゅんかん]に　[立/た]ち[会/あ]えて\n[私/わたし]は[今/いま]　モーレツに[感動/かんどう]しているぞ！",
-    "french": "Assister à la naissance d'une nouvelle légende…\nJe suis furieusement ému !",
+    "french": "Assister à la naissance d'une nouvelle légende...\nJe suis furieusement ému !",
     "review": "manual",
     "locations": [
       [
@@ -1959,7 +1959,7 @@
   },
   {
     "source": "お[礼/れい]に　[究極/きゅうきょく]のラーメンを[振舞/ふるま]ってあげよう！\nまずは[私/わたし]の[完璧/かんぺき]な[肉体/にくたい]で　[出汁/だし]を[取/と]ってだな……。",
-    "french": "Pour vous remercier, je vous sers des ramen ultimes !\nD'abord, je fais le bouillon avec mon corps parfait…",
+    "french": "Pour vous remercier, je vous sers des ramen ultimes !\nD'abord, je fais le bouillon avec mon corps parfait...",
     "review": "manual",
     "locations": [
       [
@@ -1992,7 +1992,7 @@
   },
   {
     "source": "エンマ[様/さま]のアークがもらえたら…\nでも[呼/よ]び[出/だ]すの　[恐/おそ]れ[多/おお]くて　ムーリー！",
-    "french": "Si je pouvais avoir le Sésame de sire Enma…\nMais l'invoquer, c'est trop intimidant, impossiiible !",
+    "french": "Si je pouvais avoir le Sésame de sire Enma...\nMais l'invoquer, c'est trop intimidant, impossiiible !",
     "review": "manual",
     "locations": [
       [
@@ -2003,7 +2003,7 @@
   },
   {
     "source": "[伝説/でんせつ]の[大横綱/だいよこづな]…　オレもいつかあんな[風/ふう]に…。\nいやでもやっぱ　ムーリー！",
-    "french": "Le grand champion légendaire… Moi aussi, un jour…\nNon, quand même, impossiiible !",
+    "french": "Le grand champion légendaire... Moi aussi, un jour...\nNon, quand même, impossiiible !",
     "review": "manual",
     "locations": [
       [
@@ -2014,7 +2014,7 @@
   },
   {
     "source": "もう[帰/かえ]らなきゃいけないけど\n[妖怪大相撲/ようかいおおずもう]が　おもしろすぎて　ムーリー！",
-    "french": "Je dois déjà rentrer,\nmais les Tournois Sumo sont trop géniaux, impossiiible !",
+    "french": "Je dois déjà rentrer, mais les Tournois\nSumo sont trop géniaux, impossiiible !",
     "review": "manual",
     "locations": [
       [
@@ -2025,7 +2025,7 @@
   },
   {
     "source": "ようこそ　おいでくださいました！\n[正面/しょうめん]に[見/み]えますのが　[妖魔界/ようまかい]が[誇/ほこ]る　[歴史的/れきしてき]な[建造物/けんぞうぶつ]！",
-    "french": "Soyez les bienvenus !\nDevant vous, le bâtiment historique dont s'enorgueillit le monde des Yo-kai !",
+    "french": "Soyez les bienvenus ! Devant vous, le bâtiment\nhistorique dont s'enorgueillit le monde des Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -2036,7 +2036,7 @@
   },
   {
     "source": "[荒/あ]れ[狂/くる]う[猛者/もさ]たちの[力/ちから]の[祭典/さいてん]　[妖怪大相撲/ようかいおおずもう]の[舞台/ぶたい]となる\nその[名/な]も　『[妖獄国技館/ようごくこくぎかん]』でございます！",
-    "french": "La scène des Tournois Sumo Yo-kai, la fête de la force de guerriers déchaînés :\nle « stade des Tournois Sumo » !",
+    "french": "La scène du sumo Yo-kai, fête des guerriers\ndéchaînés : le « stade des Tournois Sumo » !",
     "review": "manual",
     "locations": [
       [
@@ -2080,7 +2080,7 @@
   },
   {
     "source": "[伝説/でんせつ]の[大横綱/だいよこづな]『[雷電龍/らいでんりゅう]』の[登場/とうじょう]により\nたいへんな　[盛/も]り[上/あ]がりを[見/み]せております！",
-    "french": "Avec l'arrivée du grand champion légendaire « Bossumo »,\nl'ambiance est incroyable !",
+    "french": "Avec l'arrivée du grand champion légendaire\n« Bossumo », l'ambiance est incroyable !",
     "review": "manual",
     "locations": [
       [
@@ -2091,7 +2091,7 @@
   },
   {
     "source": "[妖獄国技館/ようごくこくぎかん]へ　ようこそ！\n[妖怪大相撲/ようかいおおずもう]の[本場所/ほんばしょ]は　[随時/ずいじ]　[開催/かいさい]しております！",
-    "french": "Bienvenue au stade des Tournois Sumo !\nLes tournois des Tournois Sumo Yo-kai ont lieu à tout moment !",
+    "french": "Bienvenue au stade des Tournois Sumo ! Les tournois\ndes Tournois Sumo Yo-kai ont lieu à tout moment !",
     "review": "manual",
     "locations": [
       [
@@ -2102,7 +2102,7 @@
   },
   {
     "source": "さらなる[高/たか]みを[目指/めざ]し　[奮闘/ふんとう]する[力士/りきし]たち！\n[大/だい][迫力/はくりょく]の[取組/とりくみ]を　ゼヒゼヒご[覧/らん]ください～！",
-    "french": "Des lutteurs qui se battent pour aller toujours plus haut !\nVenez voir ces combats spectaculaires !",
+    "french": "Des lutteurs qui se battent pour aller toujours plus\nhaut ! Venez voir ces combats spectaculaires !",
     "review": "manual",
     "locations": [
       [
@@ -2135,7 +2135,7 @@
   },
   {
     "source": "アイテムがご[入用/いりよう]のお[客様/きゃくさま]は　[向/む]かって[右側/みぎがわ]の[窓口/まどぐち]\nホノボーノさんから　お[買/か]い[求/もと]めくださ～い。",
-    "french": "Les clients qui ont besoin d'objets peuvent les acheter\nau guichet de droite, chez Jojojoyeux.",
+    "french": "Les clients qui ont besoin d'objets peuvent\nles acheter au guichet de droite, chez Jojojoyeux.",
     "review": "manual",
     "locations": [
       [
@@ -2157,7 +2157,7 @@
   },
   {
     "source": "うっは～～！！\nここが　ウワサの『[妖獄国技館/ようごくこくぎかん]』ですか！？",
-    "french": "Ouaaah !!\nC'est donc ça, le fameux « stade des Tournois Sumo » ?!",
+    "french": "Ouaaah !! C'est donc ça,\nle fameux « stade des Tournois Sumo » ?!",
     "review": "manual",
     "locations": [
       [
@@ -2190,7 +2190,7 @@
   },
   {
     "source": "ちわっち！　[来/き]ちゃいました！\n[聞/き]きましたよ！　[妖怪大相撲/ようかいおおずもう]に[出場/しゅつじょう]するんですよね！？",
-    "french": "Coucou ! On est venus !\nJ'ai appris ! Vous participez aux Tournois Sumo Yo-kai, c'est ça ?!",
+    "french": "Coucou ! On est venus ! J'ai appris !\nVous participez aux Tournois Sumo Yo-kai, c'est ça ?!",
     "review": "manual",
     "locations": [
       [
@@ -2212,7 +2212,7 @@
   },
   {
     "source": "しかーし！　ワタシたちは　[宇宙神/うちゅうしん]スモーラの[導/みちび]きで\nこの[決戦/けっせん]のステージへ　たどり[着/つ]いたのであった～！！",
-    "french": "Maaais ! Guidés par Sumora, la déesse cosmique,\nnous sommes arrivés sur la scène de la bataille finale !!",
+    "french": "Maaais ! Guidés par Sumora, la déesse cosmique, nous\nsommes arrivés sur la scène de la bataille finale !!",
     "review": "manual",
     "locations": [
       [
@@ -2234,7 +2234,7 @@
   },
   {
     "source": "こんなに[胸/むね]が[高鳴/たかな]るイベントだったとはっ！\n[妖怪大相撲/ようかいおおずもう]　[恐/おそ]るべし！",
-    "french": "Je ne savais pas que c'était un événement aussi palpitant !\nLes Tournois Sumo Yo-kai, c'est redoutable !",
+    "french": "Je ne savais pas que c'était si palpitant !\nLes Tournois Sumo Yo-kai, c'est redoutable !",
     "review": "manual",
     "locations": [
       [
@@ -2245,7 +2245,7 @@
   },
   {
     "source": "[未知/みち]の[妖怪/ようかい]の　エキセントリックな[相撲合戦/すもうかっせん]…。\nうほ～～！　たまりませんなぁ～！",
-    "french": "Des combats de sumo excentriques entre Yo-kai inconnus…\nOuhaaa ! C'est irrésistible !",
+    "french": "Des combats de sumo excentriques entre\nYo-kai inconnus... Ouhaaa ! C'est irrésistible !",
     "review": "manual",
     "locations": [
       [
@@ -2256,7 +2256,7 @@
   },
   {
     "source": "[決/き]めた！　ワタシ　[妖怪大相撲/ようかいおおずもう]に[出/で]る！　そして…\n<NAME_KETA_8888>さんたちと[雌雄/しゆう]を[決/けっ]するのだ！",
-    "french": "C'est décidé ! Je participe aux Tournois Sumo Yo-kai ! Et…\nje vais affronter <NAME_KETA_8888> et les autres !",
+    "french": "C'est décidé ! Je participe aux Tournois Sumo Yo-kai !\nEt... je vais affronter <NAME_KETA_8888> et les autres !",
     "review": "manual",
     "locations": [
       [
@@ -2278,7 +2278,7 @@
   },
   {
     "source": "よぉぉ～し…！　こうなったらさっそく\n[相撲/すもう]マンガを[一通/ひととお]り[読/よ]みまくって　[予習/よしゅう]しないとっ！！",
-    "french": "Bon… ! Puisque c'est comme ça, je vais lire\ntous les mangas de sumo pour réviser !!",
+    "french": "Bon... ! Puisque c'est comme ça, je vais lire\ntous les mangas de sumo pour réviser !!",
     "review": "manual",
     "locations": [
       [
@@ -2322,7 +2322,7 @@
   },
   {
     "source": "イナホは　ああ[言/い]ってるけど……\n[本当/ほんとう]は　[特/とく]に[何/なん]の[苦労/くろう]もなく　たどり[着/つ]いたダニ。",
-    "french": "Ariane raconte ça……\nmais en vrai, on est arrivés sans la moindre difficulté.",
+    "french": "Ariane raconte ça...\nmais en vrai, on est arrivés sans la moindre difficulté.",
     "review": "manual",
     "locations": [
       [
@@ -2344,7 +2344,7 @@
   },
   {
     "source": "[楽/たの]しみ[方/かた]が[不純/ふじゅん]ダニ…。\nもっと[普通/ふつう]に[見/み]られないダニ？",
-    "french": "Sa façon de s'amuser n'est pas très pure…\nTu peux pas regarder normalement ?",
+    "french": "Sa façon de s'amuser n'est pas très pure...\nTu peux pas regarder normalement ?",
     "review": "manual",
     "locations": [
       [
@@ -2355,7 +2355,7 @@
   },
   {
     "source": "またまた　[何/なに][言/い]ってるダニ…。\nそもそも　イナホは[何/なに]か[忘/わす]れてないダニ？",
-    "french": "Qu'est-ce que tu racontes encore…\nTu n'as pas oublié quelque chose, Ariane ?",
+    "french": "Qu'est-ce que tu racontes encore...\nTu n'as pas oublié quelque chose, Ariane ?",
     "review": "manual",
     "locations": [
       [
@@ -2366,7 +2366,7 @@
   },
   {
     "source": "ミーたちの[場合/ばあい]　まず[妖怪/ようかい]ウォッチをさがすところから\n[始/はじ]めなきゃいけないダニ…。",
-    "french": "Nous, d'abord, il faut commencer\npar chercher la Yo-kai Watch…",
+    "french": "Nous, d'abord, il faut commencer\npar chercher la Yo-kai Watch...",
     "review": "manual",
     "locations": [
       [
@@ -2377,7 +2377,7 @@
   },
   {
     "source": "[妖獄国技館/ようごくこくぎかん]にも　ワカメ[音頭/おんど]を[広/ひろ]めにきたぜ！\nお[前/まえ]も　いっしょに[踊/おど]ろうぜ！",
-    "french": "Je suis venu répandre la danse des algues au stade des Tournois Sumo !\nDanse avec nous !",
+    "french": "Je suis venu répandre la danse des algues\nau stade des Tournois Sumo ! Danse avec nous !",
     "review": "manual",
     "locations": [
       [
@@ -2432,7 +2432,7 @@
   },
   {
     "source": "そんな[妖怪探偵団/ようかいたんていだん]のために　ボクたちも\n[心/こころ]を[込/こ]めて　ワカメ[音頭/おんど]を[踊/おど]りまくるぜ～！！",
-    "french": "Pour les détectives Yo-kai, nous aussi,\non va danser la danse des algues de tout notre cœur !!",
+    "french": "Pour les détectives Yo-kai, nous aussi, on va\ndanser la danse des algues de tout notre cœur !!",
     "review": "manual",
     "locations": [
       [
@@ -2454,7 +2454,7 @@
   },
   {
     "source": "……あ！　もう[踊/おど]ってました。",
-    "french": "…… Ah ! Je dansais déjà.",
+    "french": "... Ah ! Je dansais déjà.",
     "review": "manual",
     "locations": [
       [
@@ -2476,7 +2476,7 @@
   },
   {
     "source": "[雷電龍/らいでんりゅう]…　はじめて[見/み]ましたが　すごい[迫力/はくりょく]ですね！\n[一体/いったい]どんな[取組/とりくみ]を[見/み]せてくれるのか　[楽/たの]しみです！！",
-    "french": "Bossumo… C'est la première fois que je le vois, quelle puissance !\nQuel combat va-t-il nous offrir ? J'ai hâte !!",
+    "french": "Bossumo... Je le vois pour la première fois, quelle\npuissance ! Quel combat va-t-il offrir ? J'ai hâte !!",
     "review": "manual",
     "locations": [
       [
@@ -2564,7 +2564,7 @@
   },
   {
     "source": "さすが[伝説/でんせつ]の[大横綱/だいよこづな]ね。\nかもし[出/だ]すオーラが[違/ちが]うわ…。",
-    "french": "C'est bien le grand champion légendaire.\nSon aura n'a rien à voir…",
+    "french": "C'est bien le grand champion légendaire.\nSon aura n'a rien à voir...",
     "review": "manual",
     "locations": [
       [
@@ -2608,7 +2608,7 @@
   },
   {
     "source": "ひもじいのぉ～。\n[待/ま]ちくたびれて　はらが[減/へ]ったのう。",
-    "french": "J'ai faim…\nÀ force d'attendre, j'ai le ventre creux.",
+    "french": "J'ai faim...\nÀ force d'attendre, j'ai le ventre creux.",
     "review": "manual",
     "locations": [
       [
@@ -2619,7 +2619,7 @@
   },
   {
     "source": "あぁ…　ひもじいのぉ～…。",
-    "french": "Ah… j'ai faim…",
+    "french": "Ah... j'ai faim...",
     "review": "manual",
     "locations": [
       [
@@ -2630,7 +2630,7 @@
   },
   {
     "source": "[取組/とりくみ]を[見/み]るか　ごはんを[食/た]べるか\nどっちにするか[悩/なや]むのう…。",
-    "french": "Regarder les combats ou manger,\nj'hésite…",
+    "french": "Regarder les combats ou manger,\nj'hésite...",
     "review": "manual",
     "locations": [
       [
@@ -2641,7 +2641,7 @@
   },
   {
     "source": "[迫力/はくりょく]ある[取組/とりくみ]を　[何度/なんど]も[見/み]てたら\nおなかが[空/す]いてきたのぉ～。",
-    "french": "À force de regarder des combats spectaculaires,\nj'ai faim…",
+    "french": "À force de regarder des combats spectaculaires,\nj'ai faim...",
     "review": "manual",
     "locations": [
       [
@@ -2663,7 +2663,7 @@
   },
   {
     "source": "ついつい[応援/おうえん]に　[力/ちから]が[入/はい]ってしまうのう。\n[余計/よけい]にひもじぃのぉ～。",
-    "french": "Je me donne trop à fond dans les encouragements.\nJ'ai encore plus faim…",
+    "french": "Je me donne trop à fond dans les encouragements.\nJ'ai encore plus faim...",
     "review": "manual",
     "locations": [
       [
@@ -2674,7 +2674,7 @@
   },
   {
     "source": "[飯/めし]は[配/くば]ったりせんのかのう…？",
-    "french": "Ils ne distribuent pas de nourriture… ?",
+    "french": "Ils ne distribuent pas de nourriture... ?",
     "review": "manual",
     "locations": [
       [
@@ -2696,7 +2696,7 @@
   },
   {
     "source": "ババーン…？\n（[何/なに]を[食/た]べたって　すぐひもじいって[言/い]うんだろう？）",
-    "french": "Bababam… ?\n(Quoi que tu manges, tu vas dire que t'as faim, non ?)",
+    "french": "Bababam... ?\n(Quoi que tu manges, tu vas dire que t'as faim, non ?)",
     "review": "manual",
     "locations": [
       [
@@ -2707,7 +2707,7 @@
   },
   {
     "source": "ババァーン！\n（ムダなこと[言/い]ってないで　[早/はや]く[席/せき]に[戻/もど]るよ！）",
-    "french": "Bababaaam !\n(Arrête de dire des bêtises et retourne vite à ta place !)",
+    "french": "Bababaaam ! (Arrête de dire\ndes bêtises et retourne vite à ta place !)",
     "review": "manual",
     "locations": [
       [
@@ -2718,7 +2718,7 @@
   },
   {
     "source": "ババーン…。\n（あんたはいつでも　おなかが[減/へ]ってるだろうよ…）",
-    "french": "Bababam…\n(Toi, t'as toujours le ventre vide…)",
+    "french": "Bababam...\n(Toi, t'as toujours le ventre vide...)",
     "review": "manual",
     "locations": [
       [
@@ -2729,7 +2729,7 @@
   },
   {
     "source": "ババーン！\n（おかしなこと[言/い]ってないで　[早/はや]く[席/せき]に[戻/もど]るよ！）",
-    "french": "Bababam !\n(Arrête de dire des trucs bizarres et retourne vite à ta place !)",
+    "french": "Bababam ! (Arrête de dire des trucs\nbizarres et retourne vite à ta place !)",
     "review": "manual",
     "locations": [
       [
@@ -2740,7 +2740,7 @@
   },
   {
     "source": "ババァーン！\n（あんたってヤツは…　お[弁当/べんとう]はもうないよ！）",
-    "french": "Bababaaam !\n(Franchement, toi… il n'y a plus de bento !)",
+    "french": "Bababaaam !\n(Franchement, toi... il n'y a plus de bento !)",
     "review": "manual",
     "locations": [
       [
@@ -2762,7 +2762,7 @@
   },
   {
     "source": "たいへんな[事/こと]があって　[妖魔界/ようまかい]　[元気/げんき]ナイよ。",
-    "french": "Avec tout ce qui s'est passé, le monde des Yo-kai n'a pas le moral.",
+    "french": "Avec tout ce qui s'est passé,\nle monde des Yo-kai n'a pas le moral.",
     "review": "manual",
     "locations": [
       [
@@ -2773,7 +2773,7 @@
   },
   {
     "source": "でも　[妖怪大相撲/ようかいおおずもう]をやるって[聞/き]いて\nちょっと[元気/げんき]に…　なってナイよ！",
-    "french": "Mais en apprenant qu'il y aurait des Tournois Sumo Yo-kai,\nj'ai un peu retrouvé le moral… non, pas du tout !",
+    "french": "Mais en apprenant qu'il y aurait du sumo Yo-kai,\nj'ai retrouvé le moral... non, pas du tout !",
     "review": "manual",
     "locations": [
       [
@@ -2817,7 +2817,7 @@
   },
   {
     "source": "[伝説/でんせつ]の[大横綱/だいよこづな]が[出場/しゅつじょう]するなんて　[聞/き]いてナイよ！",
-    "french": "Le grand champion légendaire participe ? On m'avait rien dit !",
+    "french": "Le grand champion légendaire participe ?\nOn m'avait rien dit !",
     "review": "manual",
     "locations": [
       [
@@ -2872,7 +2872,7 @@
   },
   {
     "source": "ぬぅ…！\n（せっかく[早/はや]くきたのに　わからなくなっちまった）",
-    "french": "Nuuu… !\n(Je suis venu tôt, et je m'y retrouve plus.)",
+    "french": "Nuuu... !\n(Je suis venu tôt, et je m'y retrouve plus.)",
     "review": "manual",
     "locations": [
       [
@@ -2883,7 +2883,7 @@
   },
   {
     "source": "ぬぅ…　ぬふぅ…。\n（やっぱり　[伝説/でんせつ]の[大横綱/だいよこづな]は　[不参加/ふさんか]なのか…）",
-    "french": "Nuuu… nufuu…\n(Le grand champion légendaire ne participe pas, finalement…)",
+    "french": "Nuuu... nufuu... (Le grand champion\nlégendaire ne participe pas, finalement...)",
     "review": "manual",
     "locations": [
       [
@@ -2927,7 +2927,7 @@
   },
   {
     "source": "ぬほっ　ぬほふっ！\n（がんばった[力士/りきし]に　おれの[肉/にく]を[配/くば]ろうと[思/おも]うんだ！）",
-    "french": "Nuho, nuhofu !\n(Je compte distribuer ma viande aux lutteurs qui se sont bien battus !)",
+    "french": "Nuho, nuhofu ! (Je compte distribuer ma viande\naux lutteurs qui se sont bien battus !)",
     "review": "manual",
     "locations": [
       [
@@ -2949,7 +2949,7 @@
   },
   {
     "source": "いかがですか？　[妖獄国技館/ようごくこくぎかん]の[内部/ないぶ]は。\nとっても[広/ひろ]いでしょー？",
-    "french": "Que pensez-vous de l'intérieur du stade des Tournois Sumo ?\nC'est très grand, non ?",
+    "french": "Que pensez-vous de l'intérieur du stade\ndes Tournois Sumo ? C'est très grand, non ?",
     "review": "manual",
     "locations": [
       [
@@ -2960,7 +2960,7 @@
   },
   {
     "source": "けっこう[歴史/れきし]ある[建物/たてもの]ですので　[柱/はしら]ひとつとっても\n[古/ふる]き[良/よ]き[時代/じだい]の[味/あじ]わいを　[感/かん]じられると[思/おも]いますよ。",
-    "french": "C'est un bâtiment chargé d'histoire, rien que dans un pilier,\non sent le charme du bon vieux temps.",
+    "french": "C'est un bâtiment chargé d'histoire, rien que dans\nun pilier, on sent le charme du bon vieux temps.",
     "review": "manual",
     "locations": [
       [
@@ -2982,7 +2982,7 @@
   },
   {
     "source": "[今/いま]や[妖魔界/ようまかい]は　[妖怪大相撲/ようかいおおずもう]の[話題/わだい]で[持/も]ちきりですよ！\n[仕事/しごと]にも[身/み]が[入/はい]るというものです！",
-    "french": "Tout le monde des Yo-kai ne parle que des Tournois Sumo Yo-kai !\nÇa donne du cœur à l'ouvrage !",
+    "french": "Tout le monde des Yo-kai ne parle que des Tournois\nSumo Yo-kai ! Ça donne du cœur à l'ouvrage !",
     "review": "manual",
     "locations": [
       [
@@ -2993,7 +2993,7 @@
   },
   {
     "source": "エンマ[様/さま]の[雄姿/ゆうし]　しかと[拝見/はいけん]させていただきました。\n[妖魔界/ようまかい]のみんなも　すごく[勇気/ゆうき]づけられたと[思/おも]います。",
-    "french": "J'ai bien vu la bravoure de sire Enma.\nTout le monde des Yo-kai a dû y puiser beaucoup de courage.",
+    "french": "J'ai bien vu la bravoure de sire Enma. Tout le monde\ndes Yo-kai a dû y puiser beaucoup de courage.",
     "review": "manual",
     "locations": [
       [
@@ -3026,7 +3026,7 @@
   },
   {
     "source": "[我々/われわれ]も　みなさまに[負/ま]けないように\n[妖怪大相撲/ようかいおおずもう]を　もっともっと[盛/も]り[上/あ]げていきますね！",
-    "french": "Nous aussi, pour ne pas être en reste,\nnous allons animer encore plus les Tournois Sumo Yo-kai !",
+    "french": "Nous aussi, pour ne pas être en reste, nous allons\nanimer encore plus les Tournois Sumo Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -3037,7 +3037,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]の[開幕/かいまく]まで　もう[少々/しょうしょう]お[待/ま]ちください。",
-    "french": "Merci de patienter un peu jusqu'à l'ouverture des Tournois Sumo Yo-kai.",
+    "french": "Merci de patienter un peu jusqu'à l'ouverture\ndes Tournois Sumo Yo-kai.",
     "review": "manual",
     "locations": [
       [
@@ -3070,7 +3070,7 @@
   },
   {
     "source": "[取組/とりくみ]に[興奮/こうふん]して　[飛/と]び[込/こ]んじゃう[方/かた]がいるんですよ…。\n[引/ひ]っ[張/ぱ]り[上/あ]げるの　けっこう[大変/たいへん]なんですよね。",
-    "french": "Il y a des gens qui sautent dedans, emportés par les combats…\nLes remonter, c'est toute une affaire.",
+    "french": "Certains sautent dedans, emportés par les combats...\nLes remonter, quelle affaire.",
     "review": "manual",
     "locations": [
       [
@@ -3081,7 +3081,7 @@
   },
   {
     "source": "まさか　あのエンマ[様/さま]に\n[勝利/しょうり]する[方/かた]が　[現/あらわ]れるなんて…！",
-    "french": "Je n'aurais jamais cru que quelqu'un\nvaincrait sire Enma… !",
+    "french": "Je n'aurais jamais cru que quelqu'un\nvaincrait sire Enma... !",
     "review": "manual",
     "locations": [
       [

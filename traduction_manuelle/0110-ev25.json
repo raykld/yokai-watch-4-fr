@@ -56,7 +56,7 @@
   },
   {
     "source": "ええっ！？\nでも　[確/たし]かに[怖/こわ]くない[感/かん]じ…。",
-    "french": "Hein ?!\nMais c'est vrai que ça ne fait pas peur…",
+    "french": "Hein ?!\nMais c'est vrai que ça ne fait pas peur...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[銭湯/せんとう]か～。\nいつか[行/い]ってみたいなぁ…。",
-    "french": "Des bains publics~.\nJ'aimerais bien y aller un jour…",
+    "french": "Des bains publics~.\nJ'aimerais bien y aller un jour...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[試練/しれん]の[相手/あいて]は…　この[者/もの]だ！",
-    "french": "L'adversaire de l'épreuve… c'est lui !",
+    "french": "L'adversaire de l'épreuve... c'est lui !",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "はひ～～～ん……。",
-    "french": "Haaa~~~n……",
+    "french": "Haaa~~~n...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "あっ　ミッチーに[戻/もど]ったわね…。",
-    "french": "Ah, il est redevenu Typ…",
+    "french": "Ah, il est redevenu Typ...",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "この[強大/きょうだい]な[力/ちから]さえも　ひれ[伏/ふ]させるとは…\nこれが　[魔導鏡/まどうきょう]に[選/えら]ばれし[者/もの]の[強/つよ]さか。",
-    "french": "Faire plier même un pouvoir aussi immense…\nc'est la force de ceux que le miroir magique a choisis.",
+    "french": "Faire plier même un pouvoir aussi immense...\nc'est la force de ceux que le miroir magique a choisis.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "っていうか…　ミッチー　[一体/いったい]どうなったの！？\nめっちゃ　パワーアップしてたんですけど！",
-    "french": "Et d'abord… qu'est-ce qui est arrivé à Typ ?!\nIl était devenu super puissant !",
+    "french": "Et d'abord... qu'est-ce qui est arrivé à Typ ?!\nIl était devenu super puissant !",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "[我/わ]がアマテラスの[神力/じんりき]によって\n『[極/ごく]』を[超/こ]えし[力/ちから]…　『[炎極/えんごく]』が[覚醒/かくせい]したのだ。",
-    "french": "Grâce à mon pouvoir divin de Solis, un pouvoir qui dépasse l'« Ultra »…\nle pouvoir « Ardent » s'est éveillé.",
+    "french": "Grâce à mon pouvoir divin de Solis, un pouvoir qui\ndépasse l'« Ultra »... le pouvoir « Ardent » s'est éveillé.",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "ここにある[地獄/じごく]の[釜/かま]のように　[魂/たましい]をたぎらせ…\n[激/はげ]しい[闘争/とうそう]の[本能/ほんのう]に　[目覚/めざ]めさせた。",
-    "french": "Comme cette marmite des Enfers, il fait bouillonner l'âme…\net réveille un violent instinct de combat.",
+    "french": "Comme cette marmite des Enfers, il fait bouillonner\nl'âme... et réveille un violent instinct de combat.",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "そうです！　[炎極/えんごく]パワーを[初体験/はつたいけん]しちゃったのです！\nすごいでしょう　<NAME_NATSUME_8>さん！",
-    "french": "Exactement ! J'ai goûté au pouvoir Ardent pour la première fois !\nC'est incroyable, hein, <NAME_NATSUME_8> !",
+    "french": "Exactement ! J'ai goûté au pouvoir Ardent\npour la première fois ! C'est incroyable, hein, <NAME_NATSUME_8> !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "[炎極/えんごく]…　かっこいいな。",
-    "french": "Ardent… c'est la classe.",
+    "french": "Ardent... c'est la classe.",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "ありがとう　[神様/かみさま]…！",
-    "french": "Merci, ô dieu… !",
+    "french": "Merci, ô dieu... !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "おおっ…　これでついに…！\nオレたち　もっとレベルアップできるんだな！",
-    "french": "Ooh… enfin… !\nOn va pouvoir monter encore plus de niveaux !",
+    "french": "Ooh... enfin... !\nOn va pouvoir monter encore plus de niveaux !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[不思議/ふしぎ]だ…　[自信/じしん]がわいてくるっていうか…\nオレならもっと　できる[気/き]がしてきた！",
-    "french": "C'est étrange… j'ai l'impression de prendre confiance…\nje sens que je peux faire encore mieux !",
+    "french": "C'est étrange... j'ai l'impression de prendre\nconfiance... je sens que je peux faire encore mieux !",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "その[自信/じしん]こそが　[力/ちから]の[源/みなもと]。\nあとは[強敵/きょうてき]に[挑/いど]み　[己/おのれ]を[高/たか]めるがよい。",
-    "french": "Cette confiance est la source de la force.\nIl ne vous reste plus qu'à défier des ennemis puissants pour vous dépasser.",
+    "french": "La confiance est la source de la force.\nDéfiez des ennemis puissants pour vous dépasser.",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[我/わ]が[力/ちから]を[宿/やど]した　[CG2]『[炎極玉/えんごくだま]』[C]を[手/て]にすれば…\n[炎極/えんごく]に[覚醒/かくせい]した[大妖魔/だいようま]にも　[挑/いど]めるであろう。",
-    "french": "Avec une [CG2]Orbrulante[C] qui abrite mon pouvoir…\nvous pourrez défier les grands démons éveillés au pouvoir Ardent.",
+    "french": "Avec une [CG2]Orbrulante[C] chargée de mon pouvoir...\ndéfiez les grands démons au pouvoir Ardent.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "バレ～♪　レベルアップといえば…\nネタバレをしてあげるリーナ♪",
-    "french": "Ta-daa~ ♪ En parlant de montée de niveau…\nje vais te faire un petit spoiler-ina ♪",
+    "french": "Ta-daa~ ♪ En parlant de montée de niveau...\nje vais te faire un petit spoiler-ina ♪",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[妖獄国技館/ようごくこくぎかん]の[CR2][妖怪大相撲/ようかいおおずもう][C]は　[行/い]ったことあるリーナ？\nまだやってない[本場所/ほんばしょ]が　[増/ふ]えてるかもリーナ！",
-    "french": "Tu es déjà allé aux [CR2]Tournois Sumo Yo-kai[C] du stade, -ina ?\nIl y a peut-être de nouveaux tournois que tu n'as pas faits, -ina !",
+    "french": "Tu es allé aux [CR2]Tournois Sumo Yo-kai[C], -ina ?\nDe nouveaux tournois t'attendent peut-être, -ina !",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "あと…　[閻魔武闘会/えんまぶとうかい]で　[新/しん]やりこみバトル[大会/たいかい]が[開催/かいさい]！\n[CR2]『でたガシャ[勝負/しょうぶ]』[C]で　[強/つよ]ーい[敵/てき]たちと[戦/たたか]えるリーナ♪",
-    "french": "Et puis… un nouveau tournoi de défis s'ouvre au tournoi d'Enma !\nDans les [CR2]« Combats Bingo »[C], tu peux affronter des ennemis super forts, -ina ♪",
+    "french": "Nouveau défi au tournoi d'Enma : les [CR2]« Combats\nBingo »[C], contre des ennemis super forts, -ina ♪",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "ふっ…　[高/たか]みを[目指/めざ]すのはよいことだ。\nこれからも[励/はげ]むといい。",
-    "french": "Hmph… viser plus haut, c'est bien.\nContinuez vos efforts.",
+    "french": "Hmph... viser plus haut, c'est bien.\nContinuez vos efforts.",
     "review": "manual",
     "locations": [
       [

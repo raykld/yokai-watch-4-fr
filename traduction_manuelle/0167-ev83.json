@@ -78,7 +78,7 @@
   },
   {
     "source": "あ…　もう[始/はじ]まってるの？\n[活躍/かつやく]　[期待/きたい]してるわよ～。",
-    "french": "Ah… Ça a déjà commencé ?\nJ'attends de grandes choses de vous.",
+    "french": "Ah... Ça a déjà commencé ?\nJ'attends de grandes choses de vous.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "まったく　なんてザマだ…。\nお[前/まえ]ら！　[帰/かえ]ったら[特訓/とっくん]だーー！",
-    "french": "Franchement, quel désastre…\nVous autres ! En rentrant, entraînement intensif !!",
+    "french": "Franchement, quel désastre...\nVous autres ! En rentrant, entraînement intensif !!",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "ダサッ…。\nなにやってんの…？",
-    "french": "La honte…\nVous faites quoi, là… ?",
+    "french": "La honte...\nVous faites quoi, là... ?",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "あ～あ…。\nまったく　ガッカリね。",
-    "french": "Pfff…\nQuelle déception.",
+    "french": "Pfff...\nQuelle déception.",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "やられちゃいましたね…。\n[気/き]にせず　[次/つぎ]いきましょー！",
-    "french": "On s'est fait battre…\nPas grave, on passe à la suivante !",
+    "french": "On s'est fait battre...\nPas grave, on passe à la suivante !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "うわっ　ちょっと[大丈夫/だいじょうぶ]？\n[逝/い]っちゃいそうなんだけど…。",
-    "french": "Ouah, hé, ça va ?\nOn dirait qu'il va y passer…",
+    "french": "Ouah, hé, ça va ?\nOn dirait qu'il va y passer...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "[大/だい]ピーーンチ！！\nあ　あせったら　ダダダメです！",
-    "french": "Gros dangeeer !!\nPas… pas de pa-pa-panique !",
+    "french": "Gros dangeeer !!\nPas... pas de pa-pa-panique !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "くっ…！　お[前/まえ]の[犠牲/ぎせい]は\n[決/けっ]して　ムダにはしないぞ！！",
-    "french": "Ugh… ! Ton sacrifice\nne sera jamais vain !!",
+    "french": "Ugh... ! Ton sacrifice\nne sera jamais vain !!",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "えっ　ウソ…？\nホントに　やられちゃったの？",
-    "french": "Hein, sérieux… ?\nIl s'est vraiment fait battre ?",
+    "french": "Hein, sérieux... ?\nIl s'est vraiment fait battre ?",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "あ～あ　[逝/い]っちゃった…。\nざんねんね。",
-    "french": "Pfff, il y est passé…\nDommage.",
+    "french": "Pfff, il y est passé...\nDommage.",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "そんな！　こんなところで\n[逝/い]ってしまうなんて…！",
-    "french": "Non ! Y passer\nà un endroit pareil…!",
+    "french": "Non ! Y passer\nà un endroit pareil...!",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[復活/ふっかつ]したんだ…。\nじゃ　すぐ[戦/たたか]えるわね。",
-    "french": "Il est revenu…\nBon, il peut se battre tout de suite.",
+    "french": "Il est revenu...\nBon, il peut se battre tout de suite.",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "ナイス[蘇生/そせい]！　ここからですよ！\n[新/あら]たな[伝説/でんせつ]が[始/はじ]まるのは…！",
-    "french": "Belle réanimation ! C'est maintenant que ça commence !\nUne nouvelle légende va naître… !",
+    "french": "Belle réanimation ! C'est maintenant que ça\ncommence ! Une nouvelle légende va naître... !",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "なんてこった！\nついに[逝/い]っちまったか…！",
-    "french": "Bon sang !\nIl a fini par y passer… !",
+    "french": "Bon sang !\nIl a fini par y passer... !",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "あーぁ。\n[助/たす]けられなかったんだ…。",
-    "french": "Pfff.\nTu n'as pas pu le sauver…",
+    "french": "Pfff.\nTu n'as pas pu le sauver...",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "おともが[昇天/しょうてん]しちゃったの？\nえぇ～…。",
-    "french": "Ton compagnon est monté au ciel ?\nOh là là…",
+    "french": "Ton compagnon est monté au ciel ?\nOh là là...",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "オーノォーッ！\nおともが　[天/てん]に[召/め]されて…！",
-    "french": "Oh nooon !\nVotre compagnon a été rappelé au ciel… !",
+    "french": "Oh nooon !\nVotre compagnon a été rappelé au ciel... !",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "マズいぞ…　[仲間/なかま]が[天/てん]へ…！\nまだ　[逝/い]かせるんじゃない！",
-    "french": "Mauvais… Ton équipier monte au ciel… !\nNe le laisse pas encore partir !",
+    "french": "Mauvais... Ton équipier monte au ciel... !\nNe le laisse pas encore partir !",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "[仲間/なかま]が　[昇天/しょうてん]した！？\nま　[間/ま]に[合/あ]わなかったか…！",
-    "french": "Ton équipier est monté au ciel ?!\nOn n'a pas… pas été assez rapides… !",
+    "french": "Ton équipier est monté au ciel ?!\nOn n'a pas... pas été assez rapides... !",
     "review": "manual",
     "locations": [
       [
@@ -1035,7 +1035,7 @@
   },
   {
     "source": "くっ　[仲間/なかま]が…！\nこうなったら[敵討/かたきう]ちだ！",
-    "french": "Ugh, mon équipier… !\nPuisque c'est comme ça, on le venge !",
+    "french": "Ugh, mon équipier... !\nPuisque c'est comme ça, on le venge !",
     "review": "manual",
     "locations": [
       [

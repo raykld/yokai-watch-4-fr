@@ -12,7 +12,7 @@
   },
   {
     "source": "[例/れい]の[件/けん]で　[話/はなし]があるとは[聞/き]いたが…\nおい…　[本当/ほんとう]にウォッチ[使/つか]いを[巻/ま]き[込/こ]むのか？",
-    "french": "On m'a dit que tu voulais parler de cette affaire…\nHé… tu comptes vraiment impliquer les porteurs de Watch ?",
+    "french": "On m'a dit que tu voulais parler de cette affaire... Tu\ncomptes vraiment impliquer les porteurs de Watch ?",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "ああ…　この[妖魔界/ようまかい][復活/ふっかつ]プロジェクトには\nウォッチ[使/つか]いの[協力/きょうりょく]が　[必要不可欠/ひつようふかけつ]なんだ。",
-    "french": "Oui… pour ce projet de renaissance du monde des Yo-kai,\nl'aide des porteurs de Watch est indispensable.",
+    "french": "Oui... pour faire renaître le monde des Yo-kai,\nl'aide des porteurs de Watch est indispensable.",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "[妖魔界/ようまかい][復活/ふっかつ]プロジェクト…！？",
-    "french": "Le projet de renaissance du monde des Yo-kai… ?!",
+    "french": "Le projet de renaissance du monde des Yo-kai... ?!",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "[空亡/そらなき]の[騒動/そうどう]で　[破壊/はかい]された[妖魔界/ようまかい]の[街/まち]を\n[建/た]て[直/なお]していくための[計画/けいかく]だ。",
-    "french": "C'est un plan pour reconstruire les villes du monde des Yo-kai\ndétruites pendant l'affaire Mavrilyos.",
+    "french": "C'est un plan pour reconstruire les villes du monde\ndes Yo-kai détruites pendant l'affaire Mavrilyos.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "オレたちは　[何/なに]をすればいいの？\nガレキの[片付/かたづ]けとか…？",
-    "french": "Qu'est-ce qu'on doit faire ?\nDéblayer les gravats… ?",
+    "french": "Qu'est-ce qu'on doit faire ?\nDéblayer les gravats... ?",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "いや　お[前/まえ]たちには\n[荒/あら]ぶる[妖怪/ようかい]たちが[力/ちから]をぶつけ[合/あ]う　あの…",
-    "french": "Non, vous, j'aimerais que vous participiez\nà ces combats où des Yo-kai déchaînés s'affrontent…",
+    "french": "Non, vous, j'aimerais que vous participiez\nà ces combats où des Yo-kai déchaînés s'affrontent...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[妖怪/ようかい]…",
-    "french": "Les Tournois…",
+    "french": "Les Tournois...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "…[私/わたし]にも　くわしく[説明/せつめい]をしてほしいのだが…\nどうしてそれが　[妖魔界/ようまかい]のためになるんだ？",
-    "french": "… J'aimerais bien qu'on m'explique, à moi aussi…\nEn quoi est-ce que ça aide le monde des Yo-kai ?",
+    "french": "... J'aimerais bien qu'on m'explique, à moi aussi...\nEn quoi est-ce que ça aide le monde des Yo-kai ?",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "まさか　カイラさま…！\n[理解/りかい]していらっしゃらない…！？",
-    "french": "Ne me dites pas, roi Ananta… !\nVous ne comprenez pas… ?!",
+    "french": "Ne me dites pas, roi Ananta... !\nVous ne comprenez pas... ?!",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "だいおうなのに…！？",
-    "french": "Alors que vous êtes le grand roi… ?!",
+    "french": "Alors que vous êtes le grand roi... ?!",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "なに…っ？",
-    "french": "Quoi… ?",
+    "french": "Quoi... ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]の　[開催場所/かいさいばしょ]である\n[CR2]『[妖獄国技館/ようごくこくぎかん]』[C]という[場所/ばしょ]はな…",
-    "french": "Le lieu où se déroulent les Tournois Sumo Yo-kai,\nle [CR2]« stade des Tournois Sumo »[C]…",
+    "french": "Le lieu où se déroulent les Tournois Sumo Yo-kai,\nle [CR2]« stade des Tournois Sumo »[C]...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "いま[再/ふたた]び『どすこいパワー』を[集約/しゅうやく]することで\n[妖魔界/ようまかい]そのものに　[力/ちから]を[取/と]りもどそうって[計画/けいかく]だ！",
-    "french": "En rassemblant de nouveau la « puissance DoSKOI »,\non veut redonner de la force au monde des Yo-kai lui-même !",
+    "french": "En réunissant la « puissance DoSKOI »,\non veut redonner de la force au monde des Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "それに[相撲/すもう]は　[人気/にんき]が[高/たか]い[催/もよお]しでもあります。\n[客入/きゃくい]りが[見込/みこ]めて　[資金/しきん]も[集/あつ]まることでしょう。",
-    "french": "Et le sumo est un événement très populaire.\nOn peut s'attendre à du monde, et à récolter des fonds.",
+    "french": "Et le sumo est un événement très populaire. On\npeut s'attendre à du monde, et à récolter des fonds.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "なるほど　[相撲/すもう]って[面白/おもしろ]いもんな！\n[街/まち]のテレビ[実況/じっきょう]　みんなで[盛/も]り[上/あ]がったし！",
-    "french": "Ah, c'est vrai que le sumo, c'est génial !\nQuand ça passait à la télé en ville, tout le monde s'enflammait !",
+    "french": "Ah, c'est vrai que le sumo, c'est génial ! Quand ça\npassait à la télé en ville, tout le monde s'enflammait !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "おい　ちょっと[待/ま]ってくれ…\nエンマ　それにぬらりひょん。",
-    "french": "Hé, attendez un peu…\nEnma, et toi aussi, Zazel.",
+    "french": "Hé, attendez un peu...\nEnma, et toi aussi, Zazel.",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "お[前/まえ]たちが　さっきから[言/い]っている\n『どすこいパワー』とは　なんだ…？",
-    "french": "Cette « puissance DoSKOI »\ndont vous parlez depuis tout à l'heure, c'est quoi… ?",
+    "french": "Cette « puissance DoSKOI »\ndont vous parlez depuis tout à l'heure, c'est quoi... ?",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "まさか　カイラさま…！\n『どすこいパワー』を　ごぞんじない…！？",
-    "french": "Ne me dites pas, roi Ananta… !\nVous ne connaissez pas la « puissance DoSKOI »… ?!",
+    "french": "Ne me dites pas, roi Ananta... !\nVous ne connaissez pas la « puissance DoSKOI »... ?!",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "なんだと…っ！？",
-    "french": "Comment… ?!",
+    "french": "Comment... ?!",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "[CR2]ど[C][根性/こんじょう]なねばりで　[CR2]す[C]ばらしく[輝/かがや]き\n[CR2]こ[C]こ[一番/いちばん]で[炸裂/さくれつ]する　[CR2]い[C]のちのパワー…。",
-    "french": "La force de vie née d'une [CR2]Do[C]se de courage tenace, d'une [CR2]S[C]plendeur éclatante,\net d'un [CR2]KO[C] qui explose au moment décisif, pour une [CR2]I[C]mmense énergie…",
+    "french": "Une [CR2]Do[C]se de courage, une [CR2]S[C]plendeur éclatante,\nun [CR2]KO[C] décisif : une [CR2]I[C]mmense énergie...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "あらゆる[妖怪/ようかい]が[秘/ひ]めている　[強/つよ]いエネルギーだ。\nそれを[一番/いちばん]　[引/ひ]き[出/だ]せるのが『[妖怪大相撲/ようかいおおずもう]』なんだ。",
-    "french": "C'est une énergie puissante cachée en chaque Yo-kai.\nEt c'est dans les « Tournois Sumo Yo-kai » qu'on la libère le mieux.",
+    "french": "Une énergie cachée en chaque Yo-kai,\nlibérée surtout aux « Tournois Sumo Yo-kai ».",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "そ　そうだったのか…。",
-    "french": "J… Je vois…",
+    "french": "J... Je vois...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "[相撲/すもう]で[集/あつ]めた　みんなのエネルギーを\n[妖魔界/ようまかい]の[立/た]て[直/なお]しに[使/つか]うってのがオレたちの[計画/けいかく]だな。",
-    "french": "Notre plan, c'est d'utiliser l'énergie de tous, rassemblée par le sumo,\npour reconstruire le monde des Yo-kai.",
+    "french": "Notre plan : l'énergie rassemblée par le sumo\nservira à reconstruire le monde des Yo-kai.",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "ああ！　オレは[骨太/ほねぶと]だからな～！\n…ってオイ！　だれが[力士/りきし]だ！！",
-    "french": "Ouais ! J'ai une solide ossature, moi~ !\n… Hé ! Qui tu traites de lutteur de sumo ?!",
+    "french": "Ouais ! J'ai une solide ossature, moi~ !\n... Hé ! Qui tu traites de lutteur de sumo ?!",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "フンドシ[姿/すがた]は　ちょっとはずかしいな…。\nお[手伝/てつだ]いだったら　できるかも。",
-    "french": "Le pagne, c'est un peu gênant…\nPour donner un coup de main, je peux peut-être.",
+    "french": "Le pagne, c'est un peu gênant...\nPour donner un coup de main, je peux peut-être.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "いや…　お[前/まえ]たちには[土俵/どひょう]にあがってもらいたい。",
-    "french": "Non… vous, j'aimerais que vous montiez sur le ring.",
+    "french": "Non... vous, j'aimerais que vous montiez sur le ring.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "やっぱり　フンドシなの…！？",
-    "french": "Alors c'est bien le pagne… ?!",
+    "french": "Alors c'est bien le pagne... ?!",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "ふむ…　ウォッチ[使/つか]いが　[大相撲/おおずもう]に[出場/しゅつじょう]すると[聞/き]けば\n[力試/ちからだめ]しとして[参加/さんか]する[妖怪/ようかい]も　[増/ふ]えるだろうな。",
-    "french": "Hmm… En apprenant que les porteurs de Watch participent aux Tournois Sumo,\nplus de Yo-kai voudront y participer pour tester leur force.",
+    "french": "Si les porteurs de Watch participent, plus de Yo-kai\nvoudront s'inscrire pour tester leur force.",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "ああ　それに…　[妖怪/ようかい]と[共/とも]に[戦/たたか]うお[前/まえ]たちこそ\nどすこいパワーを　[一番/いちばん][引/ひ]きだすことができる。",
-    "french": "Oui, et puis… vous qui combattez avec les Yo-kai,\nc'est vous qui libérez le mieux la puissance DoSKOI.",
+    "french": "Oui, et puis... vous qui combattez avec les Yo-kai,\nc'est vous qui libérez le mieux la puissance DoSKOI.",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ただ…　[人間/にんげん]の[力士/りきし]は　はじめてだからな。\n[大相撲/おおずもう]に[出場/しゅつじょう]するための　[試練/しれん]を[受/う]けてもらう。",
-    "french": "Seulement… c'est la première fois qu'il y a des lutteurs humains.\nVous devrez passer une épreuve pour participer aux Tournois Sumo.",
+    "french": "Mais c'est la première fois que des humains luttent.\nVous devrez passer une épreuve.",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "[大相撲/おおずもう]に[参加/さんか]する[強者/つわもの]の[妖怪/ようかい]と\n[本気/ほんき]でぶつかりあえる[者/もの]だという　[証明/しょうめい]が[必要/ひつよう]だ。",
-    "french": "Il faut prouver que vous pouvez affronter pour de vrai\nles Yo-kai coriaces qui participent aux Tournois Sumo.",
+    "french": "Il faut prouver que vous pouvez affronter\nles Yo-kai coriaces des Tournois Sumo.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[妖獄国技館/ようごくこくぎかん]につながるトビラは　[CR2][人間界/にんげんかい][C]の\n[CR2][体/からだ]をめいっぱい[動/うご]かせそうな[場所/ばしょ][C]に　[隠/かく]してあるぜ。",
-    "french": "La porte qui mène au stade des Tournois Sumo est cachée dans le [CR2]monde des humains[C],\ndans un [CR2]endroit où l'on peut bien se dépenser[C].",
+    "french": "La porte du stade est cachée dans le [CR2]monde humain[C],\ndans un [CR2]endroit où l'on se dépense[C].",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "…そういうことだ。\n[頼/たの]んだぞ　[妖怪探偵団/ようかいたんていだん]！",
-    "french": "… Voilà ce qu'il en est.\nOn compte sur vous, les détectives Yo-kai !",
+    "french": "... Voilà ce qu'il en est.\nOn compte sur vous, les détectives Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "そうか…　[今/いま]は[相撲/すもう]したい[気分/きぶん]じゃないか…。",
-    "french": "Je vois… Vous n'êtes pas d'humeur à faire du sumo…",
+    "french": "Je vois... Vous n'êtes pas d'humeur à faire du sumo...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "（[気分/きぶん]のせいにされてる…）",
-    "french": "(On met ça sur le compte de l'humeur…)",
+    "french": "(On met ça sur le compte de l'humeur...)",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[相撲/すもう]したい[気分/きぶん]になったら　また[声/こえ]をかけてくれ。\nお[前/まえ]たちの[力/ちから]が[必要/ひつよう]なんだ！",
-    "french": "Quand vous serez d'humeur à faire du sumo, revenez me parler.\nOn a besoin de votre force !",
+    "french": "Quand vous serez d'humeur à faire du sumo,\nrevenez me parler. On a besoin de votre force !",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "チョッキ～～～ン！！！\n[妖獄国技館/ようごくこくぎかん]には　[行/い]かせないチョキ！",
-    "french": "Clac clac clac !!!\nJe ne vous laisserai pas aller au stade des Tournois Sumo, pince !",
+    "french": "Clac clac clac !!! Je ne vous laisserai pas\naller au stade des Tournois Sumo, pince !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "えっ　なんで…！？\n[妖怪大相撲/ようかいおおずもう]に　[出場/しゅつじょう]したいんだけど…！",
-    "french": "Hein, pourquoi… ?!\nOn veut participer aux Tournois Sumo Yo-kai…",
+    "french": "Hein, pourquoi... ?!\nOn veut participer aux Tournois Sumo Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "えっ　なんで…！？\n[妖怪大相撲/ようかいおおずもう]に　[出場/しゅつじょう]したいんだけど…。",
-    "french": "Hein, pourquoi… ?!\nOn veut participer aux Tournois Sumo Yo-kai…",
+    "french": "Hein, pourquoi... ?!\nOn veut participer aux Tournois Sumo Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "えっ　なんで…！？\n[妖怪大相撲/ようかいおおずもう]に　[出場/しゅつじょう]したいんだけど！",
-    "french": "Hein, pourquoi… ?!\nOn veut participer aux Tournois Sumo Yo-kai !",
+    "french": "Hein, pourquoi... ?!\nOn veut participer aux Tournois Sumo Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "えっ　どうして…？\n[妖怪大相撲/ようかいおおずもう]に　[出場/しゅつじょう]したいんだけど…。",
-    "french": "Hein, pourquoi… ?\nOn veut participer aux Tournois Sumo Yo-kai…",
+    "french": "Hein, pourquoi... ?\nOn veut participer aux Tournois Sumo Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "えっ　なんでだ…！？\n[妖怪大相撲/ようかいおおずもう]に　[出場/しゅつじょう]したいんだけど！",
-    "french": "Hein, pourquoi ça… ?!\nOn veut participer aux Tournois Sumo Yo-kai !",
+    "french": "Hein, pourquoi ça... ?!\nOn veut participer aux Tournois Sumo Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "『[白星/しろぼし]』は[勝/か]ち！　『[黒星/くろぼし]』は[負/ま]け！\n[力士/りきし]なら　それくらい[知/し]ってるチョキね！",
-    "french": "L'« étoile blanche », c'est la victoire ! L'« étoile noire », la défaite !\nUn lutteur sait au moins ça, pince !",
+    "french": "L'« étoile blanche », c'est la victoire ! L'« étoile noire »,\nla défaite ! Un lutteur sait au moins ça, pince !",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "ハンパな[覚悟/かくご]で　[妖怪大相撲/ようかいおおずもう]に[出/で]るヤツは\nこの[大/おお]きなハサミで　[土俵/どひょう]から[出/だ]してやるチョキ！",
-    "french": "Ceux qui participent aux Tournois Sumo Yo-kai sans être prêts,\nje les sors du ring avec mes grosses pinces, pince !",
+    "french": "Ceux qui viennent au sumo sans être prêts,\nje les sors avec mes grosses pinces, pince !",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "その[勝負/しょうぶ]…　[受/う]けてたつよ。",
-    "french": "Ce combat… je l'accepte.",
+    "french": "Ce combat... je l'accepte.",
     "review": "manual",
     "locations": [
       [

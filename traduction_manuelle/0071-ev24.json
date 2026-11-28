@@ -1,7 +1,7 @@
 [
   {
     "source": "はぁ…！　はぁ…！　はぁ…！",
-    "french": "Haaa… ! Haaa… ! Haaa… !",
+    "french": "Haaa... ! Haaa... ! Haaa... !",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "[今/いま]じゃ…！　[今/いま]こそ\nホースを[目覚/めざ]めさせるのじゃ！",
-    "french": "C'est le moment… ! C'est le moment\nde réveiller le Tuyau !",
+    "french": "C'est le moment... ! C'est le moment\nde réveiller le Tuyau !",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "（なにを[言/い]ってるかわかんないけど…！！\n[今/いま]なら[限界/げんかい]を[超/こ]えられそうな[気/き]がする…！！）",
-    "french": "(Je ne comprends rien à ce qu'il dit… !!\nMais j'ai l'impression que je peux dépasser mes limites… !!)",
+    "french": "(Je ne comprends rien à ce qu'il dit... !! Mais j'ai\nl'impression que je peux dépasser mes limites... !!)",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "な　なにか[出/で]た！！",
-    "french": "Qu… Quelque chose est sorti !!",
+    "french": "Qu... Quelque chose est sorti !!",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "こ…！　これは…！！！",
-    "french": "C… C'est… !!!",
+    "french": "C... C'est... !!!",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "オレの…　[新/あたら]しい[力/ちから]…！",
-    "french": "Mon… nouveau pouvoir… !",
+    "french": "Mon... nouveau pouvoir... !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "コホン…\nさて　まだ[試練/しれん]は[終/お]わっておらんぞ。",
-    "french": "Hum…\nBien, l'épreuve n'est pas terminée.",
+    "french": "Hum...\nBien, l'épreuve n'est pas terminée.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "スサノオ…\nこれからも　オレに[力/ちから]を[貸/か]してくれるか？",
-    "french": "Suzano…\nTu continueras à me prêter ta force ?",
+    "french": "Suzano...\nTu continueras à me prêter ta force ?",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "もちろんだ！　[私/わたし]は[貴殿/きでん]の[剣/けん]となり\nどんな[時/とき]も[共/とも]に[戦/たたか]うと　ここに[誓/ちか]おう！",
-    "french": "Bien sûr ! Je serai ton épée,\net je jure ici de combattre à tes côtés en toutes circonstances !",
+    "french": "Bien sûr ! Je serai ton épée, et je jure ici\nde combattre à tes côtés en toutes circonstances !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "[拙者/せっしゃ]　<NAME_SHIN_8888>[殿/どの]の[守護霊/しゅごれい]ゆえ\n[強/つよ]い[思/おも]いに[共鳴/きょうめい]して　あの[姿/すがた]になれたでござる！",
-    "french": "Étant l'esprit gardien de messire <NAME_SHIN_8888>,\nj'ai résonné avec ses sentiments puissants et pris cette forme !",
+    "french": "Étant l'esprit gardien de messire <NAME_SHIN_8888>, j'ai résonné\navec ses sentiments puissants et pris cette forme !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "<NAME_SHIN_8888>[殿/どの]が　[強/つよ]く[望/のぞ]めば\nいつでも　あの[姿/すがた]で[助太刀/すけだち]に[参/まい]るでござるよ！",
-    "french": "Si messire <NAME_SHIN_8888> le souhaite très fort,\nje viendrai lui prêter main-forte sous cette forme quand il le voudra !",
+    "french": "Si messire <NAME_SHIN_8888> le souhaite très fort,\nje l'aiderai sous cette forme quand il voudra !",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "はは…　なんかよくわからないけど…",
-    "french": "Haha… Je ne comprends pas tout, mais…",
+    "french": "Haha... Je ne comprends pas tout, mais...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "コホン…！",
-    "french": "Hum… !",
+    "french": "Hum... !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "よくぞ[力/ちから]を[覚醒/かくせい]させ　[我/わ]がものとしたのう。\nやはり　ワシの[見込/みこ]んだ[通/とお]りじゃ…。",
-    "french": "Tu as réussi à éveiller ce pouvoir et à le faire tien.\nC'est bien ce que j'avais prévu…",
+    "french": "Tu as réussi à éveiller ce pouvoir et à le faire tien.\nC'est bien ce que j'avais prévu...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "えっ　[最初/さいしょ]なにかわかってなかったよね…。",
-    "french": "Hein, au début, vous ne saviez pas ce que c'était…",
+    "french": "Hein, au début, vous ne saviez pas ce que c'était...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "お[主/ぬし]ならば　[必/かなら]ずや[闇/やみ]を[打/う]ちほろぼせると[信/しん]じておる…\nワシらの[役目/やくめ]は　[終/お]わったようじゃの。",
-    "french": "Je crois que tu sauras anéantir les ténèbres…\nNotre rôle semble terminé.",
+    "french": "Je crois que tu sauras anéantir les ténèbres...\nNotre rôle semble terminé.",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "う　うん！　ありがとう！\nオレ　がんばるよ！",
-    "french": "O… Oui ! Merci !\nJe vais faire de mon mieux !",
+    "french": "O... Oui ! Merci !\nJe vais faire de mon mieux !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "うむ…　ホースと[共/とも]に…。",
-    "french": "Hmm… Que le tuyau soit avec toi…",
+    "french": "Hmm... Que le tuyau soit avec toi...",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[今/いま]　ホース[持/も]ってなかった…？",
-    "french": "Il avait un tuyau, là… ?",
+    "french": "Il avait un tuyau, là... ?",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "やはり…　ホースとは\nあのホースのことで　ござるか…？",
-    "french": "Alors… le Tuyau,\nc'était vraiment ce tuyau-là… ?",
+    "french": "Alors... le Tuyau,\nc'était vraiment ce tuyau-là... ?",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "…お[主/ぬし]が[来/く]るのを[待/ま]っておった。",
-    "french": "… Je t'attendais.",
+    "french": "... Je t'attendais.",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "えっ　オレを…？",
-    "french": "Hein, moi… ?",
+    "french": "Hein, moi... ?",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "うむ…\nお[主/ぬし]　[力/ちから]を[欲/ほっ]しておるな？",
-    "french": "Hmm…\nTu désires la puissance, n'est-ce pas ?",
+    "french": "Hmm...\nTu désires la puissance, n'est-ce pas ?",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "……！！　なんでわかるの！？",
-    "french": "…… !! Comment vous le savez ?!",
+    "french": "... !! Comment vous le savez ?!",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "そ　そういうものなの…？",
-    "french": "C… C'est comme ça… ?",
+    "french": "C... C'est comme ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "とにかく…　[今/いま]のお[主/ぬし]は\nホースを[求/もと]めておるわけじゃな？",
-    "french": "Bref… Tu recherches\nle Tuyau, n'est-ce pas ?",
+    "french": "Bref... Tu recherches\nle Tuyau, n'est-ce pas ?",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "は　はい…！",
-    "french": "O… Oui… !",
+    "french": "O... Oui... !",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "（なんか[勢/いきお]いで[答/こた]えたけど　ホースってなに…？）",
-    "french": "(J'ai répondu sur un coup de tête, mais c'est quoi, le Tuyau… ?)",
+    "french": "(J'ai répondu sur un coup de tête,\nmais c'est quoi, le Tuyau... ?)",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "……………。\nこれは　おどろきじゃ…。",
-    "french": "……………\nVoilà qui est surprenant…",
+    "french": "...\nVoilà qui est surprenant...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "その[言葉/ことば]のすべてが　まちがっておる…。",
-    "french": "Tout ce que tu as dit est faux…",
+    "french": "Tout ce que tu as dit est faux...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "え　ええ～…\nそんなこと　[言/い]われても…。",
-    "french": "Hein, quoi…\nMême si vous me dites ça…",
+    "french": "Hein, quoi...\nMême si vous me dites ça...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "ホースとはなにか…\nそれを[知/し]るための[方法/ほうほう]は１つじゃ。",
-    "french": "Ce qu'est le Tuyau…\nIl n'y a qu'un seul moyen de le savoir.",
+    "french": "Ce qu'est le Tuyau...\nIl n'y a qu'un seul moyen de le savoir.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "これからお[主/ぬし]は　ワシの[弟子/でし]たちと[全力/ぜんりょく]で[戦/たたか]い\nそして[勝利/しょうり]してみせるのじゃ。",
-    "french": "Tu vas maintenant te battre de toutes tes forces contre mes disciples,\net les vaincre.",
+    "french": "Tu vas maintenant te battre de toutes\ntes forces contre mes disciples, et les vaincre.",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "[全力/ぜんりょく]で[戦/たたか]う…。",
-    "french": "Me battre de toutes mes forces…",
+    "french": "Me battre de toutes mes forces...",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "おのれの[限界/げんかい]を[超/こ]えたとき…\n[内/うち]なるホースが[目/め]を[覚/さ]ますはずじゃ。",
-    "french": "Quand tu dépasseras tes limites…\nle Tuyau en toi devrait s'éveiller.",
+    "french": "Quand tu dépasseras tes limites...\nle Tuyau en toi devrait s'éveiller.",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "むろん　[弟子/でし]たちも[本気/ほんき]で[相手/あいて]をする…。\nもし[戦/たたか]う[覚悟/かくご]があるのなら　[声/こえ]をかけるがよい。",
-    "french": "Bien sûr, mes disciples aussi se battront sérieusement…\nSi tu es prêt à te battre, viens me parler.",
+    "french": "Bien sûr, mes disciples aussi se battront\npour de vrai... Si tu es prêt, viens me parler.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "どんな[妖怪/ようかい]も[一撃/いちげき]で[倒/たお]す[武器/ぶき]だ！",
-    "french": "Une arme qui bat n'importe quel Yo-kai d'un seul coup !",
+    "french": "Une arme qui bat n'importe\nquel Yo-kai d'un seul coup !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "それは…　[細長/ほそなが]くて[水/みず]が[出/で]てくるやつでしょ？",
-    "french": "C'est… le truc long et fin d'où sort de l'eau, non ?",
+    "french": "C'est... le truc long et fin d'où sort de l'eau, non ?",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "もしかして…　[超常的/ちょうじょうてき]なパワーのやつ？",
-    "french": "Ce serait… un genre de pouvoir surnaturel ?",
+    "french": "Ce serait... un genre de pouvoir surnaturel ?",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "うむ…　\nでは　[試練/しれん]スタートじゃ！",
-    "french": "Hmm…\nAlors, que l'épreuve commence !",
+    "french": "Hmm...\nAlors, que l'épreuve commence !",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "ふむ…　まだ[迷/まよ]いがあるようじゃのう。\n[準備/じゅんび]ができたら　[来/く]るがよいぞ…。",
-    "french": "Hmm… Tu sembles encore hésiter.\nQuand tu seras prêt, reviens…",
+    "french": "Hmm... Tu sembles encore hésiter.\nQuand tu seras prêt, reviens...",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "ふむ…　それも１つの[道/みち]。\n[準備/じゅんび]ができたら　[来/く]るがよいぞ…。",
-    "french": "Hmm… C'est aussi une voie.\nQuand tu seras prêt, reviens…",
+    "french": "Hmm... C'est aussi une voie.\nQuand tu seras prêt, reviens...",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "たのむ　スサノオ…！\n[力/ちから]を[貸/か]してくれー！！",
-    "french": "Je t'en prie, Suzano…\nPrête-moi ta force !!",
+    "french": "Je t'en prie, Suzano...\nPrête-moi ta force !!",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "これが…　スサノオの[力/ちから]…！",
-    "french": "C'est donc ça… le pouvoir de Suzano… !",
+    "french": "C'est donc ça... le pouvoir de Suzano... !",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "[今/いま]のお[主/ぬし]は　まだ[力不足/ちからふそく]…\n[修行/しゅぎょう]を[積/つ]んで　[出直/でなお]すのじゃ。",
-    "french": "Pour l'instant, tu n'es pas encore assez fort…\nEntraîne-toi et reviens.",
+    "french": "Pour l'instant, tu n'es pas encore assez fort...\nEntraîne-toi et reviens.",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "[有星家/ありほしけ]に[伝/つた]わる　スペシャルな[修行/しゅぎょう]には\nモノマネキンが[必要/ひつよう]なんじゃ！",
-    "french": "Pour l'entraînement spécial transmis dans la famille Arihoshi,\nil faut Humainequin !",
+    "french": "Pour l'entraînement spécial transmis dans\nla famille Arihoshi, il faut Humainequin !",
     "review": "manual",
     "locations": [
       [

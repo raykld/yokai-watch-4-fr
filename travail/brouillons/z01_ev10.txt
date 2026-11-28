@@ -68,7 +68,7 @@
 49 Test de balise CMD_ENTER <CMD_ENTER|0> <CMD_ENTER|1> <CMD_ENTER|2> <CMD_ENTER|3>\nTest de balise CMD_SUPECIAL_SKILL <CMD_SUPECIAL_SKILL>
 50 (Provisoire) Test : le combat commence quand on parle
 51 (Provisoire) Test : après le combat, le dialogue change
-52 (Dialogue de test) Merci de m'avoir appelé.\nAlors… quelle musique préférez-vous ?<SEL0013/0/2>
+52 (Dialogue de test) Merci de m'avoir appelé.\nAlors... quelle musique préférez-vous ?<SEL0013/0/2>
 53 Ouverture du menu musique.
 54 (Dialogue de test, explication) Texte d'explication du menu musique
 55 Reviens nous voir
@@ -120,18 +120,18 @@
 101 Choisir le choix 1, bien joué !
 102 Choisir le choix 2, génial !
 103 Tu as choisi le choix 3 !
-104 Choisir le choix 4… vraiment…
+104 Choisir le choix 4... vraiment...
 105 Test de fenêtre de confirmation\nAvec l'icône d'avertissement !
 106 Bienvenue ! Voici le test de boutique !<SEL5000/0/2>
 107 Voilà, tenez !\nMerci beaucoup !
 108 Autre chose ?<SEL5000/0/2>
 110 Bienvenue ! Vous voulez échanger des objets ?<SEL0001/0/1>
-111 Hi hi… Tu me plais, toi ! Je t'aime bien.\nJe veux bien te suivre, tu sais ?<SEL0001/0/1>
-112 Merci beaucoup… !
-113 Hmm…
+111 Hi hi... Tu me plais, toi ! Je t'aime bien.\nJe veux bien te suivre, tu sais ?<SEL0001/0/1>
+112 Merci beaucoup... !
+113 Hmm...
 114 Test de lancement du PC des quêtes Enquêtes
 115 Test du chasseur de trésors
-116 Les trésors que tu as trouvés jusqu'ici…\n<TREASURE_DISCOVER_COUNT>, alors !
+116 Les trésors que tu as trouvés jusqu'ici...\n<TREASURE_DISCOVER_COUNT>, alors !
 117 Hey, brother.\nJ'ai trouvé une nouvelle photo !
 118 Test de lancement de l'application des âmes
 119 Fin de l'application des âmes
@@ -154,7 +154,7 @@
 136 Qui tu traites de vieille ?!\nTu en as nettoyé [CG2]<NUM_NEXT_YOUKAI_POLLUTION_REWARD_PAID>[C] fois, je te donne un bonbon ?
 137 Quand tu en auras nettoyé [CG2]<NUM_NEXT_YOUKAI_POLLUTION_REWARD_PAID>[C] fois, reviens\net je te donnerai un bonbon !
 138 J'ai plus de bonbons !
-139 … C'est ce que je pensais, mais tu ne peux plus porter de [CG2]<YOUKAI_POLLUTION_REWARD_NEXT_ITEM>[C]\nVa ranger tes affaires
+139 ... C'est ce que je pensais, mais tu ne peux plus porter de [CG2]<YOUKAI_POLLUTION_REWARD_NEXT_ITEM>[C]\nVa ranger tes affaires
 140 Test : exactement [CG2]10[C] nettoyages
 141 Test : [CG2]10[C] nettoyages ou plus
 142 Test : [CG2]10[C] nettoyages ou moins

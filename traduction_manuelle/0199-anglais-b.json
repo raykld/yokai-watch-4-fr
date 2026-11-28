@@ -49,7 +49,7 @@
   },
   {
     "source": "あら…　それ　[売/う]り[切/き]れなんです。",
-    "french": "Oh… il n'y en a plus.",
+    "french": "Oh... il n'y en a plus.",
     "review": "manual",
     "locations": [
       [
@@ -61,7 +61,7 @@
   },
   {
     "source": "[売/う]り[切/き]れだよそりゃ…。",
-    "french": "C'est épuisé, ça…",
+    "french": "C'est épuisé, ça...",
     "review": "manual",
     "locations": [
       [
@@ -85,7 +85,7 @@
   },
   {
     "source": "あぁ　[売/う]り[切/き]れだねぇ…。",
-    "french": "Ah, c'est épuisé…",
+    "french": "Ah, c'est épuisé...",
     "review": "manual",
     "locations": [
       [
@@ -181,7 +181,7 @@
   },
   {
     "source": "お[金/かね]　ちょっと[足/た]りないですね…。",
-    "french": "Il vous manque un peu d'argent…",
+    "french": "Il vous manque un peu d'argent...",
     "review": "manual",
     "locations": [
       [
@@ -205,7 +205,7 @@
   },
   {
     "source": "[悪/わる]いな…　[品/しな][切/ぎ]れなんだ！",
-    "french": "Désolé… rupture de stock !",
+    "french": "Désolé... rupture de stock !",
     "review": "manual",
     "locations": [
       [
@@ -229,7 +229,7 @@
   },
   {
     "source": "へい　なにがいいかな？",
-    "french": "Alors, qu'est-ce qui te ferait plaisir ?",
+    "french": "Alors, qu'est-ce\nqui te ferait plaisir ?",
     "review": "manual",
     "locations": [
       [
@@ -253,7 +253,7 @@
   },
   {
     "source": "[今/いま]ぁ　ソレねぇなぁ…。",
-    "french": "Là, j'en ai plus…",
+    "french": "Là, j'en ai plus...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "いやいやいや…　お[代/だい]が[足/た]んねぇよ！",
-    "french": "Non, non, non… il manque des sous !",
+    "french": "Non, non, non... il\nmanque des sous !",
     "review": "manual",
     "locations": [
       [
@@ -301,7 +301,7 @@
   },
   {
     "source": "[今/いま]　[売/う]り[切/き]れっす…。",
-    "french": "C'est épuisé, là…",
+    "french": "C'est épuisé, là...",
     "review": "manual",
     "locations": [
       [
@@ -313,7 +313,7 @@
   },
   {
     "source": "う～ん　お[金/かね][足/た]んないっすね…。",
-    "french": "Hmm, il te manque de l'argent…",
+    "french": "Hmm, il te manque de l'argent...",
     "review": "manual",
     "locations": [
       [
@@ -337,7 +337,7 @@
   },
   {
     "source": "あっ　ジミーに　[売/う]り[切/き]れです…。",
-    "french": "Ah, discrètement, c'est épuisé…",
+    "french": "Ah, discrètement, c'est épuisé...",
     "review": "manual",
     "locations": [
       [
@@ -361,7 +361,7 @@
   },
   {
     "source": "バァ…　バァバァ～～ン…。\n（[悪/わる]いね　[切/き]らしちまって…）",
-    "french": "Ba… babababam…\n(Désolée, j'en ai plus…)",
+    "french": "Ba... babababam...\n(Désolée, j'en ai plus...)",
     "review": "manual",
     "locations": [
       [
@@ -385,7 +385,7 @@
   },
   {
     "source": "メラァ…　メラメラ…。\n（[悪/わる]いな…　[売/う]り[切/き]れだ…）",
-    "french": "Flamme… flamme flamme…\n(Désolé… c'est épuisé…)",
+    "french": "Flamme... flamme flamme...\n(Désolé... c'est épuisé...)",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "メラ…？\n（お[金/かね]　[足/た]りないぞ…？）",
-    "french": "Flamme… ?\n(Il te manque de l'argent… ?)",
+    "french": "Flamme... ?\n(Il te manque de l'argent... ?)",
     "review": "manual",
     "locations": [
       [
@@ -433,7 +433,7 @@
   },
   {
     "source": "マネェ～～がないよ！　[出直/でなお]しなっ！",
-    "french": "Pas de money ! Reviens plus tard !",
+    "french": "Pas de money !\nReviens plus tard !",
     "review": "manual",
     "locations": [
       [
@@ -445,7 +445,7 @@
   },
   {
     "source": "あら…？　また[用意/ようい]するわね♪",
-    "french": "Oh… ? J'en préparerai d'autres ♪",
+    "french": "Oh... ? J'en préparerai\nd'autres ♪",
     "review": "manual",
     "locations": [
       [
@@ -457,7 +457,7 @@
   },
   {
     "source": "ちょっとお[金/かね]が[足/た]りないわね…。",
-    "french": "Il te manque un peu d'argent…",
+    "french": "Il te manque un peu d'argent...",
     "review": "manual",
     "locations": [
       [
@@ -481,7 +481,7 @@
   },
   {
     "source": "お[金/かね]　[足/た]りてないの…。",
-    "french": "Il te manque de l'argent-nou…",
+    "french": "Il te manque de l'argent-nou...",
     "review": "manual",
     "locations": [
       [
@@ -493,7 +493,7 @@
   },
   {
     "source": "いっぱい[持/も]ちすぎなの！　[売/う]らないの！",
-    "french": "T'en as trop sur toi-nou ! Je ne vends pas-nou !",
+    "french": "T'en as trop sur toi-nou !\nJe ne vends pas-nou !",
     "review": "manual",
     "locations": [
       [
@@ -517,7 +517,7 @@
   },
   {
     "source": "[品/しな][切/ぎ]れボーノ…　ごめんボーノ…。",
-    "french": "Rupture de stock, bono… Pardon, bono…",
+    "french": "Rupture de stock,\nbono... Pardon, bono...",
     "review": "manual",
     "locations": [
       [
@@ -541,7 +541,7 @@
   },
   {
     "source": "それ[以上/いじょう]は　[持/も]てないボーノ。",
-    "french": "Tu ne peux pas en porter plus, bono.",
+    "french": "Tu ne peux pas en\nporter plus, bono.",
     "review": "manual",
     "locations": [
       [
@@ -553,7 +553,7 @@
   },
   {
     "source": "あら　[品切/しなぎ]れだわね…。",
-    "french": "Oh, rupture de stock…",
+    "french": "Oh, rupture de stock...",
     "review": "manual",
     "locations": [
       [
@@ -601,7 +601,7 @@
   },
   {
     "source": "ごめんね　[売/う]り[切/き]れだよ….",
-    "french": "Désolée, c'est épuisé…",
+    "french": "Désolée, c'est épuisé...",
     "review": "manual",
     "locations": [
       [
@@ -613,7 +613,7 @@
   },
   {
     "source": "あらぁ…　お[金/かね]が[足/た]りないみたいねえ。",
-    "french": "Oh là là… il te manque de l'argent.",
+    "french": "Oh là là... il te\nmanque de l'argent.",
     "review": "manual",
     "locations": [
       [
@@ -637,7 +637,7 @@
   },
   {
     "source": "おいおい…\n[銭/ぜに]が[足/た]りてねぇみたいだぜ！",
-    "french": "Hé, hé…\nIl te manque des sous !",
+    "french": "Hé, hé...\nIl te manque des sous !",
     "review": "manual",
     "locations": [
       [
@@ -673,7 +673,7 @@
   },
   {
     "source": "すまぬが…\nそれは　[今/いま]　[売/う]り[切/き]れだな。",
-    "french": "Désolé…\nc'est épuisé pour l'instant.",
+    "french": "Désolé...\nc'est épuisé pour l'instant.",
     "review": "manual",
     "locations": [
       [
@@ -685,7 +685,7 @@
   },
   {
     "source": "ううむ…\nお[代/だい]が[足/た]りないようだぞ。",
-    "french": "Hmm…\nil te manque de l'argent.",
+    "french": "Hmm...\nil te manque de l'argent.",
     "review": "manual",
     "locations": [
       [
@@ -697,7 +697,7 @@
   },
   {
     "source": "ほう…　いい[買/か]い[物/もの]をしたな。",
-    "french": "Oh… Un bon achat.",
+    "french": "Oh... Un bon achat.",
     "review": "manual",
     "locations": [
       [
@@ -757,7 +757,7 @@
   },
   {
     "source": "べべ…　いくついる？",
-    "french": "Sp… combien ?",
+    "french": "Sp... combien ?",
     "review": "manual",
     "locations": [
       [
@@ -769,7 +769,7 @@
   },
   {
     "source": "べふぅ…　いま　[売/う]り[切/き]れ…。",
-    "french": "Splouf… épuisé, là…",
+    "french": "Splouf... épuisé, là...",
     "review": "manual",
     "locations": [
       [
@@ -781,7 +781,7 @@
   },
   {
     "source": "べべ…　お[金/かね]たりない…。",
-    "french": "Sp… pas assez d'argent…",
+    "french": "Sp... pas assez d'argent...",
     "review": "manual",
     "locations": [
       [
@@ -889,7 +889,7 @@
   },
   {
     "source": "[大海老天/おおえびてん]うどん",
-    "french": "Udon aux grosses crevettes en tempura",
+    "french": "Udon tempura de crevettes",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "あとで[聞/き]こうかな…",
-    "french": "Je demanderai plus tard…",
+    "french": "Je demanderai plus tard...",
     "review": "manual",
     "locations": [
       [
@@ -1129,7 +1129,7 @@
   },
   {
     "source": "[$gaiji_bt05_s000]を[押/お]しながらの[CR]ショートカット[C]が[使/つか]えるようになった！\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000]：[CG]ウォッチャー[交代/こうたい][C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000]：[CG]そうび・わざ[変更/へんこう][C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000]：[CG]おとも[妖怪/ようかい]の[変更/へんこう][C]",
-    "french": "Tu peux maintenant utiliser les [CR]raccourcis[C] en maintenant [$gaiji_bt05_s000] !\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000] : [CG]changer de Watcheur[C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000] : [CG]changer équipement et techniques[C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000] : [CG]changer de Yo-kai compagnon[C]",
+    "french": "[CR]Raccourcis[C] : maintiens [$gaiji_bt05_s000] !\n[$gaiji_bt05_s000]+[$gaiji_key_up_s000] : [CG]changer de Watcheur[C]\n[$gaiji_bt05_s000]+[$gaiji_key_lt_s000] : [CG]changer équipement et techniques[C]\n[$gaiji_bt05_s000]+[$gaiji_key_dwn_s000] : [CG]changer de Yo-kai compagnon[C]",
     "review": "manual",
     "locations": [
       [
@@ -1537,7 +1537,7 @@
   },
   {
     "source": "[昇天/しょうてん]しても　ぷらぷら[犬/けん]で[鬼玉/おにだま][拾/ひろ]い！",
-    "french": "Même monté au ciel, ramasse des Orboss en Chien baladeur !",
+    "french": "Même monté au ciel, ramasse\ndes Orboss en Chien baladeur !",
     "review": "manual",
     "locations": [
       [

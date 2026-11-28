@@ -1,7 +1,7 @@
 [
   {
     "source": "[待/ま]っていたぞ…　[魔導鏡使/まどうきょうつか]いの[人間/にんげん]よ。\n[魔導鏡/まどうきょう]の[秘/ひ]めた[力/ちから]を　[解放/かいほう]したいのだろう？",
-    "french": "Je t'attendais… humain porteur du miroir magique.\nTu veux libérer le pouvoir caché du miroir magique, n'est-ce pas ?",
+    "french": "Je t'attendais... humain au miroir magique.\nTu veux libérer son pouvoir caché, n'est-ce pas ?",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "あっ　もしかして…！\nあなたが[力/ちから]を[解放/かいほう]してくれる[神様/かみさま]…！？",
-    "french": "Ah, ce ne serait pas… !\nVous êtes le dieu qui libère le pouvoir… ?!",
+    "french": "Ah, ce ne serait pas... !\nVous êtes le dieu qui libère le pouvoir... ?!",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "あっ　もしかして…。\nあなたが[力/ちから]を[解放/かいほう]してくれる[神様/かみさま]…？",
-    "french": "Ah, ce ne serait pas…\nVous êtes le dieu qui libère le pouvoir… ?",
+    "french": "Ah, ce ne serait pas...\nVous êtes le dieu qui libère le pouvoir... ?",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "ふふ…　[地獄/じごく]にはよく[観光/かんこう]にきているのだ。\nここの[灼熱/しゃくねつ]の[温泉/おんせん]が　[気/き]に[入/い]っていてな。",
-    "french": "Hé hé… je viens souvent faire du tourisme aux Enfers.\nJ'adore leurs sources chaudes brûlantes.",
+    "french": "Hé hé... je viens souvent faire du tourisme aux Enfers.\nJ'adore leurs sources chaudes brûlantes.",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "……さて。　それはともかく…",
-    "french": "…… Bien. Quoi qu'il en soit…",
+    "french": "... Bien. Quoi qu'il en soit...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[我/われ]　[賢神/けんしん]アマテラスの[力/ちから]を[求/もと]めるならば…\nふさわしい[使/つか]い[手/て]か　[見極/みきわ]めねばならぬ。",
-    "french": "Si tu veux le pouvoir de moi, Solis, dieu de la sagesse…\nje dois juger si tu en es digne.",
+    "french": "Si tu veux le pouvoir de moi, Solis,\ndieu de la sagesse... je dois juger si tu en es digne.",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[神様/かみさま]からの[試練/しれん]…！\nどんな[相手/あいて]と[戦/たたか]うんだろう…！",
-    "french": "Une épreuve divine… !\nContre quel adversaire on va se battre… !",
+    "french": "Une épreuve divine... !\nContre quel adversaire on va se battre... !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[神様/かみさま]からの[試練/しれん]…！\nどんな[相手/あいて]と[戦/たたか]うのかな…？",
-    "french": "Une épreuve divine… !\nContre quel adversaire on va se battre… ?",
+    "french": "Une épreuve divine... !\nContre quel adversaire on va se battre... ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[神様/かみさま]からの[試練/しれん]ね…！\nどんな[相手/あいて]でも[負/ま]けないわ…！",
-    "french": "Une épreuve divine… !\nQuel que soit l'adversaire, je ne perdrai pas… !",
+    "french": "Une épreuve divine... !\nQuel que soit l'adversaire, je ne perdrai pas... !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[神様/かみさま]からの[試練/しれん]か…。\nどんな[相手/あいて]かな。",
-    "french": "Une épreuve divine…\nJe me demande contre qui.",
+    "french": "Une épreuve divine...\nJe me demande contre qui.",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[神様/かみさま]からの[試練/しれん]か…！\nどんな[相手/あいて]でも[受/う]けてたつ！",
-    "french": "Une épreuve divine… !\nQuel que soit l'adversaire, j'accepte le défi !",
+    "french": "Une épreuve divine... !\nQuel que soit l'adversaire, j'accepte le défi !",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "[神様/かみさま]からの[試練/しれん]…！\nどんな[相手/あいて]でもがんばるよ！",
-    "french": "Une épreuve divine… !\nQuel que soit l'adversaire, je vais tout donner !",
+    "french": "Une épreuve divine... !\nQuel que soit l'adversaire, je vais tout donner !",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[地獄/じごく]の[炎/ほのお]のごとく[苛烈/かれつ]な[怒/いか]りに[駆/か]られ\n[強大/きょうだい]な[力/ちから]を[得/え]た『[大妖魔/だいようま]』と[戦/たたか]うのだ。",
-    "french": "Tu vas affronter un « grand démon » qui, poussé par une colère aussi violente\nque les flammes des Enfers, a obtenu un pouvoir immense.",
+    "french": "Tu vas affronter un « grand démon » rendu\nsurpuissant par une colère infernale.",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "ならば　これより[試練/しれん]を[始/はじ]める。\nこの[戦/たたか]い…　[見届/みとど]けさせてもらおう。",
-    "french": "Dans ce cas, l'épreuve commence.\nCe combat… j'y assisterai jusqu'au bout.",
+    "french": "Dans ce cas, l'épreuve commence.\nCe combat... j'y assisterai jusqu'au bout.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "[激/はげ]しい[力/ちから]を[感/かん]じる…。\n[油断/ゆだん]はできないね。",
-    "french": "Je sens une force violente…\nIl ne faut pas baisser la garde.",
+    "french": "Je sens une force violente...\nIl ne faut pas baisser la garde.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "えっと…　これをこうして　ちぎって…",
-    "french": "Euh… on fait comme ça, on déchire…",
+    "french": "Euh... on fait comme ça, on déchire...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "こっちはゴリゴリするの…",
-    "french": "Ça, on l'écrase bien-nou…",
+    "french": "Ça, on l'écrase bien-nou...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "あとはこれで…　うん！　[完成/かんせい]なの！",
-    "french": "Et avec ça… oui ! C'est prêt-nou !",
+    "french": "Et avec ça... oui ! C'est prêt-nou !",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "えっ　そうなの？\nただのチョコにしか[見/み]えないけど…。",
-    "french": "Hein, c'est vrai ?\nOn dirait juste du chocolat…",
+    "french": "Hein, c'est vrai ?\nOn dirait juste du chocolat...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "チョコは[甘/あま]～いし　[疲労回復/ひろうかいふく]にもいいの～！\nねね　[食/た]べてみてなの！",
-    "french": "Le chocolat, c'est tout doux et ça aide à récupérer de la fatigue-nou~ !\nDis, dis, goûte-le-nou !",
+    "french": "Le chocolat, c'est tout doux et ça aide à récupérer\nde la fatigue-nou~ ! Dis, dis, goûte-le-nou !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "お～！　[甘/あま]くて　うっまいなー！\nこんな[薬/くすり]なら　いくらでも[食/た]べられちゃいそうだな！",
-    "french": "Ooh~ ! C'est sucré, c'est trop bon !\nUn remède comme ça, j'en mangerais autant que je veux !",
+    "french": "Ooh~ ! C'est sucré, c'est trop bon ! Un remède\ncomme ça, j'en mangerais autant que je veux !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "えっとねなの…\nお[薬/くすり]…　この[前/まえ]は[会/あ]えなくて　[宮殿/きゅうでん]に[送/おく]ったの…",
-    "french": "Euh, voilà-nou…\nle remède… la dernière fois, je n'ai pas pu le voir, alors je l'ai envoyé au palais-nou…",
+    "french": "Euh, voilà-nou... le remède... la dernière fois, je n'ai\npas pu le voir, alors je l'ai envoyé au palais-nou...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "でも…　[今度/こんど]はどうしても\nフクロウ[様/さま]に[会/あ]って　わたしたいの…！",
-    "french": "Mais… cette fois, je veux absolument\nvoir Owl pour le lui donner-nou… !",
+    "french": "Mais... cette fois, je veux absolument\nvoir Owl pour le lui donner-nou... !",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "あ　ありがとうなの！\nみんな　よろしくねなの！",
-    "french": "M… merci-nou !\nOn compte sur vous, tout le monde-nou !",
+    "french": "M... merci-nou !\nOn compte sur vous, tout le monde-nou !",
     "review": "manual",
     "locations": [
       [

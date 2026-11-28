@@ -1,7 +1,7 @@
 [
   {
     "source": "チャットは　ひとりプレイのときにも[使/つか]えるけど…\n…それはちょっと　さびしくない？",
-    "french": "Le chat marche aussi quand tu joues seul…\n… mais c'est un peu triste, non ?",
+    "french": "Le chat marche aussi quand tu joues seul...\n... mais c'est un peu triste, non ?",
     "review": "manual",
     "locations": [
       [
@@ -37,7 +37,7 @@
   },
   {
     "source": "といっても　[基本/きほん]は[CR2]いつものアクションバトル[C]だ！\nこうげき・わざは　いつも[通/どお]りにガンガン[使/つか]え！",
-    "french": "Cela dit, la base, c'est le [CR2]combat d'action habituel[C] !\nAttaques et techniques, utilisez-les comme d'habitude !",
+    "french": "Mais la base reste le [CR2]combat d'action habituel[C] !\nAttaques et techniques, comme d'habitude !",
     "review": "manual",
     "locations": [
       [
@@ -73,7 +73,7 @@
   },
   {
     "source": "ミッション[中/ちゅう]は　[画面右側/がめんみぎがわ]の[CR2]ミニマップ[C]で\n[自分/じぶん]や[敵/てき]の[位置/いち]を　[常/つね]にチェックしておけよ！",
-    "french": "En mission, surveille toujours ta position et celle des ennemis\nsur la [CR2]mini-carte[C], à droite de l'écran !",
+    "french": "En mission, surveille toujours ta position et celle\ndes ennemis sur la [CR2]mini-carte[C], à droite de l'écran !",
     "review": "manual",
     "locations": [
       [
@@ -85,7 +85,7 @@
   },
   {
     "source": "そして　ミッションには[CR2][制限時間/せいげんじかん][C]もある！\nタイムアップでも[CR2]ミッション[失敗/しっぱい][C]だ！　[気/き]をつけろ！",
-    "french": "Et les missions ont une [CR2]limite de temps[C] !\nSi le temps est écoulé, c'est l'[CR2]échec de la mission[C] ! Attention !",
+    "french": "Et les missions ont une [CR2]limite de temps[C] ! Si le temps\nest écoulé, c'est l'[CR2]échec de la mission[C] ! Attention !",
     "review": "manual",
     "locations": [
       [
@@ -109,7 +109,7 @@
   },
   {
     "source": "リタイアすれば　[途中/とちゅう]でやめることもできるが…\nお[前/まえ]らなら　[CR2][最後/さいご]までやりとげる[C]と[信/しん]じてるぞ！",
-    "french": "En abandonnant, tu peux arrêter en cours de route…\nmais je suis sûr que vous [CR2]irez jusqu'au bout[C] !",
+    "french": "En abandonnant, tu peux arrêter en cours de route...\nmais je suis sûr que vous [CR2]irez jusqu'au bout[C] !",
     "review": "manual",
     "locations": [
       [
@@ -121,7 +121,7 @@
   },
   {
     "source": "[街/まち]の[中/なか]には　[釜/かま]ゆで[地獄/じごく]から[解/と]き[放/はな]たれて\n[CR2][悪/わる]さをたくらむ[妖怪/ようかい][C]が　ウヨウヨしているぞ！",
-    "french": "La ville grouille de [CR2]Yo-kai malfaisants[C]\nlibérés de Fou'r-naiz qui préparent de mauvais coups !",
+    "french": "La ville grouille de [CR2]Yo-kai malfaisants[C] libérés\nde Fou'r-naiz qui préparent de mauvais coups !",
     "review": "manual",
     "locations": [
       [
@@ -145,7 +145,7 @@
   },
   {
     "source": "[地獄/じごく]の[妖怪/ようかい]たちを[倒/たお]せば　[CR2][鬼玉/おにだま][C]をポロッと[落/お]とす！\n[鬼玉/おにだま]はいろんなところで[使/つか]うぞ！　[忘/わす]れずに[拾/ひろ]えよ！",
-    "french": "Les Yo-kai des Enfers vaincus laissent tomber des [CR2]Orboss[C] !\nLes Orboss servent un peu partout ! N'oublie pas de les ramasser !",
+    "french": "Les Yo-kai des Enfers vaincus laissent des [CR2]Orboss[C] !\nIls servent partout, ramasse-les !",
     "review": "manual",
     "locations": [
       [
@@ -157,7 +157,7 @@
   },
   {
     "source": "ミッション[中/ちゅう]は　バスターズ[協会/きょうかい]の[全面協力/ぜんめんきょうりょく]によって\nなぜか　[善良/ぜんりょう]な[人間/にんげん]や[妖怪/ようかい]たちは　いなくなってるぞ！",
-    "french": "Pendant les missions, grâce à l'aide totale de l'association des Blasters,\nles humains et Yo-kai inoffensifs ont mystérieusement disparu !",
+    "french": "En mission, grâce à l'association des Blasters,\nhumains et Yo-kai inoffensifs ont disparu !",
     "review": "manual",
     "locations": [
       [
@@ -193,7 +193,7 @@
   },
   {
     "source": "ミッション[中/ちゅう]は　バスターズ[協会/きょうかい]の[全面協力/ぜんめんきょうりょく]によって\nオレたちと　[敵/てき]の[妖怪/ようかい]だけのバトルになるハズだが…",
-    "french": "Pendant les missions, grâce à l'aide totale de l'association des Blasters,\nle combat devrait opposer seulement nous et les Yo-kai ennemis, mais…",
+    "french": "En mission, grâce à l'association des Blasters,\nseuls nous et les ennemis devraient rester, mais...",
     "review": "manual",
     "locations": [
       [
@@ -205,7 +205,7 @@
   },
   {
     "source": "たまーに　[妖気/ようき]にビンカンな　[CR2][特別/とくべつ]な[人間/にんげん]や[妖怪/ようかい][C]が\nまぎれこんでしまうコトもある…！",
-    "french": "de temps en temps, des [CR2]humains ou Yo-kai spéciaux[C],\nsensibles à l'énergie Yo-kai, se glissent parmi eux… !",
+    "french": "de temps en temps, des [CR2]humains ou Yo-kai spéciaux[C],\nsensibles à l'énergie Yo-kai, se glissent parmi eux... !",
     "review": "manual",
     "locations": [
       [
@@ -217,7 +217,7 @@
   },
   {
     "source": "[協会/きょうかい]の[力/ちから]にも[限界/げんかい]ってモンがあるからな…　[仕方/しかた]ない！\nだが　そんなヤツがいたら　[逆/ぎゃく]に[力/ちから]を[借/か]りてしまえ！",
-    "french": "Même le pouvoir de l'association a ses limites… Tant pis !\nMais si tu en croises un, emprunte-lui plutôt sa force !",
+    "french": "Même l'association a ses limites... Tant pis !\nSi tu en croises un, emprunte-lui sa force !",
     "review": "manual",
     "locations": [
       [
@@ -229,7 +229,7 @@
   },
   {
     "source": "それが　バスターズでの[CR2]『とりつき』[C]だ！！\n[特別/とくべつ]な[人間/にんげん]や[妖怪/ようかい]を[見/み]つけたら　<CMD_GHOST_NPC>でとりつける！",
-    "french": "C'est ça, la [CR2]« possession »[C] chez les Blasters !!\nSi tu trouves un humain ou un Yo-kai spécial, possède-le avec <CMD_GHOST_NPC> !",
+    "french": "C'est la [CR2]« possession »[C] des Blasters !! Un humain\nou Yo-kai spécial ? Possède-le avec <CMD_GHOST_NPC> !",
     "review": "manual",
     "locations": [
       [
@@ -241,7 +241,7 @@
   },
   {
     "source": "とりつきに[成功/せいこう]すると　そいつ[自身/じしん]を[CR2][操作/そうさ]できる[C]んだ！\n[CR2][特別/とくべつ]な[能力/のうりょく][C]で　ミッションを[有利/ゆうり]に[進/すす]められるぞ！",
-    "french": "Si la possession réussit, tu peux le [CR2]contrôler[C] lui-même !\nSes [CR2]capacités spéciales[C] t'aideront dans ta mission !",
+    "french": "Possession réussie : tu le [CR2]contrôles[C] !\nSes [CR2]capacités spéciales[C] t'aideront !",
     "review": "manual",
     "locations": [
       [
@@ -253,7 +253,7 @@
   },
   {
     "source": "だが　とりつきは　[CR2][時間/じかん]が[経/た]つと[解除/かいじょ][C]されてしまう…！\n[画面左下/がめんひだりした]の　[CR2][顔/かお]のまわりのゲージ[C]をよーく[見/み]ておけよ！",
-    "french": "Mais la possession [CR2]prend fin au bout d'un moment[C]… !\nSurveille bien la [CR2]jauge autour du visage[C], en bas à gauche de l'écran !",
+    "french": "Mais la possession [CR2]finit au bout d'un moment[C] !\nSurveille la [CR2]jauge du visage[C], en bas à gauche !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "<CMD_CANCEL_GHOST_NPC>[長押/ながお]しで　[CR2][自分/じぶん]で[解除/かいじょ][C]することもできるぞ！\n[他/ほか]のヤツにとりつきたいときは　[一度/いちど][解除/かいじょ]するんだ！",
-    "french": "Tu peux aussi [CR2]l'arrêter toi-même[C] en maintenant <CMD_CANCEL_GHOST_NPC> !\nPour posséder quelqu'un d'autre, arrête d'abord la possession !",
+    "french": "Maintiens <CMD_CANCEL_GHOST_NPC> pour [CR2]arrêter[C] la possession.\nArrête-la avant d'en posséder un autre !",
     "review": "manual",
     "locations": [
       [
@@ -277,7 +277,7 @@
   },
   {
     "source": "バスターズでは[出動/しゅつどう]しない　ウォッチャーたちも\n『とりつき』なら　[力/ちから]を[借/か]りることができる！",
-    "french": "Même les Watcheurs, qui ne partent pas en mission chez les Blasters,\npeuvent te prêter leur force grâce à la « possession » !",
+    "french": "Même les Watcheurs, absents des missions,\nprêtent leur force par la « possession » !",
     "review": "manual",
     "locations": [
       [
@@ -289,7 +289,7 @@
   },
   {
     "source": "ウォッチャーの[力/ちから]を[借/か]りれば　[百人力/ひゃくにんりき]だ！\n[特別/とくべつ]な[人間/にんげん]や[妖怪/ようかい]を[見/み]つけたら　ガンガンとりつけよ！",
-    "french": "Avec la force des Watcheurs, tu vaux cent hommes !\nSi tu trouves un humain ou un Yo-kai spécial, possède-le sans hésiter !",
+    "french": "Avec les Watcheurs, tu en vaux cent ! Un humain ou\nYo-kai spécial ? Possède-le sans hésiter !",
     "review": "manual",
     "locations": [
       [
@@ -301,7 +301,7 @@
   },
   {
     "source": "このときに[CR2]『[昇天/しょうてん]ゲージ』[C]が[減/へ]っていくんだ！\nゲージがゼロになると[昇天/しょうてん]して　[CR2][戦/たたか]えなくなる[C]ぞ…！",
-    "french": "À ce moment-là, la [CR2]« jauge d'ascension »[C] diminue !\nSi elle tombe à zéro, il monte au ciel et [CR2]ne peut plus combattre[C]… !",
+    "french": "Là, la [CR2]« jauge d'ascension »[C] baisse ! À zéro,\nil monte au ciel et [CR2]ne combat plus[C]... !",
     "review": "manual",
     "locations": [
       [
@@ -313,7 +313,7 @@
   },
   {
     "source": "だが　[完全/かんぜん]に[昇天/しょうてん]する[前/まえ]なら　なんと[助/たす]けられる！！\n[気絶/きぜつ]してるヤツに[近/ちか]づき　<CMD_HELP>で[CR2][蘇生/そせい][C]してやれ！",
-    "french": "Mais tant qu'il n'est pas complètement monté au ciel, on peut le sauver !!\nApproche-toi de celui qui est évanoui et [CR2]ranime-le[C] avec <CMD_HELP> !",
+    "french": "Tant qu'il n'est pas monté au ciel, on peut le sauver !!\nApproche et [CR2]ranime-le[C] avec <CMD_HELP> !",
     "review": "manual",
     "locations": [
       [
@@ -325,7 +325,7 @@
   },
   {
     "source": "<CMD_HELP>を[押/お]しているあいだ　[昇天/しょうてん]ゲージがたまるぞ！\nゲージが[最大/さいだい]までたまると　そいつは[CR2][復活/ふっかつ][C]できるんだ！",
-    "french": "Tant que tu maintiens <CMD_HELP>, la jauge d'ascension se remplit !\nQuand elle est pleine, il peut [CR2]revenir au combat[C] !",
+    "french": "Maintiens <CMD_HELP> pour remplir la jauge d'ascension !\nPleine, il [CR2]revient au combat[C] !",
     "review": "manual",
     "locations": [
       [
@@ -337,7 +337,7 @@
   },
   {
     "source": "メンバー[全員/ぜんいん]が[気絶/きぜつ]か[昇天/しょうてん]すると　[CR2]ミッション[失敗/しっぱい][C]だ！\nその[前/まえ]に[復活/ふっかつ]させて　[CR2][全員/ぜんいん]でクリアを[目指/めざ]す[C]んだ！！",
-    "french": "Si tous les membres s'évanouissent ou montent au ciel, c'est l'[CR2]échec de la mission[C] !\nRanime-les avant et [CR2]vise la réussite tous ensemble[C] !!",
+    "french": "Si tous tombent ou montent au ciel, [CR2]échec[C] !\nRanimez-vous et [CR2]réussissez ensemble[C] !!",
     "review": "manual",
     "locations": [
       [
@@ -349,7 +349,7 @@
   },
   {
     "source": "マルチプレイやってて　おとも[妖怪/ようかい]もいないときは\n[昇天/しょうてん]しちゃったら　[何/なに]もできないって[思/おも]うでしょ？",
-    "french": "En multijoueur, sans Yo-kai compagnon,\ntu penses ne plus rien pouvoir faire une fois monté au ciel, non ?",
+    "french": "En multijoueur, sans Yo-kai compagnon, tu penses ne\nplus rien pouvoir faire une fois monté au ciel, non ?",
     "review": "manual",
     "locations": [
       [
@@ -361,7 +361,7 @@
   },
   {
     "source": "でも　そういうときは　[昇天/しょうてん]しても\n[CR2]『ぷらぷら[犬/けん]』[C]っていう　[犬/いぬ]のすがたになれるの。",
-    "french": "Mais dans ce cas, même monté au ciel,\ntu peux prendre la forme d'un chien appelé [CR2]« Chien baladeur »[C].",
+    "french": "Mais même monté au ciel, tu peux prendre\nla forme d'un [CR2]« Chien baladeur »[C].",
     "review": "manual",
     "locations": [
       [
@@ -385,7 +385,7 @@
   },
   {
     "source": "けど　ぷらぷら[犬/けん]になったら　[戦/たたか]えなくても\n[街/まち]をぷらぷら[歩/ある]きまわれて　[CR2][鬼玉/おにだま]とか[C]は[拾/ひろ]えるみたい。",
-    "french": "Mais en Chien baladeur, même sans pouvoir combattre,\ntu peux te balader en ville et ramasser [CR2]des Orboss, par exemple[C].",
+    "french": "En Chien baladeur, sans combattre, tu peux te\nbalader en ville et ramasser [CR2]des Orboss, par exemple[C].",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "すぐに[昇天/しょうてん]しちゃうヒトは　わんわん[吠/ほ]えながら\n[玉/たま]を[追/お]いかけまわしてるのが　お[似合/にあ]いかもね？",
-    "french": "Ceux qui montent au ciel trop vite feraient peut-être mieux\nde courir après des balles en aboyant, non ?",
+    "french": "Ceux qui montent au ciel trop vite feraient peut-être\nmieux de courir après des balles en aboyant, non ?",
     "review": "manual",
     "locations": [
       [
@@ -409,7 +409,7 @@
   },
   {
     "source": "ビッグボスに　ガチなバトルを[挑/いど]めるミッション…\nそれが[CR2]『ビッグボスミッション』[C]だ！",
-    "french": "La mission où l'on peut défier pour de vrai un Big Boss…\nc'est la [CR2]« mission Big Boss »[C] !",
+    "french": "La mission où l'on peut défier pour de vrai\nun Big Boss... c'est la [CR2]« mission Big Boss »[C] !",
     "review": "manual",
     "locations": [
       [
@@ -433,7 +433,7 @@
   },
   {
     "source": "ただし　ノーマルと[超/ちょう]モードでは　[CR2]レベル[制限/せいげん][C]がある！\n[Ｂ/バスターズ]レベルが[高/たか]すぎると　[一定/いってい]のレベルに[下/さ]げられるぞ！",
-    "french": "Mais en Normal et en mode Super, il y a une [CR2]limite de niveau[C] !\nSi ton niveau Blasters est trop élevé, il est ramené à un certain niveau !",
+    "french": "En Normal et Super, il y a une [CR2]limite de niveau[C] !\nUn niveau Blasters trop haut est ramené à ce seuil !",
     "review": "manual",
     "locations": [
       [
@@ -457,7 +457,7 @@
   },
   {
     "source": "そして…　お[前/まえ]らが　もし[超/ちょう]モードも[倒/たお]せたら…\n[最強最悪/さいきょうさいあく]の[CR2]『[極/ごく]モード』[C]ミッションが　ついに[解禁/かいきん]だ！",
-    "french": "Et… si vous arrivez aussi à battre le mode Super…\nles missions du [CR2]« mode Ultra »[C], les plus redoutables, seront enfin débloquées !",
+    "french": "Et si vous battez aussi le mode Super, les missions\ndu [CR2]« mode Ultra »[C], les pires, seront débloquées !",
     "review": "manual",
     "locations": [
       [
@@ -469,7 +469,7 @@
   },
   {
     "source": "[挑戦/ちょうせん]するには[CG2]『[Ｂ/ビー][極玉/ごくだま]』[C]が[必要/ひつよう]にはなるが…\nお[前/まえ]らもボスも[制限/せいげん]ナシの　[真/しん]の[最強決定戦/さいきょうけっていせん]だぞ！！",
-    "french": "Il te faudra un [CG2]« Orbe Ultra B »[C] pour les défier…\nmais c'est un vrai duel au sommet, sans limite ni pour vous ni pour le boss !!",
+    "french": "Il faut un [CG2]« Orbe Ultra B »[C] pour les défier...\nUn vrai duel au sommet, sans aucune limite !!",
     "review": "manual",
     "locations": [
       [
@@ -481,7 +481,7 @@
   },
   {
     "source": "そして　[CR2]ボスが[落/お]とす[素材/そざい][C]を[使/つか]えば　[特定/とくてい]の[種族/しゅぞく]への\nダメージがアップする[武器/ぶき]を　[超強化/ちょうきょうか]できる！",
-    "french": "Et avec les [CR2]matériaux que laissent les boss[C], tu peux énormément renforcer\nles armes qui infligent plus de dégâts à certaines tribus !",
+    "french": "Les [CR2]matériaux des boss[C] renforcent énormément\nles armes efficaces contre certaines tribus !",
     "review": "manual",
     "locations": [
       [
@@ -493,7 +493,7 @@
   },
   {
     "source": "[Ｂ/バスターズ]レベルを[上/あ]げまくるのもいいが　ビッグボスを[倒/たお]して\nガンガン[武器/ぶき]を[作/つく]るのも　[最強/さいきょう]への[道/みち]のひとつだぞ！",
-    "french": "Monter à fond son niveau Blasters, c'est bien, mais battre des Big Boss\npour fabriquer plein d'armes, c'est aussi un chemin vers la toute-puissance !",
+    "french": "Monter son niveau Blasters, c'est bien, mais battre\ndes Big Boss pour forger des armes aussi !",
     "review": "manual",
     "locations": [
       [

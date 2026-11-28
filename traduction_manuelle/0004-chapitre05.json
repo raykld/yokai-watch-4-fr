@@ -1,7 +1,7 @@
 [
   {
     "source": "みんな　おはよう！\n[未来/みらい]の[妖怪/ようかい]たち　[今日/きょう]もトラブル[起/お]こしてるかな…？",
-    "french": "Bonjour tout le monde !\nLes Yo-kai du futur vont encore nous causer des ennuis aujourd'hui… ?",
+    "french": "Bonjour tout le monde ! Les Yo-kai du futur vont\nencore nous causer des ennuis aujourd'hui... ?",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "ええ　オシラセッターにも[書/か]き[込/こ]みがありますね～。\nですが　パパッと[解決/かいけつ]しちゃいましょう！",
-    "french": "Oui, il y a encore des messages sur le fil d'infos…\nMais nous allons régler tout ça en un rien de temps !",
+    "french": "Oui, il y a encore des messages sur le fil d'infos...\nMais nous allons régler tout ça en un rien de temps !",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "わざわざ　トビラを[通/とお]ってくるぐらいだから\n[好奇心/こうきしん]が[強/つよ]いヤツばっかりで　[大変/たいへん]ね…。",
-    "french": "S'ils ont traversé la porte, c'est qu'ils sont tous\nbien trop curieux… On n'est pas sortis de l'auberge…",
+    "french": "S'ils ont traversé la porte, c'est qu'ils sont tous\nbien trop curieux... On n'est pas sortis de l'auberge...",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "ハァ…。",
-    "french": "Pfff…",
+    "french": "Pfff...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "[酒呑童子様/しゅてんどうじさま]を[追/お]ってきたはいいが\nこれから　どうしたものか…。",
-    "french": "J'ai suivi le seigneur Sodartha jusqu'ici,\nmais que faire, maintenant… ?",
+    "french": "J'ai suivi le seigneur Sodartha jusqu'ici,\nmais que faire, maintenant... ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "[失/う]せろと[言/い]われた[以上/いじょう]\n[姿/すがた]を[消/け]したままがいいのか…！？",
-    "french": "Puisqu'il m'a ordonné de disparaître,\ndevrais-je simplement rester à l'écart… ?!",
+    "french": "Puisqu'il m'a ordonné de disparaître,\ndevrais-je simplement rester à l'écart... ?!",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[何度/なんど]も[失敗/しっぱい]した　[私/わたし]にも[否/ひ]はありますが\nあそこまで[言/い]わなくてもいいのに…。",
-    "french": "J'ai ma part de responsabilité, avec tous mes échecs…\nMais il n'était pas obligé de me parler ainsi…",
+    "french": "J'ai ma part de responsabilité, avec mes échecs...\nMais il n'avait pas à me parler ainsi...",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[戦/たたか]いができなければ　ダメなヤツ[扱/あつか]いですか…！\nあの[方/かた]は　[洞潔/どうけつ]ばっかり　[洞潔/どうけつ]ばっかり…！",
-    "french": "Si je ne sais pas me battre, je ne vaux donc rien ?!\nIl n'y en a toujours que pour Yoros ! Yoros par-ci, Yoros par-là !",
+    "french": "Si je ne sais pas me battre, je ne vaux rien ?!\nToujours Yoros ! Yoros par-ci, Yoros par-là !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "（[変/か]わった[格好/かっこう]の[人/ひと]…）",
-    "french": "(Il est habillé bizarrement…)",
+    "french": "(Il est habillé bizarrement...)",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "（でもなんだか…　[具合/ぐあい][悪/わる]そう…。\nあの[人/ひと]　だいじょうぶかな…）",
-    "french": "(Mais… Il n'a pas l'air bien du tout…\nEst-ce qu'il va bien… ?)",
+    "french": "(Mais... Il n'a pas l'air bien du tout...\nEst-ce qu'il va bien... ?)",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "ああ　[私/わたし]はこれから　どうすべきか…！",
-    "french": "Ah, que vais-je devenir… ?!",
+    "french": "Ah, que vais-je devenir... ?!",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "あっ　あの…　おじさん　[大丈夫/だいじょうぶ]ですか？",
-    "french": "Euh… Monsieur… Vous allez bien ?",
+    "french": "Euh... Monsieur... Vous allez bien ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "ごっ…　ごめんなさい！　お[兄/にい]さん！",
-    "french": "Pa… Pardon ! Jeune homme !",
+    "french": "Pa... Pardon ! Jeune homme !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "（[顔/かお]に…　[紙/かみ]？\nこのお[兄/にい]さん　ちょっと[変/か]わってるかも…）",
-    "french": "(Du… papier sur le visage ?\nIl est vraiment un peu bizarre…)",
+    "french": "(Du... papier sur le visage ?\nIl est vraiment un peu bizarre...)",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "ハァ…　なんだ[子/こ]どもか…。\n[私/わたし]のことなんて　ほっといてください…。",
-    "french": "Pfff… Ce n'est qu'une enfant…\nLaisse-moi tranquille…",
+    "french": "Pfff... Ce n'est qu'une enfant...\nLaisse-moi tranquille...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "でも…　なんだか[具合/ぐあい]が[悪/わる]そうだし……",
-    "french": "Mais… Vous n'avez vraiment pas l'air bien…",
+    "french": "Mais... Vous n'avez vraiment pas l'air bien...",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "おうちの[人/ひと]に[連絡/れんらく]して\n[迎/むか]えにきてもらった[方/ほう]がいいかなって…。",
-    "french": "Je me disais qu'on pourrait prévenir votre famille\npour que quelqu'un vienne vous chercher…",
+    "french": "Je me disais qu'on pourrait prévenir votre famille\npour que quelqu'un vienne vous chercher...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[私/わたし]を[心配/しんぱい]する[者/もの]なんて　いないんですよ…。\n[私/わたし]は[主/あるじ]に[見捨/みす]てられたのです…　そして[離/はな]れ[離/ばな]れに…。",
-    "french": "Personne ne s'inquiète pour moi…\nMon maître m'a abandonné… Et nous voilà séparés…",
+    "french": "Personne ne s'inquiète pour moi...\nMon maître m'a abandonné... Et nous voilà séparés...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "えっと…\nその　アルジさんと…　ケンカしちゃったんですか？",
-    "french": "Euh…\nVous vous êtes disputé… avec votre maître ?",
+    "french": "Euh...\nVous vous êtes disputé... avec votre maître ?",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "ケンカというか　[呆/あき]れられたんですよ。\n「[失/う]せろ」とまで[言/い]われていますからね…。",
-    "french": "Une dispute ? Il en a surtout eu assez de moi.\nIl m'a même dit de « disparaître »…",
+    "french": "Une dispute ? Il en a surtout eu assez de moi.\nIl m'a même dit de « disparaître »...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "…しかし「[失/う]せろ」なんて\nちょっと[言/い]いすぎとは[思/おも]いませんか！？",
-    "french": "Mais enfin, « disparais »…\nVous ne trouvez pas ça un peu excessif ?!",
+    "french": "Mais enfin, « disparais »...\nVous ne trouvez pas ça un peu excessif ?!",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "そ　それはちょっと…　ひどいかも…！",
-    "french": "Si… C'est même plutôt méchant… !",
+    "french": "Si... C'est même plutôt méchant... !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "[私/わたし]は…　あの[方/かた]の[役/やく]に[立/た]ちたいだけなのに…\n[最近/さいきん]はちっとも　うまくいかなくてですね…！",
-    "french": "Je veux seulement lui être utile…\nMais ces derniers temps, tout va de travers… !",
+    "french": "Je veux seulement lui être utile...\nMais ces derniers temps, tout va de travers... !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "うーん…　その[人/ひと]も\nちょっと[言/い]いすぎたって[思/おも]ってるかも…。",
-    "french": "Hmm… Peut-être que lui aussi\nse dit qu'il est allé un peu trop loin…",
+    "french": "Hmm... Peut-être que lui aussi\nse dit qu'il est allé un peu trop loin...",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "そうでしょうかねぇ…。",
-    "french": "Vous croyez… ?",
+    "french": "Vous croyez... ?",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "わたしも　ともだちとケンカしちゃって\nお[話/はなし]もできなくなったこと　あったけれど…",
-    "french": "Moi aussi, je me suis déjà disputée avec une amie.\nOn n'arrivait même plus à se parler…",
+    "french": "Moi aussi, je me suis déjà disputée avec une amie.\nOn n'arrivait même plus à se parler...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "[少/すこ]し[時間/じかん]がたって　ちゃんとお[話/はなし]したら\nおたがい　[素直/すなお]にあやまれたんです。",
-    "french": "Mais après quelque temps, on a pu discuter calmement,\net on s'est toutes les deux excusées sincèrement.",
+    "french": "Mais après un moment, on a pu discuter calmement\net on s'est excusées sincèrement.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "お[兄/にい]さんも　アルジさんと　ちゃんとお[話/はなし]したら\n[仲直/なかなお]りできるんじゃないかなって…！",
-    "french": "Si vous prenez le temps de parler à votre maître,\nvous pourrez peut-être vous réconcilier, vous aussi… !",
+    "french": "Si vous prenez le temps de parler à votre maître,\nvous pourrez peut-être vous réconcilier, vous aussi... !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "そうですね…　[私/わたし]は[焦/あせ]りのあまり\n[自分/じぶん]がどうすべきかを　[見失/みうしな]っていたようです。",
-    "french": "Vous avez raison… À force de m'affoler,\nj'avais perdu de vue ce que je devais faire.",
+    "french": "Vous avez raison... À force de m'affoler,\nj'avais perdu de vue ce que je devais faire.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[言/い]い[訳/わけ]で　その[場/ば]しのぎをするのではなく\n[私/わたし]がどうしたいのかを　[伝/つた]えなくては…！",
-    "french": "Au lieu de me tirer d'affaire avec des excuses,\nje dois lui dire ce que je veux vraiment… !",
+    "french": "Au lieu de me tirer d'affaire avec des excuses,\nje dois lui dire ce que je veux vraiment... !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "はいっ！　がんばってください！\nお[兄/にい]さんのアルジさんと　[仲直/なかなお]りしてくださいねっ…！",
-    "french": "Oui ! Bon courage !\nJ'espère que vous vous réconcilierez avec lui… !",
+    "french": "Oui ! Bon courage !\nJ'espère que vous vous réconcilierez avec lui... !",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "…しまった。",
-    "french": "… Zut.",
+    "french": "... Zut.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "[私/わたし]は　[人間/にんげん]の[前/まえ]で　[姿/すがた]を[現/あらわ]していたのか…？",
-    "french": "Je me suis montré… devant une humaine… ?",
+    "french": "Je me suis montré... devant une humaine... ?",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[洞潔/どうけつ]にバレたら　なんと[言/い]われるか…！",
-    "french": "Si Yoros l'apprend, qu'est-ce que je vais entendre… !",
+    "french": "Si Yoros l'apprend, qu'est-ce que je vais entendre... !",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "しかし…　[人間/にんげん]に[悩/なや]みを[語/かた]っただけなのに…\nなぜか[心/こころ]が　スッと[軽/かる]くなったようだ……。\n",
-    "french": "Pourtant… Je n'ai fait que confier mes soucis à une humaine…\nEt, étrangement, je me sens bien plus léger…\n",
+    "french": "Pourtant... j'ai juste confié mes soucis\nà une humaine... Et étrangement, je me sens léger...\n",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "…ふしぎな　[女/おんな]の[子/こ]だったな。",
-    "french": "… Quelle étrange petite fille.",
+    "french": "... Quelle étrange petite fille.",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "でも　[未来妖怪/みらいようかい]トラブルは　あと[少/すこ]しだ！\n[今日/きょう]も[気合/きあ]いをいれて　がんばろう！",
-    "french": "Mais les problèmes causés par les Yo-kai du futur sont presque réglés !\nAllez, on donne tout aujourd'hui aussi !",
+    "french": "Les problèmes des Yo-kai du futur sont presque\nréglés ! Allez, on donne tout aujourd'hui aussi !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "フクロウ　お[前/まえ]\nわざわざ　この[世界/せかい]まで[追/お]ってきたのか？",
-    "french": "Owl… Tu m'as suivi\njusque dans ce monde ?",
+    "french": "Owl... Tu m'as suivi\njusque dans ce monde ?",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[失/う]せろと[言/い]ったはずだが。\nそれとも　オレの[手/て]で[消/き]えたいのか？",
-    "french": "Je t'avais dit de disparaître.\nÀ moins que tu ne préfères que je m'en charge moi-même ?",
+    "french": "Je t'avais dit de disparaître. À moins que tu\nne préfères que je m'en charge moi-même ?",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "いえ…！　き　[消/き]えません！\nどうか　[酒呑童子様/しゅてんどうじさま]のお[役/やく]に[立/た]たせてください！",
-    "french": "Non… ! Je… Je ne disparaîtrai pas !\nJe vous en prie, laissez-moi vous être utile, seigneur Sodartha !",
+    "french": "Non... ! Je... Je ne disparaîtrai pas ! Je vous en prie,\nlaissez-moi vous être utile, seigneur Sodartha !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "[聞/き]き[分/わ]けのないやつめ…！",
-    "french": "Tu ne comprends donc rien… !",
+    "french": "Tu ne comprends donc rien... !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "…ほう？",
-    "french": "… Vraiment ?",
+    "french": "... Vraiment ?",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[主/あるじ]の[力/ちから]になりたいという[気持/きも]ちは　[変/か]わりません。\nどうか[今一度/いまいちど]　[私/わたし]にチャンスを…！！",
-    "french": "Mon désir de servir mon maître n'a pas changé.\nJe vous en prie, accordez-moi une dernière chance… !",
+    "french": "Mon désir de servir mon maître n'a pas changé.\nJe vous en prie, accordez-moi une dernière chance... !",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "…そこまで[言/い]うなら　その[望/のぞ]み　かなえてやろう。\nただし　これが[本当/ほんとう]に[最後/さいご]だ。",
-    "french": "… Puisque tu insistes tant, je vais accéder à ton souhait.\nMais cette fois, ce sera vraiment la dernière.",
+    "french": "... Puisque tu insistes, j'accède à ton souhait.\nMais ce sera vraiment la dernière fois.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[姫/ひめ]はいる…！\n[今度/こんど]こそ　[姫/ひめ]を[見/み]つけるんだ！！",
-    "french": "La princesse est ici… !\nCette fois, trouve-la !",
+    "french": "La princesse est ici... !\nCette fois, trouve-la !",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "お…　[鬼桜/おにざくら]が…！",
-    "french": "Le… Le cerisier Oni… !",
+    "french": "Le... Le cerisier Oni... !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "……！？\nまさか…　[姫/ひめ]はこの[世界/せかい]に！？",
-    "french": "… ?!\nLa princesse serait dans ce monde ?!",
+    "french": "... ?!\nLa princesse serait dans ce monde ?!",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "ああ　この[反応/はんのう]…　まちがいない。\n[姫/ひめ]は　この[世界/せかい]のどこかにおられる…。",
-    "french": "Oui, cette réaction ne laisse aucun doute.\nLa princesse se trouve quelque part dans ce monde…",
+    "french": "Oui, cette réaction ne laisse aucun doute.\nLa princesse se trouve quelque part dans ce monde...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "…[今/いま]すぐに　さがしだせ！\nそして[連/つ]れてこい…　このオレのもとにな！",
-    "french": "… Pars immédiatement à sa recherche !\nEt ramène-la… auprès de moi !",
+    "french": "... Pars immédiatement à sa recherche !\nEt ramène-la... auprès de moi !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "は…　ははっ！！\n[必/かなら]ずや　そのご[期待/きたい]に[報/むく]いてみせます！",
-    "french": "O… Oui, mon seigneur !\nJe me montrerai digne de votre confiance !",
+    "french": "O... Oui, mon seigneur !\nJe me montrerai digne de votre confiance !",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "…どこまでも　[人/ひと]にすがらないと\n[生/い]きていけないヤツですね。",
-    "french": "… Il est donc incapable de vivre\nsans toujours s'accrocher à quelqu'un.",
+    "french": "... Il est donc incapable de vivre\nsans toujours s'accrocher à quelqu'un.",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "だが…　あいつがあれだけ\n[食/く]い[下/さ]がってきたのは…　これが[初/はじ]めてだな。",
-    "french": "Pourtant… C'est la première fois\nqu'il me tient tête avec autant d'insistance.",
+    "french": "Pourtant... C'est la première fois\nqu'il me tient tête avec autant d'insistance.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "よかった…！",
-    "french": "Quel soulagement… !",
+    "french": "Quel soulagement... !",
     "review": "manual",
     "locations": [
       [
@@ -698,7 +698,7 @@
   },
   {
     "source": "あっ　イナホさんに　まかせっぱなしだった…！\n[早/はや]くもどって　[次/つぎ]の[作戦/さくせん]を[考/かんが]えよう！",
-    "french": "Oh ! On a laissé Ariane s'en occuper toute seule… !\nRetournons vite là-bas pour réfléchir à la suite !",
+    "french": "Oh ! On a laissé Ariane s'en occuper toute seule... !\nRetournons vite là-bas pour réfléchir à la suite !",
     "review": "manual",
     "locations": [
       [
@@ -731,7 +731,7 @@
   },
   {
     "source": "こっちは[異状/いじょう]ナシです！\nちょっとホッとしたような　ガッカリなような…。",
-    "french": "Rien à signaler de notre côté !\nJe suis à la fois soulagée et un peu déçue…",
+    "french": "Rien à signaler de notre côté !\nJe suis à la fois soulagée et un peu déçue...",
     "review": "manual",
     "locations": [
       [
@@ -764,7 +764,7 @@
   },
   {
     "source": "いやいや～　[夢/ゆめ]の[未来世界/みらいせかい]への[入/い]り[口/ぐち]を　[目/め]の[前/まえ]にして\n[我/われ]ながら　よくガマンできたな～って！",
-    "french": "Eh oui ! Avec la porte de ce futur de rêve juste devant moi,\nje trouve que j'ai fait preuve d'une retenue admirable !",
+    "french": "Eh oui ! Avec la porte du futur juste devant moi,\nj'ai fait preuve d'une retenue admirable !",
     "review": "manual",
     "locations": [
       [
@@ -775,7 +775,7 @@
   },
   {
     "source": "グフフ…　あのトビラの[奥/おく]の[異世界感/いせかいかん]…\n……ジュルリ。",
-    "french": "Hé hé… Ce monde mystérieux, de l'autre côté…\n… J'en salive.",
+    "french": "Hé hé... Ce monde mystérieux, de l'autre côté...\n... J'en salive.",
     "review": "manual",
     "locations": [
       [
@@ -808,7 +808,7 @@
   },
   {
     "source": "[妖怪探偵団/ようかいたんていだん]…！？\n[厄介/やっかい]な[連中/れんちゅう]が　こんなところにまで…！",
-    "french": "Les détectives Yo-kai… ?!\nCes gêneurs sont donc venus jusqu'ici… !",
+    "french": "Les détectives Yo-kai... ?!\nCes gêneurs sont donc venus jusqu'ici... !",
     "review": "manual",
     "locations": [
       [
@@ -819,7 +819,7 @@
   },
   {
     "source": "しかし　それよりも　あの[少女/しょうじょ]…！",
-    "french": "Mais surtout… Cette jeune fille… !",
+    "french": "Mais surtout... Cette jeune fille... !",
     "review": "manual",
     "locations": [
       [
@@ -830,7 +830,7 @@
   },
   {
     "source": "[妖怪/ようかい]ウォッチを　[持/も]っていないにもかかわらず\n[当/あ]たり[前/まえ]のように[妖怪/ようかい]が[見/み]え　ごく[自然/しぜん]に[会話/かいわ]を…！",
-    "french": "Elle ne porte aucune Yo-kai Watch,\net pourtant elle voit les Yo-kai et leur parle tout naturellement… !",
+    "french": "Elle ne porte aucune Yo-kai Watch, et pourtant elle\nvoit les Yo-kai et leur parle tout naturellement... !",
     "review": "manual",
     "locations": [
       [
@@ -841,7 +841,7 @@
   },
   {
     "source": "しかも　あれほどまで　[慕/した]われているとは…！\nあのお[方/かた]こそ　[姫/ひめ]にちがいない…！！",
-    "french": "Et ils lui témoignent tant d'affection… !\nC'est forcément elle, la princesse… !",
+    "french": "Et ils lui témoignent tant d'affection... !\nC'est forcément elle, la princesse... !",
     "review": "manual",
     "locations": [
       [
@@ -896,7 +896,7 @@
   },
   {
     "source": "い…　いやダニ！\nこいつ　ブキミな[服/ふく]でおっかないダニ！",
-    "french": "N… Non !\nAvec ses vêtements lugubres, il me fiche la trouille !",
+    "french": "N... Non !\nAvec ses vêtements lugubres, il me fiche la trouille !",
     "review": "manual",
     "locations": [
       [
@@ -918,7 +918,7 @@
   },
   {
     "source": "あなたこそが　[私/わたし]たちのさがしていた…\n[姫/ひめ]…！！",
-    "french": "Vous êtes celle que nous cherchions…\nNotre princesse… !",
+    "french": "Vous êtes celle que nous cherchions...\nNotre princesse... !",
     "review": "manual",
     "locations": [
       [
@@ -929,7 +929,7 @@
   },
   {
     "source": "えっ…　[姫/ひめ]…！？",
-    "french": "Hein… La princesse… ?!",
+    "french": "Hein... La princesse... ?!",
     "review": "manual",
     "locations": [
       [
@@ -940,7 +940,7 @@
   },
   {
     "source": "ワタシが…　プリンセス！？",
-    "french": "Moi… Une princesse ?!",
+    "french": "Moi... Une princesse ?!",
     "review": "manual",
     "locations": [
       [
@@ -973,7 +973,7 @@
   },
   {
     "source": "これは　これは…　まさか\nヒロインさらわれ[展開/てんかい]ってヤツですかぁー！？",
-    "french": "Ça alors… Serait-ce\nle moment où l'héroïne se fait enlever ?!",
+    "french": "Ça alors... Serait-ce\nle moment où l'héroïne se fait enlever ?!",
     "review": "manual",
     "locations": [
       [
@@ -995,7 +995,7 @@
   },
   {
     "source": "[姫/ひめ]さえ[連/つ]れていけば　あのお[方/かた]に…！",
-    "french": "Si je lui ramène la princesse, alors il… !",
+    "french": "Si je lui ramène la princesse, alors il... !",
     "review": "manual",
     "locations": [
       [
@@ -1006,7 +1006,7 @@
   },
   {
     "source": "おひゃああ～～！？\nおー　たー　すー　けー　！　！",
-    "french": "Ouaaah ?!\nAu… se… cours !",
+    "french": "Ouaaah ?!\nAu... se... cours !",
     "review": "manual",
     "locations": [
       [
@@ -1028,7 +1028,7 @@
   },
   {
     "source": "どどど　どうしよう！？\nイナホさんが　さらわれちゃった！？",
-    "french": "Qu… Qu'est-ce qu'on fait ?!\nAriane s'est fait enlever !",
+    "french": "Qu... Qu'est-ce qu'on fait ?!\nAriane s'est fait enlever !",
     "review": "manual",
     "locations": [
       [
@@ -1039,7 +1039,7 @@
   },
   {
     "source": "わりと…　ノリノリだったけど。",
-    "french": "Elle avait pourtant l'air… plutôt emballée.",
+    "french": "Elle avait pourtant l'air... plutôt emballée.",
     "review": "manual",
     "locations": [
       [
@@ -1083,7 +1083,7 @@
   },
   {
     "source": "フクロウってヤツは　どこにいるんダニ！？\n[敵/てき]のアジトとか[秘密基地/ひみつきち]とか　そういうのないダニ！？",
-    "french": "Il est où, ce Owl ?!\nIls ont pas un repaire, une base secrète ou un truc du genre ?!",
+    "french": "Il est où, ce Owl ?! Ils ont pas un repaire,\nune base secrète ou un truc du genre ?!",
     "review": "manual",
     "locations": [
       [
@@ -1094,7 +1094,7 @@
   },
   {
     "source": "ごめん　それはちょっと[分/わ]からないな…。\nあの[妖怪/ようかい]たち　いつも[急/きゅう]に[出/で]てくるからね…。",
-    "french": "Désolé, je ne sais pas trop…\nCes Yo-kai surgissent toujours sans prévenir…",
+    "french": "Désolé, je ne sais pas trop...\nCes Yo-kai surgissent toujours sans prévenir...",
     "review": "manual",
     "locations": [
       [
@@ -1105,7 +1105,7 @@
   },
   {
     "source": "そうダニ！　『アレ』をたどれば\nイナホの[居場所/いばしょ]が　わかるかもダニ…！",
-    "french": "Mais oui ! Si on suit cette piste,\non pourra peut-être retrouver Ariane… !",
+    "french": "Mais oui ! Si on suit cette piste,\non pourra peut-être retrouver Ariane... !",
     "review": "manual",
     "locations": [
       [
@@ -1138,7 +1138,7 @@
   },
   {
     "source": "イナホがいそうなところは…\nずばり…！",
-    "french": "Pour savoir où se trouve Ariane…\nIl suffit de… !",
+    "french": "Pour savoir où se trouve Ariane...\nIl suffit de... !",
     "review": "manual",
     "locations": [
       [
@@ -1149,7 +1149,7 @@
   },
   {
     "source": "くんくん。",
-    "french": "Snif, snif…",
+    "french": "Snif, snif...",
     "review": "manual",
     "locations": [
       [

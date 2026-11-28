@@ -34,7 +34,7 @@
   },
   {
     "source": "[鬼族最強/おにぞくさいきょう]たる[所以/ゆえん]…\n[今/いま]こそ　[教/おし]えてやろう！",
-    "french": "La raison pour laquelle je suis la plus forte du clan des onis…\nje vais te l'apprendre maintenant !",
+    "french": "La raison pour laquelle je suis la plus forte du clan\ndes onis... je vais te l'apprendre maintenant !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[友/とも]との[絆/きずな]を　[力/ちから]に[変/か]えるか…。\nそれでこそ<NAME_NATSUME_8>だ！",
-    "french": "Tu changes les liens avec tes amis en force…\nC'est bien toi, <NAME_NATSUME_8> !",
+    "french": "Tu changes les liens avec tes amis en force...\nC'est bien toi, <NAME_NATSUME_8> !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "…[勝/か]った…？\n[私/わたし]　[朱夏/しゅか]に[勝/か]ったの？",
-    "french": "… J'ai gagné… ?\nJ'ai battu Kaïa ?",
+    "french": "... J'ai gagné... ?\nJ'ai battu Kaïa ?",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "くっ…　まさかこれほどとは…。\n[本当/ほんとう]に[強/つよ]くなったのだな…。",
-    "french": "Ngh… je ne pensais pas à ce point…\nTu es vraiment devenue forte…",
+    "french": "Ngh... je ne pensais pas à ce point...\nTu es vraiment devenue forte...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[僕/ぼく]も[気/き]になる…かな。",
-    "french": "Moi aussi… ça m'intrigue un peu.",
+    "french": "Moi aussi... ça m'intrigue un peu.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "これが…　[玄冬/げんとう]の…。",
-    "french": "Voici donc… celle de Cyanta…",
+    "french": "Voici donc... celle de Cyanta...",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "ふむ…　それで？\n[実際/じっさい]に[会/あ]ってみてどうだ？",
-    "french": "Hmm… alors ?\nQu'en penses-tu, maintenant qu'on se rencontre ?",
+    "french": "Hmm... alors ?\nQu'en penses-tu, maintenant qu'on se rencontre ?",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[記憶/きおく]を[思/おも]い[出/だ]したときも　[感/かん]じたんだけど\nやっぱり[僕/ぼく]らって　[似/に]てるのかなって…。",
-    "french": "Je l'ai déjà ressenti quand mes souvenirs sont revenus,\nmais on se ressemble vraiment, je crois…",
+    "french": "Je l'ai déjà ressenti quand mes souvenirs sont\nrevenus, mais on se ressemble vraiment, je crois...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "やはり[私/わたし]の…\nこの[玄冬/げんとう]の[生/う]まれ[変/か]わりなのだなと。",
-    "french": "Tu es bien la réincarnation…\nde moi, Cyanta.",
+    "french": "Tu es bien la réincarnation...\nde moi, Cyanta.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "さっそくだが　[確/たし]かめたいことがある。\n[私/わたし]と[剣/けん]を[交/まじ]えてはもらえないだろうか？",
-    "french": "Sans attendre, il y a quelque chose que je veux vérifier.\nAccepterais-tu de croiser le fer avec moi ?",
+    "french": "Sans attendre, il y a quelque chose que je veux\nvérifier. Accepterais-tu de croiser le fer avec moi ?",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "[朱夏様/しゅかさま]の[覚醒/かくせい]や　[破邪/はじゃ]の[力/ちから]によるところも\nあったのは[承知/しょうち]している。",
-    "french": "Je sais que l'éveil de dame Kaïa\net le pouvoir de purification y étaient pour quelque chose.",
+    "french": "Je sais que l'éveil de dame Kaïa et le pouvoir\nde purification y étaient pour quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "[僕/ぼく]たちの…　[力/ちから]…。",
-    "french": "Notre… force…",
+    "french": "Notre... force...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "これはあくまで[私/わたし]の[予見/よけん]だが\nその[未知/みち]なる[力/ちから]の[源/みなもと]は　お[前/まえ]たちの[繋/つな]がりの[深/ふか]さ…",
-    "french": "Ce n'est qu'une intuition de ma part, mais je pense que la source\nde ce pouvoir inconnu est la profondeur de ce qui vous unit…",
+    "french": "Simple intuition, mais je pense que ce pouvoir inconnu\nvient de la profondeur de ce qui vous unit...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "…わかった。\n[言/い]っておくけど　[手/て]は[抜/ぬ]かないよ！",
-    "french": "… D'accord.\nMais je te préviens, je ne retiendrai pas mes coups !",
+    "french": "... D'accord.\nMais je te préviens, je ne retiendrai pas mes coups !",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "お[前/まえ]たちの[絆/きずな]の[力/ちから]…　[見/み]せてみよ！",
-    "french": "La force de votre lien… montre-la-moi !",
+    "french": "La force de votre lien... montre-la-moi !",
     "review": "manual",
     "locations": [
       [

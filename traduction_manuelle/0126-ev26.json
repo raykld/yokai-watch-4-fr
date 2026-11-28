@@ -1,7 +1,7 @@
 [
   {
     "source": "コラコラ　ここは[人/ひと]の[子/こ]が[来/く]るところではない！\n[妖怪/ようかい]に[食/く]われても[知/し]らんぞ？",
-    "french": "Hé, hé, ce n'est pas un endroit pour les enfants humains !\nSi un Yo-kai te dévore, tant pis pour toi !",
+    "french": "Hé, hé, ce n'est pas un endroit pour les enfants\nhumains ! Si un Yo-kai te dévore, tant pis pour toi !",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "もしや[迷子/まいご]か？　であれば[後/うし]ろのトビラから…\n[何/なん]だ　ちがうのか。",
-    "french": "Tu t'es perdu ? Dans ce cas, par la porte derrière toi…\nQuoi, ce n'est pas ça ?",
+    "french": "Tu t'es perdu ? Dans ce cas, par la porte derrière toi...\nQuoi, ce n'est pas ça ?",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "[鬼/おに]の[聖地/せいち]…？\n[何/なに]があるの？",
-    "french": "Le lieu sacré des onis… ?\nQu'est-ce qu'il y a ?",
+    "french": "Le lieu sacré des onis... ?\nQu'est-ce qu'il y a ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "[鬼/おに]の[聖地/せいち]…？\n[何/なに]があるんですか？",
-    "french": "Le lieu sacré des onis… ?\nQu'est-ce qu'il y a ?",
+    "french": "Le lieu sacré des onis... ?\nQu'est-ce qu'il y a ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "[鬼/おに]の[聖地/せいち]…？\n[何/なに]があるんだ？",
-    "french": "Le lieu sacré des onis… ?\nQu'est-ce qu'il y a ?",
+    "french": "Le lieu sacré des onis... ?\nQu'est-ce qu'il y a ?",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "まさか　[何/なに]も[知/し]らんで[来/き]たのか？\nここは　[鬼族/おにぞく]の[英雄/えいゆう]『[白秋様/はくしゅうさま]の[像/ぞう]』がある[場所/ばしょ]じゃ！",
-    "french": "Ne me dis pas que tu es venu sans rien savoir ?\nC'est ici que se trouve la « statue du seigneur Ombrun », le héros du clan des onis !",
+    "french": "Tu es venu sans rien savoir ? Ici se trouve\nla « statue du seigneur Ombrun », héros des oni !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[白秋様/はくしゅうさま]はな　[朱夏様/しゅかさま]の[近衛騎士/このえきし]であると[同時/どうじ]に\n[数々/かずかず]の[武功/ぶこう]を[挙/あ]げた[名将/めいしょう]でもあった。",
-    "french": "Le seigneur Ombrun était le chevalier de la garde de dame Kaïa,\nmais aussi un grand général aux nombreux faits d'armes.",
+    "french": "Le seigneur Ombrun, chevalier de la garde de Kaïa,\nétait aussi un grand général glorieux.",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[朱夏様/しゅかさま]のお[父上/ちちうえ]が　[永/なが]く[妖魔界/ようまかい]を[治/おさ]められたのも\n[白秋様/はくしゅうさま]の[働/はたら]きによるところが　[大/おお]きいと[言/い]われておる。",
-    "french": "On dit que si le père de dame Kaïa a pu gouverner si longtemps le monde des Yo-kai,\nc'est en grande partie grâce au seigneur Ombrun.",
+    "french": "Si le père de dame Kaïa a pu régner si longtemps,\nc'est en grande partie grâce au seigneur Ombrun.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[白秋/はくしゅう]…　ずっと[朱夏/しゅか]のお[父/とう]さんを[支/ささ]えてたのね…。\nねえ　その[像/ぞう]　[見/み]に[行/い]ってもいい？",
-    "french": "Ombrun… il a toujours soutenu le père de Kaïa…\nDis, je peux aller voir cette statue ?",
+    "french": "Ombrun... il a toujours soutenu le père de Kaïa...\nDis, je peux aller voir cette statue ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[一国/いっこく]の[歴史/れきし]の[柱/はしら]だったなんて　すごいな…。\nその[像/ぞう]　[見/み]に[行/い]ってもいい？",
-    "french": "Avoir été un pilier de l'histoire d'un pays, c'est incroyable…\nJe peux aller voir cette statue ?",
+    "french": "Avoir été un pilier de l'histoire d'un pays,\nc'est incroyable... Je peux aller voir cette statue ?",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "なんか[自分/じぶん]が[褒/ほ]められてるようで　ムズムズするなぁ。\nその[像/ぞう]　[見/み]に[行/い]ってもいいか？",
-    "french": "J'ai l'impression qu'on me fait des compliments, ça me gratte un peu.\nJe peux aller voir cette statue ?",
+    "french": "J'ai l'impression qu'on me fait des compliments,\nça me gratte un peu. Je peux aller voir cette statue ?",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "……。\n[本当/ほんとう]に[行/い]く[気/き]か？",
-    "french": "……\nTu comptes vraiment y aller ?",
+    "french": "...\nTu comptes vraiment y aller ?",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "そういうことは[早/はや]く[言/い]え！\nふむ　であれば[像/ぞう]も[見/み]つけられるかもしれんな…。",
-    "french": "Fallait le dire plus tôt !\nHmm, dans ce cas, vous pourriez trouver la statue…",
+    "french": "Fallait le dire plus tôt !\nHmm, dans ce cas, vous pourriez trouver la statue...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "オレが　[白秋/はくしゅう]の[像/ぞう]に[触/ふ]れたら\nなんか[分/わ]かるかな…？",
-    "french": "Si je touche la statue d'Ombrun,\nje comprendrai peut-être quelque chose… ?",
+    "french": "Si je touche la statue d'Ombrun,\nje comprendrai peut-être quelque chose... ?",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "これだよね？\n[白秋/はくしゅう]の[像/ぞう]って…。",
-    "french": "C'est ça, non ?\nLa statue d'Ombrun…",
+    "french": "C'est ça, non ?\nLa statue d'Ombrun...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "これよね？\n[白秋/はくしゅう]の[像/ぞう]って…。",
-    "french": "C'est bien ça, non ?\nLa statue d'Ombrun…",
+    "french": "C'est bien ça, non ?\nLa statue d'Ombrun...",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "あれ…？\nなんだか　[懐/なつ]かしい[感/かん]じがするな…。",
-    "french": "Tiens… ?\nJ'ai une drôle d'impression de déjà-vu…",
+    "french": "Tiens... ?\nJ'ai une drôle d'impression de déjà-vu...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>に[代/か]わろう。\nきっと　[何/なに]かわかるはず…！",
-    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement comprendre quelque chose… !",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement comprendre quelque chose... !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>くんに[代/か]わろう。\nきっと　[何/なに]かわかるはず…！",
-    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement comprendre quelque chose… !",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement comprendre quelque chose... !",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>に[代/か]わろう。\nきっと　[何/なに]かを[感/かん]じるはずよ…！",
-    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement ressentir quelque chose… !",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement ressentir quelque chose... !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>に[代/か]わろう。\nきっと　[何/なに]かを[感/かん]じるはずだ…。",
-    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement ressentir quelque chose…",
+    "french": "Laissons la place à <NAME_AKINORI_8>.\nIl va sûrement ressentir quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[温/あたた]かいような　うれしいような\n[不思議/ふしぎ]な[気分/きぶん]だな…。　てことは…",
-    "french": "Une impression étrange, chaleureuse,\ncomme de la joie… Ça veut dire que…",
+    "french": "Une impression étrange, chaleureuse,\ncomme de la joie... Ça veut dire que...",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ここに[白秋/はくしゅう]の[像/ぞう]が\nあったなんてな…。",
-    "french": "Je ne savais pas qu'il y avait\nune statue d'Ombrun ici…",
+    "french": "Je ne savais pas qu'il y avait\nune statue d'Ombrun ici...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "ふっ…　だったな！",
-    "french": "Hmph… c'est vrai !",
+    "french": "Hmph... c'est vrai !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "よ　よっしゃ！\nオレたちの[勝/か]ちーー！",
-    "french": "O… ouais !\nOn a gagné !",
+    "french": "O... ouais !\nOn a gagné !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "だ…だてに[修羅場/しゅらば]は\nくぐっちゃいないぜ…！",
-    "french": "J'ai… pas traversé tous ces combats\npour rien… !",
+    "french": "J'ai... pas traversé tous ces combats\npour rien... !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "う～ん…　[白秋/はくしゅう]は\nあんなにムキムキなのになー。",
-    "french": "Hmm… Ombrun est\ntellement musclé, lui…",
+    "french": "Hmm... Ombrun est\ntellement musclé, lui...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[体型/たいけい]は…　まぁアレだけど\n[人柄/ひとがら]は　[似/に]てると[思/おも]うわよ。",
-    "french": "Côté silhouette… bon, c'est autre chose,\nmais côté caractère, je trouve que vous vous ressemblez.",
+    "french": "Côté silhouette... bon, c'est autre chose, mais côté\ncaractère, je trouve que vous vous ressemblez.",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[人/ひと]の[心/こころ]が[分/わ]かるところとかね。\n[体型/たいけい]は…　まぁ　ね。",
-    "french": "Votre façon de comprendre les autres, par exemple.\nCôté silhouette… bon, voilà.",
+    "french": "Votre façon de comprendre les autres, par exemple.\nCôté silhouette... bon, voilà.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "ありがとう…　いや[待/ま]て！\nなんか　うれしくないぞ！",
-    "french": "Merci… non, attends !\nÇa me fait pas plaisir du tout !",
+    "french": "Merci... non, attends !\nÇa me fait pas plaisir du tout !",
     "review": "manual",
     "locations": [
       [

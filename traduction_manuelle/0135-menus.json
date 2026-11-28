@@ -1,7 +1,7 @@
 [
   {
     "source": "たまったＧＰと　[景品/けいひん]を[交換/こうかん]したいときは\n[受付横/うけつけよこ]の[CR2]『[怪/かい][品/ひん][交換/こうかん]』[C]で　[CG2]ドンヨリーヌ[C]に[頼/たの]むといい。",
-    "french": "Pour échanger tes PS contre des prix, va au [CR2]« Échange d'objets »[C]\nà côté de l'accueil et adresse-toi à [CG2]Dismarelda[C].",
+    "french": "Pour échanger tes PS, va à l'[CR2]« Échange d'objets »[C]\nprès de l'accueil et parle à [CG2]Dismarelda[C].",
     "review": "manual",
     "locations": [
       [
@@ -49,7 +49,7 @@
   },
   {
     "source": "そして　[相手/あいて]のメンバー[全員/ぜんいん]を[土俵/どひょう]の[外/そと]に[落/お]とせたら\nその[取組/とりくみ]に[勝利/しょうり]！　[CR2]『[白星/しろぼし]』[C]がつくってワケだな。",
-    "french": "Et si tu sors du ring tous les membres adverses,\ntu gagnes le combat ! Tu obtiens une [CR2]« étoile blanche »[C].",
+    "french": "Et si tu sors du ring tous les membres adverses, tu\ngagnes le combat ! Tu obtiens une [CR2]« étoile blanche »[C].",
     "review": "manual",
     "locations": [
       [
@@ -97,7 +97,7 @@
   },
   {
     "source": "[大相撲/おおずもう]では　いかに[土俵/どひょう]の[外/そと]に[落/お]とすかの[勝負/しょうぶ]となる。\nそこで　まず[重要/じゅうよう]になるのが[CR2]『ノックバック』[C]だ。",
-    "french": "Au sumo, tout se joue sur ta façon de sortir l'adversaire du ring.\nLe premier point essentiel, c'est le [CR2]« recul »[C].",
+    "french": "Au sumo, tout se joue sur la sortie du ring.\nPremier point essentiel : le [CR2]« recul »[C].",
     "review": "manual",
     "locations": [
       [
@@ -109,7 +109,7 @@
   },
   {
     "source": "[土俵/どひょう]の[上/うえ]で[攻撃/こうげき]を[受/う]けると　ズサーッ！と[後/うし]ろに\nノックバックし　[CR2][土俵/どひょう]の[外/そと]に[落/お]とせる[C][場合/ばあい]があるのだ！",
-    "french": "Quand on reçoit une attaque sur le ring, on recule d'un coup,\net on peut parfois être [CR2]sorti du ring[C] !",
+    "french": "Quand on reçoit une attaque sur le ring, on recule\nd'un coup, et on peut parfois être [CR2]sorti du ring[C] !",
     "review": "manual",
     "locations": [
       [
@@ -121,7 +121,7 @@
   },
   {
     "source": "ただし　ノックバックで[土俵/どひょう]の[外/そと]に[落/お]とそうとしても\n[残/のこ]りＨＰが[多/おお]ければ　[CR2][土俵際/どひょうぎわ]で[踏/ふ]みとどまる[C]ぞ！",
-    "french": "Mais même avec un recul, si l'adversaire a encore beaucoup de PV,\nil [CR2]résiste au bord du ring[C] !",
+    "french": "Mais même avec un recul, si l'adversaire a encore\nbeaucoup de PV, il [CR2]résiste au bord du ring[C] !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "また　[相撲/すもう]バトルで　[何度/なんど]も[相手/あいて]を[攻撃/こうげき]すると\n[耐/た]えきれずに[CR2]『ふらふら[状態/じょうたい]』[C]になることがある。",
-    "french": "Et si tu attaques souvent l'adversaire pendant un combat de sumo,\nil peut finir [CR2]« étourdi »[C].",
+    "french": "Et si tu attaques souvent l'adversaire pendant\nun combat de sumo, il peut finir [CR2]« étourdi »[C].",
     "review": "manual",
     "locations": [
       [
@@ -157,7 +157,7 @@
   },
   {
     "source": "ふらふら[状態/じょうたい]は　[CR2]ニガテ[属性/ぞくせい][C]の[攻撃/こうげき]だと[発生/はっせい]しやすい。\nさらに　[CR2]ＨＰをゼロにする[C]と[確実/かくじつ]に[発生/はっせい]するのだ！",
-    "french": "L'étourdissement survient facilement avec un [CR2]élément faible[C].\nEt si tu fais [CR2]tomber ses PV à zéro[C], il survient à coup sûr !",
+    "french": "L'étourdissement vient vite avec un [CR2]élément faible[C],\net toujours si ses [CR2]PV tombent à zéro[C] !",
     "review": "manual",
     "locations": [
       [
@@ -169,7 +169,7 @@
   },
   {
     "source": "ＨＰをゼロにしても　ふらふら[状態/じょうたい]で[攻撃/こうげき]を[当/あ]てずに\n[一定時間/いっていじかん]が[経/た]つと[回復/かいふく]するぞ…！　チャンスは[逃/のが]すな！",
-    "french": "Même à zéro PV, si tu ne frappes pas l'adversaire étourdi,\nil récupère au bout d'un moment… ! Ne rate pas ta chance !",
+    "french": "À zéro PV, si tu ne frappes pas l'adversaire étourdi,\nil récupère ! Ne rate pas ta chance !",
     "review": "manual",
     "locations": [
       [
@@ -181,7 +181,7 @@
   },
   {
     "source": "『ノックバック』で[攻/せ]めつつ『ぶっとばし』を[狙/ねら]う…！\nそれが　[相撲/すもう]バトルの[戦/たたか]い[方/かた]なのだ…！！",
-    "french": "Attaquer avec le « recul » et viser l'« expulsion »… !\nVoilà comment on combat au sumo… !!",
+    "french": "Attaquer avec le « recul » et viser l'« expulsion »... !\nVoilà comment on combat au sumo... !!",
     "review": "manual",
     "locations": [
       [
@@ -217,7 +217,7 @@
   },
   {
     "source": "どすこいゲージは　[相撲/すもう]バトルの[戦況/せんきょう]を[表/あらわ]している。\n[味方/みかた]と[相手/あいて]の　[CR2]どちらが[優勢/ゆうせい]かが[一目/ひとめ]で[分/わ]かる[C]ぞ！",
-    "french": "La jauge DoSKOI montre la situation du combat de sumo.\nTu vois [CR2]d'un coup d'œil qui a l'avantage[C] !",
+    "french": "La jauge DoSKOI montre la situation du combat\nde sumo. Tu vois [CR2]d'un coup d'œil qui a l'avantage[C] !",
     "review": "manual",
     "locations": [
       [
@@ -229,7 +229,7 @@
   },
   {
     "source": "どすこいゲージは　[土俵/どひょう]に[残/のこ]った[力士/りきし]の[数/かず]や[残/のこ]りＨＰで\n[刻々/こくこく]と[変化/へんか]していく！　しっかりとチェックしろよ！",
-    "french": "La jauge DoSKOI change sans cesse selon le nombre\nde lutteurs restés sur le ring et leurs PV. Surveille-la bien !",
+    "french": "La jauge DoSKOI varie selon les lutteurs restants\nsur le ring et leurs PV. Surveille-la !",
     "review": "manual",
     "locations": [
       [
@@ -253,7 +253,7 @@
   },
   {
     "source": "[地獄/じごく]のバスターズゲートから『ぷら』っと[世界/せかい]を[超/こ]え\n『ぷら』っと[出動/しゅつどう]…　それが[CR2]ぷらぷらバスターズ[C]だ！！",
-    "french": "Depuis la Porte des Blasters des Enfers, on se balade d'un monde à l'autre\npour partir en mission… ce sont les [CR2]Blasters Baladeurs[C] !!",
+    "french": "De la Porte des Blasters des Enfers, on part\nen mission : les [CR2]Blasters Baladeurs[C] !!",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "バスターズは　[妖怪/ようかい]たちだけの[特別/とくべつ]なミッション！\n[CR2][妖怪/ようかい]４[体/たい]までのメンバー[C]で　[出動/しゅつどう]することになるぞ。",
-    "french": "Les Blasters, ce sont des missions spéciales pour les Yo-kai !\nTu pars avec une [CR2]équipe de 4 Yo-kai maximum[C].",
+    "french": "Les Blasters : des missions spéciales pour Yo-kai !\nAvec une [CR2]équipe de 4 Yo-kai maximum[C].",
     "review": "manual",
     "locations": [
       [
@@ -277,7 +277,7 @@
   },
   {
     "source": "つまり　[人間/にんげん]の[CR2]ウォッチャーとは[一緒/いっしょ]に[出動/しゅつどう]できない[C]！\n[彼/かれ]らには　ミッションで『[別/べつ]の[活躍/かつやく]』をしてもらうぞ！",
-    "french": "Autrement dit, tu [CR2]ne peux pas partir avec les Watcheurs[C] humains !\nEux auront un « autre rôle » pendant les missions !",
+    "french": "Tu [CR2]ne peux pas partir avec les Watcheurs[C] humains !\nIls auront un « autre rôle » en mission !",
     "review": "manual",
     "locations": [
       [
@@ -301,7 +301,7 @@
   },
   {
     "source": "バスターズでの[強/つよ]さは[CR2]『バスターズレベル』[C]となる！　\n[妖怪/ようかい]たち[全員/ぜんいん]　[Ｂ/バスターズ]レベル１から[鍛/きた]え[直/なお]しだ！！",
-    "french": "Chez les Blasters, la force, c'est le [CR2]« niveau Blasters »[C] !\nTous les Yo-kai repartent du niveau Blasters 1 !!",
+    "french": "Chez les Blasters, la force, c'est le [CR2]« niveau\nBlasters »[C] ! Tous les Yo-kai repartent du niveau 1 !!",
     "review": "manual",
     "locations": [
       [
@@ -313,7 +313,7 @@
   },
   {
     "source": "[地獄/じごく]の[底/そこ]から　ぷらぷらバスターズ[出動/しゅつどう]だ！！\nいくぞお[前/まえ]ら！　[ＧＯ/ゴー]！　バスターズ！！",
-    "french": "Depuis le fond des Enfers, les Blasters Baladeurs partent en mission !!\nAllez, vous autres ! GO ! Blasters !!",
+    "french": "Du fond des Enfers, les Blasters Baladeurs\npartent en mission !! Allez ! GO ! Blasters !!",
     "review": "manual",
     "locations": [
       [
@@ -325,7 +325,7 @@
   },
   {
     "source": "[CR2]ミッションに[出動/しゅつどう][C]するときは　バスターズ[地獄基地/じごくきち]で\nこのオレ　[CG2]ブリー[隊長/たいちょう][C]に[声/こえ]をかけてくれ！",
-    "french": "Pour [CR2]partir en mission[C], viens me parler,\nà moi, le [CG2]Coach Antonic[C], à la base des Blasters aux Enfers !",
+    "french": "Pour [CR2]partir en mission[C], viens me parler, à moi, le\n[CG2]Coach Antonic[C], à la base des Blasters aux Enfers !",
     "review": "manual",
     "locations": [
       [
@@ -337,7 +337,7 @@
   },
   {
     "source": "リストから　ミッションを[選/えら]んで[CR2]『[出動/しゅつどう]！！』[C]だ！\n<CMD_BUSTERS_READY>を[押/お]すだけでもいい！　どうだカンタンだろう！？",
-    "french": "Choisis une mission dans la liste, puis [CR2]« En mission !! »[C] !\nTu peux aussi juste appuyer sur <CMD_BUSTERS_READY> ! Facile, non ?",
+    "french": "Choisis une mission, puis [CR2]« En mission !! »[C] !\nOu appuie juste sur <CMD_BUSTERS_READY> ! Facile !",
     "review": "manual",
     "locations": [
       [
@@ -349,7 +349,7 @@
   },
   {
     "source": "[出動待機/しゅつどうたいき]の[画面/がめん]では　[CR2]メンバー[変更/へんこう]など[C]もできる。\nミッションを[選/えら]んだ[後/あと]でも　あわてるんじゃないぞ！",
-    "french": "Sur l'écran d'attente, tu peux aussi [CR2]changer les membres[C], etc.\nMême après avoir choisi une mission, pas de panique !",
+    "french": "À l'écran d'attente, tu peux [CR2]changer les membres[C]\nmême après avoir choisi une mission !",
     "review": "manual",
     "locations": [
       [
@@ -361,7 +361,7 @@
   },
   {
     "source": "ただし　[出動待機/しゅつどうたいき]では　[魂/こん]カツアプリでの[CR2][妖怪/ようかい]の[紹介/しょうかい]や\nそうび[作成/さくせい]などはできない[C]！　そこはガマンしてくれ！",
-    "french": "Mais pendant l'attente, tu [CR2]ne peux pas présenter de Yo-kai ni créer d'équipement\navec l'application des âmes[C] ! Il faudra patienter !",
+    "french": "En attendant, [CR2]pas de présentation de Yo-kai ni\nd'équipement via l'appli des âmes[C] ! Patience !",
     "review": "manual",
     "locations": [
       [
@@ -373,7 +373,7 @@
   },
   {
     "source": "ミッションから[帰還/きかん]すると　この[出動待機/しゅつどうたいき]に[戻/もど]るぞ。\n<CMD_FUNC4>を[押/お]して　[CR2][次/つぎ]に[出動/しゅつどう]するミッション[C]を[選/えら]んでくれ！",
-    "french": "En revenant de mission, tu retournes à cet écran d'attente.\nAppuie sur <CMD_FUNC4> pour choisir la [CR2]prochaine mission[C] !",
+    "french": "Après une mission, tu reviens à l'écran d'attente.\n<CMD_FUNC4> pour la [CR2]prochaine mission[C] !",
     "review": "manual",
     "locations": [
       [
@@ -409,7 +409,7 @@
   },
   {
     "source": "[低/てい]ランクのうちは　[CR2]メインミッションをクリアしないと\n[上/あ]がっていかない[C]ぞ！　[着実/ちゃくじつ]にクリアしていけよ！",
-    "french": "Tant que ton rang est bas, il [CR2]n'augmente qu'en terminant\nles missions principales[C] ! Termine-les une par une !",
+    "french": "Rang bas : il [CR2]n'augmente qu'avec les missions\nprincipales[C] ! Termine-les une par une !",
     "review": "manual",
     "locations": [
       [
@@ -433,7 +433,7 @@
   },
   {
     "source": "[出動/しゅつどう]する[CR2][妖怪/ようかい]を[最大/さいだい]４[体/たい][C]まで　[選/えら]べるボーノ。\n[CR2]ウォッチャーは[入/い]れられない[C]から　[注意/ちゅうい]だボーノ！",
-    "french": "Tu peux choisir [CR2]jusqu'à 4 Yo-kai[C] pour la mission, bono.\nAttention, [CR2]les Watcheurs ne peuvent pas en faire partie[C], bono !",
+    "french": "Choisis [CR2]jusqu'à 4 Yo-kai[C] pour la mission, bono.\nMais [CR2]pas de Watcheurs dans l'équipe[C], bono !",
     "review": "manual",
     "locations": [
       [
@@ -445,7 +445,7 @@
   },
   {
     "source": "それと　[妖怪/ようかい]のわざは　バスターズでは\n[CR2][効果/こうか]が[変/か]わる[場合/ばあい]もある[C]から　よーく[見/み]るボーノ。",
-    "french": "Et chez les Blasters, les techniques des Yo-kai\n[CR2]peuvent avoir un effet différent[C], alors regarde bien, bono.",
+    "french": "Chez les Blasters, les techniques des Yo-kai\n[CR2]changent parfois d'effet[C], regarde bien, bono.",
     "review": "manual",
     "locations": [
       [
@@ -481,7 +481,7 @@
   },
   {
     "source": "[妖怪/ようかい]の[編成/へんせい]と　そうびを　じっくり[選/えら]んで\n[万全/ばんぜん]のメンバーで　ミッションに[挑戦/ちょうせん]するボーノ！",
-    "french": "Choisis bien ton équipe et son équipement,\net lance-toi dans la mission avec une équipe parfaite, bono !",
+    "french": "Choisis bien équipe et équipement, et lance-toi\navec une équipe parfaite, bono !",
     "review": "manual",
     "locations": [
       [
@@ -505,7 +505,7 @@
   },
   {
     "source": "[CR2]バスターズレベル[C]を[上/あ]げて　[妖怪/ようかい]を[成長/せいちょう]させたいときは\nこの[CG2]ばくそくコーチ[C]が　[特訓/とっくん]してやるぜ！",
-    "french": "Si tu veux monter ton [CR2]niveau Blasters[C] pour faire progresser tes Yo-kai,\nmoi, le [CG2]coach Vito[C], je vais les entraîner !",
+    "french": "Pour monter ton [CR2]niveau Blasters[C] et faire progresser\ntes Yo-kai, le [CG2]coach Vito[C] les entraîne !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[妖怪/ようかい]を[選/えら]んで<CMD_ENTER>を[押/お]せば　[鬼玉/おにだま]を[使/つか]って[CR2][経験値/けいけんち]ゲット[C]！\nもちろん　[経験値/けいけんち]がたまればレベルアップだ！！",
-    "french": "Choisis un Yo-kai et appuie sur <CMD_ENTER> pour utiliser des Orboss et [CR2]gagner de l'expérience[C] !\nBien sûr, avec assez d'expérience, il monte de niveau !!",
+    "french": "Choisis un Yo-kai et <CMD_ENTER> : les Orboss lui font\n[CR2]gagner de l'expérience[C] et monter de niveau !!",
     "review": "manual",
     "locations": [
       [
@@ -541,7 +541,7 @@
   },
   {
     "source": "<CMD_ENTER>を[押/お]し[続/つづ]ければ　[CR2][一気/いっき]にレベルアップ[C]もできるぜ！\nオレとの[猛特訓/もうとっくん]に　ついてこられるかー！？",
-    "french": "Si tu maintiens <CMD_ENTER>, tu peux [CR2]monter plusieurs niveaux d'un coup[C] !\nTu arriveras à suivre mon entraînement intensif ?!",
+    "french": "Maintiens <CMD_ENTER> pour [CR2]monter plusieurs niveaux[C] !\nTu suivras mon entraînement intensif ?!",
     "review": "manual",
     "locations": [
       [
@@ -565,7 +565,7 @@
   },
   {
     "source": "[CG2]ジミー[C]なボクの　ジミーなお[店/みせ][CR2]『ジミーショップ』[C]が\nこの[地獄基地/じごくきち]にも　ジミーに[出張/しゅっちょう]してきたよ…。",
-    "french": "Ma discrète boutique, la [CR2]« Boutique de Marcognito »[C], tenue par [CG2]Marcognito[C],\nest discrètement venue s'installer dans cette base des Enfers…",
+    "french": "Ma discrète [CR2]« Boutique de Marcognito »[C], tenue par\n[CG2]Marcognito[C], s'est installée dans cette base...",
     "review": "manual",
     "locations": [
       [
@@ -589,7 +589,7 @@
   },
   {
     "source": "でんじん[親方/おやかた]が[作/つく]ってくれたり\nさがしてきてくれた　[変/か]わった[武器/ぶき]も[売/う]ってるよ…。",
-    "french": "Je vends aussi des armes bizarres\nfabriquées ou dénichées par Émettor…",
+    "french": "Je vends aussi des armes bizarres\nfabriquées ou dénichées par Émettor...",
     "review": "manual",
     "locations": [
       [
@@ -601,7 +601,7 @@
   },
   {
     "source": "[売/う]ってるそうびは　[魂/こん]カツの[CR2]『そうびカスタム』[C]で\nもっと　[強化/きょうか]できるかもしれないよ。",
-    "french": "L'équipement vendu peut sans doute être encore amélioré\navec la [CR2]« personnalisation »[C] de la boutique des âmes.",
+    "french": "L'équipement vendu s'améliore encore avec\nla [CR2]« personnalisation »[C] de la boutique des âmes.",
     "review": "manual",
     "locations": [
       [
@@ -613,7 +613,7 @@
   },
   {
     "source": "あと　[CG2][鬼/おに]の[玉子/たまご][C]ってアイテムを　[持/も]ってきてくれたら\n[買/か]い[取/と]って　[CR2][鬼玉/おにだま]と[交換/こうかん][C]してあげるから　よろしくね…。",
-    "french": "Et si tu m'apportes des objets appelés [CG2]Œufs oni[C],\nje te les rachète et je les [CR2]échange contre des Orboss[C]…",
+    "french": "Et si tu m'apportes des objets appelés [CG2]Œufs oni[C], je\nte les rachète et je les [CR2]échange contre des Orboss[C]...",
     "review": "manual",
     "locations": [
       [
@@ -625,7 +625,7 @@
   },
   {
     "source": "この[地獄基地/じごくきち]では　[特別/とくべつ]な[妖怪/ようかい]やアイテムが[出/で]る\nガシャマシン[CR2]『[鬼/おに]ガシャ』[C]をまわせるぞ！",
-    "french": "Dans cette base des Enfers, tu peux tourner le [CR2]« Bingo-kai Oni »[C],\nqui donne des Yo-kai et des objets spéciaux !",
+    "french": "Dans cette base, tourne le [CR2]« Bingo-kai Oni »[C],\nqui donne des Yo-kai et objets spéciaux !",
     "review": "manual",
     "locations": [
       [
@@ -637,7 +637,7 @@
   },
   {
     "source": "[基地/きち]を[作/つく]る[前/まえ]から　ココに[捨/す]てられてたみたいでなぁ。\nササッと[修理/しゅうり]しておいたってワケだ！　ガッハッハ！！",
-    "french": "On dirait qu'il avait été abandonné ici avant qu'on construise la base.\nJe l'ai vite réparé ! Gwahaha !!",
+    "french": "On dirait qu'il avait été abandonné ici avant qu'on\nconstruise la base. Je l'ai vite réparé ! Gwahaha !!",
     "review": "manual",
     "locations": [
       [
@@ -649,7 +649,7 @@
   },
   {
     "source": "[鬼/おに]ガシャをまわすには　[普通/ふつう]のコインじゃなく\n[専用/せんよう]の　[CG2][鬼/おに]ガシャコイン[C]が[必要/ひつよう]となるぞ！",
-    "french": "Pour tourner le Bingo-kai Oni, il ne faut pas des pièces normales,\nmais des [CG2]Pièces oni[C] spéciales !",
+    "french": "Pour tourner le Bingo-kai Oni, il ne faut pas des\npièces normales, mais des [CG2]Pièces oni[C] spéciales !",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "ただし　[鬼/おに]ガシャは[CR2]１[日/にち]に[何回/なんかい]もまわせる[C]！\n[鬼/おに]ガシャコインを[集/あつ]めて　まわしまくってくれ！",
-    "french": "Par contre, le Bingo-kai Oni [CR2]peut être tourné plusieurs fois par jour[C] !\nRassemble des Pièces oni et tourne-le à volonté !",
+    "french": "Le Bingo-kai Oni [CR2]se tourne plusieurs fois par jour[C] !\nRéunis des Pièces oni et tourne à volonté !",
     "review": "manual",
     "locations": [
       [
@@ -685,7 +685,7 @@
   },
   {
     "source": "[隊長/たいちょう]に[話/はな]しかけたあと[CR2]『[遠/とお]くの[人/ひと]と[出動/しゅつどう]』[C]を[選/えら]べば\n[離/はな]れた[場所/ばしょ]のヒトと　いっしょにプレイできるから。",
-    "french": "Après avoir parlé au coach, choisis [CR2]« Partir avec des joueurs éloignés »[C]\npour jouer avec des gens qui sont loin.",
+    "french": "Après le coach, choisis [CR2]« Partir avec des joueurs\néloignés »[C] pour jouer avec des gens loin.",
     "review": "manual",
     "locations": [
       [
@@ -697,7 +697,7 @@
   },
   {
     "source": "いっしょにプレイしたあと　フレンドになりたいなら\n[CR2][本体/ほんたい]からフレンド[登録/とうろく][C]しておいてね。",
-    "french": "Si tu veux devenir ami avec quelqu'un après avoir joué ensemble,\n[CR2]enregistre-le comme ami depuis la console[C].",
+    "french": "Pour devenir ami avec un partenaire de jeu,\n[CR2]enregistre-le comme ami depuis la console[C].",
     "review": "manual",
     "locations": [
       [
@@ -709,7 +709,7 @@
   },
   {
     "source": "[CR2]『[近/ちか]くの[人/ひと]と[出動/しゅつどう]』[C]は　ローカル[通信/つうしん]で\n[近/ちか]くに[集/あつ]まったヒトと　[誰/だれ]とでもプレイできちゃうの。",
-    "french": "[CR2]« Partir avec des joueurs proches »[C] te permet de jouer\nen local avec n'importe qui à proximité.",
+    "french": "[CR2]« Partir avec des joueurs proches »[C] te permet\nde jouer en local avec n'importe qui à proximité.",
     "review": "manual",
     "locations": [
       [
@@ -721,7 +721,7 @@
   },
   {
     "source": "えっ…　メンバーがそんなに[集/あつ]まんない…？\nまあ　そんなヒトには　[CR2]おとも[妖怪/ようかい][C]がついてくるから。",
-    "french": "Hein… tu n'arrives pas à réunir assez de membres… ?\nBah, dans ce cas, des [CR2]Yo-kai compagnons[C] t'accompagnent.",
+    "french": "Pas assez de membres... ? Bah,\ndes [CR2]Yo-kai compagnons[C] t'accompagnent.",
     "review": "manual",
     "locations": [
       [
@@ -733,7 +733,7 @@
   },
   {
     "source": "[２人/ふたり]でプレイするときは　[２人/ふたり]の[CR2]おともが１[体/たい]ずつ[C]。\n３[人/にん]なら　[CR2]リーダーのおとも１[体/たい][C]が　ついてくるの。",
-    "french": "À 2 joueurs, chacun a [CR2]un compagnon[C].\nÀ 3, c'est [CR2]le compagnon du chef[C] qui vous accompagne.",
+    "french": "À 2 joueurs, chacun a [CR2]un compagnon[C]. À 3, c'est\n[CR2]le compagnon du chef[C] qui vous accompagne.",
     "review": "manual",
     "locations": [
       [
@@ -745,7 +745,7 @@
   },
   {
     "source": "おとも[妖怪/ようかい]は　[自分/じぶん]の[CR2]バスターズメンバーの２[番目/ばんめ][C]が\n[自動/じどう]で[選/えら]ばれるから　しっかり[覚/おぼ]えといて。",
-    "french": "Le Yo-kai compagnon est choisi automatiquement :\nc'est le [CR2]2e membre de ton équipe Blasters[C]. Retiens-le bien.",
+    "french": "Le Yo-kai compagnon est choisi d'office :\nle [CR2]2e membre de ton équipe Blasters[C].",
     "review": "manual",
     "locations": [
       [
@@ -769,7 +769,7 @@
   },
   {
     "source": "『[遠/とお]くの[人/ひと]と[出動/しゅつどう]』で　メンバー[募集/ぼしゅう]するときには\n[CR2][募集条件/ぼしゅうじょうけん][C]で　フレンドのみにしたりランクも[選/えら]べるの。",
-    "french": "Quand tu recrutes avec « Partir avec des joueurs éloignés »,\nles [CR2]conditions de recrutement[C] permettent de limiter aux amis ou de choisir le rang.",
+    "french": "En recrutant des joueurs éloignés, les [CR2]conditions\nde recrutement[C] limitent aux amis ou à un rang.",
     "review": "manual",
     "locations": [
       [
@@ -781,7 +781,7 @@
   },
   {
     "source": "[他/ほか]の[人/ひと]のメンバー[募集/ぼしゅう]に　[入/はい]りたいときには\n[CR2]『ぼしゅうリスト』[C]にのってる[募集/ぼしゅう]に　[参加/さんか]してみて。",
-    "french": "Si tu veux rejoindre le recrutement de quelqu'un d'autre,\nparticipe à un recrutement de la [CR2]« liste de recrutement »[C].",
+    "french": "Pour rejoindre le recrutement d'un autre,\nchoisis-le dans la [CR2]« liste de recrutement »[C].",
     "review": "manual",
     "locations": [
       [
@@ -805,7 +805,7 @@
   },
   {
     "source": "そうそう　[募集条件/ぼしゅうじょうけん]や[検索条件/けんさくじょうけん]の[画面/がめん]では\n<CMD_BUSTERS_COND_ENTER>を[押/お]せばすぐにさがせるから　[便利/べんり]に[使/つか]ってみてね。",
-    "french": "Sur les écrans de conditions et de critères de recherche,\nappuie sur <CMD_BUSTERS_COND_ENTER> pour chercher tout de suite. C'est pratique !",
+    "french": "Aux écrans de conditions et de recherche, <CMD_BUSTERS_COND_ENTER>\nlance la recherche. Pratique !",
     "review": "manual",
     "locations": [
       [
@@ -817,7 +817,7 @@
   },
   {
     "source": "あと　すでにミッションに[出動/しゅつどう]したチームには\n[CR2][参加/さんか]できなくなる[C]から　さっさと[選/えら]びなさいよ？",
-    "french": "Et tu [CR2]ne peux plus rejoindre[C] une équipe déjà partie en mission,\nalors choisis vite, d'accord ?",
+    "french": "Et tu [CR2]ne peux plus rejoindre[C] une équipe déjà\npartie en mission, alors choisis vite, d'accord ?",
     "review": "manual",
     "locations": [
       [
@@ -865,7 +865,7 @@
   },
   {
     "source": "ただ　[CR2][決/き]められたセリフ[C]しか　しゃべれないけどね。\n[自由/じゆう]にさせたら　あんたたち[変/へん]なコトしゃべるでしょ？",
-    "french": "Mais tu ne peux dire que des [CR2]phrases prédéfinies[C].\nSi on vous laissait libres, vous diriez des bêtises, non ?",
+    "french": "Mais tu ne peux dire que des [CR2]phrases prédéfinies[C]. Si\non vous laissait libres, vous diriez des bêtises, non ?",
     "review": "manual",
     "locations": [
       [
@@ -877,7 +877,7 @@
   },
   {
     "source": "あと　ミッション[中/ちゅう]にチャットしてるあいだは\n[CR2][戦/たたか]えなくなる[C]から　おしゃべりに[夢中/むちゅう]にならないでね。",
-    "french": "Et pendant que tu chattes en mission,\ntu [CR2]ne peux pas combattre[C], alors ne te laisse pas distraire.",
+    "french": "Et pendant que tu chattes en mission, tu [CR2]ne peux\npas combattre[C], alors ne te laisse pas distraire.",
     "review": "manual",
     "locations": [
       [

@@ -1,7 +1,7 @@
 [
   {
     "source": "なつかしいな…\n[姉/ねえ]ちゃん…　[元気/げんき]そうだな。",
-    "french": "Ça me rappelle des souvenirs…\nGrande sœur… Elle a l'air d'aller bien.",
+    "french": "Ça me rappelle des souvenirs...\nGrande sœur... Elle a l'air d'aller bien.",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "[今/いま]のイツキの[姿/すがた]が　お[姉/ねえ]さんにも\n[見/み]えたらよかったのにな…。",
-    "french": "Si seulement ta sœur pouvait voir\nà quoi tu ressembles maintenant, Daniel…",
+    "french": "Si seulement ta sœur pouvait voir\nà quoi tu ressembles maintenant, Daniel...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "<NAME_SHIN_8888>…\nああ　ありがとな。",
-    "french": "<NAME_SHIN_8888>…\nOui, merci.",
+    "french": "<NAME_SHIN_8888>...\nOui, merci.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "えっと…\nお　お[邪魔/じゃま]しま～す！！",
-    "french": "Euh…\nE… excusez-moi de déranger !!",
+    "french": "Euh...\nE... excusez-moi de déranger !!",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "<NAME_FUMI_8888>ちゃんの[家/いえ]に\n[堂々/どうどう]と[来/こ]れるなんて…♥",
-    "french": "Venir chez <NAME_FUMI_8888>\nsans me cacher… ♥",
+    "french": "Venir chez <NAME_FUMI_8888>\nsans me cacher... ♥",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "そ　そっか！　[当/あ]たり[前/まえ]か～！\nえへ　えへへへ…。",
-    "french": "A… ah oui ! C'est normal, bien sûr !\nHé… hé hé hé…",
+    "french": "A... ah oui ! C'est normal, bien sûr !\nHé... hé hé hé...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "もう　お[父/とう]さん…。",
-    "french": "Franchement, papa…",
+    "french": "Franchement, papa...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]のことなら　ぼくにおまかせクマ！\nどうクマ？　いろいろ[聞/き]いてみたいクマ？？<SEL6600/0/3>",
-    "french": "Pour tout ce qui touche aux Tournois Sumo Yo-kai, compte sur moi, nours !\nAlors, nours ? Tu veux me poser des questions ??<SEL6600/0/3>",
+    "french": "Les Tournois Sumo Yo-kai ? Compte sur moi, nours !\nAlors, nours ? Des questions ??<SEL6600/0/3>",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]のことなら　ぼくにおまかせクマ！\nどうクマ？　いろいろ[聞/き]いてみたいクマ？？<SEL6610/0/4>",
-    "french": "Pour tout ce qui touche aux Tournois Sumo Yo-kai, compte sur moi, nours !\nAlors, nours ? Tu veux me poser des questions ??<SEL6610/0/4>",
+    "french": "Les Tournois Sumo Yo-kai ? Compte sur moi, nours !\nAlors, nours ? Des questions ??<SEL6610/0/4>",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "えぇ…　おもしろくないクマ…。\nまあ　[聞/き]きたくなったらいつでも[来/く]るクマ～！",
-    "french": "Oh… T'es pas drôle, nours…\nBon, reviens quand tu veux me poser des questions, nours !",
+    "french": "Oh... T'es pas drôle, nours... Bon, reviens\nquand tu veux me poser des questions, nours !",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[土俵/どひょう]で[攻撃/こうげき]を[受/う]けた[時/とき]に　ズザーッ！と\n[CR2][後/うし]ろにすべる[C]ことを　ノックバックというクマ。",
-    "french": "Quand on prend un coup sur le dohyo et qu'on [CR2]glisse en arrière[C]\ncomme ça, vzzzzz !, ça s'appelle le recul, nours.",
+    "french": "Quand un coup te fait [CR2]glisser en arrière[C]\nsur le dohyo, vzzzzz !, c'est le recul, nours.",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "カンのいい　きみなら\nなんとなく　わかってると[思/おも]うけど…",
-    "french": "Toi qui es malin,\ntu l'avais sans doute deviné, mais…",
+    "french": "Toi qui es malin,\ntu l'avais sans doute deviné, mais...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[当然/とうぜん]　[強力/きょうりょく]なわざほど　[効果/こうか]も[高/たか]いんだけど\n[CR2][状態異常系/じょうたいいじょうけい][C]のわざは　[CR2]ノックバックの[力/ちから]は[小/ちい]さい[C]クマ。",
-    "french": "Évidemment, plus la technique est puissante, plus l'effet est fort,\nmais les techniques [CR2]d'altération d'état[C] ont [CR2]peu de recul[C], nours.",
+    "french": "Plus la technique est puissante, plus l'effet est fort,\nmais [CR2]l'altération d'état[C] a [CR2]peu de recul[C], nours.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "[読/よ]んで[字/じ]のごとく　ふらふらした[状態/じょうたい]クマ。\n[CR2][連続/れんぞく]でダメージを[受/う]け[続/つづ]ける[C]と　[発生/はっせい]しやすいクマ～。",
-    "french": "Comme son nom l'indique, c'est quand on est tout étourdi, nours.\nÇa arrive surtout quand on [CR2]encaisse des dégâts sans arrêt[C], nours.",
+    "french": "Comme son nom l'indique, on est tout étourdi, nours.\nSurtout si on [CR2]encaisse des coups sans arrêt[C], nours.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "だから　[敵/てき]がたくさん[出/で]てきたときなんかは\n[CR2][誰/だれ]かを[集中/しゅうちゅう]してねらう[C]のも　イイかもしれないクマ。",
-    "french": "Alors quand il y a beaucoup d'ennemis,\n[CR2]viser toujours le même[C], ça peut être une bonne idée, nours.",
+    "french": "Alors quand il y a beaucoup d'ennemis, [CR2]viser toujours\nle même[C], ça peut être une bonne idée, nours.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "ではでは　ここからは[応用編/おうようへん]クマ。\nどうしても[勝/か]てないとき　そうびは[見直/みなお]してるクマ？",
-    "french": "Bon, passons au niveau avancé, nours.\nQuand tu n'arrives vraiment pas à gagner, tu revois ton équipement, nours ?",
+    "french": "Passons au niveau avancé, nours.\nTu ne gagnes pas ? Revois ton équipement, nours ?",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[CR2][相手/あいて]のニガテ[属性/ぞくせい][C]に[合/あ]わせたり　[CR2][手数/てかず]の[多/おお]そうな[武器/ぶき][C]を\n[使/つか]うだけでも　[効果/こうか]があるクマよ。",
-    "french": "Rien qu'en t'adaptant à [CR2]l'élément faible de l'adversaire[C]\nou en prenant [CR2]une arme qui frappe souvent[C], ça aide, nours.",
+    "french": "Viser [CR2]l'élément faible de l'adversaire[C]\nou prendre [CR2]une arme à coups rapides[C], ça aide, nours.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[戦/たたか]い[方/かた][次第/しだい]で　[相撲/すもう]バトルの[印象/いんしょう]が\nガラッと[変/か]わることも　あるかもしれないクマ～。",
-    "french": "Selon ta façon de combattre, ton impression des combats\nde sumo pourrait changer du tout au tout, nours.",
+    "french": "Selon ta façon de combattre, le sumo\npourrait te sembler tout autre, nours.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[大相撲/おおずもう]で　[強烈/きょうれつ]な[攻撃/こうげき]が[当/あ]たると　たま～に\n[CR2][土俵際/どひょうぎわ]で[踏/ふ]みとどまることがある[C]クマ。",
-    "french": "Aux Tournois Sumo, quand une attaque puissante touche, il arrive parfois\nque l'adversaire [CR2]résiste au bord du dohyo[C], nours.",
+    "french": "Quand une attaque puissante touche, l'adversaire\n[CR2]résiste parfois au bord du dohyo[C], nours.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "[勝負/しょうぶ]が[決/き]まりそうで[決/き]まらない…！\n[国技館中/こくぎかんじゅう]が　ワクワクする[瞬間/しゅんかん]でもあるクマ！",
-    "french": "La victoire semble acquise, mais non… !\nC'est un moment où tout le stade frissonne, nours !",
+    "french": "La victoire semble acquise, mais non... !\nC'est un moment où tout le stade frissonne, nours !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]ファンなら　この『のこった！』を\n[知/し]ってないと　モグリって[言/い]われちゃうクマよ。",
-    "french": "Un fan des Tournois Sumo Yo-kai qui ne connaît pas le « Tiens bon ! »,\non le traite d'imposteur, nours.",
+    "french": "Un fan des Tournois Sumo Yo-kai qui ne connaît pas\nle « Tiens bon ! », on le traite d'imposteur, nours.",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[連続攻撃/れんぞくこうげき]でノックバックしまくって\n[CR2][土俵際/どひょうぎわ]に[追/お]い[詰/つ]められたとき[C]に　[発生/はっせい]しやすいクマ！",
-    "french": "Ça arrive surtout quand tu le fais beaucoup reculer avec des attaques\nen rafale et qu'il est [CR2]acculé au bord du dohyo[C], nours !",
+    "french": "Surtout quand tes rafales le font reculer\net qu'il est [CR2]acculé au bord du dohyo[C], nours !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "ふっふっふ…　とうとうアレを\n[教/おし]えるときが[来/き]たクマね…。",
-    "french": "Hé hé hé… Le moment est enfin venu\nde t'apprendre « ça », nours…",
+    "french": "Hé hé hé... Le moment est enfin venu\nde t'apprendre « ça », nours...",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "アレってのは　ずばり…\n[CR2][伝説/でんせつ]の[大横綱/だいよこづな]のスキ[C]を[引/ひ]き[出/だ]す　[裏/うら]ワザだクマ！！",
-    "french": "« Ça », c'est tout simplement… l'astuce pour\nprovoquer [CR2]une faille chez le grand champion légendaire[C], nours !!",
+    "french": "« Ça », c'est l'astuce pour créer\n[CR2]une faille chez le champion légendaire[C], nours !!",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "パワー　スピード　[体力/たいりょく]…\nどれをとっても　まさに[最強/さいきょう]…。",
-    "french": "Puissance, vitesse, endurance…\nIl est vraiment le plus fort en tout…",
+    "french": "Puissance, vitesse, endurance...\nIl est vraiment le plus fort en tout...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "つまり　[雷電龍/らいでんりゅう]が　[CR2][体/からだ]に[雷/かみなり]をまとってるとき[C]は\n[積極的/せっきょくてき]に　[CR2][強/つよ]いわざ[C]で[攻撃/こうげき]してみるクマ！",
-    "french": "Autrement dit, quand Bossumo est [CR2]couvert d'éclairs[C],\nattaque-le sans hésiter avec des [CR2]techniques puissantes[C], nours !",
+    "french": "Quand Bossumo est [CR2]couvert d'éclairs[C],\nfrappe avec des [CR2]techniques puissantes[C], nours !",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[伝説/でんせつ]の[大横綱/だいよこづな]との[大一番/おおいちばん]\n[健闘/けんとう]を[祈/いの]ってるクマよ～！",
-    "french": "Pour ton grand combat contre le grand champion légendaire,\nje croise les doigts pour toi, nours !",
+    "french": "Pour ton grand combat contre le grand champion\nlégendaire, je croise les doigts pour toi, nours !",
     "review": "manual",
     "locations": [
       [

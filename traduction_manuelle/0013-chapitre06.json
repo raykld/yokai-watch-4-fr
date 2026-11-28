@@ -12,7 +12,7 @@
   },
   {
     "source": "でも　[番人/ばんにん]がいないみたいだ…。\nどうしたんだろう？",
-    "french": "Mais on dirait qu'il n'y a pas de gardien…\nQu'est-ce qui se passe ?",
+    "french": "Mais on dirait qu'il n'y a pas de gardien...\nQu'est-ce qui se passe ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "タダなわけがあるか　アホめ…。",
-    "french": "Gratuitement ? Et puis quoi encore, imbécile…",
+    "french": "Gratuitement ? Et puis quoi encore, imbécile...",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "[若/わか]き[魔導鏡使/まどうきょうつか]いに…　[鬼族/おにぞく]の[男/おとこ]か。\nちと　[変/か]わった[組/く]み[合/あ]わせだな。",
-    "french": "Un jeune porteur de Watch… et un homme du clan des onis.\nVoilà une étrange association.",
+    "french": "Un jeune porteur de Watch... et un homme\ndu clan des onis. Voilà une étrange association.",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』を[求/もと]める[者/もの]らよ…\nこの[剣武魔神/けんぶまじん]・[玄武/げんぶ]に　[真実/しんじつ]を[申/もう]してみせよ。",
-    "french": "Vous qui cherchez l'épée sacrée, la « Hache abîmale »…\nDites la vérité à Genbu, le dieu guerrier.",
+    "french": "Vous qui cherchez l'épée sacrée, la « Hache\nabîmale »... Dites la vérité à Genbu, le dieu guerrier.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[汝/なんじ]らは　[何故/なにゆえ]　[我/わ]がチカラを[求/もと]める。\n[返答次第/へんとうしだい]では　この[場/ば]で[叩/たた]き[斬/き]るぞ。",
-    "french": "Pour quelle raison cherchez-vous mon pouvoir ?\nSelon votre réponse, je vous pourfendrai sur-le-champ.",
+    "french": "Pourquoi cherchez-vous mon pouvoir ?\nSelon votre réponse, je vous pourfendrai.",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "アヤメさんを…　[大事/だいじ]なともだちを[助/たす]けるために\nゲンブ[法典斧/ほうてんふ]が[必要/ひつよう]なんだ！！",
-    "french": "On a besoin de la Hache abîmale pour sauver Iris…\nune amie qui compte beaucoup pour nous !",
+    "french": "On a besoin de la Hache abîmale pour sauver Iris...\nune amie qui compte beaucoup pour nous !",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[友/とも]を[救/すく]うためか　[悪/わる]くない[理由/りゆう]だ。\nだが…",
-    "french": "Sauver une amie… Voilà une bonne raison.\nMais…",
+    "french": "Sauver une amie... Voilà une bonne raison.\nMais...",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "くっ…　[俺/おれ]は……",
-    "french": "Ngh… Je suis…",
+    "french": "Ngh... Je suis...",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[洞潔/どうけつ]は　[私/わたし]たちが[剣武魔神/けんぶまじん]のチカラを\n[貸/か]してもらえるよう　ここまで[連/つ]れてきてくれた…",
-    "french": "Yoros nous a amenés jusqu'ici pour que\nle dieu guerrier accepte de nous prêter son pouvoir…",
+    "french": "Yoros nous a amenés jusqu'ici pour que\nle dieu guerrier accepte de nous prêter son pouvoir...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "よかろう…　[師弟/してい]ともども　まとめてかかってこい！\n[剣武魔神/けんぶまじん]・[玄武/げんぶ]の[試練/しれん]　[越/こ]えてみせよ！！",
-    "french": "Soit… Affrontez-moi, maître et élèves réunis !\nSurmontez l'épreuve de Genbu, le dieu guerrier !",
+    "french": "Soit... Affrontez-moi, maître et élèves réunis !\nSurmontez l'épreuve de Genbu, le dieu guerrier !",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[今/いま]　[裁定/さいてい]はくだった。\nワシは[汝/なんじ]らを　[新/あら]たなチカラの[使/つか]い[手/て]と[認/みと]める！",
-    "french": "Mon jugement est rendu.\nJe vous reconnais comme les nouveaux porteurs de mon pouvoir !",
+    "french": "Mon jugement est rendu. Je vous reconnais\ncomme les nouveaux porteurs de mon pouvoir !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "ゲンブ[法典斧/ほうてんふ]…。\nどんな[邪気/じゃき]をも[断/た]ち[切/き]ることができる[斧/おの]！",
-    "french": "La Hache abîmale…\nUne hache capable de trancher tout mal !",
+    "french": "La Hache abîmale...\nUne hache capable de trancher tout mal !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "オレにも　[新/あたら]しいチカラが…！\nこれで　アヤメさんを[助/たす]けるんだ！",
-    "french": "Moi aussi, j'ai un nouveau pouvoir… !\nAvec ça, on va sauver Iris !",
+    "french": "Moi aussi, j'ai un nouveau pouvoir... !\nAvec ça, on va sauver Iris !",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "…フン。",
-    "french": "… Hmph.",
+    "french": "... Hmph.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[妖聖剣/ようせいけん]『ゲンブ[法典斧/ほうてんふ]』は[手/て]に[入/はい]った。\nこれで　[女郎蜘蛛/じょろうぐも]の[妖気/ようき]を[断/た]つことができるだろう。",
-    "french": "Nous avons l'épée sacrée, la « Hache abîmale ».\nAvec elle, on devrait pouvoir couper l'énergie d'Inamygal.",
+    "french": "Nous avons l'épée sacrée, la « Hache abîmale ». Avec\nelle, on devrait pouvoir couper l'énergie d'Inamygal.",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "どういうことだ…？",
-    "french": "Comment ça… ?",
+    "french": "Comment ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[街中/まちじゅう]のいたるところから　[大量/たいりょう]にな…。\nそれを[使/つか]って　なにか[仕掛/しか]けてくるはずだ。",
-    "french": "Il en a rapporté une énorme quantité, de partout en ville…\nElle va sûrement s'en servir contre nous.",
+    "french": "Il en a rapporté une énorme quantité, de partout\nen ville... Elle va sûrement s'en servir contre nous.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "なんなんだよ　ソレ…。",
-    "french": "Mais c'est quoi, ce truc… ?",
+    "french": "Mais c'est quoi, ce truc... ?",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[女郎蜘蛛/じょろうぐも]の[妖気/ようき]が　[前/まえ]よりも[強/つよ]くなってる…！\nこのままじゃ　アヤメさんが！！",
-    "french": "L'énergie d'Inamygal est encore plus forte qu'avant… !\nÀ ce rythme, Iris va… !",
+    "french": "L'énergie d'Inamygal est encore plus forte qu'avant... !\nÀ ce rythme, Iris va... !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "あらあらあらあら…　[私/わたし]に[食/た]べられたくって\n[戻/もど]ってきちゃったのかしら？",
-    "french": "Oh là là là là… Vous êtes revenus\nparce que vous vouliez que je vous mange ?",
+    "french": "Oh là là là là... Vous êtes revenus\nparce que vous vouliez que je vous mange ?",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "キケンだってわかってるくせに\nほんと　イケナイ[人/ひと]たち…♥",
-    "french": "Vous savez que c'est dangereux, et vous revenez quand même…\nVous êtes vraiment vilains… ♥",
+    "french": "Vous savez que c'est dangereux, et vous revenez\nquand même... Vous êtes vraiment vilains... ♥",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[少々/しょうしょう]　ハメを[外/はず]し[過/す]ぎたな…\nウチの[生徒/せいと]を　[返/かえ]してもらおうか！！",
-    "french": "Tu es un peu trop allée trop loin…\nRends-nous notre élève !",
+    "french": "Tu es un peu trop allée trop loin...\nRends-nous notre élève !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "こ　この　[女郎蜘蛛様/じょろうぐもさま]のシモベを…\nよくも[奪/うば]ったなあああああっ！！",
-    "french": "Co… Comment osez-vous voler\nle serviteur de la grande Inamygal ?!",
+    "french": "Co... Comment osez-vous voler\nle serviteur de la grande Inamygal ?!",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[黙/だま]れ…　[無礼者/ぶれいもの]。",
-    "french": "Silence… insolente.",
+    "french": "Silence... insolente.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "このオレを　シモベ[扱/あつか]いできるのは\nこの[世/よ]にひとり…　[我/わ]が[姫/ひめ]だけであるぞ！！",
-    "french": "Une seule personne au monde peut me traiter\nen serviteur… Ma princesse, et personne d'autre !",
+    "french": "Une seule personne au monde peut me traiter\nen serviteur... Ma princesse, et personne d'autre !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "うそ…　[酒呑/さかみ]くんが　[酒呑童子/しゅてんどうじ]…！？",
-    "french": "Non… Sakami est… Sodartha… ?!",
+    "french": "Non... Sakami est... Sodartha... ?!",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "フン…　[構/かま]わぬ。",
-    "french": "Hmph… Peu importe.",
+    "french": "Hmph... Peu importe.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "フッ…　フフ…♥　[自分/じぶん]の[状況/じょうきょう]をよくごらんなさい！\nそんなボロボロの[姿/すがた]で　[私/わたし]が[倒/たお]せるとでも！？",
-    "french": "Hmph… Hi hi… ♥ Regarde un peu dans quel état tu es !\nTu crois pouvoir me battre, aussi amoché ?!",
+    "french": "Hmph... Hi hi... ♥ Regarde un peu dans quel état tu es !\nTu crois pouvoir me battre, aussi amoché ?!",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "[貴様/きさま]のような[醜悪/しゅうあく]な[者/もの]が　[姫/ひめ]になりすますなどと…\n[万死/ばんし]に[値/あたい]する！！",
-    "french": "Une créature aussi immonde, se faire passer pour la princesse…\nC'est un crime qui mérite mille morts !",
+    "french": "Une créature si immonde, se faire passer\npour la princesse... Ce crime mérite mille morts !",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "どいつもこいつも　[身/み]のほど[知/し]らず…\n[飛/と]んで[火/ひ]にいる　[夏/なつ]のガキがッ！！",
-    "french": "Vous ne connaissez pas votre place, tous autant que vous êtes…\nVous foncez droit dans la gueule du loup, sales gosses !",
+    "french": "Vous ne connaissez pas votre place, misérables...\nDroit dans la gueule du loup, sales gosses !",
     "review": "manual",
     "locations": [
       [

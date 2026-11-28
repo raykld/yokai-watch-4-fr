@@ -34,7 +34,7 @@
   },
   {
     "source": "いや　[私/わたし]にはまだ　あつかえぬ[力/ちから]のようだ…。\nせっかく[手合/てあ]わせいただいたのに　すまない。",
-    "french": "Non, ce pouvoir me semble encore hors de ma portée…\nPardon, alors que vous avez bien voulu m'affronter.",
+    "french": "Non, ce pouvoir me dépasse encore...\nPardon, alors que vous m'avez affronté.",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "ふむ…　やはり[先代/せんだい]を[超/こ]えずして\n[大/おお]いなる[力/ちから]は　[手/て]に[入/はい]らぬか…。",
-    "french": "Hmm… Sans dépasser ton prédécesseur,\ntu n'obtiendras sans doute pas ce grand pouvoir…",
+    "french": "Hmm... Sans dépasser ton prédécesseur,\ntu n'obtiendras sans doute pas ce grand pouvoir...",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "[先代/せんだい]…？",
-    "french": "Mon prédécesseur… ?",
+    "french": "Mon prédécesseur... ?",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "かつて　この[龍見川/たつみがわ]の[守護者/しゅごしゃ]であった\n[先代青龍/せんだいせいりゅう]…　[私/わたし]の[父上/ちちうえ]のことだ。",
-    "french": "L'ancien Dragô, qui était autrefois\nle protecteur de la rivière Émerade… mon père.",
+    "french": "L'ancien Dragô, qui était autrefois\nle protecteur de la rivière Émerade... mon père.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[私/わたし]がまだ　[野/の]を[駆/か]ける[妖怪/ようかい]だったころ\n[何度/なんど]も[戦/たたか]いを[挑/いど]んだが…　[実/じつ]に[強/つよ]いお[方/かた]であった。",
-    "french": "Quand je n'étais qu'un Yo-kai courant les champs,\nje l'ai défié maintes fois… Il était vraiment très fort.",
+    "french": "Quand je n'étais qu'un Yo-kai courant les champs,\nje l'ai défié maintes fois... Il était vraiment très fort.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[青龍/せいりゅう]の[親父/おやじ]さんかあ。\n[今/いま]は　どこにいるんだ？",
-    "french": "Le père de Dragô…\nIl est où, maintenant ?",
+    "french": "Le père de Dragô...\nIl est où, maintenant ?",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[父上/ちちうえ]は　もう[十数年前/じゅうすうねんまえ]に　[世/よ]を[去/さ]っている。\n[私/わたし]はその[跡/あと]を[継/つ]いで　[龍見川/たつみがわ]の[守護者/しゅごしゃ]となったのだ。",
-    "french": "Mon père a quitté ce monde il y a plus de dix ans.\nJ'ai pris sa suite et suis devenu le protecteur de la rivière Émerade.",
+    "french": "Mon père a quitté ce monde il y a plus de dix ans.\nJ'ai pris sa suite comme protecteur de la rivière.",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "『[世/よ]を[去/さ]って』…って　おいおい！\n[妖怪/ようかい]って　[死/し]なないんじゃなかったの！？",
-    "french": "« Quitté ce monde »… Hé, attends !\nLes Yo-kai ne meurent pas, non ?!",
+    "french": "« Quitté ce monde »... Hé, attends !\nLes Yo-kai ne meurent pas, non ?!",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[人間/にんげん]の『[死/し]』とは[異/こと]なるものだが…\n[妖怪/ようかい]も　また[別/べつ]の[形/かたち]で『[死/し]』を[迎/むか]えることがあるのだ。",
-    "french": "C'est différent de la « mort » des humains…\nmais les Yo-kai aussi peuvent connaître une « mort », sous une autre forme.",
+    "french": "Ce n'est pas la « mort » des humains...\nmais les Yo-kai aussi peuvent « mourir », autrement.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[先代/せんだい]の[場合/ばあい]　[幼/おさな]い[青龍/せいりゅう]に[龍見川/たつみがわ]をたくしたことで\n[天寿/てんじゅ]をまっとうしたのであろう。",
-    "french": "Ton prédécesseur, en confiant la rivière Émerade au jeune Dragô,\na sans doute achevé sa vie.",
+    "french": "Ton prédécesseur, en confiant la rivière Émerade\nau jeune Dragô, a sans doute achevé sa vie.",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "その[通/とお]りだ。\nゆえに　[今/いま]はもう　[父上/ちちうえ]に[会/あ]うことは[叶/かな]わぬ…。",
-    "french": "Exactement.\nC'est pourquoi je ne peux plus revoir mon père…",
+    "french": "Exactement.\nC'est pourquoi je ne peux plus revoir mon père...",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "そうだったのか…。\nじゃあ　[過去/かこ]の[龍見川/たつみがわ]に[行/い]ってみないか？",
-    "french": "Je vois…\nAlors pourquoi ne pas aller à la rivière Émerade du passé ?",
+    "french": "Je vois... Alors pourquoi ne pas aller\nà la rivière Émerade du passé ?",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "なるほど…１００[年/ねん][近/ちか]くも[前/まえ]の　さくら[元町/もとまち]ならば\n[先代/せんだい]も　ご[健在/けんざい]のはずだな。",
-    "french": "Je vois… Dans le Sakura Motomachi d'il y a près de cent ans,\nton prédécesseur doit être en vie.",
+    "french": "Je vois... Dans le Sakura Motomachi d'il y a près\nde cent ans, ton prédécesseur doit être en vie.",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "どうだ　[青龍/せいりゅう]？\n[若/わか]かりし[日/ひ]の[先代/せんだい]に　[指南/しなん]を[受/う]けてみては。",
-    "french": "Alors, Dragô ?\nPourquoi ne pas recevoir l'enseignement de ton prédécesseur dans sa jeunesse ?",
+    "french": "Alors, Dragô ? Pourquoi ne pas apprendre\nauprès de ton prédécesseur jeune ?",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[父上/ちちうえ]は　[神々/こうごう]しく[近寄/ちかよ]りがたい…\nまさに『[水神/すいじん]』の[名/な]にふさわしい[方/かた]だった。",
-    "french": "Mon père était divin, inaccessible…\nIl méritait vraiment le nom de « dieu aquatique ».",
+    "french": "Mon père était divin, inaccessible...\nIl méritait vraiment le nom de « dieu aquatique ».",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[私/わたし]は　[父上/ちちうえ]のようになれるだろうか…。",
-    "french": "Pourrai-je devenir comme mon père… ?",
+    "french": "Pourrai-je devenir comme mon père... ?",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "…ありがとう　<NAME_AKINORI_8>。\nともに　[新/あら]たな[力/ちから]を[手/て]に[入/い]れよう。",
-    "french": "… Merci, <NAME_AKINORI_8>.\nObtenons ensemble un nouveau pouvoir.",
+    "french": "... Merci, <NAME_AKINORI_8>.\nObtenons ensemble un nouveau pouvoir.",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "あのお[方/かた]は　みだりに[姿/すがた]を[見/み]せることはない。\n[過去/かこ]へ[行/い]ったら　[魔導鏡/まどうきょう]でさがすがよかろう。",
-    "french": "Ce seigneur ne se montre pas à la légère.\nUne fois dans le passé, cherchez-le avec votre miroir magique.",
+    "french": "Ce seigneur ne se montre pas à la légère. Une fois\ndans le passé, cherchez-le avec votre miroir magique.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "[人/ひと]の[子/こ]よ　[我/われ]の[姿/すがた]を[見出/みいだ]すとは　[何事/なにごと]であるか…。",
-    "french": "Enfant des hommes, tu m'as trouvé… Que me veux-tu…",
+    "french": "Enfant des hommes, tu m'as trouvé...\nQue me veux-tu...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "[父上/ちちうえ]…　いえ　[先代青龍/せんだいせいりゅう]よ。\n[水神/すいじん]としての[貴方/あなた]の[力/ちから]　[伝授/でんじゅ]してくださいませぬか。",
-    "french": "Père… non, mon prédécesseur.\nVoudriez-vous me transmettre votre pouvoir de dieu aquatique ?",
+    "french": "Père... non, mon prédécesseur. Voudriez-vous me\ntransmettre votre pouvoir de dieu aquatique ?",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "フ…　[馬鹿/ばか]げた[話/はなし]だ。",
-    "french": "Hmph… Quelle absurdité.",
+    "french": "Hmph... Quelle absurdité.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[未来/みらい]の[青龍/せいりゅう]？　[龍見川/たつみがわ]の[守護者/しゅごしゃ]だと？\n[貴様/きさま]のような[軟弱者/なんじゃくもの]が　[我/われ]の[跡/あと]を[継/つ]ぐなどありえぬわ。",
-    "french": "Le Dragô du futur ? Le protecteur de la rivière Émerade ?\nUne mauviette comme toi, me succéder ? Impossible.",
+    "french": "Le Dragô du futur ? Protecteur de la rivière ?\nUne mauviette comme toi, me succéder ? Impossible.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[軟弱/なんじゃく]って…　[青龍/せいりゅう]は[頼/たよ]りになるヤツです！\n[実力/じつりょく]を[見/み]れば　きっとわかるはずです！！",
-    "french": "Une mauviette… Dragô est quelqu'un sur qui on peut compter !\nSi vous voyez sa force, vous comprendrez, c'est sûr !!",
+    "french": "Une mauviette ? On peut compter sur Dragô !\nVoyez sa force, et vous comprendrez !!",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[水神/すいじん]とは[本来/ほんらい]　おろかな[人間/にんげん]に\n[天罰/てんばつ]を[与/あた]える　[荒/あら]ぶる[神/かみ]…",
-    "french": "Un dieu aquatique est par nature un dieu déchaîné\nqui châtie les humains stupides…",
+    "french": "Un dieu aquatique est par nature un dieu déchaîné\nqui châtie les humains stupides...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "しかし　[先代/せんだい]　[私/わたし]は…！",
-    "french": "Mais, mon prédécesseur, je…!",
+    "french": "Mais, mon prédécesseur, je...!",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[貴様/きさま]が[真/しん]に『[水神/すいじん]』の[力/ちから]を[得/え]たいのなら　[道/みち]はひとつ！\nそこの[小僧/こぞう]を[喰/く]らい　[力/ちから]を[得/え]るがいい！！",
-    "french": "Si tu veux vraiment le pouvoir de « dieu aquatique », il n'y a qu'une voie !\nDévore ce gamin et prends son pouvoir !!",
+    "french": "Tu veux le pouvoir de « dieu aquatique » ? Une seule\nvoie : dévore ce gamin et prends son pouvoir !!",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "ならば　[貴様/きさま]もろとも[喰/く]ろうてやる！\n[貴様/きさま]のような[軟弱者/なんじゃくもの]に　[水神/すいじん]の[力/ちから]など[宿/やど]るはずがない！",
-    "french": "Alors je vous dévorerai tous les deux !\nUne mauviette comme toi ne pourra jamais porter le pouvoir du dieu aquatique !",
+    "french": "Alors je vous dévorerai tous les deux !\nUne mauviette ne portera jamais ce pouvoir !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>よ…\n[私/わたし]と[共/とも]に　[父/ちち]に[挑/いど]んでくれ！",
-    "french": "<NAME_AKINORI_8>…\naffronte mon père avec moi !",
+    "french": "<NAME_AKINORI_8>...\naffronte mon père avec moi !",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "たとえ[神/かみ]の[力/ちから]が[目覚/めざ]めなくとも…\n[私/わたし]は[君/きみ]を…　[人間/にんげん]を[守/まも]りたい！！",
-    "french": "Même si le pouvoir divin ne s'éveille pas…\nje veux te protéger… protéger les humains !!",
+    "french": "Même si le pouvoir divin ne s'éveille pas...\nje veux te protéger... protéger les humains !!",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "[青龍/せいりゅう]…！！",
-    "french": "Dragô… !!",
+    "french": "Dragô... !!",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "おろかな[者/もの]たちよ…　[神/かみ]の[力/ちから]を[思/おも]い[知/し]るがいい。\n[水神/すいじん]の[天罰/てんばつ]を　[受/う]けさせてやろうではないか！！",
-    "french": "Insensés… Découvrez le pouvoir d'un dieu.\nJe vais vous infliger le châtiment du dieu aquatique !!",
+    "french": "Insensés... Découvrez le pouvoir d'un dieu.\nJe vais vous infliger le châtiment du dieu aquatique !!",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[私/わたし]は[青龍/せいりゅう]…　[龍見川/たつみがわ]の[守護者/しゅごしゃ]である！！",
-    "french": "Je suis Dragô… protecteur de la rivière Émerade !!",
+    "french": "Je suis Dragô... protecteur de la rivière Émerade !!",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "[友/とも]を[傷/きず]つける[者/もの]は　たとえ[神/かみ]でも[許/ゆる]さぬぞ！！",
-    "french": "Quiconque blesse mon ami, fût-il un dieu, ne sera pas pardonné !!",
+    "french": "Quiconque blesse mon ami,\nfût-il un dieu, ne sera pas pardonné !!",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "なっ…　この[姿/すがた]は…！",
-    "french": "Qu… Cette apparence… !",
+    "french": "Qu... Cette apparence... !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "その[声/こえ]…　[青龍/せいりゅう]なの…？",
-    "french": "Cette voix… C'est toi, Dragô… ?",
+    "french": "Cette voix... C'est toi, Dragô... ?",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "よくやったな…　[未来/みらい]の[我/わ]が[息子/むすこ]よ。\n[見事/みごと]な[覚悟/かくご]であった。",
-    "french": "Bien joué… mon fils du futur.\nUne détermination remarquable.",
+    "french": "Bien joué... mon fils du futur.\nUne détermination remarquable.",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "その[姿/すがた]こそ　もっとも[清/きよ]き[幻獣/げんじゅう]…\n『[蒼龍/そうりゅう]』となった[証/あかし]。",
-    "french": "Cette apparence est la preuve que tu es devenu\nla plus pure des bêtes légendaires… le « Dragô azur ».",
+    "french": "Cette apparence est la preuve que tu es devenu\nla plus pure des bêtes légendaires... le « Dragô azur ».",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[私/わたし]が…　[蒼龍/そうりゅう]…。",
-    "french": "Je suis… le Dragô azur…",
+    "french": "Je suis... le Dragô azur...",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "やったな…　[青龍/せいりゅう]！\nとうとう　[幻獣/げんじゅう]になれたんだ！！",
-    "french": "Bravo… Dragô !\nTu es enfin devenu une bête légendaire !!",
+    "french": "Bravo... Dragô !\nTu es enfin devenu une bête légendaire !!",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "[父上/ちちうえ]…　まさかあなたは　[私/わたし]の[力/ちから]を[引/ひ]き[出/だ]すために\n[芝居/しばい]を[打/う]ったというのですか！？",
-    "french": "Père… Vous auriez joué la comédie\npour faire ressortir mon pouvoir ?!",
+    "french": "Père... Vous auriez joué la comédie\npour faire ressortir mon pouvoir ?!",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "フ…　ちと　[荒/あら]っぽい[手段/しゅだん]ではあったがな…。",
-    "french": "Hé… La méthode était un peu brutale…",
+    "french": "Hé... La méthode était un peu brutale...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[大/おお]いなる[危機/きき]に[立/た]ち[向/む]かい　[友/とも]を[守/まも]るという\n[強/つよ]い[決意/けつい]が[無/な]ければ　[幻獣/げんじゅう]になることはできぬ。",
-    "french": "Sans la ferme détermination d'affronter un grand danger\net de protéger ses amis, on ne peut devenir une bête légendaire.",
+    "french": "Sans la volonté d'affronter le danger et de protéger\nses amis, on ne devient pas bête légendaire.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "だが…　お[前/まえ]たちの[結/むす]んだ[絆/きずな]と[決意/けつい]は\n[幻獣/げんじゅう]の[力/ちから]を[持/も]つに　まこと　ふさわしいものであった。",
-    "french": "Mais… le lien et la détermination que vous avez noués\nsont tout à fait dignes du pouvoir d'une bête légendaire.",
+    "french": "Mais le lien et la volonté que vous avez noués\nsont dignes du pouvoir d'une bête légendaire.",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "[水神/すいじん]さま…　わざわざ　オレたちの[敵/てき]になって\n[青龍/せいりゅう]の[力/ちから]を　[引/ひ]き[出/だ]してくれたんですね…。",
-    "french": "Seigneur dieu aquatique… vous êtes devenu notre ennemi exprès\npour faire ressortir le pouvoir de Dragô…",
+    "french": "Seigneur dieu aquatique... vous êtes devenu notre\nennemi exprès pour éveiller le pouvoir de Dragô...",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "もっとも[清/きよ]き[幻獣/げんじゅう]　[蒼龍/そうりゅう]よ…\nお[前/まえ]は　[我/わ]が[誇/ほこ]りだ。",
-    "french": "Ô Dragô azur, la plus pure des bêtes légendaires…\ntu es ma fierté.",
+    "french": "Ô Dragô azur, la plus pure des bêtes légendaires...\ntu es ma fierté.",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "[父上/ちちうえ]…　ありがとうございます。",
-    "french": "Père… merci beaucoup.",
+    "french": "Père... merci beaucoup.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>…\n[私/わたし]の[信念/しんねん]を　[共/とも]に[守/まも]ってくれてありがとう。",
-    "french": "<NAME_AKINORI_8>…\nmerci d'avoir défendu mes convictions avec moi.",
+    "french": "<NAME_AKINORI_8>...\nmerci d'avoir défendu mes convictions avec moi.",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "これを[君/きみ]に…。",
-    "french": "Ceci est pour toi…",
+    "french": "Ceci est pour toi...",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "ありがとう　[蒼龍/そうりゅう]…！",
-    "french": "Merci, Dragô azur… !",
+    "french": "Merci, Dragô azur... !",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "これからも　いっしょにみんなを[守/まも]ろう。\nそして…　オレたちで[空亡/そらなき]を[倒/たお]すんだ！",
-    "french": "Continuons à protéger tout le monde ensemble.\nEt… battons Mavrilyos !",
+    "french": "Continuons à protéger tout le monde ensemble.\nEt... battons Mavrilyos !",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "あっ　あなたは　[以前/いぜん]お[会/あ]いした[河童/かっぱ]…？",
-    "french": "Ah, vous êtes… le kappa que nous avions rencontré… ?",
+    "french": "Ah, vous êtes...\nle kappa que nous avions rencontré... ?",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "えっ　めっそうもない！\nあなたのような[名/めい]ドラゴン　[一度/いちど][会/あ]ったら[忘/わす]れません！",
-    "french": "Hein, pas du tout !\nUn dragon aussi célèbre que vous, je ne l'oublierais jamais !",
+    "french": "Hein, pas du tout ! Un dragon aussi célèbre que vous,\nje ne l'oublierais jamais !",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "いやはや　まさか[私/わたし]の[住/す]む[川/かわ]に\nこんな[素晴/すば]らしい[水神/すいじん]さまが　おふたりもいたとは…。",
-    "french": "Ma foi, dire que dans la rivière où je vis\nil y a non pas un, mais deux merveilleux dieux aquatiques…",
+    "french": "Ma foi, dire que dans la rivière où je vis il y a non\npas un, mais deux merveilleux dieux aquatiques...",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "これからは　[毎日/まいにち]お[供/そな]え[物/もの]を　お[持/も]ちしますね！\nはぁ～　ありがたい　ありがたい！！",
-    "french": "À partir de maintenant, je vous apporterai des offrandes tous les jours !\nAh, quelle bénédiction, quelle bénédiction !!",
+    "french": "Dès maintenant, je vous porterai des offrandes\nchaque jour ! Quelle bénédiction, quelle bénédiction !!",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "このような[形/かたち]で　[慕/した]われるとは…\n[姿/すがた]を[現/あらわ]すのは　[照/て]れくさいものだな。",
-    "french": "Être vénéré de cette façon…\nIl est gênant de se montrer.",
+    "french": "Être vénéré de cette façon...\nIl est gênant de se montrer.",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "はい　[父上/ちちうえ]…。",
-    "french": "Oui, père…",
+    "french": "Oui, père...",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>よ…\nわしの[言/い]いたいことが　わかるか？",
-    "french": "<NAME_AKINORI_8>…\nTu comprends ce que je veux dire ?",
+    "french": "<NAME_AKINORI_8>...\nTu comprends ce que je veux dire ?",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "うん　[破邪/はじゃ]の[試練/しれん]…だね。\nなんとなく　おばばが『[導/みちび]く[者/もの]』だって[気/き]がしたんだ。",
-    "french": "Oui, l'épreuve de purification… c'est ça ?\nJ'avais un peu l'impression que Mamie était « celle qui guide ».",
+    "french": "Oui, l'épreuve de purification... c'est ça ? J'avais\nun peu l'impression que Mamie était « celle qui guide ».",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "…さて　[本題/ほんだい]に[入/はい]るぞ。",
-    "french": "… Bien, venons-en au fait.",
+    "french": "... Bien, venons-en au fait.",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "おぬしの[試練/しれん]　それは　このさくら[元町/もとまち]に[残/のこ]る\n『もっとも[清/きよ]き[幻獣/げんじゅう]』の[逸話/いつわ]に[関/かん]するものじゃ。",
-    "french": "Ton épreuve concerne la légende\nde « la plus pure des bêtes légendaires », restée à Sakura Motomachi.",
+    "french": "Ton épreuve concerne la légende de « la plus pure\ndes bêtes légendaires », restée à Sakura Motomachi.",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "もっとも[清/きよ]き…　[幻獣/げんじゅう]？",
-    "french": "La plus pure… des bêtes légendaires ?",
+    "french": "La plus pure... des bêtes légendaires ?",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "[左様/さよう]。　この[街/まち]の[清/きよ]き[流/なが]れ\n『[龍見川/たつみがわ]』にまつわる　[幻獣/げんじゅう]の[伝説/でんせつ]じゃ…。",
-    "french": "Exactement. La légende d'une bête légendaire liée\nau pur courant de cette ville, la « rivière Émerade »…",
+    "french": "Exactement. La légende d'une bête légendaire liée\nau pur courant de cette ville, la « rivière Émerade »...",
     "review": "manual",
     "locations": [
       [
@@ -903,7 +903,7 @@
   },
   {
     "source": "『[気高/けだか]き[者/もの]　[夢幻/むげん]の[心/こころ]を[知/し]る[者/もの]よ』",
-    "french": "« Toi, être noble, qui connais le cœur des rêves… »",
+    "french": "« Toi, être noble, qui connais le cœur des rêves... »",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "[夢幻/むげん]の[心/こころ]…　つまり　[幻獣/げんじゅう]の[力/ちから]を[借/か]りて[戦/たたか]うおぬしこそ\nこの[試練/しれん]を[受/う]けるべき[者/もの]なのじゃ。",
-    "french": "Le cœur des rêves… Autrement dit, toi qui combats avec le pouvoir des bêtes légendaires,\nc'est toi qui dois passer cette épreuve.",
+    "french": "Le cœur des rêves... C'est toi, qui combats avec\nles bêtes légendaires, qui dois passer cette épreuve.",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "…それは　[試練/しれん]を[受/う]ける[者/もの]みずから\n[確/たし]かめるべきことであろうな。",
-    "french": "… C'est à celui qui passe l'épreuve\nde le découvrir par lui-même.",
+    "french": "... C'est à celui qui passe l'épreuve\nde le découvrir par lui-même.",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "うん　『もっとも[清/きよ]き[幻獣/げんじゅう]』の[伝説/でんせつ]…\nそれが　オレの[試練/しれん]と[関係/かんけい]してるんだってさ。",
-    "french": "Oui, la légende de « la plus pure des bêtes légendaires »…\nIl paraît qu'elle est liée à mon épreuve.",
+    "french": "Oui, la légende de « la plus pure des bêtes\nlégendaires »... Il paraît qu'elle est liée à mon épreuve.",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "フッ…　[我/われ]は　[試練/しれん]を[導/みちび]く[者/もの]にすぎん。\nそのような[称号/しょうごう]はふさわしくない。",
-    "french": "Hmph… Je ne suis que celui qui guide l'épreuve.\nUn tel titre ne me convient pas.",
+    "french": "Hmph... Je ne suis que celui qui guide l'épreuve.\nUn tel titre ne me convient pas.",
     "review": "manual",
     "locations": [
       [
@@ -1057,7 +1057,7 @@
   },
   {
     "source": "『もっとも[清/きよ]き[幻獣/げんじゅう]』とは…\nこの[川/かわ]の[守/まも]り[神/がみ]　[青龍/せいりゅう]のことだ。",
-    "french": "« La plus pure des bêtes légendaires »…\nc'est Dragô, le dieu protecteur de cette rivière.",
+    "french": "« La plus pure des bêtes légendaires »...\nc'est Dragô, le dieu protecteur de cette rivière.",
     "review": "manual",
     "locations": [
       [
@@ -1068,7 +1068,7 @@
   },
   {
     "source": "えっ　[青龍/せいりゅう]が！？\nたしかに[青龍/せいりゅう]は[守/まも]り[神/がみ]だけど…　[幻獣/げんじゅう]じゃないよ？",
-    "french": "Quoi, Dragô ?!\nC'est vrai qu'il est le dieu protecteur, mais… ce n'est pas une bête légendaire.",
+    "french": "Quoi, Dragô ?! C'est vrai qu'il est le dieu protecteur,\nmais... ce n'est pas une bête légendaire.",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "ああ　[今/いま]の[青龍/せいりゅう]はただの[妖怪/ようかい]だ。\nしかしこやつは　[幻獣/げんじゅう]になれるほどの[力/ちから]を[秘/ひ]めている。",
-    "french": "Oui, le Dragô d'aujourd'hui n'est qu'un Yo-kai.\nMais il recèle un pouvoir capable de faire de lui une bête légendaire.",
+    "french": "Oui, le Dragô d'aujourd'hui n'est qu'un Yo-kai.\nMais il peut devenir une bête légendaire.",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[私/わたし]に　そんな[力/ちから]が…？",
-    "french": "Moi, j'aurais un tel pouvoir… ?",
+    "french": "Moi, j'aurais un tel pouvoir... ?",
     "review": "manual",
     "locations": [
       [
@@ -1101,7 +1101,7 @@
   },
   {
     "source": "なにをかくそう　[我/われ]もかつては[妖怪/ようかい]だったのだ。\n[厳/きび]しい[修行/しゅぎょう]の[果/は]てに　[幻獣/げんじゅう]としての[格/かく]を[得/え]た…。",
-    "french": "À vrai dire, moi aussi, j'étais autrefois un Yo-kai.\nAu terme d'un entraînement rigoureux, j'ai acquis le rang de bête légendaire…",
+    "french": "Moi aussi, j'étais autrefois un Yo-kai. Après un dur\nentraînement, je suis devenu bête légendaire...",
     "review": "manual",
     "locations": [
       [
@@ -1123,7 +1123,7 @@
   },
   {
     "source": "フフ　[麒麟/きりん]センパイ…か。\nそういうことになるかもしれんな。",
-    "french": "Hé hé, l'aîné Kyryn… hein.\nOn peut le voir ainsi.",
+    "french": "Hé hé, l'aîné Kyryn... hein.\nOn peut le voir ainsi.",
     "review": "manual",
     "locations": [
       [
@@ -1145,7 +1145,7 @@
   },
   {
     "source": "[我/われ]の[場合/ばあい]は…　[幻獣/げんじゅう]・[朱雀/すざく]の[試練/しれん]に[挑/いど]むことで\n[幻獣/げんじゅう]としての[力/ちから]に[目覚/めざ]めたものだ。",
-    "french": "Moi… je me suis éveillé au pouvoir de bête légendaire\nen relevant l'épreuve de la bête légendaire Suzaku.",
+    "french": "Moi... je me suis éveillé au pouvoir de bête légendaire\nen relevant l'épreuve de la bête légendaire Suzaku.",
     "review": "manual",
     "locations": [
       [
@@ -1156,7 +1156,7 @@
   },
   {
     "source": "じゃあ　オレと[青龍/せいりゅう]で　[麒麟/きりん]と[戦/たたか]ってみよう！\n[幻獣/げんじゅう]の[力/ちから]が　[目覚/めざ]めるかもしれないだろ？",
-    "french": "Alors Dragô et moi, on va t'affronter, Kyryn !\nLe pouvoir de bête légendaire va peut-être s'éveiller, non ?",
+    "french": "Alors Dragô et moi, on t'affronte, Kyryn !\nLe pouvoir légendaire va peut-être s'éveiller !",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "そっか…　[CG2][青龍/せいりゅう][C]を[CR2]バトルメンバー[C]に\n[入/い]れておかないとな。",
-    "french": "C'est vrai… Il faut que je mette [CG2]Dragô[C]\ndans mon [CR2]équipe de combat[C].",
+    "french": "C'est vrai... Il faut que je mette [CG2]Dragô[C]\ndans mon [CR2]équipe de combat[C].",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "[来/き]たな　<NAME_AKINORI_8>…。\n[我/わ]が[幻獣/げんじゅう]の[力/ちから]　[受/う]ける[覚悟/かくご]はできているか？<SEL0001/0/1>",
-    "french": "Te voilà, <NAME_AKINORI_8>…\nEs-tu prêt à affronter mon pouvoir de bête légendaire ?<SEL0001/0/1>",
+    "french": "Te voilà, <NAME_AKINORI_8>... Es-tu prêt à affronter\nmon pouvoir de bête légendaire ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1233,7 +1233,7 @@
   },
   {
     "source": "[双剣山/そうけんざん]での[戦/たたか]いと　[同/おな]じと[思/おも]うなよ？\n[手加減無用/てかげんむよう]で　かかってこい！！",
-    "french": "Ne crois pas que ce sera comme le combat au Mont Zéphyr.\nAttaque-moi sans retenue !!",
+    "french": "Ne crois pas que ce sera comme le combat\nau Mont Zéphyr. Attaque-moi sans retenue !!",
     "review": "manual",
     "locations": [
       [
@@ -1244,7 +1244,7 @@
   },
   {
     "source": "そうか…　わかった。\n[我/われ]も　[本気/ほんき]で[戦/たたか]うゆえ　[準備/じゅんび]はしっかりとな。",
-    "french": "Je vois… Très bien.\nJe me battrai sérieusement, alors prépare-toi bien.",
+    "french": "Je vois... Très bien.\nJe me battrai sérieusement, alors prépare-toi bien.",
     "review": "manual",
     "locations": [
       [
@@ -1255,7 +1255,7 @@
   },
   {
     "source": "なんだ…　[友情/ゆうじょう]の[力/ちから]とやらを\n[我/われ]に[見/み]せるのではなかったのか？",
-    "french": "Eh bien… Vous ne deviez pas me montrer\ncette fameuse force de l'amitié ?",
+    "french": "Eh bien... Vous ne deviez pas me montrer\ncette fameuse force de l'amitié ?",
     "review": "manual",
     "locations": [
       [
@@ -1266,7 +1266,7 @@
   },
   {
     "source": "あっ…　いけねぇっ！\n[CG2][青龍/せいりゅう][C]を[CR2]バトルメンバー[C]に[入/い]れておかないと！",
-    "french": "Ah… Oups !\nIl faut que je mette [CG2]Dragô[C] dans mon [CR2]équipe de combat[C] !",
+    "french": "Ah... Oups ! Il faut que je mette\n[CG2]Dragô[C] dans mon [CR2]équipe de combat[C] !",
     "review": "manual",
     "locations": [
       [
@@ -1277,7 +1277,7 @@
   },
   {
     "source": "おろかな[者/もの]たちよ…\n[我/われ]の[天罰/てんばつ]を[受/う]ける[覚悟/かくご]はできたか…？<SEL0001/0/1>",
-    "french": "Insensés…\nÊtes-vous prêts à recevoir mon châtiment… ?<SEL0001/0/1>",
+    "french": "Insensés...\nÊtes-vous prêts à recevoir mon châtiment... ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1299,7 +1299,7 @@
   },
   {
     "source": "フ…　[己/おのれ]の[信/しん]じる[道/みち]を　[往/ゆ]くと[申/もう]すか。",
-    "french": "Hmph… Tu dis suivre la voie en laquelle tu crois.",
+    "french": "Hmph... Tu dis suivre la voie en laquelle tu crois.",
     "review": "manual",
     "locations": [
       [
@@ -1321,7 +1321,7 @@
   },
   {
     "source": "フ…　[怖気/おじけ]づいたか。\nくだらぬ[決意/けつい]もあったものだな…。",
-    "french": "Hmph… Tu as peur.\nQuelle détermination ridicule…",
+    "french": "Hmph... Tu as peur.\nQuelle détermination ridicule...",
     "review": "manual",
     "locations": [
       [
@@ -1387,7 +1387,7 @@
   },
   {
     "source": "[見事/みごと]だ　<NAME_AKINORI_8>！\n[青龍/せいりゅう]も　よくやったな…！",
-    "french": "Superbe, <NAME_AKINORI_8> !\nDragô aussi, tu t'es bien battu… !",
+    "french": "Superbe, <NAME_AKINORI_8> !\nDragô aussi, tu t'es bien battu... !",
     "review": "manual",
     "locations": [
       [
@@ -1398,7 +1398,7 @@
   },
   {
     "source": "ありがとう…　[麒麟/きりん]センパイ！",
-    "french": "Merci… aîné Kyryn !",
+    "french": "Merci... aîné Kyryn !",
     "review": "manual",
     "locations": [
       [
@@ -1409,7 +1409,7 @@
   },
   {
     "source": "[貴様/きさま]らの[甘/あま]えた[理想/りそう]…\n[我/われ]が[喰/く]らいつくしてやる！！",
-    "french": "Votre idéal naïf…\nje vais le dévorer entièrement !!",
+    "french": "Votre idéal naïf...\nje vais le dévorer entièrement !!",
     "review": "manual",
     "locations": [
       [
@@ -1420,7 +1420,7 @@
   },
   {
     "source": "あなたが　[目指/めざ]すべき[神/かみ]だとしても\n[私/わたし]は…　[友/とも]と[生/い]きる[道/みち]を[選/えら]ぶ！！",
-    "french": "Même si vous êtes le dieu que je dois devenir,\nmoi… je choisis de vivre avec mon ami !!",
+    "french": "Même si vous êtes le dieu que je dois devenir,\nmoi... je choisis de vivre avec mon ami !!",
     "review": "manual",
     "locations": [
       [
@@ -1431,7 +1431,7 @@
   },
   {
     "source": "くだらぬ[真似/まね]を…！\n[遊/あそ]びはここまでだ！！",
-    "french": "Quelles sottises… !\nLa récréation est finie !!",
+    "french": "Quelles sottises... !\nLa récréation est finie !!",
     "review": "manual",
     "locations": [
       [
@@ -1442,7 +1442,7 @@
   },
   {
     "source": "この[青龍/せいりゅう]…　[友/とも]に[誓/ちか]って\nあなたに[負/ま]けるわけにはいかぬ！",
-    "french": "Moi, Dragô… je l'ai juré à mon ami,\nje ne peux pas perdre contre vous !",
+    "french": "Moi, Dragô... je l'ai juré à mon ami,\nje ne peux pas perdre contre vous !",
     "review": "manual",
     "locations": [
       [

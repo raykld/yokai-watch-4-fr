@@ -12,7 +12,7 @@
   },
   {
     "source": "[悪/わる]いが　[今/いま]すこし[手/て]が[離/はな]せなくてな…\n[届/とど]け[物/もの]を[頼/たの]まれてはくれないか？",
-    "french": "Désolé, mais je suis un peu occupé en ce moment…\nAccepteriez-vous de faire une livraison pour moi ?",
+    "french": "Désolé, mais je suis un peu occupé en ce moment...\nAccepteriez-vous de faire une livraison pour moi ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "[届/とど]け[物/もの]…ですか？",
-    "french": "Une livraison… ?",
+    "french": "Une livraison... ?",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "うむ　[私/わたし]がしたためたこの[書簡/しょかん]を[二通/につう]…",
-    "french": "Oui. Ces deux lettres que j'ai écrites…",
+    "french": "Oui. Ces deux lettres que j'ai écrites...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "ごめんなさい　[今/いま]はちょっと…。",
-    "french": "Désolé, là, je ne peux pas…",
+    "french": "Désolé, là, je ne peux pas...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[時代/じだい]を[超/こ]えた[強者/つわもの]たちが[集/つど]うカイラ[武闘会/ぶとうかい]…\n[参加/さんか]の[準備/じゅんび]は　[整/ととの]ったか？<TALK_SEL1516/0/1>",
-    "french": "Le tournoi d'Ananta, qui réunit des champions de toutes les époques…\nÊtes-vous prêts à y participer ?<TALK_SEL1516/0/1>",
+    "french": "Le tournoi d'Ananta, avec des champions\nde toutes les époques... Prêts à participer ?<TALK_SEL1516/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "まだ[準備/じゅんび]が…。",
-    "french": "Pas encore…",
+    "french": "Pas encore...",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "やはり[今大会/こんたいかい]も　[大本命/だいほんめい]か～！？\n[準々決勝/じゅんじゅんけっしょう]を[制/せい]したのは　『[妖怪探偵団/ようかいたんていだん]』だ！！",
-    "french": "Encore une fois les grands favoris du tournoi ?!\nLe quart de finale est remporté par les « Détectives Yo-kai » !!",
+    "french": "Encore les grands favoris du tournoi ?!\nLe quart de finale va aux « Détectives Yo-kai » !!",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "そして　お[次/つぎ]はついに[準決勝/じゅんけっしょう]！\nもはや[敵/てき]なしの『[妖怪探偵団/ようかいたんていだん]』を[迎/むか]えうつのは…",
-    "french": "Et voici enfin la demi-finale !\nFace aux « Détectives Yo-kai », que plus personne n'arrête…",
+    "french": "Et voici enfin la demi-finale ! Face aux « Détectives\nYo-kai », que plus personne n'arrête...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "[神/かみ]に[等/ひと]しい[妖怪/ようかい]たちが　[後光/ごこう]と[共/とも]にここに[集/つど]う！\n[日ノ神/ひのしん][率/ひき]いる『ゴッドキングダム』[降臨/こうりん]！",
-    "french": "Des Yo-kai semblables à des dieux se réunissent dans un halo de lumière !\nMenés par Domniscian, voici la descente du « God Kingdom » !",
+    "french": "Des Yo-kai divins se réunissent dans la lumière !\nMenés par Domniscian, voici le « God Kingdom » !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "ニャハハハハハ！　[人間/にんげん]たちよ！\nゴッドサイドの[力/ちから]に　ひれ[伏/ふ]すがよい…！",
-    "french": "Nyahahahaha ! Humains !\nProsternez-vous devant la puissance divine… !",
+    "french": "Nyahahahaha ! Humains !\nProsternez-vous devant la puissance divine... !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "いけません　サゴジョウ…。\n[我々/われわれ]は　『[神/かみ]』として[美/うつく]しく[戦/たたか]わねば！",
-    "french": "Voyons, Isobu…\nEn tant que « dieux », nous devons combattre avec élégance !",
+    "french": "Voyons, Isobu... En tant que « dieux »,\nnous devons combattre avec élégance !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "な　なんと～！！\n『[妖怪探偵団/ようかいたんていだん]』の[快進撃/かいしんげき]は[止/と]まらな～いッ！！",
-    "french": "Q… Quoiii !!\nLa série de victoires des « Détectives Yo-kai » continue !!",
+    "french": "Q... Quoiii !! La série de victoires\ndes « Détectives Yo-kai » continue !!",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "さぁ　いよいよこれで[最後/さいご]の[決勝戦/けっしょうせん]だ！！\n[圧倒的/あっとうてき]な[力/ちから]で[勝/か]ち[進/すす]む『[妖怪探偵団/ようかいたんていだん]』を[迎/むか]え[撃/う]つのは…",
-    "french": "Et voici enfin l'ultime combat, la finale !!\nFace aux « Détectives Yo-kai », qui avancent avec une force écrasante…",
+    "french": "Et voici l'ultime combat, la finale !! Face\naux « Détectives Yo-kai », d'une force écrasante...",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "ついに[出/で]た～！！　[妖魔界/ようまかい]の[未来/みらい]の[王/おう]！！\n[蛇王/じゃおう]カイラ[様/さま]が[率/ひき]いる『[蛇王軍/じゃおうぐん]』だ～ッ！！",
-    "french": "Le voilààà !! Le futur roi du monde des Yo-kai !!\nL'« Armée du roi serpent », menée par le roi serpent Ananta !!",
+    "french": "Le voilààà !! Le futur roi du monde des Yo-kai !!\nL'« Armée du roi serpent » d'Ananta !!",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "やはり　[最後/さいご]はお[前/まえ]たちが[相手/あいて]か…！\n[妖怪探偵団/ようかいたんていだん]よ…！！",
-    "french": "Comme prévu, c'est contre vous que tout se termine… !\nDétectives Yo-kai… !!",
+    "french": "Comme prévu, c'est contre vous que\ntout se termine... ! Détectives Yo-kai... !!",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[我/われ]らがカイラ[様/さま]のため…\n[優勝者/ゆうしょうしゃ]の[座/ざ]は　[渡/わた]せぬぞ…！",
-    "french": "Pour notre roi Ananta…\nnous ne vous laisserons pas la victoire… !",
+    "french": "Pour notre roi Ananta...\nnous ne vous laisserons pas la victoire... !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[真/しん]の[王/おう]に[相応/ふさわ]しきは　カイラ[様/さま]に[他/ほか]ならぬ…！\n[王/おう]への[道/みち]　[我/われ]らが[切/き]り[拓/ひら]いてみせよう！",
-    "french": "Seul le roi Ananta est digne d'être le vrai roi… !\nLe chemin vers le trône, nous l'ouvrirons !",
+    "french": "Seul le roi Ananta est digne d'être le vrai roi... !\nLe chemin vers le trône, nous l'ouvrirons !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ああ　たのんだぞ　[風神/ふうじん]　[雷神/らいじん]…！\n[私/わたし]こそが　[妖魔界/ようまかい]の[王/おう]だ…！！",
-    "french": "Oui, je compte sur vous, Ventonile, Élecrick… !\nC'est moi le roi du monde des Yo-kai… !!",
+    "french": "Oui, je compte sur vous, Ventonile, Élecrick... !\nC'est moi le roi du monde des Yo-kai... !!",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "うん！　でもあの[手紙/てがみ]…\n[何/なん]て[書/か]いてあったんだろう？",
-    "french": "Oui ! Mais cette lettre…\nqu'est-ce qu'il y avait d'écrit dedans ?",
+    "french": "Oui ! Mais cette lettre...\nqu'est-ce qu'il y avait d'écrit dedans ?",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "ふふ　[腕/うで]がなるな…。\n[相手/あいて]にとって　[不足/ふそく]はない！",
-    "french": "Hé hé, j'ai hâte de me battre…\nDes adversaires à notre hauteur !",
+    "french": "Hé hé, j'ai hâte de me battre...\nDes adversaires à notre hauteur !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "くっ　[力及/ちからおよ]ばずか…。\nさすがは　[妖怪探偵団/ようかいたんていだん]だ。",
-    "french": "Ngh, nous n'étions pas assez forts…\nVous êtes bien les détectives Yo-kai.",
+    "french": "Ngh, nous n'étions pas assez forts...\nVous êtes bien les détectives Yo-kai.",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "よっしゃいくぞお[前/まえ]ら！\n[最強/さいきょう]チーム…！　[Ｙ/ワイ]フォース！",
-    "french": "Allez, on y va, vous autres !\nL'équipe la plus forte… ! Y-Force !",
+    "french": "Allez, on y va, vous autres !\nL'équipe la plus forte... ! Y-Force !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "アタシたちも　まだまだだね…。\nワルノリン！　[特訓/とっくん]だよ！",
-    "french": "On a encore du chemin à faire…\nDeadcool ! On s'entraîne !",
+    "french": "On a encore du chemin à faire...\nDeadcool ! On s'entraîne !",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "サキちゃん…！？　はぁ～い！\nボクちゃんがんばりまぁ～す♥",
-    "french": "Diablotine… ?! Ouiii !\nJe vais faire de mon mieux ♥",
+    "french": "Diablotine... ?! Ouiii !\nJe vais faire de mon mieux ♥",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "むう…　その[強/つよ]さ　まさに\nれじぇんど[級/きゅう]でござる…！",
-    "french": "Hmm… Une force pareille,\nc'est vraiment du niveau légendaire… !",
+    "french": "Hmm... Une force pareille,\nc'est vraiment du niveau légendaire... !",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "[真/しん]の[頂点/ちょうてん]が　[一体誰/いったいだれ]なのか…\nとくと[思/おも]い[知/し]るがいいさ！",
-    "french": "Qui est le vrai maître du sommet…\nvous allez le découvrir !",
+    "french": "Qui est le vrai maître du sommet...\nvous allez le découvrir !",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "ハハハハッ！　やるねぇ～！\nひさびさに　アツくなったよ！",
-    "french": "Hahaha ! Pas mal du tout !\nÇa faisait longtemps que je ne m'étais pas autant enflammé !",
+    "french": "Hahaha ! Pas mal du tout ! Ça faisait longtemps\nque je ne m'étais pas autant enflammé !",
     "review": "manual",
     "locations": [
       [

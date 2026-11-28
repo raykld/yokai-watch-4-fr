@@ -23,7 +23,7 @@
   },
   {
     "source": "おや？　あなた　[人間/にんげん]の[子/こ]どもじゃないですか。\nこんなところに[迷/まよ]いこんで…。",
-    "french": "Oh ? Mais tu es un enfant humain.\nTu t'es perdu jusqu'ici…",
+    "french": "Oh ? Mais tu es un enfant humain.\nTu t'es perdu jusqu'ici...",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "…ああ　[妖怪探偵団/ようかいたんていだん]の[方/かた]ですか！\nこれは[失礼/しつれい]いたしました。",
-    "french": "… Ah, vous êtes les détectives Yo-kai !\nToutes mes excuses.",
+    "french": "... Ah, vous êtes les détectives Yo-kai !\nToutes mes excuses.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "もちろん　[出場/しゅつじょう]するよ！\n[相撲/すもう]は[初心者/しょしんしゃ]だけど…　よろしく！",
-    "french": "Bien sûr qu'on participe !\nJe débute au sumo, mais… merci !",
+    "french": "Bien sûr qu'on participe !\nJe débute au sumo, mais... merci !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "もちろん　[出場/しゅつじょう]します！\nはじめての[相撲/すもう]…　[楽/たの]しみ！",
-    "french": "Bien sûr qu'on participe !\nMon premier sumo… j'ai hâte !",
+    "french": "Bien sûr qu'on participe !\nMon premier sumo... j'ai hâte !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "もちろん　[出場/しゅつじょう]するわ！\n[相撲/すもう]ははじめてだけど…　よろしくね！",
-    "french": "Bien sûr qu'on participe !\nC'est mon premier sumo, mais… merci !",
+    "french": "Bien sûr qu'on participe !\nC'est mon premier sumo, mais... merci !",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "もちろん　[出場/しゅつじょう]するぜ！\nへへっ…　[大相撲/おおずもう]　ワクワクしてきたぜ！",
-    "french": "Bien sûr qu'on participe !\nHé hé… les Tournois Sumo, ça m'excite !",
+    "french": "Bien sûr qu'on participe !\nHé hé... les Tournois Sumo, ça m'excite !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "もちろん　[出場/しゅつじょう]するよ！\n[妖怪/ようかい]の[国技館/こくぎかん]で[相撲/すもう]できるなんて　[感動/かんどう]…！",
-    "french": "Bien sûr qu'on participe !\nFaire du sumo dans le stade des Yo-kai, c'est trop émouvant… !",
+    "french": "Bien sûr qu'on participe ! Faire du sumo dans\nle stade des Yo-kai, c'est trop émouvant... !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[承知/しょうち]いたしました！　ではでは…\n[妖怪探偵団/ようかいたんていだん]　[出場/しゅつじょう]の[登録/とうろく]いたしました～！",
-    "french": "Entendu ! Bien, bien…\nles détectives Yo-kai sont inscrits~ !",
+    "french": "Entendu ! Bien, bien...\nles détectives Yo-kai sont inscrits~ !",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "…ああ　すみません。\nまさか　[出場/しゅつじょう]を[辞退/じたい]されるとは[思/おも]わず…。",
-    "french": "… Ah, pardon.\nJe ne pensais pas que vous renonceriez à participer…",
+    "french": "... Ah, pardon.\nJe ne pensais pas que vous renonceriez à participer...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "（おかしいなぁ…　エンマ[様/さま]から\n[妖怪探偵団/ようかいたんていだん]も　[出場/しゅつじょう]するって[聞/き]いたけど…？）",
-    "french": "(Bizarre… Le seigneur Enma m'avait dit\nque les détectives Yo-kai participaient aussi… ?)",
+    "french": "(Bizarre... Le seigneur Enma m'avait dit\nque les détectives Yo-kai participaient aussi... ?)",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "エンマ[様/さま]は　この[時/とき]のために\n[体/からだ]を　しあげてきているので…。",
-    "french": "Le seigneur Enma s'est préparé physiquement\nspécialement pour ce moment…",
+    "french": "Le seigneur Enma s'est préparé physiquement\nspécialement pour ce moment...",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "つまり…　[本気/ほんき]ですよ。\nエンマ[様/さま]は。",
-    "french": "Autrement dit… il ne plaisante pas.\nLe seigneur Enma.",
+    "french": "Autrement dit... il ne plaisante pas.\nLe seigneur Enma.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "はい！\n[伝説/でんせつ]の[大横綱/だいよこづな]…　[雷電龍/らいでんりゅう]に[挑戦/ちょうせん]します…！",
-    "french": "Oui !\nNous défions le légendaire grand yokozuna… Bossumo… !",
+    "french": "Oui ! Nous défions le légendaire grand yokozuna...\nBossumo... !",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "おお　ついに…！！\nそう[言/い]ってくれるときを　[待/ま]っていました！",
-    "french": "Oh, enfin… !!\nJ'attendais que vous disiez ça !",
+    "french": "Oh, enfin... !!\nJ'attendais que vous disiez ça !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "[妖怪探偵団/ようかいたんていだん]が[出場/しゅつじょう]してくれて　[大/おお]いに[助/たす]かった。\nあの[大横綱/だいよこづな]が　また[表舞台/おもてぶたい]に[姿/すがた]を[見/み]せたのだからな…。",
-    "french": "La participation des détectives Yo-kai nous a beaucoup aidés.\nLe grand yokozuna est revenu sur le devant de la scène…",
+    "french": "La participation des détectives nous a bien aidés.\nLe grand yokozuna est de retour...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "そういえば…　[雷電龍/らいでんりゅう]って[何者/なにもの]なの？\n[最強/さいきょう]の[力士/りきし]って　[言/い]われてたけど…。",
-    "french": "Au fait… qui est Bossumo, au juste ?\nOn l'a appelé le lutteur le plus fort, mais…",
+    "french": "Au fait... qui est Bossumo, au juste ?\nOn l'a appelé le lutteur le plus fort, mais...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "[大横綱/だいよこづな]・[雷電龍/らいでんりゅう]は…\n[大昔/おおむかし]から[妖怪大相撲界/ようかいおおずもうかい]に[君臨/くんりん]する　[伝説/でんせつ]の[力士/りきし]だ。",
-    "french": "Le grand yokozuna Bossumo…\nest un lutteur légendaire qui règne sur les Tournois Sumo Yo-kai depuis la nuit des temps.",
+    "french": "Le grand yokozuna Bossumo... un lutteur légendaire\nqui règne sur le sumo depuis toujours.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "ヤツの[張/は]り[手/て]は　[雷撃/らいげき]のように[力強/ちからづよ]く…\n[豪快/ごうかい]な[投/な]げは　どんな[巨体/きょたい]をも[土俵/どひょう]から[投/な]げ[飛/と]ばす。",
-    "french": "Ses gifles sont aussi puissantes que la foudre…\net ses projections spectaculaires sortent du ring même les plus gros colosses.",
+    "french": "Ses gifles frappent comme la foudre...\net ses projections sortent du ring les plus gros.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "つねに[白星/しろぼし]で　[圧倒的/あっとうてき]な[強/つよ]さをほこる[雷電龍/らいでんりゅう]。\nヤツが[出/で]る[取組/とりくみ]は　いつも[満員御礼/まんいんおんれい]だった。",
-    "french": "Toujours victorieux, Bossumo avait une force écrasante.\nSes combats faisaient toujours salle comble.",
+    "french": "Toujours vainqueur, d'une force écrasante,\nBossumo remplissait toujours la salle.",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "そんなに　すごい[力士/りきし]だったのか…！",
-    "french": "C'était un lutteur aussi impressionnant… !",
+    "french": "C'était un lutteur aussi impressionnant... !",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "でも…　そんなに[強/つよ]くて[人気/にんき]だったのに\nどうして　いなくなったの…？",
-    "french": "Mais… s'il était si fort et si populaire,\npourquoi a-t-il disparu… ?",
+    "french": "Mais... s'il était si fort et si populaire,\npourquoi a-t-il disparu... ?",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "それはな…\nヤツと[渡/わた]りあえる[相手/あいて]がいなかったからだ。",
-    "french": "C'est que…\npersonne n'était à sa hauteur.",
+    "french": "C'est que...\npersonne n'était à sa hauteur.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "どうせ[負/ま]けるからって　[手/て]を[抜/ぬ]く[力士/りきし]が[増/ふ]えた。\nしまいにゃ[土俵入/どひょうい]りの[前/まえ]に　[逃/に]げだす[力士/りきし]がでる[始末/しまつ]！",
-    "french": "De plus en plus de lutteurs ne se donnaient plus à fond, puisqu'ils allaient perdre.\nÀ la fin, il y en a même qui s'enfuyaient avant d'entrer sur le ring !",
+    "french": "Sûrs de perdre, les lutteurs ne se donnaient plus\nà fond. Certains fuyaient même avant le combat !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[雷電龍/らいでんりゅう]は　フヌケた[大相撲/おおずもう]に[嫌気/いやけ]がさして\n[表舞台/おもてぶたい]に　[姿/すがた]を[見/み]せなくなってしまったんだ…。",
-    "french": "Bossumo en a eu assez de ces Tournois Sumo sans cran,\net il a cessé de se montrer sur le devant de la scène…",
+    "french": "Lassé de ces tournois sans cran,\nBossumo a cessé de se montrer...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "そりゃ　まともな[戦/たたか]いにならなかったら\nやる[気/き]なくなっちゃうわよね…。",
-    "french": "Évidemment, si les combats ne sont plus sérieux,\non perd sa motivation…",
+    "french": "Évidemment, si les combats ne sont plus sérieux,\non perd sa motivation...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[雷電龍/らいでんりゅう]の[相撲/すもう]が　[見/み]れなくなり\n[妖魔界中/ようまかいじゅう]の[妖怪/ようかい]たちが　[深/ふか]く[悲/かな]しんだ…。",
-    "french": "Ne plus pouvoir voir Bossumo faire du sumo\na profondément attristé les Yo-kai de tout le monde des Yo-kai…",
+    "french": "Ne plus voir Bossumo combattre\na profondément attristé tous les Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "だがヤツは　[引退/いんたい]するために　ファンの…\nいや　オレたちの[前/まえ]から[去/さ]ったわけじゃない。",
-    "french": "Mais il n'a pas quitté ses fans… non,\nil ne nous a pas quittés pour prendre sa retraite.",
+    "french": "Mais il n'a pas quitté ses fans... non,\nil ne nous a pas quittés pour prendre sa retraite.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "[互角/ごかく]に[戦/たたか]える[力士/りきし]が　[現/あらわ]れる[日/ひ]のために\n[相撲/すもう]の[武者修行/むしゃしゅぎょう]を　[続/つづ]けていたのだ。",
-    "french": "En attendant le jour où un lutteur à sa hauteur apparaîtrait,\nil a continué à parfaire son sumo en voyageant.",
+    "french": "En attendant un lutteur à sa hauteur,\nil a voyagé pour parfaire son sumo.",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "そして　いよいよこの[日/ひ]が[訪/おとず]れた…！",
-    "french": "Et ce jour est enfin arrivé… !",
+    "french": "Et ce jour est enfin arrivé... !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "そうなんです～！　ですから…\nこの[取組/とりくみ]を　だれもが[注目/ちゅうもく]しています！",
-    "french": "Exactement~ ! C'est pourquoi…\ntout le monde a les yeux rivés sur ce combat !",
+    "french": "Exactement~ ! C'est pourquoi...\ntout le monde a les yeux rivés sur ce combat !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "うわ～　もしボロ[負/ま]けだったら\nみんなガッカリしちゃうよね…！",
-    "french": "Ouah~, si on se fait écraser,\ntout le monde va être déçu… !",
+    "french": "Ouah~, si on se fait écraser,\ntout le monde va être déçu... !",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[弱気/よわき]なヤツが[相手/あいて]なら　[雷電龍/らいでんりゅう]はまたあきれて\n[妖怪大相撲界/ようかいおおずもうかい]から　[姿/すがた]を[消/け]すかもしれない…。",
-    "french": "Contre un adversaire timide, Bossumo serait de nouveau déçu\net pourrait disparaître des Tournois Sumo Yo-kai…",
+    "french": "Contre un adversaire timide, Bossumo serait déçu\net pourrait quitter les Tournois Sumo...",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "お[前/まえ]たちなら　[雷電龍/らいでんりゅう]を[本気/ほんき]にさせられる。\nだから…　[最後/さいご]まで[投/な]げんなよ！",
-    "french": "Vous, vous pouvez pousser Bossumo à se battre pour de vrai.\nAlors… n'abandonnez pas jusqu'au bout !",
+    "french": "Vous, vous pouvez pousser Bossumo à se battre\npour de vrai. Alors... n'abandonnez pas jusqu'au bout !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "どうしたの　<NAME_KETA_8888>くん…？\nもしかして　[怖/こわ]がってる…？",
-    "french": "Qu'est-ce qu'il y a, <NAME_KETA_8888>… ?\nTu aurais peur… ?",
+    "french": "Qu'est-ce qu'il y a, <NAME_KETA_8888>... ?\nTu aurais peur... ?",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "いや～　びびっちゃいますよね。\n[相手/あいて]は　あの[雷電龍/らいでんりゅう]ですもんね…。",
-    "french": "Ah~, ça fait peur, hein.\nL'adversaire, c'est quand même Bossumo…",
+    "french": "Ah~, ça fait peur, hein.\nL'adversaire, c'est quand même Bossumo...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "よくぞ[来/き]た…\n[未曾有/みぞう]の[大横綱/だいよこづな]たァ　オレのこと。",
-    "french": "Bienvenue…\nLe grand yokozuna sans précédent, c'est moi.",
+    "french": "Bienvenue...\nLe grand yokozuna sans précédent, c'est moi.",
     "review": "manual",
     "locations": [
       [

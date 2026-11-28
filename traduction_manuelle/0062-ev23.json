@@ -1,7 +1,7 @@
 [
   {
     "source": "<NAME_SHIN_8888>！\n[必要/ひつよう]かと[思/おも]って　これ[持/も]ってきたよ！",
-    "french": "<NAME_SHIN_8888> !\nJe me suis dit que tu en aurais besoin, alors je l'ai apporté !",
+    "french": "<NAME_SHIN_8888> ! Je me suis dit que tu en aurais besoin,\nalors je l'ai apporté !",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "でも　ちょっと[問題/もんだい]があって…。",
-    "french": "Mais il y a un petit problème…",
+    "french": "Mais il y a un petit problème...",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "[問題/もんだい]…？　なにが[問題/もんだい]なの？",
-    "french": "Un problème… ? Lequel ?",
+    "french": "Un problème... ? Lequel ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "[実/じつ]は　[長/なが]く[使/つか]ってなかったせいか\nチェーンがサビついて　[動/うご]かなくなってて…。",
-    "french": "En fait, comme il n'a pas servi depuis longtemps,\nla chaîne a rouillé et il ne roule plus…",
+    "french": "En fait, comme il n'a pas servi depuis longtemps,\nla chaîne a rouillé et il ne roule plus...",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "あ～　たしかに\nずっと[外/そと]に[置/お]いといたからね…。",
-    "french": "Ah… C'est vrai que je l'ai\nlaissé dehors tout ce temps…",
+    "french": "Ah... C'est vrai que je l'ai\nlaissé dehors tout ce temps...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "なんとか　サビを[落/お]としたいんだけど…\n<NAME_SHIN_8888>　[手伝/てつだ]ってくれる？",
-    "french": "J'aimerais bien enlever la rouille…\n<NAME_SHIN_8888>, tu veux bien m'aider ?",
+    "french": "J'aimerais bien enlever la rouille...\n<NAME_SHIN_8888>, tu veux bien m'aider ?",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "……！！　うん！\n[２人/ふたり]で[自転車/じてんしゃ]　[動/うご]かせるようにがんばろっ！",
-    "french": "…… ! Oui !\nFaisons tout pour qu'il roule de nouveau, tous les deux !",
+    "french": "... ! Oui ! Faisons tout pour qu'il roule de nouveau,\ntous les deux !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "…とは[言/い]ったけど　[自転車/じてんしゃ]のサビって\nどう[直/なお]せばいいのかな？",
-    "french": "… Bon, c'est ce que j'ai dit, mais la rouille d'un vélo,\ncomment on l'enlève ?",
+    "french": "... Bon, c'est ce que j'ai dit, mais la rouille d'un vélo,\ncomment on l'enlève ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "ごめん　タエ！\n[今/いま]　ちょっと[他/ほか]にやることがあって…。",
-    "french": "Désolé, Colette !\nJ'ai autre chose à faire en ce moment…",
+    "french": "Désolé, Colette !\nJ'ai autre chose à faire en ce moment...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "そっか～　それは[残念/ざんねん]…。",
-    "french": "Ah bon… Dommage…",
+    "french": "Ah bon... Dommage...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "あ～　[自転車/じてんしゃ]のサビ[落/お]としか…\n[残念/ざんねん]だけど　この[店/みせ]では[扱/あつか]ってなくてね…。",
-    "french": "Ah, du dérouillant pour vélo…\nDésolé, mais je n'en ai pas dans ce magasin…",
+    "french": "Ah, du dérouillant pour vélo...\nDésolé, mais je n'en ai pas dans ce magasin...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "そうですか…\nう～ん　どうしようかな…。",
-    "french": "Ah bon…\nHmm, qu'est-ce que je fais…",
+    "french": "Ah bon...\nHmm, qu'est-ce que je fais...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "そうですか…\nう～ん　どうしようか…。",
-    "french": "Ah bon…\nHmm, qu'est-ce qu'on fait…",
+    "french": "Ah bon...\nHmm, qu'est-ce qu'on fait...",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "そうですか…\nう～ん　どうすっかな…。",
-    "french": "Ah bon…\nHmm, je fais comment…",
+    "french": "Ah bon...\nHmm, je fais comment...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "ここらへんの[店/みせ]じゃ　どこも[売/う]ってなさそうだし…",
-    "french": "Dans le coin, aucun magasin ne doit en vendre…",
+    "french": "Dans le coin, aucun magasin ne doit en vendre...",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "いっそのこと　[自分/じぶん]で[作/つく]ったほうが[早/はや]かったりして！\n…なんつってな。",
-    "french": "Le plus simple, ce serait peut-être de le fabriquer soi-même !\n… Je plaisante.",
+    "french": "Le plus simple, ce serait peut-être\nde le fabriquer soi-même ! ... Je plaisante.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "[自分/じぶん]で[作/つく]る…。\nオレたちでも　[簡単/かんたん]に[作/つく]れるものなのかなぁ…。",
-    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "french": "Le fabriquer soi-même...\nEst-ce qu'on pourrait facilement en fabriquer... ?",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "[自分/じぶん]で[作/つく]る…。\nわたしたちでも　[簡単/かんたん]に[作/つく]れるものなのかなぁ…。",
-    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "french": "Le fabriquer soi-même...\nEst-ce qu'on pourrait facilement en fabriquer... ?",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "[自分/じぶん]で[作/つく]る…。\n[私/わたし]たちでも　[簡単/かんたん]に[作/つく]れるものなのかなぁ…。",
-    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "french": "Le fabriquer soi-même...\nEst-ce qu'on pourrait facilement en fabriquer... ?",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "[自分/じぶん]で[作/つく]る…。\n[僕/ぼく]たちでも　[簡単/かんたん]に[作/つく]れるものなのかな…。",
-    "french": "Le fabriquer soi-même…\nEst-ce qu'on pourrait facilement en fabriquer… ?",
+    "french": "Le fabriquer soi-même...\nEst-ce qu'on pourrait facilement en fabriquer... ?",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "あ　あれ？　もしかして[真/ま]に[受/う]けてる…？",
-    "french": "H… Hein ? Tu m'as pris au sérieux… ?",
+    "french": "H... Hein ? Tu m'as pris au sérieux... ?",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "お　おお…！　なんだかわからないけど\nがんばってな！",
-    "french": "O… Oh… ! Je ne sais pas trop ce qui se passe,\nmais bon courage !",
+    "french": "O... Oh... ! Je ne sais pas trop ce qui se passe,\nmais bon courage !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[残念/ざんねん]だけど　よろず[屋/や]に\nサビ[落/お]としは[売/う]ってなかったよ…。",
-    "french": "Dommage, mais le bazar\nne vend pas de dérouillant…",
+    "french": "Dommage, mais le bazar\nne vend pas de dérouillant...",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "そっかー…。\nうーん　どうしよっか…。",
-    "french": "Ah bon…\nHmm, qu'est-ce qu'on fait…",
+    "french": "Ah bon...\nHmm, qu'est-ce qu'on fait...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　オレたちで[作/つく]れないかなって…。",
-    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant...",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　わたしたちで[作/つく]れないかなって…。",
-    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　[私/わたし]たちで[作/つく]れないかなって…。",
-    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant...",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "よろず[屋/や]のおじさんが[言/い]ってたんだけど\nサビ[落/お]としくらい　[僕/ぼく]たちで[作/つく]れないかなって…。",
-    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant…",
+    "french": "Le monsieur du bazar a dit qu'on pourrait peut-être\nfabriquer nous-mêmes un dérouillant...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[作/つく]れないにしても　[他/ほか]のもので[代用/だいよう]するとか…\nなにか[方法/ほうほう]ないかな？",
-    "french": "Même si on ne peut pas en fabriquer, on pourrait le remplacer par autre chose…\nIl n'y a pas un moyen ?",
+    "french": "Même si on ne peut pas en fabriquer, on pourrait\nle remplacer par autre chose... Il n'y a pas un moyen ?",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "え～　そんな[簡単/かんたん]に[作/つく]ったり[代用/だいよう]したりなんか…",
-    "french": "Quoi, on ne peut pas fabriquer ou remplacer\nça aussi facilement…",
+    "french": "Quoi, on ne peut pas fabriquer ou remplacer\nça aussi facilement...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[今/いま]　[思/おも]い[出/だ]したんだけど\n[有星家/ありほしけ]に[伝/つた]わる[知恵/ちえ]で　こんなものがあってね…。",
-    "french": "Je viens de m'en souvenir : il existe\nune astuce transmise dans la famille Arihoshi…",
+    "french": "Je viens de m'en souvenir : il existe\nune astuce transmise dans la famille Arihoshi...",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]が[力/ちから]を[合/あ]わせるとね\nどんなヨゴレも[落/お]とすことが　できるんだって！",
-    "french": "Quand [CR2]trois sortes de Yo-kai gluants[C] unissent leurs forces,\nils peuvent enlever n'importe quelle saleté !",
+    "french": "Quand [CR2]trois sortes de Yo-kai gluants[C] unissent leurs\nforces, ils peuvent enlever n'importe quelle saleté !",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "へぇ～　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]か。\nどんなヨゴレも[落/お]とすって…。",
-    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…",
+    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]...\nEnlever n'importe quelle saleté...",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "へぇ～　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]ね。\nどんなヨゴレも[落/お]とすって…。",
-    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…",
+    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]...\nEnlever n'importe quelle saleté...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "へぇ　[CR2]３[種類/しゅるい]のヌメヌメした[妖怪/ようかい][C]か。\nどんなヨゴレも[落/お]とすって…。",
-    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]…\nEnlever n'importe quelle saleté…",
+    "french": "Ah, [CR2]trois sortes de Yo-kai gluants[C]...\nEnlever n'importe quelle saleté...",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "え～　そんなの[上手/うま]くいくのかなぁ…。\nヨゴレとサビって　なんか[違/ちが]う[気/き]がするし…。",
-    "french": "Quoi… Ça va vraiment marcher… ?\nLa saleté et la rouille, ce n'est pas pareil, si…",
+    "french": "Quoi... Ça va vraiment marcher... ?\nLa saleté et la rouille, ce n'est pas pareil, si...",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "それって　[上手/うま]くいくのかなぁ…。\nヨゴレとサビって　なんか[違/ちが]う[気/き]がするけど…。",
-    "french": "Ça va vraiment marcher… ?\nLa saleté et la rouille, ce n'est pas pareil, il me semble…",
+    "french": "Ça va vraiment marcher... ? La saleté et la rouille,\nce n'est pas pareil, il me semble...",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "それは　[上手/うま]くいくかな…。\nヨゴレとサビって　なんか[違/ちが]う[気/き]がするし…。",
-    "french": "Est-ce que ça va marcher…\nLa saleté et la rouille, ce n'est pas pareil…",
+    "french": "Est-ce que ça va marcher...\nLa saleté et la rouille, ce n'est pas pareil...",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "わかったよ…　とりあえず\nその[妖怪/ようかい]たちを[連/つ]れてくればいいんだよね？",
-    "french": "Bon, d'accord… En tout cas,\nil faut amener ces Yo-kai, c'est ça ?",
+    "french": "Bon, d'accord... En tout cas,\nil faut amener ces Yo-kai, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "わかったよ…　とりあえず\nその[妖怪/ようかい]たちを[連/つ]れてくればいいんだよな？",
-    "french": "Bon, d'accord… En tout cas,\nil faut amener ces Yo-kai, c'est ça ?",
+    "french": "Bon, d'accord... En tout cas,\nil faut amener ces Yo-kai, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "あれ…　[連/つ]れている[妖怪/ようかい]に\nさがしている[妖怪/ようかい]は　いないみたい。",
-    "french": "Hein… Parmi les Yo-kai qui t'accompagnent,\nil n'y a pas ceux qu'on cherche.",
+    "french": "Hein... Parmi les Yo-kai qui t'accompagnent,\nil n'y a pas ceux qu'on cherche.",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "でも　サビ[落/お]としなんて\n[自分/じぶん]で[作/つく]れるのかなぁ。",
-    "french": "Mais est-ce qu'on peut vraiment\nfabriquer soi-même un dérouillant…",
+    "french": "Mais est-ce qu'on peut vraiment\nfabriquer soi-même un dérouillant...",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "なんか　あっさり[終/お]わっちゃったね。\nこのまま　フツーに[報告/ほうこく]してもいいのかな…？",
-    "french": "Ça s'est terminé super vite.\nOn peut vraiment faire notre rapport comme ça… ?",
+    "french": "Ça s'est terminé super vite.\nOn peut vraiment faire notre rapport comme ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "まったくもう　[調子/ちょうし]がいいんだから…。",
-    "french": "Franchement, toujours aussi vantard…",
+    "french": "Franchement, toujours aussi vantard...",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "それじゃ　おばば！\n[試練/しれん]も[達成/たっせい]ってことで　ランクアップの[強化/きょうか]を…。",
-    "french": "Bon, Mamie !\nL'épreuve est réussie, alors l'amélioration pour passer au rang…",
+    "french": "Bon, Mamie ! L'épreuve est réussie,\nalors l'amélioration pour passer au rang...",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "……あ～　その　なんじゃ。　\nわしとしたことが　すっかり[忘/わす]れておったわい。",
-    "french": "…… Ah, euh, comment dire.\nJ'ai complètement oublié.",
+    "french": "... Ah, euh, comment dire.\nJ'ai complètement oublié.",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "ちょうど　[飲/の]み[物/もの]がなくなってしまってのう！\n[公園/こうえん]にある[自販機/じはんき]で　[買/か]ってきてくれんか？",
-    "french": "Je n'ai justement plus rien à boire !\nTu pourrais m'acheter quelque chose au distributeur du parc ?",
+    "french": "Je n'ai justement plus rien à boire ! Tu pourrais\nm'acheter quelque chose au distributeur du parc ?",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "え　[買/か]ってくる[場所/ばしょ]も[決/き]まってるの？\n[別/べつ]にどこでも　[同/おな]じなんじゃ…。",
-    "french": "Hein, même l'endroit est imposé ?\nC'est pareil partout, non…",
+    "french": "Hein, même l'endroit est imposé ?\nC'est pareil partout, non...",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[香住台/かすみだい]のヨロズマートは　[少/すこ]し[距離/きょり]があるからのう\nすこし　ぬるくなってしまうじゃろ？",
-    "french": "Le Tout pour Tous du Sentier d'Encens est un peu loin,\nla boisson aurait le temps de tiédir, non ?",
+    "french": "Le Tout pour Tous du Sentier d'Encens est un peu\nloin, la boisson aurait le temps de tiédir, non ?",
     "review": "manual",
     "locations": [
       [

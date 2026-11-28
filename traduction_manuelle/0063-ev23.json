@@ -1,7 +1,7 @@
 [
   {
     "source": "おばば…\nハイこれ　[頼/たの]まれてた[妖緑茶/ようりょくちゃ]…。",
-    "french": "Mamie…\nTiens, le Thé de l'âme que tu voulais…",
+    "french": "Mamie...\nTiens, le Thé de l'âme que tu voulais...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "じゃが[見/み]たところ…　おぬしたち　[疲/つか]れておるな？\nこの[妖緑茶/ようりょくちゃ]は　おぬしたちに[返/かえ]すぞい。",
-    "french": "Mais à ce que je vois… vous êtes fatigués, les enfants ?\nCe Thé de l'âme, je vous le rends.",
+    "french": "Mais à ce que je vois... vous êtes fatigués,\nles enfants ? Ce Thé de l'âme, je vous le rends.",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "えーっ　ジハン[鬼/き]と[戦/たたか]ってまで\n[手/て]に[入/い]れたのに…！",
-    "french": "Quoi ! On a même dû se battre contre Distri-buteur\npour l'avoir… !",
+    "french": "Quoi ! On a même dû se battre contre Distri-buteur\npour l'avoir... !",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "…もしかして　あそこの[自販機/じはんき]に[妖怪/ようかい]がいるのを\n[知/し]ってて　[僕/ぼく]たちに[向/む]かわせたんですか？",
-    "french": "… Vous saviez qu'il y avait un Yo-kai dans ce distributeur,\net vous nous y avez envoyés exprès ?",
+    "french": "... Vous saviez qu'un Yo-kai hantait ce distributeur\net vous nous y avez envoyés exprès ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "マジ！？　ちょっと　[危/あぶ]ないだろー！？\nまさか[妖怪/ようかい]がいるなんて[思/おも]わな…。",
-    "french": "Sérieux ?! C'est dangereux, quand même !\nOn ne s'attendait pas du tout à un Yo-kai…",
+    "french": "Sérieux ?! C'est dangereux, quand même !\nOn ne s'attendait pas du tout à un Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "…たるんどるわーっ！！！",
-    "french": "… Vous vous êtes relâchés !!!",
+    "french": "... Vous vous êtes relâchés !!!",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "…わしは　ランクアップの[作業/さぎょう]にとりかかる。\nしばらく　そこで[待/ま]っておれ。",
-    "french": "… Je me mets au travail pour le passage de rang.\nAttendez là un moment.",
+    "french": "... Je me mets au travail pour le passage de rang.\nAttendez là un moment.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "あの　おばばさん　わたしたち…。",
-    "french": "Euh, Mamie, nous…",
+    "french": "Euh, Mamie, nous...",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "えっと　その…。",
-    "french": "Euh, c'est que…",
+    "french": "Euh, c'est que...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "…[言/い]わんでもよい。\nわしの[言葉/ことば]が　おぬしたちに[届/とど]いたようじゃな。",
-    "french": "… Pas besoin de le dire.\nOn dirait que mes paroles vous ont touchés.",
+    "french": "... Pas besoin de le dire.\nOn dirait que mes paroles vous ont touchés.",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "おばばさん…。",
-    "french": "Mamie…",
+    "french": "Mamie...",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "ゆえに　[強/つよ]くなったからと[気/き]を[緩/ゆる]めてはならん。\nそれは[自信/じしん]ではなく　[甘/あま]えじゃ。",
-    "french": "C'est pourquoi il ne faut pas vous relâcher parce que vous êtes forts.\nCe n'est pas de la confiance, c'est de la facilité.",
+    "french": "Alors ne vous relâchez pas parce que vous êtes forts.\nCe n'est pas de la confiance, c'est de la facilité.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "そうだよな…　ゴメン　おばば。\nオレ　[気/き]がゆるんでたよ。",
-    "french": "C'est vrai… Désolé, Mamie.\nJe m'étais relâché.",
+    "french": "C'est vrai... Désolé, Mamie.\nJe m'étais relâché.",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "[僕/ぼく]も　[剣武魔神/けんぶまじん]の[力/ちから]をつかえるようになって\nちょっと[浮/う]かれてたかも…。",
-    "french": "Moi aussi, depuis que je peux utiliser le pouvoir des dieux guerriers,\nje me suis peut-être un peu emballé…",
+    "french": "Moi aussi, avec le pouvoir des dieux guerriers,\nje me suis peut-être un peu emballé...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "…ありがとうございます　おばばさん。\n[私/わたし]たち　[目/め]が[覚/さ]めました！",
-    "french": "… Merci beaucoup, Mamie.\nÇa nous a remis les idées en place !",
+    "french": "... Merci beaucoup, Mamie.\nÇa nous a remis les idées en place !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "なんといったって　わしの[自慢/じまん]の[孫/まご]と…\nその[孫/まご]の　[自慢/じまん]のともだちなのじゃからな！",
-    "french": "Après tout, c'est mon petit-fils, dont je suis si fière…\net les amis dont mon petit-fils est si fier !",
+    "french": "Après tout, c'est mon petit-fils, dont je suis si fière...\net les amis dont mon petit-fils est si fier !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "あ…　お[金/かね]いれてないけど　もらえちゃったな。\n[戦利品/せんりひん]ってことでいいのか？",
-    "french": "Ah… J'ai eu la boisson sans mettre d'argent.\nOn peut dire que c'est un butin ?",
+    "french": "Ah... J'ai eu la boisson sans mettre d'argent.\nOn peut dire que c'est un butin ?",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "…なんとか[勝/か]てて　よかったなぁ～。\nすっごく　[疲/つか]れたけどさ…。",
-    "french": "… Heureusement qu'on a réussi à gagner.\nMême si je suis super crevé…",
+    "french": "... Heureusement qu'on a réussi à gagner.\nMême si je suis super crevé...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "ふっふっふ…　\nそろそろ　[話/はな]しかけてくるころだと[思/おも]ったわい。",
-    "french": "Hé hé hé…\nJe me doutais que vous viendriez bientôt me parler.",
+    "french": "Hé hé hé...\nJe me doutais que vous viendriez bientôt me parler.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "わっ　わたし…　そんな[顔/かお]してました？",
-    "french": "M… Moi… j'ai une tête pareille ?",
+    "french": "M... Moi... j'ai une tête pareille ?",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[僕/ぼく]…　そんな[顔/かお]してました？",
-    "french": "Moi… j'ai une tête pareille ?",
+    "french": "Moi... j'ai une tête pareille ?",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "へへへっ…　バレた？\nさっすが　おばばだぜ！",
-    "french": "Hé hé hé… Grillé ?\nT'es trop forte, Mamie !",
+    "french": "Hé hé hé... Grillé ?\nT'es trop forte, Mamie !",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "では　[妖怪/ようかい]ウォッチランク[Ａ/エー]の[試練/しれん]…\n[受/う]ける[覚悟/かくご]は　あるか？",
-    "french": "Alors, l'épreuve du rang A de la Yo-kai Watch…\nêtes-vous prêts à la relever ?",
+    "french": "Alors, l'épreuve du rang A de la Yo-kai Watch...\nêtes-vous prêts à la relever ?",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "では　わしが[今/いま]からいう[妖怪/ようかい]　３[体/たい]に[勝利/しょうり]したら\n[妖怪/ようかい]ウォッチの[改良/かいりょう]をしてやろう。",
-    "french": "Alors, si vous battez les trois Yo-kai que je vais vous nommer,\nj'améliorerai votre Yo-kai Watch.",
+    "french": "Alors, si vous battez les trois Yo-kai que je vais\nvous nommer, j'améliorerai votre Yo-kai Watch.",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "やっぱり　[妖怪/ようかい]をたおす[流/なが]れに…。\nそれで　その３[体/たい]ってどんな[妖怪/ようかい]なんですか？",
-    "french": "Encore des Yo-kai à battre…\nEt alors, ces trois-là, ce sont quels Yo-kai ?",
+    "french": "Encore des Yo-kai à battre...\nEt alors, ces trois-là, ce sont quels Yo-kai ?",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "３[体/たい]…　どんな[妖怪/ようかい]なんですか？",
-    "french": "Trois… Quels Yo-kai ?",
+    "french": "Trois... Quels Yo-kai ?",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "どんな[妖怪/ようかい]かにもよるけど　３[体/たい]か…。",
-    "french": "Ça dépend lesquels, mais trois…",
+    "french": "Ça dépend lesquels, mais trois...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[強/つよ]さの[証明/しょうめい]のために　[妖怪/ようかい][退治/たいじ]ってことだな？\nへっへへーん　お[安/やす]いご[用/よう]だぜ！",
-    "french": "Pour prouver notre force, on doit battre des Yo-kai, c'est ça ?\nHé hé, les doigts dans le nez !",
+    "french": "Pour prouver notre force, on doit battre des Yo-kai,\nc'est ça ? Hé hé, les doigts dans le nez !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[CR2][雨/あめ][C]のときにしか　[姿/すがた]を[現/あらわ]さぬ[妖怪/ようかい]でのう…。\n[CR2]ヨロズマート[近/ちか]くの[路地/ろじ][C]で[見/み]かけたぞい。",
-    "french": "C'est un Yo-kai qui n'apparaît que quand il [CR2]pleut[C]…\nJe l'ai vue dans [CR2]la ruelle près du Tout pour Tous[C].",
+    "french": "C'est un Yo-kai qui n'apparaît que quand il [CR2]pleut[C]...\nJe l'ai vue dans [CR2]la ruelle près du Tout pour Tous[C].",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[天気/てんき]が[変/か]わるまで　ベッドやベンチで\n[休/やす]んでみると　よいかもしれんのう。",
-    "french": "Ce serait peut-être une bonne idée de vous reposer\nsur un lit ou un banc en attendant que le temps change.",
+    "french": "Reposez-vous peut-être sur un lit ou un banc\nen attendant que le temps change.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "そして２[体/たい][目/め]は　[龍見川端/たつみかわばた]の[北側/きたがわ]…\n[CR2]モグモグバーガー[C]の[近/ちか]くにおる　[CG2]メラメライオン[C]！",
-    "french": "Le deuxième est au nord d'Émerade…\n[CG2]Feulion[C], près du [CR2]Miam Burger[C] !",
+    "french": "Le deuxième est au nord d'Émerade...\n[CG2]Feulion[C], près du [CR2]Miam Burger[C] !",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "ちょっと[不安/ふあん]だけど…\nともだち[妖怪/ようかい]もいるし　[大丈夫/だいじょうぶ]かな？",
-    "french": "Je suis un peu inquiète…\nmais avec nos amis Yo-kai, ça devrait aller ?",
+    "french": "Je suis un peu inquiète...\nmais avec nos amis Yo-kai, ça devrait aller ?",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "んー…　それなら　いけそうかも。\n[心強/こころづよ]い[味方/みかた]もいるし！",
-    "french": "Hmm… Ces trois-là, ça devrait aller.\nOn a des alliés solides !",
+    "french": "Hmm... Ces trois-là, ça devrait aller.\nOn a des alliés solides !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "[仲間/なかま]もいるし　[大丈夫/だいじょうぶ]かな…。\nその３[体/たい]を　たおしてみせるよ！",
-    "french": "Avec nos compagnons, ça devrait aller…\nOn va battre ces trois-là !",
+    "french": "Avec nos compagnons, ça devrait aller...\nOn va battre ces trois-là !",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "…じゃが　[気/き]をつけるんじゃぞ！\n[油断大敵/ゆだんたいてき]というからのう　しっかり[準備/じゅんび]するのじゃ。",
-    "french": "… Mais faites attention !\nIl ne faut jamais sous-estimer l'ennemi, préparez-vous bien.",
+    "french": "... Mais faites attention ! Il ne faut jamais\nsous-estimer l'ennemi, préparez-vous bien.",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "３[体/たい]に[勝利/しょうり]したら　ワシに[報告/ほうこく]しにくるんじゃぞ。",
-    "french": "Quand vous aurez battu les trois, venez me faire votre rapport.",
+    "french": "Quand vous aurez battu les trois,\nvenez me faire votre rapport.",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "…あっ！\n[準備/じゅんび]してからでも　いいですか？",
-    "french": "… Ah !\nJe peux d'abord me préparer ?",
+    "french": "... Ah !\nJe peux d'abord me préparer ?",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "あっ　ちょっと[待/ま]ってください。\n[準備/じゅんび]しておかないと　ちょっと[不安/ふあん]で…。",
-    "french": "Ah, attendez un peu.\nSi je ne me prépare pas, je suis un peu inquiète…",
+    "french": "Ah, attendez un peu.\nSi je ne me prépare pas, je suis un peu inquiète...",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "うーん…　ちょっと[不安/ふあん]かも。\n[準備/じゅんび]できたらでも　いいですか？",
-    "french": "Hmm… Je suis un peu inquiète.\nJe peux le faire quand je serai prête ?",
+    "french": "Hmm... Je suis un peu inquiète.\nJe peux le faire quand je serai prête ?",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "あ　やっぱり…　\nちょっと　[準備/じゅんび]してからでもいいですか？",
-    "french": "Ah, finalement…\nJe peux d'abord me préparer un peu ?",
+    "french": "Ah, finalement...\nJe peux d'abord me préparer un peu ?",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "シクシク…\nかなしい　かなしいわ…。",
-    "french": "Snif snif…\nQue c'est triste, que c'est triste…",
+    "french": "Snif snif...\nQue c'est triste, que c'est triste...",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "こんな　[私/わたし]に[何/なに]か[用/よう]…？",
-    "french": "Tu me veux quelque chose, à moi… ?",
+    "french": "Tu me veux quelque chose, à moi... ?",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "そう…　[私/わたし]と[戦/たたか]いたいのね。\nかなしいけど　いいわよ…。",
-    "french": "Je vois… Tu veux te battre contre moi.\nC'est triste, mais d'accord…",
+    "french": "Je vois... Tu veux te battre contre moi.\nC'est triste, mais d'accord...",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "[戦/たたか]いなんて　かなしいことをするんだから…\nあなたが[泣/な]いても　やめてあげないわ！",
-    "french": "Puisque tu fais une chose aussi triste qu'un combat…\nmême si tu pleures, je n'arrêterai pas !",
+    "french": "Puisque tu fais une chose aussi triste qu'un combat...\nmême si tu pleures, je n'arrêterai pas !",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "…メラ？　メラメラ？\n（…ん？　[何/なに]か[用/よう]か　[人間/にんげん]？）",
-    "french": "… Feu ? Feuu ?\n(… Hein ? Tu me veux quelque chose, humain ?)",
+    "french": "... Feu ? Feuu ?\n(... Hein ? Tu me veux quelque chose, humain ?)",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "メラメライオン。\n[僕/ぼく]たちと　[勝負/しょうぶ]だ…！",
-    "french": "Feulion.\nAffronte-nous… !",
+    "french": "Feulion.\nAffronte-nous... !",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "…なんだ　お[前/まえ]ら。\nオレと　ケンカしにきたのか？",
-    "french": "… C'est qui, vous ?\nVous venez vous battre ?",
+    "french": "... C'est qui, vous ?\nVous venez vous battre ?",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "えっと　ケンカじゃなくて…\nわたしたちと　[勝負/しょうぶ]してほしいの。",
-    "french": "Euh, pas vraiment se battre…\nOn voudrait que tu nous affrontes.",
+    "french": "Euh, pas vraiment se battre...\nOn voudrait que tu nous affrontes.",
     "review": "manual",
     "locations": [
       [
@@ -1057,7 +1057,7 @@
   },
   {
     "source": "ケンカっていうか　[勝負/しょうぶ]しにきたんだけど…。",
-    "french": "Pas vraiment se battre, on vient t'affronter, plutôt…",
+    "french": "Pas vraiment se battre, on vient t'affronter, plutôt...",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[勝負/しょうぶ]か…　いいだろう。\n[受/う]けてたつぜ！",
-    "french": "Un défi… D'accord.\nJe relève le défi !",
+    "french": "Un défi... D'accord.\nJe relève le défi !",
     "review": "manual",
     "locations": [
       [
@@ -1123,7 +1123,7 @@
   },
   {
     "source": "ん～　おばばさん[急/きゅう]すぎない？\n[買/か]い[物/もの]なら　[後/あと]にしても…。",
-    "french": "Mmh, Mamie est un peu brusque, non ?\nLes courses, ça peut attendre…",
+    "french": "Mmh, Mamie est un peu brusque, non ?\nLes courses, ça peut attendre...",
     "review": "manual",
     "locations": [
       [
@@ -1145,7 +1145,7 @@
   },
   {
     "source": "（ふふっ　[小学生/しょうがくせい]のときでも\n[同/おな]じやりとりしてる…！）",
-    "french": "(Hi hi, même petits,\nils avaient déjà la même conversation… !)",
+    "french": "(Hi hi, même petits,\nils avaient déjà la même conversation... !)",
     "review": "manual",
     "locations": [
       [
@@ -1156,7 +1156,7 @@
   },
   {
     "source": "な　なにコレ！？\nどうなってんの～！？",
-    "french": "Qu… Qu'est-ce que c'est ?!\nQu'est-ce qui se passe ?!",
+    "french": "Qu... Qu'est-ce que c'est ?!\nQu'est-ce qui se passe ?!",
     "review": "manual",
     "locations": [
       [
@@ -1178,7 +1178,7 @@
   },
   {
     "source": "[戦/たたか]うしか　なさそうだね…。\n[相手/あいて]の[動/うご]きに　[注意/ちゅうい]しよう！",
-    "french": "On dirait qu'on n'a pas le choix, il faut se battre…\nFaisons attention à ses mouvements !",
+    "french": "On dirait qu'on n'a pas le choix, il faut se battre...\nFaisons attention à ses mouvements !",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "さっきの[妖怪/ようかい]…　もしかして\n[Ａ/エー]ランク[妖怪/ようかい]の　[CG]ジハン[鬼/き][C]！？",
-    "french": "Ce Yo-kai… ne serait-ce pas\n[CG]Distri-buteur[C], un Yo-kai de rang A ?!",
+    "french": "Ce Yo-kai... ne serait-ce pas\n[CG]Distri-buteur[C], un Yo-kai de rang A ?!",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "なんとか[勝/か]てて　よかった…。\nどうして　あんなところに？",
-    "french": "Heureusement qu'on a réussi à gagner…\nPourquoi il était là ?",
+    "french": "Heureusement qu'on a réussi à gagner...\nPourquoi il était là ?",
     "review": "manual",
     "locations": [
       [
@@ -1211,7 +1211,7 @@
   },
   {
     "source": "[妖緑茶/ようりょくちゃ]は　[買/か]えたけど\nなんだか[疲/つか]れたね…。",
-    "french": "On a eu le Thé de l'âme,\nmais je suis fatiguée…",
+    "french": "On a eu le Thé de l'âme,\nmais je suis fatiguée...",
     "review": "manual",
     "locations": [
       [

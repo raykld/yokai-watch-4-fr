@@ -12,7 +12,7 @@
   },
   {
     "source": "ただ　そのことで\nちいっとばかし　おぬしたちに[相談/そうだん]があっての…。",
-    "french": "Seulement, à ce sujet,\nj'aurais un petit service à vous demander…",
+    "french": "Seulement, à ce sujet,\nj'aurais un petit service à vous demander...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "じつは…　[強化/きょうか]をしようにも\nウォッチが[多/おお]すぎて　[困/こま]っておるんじゃ。",
-    "french": "En fait… je voudrais bien les améliorer,\nmais il y a beaucoup trop de Watch.",
+    "french": "En fait... je voudrais bien les améliorer,\nmais il y a beaucoup trop de Watch.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "そうねえ…\nたしかに[多/おお]いわよね　ウォッチ…。",
-    "french": "C'est vrai…\nÇa fait beaucoup de Watch…",
+    "french": "C'est vrai...\nÇa fait beaucoup de Watch...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "この[間/あいだ]は　ノリと[気合/きあ]いで　なんとかしたが\nこれ[以上/いじょう]は　さすがのわしでも　[限界/げんかい]じゃ…。",
-    "french": "La dernière fois, je m'en suis sortie avec de l'énergie et de la volonté,\nmais là, même moi, j'arrive à mes limites…",
+    "french": "La dernière fois, l'énergie et la volonté ont suffi,\nmais là, même moi, j'arrive à mes limites...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "それは　さすがに[困/こま]るな…。",
-    "french": "Ça, ça nous embêterait vraiment…",
+    "french": "Ça, ça nous embêterait vraiment...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "うーん…\nおばばさんのためにも　[何/なん]とかできないかな？",
-    "french": "Hmm…\nOn ne peut pas faire quelque chose pour aider Mamie ?",
+    "french": "Hmm... On ne peut pas faire\nquelque chose pour aider Mamie ?",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "うーん…　[他/ほか]にアテもなさそうだし\nひとまず　それで[行/い]ってみようか？",
-    "french": "Hmm… On n'a pas d'autre piste,\nalors on essaie ça ?",
+    "french": "Hmm... On n'a pas d'autre piste,\nalors on essaie ça ?",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "では　[決/き]まりですね。\n[調/しら]べましたところ…。",
-    "french": "C'est décidé, alors.\nD'après mes recherches…",
+    "french": "C'est décidé, alors.\nD'après mes recherches...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "そうか…　この　[可憐/かれん]で　いたいけな\nおばばの　[相談/そうだん]を　ことわるというのか…。",
-    "french": "Je vois… Vous refusez la demande\nde cette mamie si fragile et si attendrissante…",
+    "french": "Je vois... Vous refusez la demande\nde cette mamie si fragile et si attendrissante...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "オッ　オイ…！\nこいつら　[強/つよ]すぎんだろガチで…！",
-    "french": "Hé… Hé… !\nIls sont beaucoup trop forts, sérieux… !",
+    "french": "Hé... Hé... !\nIls sont beaucoup trop forts, sérieux... !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "これでウォッチの[強化/きょうか]も　うまくいくだろう。\nロボニャン[印/じるし]の[特注品/とくちゅうひん]だ　[安心/あんしん]して[使/つか]うがいい。",
-    "french": "Avec ça, l'amélioration de vos Watch devrait bien se passer.\nC'est une commande spéciale signée Robonyan, utilisez-la sans crainte.",
+    "french": "Avec ça, l'amélioration des Watch se passera bien.\nCommande spéciale Robonyan, sans crainte !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "ふむ　どれどれ…。\nほほう　『[超便利/ちょうべんり]！[全自動作業/ぜんじどうさぎょう]キット』か。",
-    "french": "Hmm, voyons voir…\nOh, le « Kit super pratique tout automatique ».",
+    "french": "Hmm, voyons voir...\nOh, le « Kit super pratique tout automatique ».",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "ビミョーに　[不安/ふあん]な[名前/なまえ]じゃが…\nまあ　とりあえず[使/つか]って　[試/ため]してみるかの。",
-    "french": "Le nom est un peu inquiétant…\nmais bon, essayons-le toujours.",
+    "french": "Le nom est un peu inquiétant...\nmais bon, essayons-le toujours.",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "では　[試/ため]してくるでな。\nしばし[待/ま]っておれ…。",
-    "french": "Je vais essayer.\nAttendez un peu…",
+    "french": "Je vais essayer.\nAttendez un peu...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "うーん　ホントに[大丈夫/だいじょうぶ]かな…？",
-    "french": "Hmm, ça va vraiment marcher… ?",
+    "french": "Hmm, ça va vraiment marcher... ?",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "スッゲー！\n[未来/みらい]の[技術/ぎじゅつ]…　マジでスッゲー！",
-    "french": "Trop fort !\nLa technologie du futur… c'est trop fort, sérieux !",
+    "french": "Trop fort !\nLa technologie du futur... c'est trop fort, sérieux !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "こまかい[部分/ぶぶん]は　さすがにわしがやったが\n[他/ほか]は　[完全/かんぜん]カンペキにフォローしてくれたわい！",
-    "french": "Pour les petits détails, c'est moi qui m'en suis chargée,\nmais pour le reste, il m'a parfaitement aidée !",
+    "french": "Pour les petits détails, c'est moi qui m'en suis\nchargée, mais pour le reste, il m'a parfaitement aidée !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "いやホント！　『[超便利/ちょうべんり]！[全自動作業/ぜんじどうさぎょう]キット』[様様/さまさま]！\nそして　ロボニャン[様様/さまさま]じゃな！",
-    "french": "Vraiment ! Vive le « Kit super pratique tout automatique » !\nEt vive Robonyan !",
+    "french": "Vraiment ! Vive le « Kit super pratique\ntout automatique » ! Et vive Robonyan !",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "ふっふっふ…\nロボニャンを[推薦/すいせん]したのは　この[私/わたくし]ですよ。",
-    "french": "Hé hé hé…\nC'est moi qui ai recommandé Robonyan.",
+    "french": "Hé hé hé...\nC'est moi qui ai recommandé Robonyan.",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "まさに！　この[天才妖怪執事/てんさいようかいしつじ]の　ファインプレイ！\nもっと　ホメてくれてもいいんですからね？",
-    "french": "Exactement ! Une action décisive du génial majordome Yo-kai !\nVous pouvez me féliciter davantage, vous savez ?",
+    "french": "Exactement ! Un coup de maître du génial\nmajordome ! Félicitez-moi davantage, voyons !",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "はいはい…　また[今度/こんど]ね。",
-    "french": "Oui, oui… Une autre fois.",
+    "french": "Oui, oui... Une autre fois.",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "むっ…\nきみたち　この[私/わたし]に　なんの[用/よう]だ？",
-    "french": "Hm…\nQue me voulez-vous, les enfants ?",
+    "french": "Hm...\nQue me voulez-vous, les enfants ?",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "ふむふむ　なるほど…\nウォッチの[強化/きょうか]のために　[力/ちから]を[貸/か]してほしいと…。",
-    "french": "Hmm, je vois…\nVous voulez que je vous aide à améliorer vos Watch…",
+    "french": "Hmm, je vois...\nVous voulez que je vous aide à améliorer vos Watch...",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "これを　きみたちにやってもいいが…\nひとつ　[条件/じょうけん]がある。",
-    "french": "Je peux vous le donner…\nà une condition.",
+    "french": "Je peux vous le donner...\nà une condition.",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "ほーう…　オレたちの\nお[楽/たの]しみタイムを　[邪魔/じゃま]しようたぁ　いい[度胸/どきょう]だ！",
-    "french": "Tiens donc… Vous osez gâcher\nnotre moment de détente ? Vous avez du cran !",
+    "french": "Tiens donc... Vous osez gâcher\nnotre moment de détente ? Vous avez du cran !",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "そこまで[言/い]うなら　いいぜぇ…？\nやめてやってもよぉ…。",
-    "french": "Puisque vous insistez, d'accord…\non veut bien arrêter…",
+    "french": "Puisque vous insistez, d'accord...\non veut bien arrêter...",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "ただし…。",
-    "french": "Mais…",
+    "french": "Mais...",
     "review": "manual",
     "locations": [
       [

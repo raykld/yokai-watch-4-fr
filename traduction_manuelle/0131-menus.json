@@ -67,7 +67,7 @@
   },
   {
     "source": "[謎/なぞ]のメカ[妖怪軍団/ようかいぐんだん]を　すべて[倒/たお]せ！",
-    "french": "Bats toute la mystérieuse armée de Yo-kai robots !",
+    "french": "Bats toute la mystérieuse\narmée de Yo-kai robots !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "ぴり×とろ！ゆずれない[戦/たたか]い！",
-    "french": "Piquant × fondant ! Un combat sans merci !",
+    "french": "Piquant × fondant ! Duel !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "[恐怖/きょうふ]！もんげ～[妖怪/ようかい]あらわる！",
-    "french": "Terreur ! Un Yo-kai Monge~ apparaît !",
+    "french": "Terreur ! Un Monge~ surgit !",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "[脅威/きょうい]！すべてを[飲/の]み[込/こ]む[魔鏡/まきょう]！",
-    "french": "Menace ! Le miroir maléfique qui avale tout !",
+    "french": "Le miroir qui avale tout !",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "[迷惑/めいわく]！ふぶき[姫/ひめ]♥おっかけ[隊/たい]！",
-    "french": "Quelle plaie ! Le fan-club de Blizzaria !",
+    "french": "Le fan-club de Blizzaria !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "[不思議探偵社/ふしぎたんていしゃ]の[新/しん]メンバー！？",
-    "french": "Un nouveau membre à l'Agence Mystère ?!",
+    "french": "Un membre pour l'Agence ?!",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[激闘/げきとう]！[Ｈ/ヘビ]－[１/ワン]グランプリ！",
-    "french": "Combat acharné ! Le Grand Prix H-1 !",
+    "french": "Le Grand Prix H-1 !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "[新時代/しんじだい]のヒーロー[爆誕/ばくたん]！？",
-    "french": "Naissance d'un héros des temps nouveaux ?!",
+    "french": "Un nouveau héros est né ?!",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "すなおに[楽/たの]しむ[妖魔観光/ようまかんこう]",
-    "french": "Tourisme sans prise de tête au monde des Yo-kai",
+    "french": "Tourisme chez les Yo-kai",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "タマモをたずねて～フゥミン[編/へん]～",
-    "french": "À la recherche de Scolo-pendre ~ Insomnelle ~",
+    "french": "Traque ~ Insomnelle ~",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "タマモをたずねて～ちからモチ[編/へん]～",
-    "french": "À la recherche de Scolo-pendre ~ Sumochi ~",
+    "french": "Traque ~ Sumochi ~",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "タマモをたずねて～ふぶき[姫/ひめ][編/へん]～",
-    "french": "À la recherche de Scolo-pendre ~ Blizzaria ~",
+    "french": "Traque ~ Blizzaria ~",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[臼田/うすた]からの[挑戦/ちょうせん]～さらば[有能執事/ゆうのうしつじ]～",
-    "french": "Le défi de Wictotum ~ Adieu, majordome modèle ~",
+    "french": "Le défi de Wictotum",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[Ａ/エー]ランクへの[激闘/げきとう]！",
-    "french": "Combat acharné pour le rang A !",
+    "french": "Combat pour le rang A !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[追跡/ついせき]！[指名手配妖怪/しめいてはいようかい]！",
-    "french": "Poursuite ! Le Yo-kai recherché !",
+    "french": "Traque du Yo-kai recherché !",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "あつまれ☆ノリノリ[超試練/ちょうしれん]♪",
-    "french": "Tous ensemble ☆ Les super épreuves ♪",
+    "french": "Les super épreuves ♪",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "[荒/あら]ぶる[神/かみ]と[清/きよ]き[心/こころ]",
-    "french": "Un dieu déchaîné et un cœur pur",
+    "french": "Dieu déchaîné, cœur pur",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "[限界突破/げんかいとっぱ]！ホースの[覚醒/かくせい]",
-    "french": "Au-delà des limites ! L'éveil du Tuyau",
+    "french": "L'éveil du Tuyau !",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "[見習/みなら]い[妖術師/ようじゅつし]の[決意/けつい]",
-    "french": "La détermination d'une apprentie sorcière",
+    "french": "Une apprentie sorcière",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "[Ｓ/エス]ランクへの[登竜門/とうりゅうもん]！",
-    "french": "La porte d'entrée vers le rang S !",
+    "french": "Vers le rang S !",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "[黒/くろ]く[燃/も]える[炎/ほのお]の[影/かげ]に",
-    "french": "Dans l'ombre des flammes noires",
+    "french": "Sous les flammes noires",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "[臼田/うすた]さんの[知/し]られざる[秘密/ひみつ]",
-    "french": "Le secret inconnu de M. Wictotum",
+    "french": "Le secret de Wictotum",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "[奮闘/ふんとう]！フウ・ライの[試練/しれん]！",
-    "french": "Courage ! L'épreuve de Démoni et Onirick !",
+    "french": "L'épreuve de Démoni et Onirick",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]～めざせ[妖獄国技館/ようごくこくぎかん]！～",
-    "french": "Tournois Sumo Yo-kai ~ Direction le stade ! ~",
+    "french": "Sumo ~ Vers le stade ! ~",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]～どすこい[夏場所開幕/なつばしょかいまく]！～",
-    "french": "Tournois Sumo Yo-kai ~ Ouverture du tournoi d'été ! ~",
+    "french": "Sumo ~ Tournoi d'été ! ~",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "[妖怪大相撲/ようかいおおずもう]～よみがえる[大横綱伝説/だいよこづなでんせつ]！～",
-    "french": "Tournois Sumo Yo-kai ~ Le retour du grand yokozuna ! ~",
+    "french": "Sumo ~ Retour du yokozuna ~",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "[地獄/じごく]の[底/そこ]から[ＧＯＧＯＧＯ/ゴーゴゴー]！",
-    "french": "Du fond des Enfers, GO GO GO !",
+    "french": "Des Enfers, GO GO GO !",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "ロード・オブ・ザ・[限界突破/げんかいとっぱ]",
-    "french": "Le Seigneur du dépassement des limites",
+    "french": "Le Seigneur des limites",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "[黄昏時/たそがれどき]に[桜花/おうか][舞/ま]う",
-    "french": "Des fleurs de cerisier dansent au crépuscule",
+    "french": "Cerisiers au crépuscule",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "[剛腕/ごうわん]たる[守護/しゅご]の[盾/たて]",
-    "french": "Le bouclier puissant de la garde",
+    "french": "Le bouclier de la garde",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "ズッキュン♥[大量/たいりょう]キュン[死/し][事件/じけん]！？",
-    "french": "Coup de cœur ♥ L'affaire des cœurs foudroyés en masse ?!",
+    "french": "Coup de cœur ♥ en masse ?!",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "あぶない！[鍋人間/なべにんげん]エンカウント",
-    "french": "Attention ! Rencontre avec l'homme-marmite",
+    "french": "Gare à l'homme-marmite !",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "[水神/すいじん]さまはスシが[好/す]き",
-    "french": "Le dieu de l'eau adore les sushis",
+    "french": "Le dieu de l'eau et les sushis",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "お[池/いけ]にいざなうカエル[怪人/かいじん]",
-    "french": "L'homme-grenouille qui attire vers l'étang",
+    "french": "L'homme-grenouille de l'étang",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "[人体模型/じんたいもけい]の[不気味/ぶきみ]な[質問/しつもん]",
-    "french": "L'étrange question du mannequin d'anatomie",
+    "french": "La question du mannequin",
     "review": "manual",
     "locations": [
       [
@@ -1002,7 +1002,7 @@
   },
   {
     "source": "どんどろどんどろ[煮込/にこ]む[音/おと]",
-    "french": "Le bruit du mijotage, glouglou, glouglou",
+    "french": "Glouglou, ça mijote",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "[稲荷神社/いなりじんじゃ]を[照/て]らす[光/ひかり]",
-    "french": "La lumière qui éclaire le sanctuaire Inari",
+    "french": "La lumière du sanctuaire Inari",
     "review": "manual",
     "locations": [
       [

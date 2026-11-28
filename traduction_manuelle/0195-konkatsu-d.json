@@ -1,7 +1,7 @@
 [
   {
     "source": "お[主/ぬし]も　[剣/けん]を[志/こころざ]す[者/もの]でござるか？",
-    "french": "Vous aussi, vous aspirez à la voie du sabre ?",
+    "french": "La voie du sabre vous tente ?",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "せっしゃと[一緒/いっしょ]に　[修行/しゅぎょう]してみぬか？",
-    "french": "Voulez-vous vous entraîner avec moi ?",
+    "french": "Un entraînement ensemble ?",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "[剣豪/けんごう]…　いつかそう[呼/よ]ばれたいでござる。",
-    "french": "Grand bretteur… j'aimerais qu'on m'appelle ainsi un jour.",
+    "french": "Un jour, on m'appellera bretteur.",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "[悪事/あくじ]を[働/はたら]く[者/もの]は　ゆるさないでござる！",
-    "french": "Je ne pardonne pas à ceux qui font le mal !",
+    "french": "Pas de pardon pour les méchants !",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "お[主/ぬし]となら　[互/たが]いに[腕/うで]を[磨/みが]けそうでござる。",
-    "french": "Avec vous, nous progresserions mutuellement.",
+    "french": "Ensemble, on progresserait.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "もっと…　もっと[強/つよ]くならなければ…！",
-    "french": "Plus… je dois devenir plus fort… !",
+    "french": "Plus... je dois devenir plus fort... !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[電波/でんぱ]…　[電波/でんぱ]をちょうだい…　ハァハァ…！",
-    "french": "Des ondes… donne-moi des ondes… haa haa… !",
+    "french": "Des ondes... encore... haa haa !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "ビビッとくる[子/こ]はいないかな？",
-    "french": "Personne qui me fasse des étincelles ?",
+    "french": "Qui me fera des étincelles ?",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[電力/でんりょく]なら　だれにも[負/ま]けないよ！",
-    "french": "Pour l'électricité, je ne perds contre personne !",
+    "french": "L'électricité ? Imbattable !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[電波/でんぱ]を[送/おく]りあって　[仲良/なかよ]くなろうよ！",
-    "french": "Envoyons-nous des ondes pour devenir amis !",
+    "french": "Échangeons des ondes, amis !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[電信柱/でんしんばしら]は　ぼくのお[気/き]に[入/い]りスポット！",
-    "french": "Les poteaux électriques, c'est mon endroit préféré !",
+    "french": "J'adore les poteaux électriques !",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "いっぱい[充電/じゅうでん]して　パワーもりもり！",
-    "french": "Je me recharge à fond, plein de puissance !",
+    "french": "Rechargé à fond, plein de jus !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[近/ちか]づいたら　ビリビリしちゃうよ！",
-    "french": "Si tu t'approches, ça va faire des étincelles !",
+    "french": "Approche, et ça fera des étincelles !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "なが～い[前歯/まえば]が　かわいいでちょ？",
-    "french": "Mes longues dents de devant, elles sont mignonnes, non ?",
+    "french": "Mes grandes dents, mignonnes ?",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "キュンとくる[出会/であ]い　まだかな？",
-    "french": "Une rencontre coup de cœur, c'est pour quand ?",
+    "french": "Le coup de cœur, c'est quand ?",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "ボクのこと…　かわいがってね？",
-    "french": "Moi… tu me chouchouteras ?",
+    "french": "Moi... tu me chouchouteras ?",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "まだ[出会/であ]いをあきらめない…。",
-    "french": "Je n'abandonne pas encore les rencontres…",
+    "french": "Je n'abandonne pas l'amour...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[満/まん]を[持/じ]して…　[魂/こん]カツを[始/はじ]めたのだ。",
-    "french": "Après une longue attente… j'ai commencé l'appli des âmes.",
+    "french": "Après une longue attente, l'appli...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[運命/うんめい]の[出会/であ]いまで…　あと[少/すこ]し…！",
-    "french": "La rencontre du destin… encore un peu… !",
+    "french": "Le destin... encore un peu... !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[好物/こうぶつ]か…　こってりとしたラーメンだな。",
-    "french": "Mon plat préféré… des ramen bien riches.",
+    "french": "Mon plat préféré : ramen riches.",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "まだだ…　まだオレは[売/う]れ[残/のこ]っていない…。",
-    "french": "Pas encore… Je ne suis pas encore resté sur l'étagère…",
+    "french": "Pas encore... resté sur l'étagère...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "いずれその[時/とき]が[来/き]たら…　[友/とも]となろう。",
-    "french": "Le moment venu… nous serons amis.",
+    "french": "Le moment venu, nous serons amis.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "だれかの[頭/あたま]に　かぶさりたいですね～。",
-    "french": "J'aimerais me poser sur la tête de quelqu'un.",
+    "french": "Me poser sur une tête, un rêve.",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "イヤな[思/おも]い[出/で]　[忘/わす]れさせてあげますよ！",
-    "french": "Je vais te faire oublier tes mauvais souvenirs !",
+    "french": "J'efface tes mauvais souvenirs !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[頭/あたま]を　ガブッとくわえるのが[得意/とくい]です！",
-    "french": "Croquer les têtes, c'est ma spécialité !",
+    "french": "Croquer les têtes, ma spécialité !",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "えっと…　[魂/こん]カツってなんでしたっけ？",
-    "french": "Euh… c'est quoi, déjà, l'appli des âmes ?",
+    "french": "Euh... c'est quoi, cette appli ?",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "うおお！　[止/と]まんねーこの[思/おも]い！！",
-    "french": "Ouaaah ! Ce sentiment ne s'arrête pas !!",
+    "french": "Ouaaah ! Ça ne s'arrête pas !!",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[魂/こん]カツ[中/ちゅう]でも　トレーニングするぜ！",
-    "french": "Même sur l'appli des âmes, je m'entraîne !",
+    "french": "Même ici, je m'entraîne !",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "はやく　[魂/こん]カツで[結/むす]ばれたいぜー！！",
-    "french": "Je veux vite trouver quelqu'un sur l'appli des âmes !!",
+    "french": "Vite, une rencontre sur l'appli !!",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "こそっ…　こそこそ…　ここにいますよ…。",
-    "french": "Psst… psst… je suis là…",
+    "french": "Psst... psst... je suis là...",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "リモコンさがしが[得意/とくい]な[人/ひと]　[募集中/ぼしゅうちゅう]です。",
-    "french": "Cherche quelqu'un doué pour trouver les télécommandes.",
+    "french": "Cherche pro de la télécommande.",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "さて　どこにリモコンを[隠/かく]したでしょう？",
-    "french": "Alors, où ai-je caché la télécommande ?",
+    "french": "Où ai-je caché la télécommande ?",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "リモコンも　[出会/であ]いを[求/もと]めるのです。",
-    "french": "Les télécommandes aussi cherchent des rencontres.",
+    "french": "Les télécommandes aiment aussi.",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "どんなテレビ[番組/ばんぐみ]が　お[好/す]きですか？",
-    "french": "Quelles émissions de télé aimez-vous ?",
+    "french": "Quelles émissions aimez-vous ?",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "さがしていた[人/ひと]は　あなたのような[方/かた]です。",
-    "french": "La personne que je cherchais, c'est quelqu'un comme vous.",
+    "french": "C'est vous que je cherchais.",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "[隠/かく]すのは[得意/とくい]でも　[隠/かく]しごとはしませんよ。",
-    "french": "Doué pour cacher, mais je ne cache rien.",
+    "french": "Doué pour cacher, sans rien cacher.",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "いいパートナーに[出会/であ]うのが[楽/たの]しみです。",
-    "french": "J'ai hâte de rencontrer un bon partenaire.",
+    "french": "Vivement un bon partenaire.",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "[機械/きかい]の[体/からだ]　うらやましかろう？",
-    "french": "Un corps de machine, ça fait envie, non ?",
+    "french": "Un corps de machine, ça tente ?",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "また　つまらぬ[機械/きかい]を[壊/こわ]してしまった…。",
-    "french": "J'ai encore cassé une machine sans intérêt…",
+    "french": "Encore cassé une machine nulle...",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "[機械/きかい]からとったネジは　[大事/だいじ]に[集/あつ]めておる。",
-    "french": "Les vis prises aux machines, je les collectionne.",
+    "french": "Je collectionne les vis volées.",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "からくりの[体/からだ]だが　[感情/かんじょう]は[豊/ゆた]かであるぞ。",
-    "french": "Corps mécanique, mais cœur plein d'émotions.",
+    "french": "Corps de machine, cœur ému.",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "[燃/も]え[尽/つ]きたぜ…　[真/ま]っ[白/しろ]にな…。",
-    "french": "Je suis consumé… tout blanc…",
+    "french": "Je suis consumé... tout blanc...",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "[魂/こん]カツすることになる[気/き]はしてたぜ…。",
-    "french": "Je sentais que j'allais finir sur l'appli des âmes…",
+    "french": "Je savais que je finirais ici...",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "なぁ　オレでも[力/ちから]になれるのか…？",
-    "french": "Dis, même moi, je peux t'aider… ?",
+    "french": "Dis, même moi, je peux t'aider... ?",
     "review": "manual",
     "locations": [
       [
@@ -903,7 +903,7 @@
   },
   {
     "source": "[応援/おうえん]してくれるのか？　うれしいぜ…。",
-    "french": "Tu m'encourages ? Ça me fait plaisir…",
+    "french": "Tu m'encourages ? Merci...",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "イケメンばかり[選/えら]ばれる…　やっぱりか～。",
-    "french": "On ne choisit que les beaux gosses… évidemment.",
+    "french": "Seuls les beaux gosses gagnent...",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "[案/あん]の[定/じょう]　なかなかマッチングしないな…。",
-    "french": "Comme prévu, personne ne me choisit…",
+    "french": "Personne ne me choisit...",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "おう　いっしょにボクシングやるか…？",
-    "french": "On fait de la boxe ensemble… ?",
+    "french": "On fait de la boxe ensemble... ?",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "[試合/しあい]の[前/まえ]は　いつも[牛乳/ぎゅうにゅう]を[飲/の]んでるよ。",
-    "french": "Avant un match, je bois toujours du lait.",
+    "french": "Avant un match : du lait.",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "ケホッケホッ　[煙/けむり]がッ…　ケホケホッ！",
-    "french": "Kof kof, la fumée… kof kof !",
+    "french": "Kof kof, la fumée... kof kof !",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "ふふ…　けむにまいてあげる～！",
-    "french": "Hi hi… je vais t'enfumer !",
+    "french": "Hi hi... je vais t'enfumer !",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "ふらっと　[出会/であ]いを[求/もと]めにきたの～。",
-    "french": "Je suis venue chercher une rencontre, comme ça.",
+    "french": "Je suis venue comme ça.",
     "review": "manual",
     "locations": [
       [
@@ -1002,7 +1002,7 @@
   },
   {
     "source": "パートナーと　いい[空気/くうき]になりたいわ～。",
-    "french": "Je veux une bonne ambiance avec mon partenaire.",
+    "french": "Une bonne entente, svp.",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "[好/この]みのタイプは　[束縛/そくばく]しない[人/ひと]ねぇ～。",
-    "french": "Mon genre : quelqu'un qui ne m'enchaîne pas.",
+    "french": "Mon genre : qui ne m'enchaîne pas.",
     "review": "manual",
     "locations": [
       [
@@ -1057,7 +1057,7 @@
   },
   {
     "source": "[愛/あい]にできること…　まだあるわ…！",
-    "french": "L'amour peut encore faire quelque chose… !",
+    "french": "L'amour peut encore agir... !",
     "review": "manual",
     "locations": [
       [
@@ -1068,7 +1068,7 @@
   },
   {
     "source": "しとしとしと…　また[雨/あめ]がふる…。",
-    "french": "Plic, plic, plic… il pleut encore…",
+    "french": "Plic, plic, plic... il pleut encore...",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "あなた…　[雨/あめ]はお[好/す]き…？",
-    "french": "Tu… aimes la pluie… ?",
+    "french": "Tu... aimes la pluie... ?",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[真/ま]っ[赤/か]な[傘/かさ]が　お[気/き]に[入/い]りなの…。",
-    "french": "Mon parapluie rouge vif, c'est mon préféré…",
+    "french": "Mon parapluie rouge, mon préféré...",
     "review": "manual",
     "locations": [
       [
@@ -1101,7 +1101,7 @@
   },
   {
     "source": "[雨/あめ]の[日/ひ]でも　いっしょに[出/で]かけてくれる…？",
-    "french": "Tu sortiras avec moi même s'il pleut… ?",
+    "french": "Tu sortiras même sous la pluie ?",
     "review": "manual",
     "locations": [
       [
@@ -1112,7 +1112,7 @@
   },
   {
     "source": "[明/あか]るくて[太陽/たいよう]みたいな[方/かた]が　[好/す]き…。",
-    "french": "J'aime les gens joyeux, comme le soleil…",
+    "french": "J'aime les gens solaires...",
     "review": "manual",
     "locations": [
       [
@@ -1123,7 +1123,7 @@
   },
   {
     "source": "いけない　[私/わたし]には[晴/は]れ[男/おとこ]さんがいるのに…！",
-    "french": "Non, j'ai déjà Sabrille… !",
+    "french": "Non, j'ai déjà Sabrille... !",
     "review": "manual",
     "locations": [
       [
@@ -1134,7 +1134,7 @@
   },
   {
     "source": "[晴/は]れ[男/おとこ]さん[以外/いがい]の[方/かた]と　[魂/こん]カツだなんて…！",
-    "french": "L'appli des âmes avec un autre que Sabrille… !",
+    "french": "L'appli avec un autre que Sabrille !",
     "review": "manual",
     "locations": [
       [
@@ -1178,7 +1178,7 @@
   },
   {
     "source": "ボクが[愛/あい]するのは[雨女/あめおんな]さんだけなのに…！",
-    "french": "Pourtant, je n'aime que Sabruine… !",
+    "french": "Pourtant, je n'aime que Sabruine... !",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "ああ…　[雨女/あめおんな]さんがいるのに　ボクは…！",
-    "french": "Ah… J'ai Sabruine, et pourtant… !",
+    "french": "Ah... J'ai Sabruine, et pourtant... !",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "いっしょに[日/ひ]の[出/で]を[見/み]にいかないかい？",
-    "french": "Tu viens voir le lever du soleil avec moi ?",
+    "french": "Le lever du soleil ensemble ?",
     "review": "manual",
     "locations": [
       [
@@ -1211,7 +1211,7 @@
   },
   {
     "source": "キラッと[輝/かがや]く[白/しろ]い[歯/は]が　[自慢/じまん]なのさ！",
-    "french": "Mes dents blanches qui brillent, c'est ma fierté !",
+    "french": "Mes dents blanches, ma fierté !",
     "review": "manual",
     "locations": [
       [
@@ -1222,7 +1222,7 @@
   },
   {
     "source": "[水/みず]もしたたる[美/うつく]しさに　ときめくのさ…！",
-    "french": "La beauté ruisselante me fait craquer… !",
+    "french": "La beauté ruisselante, je craque !",
     "review": "manual",
     "locations": [
       [
@@ -1244,7 +1244,7 @@
   },
   {
     "source": "[何度/なんど]フラれたって　あきらめないよ！",
-    "french": "On peut me rejeter cent fois, je n'abandonne pas !",
+    "french": "Rejeté cent fois ? J'insiste !",
     "review": "manual",
     "locations": [
       [
@@ -1277,7 +1277,7 @@
   },
   {
     "source": "うんちく[聞/き]かせてあげるクマ！",
-    "french": "Je vais te raconter mon savoir, nours !",
+    "french": "Je t'apprends tout, nours !",
     "review": "manual",
     "locations": [
       [
@@ -1288,7 +1288,7 @@
   },
   {
     "source": "うんちくの[実/み]は　[栄養/えいよう]たっぷりクマ！",
-    "french": "Les fruits du savoir sont très nourrissants, nours !",
+    "french": "Le savoir, ça nourrit, nours !",
     "review": "manual",
     "locations": [
       [
@@ -1299,7 +1299,7 @@
   },
   {
     "source": "カレーは　できたてホヤホヤが[一番/いちばん]クマ！",
-    "french": "Le curry, c'est meilleur tout juste fait, nours !",
+    "french": "Le curry tout chaud, nours !",
     "review": "manual",
     "locations": [
       [
@@ -1310,7 +1310,7 @@
   },
   {
     "source": "[魂/こん]カツのうんちく　[聞/き]きたいクマ？",
-    "french": "Tu veux mon savoir sur l'appli des âmes, nours ?",
+    "french": "Mes astuces pour l'appli, nours ?",
     "review": "manual",
     "locations": [
       [
@@ -1332,7 +1332,7 @@
   },
   {
     "source": "ものしりだクマ！　[役/やく]に[立/た]つクマ～！",
-    "french": "Je sais plein de choses ! Je suis utile, nours !",
+    "french": "Je sais tout, je suis utile, nours !",
     "review": "manual",
     "locations": [
       [
@@ -1343,7 +1343,7 @@
   },
   {
     "source": "ぼくの[話/はなし]を[聞/き]かないと　[損/そん]するクマよ？",
-    "french": "Si tu ne m'écoutes pas, tu perds au change, nours ?",
+    "french": "M'ignorer, c'est perdre, nours !",
     "review": "manual",
     "locations": [
       [
@@ -1354,7 +1354,7 @@
   },
   {
     "source": "たまには　[出口/でぐち][以外/いがい]にも[行/い]きたいな～。",
-    "french": "De temps en temps, j'aimerais aller ailleurs qu'à la sortie.",
+    "french": "Aller ailleurs qu'à la sortie...",
     "review": "manual",
     "locations": [
       [
@@ -1398,7 +1398,7 @@
   },
   {
     "source": "[出口/でぐち]には　[運命/うんめい]の[出会/であ]いが[待/ま]ってる！",
-    "french": "À la sortie t'attend la rencontre du destin !",
+    "french": "À la sortie, le destin t'attend !",
     "review": "manual",
     "locations": [
       [
@@ -1409,7 +1409,7 @@
   },
   {
     "source": "[目立/めだ]つように　[体/からだ]を[光/ひか]らせてるよ！",
-    "french": "Je fais briller mon corps pour me faire remarquer !",
+    "french": "Je brille pour me faire remarquer !",
     "review": "manual",
     "locations": [
       [
@@ -1431,7 +1431,7 @@
   },
   {
     "source": "[早/はや]くマッチングして　[脱出/だっしゅつ]したい～！",
-    "french": "Je veux vite trouver quelqu'un et m'échapper !",
+    "french": "Trouver quelqu'un et m'évader !",
     "review": "manual",
     "locations": [
       [
@@ -1464,7 +1464,7 @@
   },
   {
     "source": "ほじほじ～…。",
-    "french": "Cure, cure…",
+    "french": "Cure, cure...",
     "review": "manual",
     "locations": [
       [
@@ -1475,7 +1475,7 @@
   },
   {
     "source": "はなほじ～ん…。",
-    "french": "Curage de nez…",
+    "french": "Curage de nez...",
     "review": "manual",
     "locations": [
       [
@@ -1486,7 +1486,7 @@
   },
   {
     "source": "ほじっ…　とれた…。",
-    "french": "Cure… ça vient…",
+    "french": "Cure... ça vient...",
     "review": "manual",
     "locations": [
       [
@@ -1497,7 +1497,7 @@
   },
   {
     "source": "はなほじ…　しよう。",
-    "french": "Un petit curage… allez.",
+    "french": "Un petit curage... allez.",
     "review": "manual",
     "locations": [
       [
@@ -1508,7 +1508,7 @@
   },
   {
     "source": "ほじりたくな～る…。",
-    "french": "On a envie de se curer le nez…",
+    "french": "On a envie de se curer le nez...",
     "review": "manual",
     "locations": [
       [
@@ -1519,7 +1519,7 @@
   },
   {
     "source": "[魂/こん]カツより…　ほじカツ…。",
-    "french": "Plutôt que l'appli des âmes… l'appli des crottes…",
+    "french": "L'appli des crottes, plutôt...",
     "review": "manual",
     "locations": [
       [
@@ -1530,7 +1530,7 @@
   },
   {
     "source": "ほじほじ…　ハナクソだじ～ん。",
-    "french": "Cure, cure… une crotte de nez.",
+    "french": "Cure, cure... une crotte de nez.",
     "review": "manual",
     "locations": [
       [
@@ -1541,7 +1541,7 @@
   },
   {
     "source": "ほーじほじほじほじ…　ほじ！",
-    "french": "Cure, cure, cure, cure… hop !",
+    "french": "Cure, cure, cure, cure... hop !",
     "review": "manual",
     "locations": [
       [
@@ -1552,7 +1552,7 @@
   },
   {
     "source": "ババァの[見守/みまも]る[相手/あいて]…　さがしてるバァ。",
-    "french": "Je cherche quelqu'un sur qui veiller, mémé.",
+    "french": "Je veux veiller sur toi, mémé.",
     "review": "manual",
     "locations": [
       [
@@ -1563,7 +1563,7 @@
   },
   {
     "source": "[趣味/しゅみ]は　[漬/つ]け[物/もの]づくりバァ。",
-    "french": "Mon passe-temps : faire des conserves, mémé.",
+    "french": "Je fais des conserves, mémé.",
     "review": "manual",
     "locations": [
       [
@@ -1574,7 +1574,7 @@
   },
   {
     "source": "ご[縁/えん]があるまで　じっくり[待/ま]つバァ。",
-    "french": "J'attends patiemment la bonne rencontre, mémé.",
+    "french": "J'attends la bonne, mémé.",
     "review": "manual",
     "locations": [
       [
@@ -1585,7 +1585,7 @@
   },
   {
     "source": "[若/わか]いともだちができて　うれしいバァ。",
-    "french": "Me faire de jeunes amis, ça me fait plaisir, mémé.",
+    "french": "De jeunes amis, quel plaisir, mémé.",
     "review": "manual",
     "locations": [
       [
@@ -1640,7 +1640,7 @@
   },
   {
     "source": "[元気/げんき]な[子/こ]どもが　[大好/だいす]きバァ♪",
-    "french": "J'adore les enfants pleins d'énergie, mémé ♪",
+    "french": "J'adore les enfants vifs, mémé ♪",
     "review": "manual",
     "locations": [
       [
@@ -1662,7 +1662,7 @@
   },
   {
     "source": "はした[金/がね]じゃ　なびかないよ。",
-    "french": "Je ne me laisse pas acheter pour trois sous.",
+    "french": "Je ne m'achète pas pour 3 sous.",
     "review": "manual",
     "locations": [
       [
@@ -1673,7 +1673,7 @@
   },
   {
     "source": "[金/かね]と[魂/こん]をよこしな。　[話/はなし]はそれからだよ。",
-    "french": "Donne-moi de l'argent et des âmes. Après, on discute.",
+    "french": "De l'argent et des âmes d'abord.",
     "review": "manual",
     "locations": [
       [
@@ -1695,7 +1695,7 @@
   },
   {
     "source": "[私/わたし]が[魅力的/みりょくてき]すぎて　[困/こま]るだろうねぇ。",
-    "french": "Je suis tellement séduisante que ça va t'embarrasser.",
+    "french": "Si séduisante que tu vas rougir.",
     "review": "manual",
     "locations": [
       [
@@ -1739,7 +1739,7 @@
   },
   {
     "source": "ビーフ…　アーンド…　スパイダー！",
-    "french": "Bœuf… and… spider !",
+    "french": "Bœuf... and... spider !",
     "review": "manual",
     "locations": [
       [
@@ -1783,7 +1783,7 @@
   },
   {
     "source": "[毒/どく]のある[男/おとこ]って　イイだろう？",
-    "french": "Un homme venimeux, c'est bien, non ?",
+    "french": "Un homme venimeux, ça plaît ?",
     "review": "manual",
     "locations": [
       [
@@ -1794,7 +1794,7 @@
   },
   {
     "source": "アブない[牛鬼/ぎゅうき]に　[興味/きょうみ]はねぇか？",
-    "french": "Un Mygalnotaure dangereux, ça t'intéresse ?",
+    "french": "Un Mygalnotaure dangereux ?",
     "review": "manual",
     "locations": [
       [
@@ -1827,7 +1827,7 @@
   },
   {
     "source": "オレのケツから　[運命/うんめい]の[赤/あか]い[糸/いと]…つってな！",
-    "french": "De mon derrière, le fil rouge du destin… pour rire !",
+    "french": "Mon fil rouge du destin... hi hi !",
     "review": "manual",
     "locations": [
       [
@@ -1838,7 +1838,7 @@
   },
   {
     "source": "ボクに[触/さわ]ると　ヤケドするナリよ？",
-    "french": "Si tu me touches, tu vas te brûler, nari.",
+    "french": "Touche-moi et tu brûles, nari.",
     "review": "manual",
     "locations": [
       [
@@ -1849,7 +1849,7 @@
   },
   {
     "source": "お[茶/ちゃ]をわかすのが　[得意/とくい]ナリ～。",
-    "french": "Faire bouillir le thé, je suis doué, nari.",
+    "french": "Je fais bouillir le thé, nari.",
     "review": "manual",
     "locations": [
       [
@@ -1860,7 +1860,7 @@
   },
   {
     "source": "ホカホカごはん　[炊/た]くのが[趣味/しゅみ]ナリ！",
-    "french": "Mon passe-temps : cuire du riz chaud, nari !",
+    "french": "Je cuis le riz chaud, nari !",
     "review": "manual",
     "locations": [
       [
@@ -1871,7 +1871,7 @@
   },
   {
     "source": "お[釜/かま]は　いつもぴかぴかナリ！",
-    "french": "Ma marmite est toujours brillante, nari !",
+    "french": "Ma marmite brille, nari !",
     "review": "manual",
     "locations": [
       [
@@ -1882,7 +1882,7 @@
   },
   {
     "source": "[頭/あたま]のお[釜/かま]は　いい[音/おと]なるナリ。",
-    "french": "La marmite sur ma tête fait un joli bruit, nari.",
+    "french": "Ma marmite sonne bien, nari.",
     "review": "manual",
     "locations": [
       [
@@ -1904,7 +1904,7 @@
   },
   {
     "source": "ドキドキして　お[釜/かま]がアツいナリ。",
-    "french": "Mon cœur s'emballe, ma marmite chauffe, nari.",
+    "french": "Mon cœur chauffe ma marmite, nari.",
     "review": "manual",
     "locations": [
       [
@@ -1915,7 +1915,7 @@
   },
   {
     "source": "アツアツな[関係/かんけい]に　なりたいナリ～！",
-    "french": "Je veux une relation bouillante, nari !",
+    "french": "Une relation bouillante, nari !",
     "review": "manual",
     "locations": [
       [
@@ -1926,7 +1926,7 @@
   },
   {
     "source": "[今日/きょう]のボクは　ともだち[運/うん]が[吉/きち]ナリ！",
-    "french": "Aujourd'hui, ma chance en amitié est bonne, nari !",
+    "french": "Chance en amitié au top, nari !",
     "review": "manual",
     "locations": [
       [
@@ -1959,7 +1959,7 @@
   },
   {
     "source": "ぬぺ。（[好/す]きな[肉/にく]の[部位/ぶい]を　[語/かた]り[合/あ]おう）",
-    "french": "Nupe. (Parlons de nos morceaux préférés.)",
+    "french": "Nupe. (Nos morceaux préférés ?)",
     "review": "manual",
     "locations": [
       [
@@ -1970,7 +1970,7 @@
   },
   {
     "source": "ふほっ。（[肉/にく][好/ず]きの[奴/やつ]と　[知/し]り[合/あ]いたい）",
-    "french": "Fuho. (Je veux rencontrer des fans de viande.)",
+    "french": "Fuho. (Fans de viande, venez.)",
     "review": "manual",
     "locations": [
       [
@@ -1992,7 +1992,7 @@
   },
   {
     "source": "ぬぺぺっ。（[好/す]きな[食/た]べ[物/もの]は　お[肉/にく]だ）",
-    "french": "Nupepe. (Mon plat préféré : la viande.)",
+    "french": "Nupepe. (Plat préféré : viande.)",
     "review": "manual",
     "locations": [
       [
@@ -2003,7 +2003,7 @@
   },
   {
     "source": "ほふっ。（にくめないヤツとよく[言/い]われる）",
-    "french": "Hofu. (On dit souvent qu'on ne peut pas me détester.)",
+    "french": "Hofu. (Impossible de me détester.)",
     "review": "manual",
     "locations": [
       [
@@ -2014,7 +2014,7 @@
   },
   {
     "source": "ぬほっ！（[焼/や]き[肉/にく]は　タレより[塩/しお][派/は]！）",
-    "french": "Nuho ! (Barbecue au sel plutôt qu'à la sauce !)",
+    "french": "Nuho ! (Barbecue au sel !)",
     "review": "manual",
     "locations": [
       [
@@ -2036,7 +2036,7 @@
   },
   {
     "source": "[肩/かた]の[力/ちから]でも[抜/ぬ]いて　[一杯/いっぱい]やりましょ。",
-    "french": "Détendons-nous et prenons un verre.",
+    "french": "Prenons un verre, détendus.",
     "review": "manual",
     "locations": [
       [
@@ -2047,7 +2047,7 @@
   },
   {
     "source": "[龍見川/たつみがわ]のドラゴンズファンです。",
-    "french": "Je suis le fan des Dragons de la rivière d'Émerade.",
+    "french": "Fan des Dragons d'Émerade.",
     "review": "manual",
     "locations": [
       [
@@ -2058,7 +2058,7 @@
   },
   {
     "source": "[趣味/しゅみ]の[水泳/すいえい]で　[交流/こうりゅう]を[深/ふか]めたいですね。",
-    "french": "J'aimerais nouer des liens grâce à la natation.",
+    "french": "Nouer des liens en nageant.",
     "review": "manual",
     "locations": [
       [
@@ -2069,7 +2069,7 @@
   },
   {
     "source": "[私/わたし]の[力/ちから]が[役/やく]に[立/た]つなら　うれしいですよ。",
-    "french": "Si ma force peut servir, j'en serai ravi.",
+    "french": "Si ma force sert, j'en suis ravi.",
     "review": "manual",
     "locations": [
       [
@@ -2091,7 +2091,7 @@
   },
   {
     "source": "[仕事/しごと]の[息抜/いきぬ]きに　[魂/こん]カツを[楽/たの]しんでます。",
-    "french": "Je profite de l'appli des âmes pour souffler.",
+    "french": "L'appli, pour souffler un peu.",
     "review": "manual",
     "locations": [
       [
@@ -2102,7 +2102,7 @@
   },
   {
     "source": "よければ　[名刺交換/めいしこうかん]からでも…。",
-    "french": "Si vous voulez, commençons par échanger nos cartes…",
+    "french": "Échangeons nos cartes, d'abord...",
     "review": "manual",
     "locations": [
       [
@@ -2135,7 +2135,7 @@
   },
   {
     "source": "さあ　[美意識/びいしき]を[高/たか]め[合/あ]おうじゃないか！",
-    "french": "Allez, élevons ensemble notre sens esthétique !",
+    "french": "Élevons notre sens du beau !",
     "review": "manual",
     "locations": [
       [
@@ -2146,7 +2146,7 @@
   },
   {
     "source": "[子/こ]ネコちゃんからの[♥/ハート]　[待/ま]ってるよ！",
-    "french": "J'attends ton cœur ♥, mon petit chaton !",
+    "french": "Ton cœur ♥, mon petit chaton !",
     "review": "manual",
     "locations": [
       [
@@ -2157,7 +2157,7 @@
   },
   {
     "source": "『[美/うつく]しさ』について　[語/かた]れる[子/こ]はいるかな？",
-    "french": "Quelqu'un sait-il parler de « beauté » ?",
+    "french": "Qui sait parler de « beauté » ?",
     "review": "manual",
     "locations": [
       [
@@ -2201,7 +2201,7 @@
   },
   {
     "source": "フフ…　[新/あたら]しい[出会/であ]いは[美/うつく]しいね…！",
-    "french": "Hé hé… Les nouvelles rencontres sont belles… !",
+    "french": "Hé hé... Les rencontres, c'est beau !",
     "review": "manual",
     "locations": [
       [
@@ -2245,7 +2245,7 @@
   },
   {
     "source": "[人間/にんげん]の[暮/く]らしって　[楽/たの]しそうじゃん！？",
-    "french": "La vie des humains a l'air marrante, non ?!",
+    "french": "La vie humaine a l'air fun, non ?!",
     "review": "manual",
     "locations": [
       [
@@ -2256,7 +2256,7 @@
   },
   {
     "source": "[魚/さかな]のおいしい[川/かわ]　[知/し]ってるぜ！",
-    "french": "Je connais une rivière où le poisson est bon !",
+    "french": "Je connais une rivière à poissons !",
     "review": "manual",
     "locations": [
       [
@@ -2267,7 +2267,7 @@
   },
   {
     "source": "にぎやかなところに　[遊/あそ]びにいこうぜ！",
-    "french": "Allons nous amuser dans un endroit animé !",
+    "french": "Amusons-nous dans un lieu animé !",
     "review": "manual",
     "locations": [
       [
@@ -2278,7 +2278,7 @@
   },
   {
     "source": "[川遊/かわあそ]びなら　まかせてくれよなっ。",
-    "french": "Les jeux dans la rivière, compte sur moi.",
+    "french": "Jeux dans la rivière ? Moi !",
     "review": "manual",
     "locations": [
       [
@@ -2300,7 +2300,7 @@
   },
   {
     "source": "ウソつくこともあるけど　[許/ゆる]してくれよな！",
-    "french": "Je mens parfois, mais pardonne-moi !",
+    "french": "Je mens parfois, pardon !",
     "review": "manual",
     "locations": [
       [
@@ -2311,7 +2311,7 @@
   },
   {
     "source": "オレと[遊/あそ]べば　[毎日/まいにち][楽/たの]しいぜ～？",
-    "french": "Avec moi, tous les jours sont marrants !",
+    "french": "Avec moi, chaque jour est fun !",
     "review": "manual",
     "locations": [
       [
@@ -2322,7 +2322,7 @@
   },
   {
     "source": "いいご[縁/えん]に　めぐりあえますように♥",
-    "french": "Pourvu que je fasse une belle rencontre ♥",
+    "french": "Une belle rencontre, svp ♥",
     "review": "manual",
     "locations": [
       [
@@ -2344,7 +2344,7 @@
   },
   {
     "source": "[縁結/えんむす]びは　[心/こころ]と[心/こころ]をつなぐのよ♥",
-    "french": "Unir les destins, c'est relier les cœurs ♥",
+    "french": "Unir les destins, relier les cœurs ♥",
     "review": "manual",
     "locations": [
       [
@@ -2355,7 +2355,7 @@
   },
   {
     "source": "[運命/うんめい]は　[時/とき]を[超/こ]えてもつながってるの。",
-    "french": "Le destin reste lié même à travers le temps.",
+    "french": "Le destin traverse le temps.",
     "review": "manual",
     "locations": [
       [
@@ -2366,7 +2366,7 @@
   },
   {
     "source": "[私/わたし]だって　ステキなご[縁/えん]がほしいもの♪",
-    "french": "Moi aussi, je veux une belle rencontre ♪",
+    "french": "Moi aussi, une belle rencontre ♪",
     "review": "manual",
     "locations": [
       [
@@ -2388,7 +2388,7 @@
   },
   {
     "source": "[私/わたし]の[縁結/えんむす]びパートナーをさがしてるの！",
-    "french": "Je cherche un partenaire pour unir les destins !",
+    "french": "Unissons nos destins !",
     "review": "manual",
     "locations": [
       [
@@ -2399,7 +2399,7 @@
   },
   {
     "source": "いい[魂/たましい]との[出会/であ]いがあるといいわね。",
-    "french": "J'espère que tu rencontreras une belle âme.",
+    "french": "Trouve une belle âme, je l'espère.",
     "review": "manual",
     "locations": [
       [
@@ -2421,7 +2421,7 @@
   },
   {
     "source": "[小豆/あずき]の[洗/あら]い[方/かた]には　こだわりがあんのさぁ！",
-    "french": "Pour laver les haricots rouges, j'ai mes exigences !",
+    "french": "Laver les haricots, tout un art !",
     "review": "manual",
     "locations": [
       [
@@ -2432,7 +2432,7 @@
   },
   {
     "source": "ひと[粒/つぶ]だって　こぼさねぇぜ！",
-    "french": "Je n'en laisse pas tomber un seul grain !",
+    "french": "Je n'en perds pas un grain !",
     "review": "manual",
     "locations": [
       [
@@ -2454,7 +2454,7 @@
   },
   {
     "source": "[決/き]まってんだろ？　つぶあん[派/は]さぁ！",
-    "french": "Évidemment, je suis pâte avec morceaux !",
+    "french": "Moi, c'est pâte avec morceaux !",
     "review": "manual",
     "locations": [
       [
@@ -2465,7 +2465,7 @@
   },
   {
     "source": "[小豆/あずき]を[笑/わら]うやつは　[小豆/あずき]に[泣/な]くぜ？",
-    "french": "Qui rit des haricots rouges pleurera par eux !",
+    "french": "Qui rit des haricots pleurera !",
     "review": "manual",
     "locations": [
       [
@@ -2498,7 +2498,7 @@
   },
   {
     "source": "へっ…　ちっと[洗/あら]いつかれちまったなぁ…。",
-    "french": "Pff… je suis un peu épuisé de laver…",
+    "french": "Pff... je suis un peu épuisé de laver...",
     "review": "manual",
     "locations": [
       [
@@ -2520,7 +2520,7 @@
   },
   {
     "source": "コッチヘ　オイデ…　ヒッヒッヒ！",
-    "french": "VIENS PAR ICI… HI HI HI !",
+    "french": "VIENS PAR ICI... HI HI HI !",
     "review": "manual",
     "locations": [
       [
@@ -2531,7 +2531,7 @@
   },
   {
     "source": "グルルルルゥ…　ハラヘッタ…。",
-    "french": "GRRRR… J'AI FAIM…",
+    "french": "GRRRR... J'AI FAIM...",
     "review": "manual",
     "locations": [
       [
@@ -2542,7 +2542,7 @@
   },
   {
     "source": "シャッシャッシャ♪　キョウハ　ゴチソウ。",
-    "french": "CHAK CHAK CHAK ♪ FESTIN AUJOURD'HUI.",
+    "french": "CHAK CHAK ♪ FESTIN CE SOIR.",
     "review": "manual",
     "locations": [
       [
@@ -2553,7 +2553,7 @@
   },
   {
     "source": "コシアンハ…　ミナゴロシニ　カギル♪",
-    "french": "LA PÂTE LISSE… C'EST LE MASSACRE ♪",
+    "french": "PÂTE LISSE... MASSACRE ♪",
     "review": "manual",
     "locations": [
       [
@@ -2564,7 +2564,7 @@
   },
   {
     "source": "ガァーーーーーッ！！　…ビビッタ？",
-    "french": "GAAAAAH !! …T'AS EU PEUR ?",
+    "french": "GAAAAAH !! ...T'AS EU PEUR ?",
     "review": "manual",
     "locations": [
       [
@@ -2575,7 +2575,7 @@
   },
   {
     "source": "グルル…　ホウチョウ…　トガナキャ…。",
-    "french": "GRRR… MON COUTEAU… FAUT L'AIGUISER…",
+    "french": "GRRR... AIGUISER LE COUTEAU...",
     "review": "manual",
     "locations": [
       [
@@ -2586,7 +2586,7 @@
   },
   {
     "source": "タダノ　ババァジャ　ナイゾ…！",
-    "french": "JE SUIS PAS UNE SIMPLE MÉMÉ… !",
+    "french": "JE SUIS PAS UNE SIMPLE MÉMÉ... !",
     "review": "manual",
     "locations": [
       [
@@ -2597,7 +2597,7 @@
   },
   {
     "source": "アァ？　コウブツ？　…イケメン。",
-    "french": "HEIN ? MON PLAT PRÉFÉRÉ ? …LES BEAUX GOSSES.",
+    "french": "MON PLAT ? LES BEAUX GOSSES.",
     "review": "manual",
     "locations": [
       [
@@ -2608,7 +2608,7 @@
   },
   {
     "source": "[一流/いちりゅう]のご[主人様/しゅじんさま]に　お[仕/つか]えいたします。",
-    "french": "Je ne sers que des maîtres de premier ordre.",
+    "french": "Je ne sers que l'élite.",
     "review": "manual",
     "locations": [
       [
@@ -2641,7 +2641,7 @@
   },
   {
     "source": "[有名/ゆうめい]なお[方/かた]とのコネがございます。",
-    "french": "J'ai des relations avec des personnes célèbres.",
+    "french": "J'ai des relations célèbres.",
     "review": "manual",
     "locations": [
       [
@@ -2652,7 +2652,7 @@
   },
   {
     "source": "おはようからおやすみまでお[任/まか]せください。",
-    "french": "Du réveil au coucher, comptez sur moi.",
+    "french": "Matin et soir, comptez sur moi.",
     "review": "manual",
     "locations": [
       [
@@ -2674,7 +2674,7 @@
   },
   {
     "source": "[私/わたくし]より[優秀/ゆうしゅう]な[執事/しつじ]は　[他/ほか]におりません。",
-    "french": "Il n'existe pas de majordome plus compétent que moi.",
+    "french": "Aucun majordome n'est plus doué.",
     "review": "manual",
     "locations": [
       [

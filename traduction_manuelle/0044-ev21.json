@@ -12,7 +12,7 @@
   },
   {
     "source": "いきなり　すみません…\n[駄菓子屋/だがしや]さんの[昔/むかし]の[恋/こい]バナを[聞/き]かせてください！",
-    "french": "Pardon de débarquer comme ça…\nVous voulez bien nous raconter votre histoire d'amour d'autrefois ?",
+    "french": "Pardon de débarquer comme ça... Vous voulez bien\nnous raconter votre histoire d'amour d'autrefois ?",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "いきなり　すみません…\n[駄菓子屋/だがしや]さんの[昔/むかし]の[恋/こい]バナを[聞/き]かせてください。",
-    "french": "Pardon de débarquer comme ça…\nVous voulez bien nous raconter votre histoire d'amour d'autrefois ?",
+    "french": "Pardon de débarquer comme ça... Vous voulez bien\nnous raconter votre histoire d'amour d'autrefois ?",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "[恋/こい]バナ？　ああ　[恋/こい]のお[話/はなし]ってことかい？\nうふふ　[若/わか]い[子/こ]は[元気/げんき]ねぇ。",
-    "french": "Mon histoire d'amour ? Ah, une histoire romantique, c'est ça ?\nHi hi, les jeunes sont pleins d'énergie.",
+    "french": "Mon histoire d'amour ? Ah, une histoire romantique,\nc'est ça ? Hi hi, les jeunes sont pleins d'énergie.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "…[私/わたし]が[子/こ]どものころ　[片思/かたおも]いをしていた\n[年上/としうえ]の[男/おとこ]の[人/ひと]がいてね。",
-    "french": "… Quand j'étais petite, j'étais amoureuse\nd'un garçon plus âgé que moi.",
+    "french": "... Quand j'étais petite, j'étais amoureuse\nd'un garçon plus âgé que moi.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "その[時/とき]のお[返事/へんじ]がねぇ…",
-    "french": "Et sa réponse, ce jour-là…",
+    "french": "Et sa réponse, ce jour-là...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "よかった…　ちゃんと[約束/やくそく]を[守/まも]ってくれたんだね…！",
-    "french": "Ouf… Il a bien tenu sa promesse… !",
+    "french": "Ouf... Il a bien tenu sa promesse... !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "よかった…　ちゃんと[約束/やくそく]を[守/まも]ってくれたんだ…！",
-    "french": "Ouf… Il a bien tenu sa promesse… !",
+    "french": "Ouf... Il a bien tenu sa promesse... !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "よかった…　ちゃんと[約束/やくそく]を[守/まも]ってくれたんだな…！",
-    "french": "Ouf… Il a bien tenu sa promesse… !",
+    "french": "Ouf... Il a bien tenu sa promesse... !",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "おや　そういえば…。",
-    "french": "Oh, au fait…",
+    "french": "Oh, au fait...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[私/わたし]が　じいさまに[告白/こくはく]する[時/とき]\n[応援/おうえん]してくれた[人/ひと]がいたんだけれど…",
-    "french": "Quand j'ai avoué mes sentiments à mon mari,\nquelqu'un m'avait encouragée…",
+    "french": "Quand j'ai avoué mes sentiments à mon mari,\nquelqu'un m'avait encouragée...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "えっ！？\nひ　[人違/ひとちが]いじゃないかな～？",
-    "french": "Hein ?!\nV… Vous devez confondre, non ?",
+    "french": "Hein ?!\nV... Vous devez confondre, non ?",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "えっ！？\nひ　[人違/ひとちが]いだと[思/おも]います…！",
-    "french": "Hein ?!\nV… Vous devez confondre…",
+    "french": "Hein ?!\nV... Vous devez confondre...",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "えっ！？\nひ　[人違/ひとちが]いじゃないかな…？",
-    "french": "Hein ?!\nV… Vous devez confondre, non… ?",
+    "french": "Hein ?!\nV... Vous devez confondre, non... ?",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "ちょっ…　ケンカ！？\nクマとカンチ　[一体/いったい]どうしたの…！？",
-    "french": "Hé… Une dispute ?!\nBalaise, Matt, qu'est-ce qui se passe… ?!",
+    "french": "Hé... Une dispute ?!\nBalaise, Matt, qu'est-ce qui se passe... ?!",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "でも…　[２人/ふたり]が　こんなに[怒/おこ]ってるの\nあんまり　[見/み]たことないんだけどな…。",
-    "french": "Mais… je ne les ai presque jamais vus\naussi en colère…",
+    "french": "Mais... je ne les ai presque jamais vus\naussi en colère...",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "だってさぁ！　どう[考/かんが]えたって…\n『とろ～りピザチップ』のが　おいしいし！",
-    "french": "Mais enfin ! C'est évident…\nles « Pizzachips fondantes », c'est meilleur !",
+    "french": "Mais enfin ! C'est évident...\nles « Pizzachips fondantes », c'est meilleur !",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "ワサビーナ…　ピザチップ…。\nそれって　お[菓子/かし]の[名前/なまえ]だよね…？",
-    "french": "Wasabinas… Pizzachips…\nCe sont des noms de friandises, non… ?",
+    "french": "Wasabinas... Pizzachips...\nCe sont des noms de friandises, non... ?",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "あっ！　<NAME_KETA_8888>なら…\nきっと　ボクと[同/おな]じ[意見/いけん]のはず…！",
-    "french": "Ah ! <NAME_KETA_8888>…\nil sera forcément d'accord avec moi… !",
+    "french": "Ah ! <NAME_KETA_8888>...\nil sera forcément d'accord avec moi... !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "『ぴりっとワサビーナ』と『とろ～りピザチップ』…。\nう～ん…　どっちかって[言/い]ったら…。<TALK_SEL1506>",
-    "french": "Les « Wasabinas piquants » et les « Pizzachips fondantes »…\nHmm… S'il faut choisir…<TALK_SEL1506>",
+    "french": "Les « Wasabinas piquants » et les « Pizzachips\nfondantes »... Hmm... S'il faut choisir...<TALK_SEL1506>",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "こうなったら…　どっちが[本当/ほんとう]においしいか\n[食/た]べ[比/くら]べて　[決/き]めようじゃねえか！",
-    "french": "Bon, puisque c'est comme ça… on va goûter les deux\net décider lequel est vraiment le meilleur !",
+    "french": "Bon, puisque c'est comme ça... on va goûter les deux\net décider lequel est vraiment le meilleur !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "ま…　まあまあ…！\n[２人/ふたり]とも　[落/お]ち[着/つ]いてよ…！",
-    "french": "A… Allons, allons… !\nCalmez-vous, tous les deux… !",
+    "french": "A... Allons, allons... !\nCalmez-vous, tous les deux... !",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "そうだ！　こうなったら…\n<NAME_KETA_8888>　[頼/たの]むよ！",
-    "french": "J'ai une idée ! Puisque c'est comme ça…\n<NAME_KETA_8888>, on compte sur toi !",
+    "french": "J'ai une idée ! Puisque c'est comme ça...\n<NAME_KETA_8888>, on compte sur toi !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "えぇっ！？　それって…\nオレが　[持/も]ってくるってこと！？",
-    "french": "Hein ?! Ça veut dire…\nque c'est moi qui dois les rapporter ?!",
+    "french": "Hein ?! Ça veut dire...\nque c'est moi qui dois les rapporter ?!",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "おう！　いいか　[持/も]ってくるのは\n[CG2]ぴりっとワサビーナ[C]と…。",
-    "french": "Ouais ! Écoute bien, tu dois rapporter\ndes [CG2]Wasabinas piquants[C] et…",
+    "french": "Ouais ! Écoute bien, tu dois rapporter\ndes [CG2]Wasabinas piquants[C] et...",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "[CG2]とろ～りピザチップ[C]だよ！\n[買/か]ってきてくれないかな…！？",
-    "french": "des [CG2]Pizzachips fondantes[C] !\nTu veux bien les acheter… ?!",
+    "french": "des [CG2]Pizzachips fondantes[C] !\nTu veux bien les acheter... ?!",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "う…　うん　わかった…。\nじゃあ　２つとも[買/か]ってくるよ。",
-    "french": "O… Oui, d'accord…\nJe vais acheter les deux.",
+    "french": "O... Oui, d'accord...\nJe vais acheter les deux.",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[巻/ま]き[込/こ]まれちゃいましたねぇ～…。\nそれにしても　トゲトゲしすぎでうぃす…。",
-    "french": "Vous voilà embarqué là-dedans…\nQuand même, ils sont bien piquants, ces deux-là…",
+    "french": "Vous voilà embarqué là-dedans...\nQuand même, ils sont bien piquants, ces deux-là...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "なんでだよ！？　[聞/き]いてくれよ！\nじゃないと　この[戦/たたか]いは[終/お]わらねぇんだよ…！",
-    "french": "Pourquoi ?! Écoute-moi !\nSinon ce combat ne finira jamais… !",
+    "french": "Pourquoi ?! Écoute-moi !\nSinon ce combat ne finira jamais... !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "これだけは　どうしても…\n[決着/けっちゃく]を　つけないといけない…！",
-    "french": "Ça, il faut absolument…\nqu'on règle ça… !",
+    "french": "Ça, il faut absolument...\nqu'on règle ça... !",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "いやぁ～…　おふたりとも\nえら～～く　[切実/せつじつ]でうぃす…。",
-    "french": "Eh bien… Ils ont l'air\ndrôlement sérieux, tous les deux…",
+    "french": "Eh bien... Ils ont l'air\ndrôlement sérieux, tous les deux...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "う…　うっせーし！　オイラに[命令/めいれい]すんなし！\nちょっと[強/つよ]いくらいで　イキがんじゃねーし！",
-    "french": "L… La ferme ! Me donne pas d'ordres !\nT'es un peu fort, ça te donne pas le droit de frimer !",
+    "french": "L... La ferme ! Me donne pas d'ordres !\nT'es un peu fort, ça te donne pas le droit de frimer !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "だ…　だれがキモいですと～！？\nアナタこそ　うっせーし～～！！",
-    "french": "Qu… Qui est dégoûtant ?!\nC'est toi, la ferme !!",
+    "french": "Qu... Qui est dégoûtant ?!\nC'est toi, la ferme !!",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "うわっ！　もしかしてウィスパーまで\nツンケンモードになっちゃった…！？",
-    "french": "Oh non ! Même Whisper\nest passé en mode piquant… !?",
+    "french": "Oh non ! Même Whisper\nest passé en mode piquant... !?",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "な～～んて…　[冗談/じょうだん]でうぃす♪",
-    "french": "Mais non… Je plaisantais ♪",
+    "french": "Mais non... Je plaisantais ♪",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "[私/わたくし]　こう[見/み]えてもイジられキャラでして…\n「キモい」[程度/ていど]じゃ　もうキレませんよ！",
-    "french": "Voyez-vous, je suis le genre qu'on taquine…\nCe n'est pas un « dégoûtant » qui va me faire craquer !",
+    "french": "Voyez-vous, je suis le genre qu'on taquine... Ce n'est\npas un « dégoûtant » qui va me faire craquer !",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "イジられキャラって　[自分/じぶん]で[言/い]ってるし…。\nまあ　たしかにそうなんだけど…。",
-    "french": "Il le dit lui-même…\nBon, c'est vrai, remarque…",
+    "french": "Il le dit lui-même...\nBon, c'est vrai, remarque...",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "さぁ　ハリーさん！　[私/わたくし]をイジるなら…\nもっとキレッキレに　お[願/ねが]いしますよ！",
-    "french": "Allez, Harrisson ! Si vous voulez me taquiner…\nfaites-le avec plus de mordant !",
+    "french": "Allez, Harrisson ! Si vous voulez me taquiner...\nfaites-le avec plus de mordant !",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "なに[言/い]ってんだし！　うぜーし！\nこの[白/しろ]いの　ワケ[分/わ]かんないし…！",
-    "french": "Qu'est-ce que tu racontes ! T'es lourd !\nIl est bizarre, ce truc blanc… !",
+    "french": "Qu'est-ce que tu racontes ! T'es lourd !\nIl est bizarre, ce truc blanc... !",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "うっ…　うっせーし！\nもう[知/し]らねーし！　[勝手/かって]にしろし！",
-    "french": "Ugh… La ferme !\nJ'en ai marre ! Fais ce que tu veux !",
+    "french": "Ugh... La ferme !\nJ'en ai marre ! Fais ce que tu veux !",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "そうだった…！　これでクマたちも\nツンケンしなくなってるはず…！",
-    "french": "C'est vrai… ! Balaise et les autres\nne devraient plus être aussi piquants… !",
+    "french": "C'est vrai... ! Balaise et les autres\nne devraient plus être aussi piquants... !",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "おう　<NAME_KETA_8888>…。\nひでぇこと[言/い]っちまって　[悪/わる]かったな…。",
-    "french": "Hé, <NAME_KETA_8888>…\nDésolé de t'avoir dit des trucs méchants…",
+    "french": "Hé, <NAME_KETA_8888>...\nDésolé de t'avoir dit des trucs méchants...",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "ごめん…　せっかくボクたちが[頼/たの]んだ\nお[菓子/かし]を　[持/も]ってきてくれたのに…。",
-    "french": "Pardon… Tu nous as apporté\nles friandises qu'on t'avait demandées…",
+    "french": "Pardon... Tu nous as apporté\nles friandises qu'on t'avait demandées...",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "クマも　キレちゃってごめん！\nなんでこんなことで　ケンカしたんだろ…。",
-    "french": "Balaise, pardon de m'être énervé !\nPourquoi on s'est disputés pour un truc pareil…",
+    "french": "Balaise, pardon de m'être énervé !\nPourquoi on s'est disputés pour un truc pareil...",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "オレのほうこそ　つっかかってすまねぇ！\n[好/す]きな[味/あじ]なんて　[人/ひと]それぞれだよな…。",
-    "french": "C'est moi qui m'excuse de t'avoir cherché !\nLes goûts, ça dépend de chacun…",
+    "french": "C'est moi qui m'excuse de t'avoir cherché !\nLes goûts, ça dépend de chacun...",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "たしかに…　とろ～りピザチップって\nチーズの[味/あじ]が[濃/こ]いのは　マジでいいよな！",
-    "french": "C'est vrai… Les Pizzachips fondantes,\nle goût de fromage bien fort, c'est vraiment top !",
+    "french": "C'est vrai... Les Pizzachips fondantes,\nle goût de fromage bien fort, c'est vraiment top !",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "ぴりっとワサビーナが　すごいのはさ…\nワサビが[苦手/にがて]でも　[食/た]べやすいトコだよね！",
-    "french": "Ce qui est génial avec les Wasabinas piquants…\nc'est que même ceux qui n'aiment pas le wasabi peuvent en manger !",
+    "french": "Le top des Wasabinas piquants... même ceux\nqui n'aiment pas le wasabi peuvent en manger !",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "スナックといえば…　あれも[好/す]きだよ！\nラッキービーンってやつ！",
-    "french": "En parlant de chips… j'aime bien ça aussi !\nLes Jelly beans !",
+    "french": "En parlant de chips... j'aime bien ça aussi !\nLes Jelly beans !",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "この[感/かん]じ…　な～んかアヤシイでうぃす！\nもしかして　[妖怪/ようかい]にとりつかれてるのでは！？",
-    "french": "Ça… Ça me paraît louche !\nIls ne seraient pas possédés par un Yo-kai ?!",
+    "french": "Ça... Ça me paraît louche !\nIls ne seraient pas possédés par un Yo-kai ?!",
     "review": "manual",
     "locations": [
       [
@@ -1035,7 +1035,7 @@
   },
   {
     "source": "えぇっ！　またぁ～？\nたしかに　[言/い]ってること[変/へん]だけどさ…。",
-    "french": "Hein ! Encore ?\nC'est vrai que ce qu'ils disent est bizarre…",
+    "french": "Hein ! Encore ?\nC'est vrai que ce qu'ils disent est bizarre...",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "[妖怪/ようかい]…　いないみたいだけど…。\nホントに　とりつかれてないんだ…。",
-    "french": "Pas de Yo-kai, on dirait…\nIls ne sont vraiment pas possédés…",
+    "french": "Pas de Yo-kai, on dirait...\nIls ne sont vraiment pas possédés...",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[小学生/しょうがくせい]のノリって…\nおそろしいでうぃす…。",
-    "french": "L'enthousiasme des écoliers…\nC'est effrayant…",
+    "french": "L'enthousiasme des écoliers...\nC'est effrayant...",
     "review": "manual",
     "locations": [
       [
@@ -1134,7 +1134,7 @@
   },
   {
     "source": "（トゲトゲしすぎて　[様子/ようす]がヘンだよ…！\nもしかして　[妖怪/ようかい]にとりつかれてるのかも…！？）",
-    "french": "(Il est tellement piquant, il est bizarre… !\nIl serait possédé par un Yo-kai… ?!)",
+    "french": "(Il est tellement piquant, il est bizarre... !\nIl serait possédé par un Yo-kai... ?!)",
     "review": "manual",
     "locations": [
       [
@@ -1145,7 +1145,7 @@
   },
   {
     "source": "（トゲトゲしすぎて　[様子/ようす]がヘンね…！\nもしかして　[妖怪/ようかい]にとりつかれてるのかも…！？）",
-    "french": "(Il est tellement piquant, il est bizarre… !\nIl serait possédé par un Yo-kai… ?!)",
+    "french": "(Il est tellement piquant, il est bizarre... !\nIl serait possédé par un Yo-kai... ?!)",
     "review": "manual",
     "locations": [
       [
@@ -1156,7 +1156,7 @@
   },
   {
     "source": "（このトゲトゲしさ…　[様子/ようす]がおかしい…！\nもしかして　[妖怪/ようかい]にとりつかれてるのかな…？）",
-    "french": "(Tant d'agressivité… C'est bizarre… !\nIl serait possédé par un Yo-kai… ?)",
+    "french": "(Tant d'agressivité... C'est bizarre... !\nIl serait possédé par un Yo-kai... ?)",
     "review": "manual",
     "locations": [
       [
@@ -1167,7 +1167,7 @@
   },
   {
     "source": "（トゲトゲしすぎて　[様子/ようす]がヘンだ…！\nもしかして　[妖怪/ようかい]にとりつかれてるのか…！？）",
-    "french": "(Il est tellement piquant, il est bizarre… !\nIl serait possédé par un Yo-kai… ?!)",
+    "french": "(Il est tellement piquant, il est bizarre... !\nIl serait possédé par un Yo-kai... ?!)",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "えっ　ハリネズミの[妖怪/ようかい]…？\n[見/み]た[目/め]は　かわいい…！",
-    "french": "Hein, un Yo-kai hérisson… ?\nIl est mignon… !",
+    "french": "Hein, un Yo-kai hérisson... ?\nIl est mignon... !",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "えっ　ハリネズミの[妖怪/ようかい]…？\n[見/み]た[目/め]は　かわいいじゃない…！",
-    "french": "Hein, un Yo-kai hérisson… ?\nIl est plutôt mignon… !",
+    "french": "Hein, un Yo-kai hérisson... ?\nIl est plutôt mignon... !",
     "review": "manual",
     "locations": [
       [
@@ -1211,7 +1211,7 @@
   },
   {
     "source": "えっ　ハリネズミの[妖怪/ようかい]…？\nかわいい…。",
-    "french": "Hein, un Yo-kai hérisson… ?\nMignon…",
+    "french": "Hein, un Yo-kai hérisson... ?\nMignon...",
     "review": "manual",
     "locations": [
       [
@@ -1222,7 +1222,7 @@
   },
   {
     "source": "えっ　ハリネズミの[妖怪/ようかい]…？\n[見/み]た[目/め]は　かわいいじゃん…！",
-    "french": "Hein, un Yo-kai hérisson… ?\nIl est plutôt mignon, non… !",
+    "french": "Hein, un Yo-kai hérisson... ?\nIl est plutôt mignon, non... !",
     "review": "manual",
     "locations": [
       [
@@ -1299,7 +1299,7 @@
   },
   {
     "source": "クマもカンチも[変/へん]だよ…！\nきっと　[妖怪/ようかい]のしわざだ…！",
-    "french": "Balaise et Matt sont bizarres… !\nC'est sûrement un coup d'un Yo-kai… !",
+    "french": "Balaise et Matt sont bizarres... !\nC'est sûrement un coup d'un Yo-kai... !",
     "review": "manual",
     "locations": [
       [
@@ -1310,7 +1310,7 @@
   },
   {
     "source": "そうですね～…\n[周/まわ]りをサーチしてみましょう！",
-    "french": "C'est vrai…\nFaisons une recherche dans les environs !",
+    "french": "C'est vrai...\nFaisons une recherche dans les environs !",
     "review": "manual",
     "locations": [
       [

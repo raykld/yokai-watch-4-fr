@@ -12,7 +12,7 @@
   },
   {
     "source": "<NAME_KETA_8888>！　[実/じつ]はみんなで[遊/あそ]びにきたんだ。\nいろいろなトコを　[見/み]てまわりたくてさ。",
-    "french": "<NAME_KETA_8888> ! En fait, on est venus se promener tous ensemble.\nOn voulait voir plein d'endroits.",
+    "french": "<NAME_KETA_8888> ! En fait, on est venus se promener\ntous ensemble. On voulait voir plein d'endroits.",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "うん　やっぱりこの[学校/がっこう]は　[大/おお]きくてすごいね！\nタエもびっくりしてるよ！",
-    "french": "Oui, cette école est vraiment grande et impressionnante !\nColette aussi est épatée !",
+    "french": "Oui, cette école est vraiment grande\net impressionnante ! Colette aussi est épatée !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "<NAME_KETA_8888>こそ　なにしてるの？\n<NAME_FUMI_8888>ちゃんと　[２人/ふたり]っきりで…。",
-    "french": "Et toi, <NAME_KETA_8888>, qu'est-ce que tu fais ?\nTout seul avec <NAME_FUMI_8888>…",
+    "french": "Et toi, <NAME_KETA_8888>, qu'est-ce que tu fais ?\nTout seul avec <NAME_FUMI_8888>...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "えっ！？　え～っと…\nちょ　ちょっとね～…！",
-    "french": "Hein ?! Euh~…\nC… c'est un peu~… !",
+    "french": "Hein ?! Euh~...\nC... c'est un peu~... !",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "ん？　ちょっと…？",
-    "french": "Hm ? Un peu… ?",
+    "french": "Hm ? Un peu... ?",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "あ　あはは…！　じゃあそういうことだから！\nみんな　[楽/たの]しんでね…！",
-    "french": "Ha… haha… ! Bon, c'est comme ça !\nAmusez-vous bien… !",
+    "french": "Ha... haha... ! Bon, c'est comme ça !\nAmusez-vous bien... !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "え？　どういうこと…？",
-    "french": "Hein ? Comment ça… ?",
+    "french": "Hein ? Comment ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "あ　あはは…！　[今日/きょう]はいい[天気/てんき]だね～…！",
-    "french": "Ha… haha… ! Il fait beau aujourd'hui~… !",
+    "french": "Ha... haha... ! Il fait beau aujourd'hui~... !",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "う～ん　それって………",
-    "french": "Hmm~, je crois plutôt que………",
+    "french": "Hmm~, je crois plutôt que...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "よくないよね！　[宿題/しゅくだい]は[自分/じぶん]でやらなきゃ！",
-    "french": "Que ce n'est pas bien ! Les devoirs, il faut les faire soi-même !",
+    "french": "Que ce n'est pas bien !\nLes devoirs, il faut les faire soi-même !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "フッ…　ただのパトロールだ。",
-    "french": "Hmph… une simple patrouille.",
+    "french": "Hmph... une simple patrouille.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "<NAME_SHIN_8888>は　どうしたんだ？\nあのとき　タマモから[助/たす]けた[子/こ]もいっしょじゃないか。",
-    "french": "Et toi, <NAME_SHIN_8888>, qu'est-ce qui t'amène ?\nTu es avec la fille qu'on a sauvée de Scolo-pendre, ce jour-là.",
+    "french": "Et toi, <NAME_SHIN_8888>, qu'est-ce qui t'amène ? Tu es avec\nla fille qu'on a sauvée de Scolo-pendre, ce jour-là.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "それに　その[後/うし]ろのお[方/かた]はまさか…\nいったい　なにが[起/お]きるっていうんだ？",
-    "french": "Et celui qui est derrière vous, ce ne serait pas…\nQu'est-ce qui va donc se passer ?",
+    "french": "Et celui qui est derrière vous, ce ne serait pas...\nQu'est-ce qui va donc se passer ?",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "そのメンバーで[遊/あそ]びにだと！？\n<NAME_SHIN_8888>…　お[前/まえ]　[実/じつ]は[大物/おおもの]だったんだな…。",
-    "french": "Une promenade avec cette équipe ?!\n<NAME_SHIN_8888>… tu es un gros bonnet, en fait…",
+    "french": "Une promenade avec cette équipe ?!\n<NAME_SHIN_8888>... tu es un gros bonnet, en fait...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "…ところで<NAME_SHIN_8888>。\nあのときより　ずいぶん[強/つよ]くなっているな。",
-    "french": "… Au fait, <NAME_SHIN_8888>.\nTu es devenu bien plus fort que la dernière fois.",
+    "french": "... Au fait, <NAME_SHIN_8888>.\nTu es devenu bien plus fort que la dernière fois.",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "……！！　ありがとうフユニャン！",
-    "french": "…… !! Merci, Hovernyan !",
+    "french": "... !! Merci, Hovernyan !",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "…すごいメンバーで[遊/あそ]んでるんだな。\nこれは　[気/き]が[抜/ぬ]けなさそうだ…。",
-    "french": "… Il se promène avec une sacrée équipe.\nIl ne faut pas relâcher sa vigilance…",
+    "french": "... Il se promène avec une sacrée équipe.\nIl ne faut pas relâcher sa vigilance...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "おやおやっ！　アナタはたしか\nはるか[古来/こらい]のウォッチ[使/つか]い　<NAME_SHIN_8888>くん！",
-    "french": "Oh oh ! Toi, tu es bien\n<NAME_SHIN_8888>, le porteur de Watch d'une époque très lointaine !",
+    "french": "Oh oh ! Toi, tu es bien <NAME_SHIN_8888>,\nle porteur de Watch d'une époque très lointaine !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "……！！　なななんと！！　いっしょにいるのは\nあのエンマ[様/さま]ではないですかー！？",
-    "french": "…… !! Ma-ma-mais ! Celui qui est avec toi,\nce ne serait pas le seigneur Enma en personne ?!",
+    "french": "... !! Ma-ma-mais ! Celui qui est avec toi,\nce ne serait pas le seigneur Enma en personne ?!",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ハッ！　たしか　[聞/き]いた[話/はなし]によれば\nエンマ[様/さま]は<NAME_SHIN_8888>くんの[旧友/きゅうゆう]…",
-    "french": "Ah ! Si j'ai bien compris ce qu'on m'a raconté,\nle seigneur Enma est un vieil ami de <NAME_SHIN_8888>…",
+    "french": "Ah ! Si j'ai bien compris ce qu'on m'a raconté,\nle seigneur Enma est un vieil ami de <NAME_SHIN_8888>...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "はっ…！　もしかして[妖魔界/ようまかい]の[最強/さいきょう]キャラに\nとんでもない[裏設定/うらせってい]が…！？　ぐっふっふ…。",
-    "french": "Ah… ! Le personnage le plus fort du monde des Yo-kai\naurait-il un passé secret incroyable… ?! Gnéhéhé…",
+    "french": "Ah... ! Le personnage le plus fort du monde des Yo-kai\naurait-il un passé secret incroyable... ?! Gnéhéhé...",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "あ　あの～　イナホさん…？",
-    "french": "Euh, dis~, Ariane… ?",
+    "french": "Euh, dis~, Ariane... ?",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "おっとと…　ゴメンゴメン！",
-    "french": "Oups… pardon, pardon !",
+    "french": "Oups... pardon, pardon !",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "しかし　エンマ[様/さま]といっしょとは…\nまさか　この[学校/がっこう]で[一大事件/いちだいじけん]が…！？",
-    "french": "Mais avec le seigneur Enma…\nne me dis pas qu'une grosse affaire va se produire dans cette école… ?!",
+    "french": "Mais avec le seigneur Enma... une grosse affaire\nne va pas éclater dans cette école... ?!",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "あはは…　ちがうよイナホさん。\nみんなで　この[時代/じだい]のものを[見/み]てまわってるんだ。",
-    "french": "Haha… mais non, Ariane.\nOn visite les choses de cette époque, tous ensemble.",
+    "french": "Haha... mais non, Ariane.\nOn visite les choses de cette époque, tous ensemble.",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "タイムトラベルは　ロマンの[旅/たび]！\n[時代/じだい]の[移/うつ]り[変/か]わりを[肌/はだ]で[感/かん]じ　[感慨/かんがい]にひたる…。",
-    "french": "Le voyage dans le temps, c'est un voyage romantique !\nSentir l'époque changer sur sa peau et se laisser émouvoir…",
+    "french": "Le voyage dans le temps, c'est romantique !\nSentir les époques changer et s'émouvoir...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "はは…　[元気/げんき]いっぱいだね…。",
-    "french": "Haha… tu es pleine d'énergie…",
+    "french": "Haha... tu es pleine d'énergie...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "この[時代/じだい]のことなら　このワタシ\n[未空/みそら]イナホに　ドーンとおまかせあれ！",
-    "french": "Pour tout ce qui concerne cette époque, faites confiance\nà moi, Ariane Misora !",
+    "french": "Pour tout ce qui concerne cette époque,\nfaites confiance à moi, Ariane Misora !",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "…そういえば　イナホさんの[妖怪/ようかい]ウォッチって\nいつもどってくるの？",
-    "french": "… Au fait, Ariane, ta Yo-kai Watch,\nelle revient quand ?",
+    "french": "... Au fait, Ariane, ta Yo-kai Watch,\nelle revient quand ?",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "あ…　あ～！　そういえば[今日/きょう]はセラピアーズの\nコミック[新刊/しんかん]が…！　[早/はや]くアオバに[行/い]かないと～…！",
-    "french": "Ah… ah~ ! D'ailleurs, aujourd'hui, c'est la sortie du nouveau tome\ndes Thérapears… ! Il faut vite que j'aille chez Aoba~… !",
+    "french": "Ah... ah~ ! Aujourd'hui sort le nouveau tome\ndes Thérapears... ! Vite, chez Aoba~... !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "ええ～…！　[今/いま]なんでも[答/こた]えるって[言/い]ったのに…！",
-    "french": "Quoiii~… ! Tu viens de dire que tu répondais à toutes nos questions… !",
+    "french": "Quoiii~... ! Tu viens de dire que tu\nrépondais à toutes nos questions... !",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "そ…　そんな[目/め]しないで～！\n<NAME_SHIN_8888>くんにも　[読/よ]ませてあげるから～！",
-    "french": "N… ne me regarde pas comme ça~ !\nJe te le prêterai aussi, <NAME_SHIN_8888>~ !",
+    "french": "N... ne me regarde pas comme ça~ !\nJe te le prêterai aussi, <NAME_SHIN_8888>~ !",
     "review": "manual",
     "locations": [
       [

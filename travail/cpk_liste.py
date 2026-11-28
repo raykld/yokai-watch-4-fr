@@ -25,7 +25,9 @@ def lire(b):
             path, arch = struct.unpack_from('<II', b, p)
             s = st[path:st.index(b'\0', path)].decode('utf-8', 'replace')
             libre = arch == VIDE or (arch < len(st) and st[arch] == 0)
-            ent[s] = (libre, p + 4)  # position de la valeur « archive » ; la taille suit
+            # un même fichier peut figurer plusieurs fois (text_jp.cpk et text_all.cpk) : toutes comptent
+            old = ent.get(s, (True, []))
+            ent[s] = (old[0] and libre, old[1] + [p + 4])  # positions de la valeur « archive » ; la taille suit
         p += 4 * k
     return ent
 
@@ -50,8 +52,8 @@ def main():
     if corriger:
         for f in fichiers:
             if f in ent:
-                at = ent[f][1]
-                struct.pack_into('<II', b, at, VIDE, os.path.getsize(os.path.join(root, f)))
+                for at in ent[f][1]:
+                    struct.pack_into('<II', b, at, VIDE, os.path.getsize(os.path.join(root, f)))
         open(lp, 'wb').write(b)
         print(f'corrigé : {len(pris)} fichiers libérés, tailles mises à jour')
 

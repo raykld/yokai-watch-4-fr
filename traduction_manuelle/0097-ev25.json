@@ -12,7 +12,7 @@
   },
   {
     "source": "<NAME_SHIN_8888>？\nえっと…　だれを[連/つ]れてきたの？",
-    "french": "<NAME_SHIN_8888> ?\nEuh… qui est-ce que tu as amené ?",
+    "french": "<NAME_SHIN_8888> ?\nEuh... qui est-ce que tu as amené ?",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "えっ！　もしかして…　イツキ…！？",
-    "french": "Hein ! Ce ne serait pas… Daniel… ?!",
+    "french": "Hein ! Ce ne serait pas... Daniel... ?!",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "…そうだね。\n３[人/にん]で[集/あつ]まるのなんて　ホントひさしぶり…。",
-    "french": "… C'est vrai.\nÇa fait vraiment longtemps qu'on n'était pas tous les trois…",
+    "french": "... C'est vrai. Ça fait vraiment longtemps\nqu'on n'était pas tous les trois...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "…[本当/ほんとう]にイツキだよね？\n[髪/かみ]が[金色/きんいろ]になっちゃってるんだけど…。",
-    "french": "… C'est vraiment toi, Daniel ?\nTes cheveux sont devenus dorés…",
+    "french": "... C'est vraiment toi, Daniel ?\nTes cheveux sont devenus dorés...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[金色/きんいろ]の[頭/あたま]のイツキって　なんか[見慣/みな]れなくて…\nククッ…　やっぱちょっとおもしろい…。",
-    "french": "Daniel avec des cheveux dorés, je n'arrive pas à m'y habituer…\nPff… c'est quand même un peu drôle…",
+    "french": "Daniel avec des cheveux dorés, je n'arrive pas à m'y\nhabituer... Pff... c'est quand même un peu drôle...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "おいおい…　そんなこと　ずっと[思/おも]ってたのか？",
-    "french": "Hé, hé… tu pensais ça depuis tout ce temps ?",
+    "french": "Hé, hé... tu pensais ça depuis tout ce temps ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "ハハッ　ごめんごめん。\n[実/じつ]は[未来/みらい]で[戦/たたか]ってるときも　ちょっと[思/おも]ってた。",
-    "french": "Haha, pardon, pardon.\nEn fait, j'y pensais un peu quand on se battait dans le futur.",
+    "french": "Haha, pardon, pardon. En fait,\nj'y pensais un peu quand on se battait dans le futur.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "お[前/まえ]…　だから[目/め]が[合/あ]ったときに\nちょっとニヤついてたのか…。",
-    "french": "Toi… c'est pour ça que tu souriais un peu\nquand nos regards se croisaient…",
+    "french": "Toi... c'est pour ça que tu souriais un peu\nquand nos regards se croisaient...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "そういえば　[相撲大会/すもうたいかい]のときもチラチラ[見/み]てたよな…\nあれは　オレの[頭/あたま]を[見/み]てたんだな。",
-    "french": "D'ailleurs, pendant le tournoi de sumo aussi, tu me regardais en coin…\nC'était mes cheveux que tu regardais.",
+    "french": "Pendant le tournoi aussi, tu me regardais en coin...\nC'étaient mes cheveux que tu regardais.",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "ちょっと[２人/ふたり]ともっ！\n[私/わたし]が[入/はい]れない[話題/わだい]で　[盛/も]り[上/あ]がらないでよ！",
-    "french": "Hé, vous deux !\nNe vous amusez pas avec des sujets où je ne peux pas participer !",
+    "french": "Hé, vous deux ! Ne vous amusez pas avec\ndes sujets où je ne peux pas participer !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "せっかく３[人/にん]で[集/あつ]まったのに\n[私/わたし]だけ　なんだか[仲間/なかま]はずれなんですけど…！",
-    "french": "Alors qu'on est enfin réunis tous les trois,\nmoi, je suis mise à l'écart… !",
+    "french": "Alors qu'on est enfin réunis tous les trois,\nmoi, je suis mise à l'écart... !",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "ちょ…　ちょっとタエ…。",
-    "french": "At… attends, Colette…",
+    "french": "At... attends, Colette...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "わ…　わかった…！　[今/いま]から３[人/にん]でどこか[行/い]こう！　\nだから[落/お]ち[着/つ]いて！　ねっ！？",
-    "french": "D… d'accord… ! On va aller quelque part tous les trois !\nAlors calme-toi ! D'accord ?!",
+    "french": "D... d'accord... ! On va aller quelque part tous les trois !\nAlors calme-toi ! D'accord ?!",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "やれやれ…　そういえばタエは\n[意外/いがい]に[頑固/がんこ]だったな。",
-    "french": "Ah là là… c'est vrai que Colette\nest plus têtue qu'elle n'en a l'air.",
+    "french": "Ah là là... c'est vrai que Colette\nest plus têtue qu'elle n'en a l'air.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "この[調子/ちょうし]じゃこれからも[大変/たいへん]だな　<NAME_SHIN_8888>。\nいろいろと…。",
-    "french": "À ce rythme, ça va être dur pour toi à l'avenir, <NAME_SHIN_8888>.\nPour plein de choses…",
+    "french": "À ce rythme, ça va être dur pour toi à l'avenir, <NAME_SHIN_8888>.\nPour plein de choses...",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "え？　ああ…　うん。\nまぁ　タエらしくていいと[思/おも]うよ。",
-    "french": "Hein ? Ah… oui.\nBah, c'est bien Colette, ça me plaît.",
+    "french": "Hein ? Ah... oui.\nBah, c'est bien Colette, ça me plaît.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "オ…　オレは[大丈夫/だいじょうぶ]かもしれないけど\nイツキの[方/ほう]が…　なぁ？",
-    "french": "M… moi, ça va peut-être aller,\nmais c'est plutôt toi, Daniel… pas vrai ?",
+    "french": "M... moi, ça va peut-être aller,\nmais c'est plutôt toi, Daniel... pas vrai ?",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "オレにふるんじゃない…。",
-    "french": "Ne me refile pas le problème…",
+    "french": "Ne me refile pas le problème...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "は　はい！",
-    "french": "O… oui !",
+    "french": "O... oui !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "ああなったら　テコでも[動/うご]かないぞ…。\n<NAME_SHIN_8888>　[早/はや]くなんとかしろ。",
-    "french": "Quand elle est comme ça, rien ne la fera bouger…\n<NAME_SHIN_8888>, trouve vite une solution.",
+    "french": "Quand elle est comme ça, rien ne la fera bouger...\n<NAME_SHIN_8888>, trouve vite une solution.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "うん…　なんとかするよ…。",
-    "french": "Oui… je vais m'en occuper…",
+    "french": "Oui... je vais m'en occuper...",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "ここが…　<NAME_NATSUME_8>さんたちの[時代/じだい]…\n[私/わたし]たちの[町/まち]の　ずっと[未来/みらい]の[姿/すがた]…。",
-    "french": "C'est donc… l'époque de <NAME_NATSUME_8> et des autres…\nnotre ville, dans un futur très lointain…",
+    "french": "C'est donc... l'époque de <NAME_NATSUME_8> et des autres...\nnotre ville, dans un futur très lointain...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "…フゥ　あらかた[見/み]てまわったな。",
-    "french": "… Ouf, on a à peu près tout vu.",
+    "french": "... Ouf, on a à peu près tout vu.",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "ううん…　[私/わたし]まだ[満足/まんぞく]してない！",
-    "french": "Non… je ne suis pas encore contente !",
+    "french": "Non... je ne suis pas encore contente !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "ええ～　まだ[遊/あそ]び[足/た]りないの…？",
-    "french": "Quoiii~, tu ne t'es pas encore assez amusée… ?",
+    "french": "Quoiii~, tu ne t'es pas encore assez amusée... ?",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[最後/さいご]に…　[行/い]きたいところがあるんだよね…。",
-    "french": "Pour finir… il y a un endroit où je voudrais aller…",
+    "french": "Pour finir... il y a un endroit où je voudrais aller...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "[行/い]きたいところ…？",
-    "french": "Un endroit où tu voudrais aller… ?",
+    "french": "Un endroit où tu voudrais aller... ?",
     "review": "manual",
     "locations": [
       [

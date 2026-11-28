@@ -1,7 +1,7 @@
 [
   {
     "source": "あの～　すみません。\nここで　[何/なに]してるんですか？",
-    "french": "Euh… excusez-moi.\nQu'est-ce que vous faites ici ?",
+    "french": "Euh... excusez-moi.\nQu'est-ce que vous faites ici ?",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "ほら　[最近/さいきん][話題/わだい]になってる『うすらぬら』の…\n[CR2][人体模型/じんたいもけい]の[不気味/ぶきみ]な[質問/しつもん][C]ってヤツさ！",
-    "french": "Tu sais, le truc dont tout le monde parle sur les Enquêtes…\nles [CR2]questions sinistres du mannequin anatomique[C] !",
+    "french": "Le truc dont tout le monde parle sur les Enquêtes...\nles [CR2]questions sinistres du mannequin[C] !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "おれは　ともだちといっしょに\n[肝試/きもだめ]しのついでに　ウワサを[確/たし]かめにきたんだ。",
-    "french": "Moi, je suis venu avec des amis faire une épreuve de courage\net vérifier la rumeur au passage.",
+    "french": "Moi, je suis venu avec des amis faire une épreuve\nde courage et vérifier la rumeur au passage.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "あれ？\nともだちって　まだ[学校/がっこう]にいるんじゃ…？",
-    "french": "Hein ?\nMais tes amis ne sont pas encore à l'école… ?",
+    "french": "Hein ?\nMais tes amis ne sont pas encore à l'école... ?",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "おともだちは　どうするんですか？\n[学校/がっこう]に　[残/のこ]ってるんじゃ…。",
-    "french": "Et vos amis, alors ?\nIls ne sont pas restés à l'école… ?",
+    "french": "Et vos amis, alors ?\nIls ne sont pas restés à l'école... ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "え？　でも…　ともだちは？\n[学校/がっこう]に[残/のこ]ってるんだよね。",
-    "french": "Hein ? Mais… et tes amis ?\nIls sont restés à l'école, non ?",
+    "french": "Hein ? Mais... et tes amis ?\nIls sont restés à l'école, non ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "でも　ともだちが[学校/がっこう]にいるんじゃ…？",
-    "french": "Mais si tes amis sont à l'école… ?",
+    "french": "Mais si tes amis sont à l'école... ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "そっかぁ～　でも…　ともだちはどうすんだ？\nまだ　[学校/がっこう]にいるんだろ？",
-    "french": "D'accord… Mais… et tes amis ?\nIls sont encore à l'école, non ?",
+    "french": "D'accord... Mais... et tes amis ?\nIls sont encore à l'école, non ?",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "えっ…　[学校/がっこう]に[残/のこ]ってる　ともだちは\nどうするんですか…？",
-    "french": "Hein… Et vos amis\nrestés à l'école, alors… ?",
+    "french": "Hein... Et vos amis\nrestés à l'école, alors... ?",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "…で　[今/いま]がその[集合時間/しゅうごうじかん]なんだけど\nオレ[以外/いがい]　だーれもきてないってワケ。",
-    "french": "… Et c'est l'heure du rendez-vous,\nmais à part moi, personne n'est venu.",
+    "french": "... Et c'est l'heure du rendez-vous,\nmais à part moi, personne n'est venu.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[何度/なんど]も[電話/でんわ]したんだけど　\nさがすのに[夢中/むちゅう]になってんのか　[出/で]ないんだよね。",
-    "french": "Je les ai appelés plein de fois,\nmais ils sont tellement absorbés qu'ils ne répondent pas.",
+    "french": "Je les ai appelés plein de fois, mais ils sont\ntellement absorbés qu'ils ne répondent pas.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[呼/よ]びにいこうにも　[移動/いどう]してるかもしれないし…\n[行/い]き[違/ちが]いになったら　ヤバいだろ？",
-    "french": "Je pourrais aller les chercher, mais ils se sont peut-être déplacés…\nSi on se rate, ce serait la galère, non ?",
+    "french": "Je pourrais aller les chercher, mais ils ont bougé...\nSi on se rate, quelle galère, non ?",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "…とはいえ　このままでいるのもなぁ。\nやっぱ　さがしにいったほうがいいと[思/おも]う？",
-    "french": "… Mais je ne vais pas rester planté là non plus.\nTu crois que je ferais mieux d'aller les chercher ?",
+    "french": "... Mais je ne vais pas rester planté là non plus.\nTu crois que je ferais mieux d'aller les chercher ?",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "だったら[代/か]わりに　さがしてきてあげるよ！\n（[怪奇案件/かいきあんけん]も　[起/お]きてるし…）",
-    "french": "Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours…)",
+    "french": "Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours...)",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "それなら　わたしたちが[代/か]わりに　さがしてきます。\n（[怪奇案件/かいきあんけん]も[起/お]きてて　[危/あぶ]ないし…）",
-    "french": "Dans ce cas, nous allons les chercher à votre place.\n(Avec cette affaire étrange, c'est dangereux…)",
+    "french": "Dans ce cas, nous allons les chercher à votre place.\n(Avec cette affaire étrange, c'est dangereux...)",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "じゃあ　[私/わたし]たちが[代/か]わりに　さがしてあげる！\n（[怪奇案件/かいきあんけん]も　[起/お]きてるしね…）",
-    "french": "Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours…)",
+    "french": "Alors on va les chercher à ta place !\n(Avec cette affaire étrange en cours...)",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "なら　[僕/ぼく]たちが[代/か]わりに　さがしてくるよ。\n（[怪奇案件/かいきあんけん]も[起/お]きていて　[危/あぶ]ないしね…）",
-    "french": "Alors nous irons les chercher à ta place.\n(Avec cette affaire étrange, c'est dangereux…)",
+    "french": "Alors nous irons les chercher à ta place.\n(Avec cette affaire étrange, c'est dangereux...)",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "それじゃあ　オレが[代/か]わりに　さがしてきます！\n（[怪奇案件/かいきあんけん]に[巻/ま]き[込/こ]んじゃったら　[大変/たいへん]だし…）",
-    "french": "Alors je vais les chercher à votre place !\n(S'ils se retrouvaient mêlés à l'affaire étrange, ce serait grave…)",
+    "french": "Alors je vais les chercher pour vous !\n(S'ils étaient mêlés à l'affaire, ce serait grave...)",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "[１人目/ひとりめ]は[野球部/やきゅうぶ]の[男子/だんし]で　[CR2][校庭/こうてい][C]を[調/しら]べに[行/い]ったと[思/おも]う。\n[移動/いどう]してなければ　だけどな…。",
-    "french": "Le premier, c'est un garçon du club de baseball. Il est allé voir\nla [CR2]cour de l'école[C], je crois. S'il n'a pas bougé…",
+    "french": "Le premier, c'est un garçon du club de baseball. Il est\nallé voir la [CR2]cour de l'école[C], je crois. S'il n'a pas bougé...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[２人目/ふたりめ]は　[動物/どうぶつ]が[好/す]きな[女子/じょし]だから\n[CR2][動物/どうぶつ]のいるところ[C]に　いるかもしれない…。",
-    "french": "La deuxième, c'est une fille qui adore les animaux,\nalors elle est peut-être [CR2]là où il y a des animaux[C]…",
+    "french": "La deuxième, c'est une fille qui adore les animaux,\nalors elle est peut-être [CR2]là où il y a des animaux[C]...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "３[人/にん][目/め]は…　ごめん　[CR2]まったく[予想/よそう]つかない[C]んだ。\nすっごく[気/き]まぐれな[女子/じょし]だからさ。",
-    "french": "La troisième… désolé, je n'en ai [CR2]aucune idée[C].\nC'est une fille super imprévisible.",
+    "french": "La troisième... désolé, je n'en ai [CR2]aucune idée[C].\nC'est une fille super imprévisible.",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "そ　そうなんですね…。\nわかりました　[呼/よ]んできます！",
-    "french": "A… ah bon…\nD'accord, je vais les chercher !",
+    "french": "A... ah bon...\nD'accord, je vais les chercher !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "そ　そうなんですね…。\nわかりました　ありがとうございます。",
-    "french": "A… ah bon…\nD'accord, merci beaucoup.",
+    "french": "A... ah bon...\nD'accord, merci beaucoup.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "そ　そっか…。\nそれじゃ　その３[人/にん]を[呼/よ]んでくるね。",
-    "french": "Ah… d'accord.\nAlors on va chercher ces trois-là.",
+    "french": "Ah... d'accord.\nAlors on va chercher ces trois-là.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "そ…　そうなんだ…。\nわかったよ　ありがとう。",
-    "french": "Ah… d'accord…\nCompris, merci.",
+    "french": "Ah... d'accord...\nCompris, merci.",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "う　う～ん…。\nとにかく　その３[人/にん]を[見/み]つけてきます！",
-    "french": "Eu… euh…\nEn tout cas, je vais trouver ces trois-là !",
+    "french": "Eu... euh...\nEn tout cas, je vais trouver ces trois-là !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "…え　もう[集合時間/しゅうごうじかん]？\nやばっ　すっかり[忘/わす]れてた！",
-    "french": "… Hein, c'est déjà l'heure du rendez-vous ?\nZut, j'avais complètement oublié !",
+    "french": "... Hein, c'est déjà l'heure du rendez-vous ?\nZut, j'avais complètement oublié !",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "[肝試/きもだめ]しにきたはいいけど　なーんも[出/で]なくってさ\nグラウンドを[見/み]てまわってたんだけど…。",
-    "french": "On est venus pour l'épreuve de courage, mais rien n'est apparu,\nalors je faisais le tour du terrain…",
+    "french": "On est venus pour l'épreuve de courage, mais rien\nn'est apparu, alors je faisais le tour du terrain...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "なんていうか　ここに[立/た]つとさ…\n[自分/じぶん]の[心/こころ]の[強/つよ]さが　[試/ため]される[気/き]がするんだ。",
-    "french": "Comment dire… Quand je suis ici…\nj'ai l'impression qu'on met ma force mentale à l'épreuve.",
+    "french": "Comment dire... Quand je suis ici... j'ai l'impression\nqu'on met ma force mentale à l'épreuve.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "みんなの[期待/きたい]を[背負/せお]って[投/な]げる　１[球/きゅう]の[重/おも]さ…\nピッチャーの[責任/せきにん]ってやつだよな。",
-    "french": "Le poids d'un lancer qui porte les espoirs de toute l'équipe…\nC'est ça, la responsabilité du lanceur.",
+    "french": "Le poids d'un lancer qui porte les espoirs de toute\nl'équipe... C'est ça, la responsabilité du lanceur.",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "……って　こんな[話/はなし]をしてる[場合/ばあい]じゃなかったな！",
-    "french": "…… Mais c'est pas le moment\nde raconter tout ça !",
+    "french": "... Mais c'est pas le moment\nde raconter tout ça !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "…はぁ　よかった。\nオバケかと[思/おも]っちゃった。",
-    "french": "… Pfiou, ouf.\nJ'ai cru que c'était un fantôme.",
+    "french": "... Pfiou, ouf.\nJ'ai cru que c'était un fantôme.",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "…って！　そうだ　[肝/きも][試/だめ]しにきてたんだった！\nしかも　[集合時間/しゅうごうじかん]すぎてるしぃ～！",
-    "french": "… Oh ! Mais oui, je suis venue pour l'épreuve de courage !\nEt l'heure du rendez-vous est passée !",
+    "french": "... Oh ! Mais oui, je suis venue pour l'épreuve\nde courage ! Et l'heure du rendez-vous est passée !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "う…？\nこの[感覚/かんかく]　ひょっとして…。",
-    "french": "Hein… ?\nCette sensation… se pourrait-il…",
+    "french": "Hein... ?\nCette sensation... se pourrait-il...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "あのぅ　[愛/あい]…　じゃなかった\n[CR2]ハート[C]をボクに…　ください…。",
-    "french": "Euh… l'amour… non, pardon,\nton [CR2]cœur[C]… donne-le-moi…",
+    "french": "Euh... l'amour... non, pardon,\nton [CR2]cœur[C]... donne-le-moi...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "そんなぁ…　\nボクのハート　うばわれちゃった…。",
-    "french": "Non… Mon cœur…\non me l'a volé…",
+    "french": "Non... Mon cœur...\non me l'a volé...",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "でも　[女/おんな]の[子/こ]にうばわれちゃったなら\n[悪/わる]くないかも…　ウフフ…。",
-    "french": "Mais si c'est une fille qui me l'a volé,\nce n'est peut-être pas si mal… Hi hi…",
+    "french": "Mais si c'est une fille qui me l'a volé,\nce n'est peut-être pas si mal... Hi hi...",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "そんなぁ…\nボクのハートを　うばうなんて…。",
-    "french": "Non…\nMe voler mon cœur…",
+    "french": "Non...\nMe voler mon cœur...",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "……ポッ。\nちょっと　ドキドキしちゃう…。　",
-    "french": "…… *rougit*\nÇa me fait un peu chavirer…",
+    "french": "... *rougit*\nÇa me fait un peu chavirer...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "……[男/おとこ]は　いいや。",
-    "french": "…… Les garçons, non merci.",
+    "french": "... Les garçons, non merci.",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "[動/うご]く[人体模型/じんたいもけい]か。\nいや　まさかね…。",
-    "french": "Un mannequin anatomique qui bouge.\nNon, quand même pas…",
+    "french": "Un mannequin anatomique qui bouge.\nNon, quand même pas...",
     "review": "manual",
     "locations": [
       [

@@ -51,3 +51,22 @@ Les chemins de certains scripts pointent vers l'installation de l'auteur : à ad
 Le jeu ne lit un fichier modifié que si `data/cpk_list.cfg.bin` le marque comme « hors archive ».
 La liste du patch de l'équipe ne libère que ses propres fichiers : `travail/cpk_liste.py --corriger` libère aussi
 les nôtres (sinon les chapitres 5 à 11 restent en japonais en jeu). Les zips de la Release v1.1 sont corrigés.
+
+## Version 1.2 : textes adaptés à l'écran
+
+Une analyse complète du texte affiché par le jeu a été faite avec la police du jeu elle-même
+(largeur de chaque lettre en pixels) :
+
+- **Dialogues** : chaque réplique tient dans la bulle (2 lignes) — 757 répliques réécrites plus courtes,
+  1 351 recoupées.
+- **Menus** : profils de l'appli des âmes, objets, compétences, aide, quêtes, surnoms, titres… raccourcis
+  pour tenir dans leur cadre.
+- **Typographie** : « … » remplacé par « ... » (le jeu dessinait les points au milieu de la ligne),
+  ponctuation japonaise restante retirée, lettres absentes de la police (ō, ū) remplacées par ô, û.
+- **Correctif** : chaque texte figurait deux fois dans `cpk_list.cfg.bin` (archives `text_jp` et `text_all`) ;
+  les deux entrées sont maintenant libérées, sinon le jeu affichait encore du japonais.
+
+Outils : `travail/analyse_mod.py` (analyse générale), `travail/largeur_outils.py` (largeur et recoupage),
+`travail/verifier_largeurs.py` (contrôle final), `travail/construire_versions.py` (zips).
+Menu de sauvegarde « Journal » du portage natif : `travail/traduire_diary.py` (à appliquer au code de YW4 Recomp,
+puis recompiler).

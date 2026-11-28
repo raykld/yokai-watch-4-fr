@@ -12,7 +12,7 @@
   },
   {
     "source": "あっ　<NAME_FUMI_8888>さん！\nそれに　[探偵団/たんていだん]のみなさんも…！",
-    "french": "Ah, <NAME_FUMI_8888> !\nEt les détectives aussi… !",
+    "french": "Ah, <NAME_FUMI_8888> !\nEt les détectives aussi... !",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "ええ　このところ[少/すこ]し[立/た]て[込/こ]んでおりまして…\nカイラ[様/さま]に　[何/なに]かご[用/よう]でしょうか？",
-    "french": "Oui, ces derniers temps, j'ai un peu de travail…\nVous avez besoin du roi Ananta ?",
+    "french": "Oui, ces derniers temps, j'ai un peu de travail...\nVous avez besoin du roi Ananta ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "へっ？　わ　[私/わたし]にですか？",
-    "french": "Hein ? M… moi ?",
+    "french": "Hein ? M... moi ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "あのっ　これを…！",
-    "french": "Euh… tiens, c'est pour toi… !",
+    "french": "Euh... tiens, c'est pour toi... !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "い　いつも　いそがしそうで…！\nよかったら　[食/た]べてくださいなの…！",
-    "french": "T… tu as toujours l'air si occupé… !\nSi tu veux, mange-le-nou… !",
+    "french": "T... tu as toujours l'air si occupé... !\nSi tu veux, mange-le-nou... !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "えっ　あ　ありがとうございます！",
-    "french": "Hein, m… merci beaucoup !",
+    "french": "Hein, m... merci beaucoup !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "ん…？　[薬/くすり]…？\nそれに…　この[香/かお]りと[高度/こうど]な[調合/ちょうごう]は…。",
-    "french": "Hm… ? Un remède… ?\nEt ce parfum, cette préparation si sophistiquée…",
+    "french": "Hm... ? Un remède... ?\nEt ce parfum, cette préparation si sophistiquée...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "…もしかして　あなたは！\n[前/まえ]に　[大量/たいりょう]の[薬/くすり]を[送/おく]ってくれたお[方/かた]では！？",
-    "french": "… Ne serais-tu pas !\nCelle qui nous a envoyé une grande quantité de remèdes ?!",
+    "french": "... Ne serais-tu pas ! Celle qui nous a\nenvoyé une grande quantité de remèdes ?!",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "えっ　あっ…！\nお[薬/くすり]　ちゃんととどいてたの…！？",
-    "french": "Hein, ah… !\nLes remèdes sont bien arrivés-nou… ?!",
+    "french": "Hein, ah... !\nLes remèdes sont bien arrivés-nou... ?!",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "はい　[空亡/そらなき]との[戦/たたか]いで　たくさんの[兵/へい]が[負傷/ふしょう]し…\nあなたの[薬/くすり]には　[本当/ほんとう]に[助/たす]けられました。",
-    "french": "Oui, pendant le combat contre Mavrilyos, beaucoup de soldats ont été blessés…\nTes remèdes nous ont vraiment sauvés.",
+    "french": "Oui, beaucoup de soldats ont été blessés contre\nMavrilyos... Tes remèdes nous ont sauvés.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "えっ　えっと　あたしのお[薬/くすり]でよければ\nい　いくらでもどうぞなの～っ！",
-    "french": "Hein, euh, si mes remèdes vous plaisent,\nj'en ferai a… autant que vous voulez-nou~ !",
+    "french": "Hein, euh, si mes remèdes vous plaisent,\nj'en ferai a... autant que vous voulez-nou~ !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "あっ　そういえばカイラ[様/さま]…\n「こき[使/つか]ってやる」って[言/い]ってたし…！",
-    "french": "Ah, d'ailleurs, le roi Ananta…\na dit « je vais le faire trimer »… !",
+    "french": "Ah, d'ailleurs, le roi Ananta...\na dit « je vais le faire trimer »... !",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[実/じつ]は…　[最近/さいきん]お[仕事/しごと]が[終/お]わってから\nひとりで　[修行/しゅぎょう]をしておりまして…。",
-    "french": "En fait… ces derniers temps, après le travail,\nje m'entraîne tout seul…",
+    "french": "En fait... ces derniers temps, après le travail,\nje m'entraîne tout seul...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "ええ　[酒呑童子様/しゅてんどうじさま]にも　よく[言/い]われていたのですが\n[私/わたし]は　[昔/むかし]から[本当/ほんとう]に[戦/たたか]いがニガテでして…。",
-    "french": "Oui, le seigneur Sodartha me le disait souvent,\nmais j'ai toujours été vraiment nul au combat…",
+    "french": "Oui, le seigneur Sodartha me le disait souvent,\nmais j'ai toujours été vraiment nul au combat...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "そうかぁ？\nでっかくなったフクロウは　[強/つよ]かったけどな！",
-    "french": "Ah bon ?\nQuand tu étais devenu énorme, tu étais fort, pourtant !",
+    "french": "Ah bon ? Quand tu étais devenu énorme,\ntu étais fort, pourtant !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "そ　その[節/せつ]は　[本当/ほんとう]に[申/もう]し[訳/わけ]なく…！\nまさか　[空亡/そらなき]ウイルスにとりつかれるとは…。",
-    "french": "P… pour cette fois-là, je suis vraiment désolé… !\nJe ne pensais pas être possédé par le virus Mavrilyos…",
+    "french": "P... pour cette fois-là, je suis vraiment désolé... ! Je\nne pensais pas être possédé par le virus Mavrilyos...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "その[空亡/そらなき]から　この[街/まち]を[守/まも]るための[結界/けっかい]も…\n[結局/けっきょく]　[破/やぶ]られてしまい　[私/わたし]は[街/まち]を[守/まも]りきれなかった。",
-    "french": "Et la barrière pour protéger cette ville de Mavrilyos…\na fini par être brisée, je n'ai pas su protéger la ville.",
+    "french": "Et la barrière pour protéger cette ville de Mavrilyos...\na fini par être brisée, je n'ai pas su protéger la ville.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "フクロウさん…。",
-    "french": "Owl…",
+    "french": "Owl...",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "それで　ひとりで[修行/しゅぎょう]してみたりしているのですが\nどうにもあまり[成果/せいか]が[出/で]なくてですね…。",
-    "french": "Alors j'essaie de m'entraîner seul,\nmais je n'obtiens pas vraiment de résultats…",
+    "french": "Alors j'essaie de m'entraîner seul,\nmais je n'obtiens pas vraiment de résultats...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "ええっ　みなさん…\n[私/わたし]に　お[付/つ]き[合/あ]いいただけるんですか？",
-    "french": "Quoi, vous tous…\nvous voulez bien m'accompagner ?",
+    "french": "Quoi, vous tous...\nvous voulez bien m'accompagner ?",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "は　はいなの！\nたくさん　お[薬/くすり]つくっておくの！",
-    "french": "O… oui-nou !\nJe vais préparer plein de remèdes-nou !",
+    "french": "O... oui-nou !\nJe vais préparer plein de remèdes-nou !",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "<NAME_FUMI_8888>さんに　キュンシーさんまで…！\nあ　ありがとうございます！",
-    "french": "<NAME_FUMI_8888>, et même Pâquerette… !\nM… merci beaucoup !",
+    "french": "<NAME_FUMI_8888>, et même Pâquerette... !\nM... merci beaucoup !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "では…　[私/わたし]は　いつも[CR2][霊剣林/れいけんりん]の[奥/おく][C]で\n[修行/しゅぎょう]しておりますので　よろしくお[願/ねが]いしますね。",
-    "french": "Alors… je m'entraîne toujours [CR2]au fond de la forêt Raphiakko[C],\nje compte sur vous.",
+    "french": "Alors... je m'entraîne toujours [CR2]au fond\nde la forêt Raphiakko[C], je compte sur vous.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "フ　フクロウさん…　[大丈夫/だいじょうぶ]？",
-    "french": "O… Owl… ça va ?",
+    "french": "O... Owl... ça va ?",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "ええ…　まだまだ　やれます…！",
-    "french": "Oui… je peux encore continuer… !",
+    "french": "Oui... je peux encore continuer... !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "おいおい…\nあんまり[無茶/むちゃ]しないほうがいいって。",
-    "french": "Hé, hé…\nNe force pas trop.",
+    "french": "Hé, hé...\nNe force pas trop.",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[戦/たたか]うこと[以外/いがい]にもさ　お[前/まえ]にはお[前/まえ]なりに\n[役/やく]に[立/た]てることってあるんじゃないのか？",
-    "french": "À part le combat,\nil y a sûrement d'autres choses où tu peux être utile, non ?",
+    "french": "À part le combat, il y a sûrement d'autres\nchoses où tu peux être utile, non ?",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "それでも……",
-    "french": "Même si……",
+    "french": "Même si...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[私/わたし]はもう…　[足手/あしで]まといはイヤなんです…！",
-    "french": "Je ne veux plus… être un poids… !",
+    "french": "Je ne veux plus... être un poids... !",
     "review": "manual",
     "locations": [
       [

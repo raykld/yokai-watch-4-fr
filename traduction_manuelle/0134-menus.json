@@ -67,7 +67,7 @@
   },
   {
     "source": "[双剣山/そうけんざん]で　[朱夏/しゅか]を[祀/まつ]った[像/ぞう]をさがそう！",
-    "french": "Cherche la statue de Kaïa au Mont Zéphyr !",
+    "french": "Cherche la\nstatue de Kaïa\nau Mont Zéphyr !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[宝剣殿/ほうけんでん]で　[玄冬/げんとう]を[祀/まつ]った[像/ぞう]をさがそう！",
-    "french": "Cherche la statue de Cyanta au pavillon de l'épée !",
+    "french": "Cherche la statue\nde Cyanta au\npavillon de l'épée !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[霊剣林/れいけんりん]で　[白秋/はくしゅう]を[祀/まつ]った[像/ぞう]をさがそう！",
-    "french": "Cherche la statue d'Ombrun dans la forêt Raphiakko !",
+    "french": "Cherche la statue\nd'Ombrun dans la\nforêt Raphiakko !",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[記憶/きおく]の[世界/せかい]の[閻魔宮殿/えんまきゅうでん]に[行/い]こう！",
-    "french": "Va au palais d'Enma du monde des souvenirs !",
+    "french": "Va au palais\nd'Enma du monde\ndes souvenirs !",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[龍見川端/たつみかわばた]・[南/みなみ]の[河川敷/かせんじき]でサーチしよう！",
-    "french": "Fais une recherche sur les berges d'Émerade sud !",
+    "french": "Fais une recherche\nsur les berges\nd'Émerade sud !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "（[奥山/おくやま]の　[神/かみ]が[宿/やど]りし　かえる[像/ぞう]）",
-    "french": "(Statue de grenouille habitée par un dieu, au fond des montagnes)",
+    "french": "(Statue de grenouille\nhabitée par un dieu, au\nfond des montagnes)",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "（[白銀/はくぎん]に　[染/そ]まる[街並/まちな]み　[雪/ゆき]だるま）",
-    "french": "(Rues teintées d'argent, bonhomme de neige)",
+    "french": "(Rues teintées\nd'argent, bonhomme\nde neige)",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "（[満月/まんげつ]に　[穴/あな]を[開/あ]けしもの　[甘美/かんび]かな）",
-    "french": "(Celui qui a percé la pleine lune, quel délice)",
+    "french": "(Celui qui a\npercé la pleine\nlune, quel délice)",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "キュンシーの[好/す]きな[人/ひと]をさがそう！",
-    "french": "Cherche la personne qu'aime Pâquerette !",
+    "french": "Cherche la\npersonne qu'aime\nPâquerette !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "（さくら[元町第一小学校/もとまちだいいちしょうがっこう]を[調査/ちょうさ]）",
-    "french": "(Enquête à l'école primaire n° 1 de Granval du Passé)",
+    "french": "(Enquête à l'école\nprimaire n° 1 de\nGranval du Passé)",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "[書/か]き[込/こ]んだ[店員/てんいん]に[話/はなし]を[聞/き]こう！",
-    "french": "Interroge l'employé qui a écrit le message !",
+    "french": "Interroge\nl'employé qui a\nécrit le message !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "ラーメン[屋/や]の[店主/てんしゅ]に[会/あ]ってみよう！",
-    "french": "Va voir le patron du restaurant de ramen !",
+    "french": "Va voir le patron\ndu restaurant\nde ramen !",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "[部室棟/ぶしつとう]でサーチしてみよう！",
-    "french": "Fais une recherche dans le bâtiment des clubs !",
+    "french": "Fais une recherche\ndans le bâtiment\ndes clubs !",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "[過去/かこ]の[世界/せかい]でおしるこ[缶/かん]を[売/う]ろう！",
-    "french": "Vends des canettes de shiruko dans le monde du passé !",
+    "french": "Vends des canettes\nde shiruko dans le\nmonde du passé !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[新元町商店街/しんもとまちしょうてんがい]で[聞/き]き[込/こ]みをしよう！",
-    "french": "Va interroger les gens du Quartier d'Excellence !",
+    "french": "Va interroger les\ngens du Quartier\nd'Excellence !",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "たのみごとクエスト[詳細/しょうさい]　[受注/じゅちゅう][前/まえ]テキスト",
-    "french": "Détails de la demande (avant acceptation)",
+    "french": "Détails de la\ndemande (avant\nacceptation)",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "イナホと[ＵＳＡ/うさ]ピョン　[今/いま]どうしてるかな？\nさくらニュータウンに[行/い]って　[再会/さいかい]しよう！",
-    "french": "Que deviennent Ariane et Usapyon ?\nVa aux Hauts de Granval pour les retrouver !",
+    "french": "Que deviennent Ariane et\nUsapyon ? Va aux Hauts de\nGranval pour les retrouver !",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "そろそろウォッチも　[強化/きょうか]したい[頃/ころ]だし　\nおばばの[元/もと]に　[話/はなし]を[聞/き]きに[行/い]ってみよう。",
-    "french": "Il est temps d'améliorer la Watch, \nalors va voir Mamie pour en parler.",
+    "french": "Il est temps d'améliorer la Watch,\nalors va voir Mamie pour en parler.",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "タマモの[情報/じょうほう]をもつ[妖怪/ようかい]をさがそう！\n[街/まち]の[西側/にしがわ]に　[行/い]ってみよう！",
-    "french": "Cherche un Yo-kai qui sait où est Scolo-pendre !\nVa à l'ouest de la ville !",
+    "french": "Cherche un Yo-kai qui\nsait où est Scolo-pendre !\nVa à l'ouest de la ville !",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "タマモの[情報/じょうほう]をもつ[妖怪/ようかい]をさがそう！\n[街/まち]の[中央/ちゅうおう]に　[行/い]ってみよう！",
-    "french": "Cherche un Yo-kai qui sait où est Scolo-pendre !\nVa au centre de la ville !",
+    "french": "Cherche un Yo-kai qui\nsait où est Scolo-pendre !\nVa au centre de la ville !",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "タマモの[情報/じょうほう]をもつ[妖怪/ようかい]をさがそう！\n『スナックゆきおんな』に　[行/い]ってみよう！",
-    "french": "Cherche un Yo-kai qui sait où est Scolo-pendre !\nVa au « Bar d'Angélik » !",
+    "french": "Cherche un Yo-kai qui\nsait où est Scolo-pendre !\nVa au « Bar d'Angélik » !",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "[香住台/かすみだい]で　[困/こま]っている[人/ひと]がいるようだ。\n[話/はなし]を[聞/き]きに　[公園/こうえん]へ[行/い]ってみよう！",
-    "french": "Quelqu'un semble avoir un problème au Sentier d'Encens.\nVa au parc pour l'écouter !",
+    "french": "Quelqu'un semble avoir un\nproblème au Sentier d'Encens.\nVa au parc pour l'écouter !",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "そろそろウォッチも　[強化/きょうか]したい[頃/ころ]だし　　\nおばばの[元/もと]に　[話/はなし]を[聞/き]きに[行/い]ってみよう。",
-    "french": "Il est temps d'améliorer la Watch,  \nalors va voir Mamie pour en parler.",
+    "french": "Il est temps d'améliorer la Watch,\nalors va voir Mamie pour en parler.",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "[妖魔界/ようまかい]に　[困/こま]っている[妖怪/ようかい]がいるようだ。\nもののけストリートに[行/い]ってみよう！",
-    "french": "Un Yo-kai semble avoir un problème dans le monde des Yo-kai.\nVa à la Rue Omnisciente !",
+    "french": "Un Yo-kai semble avoir un\nproblème dans le monde des\nYo-kai. Va à la Rue Omnisciente !",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "カイラから　なにか[話/はなし]があるみたいだ。\n[閻魔宮殿/えんまきゅうでん]に[行/い]ってみよう！",
-    "french": "On dirait qu'Ananta a quelque chose à te dire.\nVa au palais d'Enma !",
+    "french": "On dirait qu'Ananta a\nquelque chose à te dire.\nVa au palais d'Enma !",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "さくらニュータウンの[木霊家/こだまけ]で\nある[妖怪/ようかい]に[話/はなし]を[聞/き]きに[行/い]ってみよう！",
-    "french": "Va interroger un certain Yo-kai\nà la maison Forester, aux Hauts de Granval !",
+    "french": "Va interroger un certain\nYo-kai à la maison Forester,\naux Hauts de Granval !",
     "review": "manual",
     "locations": [
       [

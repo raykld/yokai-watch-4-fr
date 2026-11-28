@@ -1,7 +1,7 @@
 [
   {
     "source": "おばばさん！\nちょっと[相談/そうだん]があるんですけど…！",
-    "french": "Mamie !\nJ'ai quelque chose à te demander… !",
+    "french": "Mamie !\nJ'ai quelque chose à te demander... !",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "おばばさん\nちょっと[相談/そうだん]があるんですけど…。",
-    "french": "Mamie,\nj'ai quelque chose à te demander…",
+    "french": "Mamie,\nj'ai quelque chose à te demander...",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "ほう…？　また[何/なに]かあったのか？\nわしでよければ　[話/はなし]を[聞/き]くぞい。",
-    "french": "Oh… ? Il s'est encore passé quelque chose ?\nSi je peux aider, je t'écoute.",
+    "french": "Oh... ? Il s'est encore passé quelque chose ?\nSi je peux aider, je t'écoute.",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "えっと…　[実/じつ]は　[昔/むかし]の[妖魔界/ようまかい]で\n[閻魔大王様/えんまだいおうさま]のレプリカを[作/つく]ったんだけど…",
-    "french": "Euh… en fait, dans le monde des Yo-kai d'autrefois,\non a fabriqué une réplique du roi Enma, mais…",
+    "french": "Euh... en fait, dans le monde des Yo-kai d'autrefois,\non a fabriqué une réplique du roi Enma, mais...",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "えっと…　[実/じつ]は　[昔/むかし]の[妖魔界/ようまかい]で\n[閻魔大王様/えんまだいおうさま]のレプリカを[作/つく]ったんですけど…",
-    "french": "Euh… en fait, dans le monde des Yo-kai d'autrefois,\non a fabriqué une réplique du roi Enma, mais…",
+    "french": "Euh... en fait, dans le monde des Yo-kai d'autrefois,\non a fabriqué une réplique du roi Enma, mais...",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[見/み]た[目/め]は　カンペキにそっくりなのに\n[中身/なかみ]がちょっと…　ポンコツなんです！",
-    "french": "Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est un peu… une casserole !",
+    "french": "Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est un peu... une casserole !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[見/み]た[目/め]は　カンペキにそっくりなのに\n[中身/なかみ]が…　ポンコツなんです。",
-    "french": "Elle lui ressemble parfaitement,\nmais à l'intérieur… c'est une casserole.",
+    "french": "Elle lui ressemble parfaitement,\nmais à l'intérieur... c'est une casserole.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[見/み]た[目/め]は　カンペキにそっくりなのに\n[中身/なかみ]が　ポンコツダジャレマシーンなんだ！",
-    "french": "Elle lui ressemble parfaitement,\nmais à l'intérieur, c'est une machine à blagues pourries !",
+    "french": "Elle lui ressemble parfaitement, mais à l'intérieur,\nc'est une machine à blagues pourries !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "ポ　ポンコツとな…。",
-    "french": "U… une casserole, dis-tu…",
+    "french": "U... une casserole, dis-tu...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "ふむ…　レプリカか。\nそういえば　[昔/むかし]そんなものを[作/つく]った[気/き]もするのう。",
-    "french": "Hmm… une réplique.\nIl me semble que j'en ai fabriqué une, autrefois.",
+    "french": "Hmm... une réplique.\nIl me semble que j'en ai fabriqué une, autrefois.",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "さ…　さすが　おばばさん…。",
-    "french": "C… c'est bien Mamie…",
+    "french": "C... c'est bien Mamie...",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "さ…　さすが　おばばだぜ…。\nっていうか　サボるなよな！",
-    "french": "C… c'est bien Mamie…\nEt puis, ne sèche pas !",
+    "french": "C... c'est bien Mamie...\nEt puis, ne sèche pas !",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "さて　レプリカの[中身/なかみ]を[作/つく]るには\n[元/もと]となる[人物/じんぶつ]の　[CR2]ニセ[魂/こん][C]を[入/い]れる[必要/ひつよう]がある。",
-    "french": "Bien, pour faire l'intérieur d'une réplique,\nil faut y mettre une [CR2]fausse âme[C] de la personne d'origine.",
+    "french": "Bien, pour faire l'intérieur d'une réplique, il faut y\nmettre une [CR2]fausse âme[C] de la personne d'origine.",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "まず　[妖力/ようりょく]を[引/ひ]き[出/だ]すために[CG2][妖薬/ようやく]フージラレン[C]を１[個/こ]。\nまぁこれは　そのへんでも[手/て]に[入/はい]るじゃろう。",
-    "french": "D'abord, pour libérer le pouvoir Yo-kai, un [CG2]Yo-lixir de désintoxication[C].\nÇa, on en trouve un peu partout.",
+    "french": "D'abord, pour libérer le pouvoir Yo-kai, un [CG2]Yo-lixir\nde désintoxication[C]. Ça, on en trouve un peu partout.",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "１つは　レプリカの[元/もと]となる[人物/じんぶつ]の[CR2][大好物/だいこうぶつ][C]…\nそしてもう１つは　その[人物/じんぶつ]の[CR2]カラダの[一部/いちぶ][C]じゃな！",
-    "french": "L'un, c'est le [CR2]plat préféré[C] de la personne qui sert de modèle…\net l'autre, c'est une [CR2]partie de son corps[C] !",
+    "french": "L'un, c'est le [CR2]plat préféré[C] de la personne qui sert\nde modèle... et l'autre, c'est une [CR2]partie de son corps[C] !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "カ…　カラダの[一部/いちぶ]！？\nそんなの[持/も]ってこれるかな…。",
-    "french": "U… une partie de son corps ?!\nOn va pouvoir rapporter ça… ?",
+    "french": "U... une partie de son corps ?!\nOn va pouvoir rapporter ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "そうじゃのう…　むずかしければ\nその[人物/じんぶつ]が　[CR2]よく[身/み]に[着/つ]けているもの[C]でもよいぞ。",
-    "french": "Voyons… si c'est trop difficile,\nun [CR2]objet qu'elle porte souvent[C] fera l'affaire.",
+    "french": "Voyons... si c'est trop difficile,\nun [CR2]objet qu'elle porte souvent[C] fera l'affaire.",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "なに？　レプリカにニセ[魂/こん]を[入/い]れる…？\n[未来/みらい]では　そこまで[技術/ぎじゅつ]が[発達/はったつ]しているのか。",
-    "french": "Quoi ? Mettre une fausse âme dans la réplique… ?\nLa technologie est si développée dans le futur ?",
+    "french": "Quoi ? Mettre une fausse âme dans la réplique... ?\nLa technologie est si développée dans le futur ?",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "うん！　それで[閻魔大王様/えんまだいおうさま]の[CR2][大好物/だいこうぶつ][C]と\n[CR2]よく[身/み]に[着/つ]けているもの[C]が[必要/ひつよう]なんだけど…。",
-    "french": "Oui ! Et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]…",
+    "french": "Oui ! Et pour ça, il nous faut le [CR2]plat préféré[C]\ndu roi Enma et un [CR2]objet qu'il porte souvent[C]...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "うん！　それで[閻魔大王様/えんまだいおうさま]の[CR2][大好物/だいこうぶつ][C]と\n[CR2]よく[身/み]に[着/つ]けているもの[C]が[必要/ひつよう]なんですけど…。",
-    "french": "Oui ! Et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]…",
+    "french": "Oui ! Et pour ça, il nous faut le [CR2]plat préféré[C]\ndu roi Enma et un [CR2]objet qu'il porte souvent[C]...",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "はい　それで[閻魔大王様/えんまだいおうさま]の[CR2][大好物/だいこうぶつ][C]と\n[CR2]よく[身/み]に[着/つ]けているもの[C]が[必要/ひつよう]なんですけど…。",
-    "french": "Oui, et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]…",
+    "french": "Oui, et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C]...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "ああ！　それで[閻魔大王様/えんまだいおうさま]の[CR2][大好物/だいこうぶつ][C]と\n[CR2]よく[身/み]に[着/つ]けているもの[C]が[必要/ひつよう]なんです！",
-    "french": "Ouais ! Et pour ça, il nous faut le [CR2]plat préféré[C] du roi Enma\net un [CR2]objet qu'il porte souvent[C] !",
+    "french": "Ouais ! Et pour ça, il nous faut le [CR2]plat préféré[C]\ndu roi Enma et un [CR2]objet qu'il porte souvent[C] !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[閻魔大王様/えんまだいおうさま]の[大好物/だいこうぶつ]は…　そうだな…\nやはり[CG2][特上/とくじょう]しもふり[特選/とくせん]すき[焼/や]き[C]だろう。",
-    "french": "Le plat préféré du roi Enma… voyons…\nc'est sans doute le [CG2]Sukiyaki deluxe extra[C].",
+    "french": "Le plat préféré du roi Enma... voyons...\nc'est sans doute le [CG2]Sukiyaki deluxe extra[C].",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "いつも　[妖魔界/ようまかい]のたらふく[一番街/いちばんがい]にある\n[CR2]『[和/わ]　[食/く]いしん[房/ぼう]』[C]に[特注/とくちゅう]しているものだ。",
-    "french": "Il le commande toujours spécialement\nau restaurant [CR2]« Chez le Gourmand »[C], sur l'Avenue Festive du monde des Yo-kai.",
+    "french": "Il le commande toujours au restaurant\n[CR2]« Chez le Gourmand »[C], sur l'Avenue Festive.",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "それと…\n[閻魔大王様/えんまだいおうさま]が[CR2]よく[身/み]に[着/つ]けているもの[C]だが…",
-    "french": "Et puis…\nun [CR2]objet que le roi Enma porte souvent[C]…",
+    "french": "Et puis...\nun [CR2]objet que le roi Enma porte souvent[C]...",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "よさそうなものが　これしかないのだ…。\n[大王様/だいおうさま]には…　ヒミツで[頼/たの]む。",
-    "french": "Je n'ai rien trouvé de mieux que ceci…\nPas un mot au grand roi… s'il vous plaît.",
+    "french": "Je n'ai rien trouvé de mieux que ceci...\nPas un mot au grand roi... s'il vous plaît.",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[最高級/さいこうきゅう]のしもふり[肉/にく]が　[口/くち]の[中/なか]で\nトロットロにとけていく　[至高/しこう]の[一品/いっぴん]…！",
-    "french": "La meilleure viande persillée qui fond\ndans la bouche, un plat sublime… !",
+    "french": "La meilleure viande persillée qui fond\ndans la bouche, un plat sublime... !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "こいつが　[閻魔大王様/えんまだいおうさま]の[大好物/だいこうぶつ]…\n[CG2][特上/とくじょう]しもふり[特選/とくせん]すき[焼/や]き[C]だ！",
-    "french": "Voici le plat préféré du roi Enma…\nle [CG2]Sukiyaki deluxe extra[C] !",
+    "french": "Voici le plat préféré du roi Enma...\nle [CG2]Sukiyaki deluxe extra[C] !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[閻魔大王様/えんまだいおうさま]のレプリカを\nちゃんと[動/うご]かすためには…",
-    "french": "Pour faire fonctionner correctement\nla réplique du roi Enma…",
+    "french": "Pour faire fonctionner correctement\nla réplique du roi Enma...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[妖力/ようりょく]を[引/ひ]き[出/だ]すための　[CG2][妖薬/ようやく]フージラレン[C]を１[個/こ]…\n[閻魔大王様/えんまだいおうさま]の　[CR2][大好物/だいこうぶつ][C]を１[品/しな]…",
-    "french": "il faut un [CG2]Yo-lixir de désintoxication[C] pour libérer le pouvoir Yo-kai…\nun [CR2]plat préféré[C] du roi Enma…",
+    "french": "il faut un [CG2]Yo-lixir de désintoxication[C] pour libérer\nle pouvoir Yo-kai... un [CR2]plat préféré[C] du roi Enma...",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "よし…　では[準備/じゅんび]をするとしよう。",
-    "french": "Bien… je vais me préparer.",
+    "french": "Bien... je vais me préparer.",
     "review": "manual",
     "locations": [
       [

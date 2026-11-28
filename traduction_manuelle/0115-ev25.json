@@ -89,7 +89,7 @@
   },
   {
     "source": "あのね　フクロウ[様/さま]…　ずっといそがしいみたいなの。\nだから　またお[薬/くすり]をつくって[届/とど]けてあげたいの。",
-    "french": "Tu sais, Owl… il a l'air tout le temps occupé-nou.\nAlors je voudrais encore lui préparer un remède et le lui apporter-nou.",
+    "french": "Owl a l'air tout le temps occupé-nou.\nJe voudrais encore lui apporter un remède-nou.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "そういえば…　[前/まえ]に[霊剣林/れいけんりん]で[会/あ]ったときも\nフクロウにわたす　[薬草/やくそう]を[集/あつ]めてたっけ。",
-    "french": "D'ailleurs… quand on s'est vus dans la forêt Raphiakko,\ntu ramassais déjà des herbes pour Owl.",
+    "french": "D'ailleurs... quand on s'est vus dans la forêt\nRaphiakko, tu ramassais déjà des herbes pour Owl.",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "でも　この[漢方屋/かんぽうや]さん　ずっとお[休/やす]みみたいなの…。",
-    "french": "Mais cette herboristerie a l'air fermée depuis longtemps-nou…",
+    "french": "Mais cette herboristerie a l'air\nfermée depuis longtemps-nou...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "う～ん　[薬草/やくそう]…。\nそれって　このお[店/みせ][以外/いがい]にはないの？",
-    "french": "Hmm~, une herbe médicinale…\nIl n'y en a pas ailleurs que dans cette boutique ?",
+    "french": "Hmm~, une herbe médicinale...\nIl n'y en a pas ailleurs que dans cette boutique ?",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "なるほど　[薬草/やくそう]か…。\nそれって　このお[店/みせ][以外/いがい]にはないの？",
-    "french": "Je vois, une herbe médicinale…\nIl n'y en a pas ailleurs que dans cette boutique ?",
+    "french": "Je vois, une herbe médicinale...\nIl n'y en a pas ailleurs que dans cette boutique ?",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "えっと　このあたりにしかない[薬草/やくそう]で…\n[CR2][正天寺/しょうてんじ][C]っていうお[寺/てら]に　くわしい[人/ひと]がいるらしいの！",
-    "french": "Euh, c'est une herbe qu'on ne trouve que par ici…\nil y aurait quelqu'un qui s'y connaît au temple appelé [CR2]Temple de la Voie[C]-nou !",
+    "french": "Euh, c'est une herbe d'ici... quelqu'un s'y connaît\nau [CR2]Temple de la Voie[C]-nou !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "えっと…\n[正天寺/しょうてんじ]なら　ここから[CR2][北/きた]のほう[C]だね！",
-    "french": "Euh…\nle Temple de la Voie, c'est [CR2]au nord[C] d'ici !",
+    "french": "Euh...\nle Temple de la Voie, c'est [CR2]au nord[C] d'ici !",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "えっと…　[正天寺/しょうてんじ]…？\nたしか　[CR2][北/きた]のほう[C]にお[寺/てら]があったわね。",
-    "french": "Euh… le Temple de la Voie… ?\nIl me semble qu'il y avait un temple [CR2]au nord[C].",
+    "french": "Euh... le Temple de la Voie... ?\nIl me semble qu'il y avait un temple [CR2]au nord[C].",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "なるほど…　[正天寺/しょうてんじ]か…。\nたしか　[CR2][北/きた]のほう[C]にお[寺/てら]があったね。",
-    "french": "Je vois… le Temple de la Voie…\nIl me semble qu'il y avait un temple [CR2]au nord[C].",
+    "french": "Je vois... le Temple de la Voie...\nIl me semble qu'il y avait un temple [CR2]au nord[C].",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "う～ん…　[正天寺/しょうてんじ]…？\nそういや　[CR2][北/きた]のほう[C]にお[寺/てら]があったな！",
-    "french": "Hmm… le Temple de la Voie… ?\nAh oui, il y avait un temple [CR2]au nord[C] !",
+    "french": "Hmm... le Temple de la Voie... ?\nAh oui, il y avait un temple [CR2]au nord[C] !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "う～ん…　[正天寺/しょうてんじ]…？\nそういえば　[CR2][北/きた]のほう[C]にお[寺/てら]があったな！",
-    "french": "Hmm… le Temple de la Voie… ?\nAh oui, il y avait un temple [CR2]au nord[C] !",
+    "french": "Hmm... le Temple de la Voie... ?\nAh oui, il y avait un temple [CR2]au nord[C] !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[薬草/やくそう]は　ぜんぶで[CR2]３[種類/しゅるい][C]　[必要/ひつよう]なの！\nもってきてもらえたら　すっごく[助/たす]かるの！",
-    "french": "Il me faut [CR2]3 sortes[C] d'herbes en tout-nou !\nSi vous pouvez me les apporter, ça m'aiderait beaucoup-nou !",
+    "french": "Il me faut [CR2]3 sortes[C] d'herbes en tout-nou ! Si vous\npouvez me les apporter, ça m'aiderait beaucoup-nou !",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "そうなの…　あとでもいいから\n[手伝/てつだ]ってもらえたら　うれしいの。",
-    "french": "Ah bon-nou… même plus tard,\nsi vous pouviez m'aider, ça me ferait plaisir-nou.",
+    "french": "Ah bon-nou... même plus tard,\nsi vous pouviez m'aider, ça me ferait plaisir-nou.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "えっと　このあたりにしかないっていう\n[薬草/やくそう]をさがしてて…",
-    "french": "Euh, on cherche une herbe médicinale\nqu'on ne trouve que par ici…",
+    "french": "Euh, on cherche une herbe médicinale\nqu'on ne trouve que par ici...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "あの…　このあたりにしかないっていう\n[薬草/やくそう]をさがしてて…",
-    "french": "Euh… on cherche une herbe médicinale\nqu'on ne trouve que par ici…",
+    "french": "Euh... on cherche une herbe médicinale\nqu'on ne trouve que par ici...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "１つ[飲/の]めば[疲/つか]れをいやし　２つ[飲/の]めば[傷/きず]が[治/なお]り\n３つ[飲/の]めば[病/やまい]をも[遠/とお]ざけると　[言/い]われておる。",
-    "french": "On dit qu'une seule guérit la fatigue, que deux soignent les blessures,\net que trois éloignent même la maladie.",
+    "french": "Une guérit la fatigue, deux soignent les blessures,\net trois éloignent même la maladie.",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "もう１つはたしか…　[CR2]この[寺/てら]の[東/ひがし]にある\n[古/ふる]い[民家/みんか]のあたり[C]にあったかのう。",
-    "french": "L'autre se trouvait, il me semble… [CR2]près des vieilles maisons\nà l'est de ce temple[C].",
+    "french": "L'autre se trouvait, il me semble...\n[CR2]près des vieilles maisons à l'est de ce temple[C].",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[探偵団/たんていだん]のみなさん　[来/き]てくださったんですね。\n[私/わたし]の[修行/しゅぎょう]に　お[付/つ]き[合/あ]いいただけますか？<SEL0001/0/1>",
-    "french": "Les détectives, vous êtes venus.\nVoulez-vous bien m'accompagner dans mon entraînement ?<SEL0001/0/1>",
+    "french": "Les détectives, vous êtes venus. Voulez-vous\nbien m'accompagner dans mon entraînement ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "ありがとうございます。\nでは…　[行/い]きますよ！",
-    "french": "Merci beaucoup.\nAlors… j'y vais !",
+    "french": "Merci beaucoup.\nAlors... j'y vais !",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "そうですか…　[残念/ざんねん]です。\nまた[今度/こんど]　お[願/ねが]いしますね！",
-    "french": "Ah bon… c'est dommage.\nUne prochaine fois, alors !",
+    "french": "Ah bon... c'est dommage.\nUne prochaine fois, alors !",
     "review": "manual",
     "locations": [
       [

@@ -1,7 +1,7 @@
 [
   {
     "source": "よーし！\nなまけず　[鍛錬/たんれん]は[続/つづ]けていたようだな！",
-    "french": "Bien !\nOn dirait que vous ne vous êtes pas relâchés à l'entraînement !",
+    "french": "Bien ! On dirait que vous ne vous\nêtes pas relâchés à l'entraînement !",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "いやいや　オレたちは[隊員/たいいん]じゃないから…。",
-    "french": "Non, non, on n'est pas membres…",
+    "french": "Non, non, on n'est pas membres...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "この[人/ひと]には[何/なに][言/い]っても[無駄/むだ]ニャン…。",
-    "french": "Avec lui, ça ne sert à rien de dire quoi que ce soit, nyan…",
+    "french": "Avec lui,\nça ne sert à rien de dire quoi que ce soit, nyan...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "そうだった！\nあのね　ブリー[隊長/たいちょう]。　[実/じつ]は…",
-    "french": "C'est vrai !\nDis, Coach Antonic. En fait…",
+    "french": "C'est vrai !\nDis, Coach Antonic. En fait...",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "…というわけなんだ。",
-    "french": "… voilà ce qui se passe.",
+    "french": "... voilà ce qui se passe.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "ほぉ…！　こいつぁ\nトンデモない[事態/じたい]に　なってきたぜ…！",
-    "french": "Ooh… ! Voilà une situation\nqui devient incroyable… !",
+    "french": "Ooh... ! Voilà une situation\nqui devient incroyable... !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "まさか　あの『[地獄/じごく]の[釜/かま]』が[開/ひら]くとは…！",
-    "french": "Je n'aurais jamais cru que la « marmite des Enfers » s'ouvrirait… !",
+    "french": "Je n'aurais jamais cru que\nla « marmite des Enfers » s'ouvrirait... !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "ハッハッハ！　[気/き]にするな！\nよーし！　[臨時/りんじ]バスターズ[本部/ほんぶ]の[設営準備/せつえいじゅんび]だ！",
-    "french": "Ha ha ha ! T'en fais pas !\nBien ! On prépare l'installation d'un QG provisoire des Blasters !",
+    "french": "Ha ha ha ! T'en fais pas ! Bien ! On prépare\nl'installation d'un QG provisoire des Blasters !",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[場所/ばしょ]は　[過去/かこ]の[妖魔界/ようまかい]…！\n[釜/かま]ゆで[地獄/じごく]が[現場/げんば]だったな？",
-    "french": "L'endroit, c'est le monde des Yo-kai du passé… !\nC'est à Fou'r-naiz que ça se passe, c'est ça ?",
+    "french": "L'endroit, c'est le monde des Yo-kai du passé... !\nC'est à Fou'r-naiz que ça se passe, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "げえっ！！\nい　[今/いま]からでうぃす？",
-    "french": "Gloups !!\nT… tout de suite, ouiss ?",
+    "french": "Gloups !!\nT... tout de suite, ouiss ?",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "りょ　[了解/りょうかい]でうぃす～！",
-    "french": "R… reçu, ouiss~ !",
+    "french": "R... reçu, ouiss~ !",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "（[相変/あいか]わらず　[人使/ひとづか]いが[荒/あら]いでうぃす～…）",
-    "french": "(Il exploite toujours autant les autres, ouiss~…)",
+    "french": "(Il exploite toujours autant les autres, ouiss~...)",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "え～　だるいんですけど…。",
-    "french": "Oh~, j'ai la flemme…",
+    "french": "Oh~, j'ai la flemme...",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "あぁ！\n[男/おとこ]のロマンの[匂/にお]いがするな…！",
-    "french": "Ouais !\nÇa sent le rêve d'aventure… !",
+    "french": "Ouais !\nÇa sent le rêve d'aventure... !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "ここが…　[臨時/りんじ]バスターズ[本部/ほんぶ]？",
-    "french": "C'est ici… le QG provisoire des Blasters ?",
+    "french": "C'est ici... le QG provisoire des Blasters ?",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "すごい…！",
-    "french": "Incroyable… !",
+    "french": "Incroyable... !",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "いくら[何/なん]でも　[突貫工事/とっかんこうじ]すぎるニャン…！",
-    "french": "C'est quand même construit trop à la va-vite, nyan… !",
+    "french": "C'est quand même construit trop à la va-vite, nyan... !",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "もう…　ヘロヘロでうぃす～…。",
-    "french": "Je suis… complètement lessivé, ouiss~…",
+    "french": "Je suis... complètement lessivé, ouiss~...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[今回/こんかい]のミッションは　いつもの[鬼時間/おにじかん]じゃない。\n[世界/せかい]を[超/こ]えた[妖怪退治/ようかいたいじ]だ！",
-    "french": "Cette mission n'a rien à voir avec l'Heure des Onis habituelle.\nOn va chasser des Yo-kai à travers les mondes !",
+    "french": "Rien à voir avec l'Heure des Oni habituelle.\nOn va chasser des Yo-kai à travers les mondes !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "オレたちの[相手/あいて]は　どの[世界/せかい]に\nどれだけ[潜/ひそ]んでるか　わからんぞ！",
-    "french": "On ne sait pas dans quels mondes nos ennemis se cachent,\nni combien ils sont !",
+    "french": "On ne sait pas dans quels mondes nos\nennemis se cachent, ni combien ils sont !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "なんせ　[今回/こんかい]は[心強/こころづよ]い『ウォッチャー』たちが\n[力/ちから]を[貸/か]してくれるからな！",
-    "french": "Parce que cette fois,\nde redoutables « Watcheurs » vont nous prêter main-forte !",
+    "french": "Parce que cette fois, de redoutables\n« Watcheurs » vont nous prêter main-forte !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "そして　こんなこともあろうかと\nバスターズ[協会/きょうかい]は　[特別/とくべつ]なトビラを[用意/ようい]した！",
-    "french": "Et en prévision de ce genre de situation,\nl'association des Blasters a préparé une porte spéciale !",
+    "french": "Et en prévision de ce genre de situation, l'association\ndes Blasters a préparé une porte spéciale !",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[CR2]バスターズゲート[C]で　『ぷら』っと[世界/せかい]を[超/こ]えて\n『ぷら』っと　パトロールしてこい！",
-    "french": "Avec la [CR2]Porte des Blasters[C], baladez-vous d'un monde à l'autre\net partez patrouiller en vous baladant !",
+    "french": "Avec la [CR2]Porte des Blasters[C], baladez-vous d'un monde\nà l'autre et partez patrouiller en vous baladant !",
     "review": "manual",
     "locations": [
       [

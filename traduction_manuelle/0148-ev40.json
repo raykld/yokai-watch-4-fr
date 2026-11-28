@@ -34,7 +34,7 @@
   },
   {
     "source": "っつーわけで　どれでもチャーシュー１[枚/まい]サービスだ！\n[幸/しあわ]せモリモリ　おすそ[分/わ]け[一丁/いっちょう]！",
-    "french": "Alors, une tranche de chashu offerte sur tous les plats !\nUne portion de bonheur à partager, une !",
+    "french": "Alors, une tranche de chashu offerte sur tous\nles plats ! Une portion de bonheur à partager, une !",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "おうよ！\n[中学/ちゅうがく]の[同級生/どうきゅうせい]でな　オレの[一目/ひとめ]ぼれさ。",
-    "french": "Et comment !\nOn était dans la même classe au collège. Coup de foudre.",
+    "french": "Et comment ! On était dans la même classe au collège.\nCoup de foudre.",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[親父/おやじ]の[仕事/しごと]で[転校/てんこう]が[決/き]まって　[手紙/てがみ]を[書/か]いたんだよ。\nでも　[渡/わた]すかどうか　ずーっと[迷/まよ]っててなぁ。",
-    "french": "Mon père a été muté, j'allais changer d'école, alors je lui ai écrit une lettre.\nMais j'ai hésité longtemps à la lui donner.",
+    "french": "Mon père était muté, je changeais d'école,\nalors j'ai écrit une lettre, sans oser la donner.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "それで…　そのお[手紙/てがみ]は[渡/わた]せたんですか？",
-    "french": "Et… vous avez pu\nlui remettre cette lettre ?",
+    "french": "Et... vous avez pu\nlui remettre cette lettre ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "そういや　そこの…\nあんときの[兄/にい]ちゃんに　ちょっと[似/に]てるな。",
-    "french": "D'ailleurs, toi…\ntu lui ressembles un peu, à ce garçon.",
+    "french": "D'ailleurs, toi...\ntu lui ressembles un peu, à ce garçon.",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[店主/てんしゅ]さん　よかったね。\nあの[手紙/てがみ]のおかげで…　まさか[結婚/けっこん]しちゃうなんて！",
-    "french": "Tant mieux pour le patron.\nGrâce à cette lettre… il s'est même marié !",
+    "french": "Tant mieux pour le patron.\nGrâce à cette lettre... il s'est même marié !",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "でもさ　[寸胴丸/ずんどうまる]。",
-    "french": "Mais tu sais,\nMarmitor…",
+    "french": "Mais tu sais,\nMarmitor...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "<NAME_AKINORI_8>…っ！",
-    "french": "<NAME_AKINORI_8>… !",
+    "french": "<NAME_AKINORI_8>... !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "…アヤメちゃんに　イイトコ[見/み]せたかっただけか。",
-    "french": "… Il voulait juste se faire\nmousser devant Iris.",
+    "french": "... Il voulait juste se faire\nmousser devant Iris.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "ふう！　ラーメンもおいしかったし\nみーんな[幸/しあわ]せモリモリで　[怪奇案件/かいきあんけん]は[解決/かいけつ]ね！",
-    "french": "Ouf ! Les ramen étaient délicieux,\ntout le monde déborde de bonheur, et l'affaire est résolue !",
+    "french": "Ouf ! Les ramen étaient délicieux, tout le monde\ndéborde de bonheur, et l'affaire est résolue !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "うーん……　ねむいなぁ…。",
-    "french": "Hmmm… J'ai sommeil…",
+    "french": "Hmmm... J'ai sommeil...",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "…[信/しん]じてもらえないかもしれないけど\nわたしの[話/はなし]　[聞/き]いてくれる？",
-    "french": "… Vous ne me croirez peut-être pas,\nmais vous voulez bien écouter mon histoire ?",
+    "french": "... Vous ne me croirez peut-être pas,\nmais vous voulez bien écouter mon histoire ?",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "えっと…　[CR2][夕方/ゆうがた][C]くらいだったかな。\nおけいこの[帰/かえ]りに　[香住台/かすみだい]をひとりで[歩/ある]いてたの…。",
-    "french": "Euh… C'était vers [CR2]le soir[C], je crois.\nJe rentrais de mon cours, seule, par le Sentier d'Encens…",
+    "french": "Euh... C'était vers [CR2]le soir[C], je crois. Je rentrais\nde mon cours, seule, par le Sentier d'Encens...",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "ちょっと[帰/かえ]りが[遅/おそ]くなっちゃって\n[急/いそ]いで　おうちのほうに[向/む]かってたら…",
-    "french": "J'étais un peu en retard,\nalors je me dépêchais de rentrer…",
+    "french": "J'étais un peu en retard,\nalors je me dépêchais de rentrer...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "お[鍋/なべ]に　[手/て]とか[足/あし]みたいなのが[生/は]えてて\nウワア～ッて　わたしにぶつかってきて…。",
-    "french": "Une marmite avec des sortes de bras et de jambes,\nqui m'a foncé dessus en criant « Waaah ! »…",
+    "french": "Une marmite avec des sortes de bras et de jambes,\nqui m'a foncé dessus en criant « Waaah ! »...",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "あれからずっと　[怖/こわ]くて[怖/こわ]くて…\nあんまり　ねむれなくなっちゃって…。",
-    "french": "Depuis, j'ai tellement peur…\nque je n'arrive presque plus à dormir…",
+    "french": "Depuis, j'ai tellement peur...\nque je n'arrive presque plus à dormir...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "はあ……　[今日/きょう]もねむいなぁ…。",
-    "french": "Haa… J'ai encore sommeil aujourd'hui…",
+    "french": "Haa... J'ai encore sommeil aujourd'hui...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "はい　マナミは[私/わたし]ですけど…\nどうかしましたか？",
-    "french": "Oui, Maud, c'est moi…\nIl y a un problème ?",
+    "french": "Oui, Maud, c'est moi...\nIl y a un problème ?",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "えっと…　ちょっと[前/まえ]に　[CR2][香住台/かすみだい][C]を\nひとりで　[歩/ある]いてたときのことなんですけど…。",
-    "french": "Euh… C'était il y a quelque temps,\nje marchais seule au [CR2]Sentier d'Encens[C]…",
+    "french": "Euh... C'était il y a quelque temps,\nje marchais seule au [CR2]Sentier d'Encens[C]...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[突然/とつぜん]　[目/め]の[前/まえ]に　お[鍋/なべ]に[足/あし]がついた[人/ひと]が[現/あらわ]れて\nものすごい[勢/いきお]いで　[私/わたし]の[方/ほう]に[向/む]かってきたんです。",
-    "french": "Tout à coup, un être fait d'une marmite avec des jambes est apparu devant moi,\net il a foncé vers moi à toute vitesse.",
+    "french": "Soudain, une marmite sur pattes est apparue\net a foncé vers moi à toute vitesse.",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[私/わたし]　[怖/こわ]くて　その[場/ば]に[座/すわ]り[込/こ]んじゃったんですけど…\nその[人/ひと]　ジ～ッって[私/わたし]の[顔/かお]を[見/み]てきて…",
-    "french": "J'ai eu tellement peur que je me suis effondrée par terre…\nmais il s'est mis à me fixer le visage…",
+    "french": "J'ai eu tellement peur que je me suis effondrée\npar terre... mais il s'est mis à me fixer le visage...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "しばらくしたら\nポシュンッて[消/き]えちゃったんです…。",
-    "french": "Au bout d'un moment,\nil a disparu d'un coup, pouf…",
+    "french": "Au bout d'un moment,\nil a disparu d'un coup, pouf...",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[何/なに]もされなかったけど　すっごくブキミな[見/み]た[目/め]で…\nあれから　[香住台/かすみだい]に[行/い]くのが[怖/こわ]くて…。",
-    "french": "Il ne m'a rien fait, mais il avait une allure si sinistre…\nDepuis, j'ai peur d'aller au Sentier d'Encens…",
+    "french": "Il ne m'a rien fait, mais il avait une allure si sinistre...\nDepuis, j'ai peur d'aller au Sentier d'Encens...",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "はあ…　ジンタくんみたいにカワイイ[見/み]た[目/め]だったら\nぜんぜん[大丈夫/だいじょうぶ]だったんだけどな。",
-    "french": "Haa… S'il avait été aussi mignon que Morgan'ique,\nça ne m'aurait pas dérangée du tout.",
+    "french": "Haa... S'il avait été aussi mignon que Morgan'ique,\nça ne m'aurait pas dérangée du tout.",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[最近/さいきん]よく『[鍋人間/なべにんげん]』が[出/で]たってウワサが[流/なが]れてて…\nとくに　[CR2][夕方/ゆうがた][C]に[現/あらわ]れるって[言/い]われてるみたいです。",
-    "french": "La rumeur dit qu'on voit souvent l'« homme-marmite » ces temps-ci…\nsurtout le [CR2]soir[C], paraît-il.",
+    "french": "La rumeur dit qu'on voit souvent l'« homme-marmite »\nces temps-ci... surtout le [CR2]soir[C], paraît-il.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "はあ…　まいったな…。",
-    "french": "Haa… Quelle galère…",
+    "french": "Haa... Quelle galère...",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "あの～　[何/なに]か[悩/なや]んでるみたいだったけど\nどうしたんですか？",
-    "french": "Euh… Vous aviez l'air soucieux.\nQu'est-ce qui vous arrive ?",
+    "french": "Euh... Vous aviez l'air soucieux.\nQu'est-ce qui vous arrive ?",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "お[客/きゃく]さんに[心配/しんぱい]かけちまうとは[情/なさ]けねぇな…。",
-    "french": "Inquiéter mes clients, quelle honte…",
+    "french": "Inquiéter mes clients, quelle honte...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "[実/じつ]は…　ずっと[昔/むかし]に[書/か]いた[手紙/てがみ]を[見/み]つけてよ。\nオレが[中学生/ちゅうがくせい]のときだったな。",
-    "french": "En fait… J'ai retrouvé une lettre\nque j'ai écrite il y a très longtemps. J'étais au collège.",
+    "french": "En fait... J'ai retrouvé une lettre\nque j'ai écrite il y a très longtemps. J'étais au collège.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "へへ…　[柄/がら]にもないんだが\nそのとき　[好/す]きだった[女/おんな]の[子/こ]に[書/か]いた[手紙/てがみ]でな。",
-    "french": "Hé hé… Ça ne me ressemble pas, mais\nc'était une lettre pour une fille que j'aimais.",
+    "french": "Hé hé... Ça ne me ressemble pas, mais\nc'était une lettre pour une fille que j'aimais.",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "でも　[結局/けっきょく]…\n[勇気/ゆうき]が[出/で]なくて　[手紙/てがみ]は[渡/わた]せなかったんだ。",
-    "french": "Mais finalement…\nje n'ai pas eu le courage de la lui donner.",
+    "french": "Mais finalement...\nje n'ai pas eu le courage de la lui donner.",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "…[給食/きゅうしょく]の[時間/じかん]にさ　その[子/こ]が[食/た]べてるときの\n[本当/ほんとう]に[幸/しあわ]せそうな[笑顔/えがお]が　かわいくってな。",
-    "french": "… À la cantine, quand elle mangeait,\nson sourire si heureux était tellement mignon.",
+    "french": "... À la cantine, quand elle mangeait,\nson sourire si heureux était tellement mignon.",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "その[子/こ]…　よく[家/いえ]のパン[屋/や]を[手伝/てつだ]ってたから\nこっそり[店/みせ]をのぞいたりしたもんだ。",
-    "french": "Cette fille… aidait souvent à la boulangerie familiale,\nalors j'allais jeter un œil en douce dans la boutique.",
+    "french": "Cette fille... aidait souvent à la boulangerie familiale,\nalors j'allais jeter un œil en douce dans la boutique.",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "なんて[言/い]ったっけな…\n[CR2]アッカンベーカリー[C]って[名前/なまえ]だったと[思/おも]うんだけど。",
-    "french": "Comment elle s'appelait, déjà…\nJe crois que c'était la [CR2]Boulangerie La Malice[C].",
+    "french": "Comment elle s'appelait, déjà...\nJe crois que c'était la [CR2]Boulangerie La Malice[C].",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "アッカンベーカリー…。",
-    "french": "La Boulangerie La Malice…",
+    "french": "La Boulangerie La Malice...",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "っと　いけねぇ！　[長話/ながばなし]になっちまったな。\n[聞/き]いてくれてありがとよ！",
-    "french": "Oups, ça va pas, ça ! Je me suis lancé dans un long discours.\nMerci de m'avoir écouté !",
+    "french": "Oups, ça va pas, ça ! Je me suis lancé dans\nun long discours. Merci de m'avoir écouté !",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "すみません…\nこの[写真/しゃしん]の[子/こ]を[探/さが]してるんですけど…。",
-    "french": "Excusez-moi…\nNous cherchons la fille de cette photo…",
+    "french": "Excusez-moi...\nNous cherchons la fille de cette photo...",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "[今日/きょう]はもう[遅/おそ]いから　[家/いえ]に[帰/かえ]っちゃってて…\nまた[明日/あした]　[早/はや]い[時間/じかん]に[来/き]てみてね！",
-    "french": "Il est tard, elle est déjà rentrée à la maison…\nRepassez demain, de bonne heure !",
+    "french": "Il est tard, elle est déjà rentrée à la maison...\nRepassez demain, de bonne heure !",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "いま　お[店/みせ]にかざる[花/はな]を[取/と]りにいってもらってて…\nたぶん[近所/きんじょ]のお[花屋/はなや]さんにいるわよ。",
-    "french": "Je l'ai envoyée chercher des fleurs pour décorer la boutique…\nElle doit être chez le fleuriste du quartier.",
+    "french": "Je l'ai envoyée chercher des fleurs pour la boutique...\nElle doit être chez le fleuriste du quartier.",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "[実/じつ]は…　[私/わたし]も　[最近/さいきん]だれかに\nジッと[見/み]られてる[気/き]がして…。",
-    "french": "En fait… moi aussi, ces derniers temps,\nj'ai l'impression que quelqu'un me fixe…",
+    "french": "En fait... moi aussi, ces derniers temps,\nj'ai l'impression que quelqu'un me fixe...",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "ちょっと[不安/ふあん]はあるけど…\nみんなもいるし　[大丈夫/だいじょうぶ]だよ♪",
-    "french": "J'ai un peu peur, mais…\nvous êtes tous là, alors ça va aller ♪",
+    "french": "J'ai un peu peur, mais...\nvous êtes tous là, alors ça va aller ♪",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "[CR]アッカンベーカリー[C]って…\nそんなお[店/みせ]　あったよね？",
-    "french": "La [CR]Boulangerie La Malice[C]…\nil y a une boutique comme ça, non ?",
+    "french": "La [CR]Boulangerie La Malice[C]...\nil y a une boutique comme ça, non ?",
     "review": "manual",
     "locations": [
       [

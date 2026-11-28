@@ -1,7 +1,7 @@
 [
   {
     "source": "ふう～　あとどれくらいあるのかな～。",
-    "french": "Pfiou… Il en reste encore beaucoup ?",
+    "french": "Pfiou... Il en reste encore beaucoup ?",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "だいぶ　[奥/おく]まで[進/すす]んできたよね…。",
-    "french": "On est déjà allés drôlement loin…",
+    "french": "On est déjà allés drôlement loin...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "[全然/ぜんぜん][見/み]かけないけど　ホントに[白虎/びゃっこ]がいるの～？\nもしかして　[留守/るす]だったりして。",
-    "french": "On ne le voit nulle part… Il y a vraiment un Byakko ici ?\nIl n'est peut-être pas chez lui.",
+    "french": "On ne le voit nulle part... Il y a vraiment\nun Byakko ici ? Il n'est peut-être pas chez lui.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "だ～いじょうぶですよ　<NAME_NATSUME_8>さん！\nここまで[来/き]ても　[虎/とら]のうなり[声/こえ]ひとつ　[聞/き]こえな…",
-    "french": "Mais non, tout va bien, <NAME_NATSUME_8> !\nOn est arrivés jusqu'ici sans entendre le moindre grognement de tig…",
+    "french": "Mais non, tout va bien, <NAME_NATSUME_8> !\nOn n'a pas entendu le moindre grognement de tig...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "グルルルルル…。",
-    "french": "Grrrrrrr…",
+    "french": "Grrrrrrr...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "まずい…！　[隠/かく]れよう！",
-    "french": "Oh non… ! Cachons-nous !",
+    "french": "Oh non... ! Cachons-nous !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "な　なんだ！？　[白虎/びゃっこ]か！？",
-    "french": "Qu… Quoi ?! C'est Byakko ?!",
+    "french": "Qu... Quoi ?! C'est Byakko ?!",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[白/しろ]い[虎/とら]…　あれが　[白虎/びゃっこ]か…。",
-    "french": "Un tigre blanc… C'est donc ça, Byakko…",
+    "french": "Un tigre blanc... C'est donc ça, Byakko...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "ミッチーさん　[大丈夫/だいじょうぶ]かな…？",
-    "french": "Est-ce que Typ va bien… ?",
+    "french": "Est-ce que Typ va bien... ?",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "あのスピード…\nたしかに[見/み]つかったら　[一瞬/いっしゅん]でやられちゃうね。",
-    "french": "Cette vitesse…\nC'est vrai que s'il nous repère, on est fichus en un instant.",
+    "french": "Cette vitesse... C'est vrai que s'il nous repère,\non est fichus en un instant.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "うん…　あんな[牙/きば]でかまれたら　あの[世/よ][行/い]きね…。",
-    "french": "Oui… Si on se fait mordre par ces crocs, direct dans l'au-delà…",
+    "french": "Oui... Si on se fait mordre par ces crocs,\ndirect dans l'au-delà...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "まあ　この[妖魔界/ようまかい]なんて\nあの[世/よ]みたいなもんだけどな…。",
-    "french": "Remarque, le monde des Yo-kai,\nc'est un peu l'au-delà…",
+    "french": "Remarque, le monde des Yo-kai,\nc'est un peu l'au-delà...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "ふう…　できるだけ[見/み]つからないように\n[岩/いわ]にかくれて　[先/さき]へ[進/すす]みましょう…！",
-    "french": "Ouf… Avançons en nous cachant derrière les rochers,\npour nous faire repérer le moins possible… !",
+    "french": "Ouf... Avançons en nous cachant derrière les rochers,\npour nous faire repérer le moins possible... !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "おい　<NAME_TOUMA_888>！\nどうしたん…",
-    "french": "Hé, <NAME_TOUMA_888> !\nQu'est-ce qui t'arr…",
+    "french": "Hé, <NAME_TOUMA_888> !\nQu'est-ce qui t'arr...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "シーッ！　<NAME_AKINORI_8>　[静/しず]かに…！",
-    "french": "Chut ! <NAME_AKINORI_8>, pas de bruit… !",
+    "french": "Chut ! <NAME_AKINORI_8>, pas de bruit... !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "あそこに…　[白虎/びゃっこ]がいる。",
-    "french": "Là-bas… il y a Byakko.",
+    "french": "Là-bas... il y a Byakko.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "ど　どうしよっか…？",
-    "french": "Qu… Qu'est-ce qu'on fait… ?",
+    "french": "Qu... Qu'est-ce qu'on fait... ?",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "あのさ…",
-    "french": "Dites…",
+    "french": "Dites...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "あそこの[岩/いわ]にかくれたら…\nなんとか　[進/すす]めないかな…？",
-    "french": "Si on se cache derrière ces rochers…\non pourrait peut-être avancer… ?",
+    "french": "Si on se cache derrière ces rochers...\non pourrait peut-être avancer... ?",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "[白虎/びゃっこ]が　[水/みず]を[飲/の]んでる[間/あいだ]なら\nいけるかもしれない…！",
-    "french": "Pendant que Byakko boit de l'eau,\nça pourrait marcher… !",
+    "french": "Pendant que Byakko boit de l'eau,\nça pourrait marcher... !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "ええっ！？\nホ　ホントに[大丈夫/だいじょうぶ]かな…。",
-    "french": "Quoi ?!\nT… Tu es sûr que ça va aller…",
+    "french": "Quoi ?!\nT... Tu es sûr que ça va aller...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "さあ　[先/さき]に[進/すす]もう…！",
-    "french": "Allez, avançons… !",
+    "french": "Allez, avançons... !",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[岩/いわ]に[刺/さ]さった　[大/おお]きな[槍/やり]…。\nこれが　『ビャッコ[大霊槍/だいれいそう]』か…！",
-    "french": "Une grande lance plantée dans un rocher…\nC'est donc ça, la « Lame raphia »… !",
+    "french": "Une grande lance plantée dans un rocher...\nC'est donc ça, la « Lame raphia »... !",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "ふう…\nここまで[来/く]るのも　ひと[苦労/くろう]だったな…。",
-    "french": "Ouf…\nOn en a bavé pour arriver jusqu'ici…",
+    "french": "Ouf...\nOn en a bavé pour arriver jusqu'ici...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "これで　ついに[妖聖剣/ようせいけん]が[全部/ぜんぶ]そろう……！",
-    "french": "Avec ça, on aura enfin toutes les épées sacrées……!",
+    "french": "Avec ça, on aura enfin toutes les épées sacrées...!",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "な　なんだ……！？",
-    "french": "Qu… Qu'est-ce que… ?!",
+    "french": "Qu... Qu'est-ce que... ?!",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "へえ…　[人間/にんげん]と[妖怪/ようかい]に　[鬼族/おにぞく]の[兄/にい]ちゃんまでいるのか。\nずいぶん[変/か]わった[組/く]み[合/あ]わせだなぁ！",
-    "french": "Tiens… Des humains, des Yo-kai, et même un gars du clan des onis.\nDrôle d'équipe !",
+    "french": "Tiens... Des humains, des Yo-kai,\net même un gars du clan des onis. Drôle d'équipe !",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "お[嬢/じょう]ちゃんには　[悪/わる]いけど…\nこいつは「ハイどうぞ」とは[渡/わた]せないな！",
-    "french": "Désolé, ma petite…\nmais je ne vais pas te la donner comme ça !",
+    "french": "Désolé, ma petite...\nmais je ne vais pas te la donner comme ça !",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "この[剣武魔神/けんぶまじん]・[白虎/びゃっこ]より　[強/つよ]いヤツしか\n『ビャッコ[大霊槍/だいれいそう]』は[使/つか]いこなせないぜ！",
-    "french": "Seul quelqu'un de plus fort que moi, Byakko, le dieu guerrier,\npeut maîtriser la « Lame raphia » !",
+    "french": "Seul quelqu'un de plus fort que moi, Byakko,\nle dieu guerrier, peut maîtriser la « Lame raphia » !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "みんなの[力/ちから]で　[空亡/そらなき]から[世界/せかい]を[守/まも]るんだ…！",
-    "french": "Avec la force de tout le monde, on va protéger le monde de Mavrilyos… !",
+    "french": "Avec la force de tout le monde,\non va protéger le monde de Mavrilyos... !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "へえ　[空亡/そらなき]か…　なるほどね。",
-    "french": "Tiens, Mavrilyos… Je vois.",
+    "french": "Tiens, Mavrilyos... Je vois.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[我/わ]が[同胞/どうほう]　[洞潔/どうけつ]の[死/し]に[報/むく]いるため…\nそして　[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]を　[達成/たっせい]するためにも…",
-    "french": "Pour venger la mort de mon compagnon Yoros…\net pour accomplir le vœu le plus cher de notre clan des onis…",
+    "french": "Pour venger mon compagnon Yoros...\net accomplir le vœu le plus cher des oni...",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "その『ビャッコ[大霊槍/だいれいそう]』　[渡/わた]してもらうぞ…！",
-    "french": "Tu vas me donner cette « Lame raphia »… !",
+    "french": "Tu vas me donner cette « Lame raphia »... !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "は…　[速/はや]すぎて　[全然/ぜんぜん][追/お]いつけないよ！\nなんとかならないの　あれ！？",
-    "french": "Il… Il est trop rapide, on n'arrive pas à le suivre !\nOn ne peut rien faire contre ça ?!",
+    "french": "Il... Il est trop rapide, on n'arrive pas à le suivre !\nOn ne peut rien faire contre ça ?!",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "くっ　ちょこまかと[動/うご]き[回/まわ]って[厄介/やっかい]だな…。",
-    "french": "Ngh, il gigote dans tous les sens, c'est pénible…",
+    "french": "Ngh, il gigote dans tous les sens, c'est pénible...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "でも　この『ビャッコ[大霊槍/だいれいそう]』の[使/つか]い[手/て]としては\nまだまだ…",
-    "french": "Mais comme porteurs de la « Lame raphia »,\nvous êtes encore loin…",
+    "french": "Mais comme porteurs de la « Lame raphia »,\nvous êtes encore loin...",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "[認/みと]められねえな…！！",
-    "french": "… d'être à la hauteur !!",
+    "french": "... d'être à la hauteur !!",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "くっ…！\n[最後/さいご]の[妖聖剣/ようせいけん]は　[目/め]の[前/まえ]なのに…！",
-    "french": "Ngh… !\nLa dernière épée sacrée est juste devant nous…!",
+    "french": "Ngh... !\nLa dernière épée sacrée est juste devant nous...!",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "そんな…　ここまで[来/き]て…！",
-    "french": "Non… Après être arrivés jusqu'ici… !",
+    "french": "Non... Après être arrivés jusqu'ici... !",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "[僕/ぼく]に…　もっと[力/ちから]があれば…！",
-    "french": "Si seulement… j'étais plus fort… !",
+    "french": "Si seulement... j'étais plus fort... !",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "お[願/ねが]いだ　[不動明王/ふどうみょうおう]…\nみんなを[守/まも]れる[力/ちから]を　[僕/ぼく]にかしてくれ！",
-    "french": "Je t'en prie, Fudo Myou…\nprête-moi la force de protéger tout le monde !",
+    "french": "Je t'en prie, Fudo Myou...\nprête-moi la force de protéger tout le monde !",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "まさか　フドウ[雷鳴剣/らいめいけん]が[復活/ふっかつ]したのか…！？",
-    "french": "Ne me dis pas que la Lame foudroyante est revenue à la vie… ?!",
+    "french": "Ne me dis pas que la Lame\nfoudroyante est revenue à la vie... ?!",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "ふあ～～～　よく[寝/ね]たぜ！",
-    "french": "Waaaah… Qu'est-ce que j'ai bien dormi !",
+    "french": "Waaaah... Qu'est-ce que j'ai bien dormi !",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "…………へっ？",
-    "french": "………… Hein ?",
+    "french": "... Hein ?",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "なんか　[不動明王/ふどうみょうおう]が\nちっちゃくなっちゃってるんですけど！？",
-    "french": "Euh… Fudo Myou est devenu\ntout petit, non ?!",
+    "french": "Euh... Fudo Myou est devenu\ntout petit, non ?!",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "[君/きみ]は……？",
-    "french": "Tu es… ?",
+    "french": "Tu es... ?",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "おいおい！\nまさか　お[前/まえ]…　[不動明王/ふどうみょうおう]なのか！？",
-    "french": "Hé ! Ne me dis pas que…\nc'est toi, Fudo Myou ?!",
+    "french": "Hé ! Ne me dis pas que...\nc'est toi, Fudo Myou ?!",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "ん～　まあ[赤/あか]ちゃんではないけど…",
-    "french": "Hmm, c'est pas vraiment un bébé, mais…",
+    "french": "Hmm, c'est pas vraiment un bébé, mais...",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "なんつーか…　[不動明王/ふどうみょうおう]のちっこい[版/ばん]だから\n[不動明王/ふどうみょうおう]ジュニアとか　[不動明王/ふどうみょうおう]ボーイって[感/かん]じだな。",
-    "french": "Comment dire… C'est un Fudo Myou en miniature,\nalors un genre de Fudo Myou junior.",
+    "french": "Comment dire... C'est un Fudo Myou en miniature,\nalors un genre de Fudo Myou junior.",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "そ…　それでいいんだ…。",
-    "french": "C'est… C'est bon pour lui, ça…",
+    "french": "C'est... C'est bon pour lui, ça...",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "ボーイもベイビーも　[変/か]わんねーけど\nあのカタブツの[不動明王/ふどうみょうおう]が　こうなるとはな～！",
-    "french": "Jr ou bébé, c'est pareil, mais je n'aurais jamais cru\nque ce vieux rabat-joie de Fudo Myou finirait comme ça !",
+    "french": "Jr ou bébé, c'est pareil, mais qui aurait cru\nque ce vieux rabat-joie de Fudo Myou finirait ainsi !",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "[無理矢理/むりやり]　フドウ[雷鳴剣/らいめいけん]を[使/つか]おうとしたから\n[不完全/ふかんぜん]な[子/こ]どもの[姿/すがた]になっちゃったのかな～…。",
-    "french": "Comme il a voulu utiliser la Lame foudroyante de force,\nil a peut-être pris une forme d'enfant incomplète…",
+    "french": "Il a forcé l'usage de la Lame foudroyante,\nd'où peut-être cette forme d'enfant incomplète...",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "そういうものなのかな…？",
-    "french": "C'est comme ça que ça marche… ?",
+    "french": "C'est comme ça que ça marche... ?",
     "review": "manual",
     "locations": [
       [
@@ -1002,7 +1002,7 @@
   },
   {
     "source": "でも　フドウ[雷鳴剣/らいめいけん]の[石化/せきか]は[解/と]けたみたいだ。",
-    "french": "En tout cas, la pétrification de la Lame foudroyante semble levée.",
+    "french": "En tout cas,\nla pétrification de la Lame foudroyante semble levée.",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "なんだとー！！\nお[前/まえ]　いつも[玄武/げんぶ]にゲンコツ[食/く]らってたくせにー！",
-    "french": "Quoi ?!\nToi qui te prenais toujours des coups de poing de Genbu !",
+    "french": "Quoi ?! Toi qui te prenais toujours\ndes coups de poing de Genbu !",
     "review": "manual",
     "locations": [
       [

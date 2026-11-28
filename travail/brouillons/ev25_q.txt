@@ -2,57 +2,57 @@
 # 出逢頭大橋 = Pont de Réunion
 
 @ev25_6600
-0 Le Pont de Réunion…\nC'est ici que tu voulais venir pour finir ?
-2 Tu te souviens ? C'est sur ce pont\nqu'on s'est rencontrés pour la première fois…
+0 Le Pont de Réunion...\nC'est ici que tu voulais venir pour finir ?
+2 Tu te souviens ? C'est sur ce pont\nqu'on s'est rencontrés pour la première fois...
 3 Ah, c'est vrai ! D'ailleurs,\nc'est aussi ici qu'on a rencontré les détectives.
-4 … C'est vrai. Aujourd'hui, c'est un souvenir plein de nostalgie.
-5 Quand j'y pense, il s'en est passé, des choses, depuis…
-6 … Et il s'en passera sûrement encore plein\navant qu'on devienne adultes.
+4 ... C'est vrai. Aujourd'hui, c'est un souvenir plein de nostalgie.
+5 Quand j'y pense, il s'en est passé, des choses, depuis...
+6 ... Et il s'en passera sûrement encore plein\navant qu'on devienne adultes.
 7 Ne t'en fais pas. Une fois adulte,\ntu t'en sors plutôt bien.
 8 Ah ! Daniel, tu connais mon avenir ?!\nDis, comment je suis, dans le futur ?!
-9 Hmph… ça, il faut que tu le découvres par toi-même.
+9 Hmph... ça, il faut que tu le découvres par toi-même.
 10 Pff, c'est quoi, ça~.\nLe grand roi a des secrets~.
 11 Malheureusement, je ne suis plus le grand roi.
 12 Dis, Daniel. Dans le futur,\nnotre relation n'a pas changé ?
-13 …… ? Qu'est-ce que tu veux dire ?
-14 Moi, je m'amuse beaucoup en ce moment ! Il y a tous les détectives,\net on a pu de nouveau jouer tous les trois…
-15 … Mais un jour, ça aussi, ça va changer.\nÇa ne durera pas éternellement…
-16 Quand j'y pense, ça me rend un peu triste…
-18 (… C'est vrai, le temps change toute chose.\nMême maintenant que je suis un Yo-kai, je le ressens… Mais…)
+13 ...... ? Qu'est-ce que tu veux dire ?
+14 Moi, je m'amuse beaucoup en ce moment ! Il y a tous les détectives,\net on a pu de nouveau jouer tous les trois...
+15 ... Mais un jour, ça aussi, ça va changer.\nÇa ne durera pas éternellement...
+16 Quand j'y pense, ça me rend un peu triste...
+18 (... C'est vrai, le temps change toute chose.\nMême maintenant que je suis un Yo-kai, je le ressens... Mais...)
 19 Qu'est-ce que tu racontes, Colette~ !
-20 Bien sûr que plein de choses vont changer,\nmais notre relation, elle, ne changera pas ! Et puis…
+20 Bien sûr que plein de choses vont changer,\nmais notre relation, elle, ne changera pas ! Et puis...
 21 Tout est une question d'état d'esprit ! Si on le veut,\non continuera sûrement à passer de bons moments !
-22 … Oui ! Tu as raison !
+22 ... Oui ! Tu as raison !
 23 Hein, Daniel ! J'ai raison, pas vrai ?!
-24 Franchement, toi…
-25 Oui… notre avenir\nn'a rien d'inquiétant !
-26 (Hein ?! C'était quoi… à l'instant… ?!)
+24 Franchement, toi...
+25 Oui... notre avenir\nn'a rien d'inquiétant !
+26 (Hein ?! C'était quoi... à l'instant... ?!)
 27 Et puis, Colette, tu n'as aucune raison d'être aussi inquiète.
 29 Il y a <NAME_SHIN_8888>.\nIl ne te laissera jamais être inquiète.
 30 Pas vrai, <NAME_SHIN_8888> ?
-31 … Ouais ! Colette, c'est moi qui la protégerai !
-32 O… oui…
+31 ... Ouais ! Colette, c'est moi qui la protégerai !
+32 O... oui...
 33 (Vous deux, tout ira bien.)
-34 (<NAME_SHIN_8888>… moi, je le sais.\nTu n'abandonneras jamais les paroles que tu viens de dire.)
+34 (<NAME_SHIN_8888>... moi, je le sais.\nTu n'abandonneras jamais les paroles que tu viens de dire.)
 35 Daniel, viens nous voir de temps en temps aussi !
 36 Oui, je passerai quand j'aurai le temps.
-37 … Mais on ne pourra pas se voir si souvent, hein ?\nTu as l'air très occupé…
+37 ... Mais on ne pourra pas se voir si souvent, hein ?\nTu as l'air très occupé...
 38 Ah ! Dans ce cas, on n'a qu'à t'appeler avec la Yo-kai Watch !\nHein ? Bonne idée, non ?
-39 (<NAME_SHIN_8888>… Colette…\nje compte sur vous, à l'avenir aussi.)
+39 (<NAME_SHIN_8888>... Colette...\nje compte sur vous, à l'avenir aussi.)
 
 @ev25_6605
 0 Avec mon pouvoir, je peux vous téléporter en un instant.\nJe vous emmène où vous voulez.
 
 @ev25_6610
-0 <NAME_SHIN_8888>, tu n'es pas encore prêt…\nSi on ne se dépêche pas, il va faire nuit~.
+0 <NAME_SHIN_8888>, tu n'es pas encore prêt...\nSi on ne se dépêche pas, il va faire nuit~.
 1 Tu es prêt ? On peut partir ?<SEL0001/0/1>
 2 Oui, c'est bon !\nOn part tout de suite !
 3 D'ailleurs, on y va juste tous les trois ?
 4 Oui ! <NAME_SHIN_8888>, Daniel et moi, tous les trois !\nÇa fait longtemps qu'on n'a pas fait ça, non ?
 5 C'est vrai ! J'ai hâte !
-6 … Mais où est-ce qu'on va ?\nColette, il y a un endroit où tu voudrais aller ?
+6 ... Mais où est-ce qu'on va ?\nColette, il y a un endroit où tu voudrais aller ?
 7 Hmm~, alors emmène-moi\nà un endroit que tu recommandes, <NAME_SHIN_8888> !
-8 Voyons~, alors…<TALK_SEL5700>
+8 Voyons~, alors...<TALK_SEL5700>
 9 Ah, attendez !\nJ'ai peut-être oublié quelque chose.
 10 Oh~, fais un peu attention~. Je t'attends ici,\nviens me parler quand tu seras prêt !
 11 Allons à la grande école primaire\ndans le monde de <NAME_KETA_8888> !

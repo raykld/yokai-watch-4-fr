@@ -1,7 +1,7 @@
 [
   {
     "source": "まったくもー…\nミッチー　[気/き]が[晴/は]れた？",
-    "french": "Franchement…\nTyp, tu te sens mieux ?",
+    "french": "Franchement...\nTyp, tu te sens mieux ?",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "すみません…\n[私/わたし]としたことが　ついつい[暴走/ぼうそう]してしまい…！",
-    "french": "Désolé…\nMoi qui suis si raisonnable, je me suis laissé emporter… !",
+    "french": "Désolé... Moi qui suis si raisonnable,\nje me suis laissé emporter... !",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "[主催者/しゅさいしゃ]とはりきっていながら　こんなことになって…\n[私/わたし]こそが　[大会/たいかい]を[盛/も]りあげないといけないのに！",
-    "french": "Moi qui jouais les organisateurs pleins d'entrain, voilà le résultat…\nC'est moi qui devrais mettre de l'ambiance dans ce tournoi !",
+    "french": "Moi qui jouais l'organisateur plein d'entrain...\nC'est moi qui devrais mettre l'ambiance !",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "バトルして　[仲良/なかよ]くなって…\nそれでみんな　ともだちになれたばい！",
-    "french": "On s'est battus, on a sympathisé…\net on est tous devenus amis !",
+    "french": "On s'est battus, on a sympathisé...\net on est tous devenus amis !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "ありがとう…　ジャー[坊/ぼう]くん…。",
-    "french": "Merci… Serpentin…",
+    "french": "Merci... Serpentin...",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "…そうだな　[私/わたし]が\nクヨクヨしていては　[始/はじ]まらないな！",
-    "french": "… C'est vrai, si je me morfonds,\nça ne mènera à rien !",
+    "french": "... C'est vrai, si je me morfonds,\nça ne mènera à rien !",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "やれやれ…。",
-    "french": "Pfff…",
+    "french": "Pfff...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "みなさん　ご[迷惑/めいわく]をおかけいたしました！\nそれでは　あらためまして…。",
-    "french": "Tout le monde, désolé pour le dérangement !\nEt maintenant, reprenons…",
+    "french": "Tout le monde, désolé pour le dérangement !\nEt maintenant, reprenons...",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "あなた[方/がた]が　ヘビ[妖怪業界/ようかいぎょうかい]のナンバーワンです！\nおめでとうございます！",
-    "french": "Vous êtes les numéros un du monde des Yo-kai serpents !\nFélicitations !",
+    "french": "Vous êtes les numéros un du monde\ndes Yo-kai serpents ! Félicitations !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "[僕/ぼく]たちも　ヘビ[妖怪業界/ようかいぎょうかい]のナンバーワン…。",
-    "french": "Nous aussi, numéros un du monde des Yo-kai serpents…",
+    "french": "Nous aussi,\nnuméros un du monde des Yo-kai serpents...",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "では！　つづきまして\n[優勝者/ゆうしょうしゃ]インタビューを　[行/おこな]いたいと[思/おも]いますが…。",
-    "french": "Bien ! Nous allons maintenant\npasser à l'interview des vainqueurs…",
+    "french": "Bien ! Nous allons maintenant\npasser à l'interview des vainqueurs...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "じゃあ…　この[場/ば]を[借/か]りて\nオームタのこと　[紹介/しょうかい]してもよか…？",
-    "french": "Alors… je peux en profiter\npour vous présenter Ômuta… ?",
+    "french": "Alors... je peux en profiter\npour vous présenter Ômuta... ?",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "オームタは　[歴史/れきし]ある[炭鉱/たんこう]の[町/まち]！\n[炭鉱/たんこう]や[港/みなと]が　[世界遺産/せかいいさん]になっとると！",
-    "french": "Ômuta est une ville minière pleine d'histoire !\nSes mines et son port sont classés au patrimoine mondial !",
+    "french": "Ômuta est une ville minière pleine d'histoire !\nSes mines et son port sont au patrimoine mondial !",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "もうひとつのシンボルは　[大蛇山/だいじゃやま]まつり！\n[大/おお]きな[山車/だし]の[走/はし]る　[迫力満点/はくりょくまんてん]のお[祭/まつ]りばい！",
-    "french": "Son autre symbole, c'est le festival du Daijayama !\nUne fête impressionnante où roulent d'immenses chars !",
+    "french": "Son autre symbole : le festival du Daijayama !\nUne fête où roulent d'immenses chars !",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "えへへ\nそう[言/い]ってもらえると　テレるばい…！",
-    "french": "Hé hé…\nQuand on me dit ça, je suis tout gêné… !",
+    "french": "Hé hé...\nQuand on me dit ça, je suis tout gêné... !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "それではみなさん　さようなら！\nおうちに[帰/かえ]るまでが『[Ｈ/ヘビ]－[１/ワン]グランプリ』ですよ！",
-    "french": "Au revoir, tout le monde !\nLe « Grand Prix S-1 » dure jusqu'à votre retour à la maison !",
+    "french": "Au revoir, tout le monde ! Le « Grand Prix\nS-1 » dure jusqu'à votre retour à la maison !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ぼくは　ジャー[坊/ぼう]！\nオームタっていう[所/ところ]から[来/き]た　[大蛇/だいじゃ]の[化身/けしん]ばい！",
-    "french": "Je suis Serpentin !\nL'incarnation d'un grand serpent, venu d'un endroit appelé Ômuta !",
+    "french": "Je suis Serpentin ! L'incarnation d'un grand serpent,\nvenu d'un endroit appelé Ômuta !",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "でもそれで　ちょっと[困/こま]ったことがあるったい…。\nよかったら　[相談/そうだん]に[乗/の]ってくれんね？",
-    "french": "Mais il y a un petit problème…\nTu veux bien m'aider, si ça ne te dérange pas ?",
+    "french": "Mais il y a un petit problème...\nTu veux bien m'aider, si ça ne te dérange pas ?",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "[実/じつ]は…　『[Ｈ/ヘビ]－[１/ワン]グランプリ』の\n[会場/かいじょう]の[場所/ばしょ]が　[分/わ]からんとたい…。",
-    "french": "En fait… je ne sais pas où se trouve\nle lieu du « Grand Prix S-1 »…",
+    "french": "En fait... je ne sais pas où se trouve\nle lieu du « Grand Prix S-1 »...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』かあ～\n[面白/おもしろ]そうだし　ちょっと[行/い]ってみようかな？）",
-    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air amusant, je vais peut-être y faire un tour ?)",
+    "french": "(Le « Grand Prix S-1 »...\nÇa a l'air amusant, je vais peut-être y faire un tour ?)",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』…\n[面白/おもしろ]そうだし　[様子/ようす]を[見/み]にいってみようかな？）",
-    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air amusant, je vais peut-être aller voir ?)",
+    "french": "(Le « Grand Prix S-1 »...\nÇa a l'air amusant, je vais peut-être aller voir ?)",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』かぁ…\nちょっと　[様子/ようす]を[見/み]にいってみようかな）",
-    "french": "(Le « Grand Prix S-1 »…\nJe vais peut-être aller jeter un œil.)",
+    "french": "(Le « Grand Prix S-1 »...\nJe vais peut-être aller jeter un œil.)",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』…\nちょっと[気/き]になるかも…）",
-    "french": "(Le « Grand Prix S-1 »…\nÇa m'intrigue un peu…)",
+    "french": "(Le « Grand Prix S-1 »...\nÇa m'intrigue un peu...)",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』か…\n[面白/おもしろ]そうだな！　ちょっと[見/み]にいってみよう！）",
-    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air amusant ! Je vais aller voir !)",
+    "french": "(Le « Grand Prix S-1 »...\nÇa a l'air amusant ! Je vais aller voir !)",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "（『[Ｈ/ヘビ]－[１/ワン]グランプリ』か…\nなんかおもしろそうだから　[行/い]ってみようかな！）",
-    "french": "(Le « Grand Prix S-1 »…\nÇa a l'air sympa, je vais peut-être y aller !)",
+    "french": "(Le « Grand Prix S-1 »...\nÇa a l'air sympa, je vais peut-être y aller !)",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "そっかぁ…\nいそがしかなら　しょんなかね…。",
-    "french": "Ah bon…\nSi t'es occupé, tant pis…",
+    "french": "Ah bon...\nSi t'es occupé, tant pis...",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "ウォッチ[使/つか]いに　ジャー[坊/ぼう]か…。\n[相手/あいて]にとって[不足/ふそく]なしだな。",
-    "french": "Un porteur de Watch et Serpentin…\nDes adversaires à ma mesure.",
+    "french": "Un porteur de Watch et Serpentin...\nDes adversaires à ma mesure.",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "チーム『[ＯＲＯＣＨＩ/オロチ][隊/たい]』…　[参/まい]る！",
-    "french": "L'équipe « Escadron Octorgone »… en garde !",
+    "french": "L'équipe « Escadron Octorgone »... en garde !",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "[決勝戦/けっしょうせん]は　シャドウサイドの[姿/すがた]で[相手/あいて]をしよう。\nお[前/まえ]たちの[準備/じゅんび]はいいか？<SEL0001/0/1>",
-    "french": "Pour la finale, je vous affronterai sous ma forme Crépusculaire.\nVous êtes prêts ?<SEL0001/0/1>",
+    "french": "Pour la finale, je vous affronterai sous\nma forme Crépusculaire. Vous êtes prêts ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "では　はじめよう。\n[Ｈ－１/ヘビワン]グランプリの[優勝者/ゆうしょうしゃ]を[決/き]める[戦/たたか]いを！",
-    "french": "Alors commençons.\nLe combat qui désignera le vainqueur du Grand Prix S-1 !",
+    "french": "Alors commençons. Le combat qui\ndésignera le vainqueur du Grand Prix S-1 !",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "そうか…。\n[準備/じゅんび]ができたら　[決勝戦/けっしょうせん]をはじめよう。",
-    "french": "Je vois…\nQuand vous serez prêts, nous commencerons la finale.",
+    "french": "Je vois... Quand vous serez prêts,\nnous commencerons la finale.",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "（なんか　[様子/ようす]がへんかも…\n[声/こえ]をかけてみようかな？）<SEL0001/0/1>",
-    "french": "(Il a l'air bizarre…\nJe vais peut-être lui parler ?)<SEL0001/0/1>",
+    "french": "(Il a l'air bizarre...\nJe vais peut-être lui parler ?)<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "（すごく[落/お]ち[込/こ]んじゃってる…\n[声/こえ]をかけてみようかな？）<SEL0001/0/1>",
-    "french": "(Il est complètement abattu…\nJe vais peut-être lui parler ?)<SEL0001/0/1>",
+    "french": "(Il est complètement abattu...\nJe vais peut-être lui parler ?)<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "（まったく　いつまで[落/お]ち[込/こ]んでるんだか…\n[嫌/いや]な[予感/よかん]がするけど　[声/こえ]をかけようかな…）<SEL0001/0/1>",
-    "french": "(Franchement, jusqu'à quand il va déprimer…\nJ'ai un mauvais pressentiment, mais je lui parle ?)<SEL0001/0/1>",
+    "french": "(Franchement, jusqu'à quand il va déprimer...\nJ'ai un mauvais pressentiment, mais je lui parle ?)<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "（なんだろう　[胸騒/むなさわ]ぎがする…\n[声/こえ]をかけてみようかな）<SEL0001/0/1>",
-    "french": "(Je ne sais pas pourquoi, j'ai un pressentiment…\nJe vais peut-être lui parler.)<SEL0001/0/1>",
+    "french": "(Je ne sais pas pourquoi, j'ai un pressentiment...\nJe vais peut-être lui parler.)<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "（なんだか　ミッチーらしくないなぁ…\n[声/こえ]をかけてあげようか）<SEL0001/0/1>",
-    "french": "(Ça ne ressemble pas à Typ…\nJe devrais lui parler.)<SEL0001/0/1>",
+    "french": "(Ça ne ressemble pas à Typ...\nJe devrais lui parler.)<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "（こんなに[落/お]ち[込/こ]むなんて…\n[声/こえ]をかけてあげようかな）<SEL0001/0/1>",
-    "french": "(Être aussi déprimé…\nJe vais peut-être lui parler.)<SEL0001/0/1>",
+    "french": "(Être aussi déprimé...\nJe vais peut-être lui parler.)<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "（もう[少/すこ]し　[時間/じかん]をおこう…）",
-    "french": "(Laissons-lui encore un peu de temps…)",
+    "french": "(Laissons-lui encore un peu de temps...)",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "[負/ま]けるとは　[無念/むねん]…。",
-    "french": "Perdre… quel regret…",
+    "french": "Perdre... quel regret...",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "[見事/みごと]な[戦/たたか]いだった。\n[次/つぎ]は[決勝/けっしょう]だ…　[必/かなら]ず[勝/か]てよ。",
-    "french": "Superbe combat.\nProchaine étape, la finale… Gagnez, quoi qu'il arrive.",
+    "french": "Superbe combat.\nProchaine étape, la finale... Gagnez, quoi qu'il arrive.",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "[負/ま]けてしまったか…。",
-    "french": "J'ai perdu…",
+    "french": "J'ai perdu...",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "シャドウのオロチも[強/つよ]か～～！\nさすが　ぼくのともだちばい！",
-    "french": "Octorgone en forme Crépusculaire aussi est trop fort !\nC'est bien mon ami !",
+    "french": "Octorgone en forme Crépusculaire\naussi est trop fort ! C'est bien mon ami !",
     "review": "manual",
     "locations": [
       [
@@ -1013,7 +1013,7 @@
   },
   {
     "source": "ミッチーのわがままに\nつきあわせて　ゴメンね…！",
-    "french": "Désolée qu'on vous ait embarqués\ndans les caprices de Typ… !",
+    "french": "Désolée qu'on vous ait embarqués\ndans les caprices de Typ... !",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "くぅ…　[勝負/しょうぶ]ありです…！",
-    "french": "Ugh… J'ai perdu… !",
+    "french": "Ugh... J'ai perdu... !",
     "review": "manual",
     "locations": [
       [

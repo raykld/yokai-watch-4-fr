@@ -2,52 +2,52 @@
 # イカカモネ議長 = McKraken ; 手形 = Âmulette ; 魂カツ = application des âmes ; こやぎ郵便 = application Mail
 
 @ev30_0100
-10 Eh bien, nous sommes indéniablement compétents tous les deux,\nmais s'il fallait choisir… ce serait « moi », je suppose…
+10 Eh bien, nous sommes indéniablement compétents tous les deux,\nmais s'il fallait choisir... ce serait « moi », je suppose...
 23 Et c'est parti ! Le premier grand championnat\n« Quel majordome préférez-vous ? » !!
 
 @ev50_4100
 0 Hm ? Il y a un truc par terre.
-1 Oh ! Mais c'est… ?!\nC'est ça ! Un [CR2]masque de cheval[C] !!
-2 Quoi ?! Un masque de cheval ?\nQu'est-ce que ça fait par terre ici…
-3 Hmm, quelqu'un l'a laissé là… ?
-4 Ce masque… il est fait avec de vrais crins de cheval… ?\nIl est drôlement bien fabriqué…
-5 C'est… c'est la fabrication, le problème ?
-6 … Dis, dis,\n<NAME_TOUMA_888>, essaie-le pour voir !
-7 Hein… Pourquoi moi ?
+1 Oh ! Mais c'est... ?!\nC'est ça ! Un [CR2]masque de cheval[C] !!
+2 Quoi ?! Un masque de cheval ?\nQu'est-ce que ça fait par terre ici...
+3 Hmm, quelqu'un l'a laissé là... ?
+4 Ce masque... il est fait avec de vrais crins de cheval... ?\nIl est drôlement bien fabriqué...
+5 C'est... c'est la fabrication, le problème ?
+6 ... Dis, dis,\n<NAME_TOUMA_888>, essaie-le pour voir !
+7 Hein... Pourquoi moi ?
 8 <NAME_TOUMA_888> avec un masque de cheval ?!\nÇa vous irait à merveille !
-9 Ah non, arrêtez !\nUn truc qui traîne par terre dans un endroit pareil, c'est bien trop louche…
+9 Ah non, arrêtez !\nUn truc qui traîne par terre dans un endroit pareil, c'est bien trop louche...
 10 Allez, allez !\nC'est juste pour essayer ! Tiens !
-11 Ah, attends… !
-12 … Hiiiiiii !!
-13 Hein ?! <NAME_TOUMA_888>… ?!
-14 Hiiiiiii !! Mes… mes jambes bougent toutes seules !!
+11 Ah, attends... !
+12 ... Hiiiiiii !!
+13 Hein ?! <NAME_TOUMA_888>... ?!
+14 Hiiiiiii !! Mes... mes jambes bougent toutes seules !!
 
 @ev50_4200
 0 Hiiiiiii !!
 1 <NAME_TOUMA_888> !\nArrête-toi !
-2 Haa… Haa…\nOg et les autres… Merci de m'avoir arrêté…
+2 Haa... Haa...\nOg et les autres... Merci de m'avoir arrêté...
 3 Yo ! Enfin, on vous a rattrapés !
 4 Qu'est-ce qui vous a pris, <NAME_TOUMA_888> ?\nVous vous êtes mis à courir d'un coup, quelle surprise !
-5 Non… Dès que j'ai mis ce masque, mon corps s'est…\nQu'est-ce que c'était, au juste…
-6 Hmmm, c'est un masque mystérieux…\nMais grâce à lui, on est arrivés jusqu'ici.
-7 Et puis, ce masque…\nil vous allait comme un gant, <NAME_TOUMA_888>.
+5 Non... Dès que j'ai mis ce masque, mon corps s'est...\nQu'est-ce que c'était, au juste...
+6 Hmmm, c'est un masque mystérieux...\nMais grâce à lui, on est arrivés jusqu'ici.
+7 Et puis, ce masque...\nil vous allait comme un gant, <NAME_TOUMA_888>.
 8 Si vous en retrouvez un,\npourquoi ne pas l'essayer encore, yo ?
-9 Whisper…\nC'est super fatigant, tu sais…
+9 Whisper...\nC'est super fatigant, tu sais...
 
 @ev70_4100
-0 Je vois.\nTu as une force non négligeable, ma parole…
+0 Je vois.\nTu as une force non négligeable, ma parole...
 1 Si tu as envie de m'affronter, viens quand tu veux.\nJ'attends ton défi.
 2 Ika-ka-ka-ka !!
 
 @ev70_4610
 0 En effet ! Je suis le président du Monde Démoniaque,\nMcKraken en personne.
-1 Un simple humain en possession de mon Âmulette…\nVoilà une situation qui ne m'enchante guère !
+1 Un simple humain en possession de mon Âmulette...\nVoilà une situation qui ne m'enchante guère !
 2 Quiconque possède cette Âmulette gagne le droit de m'affronter.\nEh bien ? La peur te coupe la parole ?
 3 Mais si tu m'affrontes et collectes mes âmes, me rencontrer\ndans l'application des âmes ne sera plus un rêve.
 4 Ne crois pas pour autant que tu les collecteras si facilement !\nIka-ka-ka-ka !!
 5 Alors, que fais-tu, petit humain ?\nAs-tu le courage de me défier ?<SEL0001/0/1>
 6 Fort bien. Je vais donc t'affronter\nen personne !
-7 Se dégonfler après être venu jusqu'ici,\nvoilà qui laisse à désirer… Hmpf ! Soit.
+7 Se dégonfler après être venu jusqu'ici,\nvoilà qui laisse à désirer... Hmpf ! Soit.
 8 Si tu veux mon âme, reviens me défier.\nD'ici là, je contemplerai les cerisiers.
 
 @ev70_4620
@@ -56,10 +56,10 @@
 
 @ev70_4630
 0 Écoute bien, humain. Il semblerait que tu\nne possèdes pas le droit de m'affronter.
-1 Comment en est-on arrivé là…\nSoit, je vais t'expliquer.
-2 Si tu as annulé l'enregistrement de cette console\ncomme « console principale »…
+1 Comment en est-on arrivé là...\nSoit, je vais t'expliquer.
+2 Si tu as annulé l'enregistrement de cette console\ncomme « console principale »...
 3 ou si tu as supprimé le compte Nintendo qui possède ce droit,\nil est impossible de vérifier le droit.
-4 Et si cette console\nn'est pas ta « console principale »…
+4 Et si cette console\nn'est pas ta « console principale »...
 5 le droit peut être vérifié avec\nle compte Nintendo qui le possède.
 6 Ce droit se vérifie dans l'application Mail,\nrubrique « Cadeaux ». As-tu compris ?
 7 Reviens quand ton droit pourra être vérifié.\nJusque-là, l'affaire est en suspens. Ika-ka-ka !

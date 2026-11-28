@@ -1,7 +1,7 @@
 [
   {
     "source": "[酒呑/さかみ]くん　どうしたの？\nなんだか　コワイ[顔/かお]してるけど…。",
-    "french": "Sakami, qu'est-ce qu'il y a ?\nTu fais une tête effrayante…",
+    "french": "Sakami, qu'est-ce qu'il y a ?\nTu fais une tête effrayante...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "お[前/まえ]は　いつもいつも…\nオレの[名/な]を[呼/よ]ぶなど　なれなれしいぞ！",
-    "french": "Toi, toujours à…\nM'appeler par mon prénom, quelle familiarité !",
+    "french": "Toi, toujours à...\nM'appeler par mon prénom, quelle familiarité !",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "…[実/じつ]は　[空亡/そらなき]が[消/き]えたにもかかわらず\nこのあたりで　[空亡/そらなき]ウイルスに[似/に]た[気配/けはい]を[感/かん]じてな。",
-    "french": "… En fait, bien que Mavrilyos ait disparu,\nje sens dans les parages une présence semblable au virus Mavrilyos.",
+    "french": "... Bien que Mavrilyos ait disparu, je sens\nune présence semblable à son virus.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "[私/わたし]も　[同/おな]じような[気配/けはい]を[感/かん]じているの…。\nだけど　[空亡/そらなき]はたしかにいなくなったはず…！",
-    "french": "Moi aussi, je sens une présence de ce genre…\nPourtant, Mavrilyos a bien disparu… !",
+    "french": "Moi aussi, je sens une présence de ce genre...\nPourtant, Mavrilyos a bien disparu... !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[今/いま]はまだ　そこまで[大/おお]きな[脅威/きょうい]ではありません。\n[感/かん]じている[気配/けはい]も　ほんの[小/ちい]さなもの…。",
-    "french": "Pour l'instant, ce n'est pas une menace si grande.\nLa présence que je sens est minuscule…",
+    "french": "Pour l'instant, ce n'est pas une menace si grande.\nLa présence que je sens est minuscule...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "いろいろと[探/さぐ]ってみたのだが…\nオレは　[妖聖剣/ようせいけん]が[関/かか]わっているとみている。",
-    "french": "J'ai mené mon enquête…\net je pense que les épées sacrées sont en cause.",
+    "french": "J'ai mené mon enquête...\net je pense que les épées sacrées sont en cause.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[妖聖剣/ようせいけん]が……。\n[僕/ぼく]たちも　[詳/くわ]しく[聞/き]かせてもらったほうがよさそうだ。",
-    "french": "Les épées sacrées……\nIl vaut mieux que tu nous racontes en détail.",
+    "french": "Les épées sacrées...\nIl vaut mieux que tu nous racontes en détail.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "おいおい　これって…\n[空亡/そらなき]ウイルスじゃないのか！？",
-    "french": "Hé, mais… ce n'est pas\nle virus Mavrilyos ?!",
+    "french": "Hé, mais... ce n'est pas\nle virus Mavrilyos ?!",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "そして　その[間/かん]\nアシュラ[豪炎丸/ごうえんまる]は　[空亡/そらなき]の[手/て]に[渡/わた]っていたと…。",
-    "french": "Et pendant ce temps,\nla Lame flamboyante serait passée entre les mains de Mavrilyos…",
+    "french": "Et pendant ce temps, la Lame flamboyante\nserait passée entre les mains de Mavrilyos...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "アシュラ[豪炎丸/ごうえんまる]が？\n[空亡/そらなき]は　[自分/じぶん]で[妖聖剣/ようせいけん]を[集/あつ]めようとしていたのか！？",
-    "french": "La Lame flamboyante ?\nMavrilyos cherchait à réunir lui-même les épées sacrées ?!",
+    "french": "La Lame flamboyante ? Mavrilyos cherchait\nà réunir lui-même les épées sacrées ?!",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "わからんが　[洞潔/どうけつ]が[見/み]つけたときには\n[空亡/そらなき]の[妖気/ようき]に[満/み]ちた　[呪/のろ]われし[剣/けん]となっていた。",
-    "french": "Je ne sais pas, mais quand Yoros l'a trouvée,\nc'était une épée maudite, pleine de l'énergie de Mavrilyos.",
+    "french": "Je ne sais pas, mais quand Yoros l'a trouvée, c'était\nune épée maudite, pleine de l'énergie de Mavrilyos.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[鬼族/おにぞく]の[力/ちから]を[用/もち]いて　[浄化/じょうか]したはずだったが…\nその[妖気/ようき]がまだ[残/のこ]っていたか　もしくは…。",
-    "french": "Je pensais l'avoir purifiée grâce au pouvoir du clan des onis…\nmais cette énergie était peut-être encore là, ou alors…",
+    "french": "Je pensais l'avoir purifiée avec le pouvoir des oni...\nmais cette énergie était peut-être encore là...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[阿修羅/あしゅら]…　[召喚/しょうかん]できるのかな。\n[本人/ほんにん]に[聞/き]いてみれば　[何/なに]かわかるかもしれない。",
-    "french": "Azura… Est-ce que je peux l'invoquer ?\nSi on lui demande directement, on saura peut-être quelque chose.",
+    "french": "Azura... Je peux l'invoquer ?\nEn lui demandant, on saura peut-être quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "[阿修羅/あしゅら]…！　[大丈夫/だいじょうぶ]なの？",
-    "french": "Azura… ! Ça va ?",
+    "french": "Azura... ! Ça va ?",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "おうよ！　この[程度/ていど]の[妖気/ようき]なら[抑/おさ]えられるさ。\nだが　これ[以上/いじょう][強/つよ]くなったら…　わかんねぇな。",
-    "french": "Ouais ! Une énergie de ce niveau, je peux la contenir.\nMais si elle devient plus forte… je ne sais pas.",
+    "french": "Ouais ! Une énergie de ce niveau, je peux la contenir.\nMais si elle devient plus forte... je ne sais pas.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "そんな…　[私/わたし]たちに[何/なに]か[方法/ほうほう]はないの？",
-    "french": "Non… On ne peut rien faire ?",
+    "french": "Non... On ne peut rien faire ?",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "[黒/くろ]い[炎/ほのお]…　う～ん…\nあれだな　[炎/ほのお]には[水/みず]とか！",
-    "french": "Des flammes noires… hmm…\nVoilà, contre le feu, de l'eau !",
+    "french": "Des flammes noires... hmm...\nVoilà, contre le feu, de l'eau !",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "いやいやいや…　[単純/たんじゅん]すぎるでしょ！",
-    "french": "Non non non… C'est trop simple, quand même !",
+    "french": "Non non non... C'est trop simple, quand même !",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "おう　[水/みず]か！　そういえば[妖魔界/ようまかい]に[伝/つた]わる\n[CG2][聖/せい]なる[幻水/げんすい][C]なら　[可能性/かのうせい]はあるぜ！",
-    "french": "Oh, de l'eau ! D'ailleurs, l'[CG2]eau sacrée des illusions[C]\ntransmise dans le monde des Yo-kai, ça pourrait marcher !",
+    "french": "Oh, de l'eau ! L'[CG2]eau sacrée des illusions[C]\ndes Yo-kai, ça pourrait marcher !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[玄武/げんぶ]のコレクション　[CG2][封印/ふういん]されし[幻水/げんすい]の[神器/じんぎ][C]に\n[入/はい]ってるのが　その[水/みず]のはずだ。",
-    "french": "Ce doit être l'eau contenue dans la collection de Genbu,\nla [CG2]relique scellée de l'eau des illusions[C].",
+    "french": "Ce doit être l'eau contenue dans la collection\nde Genbu, la [CG2]relique scellée de l'eau des illusions[C].",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[昔/むかし]　[野暮用/やぼよう]でちょろっと[拝借/はいしゃく]したんだが\nさて…　どこに[置/お]いてあったかねぇ。",
-    "french": "Je l'avais empruntée vite fait une fois, pour un petit truc…\nVoyons… Où était-elle rangée…",
+    "french": "Je l'avais empruntée vite fait une fois,\npour un petit truc... Voyons... Où était-elle rangée...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "たしか…　[宝剣殿/ほうけんでん]のどこかの…\n[CR2][二匹/にひき]の[蛇/へび]を[越/こ]えた　[玄武/げんぶ]の[大岩/おおいわ]のあたり[C]だったはず…。",
-    "french": "Il me semble… quelque part dans le pavillon de l'épée…\n[CR2]vers le grand rocher de Genbu, après les deux serpents[C]…",
+    "french": "Il me semble... quelque part dans le pavillon de l'épée...\n[CR2]vers le rocher de Genbu, après les serpents[C]...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[鬼族/おにぞく]の[力/ちから]でも　[完全/かんぜん]には[浄化/じょうか]できなかった。\n[行/い]ってみるしかないでしょう…。",
-    "french": "Même le pouvoir du clan des onis n'a pas suffi à la purifier complètement.\nIl ne reste plus qu'à y aller…",
+    "french": "Même le pouvoir des oni ne l'a pas purifiée.\nIl ne reste plus qu'à y aller...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[悪/わる]いんだけど…　[少/すこ]し[待/ま]っててもらえるかな？",
-    "french": "Désolé… mais tu peux attendre un peu ?",
+    "french": "Désolé... mais tu peux attendre un peu ?",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "ああ。　だが[急/いそ]げよ。\n[姫/ひめ]に[何/なに]かあってからでは[遅/おそ]いからな。",
-    "french": "Oui. Mais dépêchez-vous.\nS'il arrivait quelque chose à la princesse, il serait trop tard.",
+    "french": "Oui. Mais dépêchez-vous. S'il arrivait quelque\nchose à la princesse, il serait trop tard.",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "なーんか　お[宝/たから]っぽいの[見/み]つけたけどさ…\nもしかして　これが[幻水/げんすい]の[神器/じんぎ]？",
-    "french": "J'ai trouvé un truc qui ressemble à un trésor…\nC'est ça, la relique de l'eau des illusions ?",
+    "french": "J'ai trouvé un truc qui ressemble à un trésor...\nC'est ça, la relique de l'eau des illusions ?",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[他/ほか]にお[宝/たから]らしいものはないし　これみたいだな…。\nホントに　こんなんで[空亡/そらなき]ウイルスが[消/き]えるのか～？",
-    "french": "Il n'y a pas d'autre trésor, ça doit être ça…\nÇa va vraiment effacer le virus Mavrilyos ?",
+    "french": "Il n'y a pas d'autre trésor, ça doit être ça...\nÇa va vraiment effacer le virus Mavrilyos ?",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "やった…！　これで[無事/ぶじ]に[浄化/じょうか]が…",
-    "french": "Ouais… ! Comme ça, la purification…",
+    "french": "Ouais... ! Comme ça, la purification...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "そんな…\nアシュラ[豪炎丸/ごうえんまる]から　[洞潔先生/どうけつせんせい]が！？",
-    "french": "Non…\nLe professeur Yoros sort de la Lame flamboyante ?!",
+    "french": "Non...\nLe professeur Yoros sort de la Lame flamboyante ?!",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[洞潔/どうけつ]…　なのか？",
-    "french": "Yoros… c'est toi ?",
+    "french": "Yoros... c'est toi ?",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[女郎蜘蛛/じょろうぐも]ごときにダマされるなど…　なんたる[不覚/ふかく]…。",
-    "french": "Me laisser tromper par une vulgaire Inamygal… Quelle négligence…",
+    "french": "Me laisser tromper par une vulgaire Inamygal...\nQuelle négligence...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[我/わ]が[主/あるじ]を…　[守/まも]らねば…。",
-    "french": "Je dois… protéger mon maître…",
+    "french": "Je dois... protéger mon maître...",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "なんだったんだ…　[今/いま]の。\nたしかに　[洞潔/どうけつ]だったよな！？",
-    "french": "C'était quoi… ça ?\nC'était bien Yoros, non ?!",
+    "french": "C'était quoi... ça ?\nC'était bien Yoros, non ?!",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "フン　ただの[幻/まぼろし]だろう…。\nアシュラ[豪炎丸/ごうえんまる]も[浄化/じょうか]されたし　もうここに[用/よう]はない。",
-    "french": "Hmph, ce n'était qu'une illusion…\nLa Lame flamboyante est purifiée, nous n'avons plus rien à faire ici.",
+    "french": "Hmph, ce n'était qu'une illusion... La Lame flamboyante\nest purifiée, nous n'avons plus rien à faire ici.",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[待/ま]って！　[本当/ほんとう]に[洞潔先生/どうけつせんせい]かもしれないよ？",
-    "french": "Attends ! C'était peut-être vraiment le professeur Yoros !",
+    "french": "Attends !\nC'était peut-être vraiment le professeur Yoros !",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "しかし…　[何/なに]が[起/お]こるかわかりません。\nあなたに　もしものことがあったら…。",
-    "french": "Mais… on ne sait pas ce qui peut arriver.\nS'il vous arrivait quoi que ce soit…",
+    "french": "Mais... on ne sait pas ce qui peut arriver.\nS'il vous arrivait quoi que ce soit...",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "それでも…　[行/い]きたいとおっしゃるのですね。",
-    "french": "Vous voulez quand même… y aller.",
+    "french": "Vous voulez quand même... y aller.",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "…わかりました。　そのかわり[条件/じょうけん]があります。\nトビラの[先/さき]では　[私/わたし]の[後/あと]についてきてください。",
-    "french": "… Bien. Mais à une condition.\nDerrière la porte, restez derrière moi.",
+    "french": "... Bien. Mais à une condition.\nDerrière la porte, restez derrière moi.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "ぐっ　ぐわあああああああっ！！",
-    "french": "Ngh… Gwaaaaaaah !!",
+    "french": "Ngh... Gwaaaaaaah !!",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "[元/もと]に…　[戻/もど]ったのか…？",
-    "french": "Il est… redevenu normal… ?",
+    "french": "Il est... redevenu normal... ?",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "[行/い]っちゃったね…。",
-    "french": "Il est parti…",
+    "french": "Il est parti...",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "でも　[空亡/そらなき]ウイルスは[浄化/じょうか]されたはず…！\n[追/お]いかけましょう！",
-    "french": "Mais le virus Mavrilyos devrait être purifié… !\nSuivons-le !",
+    "french": "Mais le virus Mavrilyos devrait être purifié... !\nSuivons-le !",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "…お[待/ま]ちください　[姫/ひめ]。",
-    "french": "… Attendez, princesse.",
+    "french": "... Attendez, princesse.",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "えっ　で　でも…！",
-    "french": "Hein, m… mais… !",
+    "french": "Hein, m... mais... !",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "[確/たし]かめたいのです。\nあれが…　[本当/ほんとう]に[洞潔/どうけつ]なのか。",
-    "french": "Je veux vérifier.\nSi c'est vraiment Yoros…",
+    "french": "Je veux vérifier.\nSi c'est vraiment Yoros...",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "…[洞潔/どうけつ]なのか？",
-    "french": "… Yoros, c'est toi ?",
+    "french": "... Yoros, c'est toi ?",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "フフ…\n[今/いま]となっては　ここも[懐/なつ]かしい[場所/ばしょ]ですね。",
-    "french": "Hé hé…\nCet endroit est devenu plein de souvenirs.",
+    "french": "Hé hé...\nCet endroit est devenu plein de souvenirs.",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "…そうだな。",
-    "french": "… C'est vrai.",
+    "french": "... C'est vrai.",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "そのために　[人間界/にんげんかい]にやってきたのも\nずいぶん　[昔/むかし]のことのようですね。",
-    "french": "Être venus dans le monde des humains pour ça…\non dirait que c'était il y a bien longtemps.",
+    "french": "Être venus dans le monde des humains pour ça...\non dirait que c'était il y a bien longtemps.",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "[妖聖剣/ようせいけん]を[集/あつ]めて　[復活/ふっかつ]したのは[空亡/そらなき]だった。\nとんだ　[皮肉/ひにく]だな。",
-    "french": "Celui qui est ressuscité en réunissant les épées sacrées, c'était Mavrilyos.\nQuelle ironie.",
+    "french": "Celui qui est ressuscité en réunissant les épées\nsacrées, c'était Mavrilyos. Quelle ironie.",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "そうだなぁ。　また[新/あたら]しい[力/ちから]をさがしてみるか。\n[鬼族/おにぞく]の[復興/ふっこう]と[妖魔界/ようまかい]の[支配/しはい]は　[必/かなら]ず[果/は]たしてみせる。",
-    "french": "Voyons. Je vais peut-être chercher un nouveau pouvoir.\nLa renaissance du clan des onis et le règne sur le monde des Yo-kai, je les accomplirai.",
+    "french": "Voyons. Je vais chercher un nouveau pouvoir.\nLa renaissance des oni, je l'accomplirai.",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "ええ。　[我/われ]ら[鬼族/おにぞく]の[悲願/ひがん]…　[頼/たの]みましたよ。",
-    "french": "Oui. Le vœu le plus cher de notre clan… je compte sur vous.",
+    "french": "Oui. Le vœu le plus cher de notre clan...\nje compte sur vous.",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "…お[前/まえ]は　[有能/ゆうのう]な[手駒/てごま]だったからなぁ。",
-    "french": "… Tu étais un pion bien utile.",
+    "french": "... Tu étais un pion bien utile.",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "[我/われ]らの[悲願達成/ひがんたっせい]のためには…\nお[前/まえ]の[力/ちから]が　[必要/ひつよう]だ。",
-    "french": "Pour accomplir notre vœu le plus cher…\nj'ai besoin de ta force.",
+    "french": "Pour accomplir notre vœu le plus cher...\nj'ai besoin de ta force.",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "[戻/もど]ってこい　[洞潔/どうけつ]…。",
-    "french": "Reviens, Yoros…",
+    "french": "Reviens, Yoros...",
     "review": "manual",
     "locations": [
       [
@@ -1013,7 +1013,7 @@
   },
   {
     "source": "[洞潔先生/どうけつせんせい]は…？",
-    "french": "Et le professeur Yoros… ?",
+    "french": "Et le professeur Yoros... ?",
     "review": "manual",
     "locations": [
       [
@@ -1035,7 +1035,7 @@
   },
   {
     "source": "ただいま…　[戻/もど]りました。\n[我/わ]が[主/あるじ]よ。",
-    "french": "Je suis… de retour.\nMon maître.",
+    "french": "Je suis... de retour.\nMon maître.",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "…[洞潔先生/どうけつせんせい]っ！！",
-    "french": "… Professeur Yoros !!",
+    "french": "... Professeur Yoros !!",
     "review": "manual",
     "locations": [
       [
@@ -1057,7 +1057,7 @@
   },
   {
     "source": "あのとき…　[私/わたし]をかばったせいで…\nごめんなさい…。",
-    "french": "Ce jour-là… parce que vous m'avez protégée…\npardon…",
+    "french": "Ce jour-là... parce que vous m'avez protégée...\npardon...",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[姫/ひめ]って[呼/よ]ぶのはやめてほしいけど…\nこれからもよろしくね　[洞潔先生/どうけつせんせい]！",
-    "french": "J'aimerais que vous arrêtiez de m'appeler princesse, mais…\nencore merci pour tout, professeur Yoros !",
+    "french": "J'aimerais que vous arrêtiez de m'appeler princesse,\nmais... encore merci pour tout, professeur Yoros !",
     "review": "manual",
     "locations": [
       [
@@ -1112,7 +1112,7 @@
   },
   {
     "source": "しかし…\n[私/わたし]がいない[間/あいだ]に　いろいろあったようだが…",
-    "french": "Mais…\nil s'en est passé, des choses, pendant mon absence…",
+    "french": "Mais...\nil s'en est passé, des choses, pendant mon absence...",
     "review": "manual",
     "locations": [
       [

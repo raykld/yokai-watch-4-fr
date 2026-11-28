@@ -133,7 +133,7 @@
   },
   {
     "source": "ついに　このときが[来/き]たか…！\nお[前/まえ]ら！　[準備/じゅんび]はできてるよな？",
-    "french": "Le moment est enfin venu… !\nVous autres ! Vous êtes prêts ?",
+    "french": "Le moment est enfin venu... !\nVous autres ! Vous êtes prêts ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[敵/てき]は　ブタの[中/なか]でも[最高級/さいこうきゅう]の\nブランド[黒/くろ]ブタ[野郎/やろう]…。",
-    "french": "L'ennemi, c'est le plus luxueux des cochons :\nle cochon noir de grande marque…",
+    "french": "L'ennemi, c'est le plus luxueux des cochons :\nle cochon noir de grande marque...",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "ふんっ　[言/い]ってくれるな…。\nお[前/まえ]ら　ヤツに[後悔/こうかい]させてやれ！",
-    "french": "Hmpf, il en a, du culot…\nVous autres, faites-le-lui regretter !",
+    "french": "Hmpf, il en a, du culot...\nVous autres, faites-le-lui regretter !",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "ワシをここまで[追/お]い[詰/つ]めるか…！\nならば　[奥/おく]の[手/て]じゃあ～！！",
-    "french": "Me pousser à bout comme ça… !\nAlors, place à mon arme secrète !!",
+    "french": "Me pousser à bout comme ça... !\nAlors, place à mon arme secrète !!",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "[到着/とうちゃく]じゃ！　ぐっふっふ…！\nヤツらに[目/め]にモノ[見/み]せてくれる！",
-    "french": "Arrivé ! Gnark gnark… !\nJe vais leur en faire voir !",
+    "french": "Arrivé ! Gnark gnark... !\nJe vais leur en faire voir !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "しかし…　なぜこうも\nブタは[CR][銭湯/せんとう][C]を[目指/めざ]すんだ…？",
-    "french": "Mais… pourquoi les cochons\nfoncent-ils toujours vers les [CR]bains publics[C]… ?",
+    "french": "Mais... pourquoi les cochons\nfoncent-ils toujours vers les [CR]bains publics[C]... ?",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "う～ん　ブタを[惹/ひ]きつける[何/なに]かが\nあるんでしょうか…？",
-    "french": "Hmm, il y a peut-être quelque chose\nqui attire les cochons… ?",
+    "french": "Hmm, il y a peut-être quelque chose\nqui attire les cochons... ?",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "このワシが[一族/いちぞく]の[最後/さいご]の[砦/とりで]…！\nお[前/まえ]たちには　[決/けっ]して[負/ま]けんぞ！",
-    "french": "Je suis le dernier rempart de mon clan… !\nJe ne perdrai jamais contre vous !",
+    "french": "Je suis le dernier rempart de mon clan... !\nJe ne perdrai jamais contre vous !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "これまでのヤツらとは\n[比較/ひかく]にならん[妖気/ようき]だな…！",
-    "french": "Une énergie Yo-kai sans commune mesure\navec les précédents… !",
+    "french": "Une énergie Yo-kai sans commune mesure\navec les précédents... !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "お[前/まえ]ら！　ブタどもとの[決戦/けっせん]だ！\nすべての[力/ちから]を[出/だ]し[尽/つ]くせー！",
-    "french": "Vous autres ! C'est le combat décisif contre les cochons !\nDonnez absolument tout !!",
+    "french": "Vous autres ! C'est le combat décisif contre\nles cochons ! Donnez absolument tout !!",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "ちくしょー！　[打倒/だとう]バスターズ…\nワシらの[悲願/ひがん]…が…。",
-    "french": "Bon sang ! Abattre les Blasters…\nnotre rêve le plus cher…",
+    "french": "Bon sang ! Abattre les Blasters...\nnotre rêve le plus cher...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "くっ　ブランド[黒/くろ]ブタの[名/な]は\n[伊達/だて]じゃないということか…！",
-    "french": "Ugh, le nom de cochon noir de grande marque\nn'est pas usurpé… !",
+    "french": "Ugh, le nom de cochon noir de grande marque\nn'est pas usurpé... !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "[対策/たいさく]は…[風呂/ふろ]にでも\n[入/はい]りながら[考/かんが]えるか…。",
-    "french": "La stratégie… on y réfléchira\nen prenant un bain…",
+    "french": "La stratégie... on y réfléchira\nen prenant un bain...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "フン…！　[上等/じょうとう]じゃないか！\nお[前/まえ]ら　[神々/かみがみ]をビビらせてやれ！",
-    "french": "Hmpf… ! Ça me va très bien !\nVous autres, faites trembler les dieux !",
+    "french": "Hmpf... ! Ça me va très bien !\nVous autres, faites trembler les dieux !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "ゴッドサイド[妖怪/ようかい]の[真骨頂/しんこっちょう]\n[魅/み]せてあげましょう…！",
-    "french": "Admirez toute l'essence\ndes Yo-kai à forme Divine… !",
+    "french": "Admirez toute l'essence\ndes Yo-kai à forme Divine... !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "タダでは[会/あ]えんわけか…。\nお[前/まえ]ら　[何/なに]としても[突破/とっぱ]するぞ！",
-    "french": "On ne les rencontre pas gratuitement, hein…\nVous autres, il faut passer coûte que coûte !",
+    "french": "On ne les rencontre pas gratuitement, hein...\nVous autres, il faut passer coûte que coûte !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "ですが　[神/かみ]はさらに[上/うえ]の[存在/そんざい]…。\n[今以上/いまいじょう]に　[力/ちから]を[尽/つ]くすのです！",
-    "french": "Mais les dieux sont encore au-dessus…\nDonnez encore plus de vous-mêmes !",
+    "french": "Mais les dieux sont encore au-dessus...\nDonnez encore plus de vous-mêmes !",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "いよいよ　[神々/かみがみ]との[決戦/けっせん]…って\nお[風呂/ふろ]ーーーーっ！？",
-    "french": "Enfin le combat décisif contre les dieux…\nDans un baaaaain ?!",
+    "french": "Enfin le combat décisif contre les dieux...\nDans un baaaaain ?!",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "やはりマグマ[風呂/ぶろ]でなくてはな。\nこの[熱/あつ]さがたまらなくてのう…。",
-    "french": "Rien ne vaut un bain de magma.\nCette chaleur est irrésistible…",
+    "french": "Rien ne vaut un bain de magma.\nCette chaleur est irrésistible...",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "む！？　ゴッドサイド[妖怪/ようかい]か！\nにぎやかになってきたな…！",
-    "french": "Hm ?! Des Yo-kai à forme Divine !\nÇa s'anime… !",
+    "french": "Hm ?! Des Yo-kai à forme Divine !\nÇa s'anime... !",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "[見事/みごと]！\nよもや　これほどの[力/ちから]とは…！",
-    "french": "Magnifique !\nJe n'aurais jamais cru à une telle force… !",
+    "french": "Magnifique !\nJe n'aurais jamais cru à une telle force... !",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "ふっ　[久々/ひさびさ]に[本気/ほんき]を[出/だ]したぞ。\nおぬしら　やるではないか！",
-    "french": "Hé, ça faisait longtemps que je ne m'étais pas donné à fond.\nVous êtes doués, vous autres !",
+    "french": "Hé, ça faisait longtemps que je ne m'étais pas\ndonné à fond. Vous êtes doués, vous autres !",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "へー　[神様/かみさま]の[試練/しれん]も\nこえちゃったんだ…なかなかね。",
-    "french": "Tiens, vous avez même passé\nl'épreuve des dieux… Pas mal.",
+    "french": "Tiens, vous avez même passé\nl'épreuve des dieux... Pas mal.",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "[剣武魔神/けんぶまじん]からの[挑戦状/ちょうせんじょう]だと！？\n[受/う]けて[立/た]とうじゃないか…！",
-    "french": "Un défi lancé par les dieux guerriers ?!\nRelevons-le… !",
+    "french": "Un défi lancé par les dieux guerriers ?!\nRelevons-le... !",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "[臆/おく]せず[挑/いど]むか…　おもしろい。\nまずは[我/われ]が[相手/あいて]だ！　[行/ゆ]くぞ！",
-    "french": "Vous défiez sans crainte… Intéressant.\nJe serai votre premier adversaire ! En garde !",
+    "french": "Vous défiez sans crainte... Intéressant.\nJe serai votre premier adversaire ! En garde !",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "へーやるなぁ！　[甘/あま]く[見/み]てたか！\nでも…　まだまだ[遅/おそ]いぜ？",
-    "french": "Hé, pas mal ! Je vous ai sous-estimés !\nMais… vous êtes encore trop lents !",
+    "french": "Hé, pas mal ! Je vous ai sous-estimés !\nMais... vous êtes encore trop lents !",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "[残/のこ]すは[不動明王/ふどうみょうおう]ひとりだ！\n[決戦/けっせん]の[地/ち]は…　[釜/かま]ゆで[地獄/じごく]だ！！",
-    "french": "Il ne reste plus que Fudo-Myou !\nLe lieu du combat décisif… c'est Fou'r-naiz !!",
+    "french": "Il ne reste plus que Fudo-Myou !\nLe lieu du combat décisif... c'est Fou'r-naiz !!",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "なっ　なんだあの[神々/こうごう]しい[姿/すがた]は！\n[力/ちから]が[吹/ふ]きあがっているようだ…！",
-    "french": "Qu… quelle est cette allure divine !\nSa puissance déborde… !",
+    "french": "Qu... quelle est cette allure divine !\nSa puissance déborde... !",
     "review": "manual",
     "locations": [
       [
@@ -1068,7 +1068,7 @@
   },
   {
     "source": "[見事/みごと]…！\nならば　これはどうだ。",
-    "french": "Magnifique… !\nAlors, que dites-vous de ceci ?",
+    "french": "Magnifique... !\nAlors, que dites-vous de ceci ?",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "[我/わ]が[究極/きゅうきょく]の[試練/しれん]…\nお[前/まえ]たちに[超/こ]えられるか。",
-    "french": "Mon épreuve ultime…\npourrez-vous la surmonter ?",
+    "french": "Mon épreuve ultime...\npourrez-vous la surmonter ?",
     "review": "manual",
     "locations": [
       [
@@ -1145,7 +1145,7 @@
   },
   {
     "source": "うぃす～…　どうりで\n[無茶苦茶/むちゃくちゃ]なハズですよ～",
-    "french": "Yo… Pas étonnant que ce soit\naussi n'importe quoi…",
+    "french": "Yo... Pas étonnant que ce soit\naussi n'importe quoi...",
     "review": "manual",
     "locations": [
       [
@@ -1178,7 +1178,7 @@
   },
   {
     "source": "[倒/たお]されたはずの[者/もの]がいる…。\nなんとも[不気味/ぶきみ]な[話/はなし]だ。",
-    "french": "Quelqu'un qui devrait avoir été vaincu est là…\nQuelle histoire sinistre.",
+    "french": "Quelqu'un qui devrait avoir été vaincu est là...\nQuelle histoire sinistre.",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "ひぃ～！　もしやオバケ…！\nなぜ　そんなことが…？",
-    "french": "Hiii ! Ce serait un fantôme… !\nComment c'est possible… ?",
+    "french": "Hiii ! Ce serait un fantôme... !\nComment c'est possible... ?",
     "review": "manual",
     "locations": [
       [
@@ -1211,7 +1211,7 @@
   },
   {
     "source": "その[紫炎/しえん]とやらの[影響/えいきょう]かもな…。\nお[前/まえ]ら　[警戒度/けいかいど][ＭＡＸ/マックス]でいくぞ！",
-    "french": "C'est peut-être l'influence de ce Lux…\nVous autres, vigilance MAXIMALE !",
+    "french": "C'est peut-être l'influence de ce Lux...\nVous autres, vigilance MAXIMALE !",
     "review": "manual",
     "locations": [
       [
@@ -1222,7 +1222,7 @@
   },
   {
     "source": "[敵/てき]が[現/あらわ]れましたけど\nやっぱり[様子/ようす]が[変/へん]ですよ…？",
-    "french": "Des ennemis sont apparus,\nmais ils sont vraiment bizarres… ?",
+    "french": "Des ennemis sont apparus,\nmais ils sont vraiment bizarres... ?",
     "review": "manual",
     "locations": [
       [
@@ -1255,7 +1255,7 @@
   },
   {
     "source": "[想/おも]い[人/びと]への[執着/しゅうちゃく]が\n[怨念化/おんねんか]したのかもしれんな…。",
-    "french": "Son obsession pour l'élue de son cœur\ns'est peut-être changée en rancune…",
+    "french": "Son obsession pour l'élue de son cœur\ns'est peut-être changée en rancune...",
     "review": "manual",
     "locations": [
       [
@@ -1277,7 +1277,7 @@
   },
   {
     "source": "[負/ま]けぬ…！\n[私/わたし]は…　[決/けっ]して[負/ま]けぬ…！！",
-    "french": "Je ne perdrai pas… !\nJe ne… perdrai jamais… !!",
+    "french": "Je ne perdrai pas... !\nJe ne... perdrai jamais... !!",
     "review": "manual",
     "locations": [
       [
@@ -1299,7 +1299,7 @@
   },
   {
     "source": "[地獄/じごく]に[囚/とら]われた[怨念/おんねん]か[何/なに]かか…？\nお[前/まえ]ら　[引導/いんどう]を[渡/わた]してやれー！",
-    "french": "Une rancune prisonnière de l'Enfer… ?\nVous autres, envoyez-le au repos éternel !",
+    "french": "Une rancune prisonnière de l'Enfer... ?\nVous autres, envoyez-le au repos éternel !",
     "review": "manual",
     "locations": [
       [
@@ -1310,7 +1310,7 @@
   },
   {
     "source": "[魔王/まおう]の[名/な]にふさわしい\n[強敵/きょうてき]だったな…！",
-    "french": "Un adversaire redoutable,\ndigne du titre de roi démon… !",
+    "french": "Un adversaire redoutable,\ndigne du titre de roi démon... !",
     "review": "manual",
     "locations": [
       [
@@ -1332,7 +1332,7 @@
   },
   {
     "source": "[負/ふ]の[感情/かんじょう]が[暴走/ぼうそう]した[末路/まつろ]か…。\n[悲/かな]しい[奴/やつ]だったのかもしれんな。",
-    "french": "Le destin d'émotions négatives déchaînées…\nC'était peut-être un être triste.",
+    "french": "Le destin d'émotions négatives déchaînées...\nC'était peut-être un être triste.",
     "review": "manual",
     "locations": [
       [
@@ -1343,7 +1343,7 @@
   },
   {
     "source": "[無念/むねん]だが　これまでか…\nお[前/まえ]ら　[帰還/きかん]しろ！",
-    "french": "Dommage, mais c'est fini…\nVous autres, repliez-vous !",
+    "french": "Dommage, mais c'est fini...\nVous autres, repliez-vous !",
     "review": "manual",
     "locations": [
       [
@@ -1376,7 +1376,7 @@
   },
   {
     "source": "グツグツなお[風呂/ふろ]に　\n[入/はい]りたいの～",
-    "french": "Je veux un bain\nqui bout à gros bouillons…",
+    "french": "Je veux un bain\nqui bout à gros bouillons...",
     "review": "manual",
     "locations": [
       [
@@ -1409,7 +1409,7 @@
   },
   {
     "source": "オレっちたち　[先輩/せんぱい]ニャン？\nなんか　テレるニャ～ン…。",
-    "french": "On est vos aînés, nyan ?\nÇa me gêne un peu, nyaaan…",
+    "french": "On est vos aînés, nyan ?\nÇa me gêne un peu, nyaaan...",
     "review": "manual",
     "locations": [
       [
@@ -1464,7 +1464,7 @@
   },
   {
     "source": "[秘密/ひみつ]の[特訓/とっくん]で　[身/み]につけた[力/ちから]…\n[今/いま]こそ[見/み]せてやるニャン！！",
-    "french": "La force acquise en m'entraînant en secret…\nJe vais vous la montrer maintenant, nyan !!",
+    "french": "La force acquise en m'entraînant en secret...\nJe vais vous la montrer maintenant, nyan !!",
     "review": "manual",
     "locations": [
       [
@@ -1497,7 +1497,7 @@
   },
   {
     "source": "うわっ！　デカすぎ…。\n[急/きゅう]に　どうなってるのよ？",
-    "french": "Ouah ! Beaucoup trop grand…\nQu'est-ce qui se passe, d'un coup ?",
+    "french": "Ouah ! Beaucoup trop grand...\nQu'est-ce qui se passe, d'un coup ?",
     "review": "manual",
     "locations": [
       [
@@ -1651,7 +1651,7 @@
   },
   {
     "source": "[颯爽/さっそう]と[走/はし]る[馬/うま]ニンゲン…。\n[思/おも]わず　ホレボレしちまったぜ！",
-    "french": "L'homme-cheval qui galope fièrement…\nJ'en suis resté admiratif !",
+    "french": "L'homme-cheval qui galope fièrement...\nJ'en suis resté admiratif !",
     "review": "manual",
     "locations": [
       [
@@ -1673,7 +1673,7 @@
   },
   {
     "source": "[団々坂/だんだんざか]の[風/かぜ]には\nなりきれなかったか…",
-    "french": "Vous n'avez pas réussi à devenir\nle vent du Coteau Fleuri…",
+    "french": "Vous n'avez pas réussi à devenir\nle vent du Coteau Fleuri...",
     "review": "manual",
     "locations": [
       [
@@ -1706,7 +1706,7 @@
   },
   {
     "source": "…ということだ！\nさあ[行/い]け！　ビクトリアーーン！",
-    "french": "… Voilà !\nAllez, en avant ! Victoriaaaaan !",
+    "french": "... Voilà !\nAllez, en avant ! Victoriaaaaan !",
     "review": "manual",
     "locations": [
       [
@@ -1882,7 +1882,7 @@
   },
   {
     "source": "まって…！　なんかおっきい\n[妖気/ようき]の[反応/はんのう]があるんだけど…！",
-    "french": "Attendez… ! Il y a un signal\nd'énergie Yo-kai énorme… !",
+    "french": "Attendez... ! Il y a un signal\nd'énergie Yo-kai énorme... !",
     "review": "manual",
     "locations": [
       [
@@ -1893,7 +1893,7 @@
   },
   {
     "source": "これは…　[赤鬼/あかおに]か！？　マズい！\n[暴/あば]れる[前/まえ]に　[止/と]めるんだ！",
-    "french": "C'est… Gargaros ?! Mauvais !\nArrêtez-le avant qu'il se déchaîne !",
+    "french": "C'est... Gargaros ?! Mauvais !\nArrêtez-le avant qu'il se déchaîne !",
     "review": "manual",
     "locations": [
       [

@@ -45,7 +45,7 @@
   },
   {
     "source": "よし　まずは[怪異/かいい]の[杖/つえ]じゃな。\n……うむ　なかなかイケるわい。",
-    "french": "Bon, d'abord la Baguette merveilleuse…\n… Hmm, pas mal du tout.",
+    "french": "Bon, d'abord la Baguette merveilleuse...\n... Hmm, pas mal du tout.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "そして　イボイボシールドをここに[置/お]き…\nおお！　[思/おも]ったとおりピッタリじゃ！！",
-    "french": "Ensuite, on pose le Bouclier verruqueux ici…\nOh ! Parfait, comme je le pensais !",
+    "french": "Ensuite, on pose le Bouclier verruqueux ici...\nOh ! Parfait, comme je le pensais !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "…さて　[最後/さいご]の[仕上/しあ]げの[前/まえ]に\nいったんここで　[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェを…。",
-    "french": "… Bien, avant la touche finale,\nune petite pause avec le Parfait à la fraise…",
+    "french": "... Bien, avant la touche finale,\nune petite pause avec le Parfait à la fraise...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "あの[材料/ざいりょう]から　どんな[見/み]た[目/め]に[改造/かいぞう]されるのか\nヒヤヒヤしてたけど…　おばばさんってスゴイね！",
-    "french": "Je me demandais quelle tête elle aurait avec ces ingrédients,\nmais tu es incroyable, Mamie !",
+    "french": "Je me demandais quelle tête elle aurait avec\nces ingrédients, mais tu es incroyable, Mamie !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "…もしかして　おばば。\n[集/あつ]めてきたもの　[改良/かいりょう]の[道具/どうぐ]じゃなかったとか？",
-    "french": "… Dis, Mamie, ce qu'on t'a rapporté,\nce n'était pas vraiment pour l'amélioration, si ?",
+    "french": "... Dis, Mamie, ce qu'on t'a rapporté,\nce n'était pas vraiment pour l'amélioration, si ?",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "ば　ばかを[申/もう]すな！\nバッチリ[使/つか]ったわい！",
-    "french": "N… Ne dis pas de bêtises !\nJe m'en suis parfaitement servie !",
+    "french": "N... Ne dis pas de bêtises !\nJe m'en suis parfaitement servie !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "ただの[肩/かた]たたきの[道具/どうぐ]…？",
-    "french": "Juste pour te masser les épaules… ?",
+    "french": "Juste pour te masser les épaules... ?",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "そうび[品/ひん]を　[肩/かた]たたきに[使/つか]うなんて\nさすが　おばばさん…　[大物/おおもの]だ…。",
-    "french": "Se servir d'un équipement pour se masser les épaules…\nC'est bien Mamie… Quelle classe…",
+    "french": "Se servir d'un équipement pour se masser\nles épaules... C'est bien Mamie... Quelle classe...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "じ　じゃあ！\nイボイボシールドは…！？",
-    "french": "A… Alors !\nEt le Bouclier verruqueux… ?!",
+    "french": "A... Alors !\nEt le Bouclier verruqueux... ?!",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "[長/なが]く[座/すわ]っておると　[足/あし]が[冷/ひ]えるからのう。\n[足/あし]つぼマッサージとして[使/つか]ったわい。",
-    "french": "Quand on reste assise longtemps, on a froid aux pieds.\nJe m'en suis servie pour masser la plante de mes pieds.",
+    "french": "Assise longtemps, on a froid aux pieds.\nJe m'en suis servie pour me masser les pieds.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "[盾/たて]だし　けっこう[痛/いた]そうだけど…。",
-    "french": "C'est un bouclier, et ça a l'air de faire mal…",
+    "french": "C'est un bouclier, et ça a l'air de faire mal...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "そして　[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェは…。",
-    "french": "Et le Parfait à la fraise…",
+    "french": "Et le Parfait à la fraise...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "……どうせ　[食/た]べたんだろ？",
-    "french": "…… Tu l'as mangé, c'est ça ?",
+    "french": "... Tu l'as mangé, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "おぬしたちが　[持/も]ってきてくれたおかげで\nランクアップの[作業/さぎょう]が　はかどったわい！",
-    "french": "Grâce à ce que vous m'avez apporté,\nle travail de passage au rang supérieur a bien avancé !",
+    "french": "Grâce à ce que vous m'avez apporté, le travail\nde passage au rang supérieur a bien avancé !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "オレたちが　わざわざ[集/あつ]めてきたものって\n『ランクアップに[必要/ひつよう]な[材料/ざいりょう]』じゃなくて…。",
-    "french": "Ce qu'on a pris la peine de réunir,\nce n'était pas « le matériel nécessaire au passage de rang »…",
+    "french": "Ce qu'on a pris la peine de réunir, ce n'était pas\n« le matériel nécessaire au passage de rang »...",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "うむ？　いったいどうしたのじゃ？\nそんな　[物/もの]ほしげな[顔/かお]をしおって…。",
-    "french": "Hmm ? Qu'est-ce qui t'arrive ?\nTu en fais, une tête de quémandeur…",
+    "french": "Hmm ? Qu'est-ce qui t'arrive ?\nTu en fais, une tête de quémandeur...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "おばばさんに　お[願/ねが]いしたいことがあって…。",
-    "french": "J'ai un service à te demander, Mamie…",
+    "french": "J'ai un service à te demander, Mamie...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "えっと　おばばさんに　お[願/ねが]いしたくって…。",
-    "french": "Euh, j'aimerais vous demander un service, Mamie…",
+    "french": "Euh, j'aimerais vous demander un service, Mamie...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "おばばさんに　お[願/ねが]いしたいことが…。",
-    "french": "J'ai un service à vous demander, Mamie…",
+    "french": "J'ai un service à vous demander, Mamie...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "ムッフッフ…　[皆/みな]まで[言/い]わんでもよいぞ！\n[妖怪/ようかい]ウォッチの[強化/きょうか]を　したいんじゃろ？",
-    "french": "Hé hé hé… Pas besoin d'en dire plus !\nTu veux améliorer ta Yo-kai Watch, c'est ça ?",
+    "french": "Hé hé hé... Pas besoin d'en dire plus !\nTu veux améliorer ta Yo-kai Watch, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "おぬしの　[今/いま]のウォッチランクは[Ｃ/シー]…\n[次/つぎ]なるランクは　[Ｂ/ビー]じゃ！",
-    "french": "Ta Watch est actuellement au rang C…\nLe rang suivant, c'est le B !",
+    "french": "Ta Watch est actuellement au rang C...\nLe rang suivant, c'est le B !",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "どうじゃ？　[妖怪/ようかい]ウォッチのランクアップの[試練/しれん]…\n[受/う]ける[覚悟/かくご]は　あるか！？",
-    "french": "Alors ? L'épreuve de passage au rang supérieur de la Yo-kai Watch…\nes-tu prêt à la relever ?!",
+    "french": "Alors ? L'épreuve de passage au rang supérieur\nde la Yo-kai Watch... es-tu prêt à la relever ?!",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "は　はい！　がんばります。",
-    "french": "O… Oui ! Je vais faire de mon mieux.",
+    "french": "O... Oui ! Je vais faire de mon mieux.",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "…しかし　[強化/きょうか]するためには\nあるものが[足/た]りなくてのう。",
-    "french": "… Seulement, pour l'amélioration,\nil me manque certaines choses.",
+    "french": "... Seulement, pour l'amélioration,\nil me manque certaines choses.",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "あるもの…？\nそれって　なんですか？",
-    "french": "Certaines choses… ?\nLesquelles ?",
+    "french": "Certaines choses... ?\nLesquelles ?",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "あるもの…？\nそれって　なんだよ？",
-    "french": "Certaines choses… ?\nC'est quoi ?",
+    "french": "Certaines choses... ?\nC'est quoi ?",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "あるものって…！？",
-    "french": "Certaines choses… ?!",
+    "french": "Certaines choses... ?!",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[CG2][怪異/かいい]の[杖/つえ][C]に　[CG2]イボイボシールド[C]…\nそして　[CG2][姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ[C]じゃ！",
-    "french": "Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C]…\net un [CG2]Parfait à la fraise[C] !",
+    "french": "Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C]...\net un [CG2]Parfait à la fraise[C] !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ　って\n[食/た]べ[物/もの]ですよね…　[何/なに]に[使/つか]うんですか？",
-    "french": "Le Parfait à la fraise,\nc'est à manger, non… ? Ça sert à quoi ?",
+    "french": "Le Parfait à la fraise,\nc'est à manger, non... ? Ça sert à quoi ?",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "[本当/ほんとう]に　その３つでいいんですか？\n[完成形/かんせいけい]が　まったく[想像/そうぞう]できないんですけど…。",
-    "french": "Ces trois choses suffisent vraiment ?\nJe n'arrive pas du tout à imaginer le résultat…",
+    "french": "Ces trois choses suffisent vraiment ?\nJe n'arrive pas du tout à imaginer le résultat...",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ…？\nあの　どこに[使/つか]うんですか？",
-    "french": "Un Parfait à la fraise… ?\nEuh, ça sert à quoi ?",
+    "french": "Un Parfait à la fraise... ?\nEuh, ça sert à quoi ?",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "ちょ　ちょっと[待/ま]ってよ！\n[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェって　[何/なに]に[使/つか]うんだよ！？",
-    "french": "At… Attends !\nÀ quoi ça sert, un Parfait à la fraise ?!",
+    "french": "At... Attends !\nÀ quoi ça sert, un Parfait à la fraise ?!",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "[姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ…？\nそんなの　[何/なに]に[使/つか]うんですか…！？",
-    "french": "Un Parfait à la fraise… ?\nÀ quoi ça peut bien servir… ?!",
+    "french": "Un Parfait à la fraise... ?\nÀ quoi ça peut bien servir... ?!",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "…と　[言/い]ってみたものの\nどうやら　[他/ほか]にやることがあるようじゃな？",
-    "french": "… Enfin, c'est ce que je dis,\nmais on dirait que tu as autre chose à faire ?",
+    "french": "... Enfin, c'est ce que je dis,\nmais on dirait que tu as autre chose à faire ?",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "やることを[済/す]ませてから　また[来/く]るがよい。\nわしは　ここにおるでな…。",
-    "french": "Termine ce que tu as à faire, puis reviens.\nJe serai ici…",
+    "french": "Termine ce que tu as à faire, puis reviens.\nJe serai ici...",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "[CG2][怪異/かいい]の[杖/つえ][C]は[妖魔界/ようまかい]にあるお[店/みせ]で[売/う]っておるらしいのう。\nあとは[CR2]そうびカスタム[C]でも[手/て]に[入/はい]るらしいぞ！",
-    "french": "La [CG2]Baguette merveilleuse[C] se vend dans une boutique du monde des Yo-kai.\nOn peut aussi l'obtenir par la [CR2]création d'équipement[C] !",
+    "french": "La [CG2]Baguette merveilleuse[C] se vend chez les Yo-kai.\nOu via la [CR2]création d'équipement[C] !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "[CG2][姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ[C]は　[宝剣殿/ほうけんでん]などにいる\n[CG2]キュンシー[C]や[CG2]ズッキュンシー[C]が[落/お]とすぞい。",
-    "french": "Le [CG2]Parfait à la fraise[C] est lâché par [CG2]Pâquerette[C]\net [CG2]Cœurir[C], qu'on trouve notamment au pavillon de l'épée.",
+    "french": "Le [CG2]Parfait à la fraise[C] est lâché par [CG2]Pâquerette[C]\net [CG2]Cœurir[C], au pavillon de l'épée, entre autres.",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "おお　しっかり[材料/ざいりょう]を\n[持/も]ってきてくれたようじゃな…",
-    "french": "Oh, tu as bien rapporté\nle matériel…",
+    "french": "Oh, tu as bien rapporté\nle matériel...",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "って　まだ[装備中/そうびちゅう]のアイテムもあるではないか！\nこういうのは　きちんと[外/はず]してくるもんじゃぞ。",
-    "french": "Mais tu as encore des objets équipés !\nCe genre de chose, il faut le déséquiper avant de venir.",
+    "french": "Mais tu as encore des objets équipés ! Ce genre\nde chose, il faut le déséquiper avant de venir.",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "[CG2][怪異/かいい]の[杖/つえ][C]と[CG2]イボイボシールド[C]は\n[装備/そうび]していない[状態/じょうたい]で　１つずつ[用意/ようい]しておくれ。",
-    "french": "Prépare une [CG2]Baguette merveilleuse[C] et un [CG2]Bouclier verruqueux[C],\nnon équipés, un exemplaire de chaque.",
+    "french": "Prépare une [CG2]Baguette merveilleuse[C] et un [CG2]Bouclier\nverruqueux[C], non équipés, un exemplaire de chaque.",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "もちものアプリから　『そうび』を[選/えら]べば\n[誰/だれ]が[身/み]に[着/つ]けているのか　[分/わ]かりやすいぞい。",
-    "french": "Dans l'application Inventaire, si tu choisis « Équipement »,\ntu verras facilement qui porte quoi.",
+    "french": "Dans l'application Inventaire, si tu choisis\n« Équipement », tu verras facilement qui porte quoi.",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "おばばさん\n[言/い]われたものを　[持/も]ってきたけど…。",
-    "french": "Mamie,\nj'ai apporté ce que vous m'avez demandé, mais…",
+    "french": "Mamie,\nj'ai apporté ce que vous m'avez demandé, mais...",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "これが[妖怪/ようかい]ウォッチの[強化/きょうか]に\n[使/つか]えるとは　[思/おも]えないんだけど…。",
-    "french": "Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch…",
+    "french": "Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch...",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "これが[妖怪/ようかい]ウォッチの[強化/きょうか]に\n[使/つか]えるとは　[思/おも]えないんですけど…。",
-    "french": "Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch…",
+    "french": "Je ne vois pas comment ça peut servir\nà améliorer la Yo-kai Watch...",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "[妖怪/ようかい]ウォッチを[強化/きょうか]するのに\nこれが[必要/ひつよう]とは　[思/おも]えないんだけど…。",
-    "french": "Je ne crois pas qu'on ait besoin de ça\npour améliorer la Yo-kai Watch…",
+    "french": "Je ne crois pas qu'on ait besoin de ça\npour améliorer la Yo-kai Watch...",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "[CG2][怪異/かいい]の[杖/つえ][C]に　[CG2]イボイボシールド[C]\n[CG2][姫/ひめ]イチゴ★[Ｐ/プリンセス]パフェ[C]…。",
-    "french": "Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C],\nun [CG2]Parfait à la fraise[C]…",
+    "french": "Une [CG2]Baguette merveilleuse[C], un [CG2]Bouclier verruqueux[C],\nun [CG2]Parfait à la fraise[C]...",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "すみません…。\nやっぱり　もうちょっと[待/ま]ってください。",
-    "french": "Désolé…\nFinalement, attendez encore un peu.",
+    "french": "Désolé...\nFinalement, attendez encore un peu.",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "うーん…。\nやっぱり　もうちょっと[待/ま]ってください。",
-    "french": "Hmm…\nFinalement, attendez encore un peu.",
+    "french": "Hmm...\nFinalement, attendez encore un peu.",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "うーん…。\nやっぱり　あとで[渡/わた]すよ。",
-    "french": "Hmm…\nFinalement, je te les donnerai plus tard.",
+    "french": "Hmm...\nFinalement, je te les donnerai plus tard.",
     "review": "manual",
     "locations": [
       [
@@ -903,7 +903,7 @@
   },
   {
     "source": "なっ！？　[後/あと]でじゃと？\n[焦/じ]らすのう～…！",
-    "french": "Quoi ?! Plus tard ?\nTu me fais languir… !",
+    "french": "Quoi ?! Plus tard ?\nTu me fais languir... !",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "パフェは　[何/なに]に[使/つか]うんだろう。\nクリームでも[挟/はさ]むのか…？",
-    "french": "À quoi peut bien servir le parfait ?\nPour y mettre de la crème… ?",
+    "french": "À quoi peut bien servir le parfait ?\nPour y mettre de la crème... ?",
     "review": "manual",
     "locations": [
       [

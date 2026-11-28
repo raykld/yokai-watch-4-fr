@@ -12,7 +12,7 @@
   },
   {
     "source": "[実/じつ]は　このところ\n[少々困/しょうしょうこま]ったことがあってな…。",
-    "french": "En fait, ces derniers temps,\nj'ai un petit souci…",
+    "french": "En fait, ces derniers temps,\nj'ai un petit souci...",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "ああ…　[実/じつ]はフウとライが…\nシャドウサイドに　なれなくなってしまったのだ…。",
-    "french": "Oui… En fait, Démoni et Onirick…\nne peuvent plus prendre leur forme Crépuscule…",
+    "french": "Oui... En fait, Démoni et Onirick...\nne peuvent plus prendre leur forme Crépuscule...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "えっ　シャドウサイドになれない…？",
-    "french": "Hein ? Ils ne peuvent plus prendre leur forme Crépuscule… ?",
+    "french": "Hein ?\nIls ne peuvent plus prendre leur forme Crépuscule... ?",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[見/み]ての[通/とお]りだが　どうもたるんでいてな…\n[完全/かんぜん]にダラけきってしまっているのだ…。",
-    "french": "Comme vous le voyez, ils se sont ramollis…\nIls sont complètement avachis…",
+    "french": "Comme vous le voyez, ils se sont ramollis...\nIls sont complètement avachis...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "（かわいい………。）",
-    "french": "(Trop mignons………)",
+    "french": "(Trop mignons...)",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[風神雷神/ふうじんらいじん]の　あの[勇/いさ]ましい[肉体/にくたい]があってこそ\n[本来/ほんらい]の[力/ちから]を[発揮/はっき]できるというもの…。",
-    "french": "C'est avec le corps vaillant de Ventonile et Élecrick\nqu'ils peuvent déployer leur vraie force…",
+    "french": "C'est avec le corps vaillant de Ventonile et Élecrick\nqu'ils peuvent déployer leur vraie force...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "その[名/な]も　[CR2]フウ・ライの[試練/しれん][C]だ…！",
-    "french": "Elle s'appelle [CR2]l'épreuve de Démoni et Onirick[C]… !",
+    "french": "Elle s'appelle [CR2]l'épreuve de Démoni et Onirick[C]... !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "お[前/まえ]たち…　[風神雷神/ふうじんらいじん]になれないまま\n[妖魔界/ようまかい]にもしものことがあったら　どうするのだ…。",
-    "french": "Vous deux… si quelque chose arrivait au monde des Yo-kai\nalors que vous ne pouvez plus devenir Ventonile et Élecrick, que feriez-vous…",
+    "french": "Vous deux... si le monde des Yo-kai était menacé\nsans Ventonile ni Élecrick, que feriez-vous...",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "そこで　[妖怪探偵団/ようかいたんていだん]のお[前/まえ]たちにも\n[試練/しれん]の[手/て][助/だす]けをしてほしいのだ。",
-    "french": "C'est pourquoi j'aimerais que vous, les détectives Yo-kai,\nles aidiez à passer cette épreuve.",
+    "french": "C'est pourquoi j'aimerais que vous, les détectives\nYo-kai, les aidiez à passer cette épreuve.",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "[CR2][双剣山/そうけんざん][C]にて　まれに[発見/はっけん]されるといわれる\n[CG2][七色/なないろ]の[羽/はね][C]を[見/み]つけてきてほしいのだ。",
-    "french": "Je voudrais qu'ils rapportent une [CG2]plume aux sept couleurs[C],\nqu'on trouverait parfois au [CR2]Mont Zéphyr[C].",
+    "french": "Je voudrais qu'ils rapportent une [CG2]plume aux sept\ncouleurs[C], qu'on trouverait parfois au [CR2]Mont Zéphyr[C].",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "[双剣山/そうけんざん]で…。",
-    "french": "Au Mont Zéphyr…",
+    "french": "Au Mont Zéphyr...",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "[七色/なないろ]の[羽/はね]をさがす…。",
-    "french": "Chercher une plume aux sept couleurs…",
+    "french": "Chercher une plume aux sept couleurs...",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "フウとライが　[風神雷神/ふうじんらいじん]になれぬ[今/いま]\n[２人/ふたり]だけで[行/い]かせるには　やはり[心配/しんぱい]でな…。",
-    "french": "Tant qu'ils ne peuvent pas devenir Ventonile et Élecrick,\nles laisser y aller seuls m'inquiète…",
+    "french": "Tant qu'ils ne peuvent pas devenir Ventonile\net Élecrick, les laisser y aller seuls m'inquiète...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "そんなに[心配/しんぱい]なら\nカイラ[様/さま]が　ついていったらいいのに…。",
-    "french": "Si vous êtes aussi inquiet,\nvous pourriez les accompagner…",
+    "french": "Si vous êtes aussi inquiet,\nvous pourriez les accompagner...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "そ　そんなに[心配/しんぱい]なら\nカイラ[様/さま]が　ついていったらいいのに…。",
-    "french": "S… Si vous êtes aussi inquiet,\nvous pourriez les accompagner…",
+    "french": "S... Si vous êtes aussi inquiet,\nvous pourriez les accompagner...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "フウとライには　[道中/どうちゅう]にも[試練/しれん]を[用意/ようい]している。\nもしものことがあったら　[助/たす]けてやってほしい。",
-    "french": "J'ai aussi préparé des épreuves en chemin pour Démoni et Onirick.\nSi jamais il leur arrive quelque chose, aidez-les.",
+    "french": "J'ai aussi préparé des épreuves pour Démoni\net Onirick. S'il leur arrive quelque chose, aidez-les.",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "（[試練/しれん]なのに　[助/たす]けちゃっていいんだ…。）",
-    "french": "(C'est une épreuve, mais on a le droit de les aider…)",
+    "french": "(C'est une épreuve, mais on a le droit de les aider...)",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "（[試練/しれん]なのに　[助/たす]けちゃっていいのかな…。）",
-    "french": "(C'est une épreuve, mais on a le droit de les aider… ?)",
+    "french": "(C'est une épreuve, mais on a le droit de les aider... ?)",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "（[試練/しれん]なのに　[助/たす]けちゃっていいのか…。）",
-    "french": "(C'est une épreuve, mais on a le droit de les aider…)",
+    "french": "(C'est une épreuve, mais on a le droit de les aider...)",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "そうか…　[困/こま]ったな。",
-    "french": "Je vois… C'est ennuyeux.",
+    "french": "Je vois... C'est ennuyeux.",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "うう…　おなかがすいて…。",
-    "french": "Ouh… on a faim…",
+    "french": "Ouh... on a faim...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "もしかして…　それくれるのか…？",
-    "french": "Tu… tu nous donnes ça… ?",
+    "french": "Tu... tu nous donnes ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "た　たすかったぞ…！",
-    "french": "On… on est sauvés… !",
+    "french": "On... on est sauvés... !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "あ　ありがたや…！",
-    "french": "M… merci infiniment… !",
+    "french": "M... merci infiniment... !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "たおれるなど　なさけない…\nしかし　このそばの[香/かお]り…　やはりカクベツだ！",
-    "french": "S'écrouler comme ça, quelle honte…\nMais ce parfum de soba… c'est vraiment exceptionnel !",
+    "french": "S'écrouler comme ça, quelle honte... Mais\nce parfum de soba... c'est vraiment exceptionnel !",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "[手助/てだす]け　カンシャする！\nむう…　このうどんのモチモチ[具合/ぐあい]…　サイコーだな！",
-    "french": "Merci pour votre aide !\nMmh… ces udon, si moelleux… c'est trop bon !",
+    "french": "Merci pour votre aide !\nMmh... ces udon, si moelleux... c'est trop bon !",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "まだまだ　[先/さき]はながい…\nおまえたちも　きをつけるのだぞ。",
-    "french": "La route est encore longue…\nfaites attention, vous aussi.",
+    "french": "La route est encore longue...\nfaites attention, vous aussi.",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "さいごにお[寿司/すし]がたべたい…。",
-    "french": "Avant de mourir, on voudrait manger des sushis…",
+    "french": "Avant de mourir, on voudrait manger des sushis...",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "そ　それは[CG2][極上/ごくじょう]にぎり[C]…！",
-    "french": "C… c'est un [CG2]plateau de sushis[C]… !",
+    "french": "C... c'est un [CG2]plateau de sushis[C]... !",
     "review": "manual",
     "locations": [
       [

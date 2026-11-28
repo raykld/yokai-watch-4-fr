@@ -45,7 +45,7 @@
   },
   {
     "source": "もともと　この[神社/じんじゃ]には\n[長/なが]らく[仕/つか]えていた　キツネの[妖怪/ようかい]がいたのだが…",
-    "french": "À l'origine, un Yo-kai renard\nservait ce sanctuaire depuis longtemps…",
+    "french": "À l'origine, un Yo-kai renard\nservait ce sanctuaire depuis longtemps...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[仕/つか]える[者/もの]のいない[神社/じんじゃ]を　[放/ほう]っておくと\n[悪/わる]い[妖怪/ようかい]がとりつき　[周/まわ]りに[害/がい]を[与/あた]えてしまう。",
-    "french": "Si on laisse à l'abandon un sanctuaire sans gardien,\nde mauvais Yo-kai s'en emparent et nuisent aux alentours.",
+    "french": "Un sanctuaire sans gardien laissé à l'abandon\nattire les mauvais Yo-kai, qui nuisent alentour.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "そうなる[前/まえ]に　[新/あら]たな[妖怪/ようかい]を[見/み]つけ\n[神社/じんじゃ]に　[力/ちから]を[取/と]り[戻/もど]してやらねばならん。",
-    "french": "Avant que cela n'arrive, il faut trouver un nouveau Yo-kai\net rendre sa force au sanctuaire.",
+    "french": "Avant que cela n'arrive, il faut trouver un nouveau\nYo-kai et rendre sa force au sanctuaire.",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "しかし　[適任者/てきにんしゃ]が[見/み]つからなくてな…。\nさて　どうしたものか…。",
-    "french": "Mais je ne trouve personne qui convienne…\nQue faire…",
+    "french": "Mais je ne trouve personne qui convienne...\nQue faire...",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[大変/たいへん]だなぁ…。\n[何/なに]か　[手伝/てつだ]えることはない？",
-    "french": "C'est compliqué…\nOn peut t'aider ?",
+    "french": "C'est compliqué...\nOn peut t'aider ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[大変/たいへん]なんだね…。\n[何/なに]か　[手伝/てつだ]えることはない？",
-    "french": "C'est compliqué…\nOn peut t'aider ?",
+    "french": "C'est compliqué...\nOn peut t'aider ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[大変/たいへん]だなぁ…。\n[何/なに]か　[手伝/てつだ]えることはないか？",
-    "french": "C'est compliqué…\nOn peut t'aider ?",
+    "french": "C'est compliqué...\nOn peut t'aider ?",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "では　[CR2][過去/かこ]のさくら[元町/もとまち][C]にいって\nここと[似/に]たような　[CR2][稲荷神社/いなりじんじゃ][C]を[訪/たず]ねてくれないか？",
-    "french": "Alors, allez à [CR2]Granval du Passé[C]\net rendez-vous dans un [CR2]sanctuaire Inari[C] semblable à celui-ci.",
+    "french": "Alors, allez à [CR2]Granval du Passé[C] et rendez-vous\ndans un [CR2]sanctuaire Inari[C] semblable à celui-ci.",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "そこにも　[CG2]キツネの[妖怪/ようかい][C]が[宿/やど]っているはずだ。\n[相談/そうだん]すれば　[他/ほか]の[妖怪/ようかい]を[紹介/しょうかい]してくれるかもしれない。",
-    "french": "Un [CG2]Yo-kai renard[C] doit y habiter, lui aussi.\nEn lui demandant conseil, il vous présentera peut-être un autre Yo-kai.",
+    "french": "Un [CG2]Yo-kai renard[C] doit y vivre aussi.\nIl vous présentera peut-être un autre Yo-kai.",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "[実/じつ]は　ちょっと[相談/そうだん]があって…。",
-    "french": "En fait, on voudrait te demander conseil…",
+    "french": "En fait, on voudrait te demander conseil...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "[未来/みらい]の[龍見川端/たつみかわばた]にある　[稲荷神社/いなりじんじゃ]に[仕/つか]えてくれる\nキツネの[妖怪/ようかい]を[探/さが]してるんだ。",
-    "french": "On cherche un Yo-kai renard pour servir le sanctuaire Inari\nd'Émerade, dans le futur.",
+    "french": "On cherche un Yo-kai renard pour servir\nle sanctuaire Inari d'Émerade, dans le futur.",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "[未来/みらい]の[龍見川端/たつみかわばた]にある　[稲荷神社/いなりじんじゃ]に[仕/つか]えてくれる\nキツネの[妖怪/ようかい]を[探/さが]しているの。",
-    "french": "On cherche un Yo-kai renard pour servir le sanctuaire Inari\nd'Émerade, dans le futur.",
+    "french": "On cherche un Yo-kai renard pour servir\nle sanctuaire Inari d'Émerade, dans le futur.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "[未来/みらい]の[龍見川端/たつみかわばた]にある　[稲荷神社/いなりじんじゃ]に[仕/つか]えてくれる\nキツネの[妖怪/ようかい]を[探/さが]してんだ。",
-    "french": "On cherche un Yo-kai renard pour servir le sanctuaire Inari\nd'Émerade, dans le futur.",
+    "french": "On cherche un Yo-kai renard pour servir\nle sanctuaire Inari d'Émerade, dans le futur.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "その[神社/じんじゃ]には　[誰/だれ]も[妖怪/ようかい]が[宿/やど]っていなくて…\n[人/ひと]も[少/すく]ないし　[困/こま]っててさ…。",
-    "french": "Aucun Yo-kai n'habite ce sanctuaire…\nIl y a peu de visiteurs, c'est embêtant…",
+    "french": "Aucun Yo-kai n'habite ce sanctuaire...\nIl y a peu de visiteurs, c'est embêtant...",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "その[神社/じんじゃ]には　[誰/だれ]も[妖怪/ようかい]が[宿/やど]っていなくて…\n[人/ひと]も[少/すく]ないし　[困/こま]っててね…。",
-    "french": "Aucun Yo-kai n'habite ce sanctuaire…\nIl y a peu de visiteurs, c'est embêtant…",
+    "french": "Aucun Yo-kai n'habite ce sanctuaire...\nIl y a peu de visiteurs, c'est embêtant...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "ふむ…　[未来/みらい]の[稲荷神社/いなりじんじゃ]か…。",
-    "french": "Hm… Le sanctuaire Inari du futur…",
+    "french": "Hm... Le sanctuaire Inari du futur...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "かわいい[系/けい]のキツネ[妖怪/ようかい]か…。\nありがとう　[探/さが]してみるよ！",
-    "french": "Un Yo-kai renard mignon…\nMerci, on va chercher !",
+    "french": "Un Yo-kai renard mignon...\nMerci, on va chercher !",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "かわいい[系/けい]のキツネ[妖怪/ようかい]か…。\nありがとう　[探/さが]してみるね！",
-    "french": "Un Yo-kai renard mignon…\nMerci, on va chercher !",
+    "french": "Un Yo-kai renard mignon...\nMerci, on va chercher !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "かわいい[系/けい]のキツネ[妖怪/ようかい]か…。\nありがとう　[探/さが]してみるよ。",
-    "french": "Un Yo-kai renard mignon…\nMerci, on va chercher.",
+    "french": "Un Yo-kai renard mignon...\nMerci, on va chercher.",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[今時/いまどき]の[若者/わかもの]にもウケる　[CR2]かわいい[系/けい]のキツネ[妖怪/ようかい][C]\nだったよね…。",
-    "french": "Un [CR2]Yo-kai renard mignon[C]\nqui plaise aux jeunes d'aujourd'hui…",
+    "french": "Un [CR2]Yo-kai renard mignon[C]\nqui plaise aux jeunes d'aujourd'hui...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[今時/いまどき]の[若者/わかもの]にもウケる　[CR2]かわいい[系/けい]のキツネ[妖怪/ようかい][C]\nだったよな…。",
-    "french": "Un [CR2]Yo-kai renard mignon[C]\nqui plaise aux jeunes d'aujourd'hui, c'est ça…",
+    "french": "Un [CR2]Yo-kai renard mignon[C]\nqui plaise aux jeunes d'aujourd'hui, c'est ça...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[CR2]メインメンバー[C]に[入/い]れている[妖怪/ようかい]を\nキュウビに　[見/み]せてみようかな…。<SEL0001/0/1>",
-    "french": "Et si je montrais à Kyubi\nles Yo-kai de mon [CR2]équipe principale[C]… ?<SEL0001/0/1>",
+    "french": "Et si je montrais à Kyubi\nles Yo-kai de mon [CR2]équipe principale[C]... ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "…おや？",
-    "french": "… Hm ?",
+    "french": "... Hm ?",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[神社/じんじゃ]に　[仕/つか]えられそうな\nキツネ[妖怪/ようかい]は　いないようだが…。",
-    "french": "Je ne vois aucun Yo-kai renard\ncapable de servir le sanctuaire…",
+    "french": "Je ne vois aucun Yo-kai renard\ncapable de servir le sanctuaire...",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "あれ　[間違/まちが]えたかな…。",
-    "french": "Hein, je me suis trompé… ?",
+    "french": "Hein, je me suis trompé... ?",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "[今時/いまどき]の[若者/わかもの]にもウケる　[CR2]かわいい[系/けい]のキツネ[妖怪/ようかい][C]か…。\n[他/ほか]の[妖怪/ようかい]を　[連/つ]れて[来/き]てみよう…。",
-    "french": "Un [CR2]Yo-kai renard mignon[C] qui plaise aux jeunes d'aujourd'hui…\nAmenons un autre Yo-kai…",
+    "french": "Un [CR2]Yo-kai renard mignon[C] qui plaise aux jeunes\nd'aujourd'hui... Amenons un autre Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "ごめん　また[今度/こんど]で…。",
-    "french": "Désolée, une autre fois…",
+    "french": "Désolée, une autre fois...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "そうか…　もし[見/み]つけたら\nいつでも　[声/こえ]をかけてくれ。",
-    "french": "Je vois… Si vous en trouvez un,\nvenez me voir quand vous voulez.",
+    "french": "Je vois... Si vous en trouvez un,\nvenez me voir quand vous voulez.",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "ま　[協力/きょうりょく]はするけどさ。\n[今度/こんど]はいったい　どんな[妖怪/ようかい]を[探/さが]して…。",
-    "french": "Bon, je vais vous aider.\nQuel genre de Yo-kai cherchez-vous cette fois…",
+    "french": "Bon, je vais vous aider.\nQuel genre de Yo-kai cherchez-vous cette fois...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "いや　[今日/きょう]はそういうのじゃなくて…。\n[未来/みらい]の[稲荷神社/いなりじんじゃ]の　[報告/ほうこく]に[来/き]ただけ！",
-    "french": "Non, aujourd'hui, ce n'est pas ça…\nOn vient juste te donner des nouvelles du sanctuaire Inari du futur !",
+    "french": "Non, aujourd'hui, ce n'est pas ça... On vient juste te\ndonner des nouvelles du sanctuaire Inari du futur !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "いや　[今日/きょう]はそういうのじゃなくて…。\n[未来/みらい]の[稲荷神社/いなりじんじゃ]の　[報告/ほうこく]に[来/き]ただけ。",
-    "french": "Non, aujourd'hui, ce n'est pas ça…\nOn vient juste te donner des nouvelles du sanctuaire Inari du futur.",
+    "french": "Non, aujourd'hui, ce n'est pas ça... On vient juste te\ndonner des nouvelles du sanctuaire Inari du futur.",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "いや　[今日/きょう]はそういうのじゃなくて…。\n[未来/みらい]の[稲荷神社/いなりじんじゃ]の　[報告/ほうこく]に[来/き]ただけだ！",
-    "french": "Non, aujourd'hui, ce n'est pas ça…\nOn vient juste te donner des nouvelles du sanctuaire Inari du futur !",
+    "french": "Non, aujourd'hui, ce n'est pas ça... On vient juste te\ndonner des nouvelles du sanctuaire Inari du futur !",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "コンたんのおかげで　[稲荷神社/いなりじんじゃ]に[活気/かっき]が[戻/もど]ったよ。\n[未来/みらい]のキュウビが　「[世話/せわ]になった」だってさ。",
-    "french": "Grâce à Jeniflair, le sanctuaire Inari a retrouvé de la vie.\nLe Kyubi du futur te dit « merci pour ton aide ».",
+    "french": "Grâce à Jeniflair, le sanctuaire Inari revit.\nLe Kyubi du futur te dit « merci pour ton aide ».",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "コンたんのおかげで　[稲荷神社/いなりじんじゃ]に[活気/かっき]が[戻/もど]ったよ。\n[未来/みらい]のキュウビが　「[世話/せわ]になった」だって。",
-    "french": "Grâce à Jeniflair, le sanctuaire Inari a retrouvé de la vie.\nLe Kyubi du futur te dit « merci pour ton aide ».",
+    "french": "Grâce à Jeniflair, le sanctuaire Inari revit.\nLe Kyubi du futur te dit merci pour ton aide.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "コンたんのおかげで　[稲荷神社/いなりじんじゃ]に[活気/かっき]が[戻/もど]ったよ。\n[未来/みらい]のキュウビが　「[世話/せわ]になった」だとよ。",
-    "french": "Grâce à Jeniflair, le sanctuaire Inari a retrouvé de la vie.\nLe Kyubi du futur te dit « merci pour ton aide », paraît-il.",
+    "french": "Grâce à Jeniflair, le sanctuaire Inari revit.\nLe Kyubi du futur te remercie, paraît-il.",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "きみたちにも　ずいぶんと[手伝/てつだ]ってもらったね。\nキュウビ[一族/いちぞく]を[代表/だいひょう]して　[礼/れい]を[言/い]わせてもらうよ。",
-    "french": "Vous m'avez beaucoup aidé, vous aussi.\nAu nom du clan des Kyubi, permettez-moi de vous remercier.",
+    "french": "Vous m'avez beaucoup aidé, vous aussi. Au nom\ndu clan des Kyubi, permettez-moi de vous remercier.",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "…ふむ。",
-    "french": "… Hm.",
+    "french": "... Hm.",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "きみたちには　とびきりのごほうび…。\nボクのアークを　プレゼントしよう。",
-    "french": "Pour vous, une récompense exceptionnelle…\nJe vous offre mon Sésame.",
+    "french": "Pour vous, une récompense exceptionnelle...\nJe vous offre mon Sésame.",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "キツネの[姿/すがた]をした[光/ひかり]か…。\n[様子/ようす]を　[見/み]に[行/い]ってみよう",
-    "french": "Une lumière en forme de renard…\nAllons voir ce qui se passe.",
+    "french": "Une lumière en forme de renard...\nAllons voir ce qui se passe.",
     "review": "manual",
     "locations": [
       [

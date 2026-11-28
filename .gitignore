@@ -26,3 +26,10 @@ resultat final/
 livrables/images_mod/
 travail/francais/verification-construction.json
 travail/diary_original/
+# Sauvegardes personnelles et données dérivées du jeu (police) ou générées par les analyses
+*.rar
+livrables/sauvegardes-jeu-avant-import/
+travail/francais/police_*.json
+travail/francais/analyse.json
+travail/francais/largeurs*.json
+travail/francais/dialogues_trop_longs.json

@@ -4,7 +4,7 @@
 # 空亡 = Mavrilyos ; カイラ = Ananta ; 妖水晶 = cristal démoniaque ; ヒカリオロチ = Luminoct ; 魔導鏡 = miroir magique
 
 @ev81_0400
-0 Objets de combat, objets de combat…\nJe leur envoie ça, ça devrait aller !!
+0 Objets de combat, objets de combat...\nJe leur envoie ça, ça devrait aller !!
 @ev81_0500
 0 Ça, ça a l'air utile !\nJe vais le faire utiliser à tout le monde !!
 @ev81_0600
@@ -14,9 +14,9 @@
 @ev81_0800
 0 Merci pour la livraison, Doron !\nConduis prudemment au retour aussi !
 @ev81_0900
-0 Les objets sont arrivés !\nCe sont sûrement de bons objets… je crois !
+0 Les objets sont arrivés !\nCe sont sûrement de bons objets... je crois !
 @ev81_1000
-0 Gnark gnark… Livraison terminée !\nJ'imagine déjà leurs visages ravis ♪
+0 Gnark gnark... Livraison terminée !\nJ'imagine déjà leurs visages ravis ♪
 
 @ev81_2100
 0 D'abord, attaquez à fond\npour [CR]envoyer valser[C] le Yo-kai !!
@@ -27,11 +27,11 @@
 0 [CR]Maintenez[C] <CMD_VACUUM>\npour arracher son [CR]âme[C] !
 
 @ev81_3100
-0 Haa, j'ai soif…\nVenez à moi, [CR]mes beaux garçons[C] !!
+0 Haa, j'ai soif...\nVenez à moi, [CR]mes beaux garçons[C] !!
 1 Quoiii ! La [CR]nourriture d'Inamygal[C],\nce sont ces beaux garçons ?!
-2 Dommage… Ta Hache abîmale\n[CR]ne les atteindra pas[C] !!
+2 Dommage... Ta Hache abîmale\n[CR]ne les atteindra pas[C] !!
 @ev81_3200
-0 Allez, mes beaux hommes…\nJe vais aspirer toute votre énergie et votre âme !
+0 Allez, mes beaux hommes...\nJe vais aspirer toute votre énergie et votre âme !
 1 Les beaux garçons sont en grand danger !\nÀ ce rythme, ils vont mourir !
 2 Ripostons nous aussi [CR]par aspiration[C] !\nUtilisons notre « truc » habituel !
 @ev81_3300
@@ -43,13 +43,13 @@
 @ev81_3600
 0 Bravo !\nJ'ai terriblement souffert !
 @ev81_3700
-0 Vous m'avez sauvé… !\nLa liberté, c'est merveilleux ☆
+0 Vous m'avez sauvé... !\nLa liberté, c'est merveilleux ☆
 @ev81_3800
 0 Le voilà ! Le coup de poing du beau gosse !\nMême Inamygal en a le tournis !
 1 Vite, c'est le moment !\nSuivons les beaux garçons !!
 @ev81_3900
-0 Aaah, c'était délicieux…\nJe me sens rajeunie de cent ans ♥
-1 Et maintenant… vous autres,\nje vais vous massacrer !!
+0 Aaah, c'était délicieux...\nJe me sens rajeunie de cent ans ♥
+1 Et maintenant... vous autres,\nje vais vous massacrer !!
 @ev81_3950
 0 Incroyaaaable !!\nLes beaux garçons sont tout ficelés !
 1 C'est dangereux,\nfaites bien attentiooon !!
@@ -57,8 +57,8 @@
 @ev81_4100
 0 Hmm ! On dirait qu'une attaque\nterrible se prépare !!
 @ev81_4110
-0 Aïe ! Le ventre d'Owl…\nc'était un trou noir ?!
-1 Gnark gnark…\nJ'ai eu une super idée !
+0 Aïe ! Le ventre d'Owl...\nc'était un trou noir ?!
+1 Gnark gnark...\nJ'ai eu une super idée !
 2 Je vais vous envoyer plein de trucs\n[CR]qu'il serait marrant de lui faire aspirer[C] !!
 @ev81_4200
 0 Originaire du monde des Yo-kai : le [CR]piment extra-fort[C] !\nAspire, Owl, aspire !
@@ -67,38 +67,38 @@
 @ev81_4300
 0 Une [CR]pierre Yo-électrique[C] chargée à bloc !\nQu'est-ce qui se passe s'il l'aspire ?!
 @ev81_4310
-0 Oh, il a aspiré la [CR]pierre Yo-électrique[C] !\n… Manger une pile, c'est grave, non ?
+0 Oh, il a aspiré la [CR]pierre Yo-électrique[C] !\n... Manger une pile, c'est grave, non ?
 @ev81_4400
-0 Euh, voyons voir ? [CR]La bombe Yo-kai se multiplie\ndans le corps quand on la mange[C]… ?
+0 Euh, voyons voir ? [CR]La bombe Yo-kai se multiplie\ndans le corps quand on la mange[C]... ?
 1 Hein, c'est pas dangereux, ça ?!\nQu'est-ce qui se passe s'il l'aspire ?!
 @ev81_4410
-0 Il a aspiré la [CR]bombe Yo-kai[C] !!\nElle se multiplie quand on la mange… ça veut dire quoi ?
+0 Il a aspiré la [CR]bombe Yo-kai[C] !!\nElle se multiplie quand on la mange... ça veut dire quoi ?
 @ev81_4500
 0 Le [CR]savon Yo-kai[C] est arrivé !\nIl paraît qu'il glisse énormément !
 @ev81_4550
-0 Il a aspiré le [CR]savon Yo-kai[C] !!\nÇa… ça doit être dégoûtaaant !!
+0 Il a aspiré le [CR]savon Yo-kai[C] !!\nÇa... ça doit être dégoûtaaant !!
 @ev81_4600
 0 Le [CR]gâteau Yo-kai[C], c'est un super aliment santé\nqui remet en forme, paraît-il !
 1 Une fois requinqué, Owl va peut-être\nredevenir comme avant !?
 @ev81_4610
 0 Il a aspiré le [CR]gâteau Yo-kai[C] !!\nOwl, place à la santé !
 @ev81_4700
-0 Hein ?! Owl…\nil n'a pas un truc qui lui sort de la bouche… ?
+0 Hein ?! Owl...\nil n'a pas un truc qui lui sort de la bouche... ?
 1 C'est peut-être l'effet du gâteau Yo-kai,\nqui [CR]fait sortir ce qui est mauvais[C] !
 2 Pour la santé d'Owl,\n[CR]extrayons ce truc[C] !
 @ev81_4750
 0 Waaaaaah !!\nUn truc énorme est sorti !
-1 C'est… [CR]un amas de rancune ultra-dangereux[C] !\nÇa ne peut être que mauvais pour lui !
-2 On a réussi à faire sortir [CR]le mal[C]…\nDétruisons-le ici même !!
+1 C'est... [CR]un amas de rancune ultra-dangereux[C] !\nÇa ne peut être que mauvais pour lui !
+2 On a réussi à faire sortir [CR]le mal[C]...\nDétruisons-le ici même !!
 @ev81_4800
 0 Ouais !\n[CR]Amas de rancune[C] détruit !!
 1 Owl souffre aussi,\nmais c'est pour le sauver !!
-2 Pardon, Owl !\nRemets-toi vite… !!
+2 Pardon, Owl !\nRemets-toi vite... !!
 
 @ev81_5000
 0 Yoros ! Pourquoi as-tu tant de mal\navec des adversaires aussi faibles !!
 @ev81_5100
-0 Comment osez-vous, mon maître… !\nSire Sodartha, je viens vous prêter main-forte !!
+0 Comment osez-vous, mon maître... !\nSire Sodartha, je viens vous prêter main-forte !!
 @ev81_5200
 0 Waaah ! C'est chaud, ça !\nIl dégage une [CR]aura meurtrière[C] de malade !
 1 Comme quand on a sauvé Junyor !\n[CR]Utilise le pouvoir de la Watch ![C] Vas-y !!
@@ -107,17 +107,17 @@
 1 Kyryn est épuisé !\n[CR]C'est le moment[C] ! Vas-y !!
 @ev81_5400
 0 L'aura meurtrière de Kyryn, c'est grave !\nMais on peut [CR]utiliser le pouvoir de la Watch[C] !
-1 Le pouvoir de la Watch…\nBon, la prochaine fois, je vais m'en occuper !
+1 Le pouvoir de la Watch...\nBon, la prochaine fois, je vais m'en occuper !
 @ev81_5500
 0 Ouah !\nSuzaku dégage aussi une [CR]aura meurtrière[C] !!
-1 … Alors on peut utiliser [CR]ça[C] !\nAllez, je compte sur toi, Yo-kai Watch !!
+1 ... Alors on peut utiliser [CR]ça[C] !\nAllez, je compte sur toi, Yo-kai Watch !!
 @ev81_5600
 0 Ouaaaaais !!\n[CR]Aspiration d'aura meurtrière[C] réussie !!
 1 Suzaku chancelle aussi !\nAttaque générale tant qu'on peut !!
 @ev81_5700
-0 Ouah ! C'était quoi, ça ?!\nUn oiseau est apparu… !?
+0 Ouah ! C'était quoi, ça ?!\nUn oiseau est apparu... !?
 1 C'est la [CR]forme de bête mythique[C]\ndu dieu guerrier Suzaku !!
-2 Il sait même faire ça… !\nUn adversaire coriace, ce Suzaku !!
+2 Il sait même faire ça... !\nUn adversaire coriace, ce Suzaku !!
 @ev81_5800
 0 Hé, regardez Babouchka !!\nElle n'arrive pas à retirer son couteau, elle panique !
 1 Elle dégage une [CR]aura meurtrière[C] énorme !!\nOn ne pourrait pas en profiter ?!
@@ -129,7 +129,7 @@
 1 Attentioooon, yo !\nFaites gaffe aux mouvements de Genbu !!
 @ev81_6000
 0 Ha ha ha ha ha !\nAlors, alors, qu'est-ce qui se passe ?!
-1 Ugh… Juste un coup, et voilà !\nIl faut se méfier de cette attaque… !!
+1 Ugh... Juste un coup, et voilà !\nIl faut se méfier de cette attaque... !!
 @ev81_6100
 0 Ha ha ha ha ha !!\nVos âmes sont délicieuses !
 1 Avant de les offrir à mon maître,\nje vais toutes les dévorer moi-même !
@@ -137,18 +137,18 @@
 0 Hein !!\nByakko a disparu, non ?!
 1 Ha ha ! Vous arrivez\nà suivre ma vitesse ?!
 @ev81_6300
-0 Ugh… Avec cette attaque,\nil [CR]vous aspire votre force[C] !!
+0 Ugh... Avec cette attaque,\nil [CR]vous aspire votre force[C] !!
 1 Faites attention à ses mouvements !!
 @ev81_6350
 0 Ha ha ha ! J'ai bien profité\nde votre force !
-1 Il a renforcé ses attaques, celui-là ?!\nCette [CR]attaque d'absorption[C]… quelle plaie !
+1 Il a renforcé ses attaques, celui-là ?!\nCette [CR]attaque d'absorption[C]... quelle plaie !
 
 @ev81_6400
 0 Triptyk pleure toutes les larmes de son corps !!\nSes yeux vont presque tomber !!
 1 Maintenant ! Arrachez cet œil\n[CR]avec la Yo-kai Watch[C] !!
 2 Ta Watch en a le pouvoir !\nAllez, essaie !!
 @ev81_6500
-0 Mais… c'est incroyable !\nUn [CR]Globulœil[C] plein d'énergie vient de naître !
+0 Mais... c'est incroyable !\nUn [CR]Globulœil[C] plein d'énergie vient de naître !
 1 S'il s'échappe, il va retourner dans son corps !\nVite, battons-le !
 2 Contre un adversaire qui fuit très vite,\nles [CR]attaques à distance[C] sont recommandées !!
 @ev81_6600
@@ -165,11 +165,11 @@
 0 Triptyk faiblit !!\nEncore un petit effort, yo !!
 
 @ev81_7100
-0 Grrraah !\nMes organes… Ne les faites pas tomber !!
+0 Grrraah !\nMes organes... Ne les faites pas tomber !!
 1 Hmm ?! On dirait que quand on l'attaque,\n[CR]ses organes tombent[C] !!
 @ev81_7200
 0 Là, il vient de perdre un [CR]poumon[C] !\nUn poumon de premier choix, ma parole !
-1 Un poumon pareil…\nc'est à couper le souffle ! Hi hi hi hi !!
+1 Un poumon pareil...\nc'est à couper le souffle ! Hi hi hi hi !!
 @ev81_7300
 0 Un beau [CR]foie[C] est tombé.\nJ'en ai le foie tout retourné !
 @ev81_7400
@@ -194,20 +194,20 @@
 0 <NAME_TOUMA_888> ! C'est le moment\ndu [CR]Conversprit avec Fudo-Myou[C] !
 1 [CR]Appuyez en même temps sur <CMD_SUPECIAL_SKILL>[C]\npour libérer ce pouvoir, yo !
 @ev81_8100
-0 Le… le voilààà !!\nFudo-Myou est apparu !
+0 Le... le voilààà !!\nFudo-Myou est apparu !
 1 Appuyez encore en même temps sur <CMD_SUPECIAL_SKILL>\npour déclencher l'[CR]« Égruge foudroyant »[C] !
 2 Appuyez au bon moment\npour faire monter la tension !
 @ev81_8200
 0 C'est le moment d'utiliser l'attaque spéciale !\nAllez-y à fond !!
 
 @ev81_8300
-0 Qu… Comment se fait-il\nque son énergie soit ici ?!
-1 Hé… Qu'est-ce qui t'étonne ?\nTu as vu un mort, Mavrilyos ?!
-2 Cette voix…\nNe serait-ce pas dame Ananta ?!
-3 L'âme d'Izana qui habitait Ananta…\nje l'ai versée dans ce [CR]cristal démoniaque[C] !!
+0 Qu... Comment se fait-il\nque son énergie soit ici ?!
+1 Hé... Qu'est-ce qui t'étonne ?\nTu as vu un mort, Mavrilyos ?!
+2 Cette voix...\nNe serait-ce pas dame Ananta ?!
+3 L'âme d'Izana qui habitait Ananta...\nje l'ai versée dans ce [CR]cristal démoniaque[C] !!
 4 Moi, Ananta, j'ordonne !!\n[CR]Absorbez mon âme[C] et abattez Mavrilyos !
 @ev81_8400
-0 Allez, n'hésitez pas !\nMon âme… [CR]tirez-la sur Mavrilyos ![C]
+0 Allez, n'hésitez pas !\nMon âme... [CR]tirez-la sur Mavrilyos ![C]
 @ev81_8500
 0 Aaargh !!\nDame Ananta s'est brisée !
 1 Je ne suis plus que la lumière qui abattra Mavrilyos !\nInutile de vous en soucier !!
@@ -216,24 +216,24 @@
 1 Dans ce cas, nous,\nnous en recréerons autant qu'il le faudra !!
 2 Mavrilyos ! Goûte donc\nà la force de nos liens !!
 @ev81_8700
-0 Insolents…\nmais je ne perdrai pas !!
+0 Insolents...\nmais je ne perdrai pas !!
 @ev81_8800
 0 La barrière est brisée !!\nEnchaînons, vous autres !!
 @ev81_8840
-0 Mavrilyos… tu as fait\nune erreur de calcul… !
+0 Mavrilyos... tu as fait\nune erreur de calcul... !
 1 Prends ça ! Voilà ma réponse !!
 @ev81_8850
-0 Co… comment… !!\nComment ma [CR]barrière[C] peut-elle céder ?!
+0 Co... comment... !!\nComment ma [CR]barrière[C] peut-elle céder ?!
 1 Parce que tu n'as pas affaire\nà un simple « Enma » !
 2 Je suis le nouveau roi du monde des Yo-kai,\nqui possède l'âme d'un humain et d'un Yo-kai !!
 3 Ne sous-estime pas [CG]Enma Yaksha[C] !!
 @ev81_8900
-0 Ha ha… Ne crois pas que la même tactique\nque la dernière fois fonctionnera… !!
-1 Ugh… Il bloque même mon pouvoir !\nNos attaques ne passent pas !!
-2 Comme je le craignais, sans le pouvoir d'Izana,\nimpossible de le vaincre… !
+0 Ha ha... Ne crois pas que la même tactique\nque la dernière fois fonctionnera... !!
+1 Ugh... Il bloque même mon pouvoir !\nNos attaques ne passent pas !!
+2 Comme je le craignais, sans le pouvoir d'Izana,\nimpossible de le vaincre... !
 
 @ev81_9900
-2 Le Bingo-kai, qui scelle d'innombrables Yo-kai…\na été guidé par vos liens !
+2 Le Bingo-kai, qui scelle d'innombrables Yo-kai...\na été guidé par vos liens !
 3 Détectives, avec la lumière de ce miroir magique,\n[CR]guidez les amis que vous n'avez pas encore rencontrés[C] !!
 @ev81_9910
 0 Vous avez osé blesser nos amis ?\nVous avez du culot !!
@@ -241,27 +241,27 @@
 2 Tu veux détruire ce monde ?\nCa, je ne le pardonnerai jamais !
 3 Hé, vous autres ! Faites brûler le rythme !\nFaites bouillonner vos âmes !!
 4 Tout le monde, ce n'est que le début !\nGardez le moral !!
-5 Vous ne devez pas tomber encore…\nAllons, tenez bon !!
+5 Vous ne devez pas tomber encore...\nAllons, tenez bon !!
 6 Bon sang ! Je vais le faire, d'accord ?\nC'est ça que vous voulez, hein ?!
 @ev81_9920
 0 Goûte à mon éclat !\nIlluminatiooooon !
 1 La barrière de Mavrilyos faiblit !\nBravo, Luminoct !!
 2 Allez, on continue !\nIlluminatiooooooon !
-3 Les détectives… sont notre\nlumièèèèèèèère !!
+3 Les détectives... sont notre\nlumièèèèèèèère !!
 @ev81_9930
-0 Pourquoi… Pourquoi Enma est-il ici ?!\nJe t'avais enfermé dans le futur !
+0 Pourquoi... Pourquoi Enma est-il ici ?!\nJe t'avais enfermé dans le futur !
 1 C'est la première fois que tu rencontres\nle « roi Enma » de cette époque ?!
 2 Ananta, roi du futur !\nVersons le pouvoir des rois dans le porteur du miroir magique !
 @ev81_9940
-0 Détectives Yo-kai… Je vous confère maintenant\nles pouvoirs d'Izana et du roi Mikado !
-1 [CR]Levez le miroir magique vers le ciel[C]…\net rassemblez la force de tous les Yo-kai !
+0 Détectives Yo-kai... Je vous confère maintenant\nles pouvoirs d'Izana et du roi Mikado !
+1 [CR]Levez le miroir magique vers le ciel[C]...\net rassemblez la force de tous les Yo-kai !
 @ev81_9950
-0 Voilà ce qui vous a été confié…\nla [CR]force de l'amitié des Yo-kai[C] !!
-1 Incroyable… La force m'envahit !\nC'est la force de tous les Yo-kai… !!
+0 Voilà ce qui vous a été confié...\nla [CR]force de l'amitié des Yo-kai[C] !!
+1 Incroyable... La force m'envahit !\nC'est la force de tous les Yo-kai... !!
 2 Allez, rassemblez encore plus de force !\nFrappons de toutes nos forces !
 3 Bien joué ! Force de l'amitié\nentièrement chargée !!
-4 Les vœux de tous les Yo-kai\nvous sont maintenant parvenus… !
-5 Détectives Yo-kai… Abattez Mavrilyos\navec toute votre force !
+4 Les vœux de tous les Yo-kai\nvous sont maintenant parvenus... !
+5 Détectives Yo-kai... Abattez Mavrilyos\navec toute votre force !
 @ev81_9960
-0 Des faibles qui s'unissent\npour me jouer de sales tours…
+0 Des faibles qui s'unissent\npour me jouer de sales tours...
 1 Je vais mettre fin à tout !

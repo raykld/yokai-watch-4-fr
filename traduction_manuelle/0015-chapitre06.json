@@ -1,7 +1,7 @@
 [
   {
     "source": "[中学校/ちゅうがっこう]かあ…　[楽/たの]しみだねっ\n<NAME_KETA_8888>くん♪",
-    "french": "Le collège, hein… J'ai hâte,\n<NAME_KETA_8888> ♪",
+    "french": "Le collège, hein... J'ai hâte,\n<NAME_KETA_8888> ♪",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "う　うん！　[楽/たの]しみだねっ\n<NAME_FUMI_8888>ちゃん！！",
-    "french": "Ou… Oui ! Moi aussi, j'ai hâte,\n<NAME_FUMI_8888> !",
+    "french": "Ou... Oui ! Moi aussi, j'ai hâte,\n<NAME_FUMI_8888> !",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "<NAME_KETA_8888>くん\nテンション[高/たか]いなぁ…。",
-    "french": "<NAME_KETA_8888> est\nsurexcité…",
+    "french": "<NAME_KETA_8888> est\nsurexcité...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "そういえば　こっちに[来/き]てから\n[商店街/しょうてんがい]ってはじめてかも！",
-    "french": "Au fait, depuis que je suis arrivée ici,\nc'est la première fois que je viens à la rue commerçante !",
+    "french": "Au fait, depuis que je suis arrivée ici, c'est\nla première fois que je viens à la rue commerçante !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[今/いま]　<NAME_FUMI_8888>ちゃんと\nいっしょに　[商店街/しょうてんがい]にいる…！",
-    "french": "Je suis dans la rue commerçante\navec <NAME_FUMI_8888>… !",
+    "french": "Je suis dans la rue commerçante\navec <NAME_FUMI_8888>... !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "えっ！　そ　そうですねっ！！\n（ポジティブな[人/ひと]ですこと…）",
-    "french": "Hein ! Ou… Oui, tout à fait !\n(Quel optimiste, celui-là…)",
+    "french": "Hein ! Ou... Oui, tout à fait !\n(Quel optimiste, celui-là...)",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "あはは…　みんなの[話/はなし][聞/き]いたら\nちょっと[迷/まよ]ってきたかも…。",
-    "french": "Haha… À force d'écouter tout le monde,\nje commence à hésiter…",
+    "french": "Haha... À force d'écouter tout le monde,\nje commence à hésiter...",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "たとえば…　こことは[違/ちが]う\n[別/べつ]の[世界/せかい]とかね！！",
-    "french": "Par exemple… un autre monde\nque celui-ci !",
+    "french": "Par exemple... un autre monde\nque celui-ci !",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "えっと…　ここはどこだろう？\nはじめて[見/み]る[場所/ばしょ]だけど…。",
-    "french": "Euh… Où est-ce qu'on est ?\nJe n'ai jamais vu cet endroit…",
+    "french": "Euh... Où est-ce qu'on est ?\nJe n'ai jamais vu cet endroit...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "３０[年前/ねんまえ]って…　ええっ！？\nホントに　[過去/かこ]の[世界/せかい]なの…？",
-    "french": "Il y a 30 ans… Quoi ?!\nOn est vraiment dans le passé… ?",
+    "french": "Il y a 30 ans... Quoi ?!\nOn est vraiment dans le passé... ?",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "わっ！　さむ～い！！\nここは　いったいどこなの…？",
-    "french": "Brrr ! Qu'est-ce qu'il fait froid !\nMais où est-ce qu'on est… ?",
+    "french": "Brrr ! Qu'est-ce qu'il fait froid !\nMais où est-ce qu'on est... ?",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "ここはね…　むか～しむかしの\n[冬/ふゆ]の　さくら[元町/もとまち]さ！",
-    "french": "Ici… c'est Sakura Motomachi\nen hiver, il y a très, très longtemps !",
+    "french": "Ici... c'est Sakura Motomachi\nen hiver, il y a très, très longtemps !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "ここが　さくら[元町/もとまち]…？\nなんだか[夢/ゆめ]を[見/み]てるみたい…。",
-    "french": "C'est ça, Sakura Motomachi… ?\nOn dirait que je rêve…",
+    "french": "C'est ça, Sakura Motomachi... ?\nOn dirait que je rêve...",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "うわぁ…　なんだか\n[不思議/ふしぎ]なトコロに[来/き]ちゃった。",
-    "french": "Waouh… On est arrivés\ndans un drôle d'endroit.",
+    "french": "Waouh... On est arrivés\ndans un drôle d'endroit.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "たのむ　アヤメさん！\n[無事/ぶじ]でいてくれ…！！",
-    "french": "Iris, je t'en prie…\nPourvu que tu ailles bien… !",
+    "french": "Iris, je t'en prie...\nPourvu que tu ailles bien... !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "もしかしたら　[学校/がっこう]のどこかに\n[連/つ]れ[去/さ]られちゃったのかも…！",
-    "french": "Elle a peut-être été emmenée\nquelque part dans le collège… !",
+    "french": "Elle a peut-être été emmenée\nquelque part dans le collège... !",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[扉/とびら]が[開/あ]けっ[放/ぱな]しなんて…\nもしかして　[人/ひと]がいるのかも！",
-    "french": "La porte est grande ouverte…\nIl y a peut-être quelqu'un !",
+    "french": "La porte est grande ouverte...\nIl y a peut-être quelqu'un !",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "そういえば　[今日/きょう]は[酒呑童子/しゅてんどうじ]と\nいっしょじゃないんだ…。",
-    "french": "Au fait, tu n'es pas avec\nSodartha aujourd'hui…",
+    "french": "Au fait, tu n'es pas avec\nSodartha aujourd'hui...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "フン…　お[前/まえ]たちには\n[関係/かんけい]のないことだ。",
-    "french": "Hmph… Ça ne vous regarde pas.",
+    "french": "Hmph... Ça ne vous regarde pas.",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "またそれかよ…。\nま　いない[方/ほう]がいいけどな…。",
-    "french": "Encore cette réponse…\nRemarque, c'est mieux sans lui…",
+    "french": "Encore cette réponse...\nRemarque, c'est mieux sans lui...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "この[先/さき]が　[宝剣殿/ほうけんでん]…。\nよし　[行/い]こうみんな！！",
-    "french": "Le pavillon de l'épée est juste devant…\nAllez, on y va, tout le monde !",
+    "french": "Le pavillon de l'épée est juste devant...\nAllez, on y va, tout le monde !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "お[前/まえ]たちには\n[関係/かんけい]のないことだ…。",
-    "french": "Ça ne vous regarde pas…",
+    "french": "Ça ne vous regarde pas...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "（[生徒/せいと]だし　いちおう\n[関係/かんけい]あるんだけどな…）",
-    "french": "(On est ses élèves, alors ça nous regarde\nun peu, quand même…)",
+    "french": "(On est ses élèves, alors ça nous regarde\nun peu, quand même...)",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "[封印/ふういん]が　とけたようだな…\n[行/い]ってみるか。",
-    "french": "Le sceau semble s'être brisé…\nAllons voir.",
+    "french": "Le sceau semble s'être brisé...\nAllons voir.",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "なんか　すごい[音/おと]した！！\n[今/いま]のも　[封印/ふういん]がとけた[音/おと]…！？",
-    "french": "Il y a eu un bruit énorme !\nC'était encore un sceau qui se brisait… ?!",
+    "french": "Il y a eu un bruit énorme !\nC'était encore un sceau qui se brisait... ?!",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "[今/いま]までとは　[雰囲気/ふんいき]が[違/ちが]う…。\nみんな　[注意/ちゅうい]していこう。",
-    "french": "L'ambiance n'est plus du tout la même…\nFaites attention, tout le monde.",
+    "french": "L'ambiance n'est plus du tout la même...\nFaites attention, tout le monde.",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "いよいよ[女郎蜘蛛/じょろうぐも]と[戦/たたか]うんだ…\n[頼/たの]むぞ　ゲンブ[法典斧/ほうてんふ]！",
-    "french": "On va enfin affronter Inamygal…\nCompte sur toi, Hache abîmale !",
+    "french": "On va enfin affronter Inamygal...\nCompte sur toi, Hache abîmale !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[絶対/ぜったい]に　アヤメさんを[助/たす]ける！\n[待/ま]っててくれ…！！",
-    "french": "Je vais sauver Iris, quoi qu'il arrive !\nAttends-moi… !",
+    "french": "Je vais sauver Iris, quoi qu'il arrive !\nAttends-moi... !",
     "review": "manual",
     "locations": [
       [

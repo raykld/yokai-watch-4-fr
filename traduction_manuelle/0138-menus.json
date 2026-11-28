@@ -1,7 +1,7 @@
 [
   {
     "source": "[Ｂ/バスターズ]バトルで[敵/てき]を[倒/たお]したとき\nアイテムを[落/お]としやすくなる。",
-    "french": "En combat Blasters, les ennemis vaincus\nlaissent plus souvent tomber des objets.",
+    "french": "En Blasters, les ennemis vaincus\nlâchent plus souvent des objets.",
     "review": "manual",
     "locations": [
       [
@@ -13,7 +13,7 @@
   },
   {
     "source": "[Ｂ/バスターズ]バトルで[敵/てき]を[倒/たお]したとき\n[鬼玉/おにだま]を[落/お]としやすくなる。",
-    "french": "En combat Blasters, les ennemis vaincus\nlaissent plus souvent tomber des Orboss.",
+    "french": "En Blasters, les ennemis vaincus\nlâchent plus souvent des Orboss.",
     "review": "manual",
     "locations": [
       [
@@ -25,7 +25,7 @@
   },
   {
     "source": "[Ｂ/バスターズ]バトルで[敵/てき]を[倒/たお]したとき\n[種族/しゅぞく][魂/こん]を[落/お]としやすくなる。",
-    "french": "En combat Blasters, les ennemis vaincus\nlaissent plus souvent tomber des âmes de tribu.",
+    "french": "En Blasters, les ennemis vaincus\nlâchent plus souvent des âmes.",
     "review": "manual",
     "locations": [
       [
@@ -73,7 +73,7 @@
   },
   {
     "source": "ＨＰ[満/まん]タンで[物理/ぶつり]・[妖術/ようじゅつ]まもりアップ",
-    "french": "PV au max : Défense et Déf. magique ↑",
+    "french": "PV au max : Défense\net Déf. magique ↑",
     "review": "manual",
     "locations": [
       [
@@ -121,7 +121,7 @@
   },
   {
     "source": "[復活/ふっかつ]すると[全/ぜん]ステータスアップ",
-    "french": "Après résurrection : toutes les stats ↑",
+    "french": "Après résurrection :\ntoutes les stats ↑",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[攻撃/こうげき]を[受/う]けるほど[腕力/わんりょく]・[妖力/ようりょく]アップ",
-    "french": "Plus on est attaqué, plus Force et Esprit ↑",
+    "french": "Plus on est attaqué,\nplus Force et Esprit ↑",
     "review": "manual",
     "locations": [
       [
@@ -145,7 +145,7 @@
   },
   {
     "source": "[攻撃/こうげき]するほど[腕力/わんりょく]・[妖力/ようりょく]アップ",
-    "french": "Plus on attaque, plus Force et Esprit ↑",
+    "french": "Plus on attaque, plus\nForce et Esprit ↑",
     "review": "manual",
     "locations": [
       [
@@ -157,7 +157,7 @@
   },
   {
     "source": "ピンチで[腕力/わんりょく]と[物理/ぶつり]・[妖術/ようじゅつ]アップ",
-    "french": "En danger : Force, Défense et Déf. magique ↑",
+    "french": "En danger : Force, Défense\net Déf. magique ↑",
     "review": "manual",
     "locations": [
       [
@@ -193,7 +193,7 @@
   },
   {
     "source": "[味方/みかた]の[良/よ]いとりつき[時間延長/じかんえんちょう]",
-    "french": "Envoûtements bénéfiques des alliés prolongés",
+    "french": "Envoûtements bénéfiques\ndes alliés prolongés",
     "review": "manual",
     "locations": [
       [
@@ -205,7 +205,7 @@
   },
   {
     "source": "[味方/みかた]の[悪/わる]いとりつき[時間短縮/じかんたんしゅく]",
-    "french": "Envoûtements néfastes des alliés raccourcis",
+    "french": "Envoûtements néfastes\ndes alliés raccourcis",
     "review": "manual",
     "locations": [
       [
@@ -217,7 +217,7 @@
   },
   {
     "source": "[気絶/きぜつ]したとき[全快復活/ぜんかいふっかつ]",
-    "french": "Revient avec tous ses PV en cas de K.-O.",
+    "french": "Revient avec tous ses\nPV en cas de K.-O.",
     "review": "manual",
     "locations": [
       [
@@ -229,7 +229,7 @@
   },
   {
     "source": "アイテム[入手/にゅうしゅ]でＨＰ[回復/かいふく]",
-    "french": "Récupère des PV en ramassant un objet",
+    "french": "Récupère des PV en\nramassant un objet",
     "review": "manual",
     "locations": [
       [
@@ -241,7 +241,7 @@
   },
   {
     "source": "[敵/てき]を[倒/たお]すとＨＰ[回復/かいふく]",
-    "french": "Récupère des PV en battant un ennemi",
+    "french": "Récupère des PV en\nbattant un ennemi",
     "review": "manual",
     "locations": [
       [
@@ -313,7 +313,7 @@
   },
   {
     "source": "ボス[以外/いがい]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis autres que les boss",
+    "french": "Dégâts ↑ contre les\nennemis autres que les boss",
     "review": "manual",
     "locations": [
       [
@@ -325,7 +325,7 @@
   },
   {
     "source": "[弱/よわ]っている[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis affaiblis",
+    "french": "Dégâts ↑ contre les\nennemis affaiblis",
     "review": "manual",
     "locations": [
       [
@@ -349,7 +349,7 @@
   },
   {
     "source": "オンネン[族/ぞく]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis Rancuniers",
+    "french": "Dégâts ↑ contre les\nennemis Rancuniers",
     "review": "manual",
     "locations": [
       [
@@ -361,7 +361,7 @@
   },
   {
     "source": "ゴーリキ[族/ぞく]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis Assaillants",
+    "french": "Dégâts ↑ contre les\nennemis Assaillants",
     "review": "manual",
     "locations": [
       [
@@ -373,7 +373,7 @@
   },
   {
     "source": "オマモリ[族/ぞく]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis Protecteurs",
+    "french": "Dégâts ↑ contre les\nennemis Protecteurs",
     "review": "manual",
     "locations": [
       [
@@ -385,7 +385,7 @@
   },
   {
     "source": "モノノケ[族/ぞく]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis Bestiaux",
+    "french": "Dégâts ↑ contre les\nennemis Bestiaux",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "ツクモノ[族/ぞく]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis Inactifs",
+    "french": "Dégâts ↑ contre les\nennemis Inactifs",
     "review": "manual",
     "locations": [
       [
@@ -409,7 +409,7 @@
   },
   {
     "source": "ウワノソラ[族/ぞく]の[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis Insouciants",
+    "french": "Dégâts ↑ contre les\nennemis Insouciants",
     "review": "manual",
     "locations": [
       [
@@ -433,7 +433,7 @@
   },
   {
     "source": "[悪/わる]いとりつきの[敵/てき]にダメージアップ",
-    "french": "Dégâts ↑ contre les ennemis sous envoûtement néfaste",
+    "french": "Dégâts ↑ contre les ennemis\nsous envoûtement néfaste",
     "review": "manual",
     "locations": [
       [
@@ -445,7 +445,7 @@
   },
   {
     "source": "ガード[系/けい]わざの[時間延長/じかんえんちょう]",
-    "french": "Durée des techniques de garde prolongée",
+    "french": "Durée des techniques\nde garde prolongée",
     "review": "manual",
     "locations": [
       [
@@ -493,7 +493,7 @@
   },
   {
     "source": "クリティカルでひっさつゲージアップ",
-    "french": "Coup critique : jauge d'Animaximum ↑",
+    "french": "Coup critique : jauge\nd'Animaximum ↑",
     "review": "manual",
     "locations": [
       [
@@ -517,7 +517,7 @@
   },
   {
     "source": "ひっさつゲージ[速度/そくど]アップ",
-    "french": "Remplissage de la jauge d'Animaximum ↑",
+    "french": "Remplissage de la\njauge d'Animaximum ↑",
     "review": "manual",
     "locations": [
       [
@@ -541,7 +541,7 @@
   },
   {
     "source": "[不動明王/ふどうみょうおう]・[界/かい]の[憑依召喚/ひょういしょうかん]",
-    "french": "Conversprit avec Fudo-Myou des mondes",
+    "french": "Conversprit avec\nFudo-Myou des mondes",
     "review": "manual",
     "locations": [
       [
@@ -577,7 +577,7 @@
   },
   {
     "source": "ぶっとばしで[全員/ぜんいん]の[全/ぜん]ステータスアップ",
-    "french": "Expulsion : toutes les stats de tous ↑",
+    "french": "Expulsion : toutes\nles stats de tous ↑",
     "review": "manual",
     "locations": [
       [
@@ -709,7 +709,7 @@
   },
   {
     "source": "[味方/みかた]の[良/よ]いとりつき[時間/じかん]アップⅠ",
-    "french": "Durée des envoûtements bénéfiques alliés ↑ I",
+    "french": "Durée des envoûtements\nbénéfiques alliés ↑ I",
     "review": "manual",
     "locations": [
       [
@@ -721,7 +721,7 @@
   },
   {
     "source": "[味方/みかた]の[良/よ]いとりつき[時間/じかん]アップⅡ",
-    "french": "Durée des envoûtements bénéfiques alliés ↑ II",
+    "french": "Durée des envoûtements\nbénéfiques alliés ↑ II",
     "review": "manual",
     "locations": [
       [
@@ -733,7 +733,7 @@
   },
   {
     "source": "[自分/じぶん]の[悪/わる]いとりつき[時間/じかん]ダウンⅡ",
-    "french": "Durée de ses envoûtements néfastes ↓ II",
+    "french": "Durée de ses\nenvoûtements néfastes ↓ II",
     "review": "manual",
     "locations": [
       [
@@ -745,7 +745,7 @@
   },
   {
     "source": "ダメージでＹＰ[回復/かいふく]Ⅲ",
-    "french": "Récupère des PM en subissant des dégâts III",
+    "french": "Récupère des PM en\nsubissant des dégâts III",
     "review": "manual",
     "locations": [
       [
@@ -757,7 +757,7 @@
   },
   {
     "source": "[敵/てき]に[近/ちか]づくほどダメージアップⅠ",
-    "french": "Plus on est proche de l'ennemi, plus les dégâts ↑ I",
+    "french": "Plus on est proche de\nl'ennemi, plus les dégâts ↑ I",
     "review": "manual",
     "locations": [
       [
@@ -769,7 +769,7 @@
   },
   {
     "source": "[敵/てき]に[近/ちか]づくほどダメージアップⅡ",
-    "french": "Plus on est proche de l'ennemi, plus les dégâts ↑ II",
+    "french": "Plus on est proche de\nl'ennemi, plus les dégâts ↑ II",
     "review": "manual",
     "locations": [
       [
@@ -781,7 +781,7 @@
   },
   {
     "source": "[敵/てき]に[近/ちか]づくほどダメージアップⅢ",
-    "french": "Plus on est proche de l'ennemi, plus les dégâts ↑ III",
+    "french": "Plus on est proche de\nl'ennemi, plus les dégâts ↑ III",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "[悪/わる]いとりつきの[敵/てき]にダメージアップⅠ",
-    "french": "Dégâts ↑ contre les ennemis sous envoûtement néfaste I",
+    "french": "Dégâts ↑ contre les ennemis\nsous envoûtement néfaste I",
     "review": "manual",
     "locations": [
       [
@@ -805,7 +805,7 @@
   },
   {
     "source": "[悪/わる]いとりつきの[敵/てき]にダメージアップⅡ",
-    "french": "Dégâts ↑ contre les ennemis sous envoûtement néfaste II",
+    "french": "Dégâts ↑ contre les ennemis\nsous envoûtement néfaste II",
     "review": "manual",
     "locations": [
       [
@@ -817,7 +817,7 @@
   },
   {
     "source": "[悪/わる]いとりつきの[敵/てき]にダメージアップⅢ",
-    "french": "Dégâts ↑ contre les ennemis sous envoûtement néfaste III",
+    "french": "Dégâts ↑ contre les ennemis\nsous envoûtement néfaste III",
     "review": "manual",
     "locations": [
       [
@@ -841,7 +841,7 @@
   },
   {
     "source": "[風/かぜ]の[妖力/ようりょく]をまとって[変化/へんげ]し\nパワーアップする。",
-    "french": "Se transforme en s'enveloppant de l'Esprit du vent\net gagne en puissance.",
+    "french": "S'enveloppe de l'Esprit du vent, se\ntransforme et gagne en puissance.",
     "review": "manual",
     "locations": [
       [
@@ -853,7 +853,7 @@
   },
   {
     "source": "[妖怪/ようかい]の[究極面/きゅうきょくめん]を[引/ひ]きだし\nパワーアップする。",
-    "french": "Fait ressortir la forme ultime du Yo-kai\net gagne en puissance.",
+    "french": "Fait ressortir la forme ultime du\nYo-kai et gagne en puissance.",
     "review": "manual",
     "locations": [
       [
@@ -877,7 +877,7 @@
   },
   {
     "source": "[秘/ひ]められし２つの[魂/たましい]を[目覚/めざ]めさせ\n[夜叉/やしゃ]の[如/ごと]き[姿/すがた]にパワーアップする。",
-    "french": "Éveille deux âmes cachées\net prend une puissance digne d'un yaksha.",
+    "french": "Éveille deux âmes cachées et prend\nune puissance digne d'un yaksha.",
     "review": "manual",
     "locations": [
       [
@@ -889,7 +889,7 @@
   },
   {
     "source": "ミカド[族/ぞく]とイザナ[族/ぞく]の[力/ちから]を[融合/ゆうごう]させ\n[闇/やみ]を[越/こ]えし[姿/すがた]にパワーアップする。",
-    "french": "Fusionne les pouvoirs des clans Mikado et Izana\net prend une forme qui dépasse les ténèbres.",
+    "french": "Unit les pouvoirs Mikado et Izana\nen une forme au-delà des ténèbres.",
     "review": "manual",
     "locations": [
       [
@@ -901,7 +901,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]に　[少/すこ]しダメージを[与/あた]える。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\ninflige quelques dégâts à l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\ninflige quelques dégâts à l'ennemi.",
     "review": "manual",
     "locations": [
       [
@@ -913,7 +913,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]に　そこそこダメージを[与/あた]える。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\ninflige des dégâts moyens à l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\ninflige des dégâts moyens.",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]に　かなりダメージを[与/あた]える。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\ninflige de gros dégâts à l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\ninflige de gros dégâts à l'ennemi.",
     "review": "manual",
     "locations": [
       [
@@ -937,7 +937,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[移動/いどう]・[攻撃速度/こうげきそくど]をダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit la vitesse de déplacement et d'attaque de l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\nralentit l'ennemi.",
     "review": "manual",
     "locations": [
       [
@@ -949,7 +949,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[移動/いどう]・[攻撃速度/こうげきそくど]を[大/だい]ダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit fortement la vitesse de déplacement et d'attaque de l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\nralentit fortement l'ennemi.",
     "review": "manual",
     "locations": [
       [
@@ -961,7 +961,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[移動/いどう]・[攻撃速度/こうげきそくど]を[超/ちょう]ダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit énormément la vitesse de déplacement et d'attaque de l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\nralentit énormément l'ennemi.",
     "review": "manual",
     "locations": [
       [
@@ -973,7 +973,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[腕力/わんりょく]・[妖力/ようりょく]をダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit la Force et l'Esprit de l'ennemi.",
+    "french": "Pendant l'Aspiration d'énergie,\nréduit Force et Esprit de l'ennemi.",
     "review": "manual",
     "locations": [
       [
@@ -985,7 +985,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[腕力/わんりょく]・[妖力/ようりょく]を[大/だい]ダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit fortement la Force et l'Esprit de l'ennemi.",
+    "french": "Pendant l'Aspiration, réduit\nfort Force et Esprit ennemis.",
     "review": "manual",
     "locations": [
       [
@@ -997,7 +997,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[腕力/わんりょく]・[妖力/ようりょく]を[超/ちょう]ダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit énormément la Force et l'Esprit de l'ennemi.",
+    "french": "Pendant l'Aspiration, réduit\nénormément Force et Esprit.",
     "review": "manual",
     "locations": [
       [
@@ -1009,7 +1009,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[物理/ぶつり]・[妖術/ようじゅつ]まもりをダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit la Défense et la Déf. magique de l'ennemi.",
+    "french": "Pendant l'Aspiration, réduit\nDéfense et Déf. magique.",
     "review": "manual",
     "locations": [
       [
@@ -1021,7 +1021,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[物理/ぶつり]・[妖術/ようじゅつ]まもりを[大/だい]ダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit fortement la Défense et la Déf. magique de l'ennemi.",
+    "french": "Pendant l'Aspiration, réduit\nfort Défense et Déf. magique.",
     "review": "manual",
     "locations": [
       [
@@ -1033,7 +1033,7 @@
   },
   {
     "source": "[妖気/ようき]スイトールしている[間/あいだ]\n[敵/てき]の[物理/ぶつり]・[妖術/ようじゅつ]まもりを[超/ちょう]ダウン。",
-    "french": "Pendant l'Aspiration d'énergie Yo-kai,\nréduit énormément la Défense et la Déf. magique de l'ennemi.",
+    "french": "Pendant l'Aspiration, réduit\nénormément les défenses.",
     "review": "manual",
     "locations": [
       [
@@ -1045,7 +1045,7 @@
   },
   {
     "source": "スイトール[中/ちゅう]の　[敵/てき]が[受/う]ける[攻撃/こうげき]を\n[吸収/きゅうしゅう]し　ＨＰを[少/すこ]し[回復/かいふく]する。",
-    "french": "Absorbe les attaques subies par l'ennemi aspiré\net récupère un peu de PV.",
+    "french": "Absorbe les coups subis par\nl'ennemi aspiré : un peu de PV.",
     "review": "manual",
     "locations": [
       [
@@ -1057,7 +1057,7 @@
   },
   {
     "source": "スイトール[中/ちゅう]の　[敵/てき]が[受/う]ける[攻撃/こうげき]を\n[吸収/きゅうしゅう]し　ＨＰをかなり[回復/かいふく]する。",
-    "french": "Absorbe les attaques subies par l'ennemi aspiré\net récupère beaucoup de PV.",
+    "french": "Absorbe les coups subis par\nl'ennemi aspiré : beaucoup de PV.",
     "review": "manual",
     "locations": [
       [
@@ -1069,7 +1069,7 @@
   },
   {
     "source": "[近/ちか]くの[敵/てき]を　[最大/さいだい]２[体/たい]まで\nまとめて[妖気/ようき]スイトールする。",
-    "french": "Aspire l'énergie Yo-kai de jusqu'à 2 ennemis\nproches à la fois.",
+    "french": "Aspire l'énergie Yo-kai de jusqu'à\n2 ennemis proches à la fois.",
     "review": "manual",
     "locations": [
       [
@@ -1081,7 +1081,7 @@
   },
   {
     "source": "[近/ちか]くの[敵/てき]を　[最大/さいだい]３[体/たい]まで\nまとめて[妖気/ようき]スイトールする。",
-    "french": "Aspire l'énergie Yo-kai de jusqu'à 3 ennemis\nproches à la fois.",
+    "french": "Aspire l'énergie Yo-kai de jusqu'à\n3 ennemis proches à la fois.",
     "review": "manual",
     "locations": [
       [
@@ -1129,7 +1129,7 @@
   },
   {
     "source": "[恋/こい]の[力/ちから]で　[味方全員/みかたぜんいん]のＨＰと\n[気絶/きぜつ]した[味方/みかた]の[昇天/しょうてん]ゲージを[回復/かいふく]。",
-    "french": "Par le pouvoir de l'amour, restaure les PV de tous les alliés\net la jauge d'ascension des alliés évanouis.",
+    "french": "Par l'amour, soigne les alliés\net la jauge des évanouis.",
     "review": "manual",
     "locations": [
       [
@@ -1141,7 +1141,7 @@
   },
   {
     "source": "ときめきで[味方全員/みかたぜんいん]のＨＰと\n[気絶/きぜつ]した[味方/みかた]の[昇天/しょうてん]ゲージを[回復/かいふく]。",
-    "french": "Par l'émotion, restaure les PV de tous les alliés\net la jauge d'ascension des alliés évanouis.",
+    "french": "Par l'émotion, soigne les alliés\net la jauge des évanouis.",
     "review": "manual",
     "locations": [
       [
@@ -1153,7 +1153,7 @@
   },
   {
     "source": "[神聖/しんせい]な[光/ひかり]で[味方全員/みかたぜんいん]のＨＰと\n[気絶/きぜつ]した[味方/みかた]の[昇天/しょうてん]ゲージを[回復/かいふく]。",
-    "french": "Par une lumière sacrée, restaure les PV de tous les alliés\net la jauge d'ascension des alliés évanouis.",
+    "french": "Par la lumière, soigne les alliés\net la jauge des évanouis.",
     "review": "manual",
     "locations": [
       [

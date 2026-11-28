@@ -12,7 +12,7 @@
   },
   {
     "source": "あちらに[見/み]えますのは　[妖魔界/ようまかい][名物/めいぶつ]\n[CR2]お[食事処/しょくじどころ]たこつぼ[C]　でございます。",
-    "french": "Ce que vous voyez là-bas, c'est la spécialité du monde des Yo-kai,\nle [CR2]restaurant Octopus[C].",
+    "french": "Ce que vous voyez là-bas, c'est la spécialité\ndu monde des Yo-kai, le [CR2]restaurant Octopus[C].",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[兄/にい]ちゃん！　あれは　ただの[看板/かんばん]ズラよ！\n[人間/にんげん]の[世界/せかい]にも　[大/おお]きなカニの[看板/かんばん]の[店/みせ]があるズラ！",
-    "french": "Frérot ! C'est juste une enseigne !\nDans le monde des humains aussi, il y a un restaurant avec un énorme crabe !",
+    "french": "Frérot ! C'est juste une enseigne !\nChez les humains aussi, un resto a un crabe géant !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "そこ　[自慢/じまん]するところなんだ…。",
-    "french": "C'est vraiment de quoi se vanter…",
+    "french": "C'est vraiment de quoi se vanter...",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "あはは…　[元気/げんき]なお[客/きゃく]さんが[増/ふ]えて[何/なに]よりです。",
-    "french": "Haha… Je suis ravi d'avoir davantage de clients pleins d'entrain.",
+    "french": "Haha... Je suis ravi d'avoir\ndavantage de clients pleins d'entrain.",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "せっかくですし　[他/ほか]の[場所/ばしょ]も[見/み]ていかれては？\n[妖魔界/ようまかい]には　[魅力的/みりょくてき]な[場所/ばしょ]がたくさんありますよ。",
-    "french": "Pendant que vous y êtes, pourquoi ne pas visiter d'autres endroits ?\nLe monde des Yo-kai regorge de lieux fascinants.",
+    "french": "Pourquoi ne pas visiter d'autres endroits ?\nLe monde des Yo-kai regorge de lieux fascinants.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "[僕/ぼく]　シャケおにぎり　ひとつ。",
-    "french": "Moi… un riz au saumon.",
+    "french": "Moi... un riz au saumon.",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "うん　[僕/ぼく]　[小食/しょうしょく]だから…。",
-    "french": "Oui, je ne mange pas beaucoup…",
+    "french": "Oui, je ne mange pas beaucoup...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "いや　でも[僕/ぼく]　[本当/ほんとう]に…。",
-    "french": "Non, mais je t'assure…",
+    "french": "Non, mais je t'assure...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "そんなに　いっぱい[食/た]べるなんて\n<NAME_TOUMA_888>は　[食/く]いしん[坊/ぼう]ズラね～！",
-    "french": "Manger tout ça…\n<NAME_TOUMA_888> est un gourmand !",
+    "french": "Manger tout ça...\n<NAME_TOUMA_888> est un gourmand !",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "どうだった…？",
-    "french": "Alors… ?",
+    "french": "Alors... ?",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[大当/おおあ]たり　ひとつも[出/で]なかった…。",
-    "french": "Pas un seul gros lot…",
+    "french": "Pas un seul gros lot...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "オレも…。",
-    "french": "Moi non plus…",
+    "french": "Moi non plus...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[同/おな]じく…。",
-    "french": "Pareil…",
+    "french": "Pareil...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "そろそろ　やめよっか…。",
-    "french": "On arrête… ?",
+    "french": "On arrête... ?",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "うん…。",
-    "french": "Oui…",
+    "french": "Oui...",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "こんなに[遊/あそ]んだの　[久/ひさ]しぶりかも。",
-    "french": "Ça fait longtemps que je ne me suis pas autant amusé.",
+    "french": "Ça fait longtemps que je ne\nme suis pas autant amusé.",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "ガシャ[対決/たいけつ]　[今度/こんど]は[負/ま]けないからな！",
-    "french": "La prochaine fois, au duel de Gacha, je ne perdrai pas !",
+    "french": "La prochaine fois, au duel de Gacha,\nje ne perdrai pas !",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "[妖魔界/ようまかい]を[観光/かんこう]…。\nちょっと　[楽/たの]しそうかも！",
-    "french": "Visiter le monde des Yo-kai…\nÇa pourrait être amusant !",
+    "french": "Visiter le monde des Yo-kai...\nÇa pourrait être amusant !",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "[妖魔界/ようまかい]を[観光/かんこう]…。\nちょっと　[楽/たの]しそうかも…。",
-    "french": "Visiter le monde des Yo-kai…\nÇa pourrait être amusant…",
+    "french": "Visiter le monde des Yo-kai...\nÇa pourrait être amusant...",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "[妖魔界/ようまかい]を[観光/かんこう]…。\nなんだか　[楽/たの]しそうだな！",
-    "french": "Visiter le monde des Yo-kai…\nÇa a l'air amusant !",
+    "french": "Visiter le monde des Yo-kai...\nÇa a l'air amusant !",
     "review": "manual",
     "locations": [
       [
@@ -903,7 +903,7 @@
   },
   {
     "source": "うーん　ちょっと[今/いま]は\n[気分/きぶん]じゃないかな…。",
-    "french": "Hmm, je n'ai pas trop\nla tête à ça en ce moment…",
+    "french": "Hmm, je n'ai pas trop\nla tête à ça en ce moment...",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "そうですか…　[気/き]が[変/か]わりましたら\nいつでも　お[声/こえ]をおかけください。",
-    "french": "Je vois… Si vous changez d'avis,\nn'hésitez pas à m'appeler.",
+    "french": "Je vois... Si vous changez d'avis,\nn'hésitez pas à m'appeler.",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "いらっしゃい！　この[辺/あた]りじゃ[見/み]ない[顔/かお]だね！\nうちの[店/みせ]でよければ　[好/す]きなだけ[見/み]ていってよ！",
-    "french": "Bienvenue ! Je ne vous ai jamais vus dans le coin !\nSi mon restaurant vous plaît, regardez autant que vous voulez !",
+    "french": "Bienvenue ! Je ne vous ai jamais vus ici !\nSi mon resto vous plaît, regardez à volonté !",
     "review": "manual",
     "locations": [
       [
@@ -1112,7 +1112,7 @@
   },
   {
     "source": "なんなら　ワシが[案内/あんない]してやるぞ！\nこう[見/み]えて　ワシは[CR2]ヨーデル[大門/だいもん][C]の[管理人/かんりにん]じゃ！",
-    "french": "Je peux même vous faire visiter !\nVoyez-vous, je suis le gardien de la [CR2]Grande porte Yotel[C] !",
+    "french": "Je peux même vous faire visiter ! Voyez-vous,\nje suis le gardien de la [CR2]Grande porte Yotel[C] !",
     "review": "manual",
     "locations": [
       [
@@ -1145,7 +1145,7 @@
   },
   {
     "source": "[妖魔界/ようまかい]を[観光/かんこう]かぁ。\n[楽/たの]しみだなぁ～！",
-    "french": "Visiter le monde des Yo-kai…\nJ'ai hâte !",
+    "french": "Visiter le monde des Yo-kai...\nJ'ai hâte !",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "[苦/くる]し…　うぷっ…\nもう[食/た]べられない…！",
-    "french": "J'en peux plus… Burp…\nJe ne peux plus rien avaler… !",
+    "french": "J'en peux plus... Burp...\nJe ne peux plus rien avaler... !",
     "review": "manual",
     "locations": [
       [
@@ -1211,7 +1211,7 @@
   },
   {
     "source": "すごいなコマさん…\nただものじゃない。",
-    "french": "Il est incroyable, Komasan…\nC'est pas n'importe qui.",
+    "french": "Il est incroyable, Komasan...\nC'est pas n'importe qui.",
     "review": "manual",
     "locations": [
       [
@@ -1222,7 +1222,7 @@
   },
   {
     "source": "それに[引/ひ]き[換/か]え\nオレたちって…。",
-    "french": "Et nous, à côté…",
+    "french": "Et nous, à côté...",
     "review": "manual",
     "locations": [
       [
@@ -1233,7 +1233,7 @@
   },
   {
     "source": "つ　[次/つぎ]は[CR]ヨーデル[大門/だいもん][C]だな！\n[気分/きぶん]を[変/か]えていこうぜ！",
-    "french": "E… Ensuite, la [CR]Grande porte Yotel[C] !\nOn change d'humeur !",
+    "french": "E... Ensuite, la [CR]Grande porte Yotel[C] !\nOn change d'humeur !",
     "review": "manual",
     "locations": [
       [

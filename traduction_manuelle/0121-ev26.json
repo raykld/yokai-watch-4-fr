@@ -1,7 +1,7 @@
 [
   {
     "source": "あら？　[変/か]わった[前世/ぜんせ]の[子/こ]がいるわね。",
-    "french": "Oh ? Il y a des enfants avec de drôles de vies antérieures.",
+    "french": "Oh ?\nIl y a des enfants avec de drôles de vies antérieures.",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "えっ！\nあ　もしかして[私/わたし]…？",
-    "french": "Hein !\nAh, vous parlez peut-être de moi… ?",
+    "french": "Hein !\nAh, vous parlez peut-être de moi... ?",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "えっ！\nあ　もしかして[僕/ぼく]のこと…？",
-    "french": "Hein !\nAh, vous parlez peut-être de moi… ?",
+    "french": "Hein !\nAh, vous parlez peut-être de moi... ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "えっ！\nあ　もしかしてオレのこと…？",
-    "french": "Hein !\nAh, tu parles peut-être de moi… ?",
+    "french": "Hein !\nAh, tu parles peut-être de moi... ?",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "これまでも　いろんな[人/ひと]の\n[縁/えん]を[見/み]てきたんだけど…",
-    "french": "J'ai observé les liens de bien des gens\njusqu'ici, mais…",
+    "french": "J'ai observé les liens de bien des gens\njusqu'ici, mais...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "いいわ！　おもしろい[縁/えん]を　[見/み]せてくれたお[礼/れい]に\n[前世/ぜんせ]の[魂/たましい]との[縁/えん]を　[結/むす]んであげる！",
-    "french": "Très bien ! Pour vous remercier de m'avoir montré des liens si intéressants,\nje vais nouer un lien avec les âmes de vos vies antérieures !",
+    "french": "Pour ces liens si intéressants, en remerciement,\nje vais vous lier aux âmes de vos vies passées !",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "ワシか？　ワシは『[朱夏様/しゅかさま]の[像/ぞう]』に\n[祈/いの]りを[捧/ささ]げに[来/き]たのじゃ…。",
-    "french": "Moi ? Je suis venu prier\ndevant la « statue de dame Kaïa »…",
+    "french": "Moi ? Je suis venu prier\ndevant la « statue de dame Kaïa »...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "え？　[朱夏/しゅか]の[像/ぞう]があるの？\n[自分/じぶん]のじゃないけど…　ちょっと[恥/は]ずかしいわね…。",
-    "french": "Hein ? Il existe une statue de Kaïa ?\nCe n'est pas la mienne, mais… c'est un peu gênant…",
+    "french": "Hein ? Il existe une statue de Kaïa ?\nCe n'est pas la mienne, mais... c'est un peu gênant...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "え？　[朱夏/しゅか]の[像/ぞう]があるの？\nディティールが[気/き]になるね…。",
-    "french": "Hein ? Il existe une statue de Kaïa ?\nJe suis curieux de voir les détails…",
+    "french": "Hein ? Il existe une statue de Kaïa ?\nJe suis curieux de voir les détails...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "かつて　[妖魔界最強/ようまかいさいきょう]の[王/おう]として\n[君臨/くんりん]された[鬼族/おにぞく]の[姫/ひめ]　[朱夏様/しゅかさま]はな…",
-    "french": "Dame Kaïa, la princesse oni qui régna autrefois\nen tant que reine la plus forte du monde des Yo-kai…",
+    "french": "Dame Kaïa, la princesse oni qui régna autrefois\nen tant que reine la plus forte du monde des Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "そうだったんだ…。\nなんだか　くすぐったいわね。",
-    "french": "C'était donc ça…\nÇa me chatouille un peu.",
+    "french": "C'était donc ça...\nÇa me chatouille un peu.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "そうだったのか…。\nたくさんの[人/ひと]が　[朱夏/しゅか]に[惹/ひ]かれていたんだね。",
-    "french": "C'était donc ça…\nBeaucoup de gens étaient attirés par Kaïa.",
+    "french": "C'était donc ça...\nBeaucoup de gens étaient attirés par Kaïa.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "そうだったのか…。\nでも　[最強/さいきょう]の[妖魔王/ようまおう]なら[当然/とうぜん]かもな。",
-    "french": "C'était donc ça…\nMais pour la reine la plus forte, c'est normal.",
+    "french": "C'était donc ça...\nMais pour la reine la plus forte, c'est normal.",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "[朱夏/しゅか]の[像/ぞう]…。\n[私/わたし]なら　[何/なに]か[感/かん]じるかもしれないわね…。",
-    "french": "La statue de Kaïa…\nmoi, je pourrais peut-être ressentir quelque chose…",
+    "french": "La statue de Kaïa...\nmoi, je pourrais peut-être ressentir quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "[感/かん]じる…。",
-    "french": "Je la sens…",
+    "french": "Je la sens...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "これが　[朱夏/しゅか]の[像/ぞう]…だよね。",
-    "french": "C'est ça… la statue de Kaïa, hein.",
+    "french": "C'est ça... la statue de Kaïa, hein.",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "これが　[朱夏/しゅか]の[像/ぞう]…だよな？",
-    "french": "C'est ça… la statue de Kaïa, non ?",
+    "french": "C'est ça... la statue de Kaïa, non ?",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "<NAME_NATSUME_8>さんなら\n[何/なに]かわかるかも…！",
-    "french": "<NAME_NATSUME_8> pourra peut-être\ncomprendre quelque chose… !",
+    "french": "<NAME_NATSUME_8> pourra peut-être\ncomprendre quelque chose... !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "きっとこれが　[朱夏/しゅか]の[像/ぞう]なんだわ…！",
-    "french": "C'est sûrement ça, la statue de Kaïa… !",
+    "french": "C'est sûrement ça, la statue de Kaïa... !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "<NAME_NATSUME_8>なら\n[何/なに]か[感/かん]じるかも…。",
-    "french": "<NAME_NATSUME_8> pourra peut-être\nressentir quelque chose…",
+    "french": "<NAME_NATSUME_8> pourra peut-être\nressentir quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "<NAME_NATSUME_8>なら\n[何/なに]か[感/かん]じるかも…！",
-    "french": "<NAME_NATSUME_8> pourra peut-être\nressentir quelque chose… !",
+    "french": "<NAME_NATSUME_8> pourra peut-être\nressentir quelque chose... !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "<NAME_NATSUME_8>なら\n[何/なに]かわかるかも…！",
-    "french": "<NAME_NATSUME_8> pourra peut-être\ncomprendre quelque chose… !",
+    "french": "<NAME_NATSUME_8> pourra peut-être\ncomprendre quelque chose... !",
     "review": "manual",
     "locations": [
       [

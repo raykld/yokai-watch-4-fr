@@ -1,0 +1,146 @@
+[
+  {
+    "source": "ヤマタノオロチ",
+    "french": "Yamatanôrochi",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "chara_text.cfg.bin",
+        354
+      ]
+    ]
+  },
+  {
+    "source": "いや～　[今日/きょう]も[夏/なつ]らしい[猛暑/もうしょ]ですねぇ。\nこの[暑/あつ]さ　いつまで[続/つづ]くんでしょうか。",
+    "french": "Piouf... Il fait chaud aujourd'hui...\nJ'espère que ça va pas durer.",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev01_0250.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "ハッ…　そうでした！\nあとはまかせましたよ　[洞潔/どうけつ]！！",
+    "french": "Oui... Très bien...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev03_2200.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "…なにコレ？\nなんかのマークみたいだけど…。",
+    "french": "Qu'est-ce que c'est ?\nÇa ressemble à une tache...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev20_2300.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "あっ　<NAME_NATSUME_8>！\nどこか[行/い]くのか？　いってらっしゃい～。",
+    "french": "Oh <NAME_NATSUME_8> !\nTu vas quelque part ? Passe une bonne journée !",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t101i001_npc_text.cfg.bin",
+        76
+      ]
+    ]
+  },
+  {
+    "source": "[雑誌/ざっし]を[買/か]いにきたけど　[雨/あめ]が[降/ふ]ってると\nぬれないか　[心配/しんぱい]になるのよね…。",
+    "french": "Il... pleut... pas de... magasines...\nRentrer... je ne peux pas...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t201i051_mob_npc_text.cfg.bin",
+        40
+      ]
+    ]
+  },
+  {
+    "source": "なんとか[取/と]ろうとして　パンツのヒモを[入/い]れたんだけど\nそれも[中/なか]に　[落/お]としちゃったんだよね。",
+    "french": "J'ai l'impression qu'elles se sont faufilé dans une\nboîte aux lettres, mais cela paraît absurde...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t301_mob_npc_text.cfg.bin",
+        2
+      ]
+    ]
+  },
+  {
+    "source": "[買/か]い[物/もの]するなら　やっぱりここよね～。\n[昔/むかし]から[変/か]わらないけど　そこがいいのよ。",
+    "french": "Pour faire des courses, c'est ici qu'il faut aller.\nLes produit ne changent pas, mais c'est de la qualité..",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t301_mob_npc_text.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "[河原/かわら]の[小石/こいし]ミッチー",
+    "french": "Blblblbl...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "mitchy_mark_text.cfg.bin",
+        191
+      ]
+    ]
+  },
+  {
+    "source": "ぬ……\nぬっぺぬっぺ～…。",
+    "french": "Noo...\n Nuppe Nuppe~... .",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        196
+      ]
+    ]
+  },
+  {
+    "source": "いまは　<HOUR>：<MINUTE>みたい。\n[CR2][深夜/しんや]の０[時/じ][C]に　セットしなきゃ！",
+    "french": "Il est maintenant <HOUR>h<MINUTE>.\nTu dois dormir jusqu'à [CR2]minuit[C] (0h) !",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "system_text.cfg.bin",
+        370
+      ]
+    ]
+  },
+  {
+    "source": "ゲンブ[法典斧/ほうてんふ]",
+    "french": "Hache abîmale",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "item_text.cfg.bin",
+        1768
+      ]
+    ]
+  }
+]

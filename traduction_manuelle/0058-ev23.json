@@ -1,7 +1,7 @@
 [
   {
     "source": "ふぅ…！　かくれんぼなんて　ひさしぶりだから\nなんだか　[楽/たの]しかったね。",
-    "french": "Ouf… ! Ça faisait longtemps que je n'avais pas joué à cache-cache,\nc'était plutôt amusant.",
+    "french": "Ouf... ! Ça faisait longtemps que je n'avais pas\njoué à cache-cache, c'était plutôt amusant.",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "ふふっ…！\nたまには　こういうのもいいでしょう？",
-    "french": "Hi hi… !\nDe temps en temps, ça fait du bien, non ?",
+    "french": "Hi hi... !\nDe temps en temps, ça fait du bien, non ?",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "いやいや　アナタこそ…！",
-    "french": "Non, non, c'est vous qui… !",
+    "french": "Non, non, c'est vous qui... !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "え～　また[始/はじ]まったよ…。",
-    "french": "Oh non, ça recommence…",
+    "french": "Oh non, ça recommence...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "これ　[長/なが]いんだよね…。",
-    "french": "Ça dure toujours des heures…",
+    "french": "Ça dure toujours des heures...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "ま　まぁ～どちらも[優秀/ゆうしゅう]なのは[間違/まちが]いないですが\nどちらかというと『[私/わたくし]』…　でしょうね…。",
-    "french": "B… Bon, vous êtes tous deux compétents, sans aucun doute,\nmais s'il fallait choisir, ce serait « moi »… je pense…",
+    "french": "B... Bon, nous sommes compétents tous deux,\nmais s'il fallait choisir, ce serait « moi »... je pense...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "い　いやいや～　どちらも[優秀/ゆうしゅう]なのは[否定/ひてい]しませんが\n[過去/かこ]の[自分/じぶん]に　[遅/おく]れはとりませんよ～……。",
-    "french": "N… Non, non, je ne nie pas que nous soyons compétents tous les deux,\nmais je ne me laisserai pas distancer par mon moi du passé……",
+    "french": "N... Non, nous sommes compétents tous les deux,\nmais je ne serai pas distancé par mon moi du passé...",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "ぐぬぬ…！　この『[青/あお]クチビル』！！",
-    "french": "Grrr… ! Espèce de « Lèvres bleues » !!",
+    "french": "Grrr... ! Espèce de « Lèvres bleues » !!",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "こっ　この『ホラーフェイス』！",
-    "french": "Esp… Espèce de « Tête d'épouvante » !",
+    "french": "Esp... Espèce de « Tête d'épouvante » !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "こーなったら　どちらが[優秀/ゆうしゅう]な[執事/しつじ]か…\n[我/わ]が[主/あるじ]に　[決/き]めてもらいましょうか！！",
-    "french": "Puisque c'est comme ça… lequel de nous est le meilleur majordome…\nc'est notre maître qui va trancher !!",
+    "french": "Puisque c'est ainsi... lequel est le meilleur majordome...\nnotre maître va trancher !!",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "はぁ　なんなのコレ…\n[正直/しょうじき]　どっちでもいいんですけど…。",
-    "french": "Pfff, c'est quoi, ce délire…\nFranchement, l'un ou l'autre, ça m'est égal…",
+    "french": "Pfff, c'est quoi, ce délire...\nFranchement, l'un ou l'autre, ça m'est égal...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "むむむむむっ…！！",
-    "french": "Grrrrrr… !!",
+    "french": "Grrrrrr... !!",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "[私/わたくし]は[今回/こんかい]の[一件/いっけん]で　しかと[見/み]ておりました…\nお[２人/ふたり]の[間/あいだ]でゆれる[主/あるじ]の[心/こころ]　そして[真/しん]のキズナを…。",
-    "french": "Pendant toute cette affaire, j'ai bien observé…\nle cœur du maître, hésitant entre vous deux, et le vrai lien…",
+    "french": "Pendant cette affaire, j'ai bien observé...\nle cœur hésitant du maître, et le vrai lien...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[結果/けっか]がどちらにせよ　お[２人/ふたり]が[主/あるじ]にとって\n[欠/か]かせない[存在/そんざい]というのは　[事実/じじつ]なのですよ…。",
-    "french": "Quel que soit le résultat, vous êtes tous les deux\nindispensables à votre maître, c'est un fait…",
+    "french": "Quel que soit le résultat, vous êtes tous les deux\nindispensables à votre maître, c'est un fait...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "た　たしかに…。",
-    "french": "C… C'est vrai…",
+    "french": "C... C'est vrai...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "そうですね…\n[私/わたくし]たち　なんと[小/ちい]さいことで[争/あらそ]っていたのでしょう…。",
-    "french": "C'est vrai…\nNous nous disputions pour si peu de chose…",
+    "french": "C'est vrai...\nNous nous disputions pour si peu de chose...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "ええ　わかってくださればいいのですよ…\nわかってくだされば…！",
-    "french": "Oui, si vous l'avez compris, tout va bien…\nsi vous l'avez compris… !",
+    "french": "Oui, si vous l'avez compris, tout va bien...\nsi vous l'avez compris... !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "さっきまで　ノリノリで[仕切/しき]ってたじゃない！",
-    "french": "Tout à l'heure, c'est vous qui meniez le jeu avec entrain !",
+    "french": "Tout à l'heure,\nc'est vous qui meniez le jeu avec entrain !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "おや！　アナタの[妖怪/ようかい]ウォッチ…\nまだまだ　のびしろがあるようですねえ！",
-    "french": "Oh ! Votre Yo-kai Watch…\na encore une belle marge de progression !",
+    "french": "Oh ! Votre Yo-kai Watch...\na encore une belle marge de progression !",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "…ふむ　では『[Ｂ/ビー]ランク』にまで[強/つよ]くしたら\nまた[来/き]てください。",
-    "french": "… Hmm, revenez me voir quand vous l'aurez\nportée au « rang B ».",
+    "french": "... Hmm, revenez me voir quand vous l'aurez\nportée au « rang B ».",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ふふふ…　[内容/ないよう]はその[時/とき]にお[話/はな]ししますよ…。",
-    "french": "Hé hé hé… Je vous expliquerai alors de quoi il s'agit…",
+    "french": "Hé hé hé... Je vous expliquerai alors de quoi il s'agit...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "[今/いま]のアナタなら　[達成/たっせい]できるかもしれませんね…\nどうです？　ここは[腕試/うでだめ]しというのは…？",
-    "french": "Maintenant, vous pourriez peut-être y arriver…\nQue diriez-vous d'un petit test de vos capacités… ?",
+    "french": "Maintenant, vous pourriez peut-être y arriver...\nQue diriez-vous d'un petit test de vos capacités... ?",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[腕/うで][試/だめ]し…？",
-    "french": "Un test… ?",
+    "french": "Un test... ?",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "ええ…　もちろん[簡単/かんたん]ではないですが\nもし[達成/たっせい]すれば　さらなる[高/たか]みへ[行/い]けるでしょう…。",
-    "french": "Oui… Ce ne sera pas facile, bien sûr,\nmais si vous réussissez, vous atteindrez de nouveaux sommets…",
+    "french": "Oui... Ce ne sera pas facile, bien sûr, mais si vous\nréussissez, vous atteindrez de nouveaux sommets...",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "どうします？　この[臼田/うすた]からの[挑戦/ちょうせん]…\n[受/う]けて[立/た]つ[覚悟/かくご]は　ありますか…！？",
-    "french": "Alors ? Ce défi lancé par M. Wictotum…\nÊtes-vous prêt à le relever… ?!",
+    "french": "Alors ? Ce défi lancé par M. Wictotum...\nÊtes-vous prêt à le relever... ?!",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "なんだか　よくわからないけど…\n[受/う]けて[立/た]つよ！",
-    "french": "Je ne comprends pas trop…\nmais je relève le défi !",
+    "french": "Je ne comprends pas trop...\nmais je relève le défi !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "なんだか　よくわからないけど…\n[受/う]けて[立/た]つ！",
-    "french": "Je ne comprends pas trop…\nmais je relève le défi !",
+    "french": "Je ne comprends pas trop...\nmais je relève le défi !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "なんだか　よくわからないけど…\n[受/う]けて[立/た]つぜ！",
-    "french": "Je ne comprends pas trop…\nmais je relève le défi !",
+    "french": "Je ne comprends pas trop...\nmais je relève le défi !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "いったい　なにが[始/はじ]まるの…！？",
-    "french": "Qu'est-ce qui va se passer… ?!",
+    "french": "Qu'est-ce qui va se passer... ?!",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "いったい　なにが[始/はじ]まるんだろう…？",
-    "french": "Qu'est-ce qui va bien se passer… ?",
+    "french": "Qu'est-ce qui va bien se passer... ?",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "いったい　なにが[始/はじ]まるんだ…！？",
-    "french": "Qu'est-ce qui va se passer… ?!",
+    "french": "Qu'est-ce qui va se passer... ?!",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[今/いま]からアナタ[方/がた]におこなっていただく[試練/しれん]…\nそれは………。",
-    "french": "L'épreuve que vous allez passer…\nc'est………",
+    "french": "L'épreuve que vous allez passer...\nc'est...",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "……えっ！　ただのかくれんぼ！？",
-    "french": "…… Hein ! Juste un cache-cache ?!",
+    "french": "... Hein ! Juste un cache-cache ?!",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "……えっと　ただのかくれんぼ？",
-    "french": "…… Euh, juste un cache-cache ?",
+    "french": "... Euh, juste un cache-cache ?",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "ただの　かくれんぼではありませんよ…！\nこの[臼田/うすた]が　[本気/ほんき]で[隠/かく]れるんですから！",
-    "french": "Pas un simple cache-cache…!\nC'est M. Wictotum qui va se cacher sérieusement !",
+    "french": "Pas un simple cache-cache...!\nC'est M. Wictotum qui va se cacher sérieusement !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "……！　ニセモノがいるってことか…！",
-    "french": "…… ! Il y aura des faux… !",
+    "french": "... ! Il y aura des faux... !",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "３[回/かい][見/み]つけられたら　アナタ[方/がた]の[勝利/しょうり]ですよ！\nそれでは[行/い]きますよ！　よーい…　はじめ！！",
-    "french": "Si vous me trouvez trois fois, vous avez gagné !\nAllons-y ! À vos marques… Partez !!",
+    "french": "Si vous me trouvez trois fois, vous avez gagné !\nAllons-y ! À vos marques... Partez !!",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "なんか　[怖/こわ]いからいいよ…。",
-    "french": "Ça fait un peu peur, non merci…",
+    "french": "Ça fait un peu peur, non merci...",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "いや　やめておきます…\nなんだか[怖/こわ]いので。",
-    "french": "Non, merci…\nÇa me fait un peu peur.",
+    "french": "Non, merci...\nÇa me fait un peu peur.",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "……フフフ。　けんめいな[判断/はんだん]でウッス。\n[私/わたくし]はいつでも　お[待/ま]ちしていますよ…。",
-    "french": "…… Hé hé hé. Sage décision.\nJe vous attendrai toujours…",
+    "french": "... Hé hé hé. Sage décision.\nJe vous attendrai toujours...",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "[臼田/うすた]さん…　[見/み]つけたよ！",
-    "french": "Monsieur Wictotum… trouvé !",
+    "french": "Monsieur Wictotum... trouvé !",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "フフ…　お[見事/みごと]でウッス！\nさすがに[簡単/かんたん]すぎましたかねぇ。",
-    "french": "Hé hé… Bravo !\nC'était sans doute trop facile.",
+    "french": "Hé hé... Bravo !\nC'était sans doute trop facile.",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "さて　かくれんぼ[対決/たいけつ]の[命運/めいうん]をかけた[CR2]ラスト１[回/かい][C]…\nまいりますよ！！",
-    "french": "Bien, voici la [CR2]dernière partie[C],\ncelle qui décidera de l'issue du duel… Allons-y !!",
+    "french": "Bien, voici la [CR2]dernière partie[C],\ncelle qui décidera de l'issue du duel... Allons-y !!",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "いや　とくに…\nしいて[言/い]えば　[走/はし]りつかれたって[感/かん]じかな…。",
-    "french": "Non, pas spécialement…\nÀ la rigueur, je suis fatigué d'avoir couru…",
+    "french": "Non, pas spécialement...\nÀ la rigueur, je suis fatigué d'avoir couru...",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "うーん　とくには…\nしいて[言/い]えば　[走/はし]りつかれたって[感/かん]じかな…。",
-    "french": "Hmm, pas spécialement…\nÀ la rigueur, je suis fatiguée d'avoir couru…",
+    "french": "Hmm, pas spécialement...\nÀ la rigueur, je suis fatiguée d'avoir couru...",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "いや　とくに…\nしいて[言/い]えば　[走/はし]ったからハラ[減/へ]ったって[感/かん]じかな…。",
-    "french": "Non, pas spécialement…\nÀ la rigueur, j'ai faim d'avoir couru…",
+    "french": "Non, pas spécialement...\nÀ la rigueur, j'ai faim d'avoir couru...",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "…でも　なんか[楽/たの]しかったよ！\nありがとう　[臼田/うすた]さん！",
-    "french": "… Mais c'était plutôt amusant !\nMerci, monsieur Wictotum !",
+    "french": "... Mais c'était plutôt amusant !\nMerci, monsieur Wictotum !",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "…でも　なんか[楽/たの]しかったです。\nありがとうございます　[臼田/うすた]さん。",
-    "french": "… Mais c'était plutôt amusant.\nMerci beaucoup, monsieur Wictotum.",
+    "french": "... Mais c'était plutôt amusant.\nMerci beaucoup, monsieur Wictotum.",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "デキる[執事/しつじ]といえば　[私/わたくし]でしょ…！？\nねっ！？　ねっ！？",
-    "french": "Le majordome compétent, c'est moi, non… ?!\nHein ?! Hein ?!",
+    "french": "Le majordome compétent, c'est moi, non... ?!\nHein ?! Hein ?!",
     "review": "manual",
     "locations": [
       [
@@ -1002,7 +1002,7 @@
   },
   {
     "source": "[私/わたくし]を[選/えら]べば　とってもいいことがありますよ！\n[今/いま]なら[例/たと]えば…　バトルだってお[手伝/てつだ]いしちゃいます！",
-    "french": "Si vous me choisissez, il vous arrivera plein de bonnes choses !\nPar exemple… je vous aiderai même en combat !",
+    "french": "Choisissez-moi, et plein de bonnes choses arriveront !\nPar exemple... je vous aiderai en combat !",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "えっ……　ホントでうぃすか……？",
-    "french": "Hein…… Vraiment……?",
+    "french": "Hein... Vraiment...?",
     "review": "manual",
     "locations": [
       [
@@ -1068,7 +1068,7 @@
   },
   {
     "source": "ちょっと…？　うそですよね…？",
-    "french": "Euh… ? C'est une blague… ?",
+    "french": "Euh... ? C'est une blague... ?",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[有能/ゆうのう]な[執事/しつじ]といえば　[私/わたくし]ですよね…！？\nねぇねぇ！？",
-    "french": "Le majordome doué, c'est moi, non… ?!\nDites, dites ?!",
+    "french": "Le majordome doué, c'est moi, non... ?!\nDites, dites ?!",
     "review": "manual",
     "locations": [
       [
@@ -1101,7 +1101,7 @@
   },
   {
     "source": "[私/わたくし]を[選/えら]べば　すごいハッピーなことがありますよ！\n[今/いま]ならもれなく！　バトルだってお[手伝/てつだ]いしますよ！",
-    "french": "Si vous me choisissez, il vous arrivera des choses super heureuses !\nEn ce moment, je vous aide même en combat !",
+    "french": "Choisissez-moi, et le bonheur vous attend !\nEn ce moment, je vous aide même en combat !",
     "review": "manual",
     "locations": [
       [
@@ -1112,7 +1112,7 @@
   },
   {
     "source": "やった……！！\n[私/わたくし]が！　[選/えら]ばれた……！！",
-    "french": "Ouais…… !!\nC'est moi ! Qu'on a choisi…… !!",
+    "french": "Ouais... !!\nC'est moi ! Qu'on a choisi... !!",
     "review": "manual",
     "locations": [
       [
@@ -1134,7 +1134,7 @@
   },
   {
     "source": "ちょ　ちょっと…？　ジョーダンですよね…？",
-    "french": "E… Euh… ? C'est une blague… ?",
+    "french": "E... Euh... ? C'est une blague... ?",
     "review": "manual",
     "locations": [
       [
@@ -1156,7 +1156,7 @@
   },
   {
     "source": "ふふ…！　[盛/も]り[上/あ]がってまいりましたねぇ！\nアナタは　どちらの[執事/しつじ]を[選/えら]ぶんでウッスか？",
-    "french": "Hé hé… ! L'ambiance monte !\nQuel majordome allez-vous choisir ?",
+    "french": "Hé hé... ! L'ambiance monte !\nQuel majordome allez-vous choisir ?",
     "review": "manual",
     "locations": [
       [
@@ -1167,7 +1167,7 @@
   },
   {
     "source": "[今/いま]こそ　[執事/しつじ]への[愛/あい]が[試/ため]されるときでウッス！\n[真/しん]のキズナは　２つに１つです！",
-    "french": "C'est le moment de mettre à l'épreuve votre amour pour votre majordome !\nLe vrai lien, c'est l'un ou l'autre !",
+    "french": "Place à l'épreuve d'amour pour votre majordome !\nLe vrai lien, c'est l'un ou l'autre !",
     "review": "manual",
     "locations": [
       [
@@ -1178,7 +1178,7 @@
   },
   {
     "source": "まさか　アナタ………",
-    "french": "Ne me dites pas que vous………",
+    "french": "Ne me dites pas que vous...",
     "review": "manual",
     "locations": [
       [
@@ -1200,7 +1200,7 @@
   },
   {
     "source": "フッ…　クックックック…………",
-    "french": "Hé… Hé hé hé hé…………",
+    "french": "Hé... Hé hé hé hé...",
     "review": "manual",
     "locations": [
       [

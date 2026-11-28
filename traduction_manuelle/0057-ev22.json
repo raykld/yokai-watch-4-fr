@@ -1,7 +1,7 @@
 [
   {
     "source": "すみませーん\nちょっと[聞/き]きたいことが　あるんですが…。",
-    "french": "Excusez-moi\nj'aurais une question…",
+    "french": "Excusez-moi\nj'aurais une question...",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "すみません\nちょっと[聞/き]きたいことが　あるのですが…。",
-    "french": "Excusez-moi,\nj'aurais une question à vous poser…",
+    "french": "Excusez-moi,\nj'aurais une question à vous poser...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "すみませーん！\nちょっと[聞/き]きたいことが　あるんですが…。",
-    "french": "Excusez-moi !\nJ'aurais une question…",
+    "french": "Excusez-moi !\nJ'aurais une question...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "ある[妖怪/ようかい]の[情報/じょうほう]を[集/あつ]めてまして…\nタマモっていう[名前/なまえ]なんですけど。",
-    "french": "On cherche des informations sur un Yo-kai…\nIl s'appelle Scolo-pendre.",
+    "french": "On cherche des informations sur un Yo-kai...\nIl s'appelle Scolo-pendre.",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "ある[妖怪/ようかい]の[情報/じょうほう]を[集/あつ]めてて…\nタマモっていう[名前/なまえ]なんですけど。",
-    "french": "On cherche des infos sur un Yo-kai…\nIl s'appelle Scolo-pendre.",
+    "french": "On cherche des infos sur un Yo-kai...\nIl s'appelle Scolo-pendre.",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "もし　お[客/きゃく]さんを[帰/かえ]す[手伝/てつだ]いをしてくれたら\n[話/はな]してあげられるけど…　[力/ちから]を[貸/か]してくれないかしら？",
-    "french": "Si vous m'aidez à faire partir les clients,\nje pourrai vous en parler… Vous voulez bien m'aider ?",
+    "french": "Si vous m'aidez à faire partir les clients,\nje pourrai vous en parler... Vous voulez bien m'aider ?",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "あら　[残念/ざんねん]…。　それじゃあ[悪/わる]いけど\nお[客/きゃく]さんが[帰/かえ]るまで　[待/ま]っててくれるかしら。",
-    "french": "Oh, dommage… Alors désolée,\nmais attends que les clients soient partis.",
+    "french": "Oh, dommage... Alors désolée,\nmais attends que les clients soient partis.",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "でも　このままだと[帰/かえ]ってくれないと[思/おも]うのよね…\n[困/こま]ったわねぇ…。",
-    "french": "Mais comme ça, je crois qu'ils ne partiront jamais…\nQuel embarras…",
+    "french": "Mais comme ça, je crois qu'ils ne partiront jamais...\nQuel embarras...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "へぇ…　[言/い]うじゃないの。\n[度胸/どきょう]だけは　[並/な]みの[妖怪/ようかい]とは[違/ちが]うってわけかい。",
-    "french": "Tiens… T'as du culot.\nTu n'es pas un Yo-kai ordinaire, question cran.",
+    "french": "Tiens... T'as du culot.\nTu n'es pas un Yo-kai ordinaire, question cran.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "だが　オレもこう[見/み]えて　[昔/むかし]は[相当/そうとう]ヤンチャしててな…\nそれはもう　[並/な]みのヤンチャじゃねぇわけよ。",
-    "french": "Mais vois-tu, moi aussi, j'ai été un sacré voyou, autrefois…\nEt pas un voyou ordinaire.",
+    "french": "Mais vois-tu, moi aussi, j'ai été un sacré voyou,\nautrefois... Et pas un voyou ordinaire.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "…お　おいおい　まさか[本気/ほんき]か？\n[本気/ほんき]で[戦/たたか]おうってわけじゃないよな…？",
-    "french": "… H… Hé, hé, tu n'es pas sérieux ?\nTu ne veux pas vraiment te battre… ?",
+    "french": "... H... Hé, hé, tu n'es pas sérieux ?\nTu ne veux pas vraiment te battre... ?",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "お[前/まえ]…　アレだぜ？\nオレと[戦/たたか]ったらお[前/まえ]の[体/からだ]　バラバラになるんだぜ…？",
-    "french": "Tu sais… Si tu te bats contre moi,\nton corps va finir en morceaux… ?",
+    "french": "Tu sais... Si tu te bats contre moi,\nton corps va finir en morceaux... ?",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "お[前/まえ]のためを[思/おも]って[言/い]うけどな！\nあ　あきらめろ…！！　なっ！？<SEL0001/0/1>",
-    "french": "Je te dis ça pour ton bien !\nA… Abandonne… !! D'accord ?!<SEL0001/0/1>",
+    "french": "Je te dis ça pour ton bien !\nA... Abandonne... !! D'accord ?!<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "…………ホッ。",
-    "french": "………… Ouf.",
+    "french": "... Ouf.",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "ふ　ふん…！　オレの[殺気/さっき]に[恐/おそ]れをなしたようだな。\nまあ　[正/ただ]しい[選択/せんたく]だと[思/おも]うぜ。",
-    "french": "H… Hmph… ! Mon aura meurtrière te fait peur.\nBon, c'est le bon choix.",
+    "french": "H... Hmph... ! Mon aura meurtrière te fait peur.\nBon, c'est le bon choix.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "……！！　そうか！　あきらめてくれるか！",
-    "french": "…… !! Ah bon ! Tu abandonnes !",
+    "french": "... !! Ah bon ! Tu abandonnes !",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "すみませぇぇぇん！！\n[調子/ちょうし]のってました…。",
-    "french": "Pardonnez-moiiii !!\nJe me suis cru plus fort que je ne suis…",
+    "french": "Pardonnez-moiiii !!\nJe me suis cru plus fort que je ne suis...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "いい[気分/きぶん]になって　ちょっと[気/き]が[大/おお]きくなったんです…\n[本当/ほんとう]の[私/わたし]は　すごく[小心者/しょうしんもの]なんです…。",
-    "french": "J'étais de bonne humeur, je me suis un peu emporté…\nEn vrai, je suis super trouillard…",
+    "french": "J'étais de bonne humeur, je me suis un peu emporté...\nEn vrai, je suis super trouillard...",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "ヤンチャなんてしてないです…\n[昔/むかし]から　マーキングだけが[日課/にっか]のただの[妖怪/ようかい]です…。",
-    "french": "Je n'ai jamais été un voyou…\nDepuis toujours, je suis juste un Yo-kai qui marque son territoire…",
+    "french": "Je n'ai jamais été un voyou... Depuis toujours,\nje suis juste un Yo-kai qui marque son territoire...",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "……なんだか　[本当/ほんとう]の[自分/じぶん]をさらけ[出/だ]したら\nスッキリしました。",
-    "french": "…… Je ne sais pas pourquoi, mais montrer qui je suis vraiment,\nça m'a fait du bien.",
+    "french": "... Je ne sais pas pourquoi,\nmais montrer qui je suis vraiment, ça m'a fait du bien.",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "ありがとうございます…\nこれで[気持/きも]ちよく　[帰/かえ]れます！",
-    "french": "Merci beaucoup…\nComme ça, je peux rentrer le cœur léger !",
+    "french": "Merci beaucoup...\nComme ça, je peux rentrer le cœur léger !",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "えっ　[帰/かえ]ってほしい？\nママが[言/い]ってたでちゅか…？",
-    "french": "Hein, tu veux que ze parte ?\nC'est la patronne qui l'a dit… ?",
+    "french": "Hein, tu veux que ze parte ?\nC'est la patronne qui l'a dit... ?",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "そ　そんなぁ～～…。",
-    "french": "N… Noooon…",
+    "french": "N... Noooon...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "…わかったでちゅ。　でもそのかわり\n[CR2]シメのフルーツ[牛乳/ぎゅうにゅう][C]を[持/も]ってくるでちゅ！",
-    "french": "… D'accord. Mais en échange,\napporte-moi un [CR2]lait aux fruits pour finir[C] !",
+    "french": "... D'accord. Mais en échange,\napporte-moi un [CR2]lait aux fruits pour finir[C] !",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "ホントに[持/も]ってきたでちゅ！？\nキチャマ　なかなかやるでちゅね…！",
-    "french": "Tu l'as vraiment apporté ?!\nT'es plutôt fort, toi… !",
+    "french": "Tu l'as vraiment apporté ?!\nT'es plutôt fort, toi... !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "えっ！　なに…？",
-    "french": "Hein ! Quoi… ?",
+    "french": "Hein ! Quoi... ?",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "えっと…　なにかな…？",
-    "french": "Euh… Qu'est-ce qu'il y a… ?",
+    "french": "Euh... Qu'est-ce qu'il y a... ?",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "えっ！　なんだ…？",
-    "french": "Hein ! Quoi… ?",
+    "french": "Hein ! Quoi... ?",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "ぬ………",
-    "french": "Nu………",
+    "french": "Nu...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "な…　なんかすごく[怒/おこ]っているような…",
-    "french": "Il… Il a l'air très en colère…",
+    "french": "Il... Il a l'air très en colère...",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "なんか[変/へん]なこと[言/い]っちゃったかな…\nひとまず　[出直/でなお]そう！",
-    "french": "J'ai dit un truc bizarre ?…\nRevenons plus tard !",
+    "french": "J'ai dit un truc bizarre ?...\nRevenons plus tard !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "なんか[変/へん]なこと[言/い]っちゃったかな…\nとりあえず　[出直/でなお]そう。",
-    "french": "J'ai dit un truc bizarre ?…\nRevenons plus tard.",
+    "french": "J'ai dit un truc bizarre ?...\nRevenons plus tard.",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "なんか[変/へん]なこと[言/い]っちゃったのか…！？\nと　とりあえず　[出直/でなお]すか！",
-    "french": "J'ai dit un truc bizarre ?!\nB… Bon, on revient plus tard !",
+    "french": "J'ai dit un truc bizarre ?!\nB... Bon, on revient plus tard !",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "よかった…！　なんとかゴキゲンになってくれた！\nこれで[帰/かえ]ってくれるはず……。",
-    "french": "Ouf… ! Il a retrouvé sa bonne humeur !\nComme ça, il devrait partir……",
+    "french": "Ouf... ! Il a retrouvé sa bonne humeur !\nComme ça, il devrait partir...",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "よかった…！　なんとかゴキゲンになってくれた。\nこれで[帰/かえ]ってくれるはず……。",
-    "french": "Ouf… ! Il a retrouvé sa bonne humeur.\nComme ça, il devrait partir……",
+    "french": "Ouf... ! Il a retrouvé sa bonne humeur.\nComme ça, il devrait partir...",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "よかった…！　なんとかゴキゲンになってくれたぜ！\nこれで[帰/かえ]ってくれるはず……。",
-    "french": "Ouf… ! Il a retrouvé sa bonne humeur !\nComme ça, il devrait partir……",
+    "french": "Ouf... ! Il a retrouvé sa bonne humeur !\nComme ça, il devrait partir...",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "うぅ…　[失恋/しつれん]しちゃいました…\nボクが[地味/じみ]すぎるって…",
-    "french": "Snif… Je me suis fait larguer…\nIl paraît que je suis trop banal…",
+    "french": "Snif... Je me suis fait larguer...\nIl paraît que je suis trop banal...",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "[今/いま]は　この[店/みせ]でキズついた[心/こころ]をいやしてるんです…！",
-    "french": "Là, je soigne mon cœur brisé dans ce bar… !",
+    "french": "Là, je soigne mon cœur brisé dans ce bar... !",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "[帰/かえ]ってほしいっていうなら\n[CR2]あいじょうを[感/かん]じるような[食/た]べ[物/もの][C]　くれませんか…？",
-    "french": "Si vous voulez que je parte,\nvous me donnez [CR2]quelque chose à manger où on sent de l'amour[C] ?",
+    "french": "Si vous voulez que je parte, vous me donnez\n[CR2]quelque chose à manger où on sent de l'amour[C] ?",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "[帰/かえ]ってほしいっていうなら\n[CR2]あいじょうを[感/かん]じるような[食/た]べ[物/もの][C]　くれませんか…？<SEL0001/0/1>",
-    "french": "Si vous voulez que je parte,\nvous me donnez [CR2]quelque chose à manger où on sent de l'amour[C] ?<SEL0001/0/1>",
+    "french": "Si vous voulez que je parte, vous me donnez\n[CR2]quelque chose à manger où on sent de l'amour[C] ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "そうですよね　タダでくれるわけないですよね…\nボクなんて　ボクなんて　ボクなんて…。",
-    "french": "Évidemment, personne ne me donnerait rien gratuitement…\nMoi, je ne suis rien, rien, rien…",
+    "french": "Évidemment, personne ne me donnerait rien\ngratuitement... Moi, je ne suis rien, rien, rien...",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "わ　わからん…！！\nとにかく[戦/たたか]うしかない…！",
-    "french": "J… Je ne sais pas… !!\nEn tout cas, il faut se battre… !",
+    "french": "J... Je ne sais pas... !!\nEn tout cas, il faut se battre... !",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "よかった…\nやっと[帰/かえ]ってくれた…。",
-    "french": "Ouf…\nIl est enfin parti…",
+    "french": "Ouf...\nIl est enfin parti...",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "[満足/まんぞく]したってことか…\nふぅ　[一件落着/いっけんらくちゃく]だな。",
-    "french": "Il était satisfait, alors…\nOuf, affaire réglée.",
+    "french": "Il était satisfait, alors...\nOuf, affaire réglée.",
     "review": "manual",
     "locations": [
       [

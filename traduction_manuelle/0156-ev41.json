@@ -23,7 +23,7 @@
   },
   {
     "source": "ああ　[知/し]っているとも。\nどんどろとは　[古来/こらい]より[伝/つた]わる[巨大/きょだい]な[釜/かま]の[妖怪/ようかい]じゃ。",
-    "french": "Oui, bien sûr que je connais.\nLe Potofeu est un Yo-kai de marmite géante, connu depuis des temps anciens.",
+    "french": "Oui, bien sûr que je connais. Le Potofeu est un Yo-kai\nde marmite géante, connu depuis des temps anciens.",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "[大/おお]きな[戦/たたか]いが[起/お]こった[時/とき]　[戦場/せんじょう]で[散/ち]った\n[妖怪/ようかい]たちの[魂/たましい]が[集/あつ]まり　[生/う]まれると[言/い]われておる。",
-    "french": "On dit qu'il naît lors des grandes batailles,\nquand se rassemblent les âmes des Yo-kai tombés au combat.",
+    "french": "On dit qu'il naît lors des grandes batailles, quand se\nrassemblent les âmes des Yo-kai tombés au combat.",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "じゃが　どんどろは[古/いにしえ]の[妖怪/ようかい]…。\n[時代/じだい]とともに　[徐々/じょじょ]に[力/ちから]が[失/うしな]われているようじゃの…。",
-    "french": "Mais le Potofeu est un Yo-kai d'autrefois…\nIl semble perdre peu à peu ses forces avec le temps…",
+    "french": "Mais le Potofeu est un Yo-kai d'autrefois...\nIl semble perdre peu à peu ses forces avec le temps...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "そんな！　かわいそう…　なんとかならないの？",
-    "french": "Non ! Le pauvre…\nOn ne peut rien faire ?",
+    "french": "Non ! Le pauvre...\nOn ne peut rien faire ?",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "うーむ…　[方法/ほうほう]は　なくはないんじゃが…。\nしかたがない　おぬしたちにコレをやろう。",
-    "french": "Hmm… Il y a bien un moyen…\nTant pis, je vais vous donner ceci.",
+    "french": "Hmm... Il y a bien un moyen...\nTant pis, je vais vous donner ceci.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "それは　どんどろの[作/つく]り[方/かた]を[記/しる]した[古/ふる]い[書物/しょもつ]じゃ。\n[要/よう]するに　[説明書/せつめいしょ]みたいなもんじゃのう。",
-    "french": "C'est un vieux grimoire qui explique comment fabriquer un Potofeu.\nEn gros, c'est une sorte de mode d'emploi.",
+    "french": "Un vieux grimoire qui explique comment\nfaire un Potofeu. En gros, un mode d'emploi.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "そこに[書/か]かれた[通/とお]りのものを　[釜/かま]に[入/い]れて[煮込/にこ]めば…\nあるいは　どんどろは[復活/ふっかつ]するかもしれん。",
-    "french": "Si on met dans la marmite ce qui est écrit dessus et qu'on fait mijoter…\nle Potofeu pourrait bien revenir à la vie.",
+    "french": "Si on met dans la marmite ce qui est écrit\net qu'on mijote... le Potofeu pourrait revivre.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "どんどろとは　たくさんの[魂/たましい]が\n[混/ま]ざりあっている　[不安定/ふあんてい]な[存在/そんざい]…。",
-    "french": "Le Potofeu est un être instable\noù se mêlent de nombreuses âmes…",
+    "french": "Le Potofeu est un être instable\noù se mêlent de nombreuses âmes...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "そこに　また[何/なに]かを[加/くわ]えるとなると\nどんなことが[起/お]きるのか　わしにもわからん。",
-    "french": "Y ajouter encore quelque chose…\nmême moi, je ne sais pas ce qui pourrait arriver.",
+    "french": "Y ajouter encore quelque chose...\nmême moi, je ne sais pas ce qui pourrait arriver.",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "まして　[CR2][説明書/せつめいしょ]を[無視/むし]して　[好/す]き[勝手/かって]に[物/もの]を[入/い]れる[C]など\n[絶対/ぜったい]にやってはならんぞ！",
-    "french": "Et surtout, [CR2]ignorer le mode d'emploi et y mettre n'importe quoi[C],\nil ne faut absolument pas le faire !",
+    "french": "Et surtout, [CR2]ignorer le mode d'emploi et y mettre\nn'importe quoi[C], il ne faut absolument pas le faire !",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "よいか！　[CR2][絶対/ぜったい]に　[説明書/せつめいしょ][通/どお]りに[作/つく]るんじゃぞ！[C]",
-    "french": "Compris ! [CR2]Il faut absolument suivre le mode d'emploi à la lettre ![C]",
+    "french": "Compris !\n[CR2]Il faut absolument suivre le mode d'emploi à la lettre ![C]",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "…どろっ！",
-    "french": "… Dorop !",
+    "french": "... Dorop !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "[釜/かま]の[中/なか]から　[何/なに]か[出/で]てきた…。\nせっかくだし　もらっておこう…。",
-    "french": "Quelque chose est sorti de la marmite…\nTant qu'à faire, je le prends…",
+    "french": "Quelque chose est sorti de la marmite...\nTant qu'à faire, je le prends...",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "さて　[次/つぎ]にやることは　[何/なに]かな…。",
-    "french": "Bon, qu'est-ce qu'il faut faire ensuite…",
+    "french": "Bon, qu'est-ce qu'il faut faire ensuite...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "[釜/かま]の[中/なか]から　いろんなものが[出/で]てきた…。\nやった…！",
-    "french": "Plein de trucs sont sortis de la marmite…\nGénial… !",
+    "french": "Plein de trucs sont sortis de la marmite...\nGénial... !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "…ごほっ！",
-    "french": "… Kof !",
+    "french": "... Kof !",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "あぁ　ごめん…。\n[変/へん]なものを　[釜/かま]に[入/い]れちゃったかな。",
-    "french": "Ah, pardon…\nJ'ai peut-être mis un truc bizarre dans la marmite.",
+    "french": "Ah, pardon...\nJ'ai peut-être mis un truc bizarre dans la marmite.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "…ん？\n[釜/かま]の[中/なか]で　[何/なに]か[動/うご]いているような…。",
-    "french": "… Hm ?\nOn dirait que quelque chose bouge dans la marmite…",
+    "french": "... Hm ?\nOn dirait que quelque chose bouge dans la marmite...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "おぬしたち　やるじゃないか。\nどんどろを[元気/げんき]にしてやれるとは…。",
-    "french": "Vous êtes doués, dites donc.\nRedonner la forme à un Potofeu…",
+    "french": "Vous êtes doués, dites donc.\nRedonner la forme à un Potofeu...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[想像/そうぞう][以上/いじょう]に　[大変/たいへん]だったぜ…。\nもう　どんどろの[世話/せわ]はこりごりだ。",
-    "french": "C'était bien plus dur que je l'imaginais…\nS'occuper d'un Potofeu, j'en ai ma claque.",
+    "french": "C'était bien plus dur que je l'imaginais...\nS'occuper d'un Potofeu, j'en ai ma claque.",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "おや…　どんどろのやつ\nおぬしたちのことが　[気/き]に[入/い]ったようじゃぞ。",
-    "french": "Oh… On dirait que le Potofeu\nvous a pris en affection.",
+    "french": "Oh... On dirait que le Potofeu\nvous a pris en affection.",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "どろん…。",
-    "french": "Doron…",
+    "french": "Doron...",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "どうしたんだろう　この[妖怪/ようかい]…。\n[元気/げんき]がなさそうだな…。",
-    "french": "Qu'est-ce qu'il a, ce Yo-kai… ?\nIl n'a pas l'air en forme…",
+    "french": "Qu'est-ce qu'il a, ce Yo-kai... ?\nIl n'a pas l'air en forme...",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "どうしたんだろう　この[妖怪/ようかい]…。\n[元気/げんき]がなさそうだね…。",
-    "french": "Qu'est-ce qu'il a, ce Yo-kai… ?\nIl n'a pas l'air en forme…",
+    "french": "Qu'est-ce qu'il a, ce Yo-kai... ?\nIl n'a pas l'air en forme...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "おばばさんに[聞/き]いてみよう…。\n[何/なに]か　[知/し]っているかもしれない。",
-    "french": "Demandons à Mamie…\nElle sait peut-être quelque chose.",
+    "french": "Demandons à Mamie...\nElle sait peut-être quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "おばばに[聞/き]いてみるか…。\n[何/なに]か　[知/し]っているかもしれないし。",
-    "french": "Je vais demander à Mamie…\nElle sait peut-être quelque chose.",
+    "french": "Je vais demander à Mamie...\nElle sait peut-être quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "よし　さっそく　[説明書/せつめいしょ]を[見/み]てみよう。\nなになに…　はじめにやることは…。",
-    "french": "Bon, regardons tout de suite le mode d'emploi.\nVoyons voir… La première chose à faire…",
+    "french": "Bon, regardons tout de suite le mode d'emploi.\nVoyons voir... La première chose à faire...",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "ごめんね…\nまた[今度/こんど]　あげるから…。",
-    "french": "Désolé…\nJe t'en donnerai une autre fois…",
+    "french": "Désolé...\nJe t'en donnerai une autre fois...",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "ごめんな…\nまた[今度/こんど]　あげるから…。",
-    "french": "Désolé…\nJe t'en donnerai une autre fois…",
+    "french": "Désolé...\nJe t'en donnerai une autre fois...",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "…と　[思/おも]ったけど\nあげられるものを　[持/も]ってなかった…。",
-    "french": "… C'est ce que je pensais faire,\nmais je n'ai rien à lui donner…",
+    "french": "... C'est ce que je pensais faire,\nmais je n'ai rien à lui donner...",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "また　[今度/こんど]にしよう…。",
-    "french": "Ce sera pour une autre fois…",
+    "french": "Ce sera pour une autre fois...",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "また　[今度/こんど]にするか…。",
-    "french": "Ce sera pour une autre fois…",
+    "french": "Ce sera pour une autre fois...",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "ちょっとだけ　[元気/げんき]が[出/で]てきたね！\nさて　[次/つぎ]にやることは…　なになに…。",
-    "french": "Il a repris un peu de forces !\nBon, la suite… Voyons voir…",
+    "french": "Il a repris un peu de forces !\nBon, la suite... Voyons voir...",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "ちょっとだけ　[元気/げんき]が[出/で]てきたね。\nさて　[次/つぎ]にやることは…　なになに…。",
-    "french": "Il a repris un peu de forces.\nBon, la suite… Voyons voir…",
+    "french": "Il a repris un peu de forces.\nBon, la suite... Voyons voir...",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "お　ちょっと[元気/げんき]が[出/で]てきたな！\nさて　[次/つぎ]にやることは…　なになに…。",
-    "french": "Oh, il a repris un peu de forces !\nBon, la suite… Voyons voir…",
+    "french": "Oh, il a repris un peu de forces !\nBon, la suite... Voyons voir...",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "ますます　[元気/げんき]が[出/で]てきたね！\nさて　[次/つぎ]にやることは…　なになに…。",
-    "french": "Il est de plus en plus en forme !\nBon, la suite… Voyons voir…",
+    "french": "Il est de plus en plus en forme !\nBon, la suite... Voyons voir...",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "ますます　[元気/げんき]が[出/で]てきたみたい。\nさて　[次/つぎ]にやることは…　なになに…。",
-    "french": "On dirait qu'il est de plus en plus en forme.\nBon, la suite… Voyons voir…",
+    "french": "On dirait qu'il est de plus en plus en forme.\nBon, la suite... Voyons voir...",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "ますます　[元気/げんき]が[出/で]てきたな！\nさて　[次/つぎ]にやることは…　なになに…。",
-    "french": "Il est de plus en plus en forme !\nBon, la suite… Voyons voir…",
+    "french": "Il est de plus en plus en forme !\nBon, la suite... Voyons voir...",
     "review": "manual",
     "locations": [
       [
@@ -936,7 +936,7 @@
   },
   {
     "source": "さて　[最後/さいご]にやることは…　なになに…？",
-    "french": "Bon, la dernière chose à faire… Voyons voir… ?",
+    "french": "Bon, la dernière chose à faire... Voyons voir... ?",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "…[命/いのち]がけ？",
-    "french": "… Au péril de sa vie ?",
+    "french": "... Au péril de sa vie ?",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "どろ～ん…　どろ～ん…。",
-    "french": "Dorooon… Dorooon…",
+    "french": "Dorooon... Dorooon...",
     "review": "manual",
     "locations": [
       [
@@ -1035,7 +1035,7 @@
   },
   {
     "source": "…と[思/おも]ったけど\nアイテムを[持/も]っていなかった！",
-    "french": "… C'est ce que je pensais faire,\nmais je n'ai aucun objet !",
+    "french": "... C'est ce que je pensais faire,\nmais je n'ai aucun objet !",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "…と[思/おも]ったけど\nアイテムを[持/も]ってねーよ！",
-    "french": "… C'est ce que je pensais faire,\nmais j'ai pas d'objet !",
+    "french": "... C'est ce que je pensais faire,\nmais j'ai pas d'objet !",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "あぶなかった…！\nまさか　[釜/かま]の[中/なか]から[妖怪/ようかい]が[出/で]てくるなんて…。",
-    "french": "C'était moins une… !\nUn Yo-kai qui sort de la marmite, je n'aurais jamais cru…",
+    "french": "C'était moins une... ! Un Yo-kai qui sort de la marmite,\nje n'aurais jamais cru...",
     "review": "manual",
     "locations": [
       [
@@ -1101,7 +1101,7 @@
   },
   {
     "source": "あぶなかった…！\nまさか　[釜/かま]の[中/なか]から[妖怪/ようかい]が[出/で]てくるとは…！",
-    "french": "C'était moins une… !\nUn Yo-kai qui sort de la marmite, j'en reviens pas… !",
+    "french": "C'était moins une... !\nUn Yo-kai qui sort de la marmite, j'en reviens pas... !",
     "review": "manual",
     "locations": [
       [
@@ -1112,7 +1112,7 @@
   },
   {
     "source": "このうわさって…\nオレの[家/いえ]じゃねーか！",
-    "french": "Cette rumeur…\nmais c'est chez moi !",
+    "french": "Cette rumeur...\nmais c'est chez moi !",
     "review": "manual",
     "locations": [
       [
@@ -1123,7 +1123,7 @@
   },
   {
     "source": "[灯台下暗/とうだいもとくら]しってやつだね…。",
-    "french": "C'est ce qu'on appelle ne pas voir\nce qu'on a sous le nez…",
+    "french": "C'est ce qu'on appelle ne pas voir\nce qu'on a sous le nez...",
     "review": "manual",
     "locations": [
       [
@@ -1145,7 +1145,7 @@
   },
   {
     "source": "やるなって[言/い]われると\nやりたくなるよな…。",
-    "french": "Quand on te dit de ne pas faire un truc,\nça donne encore plus envie…",
+    "french": "Quand on te dit de ne pas faire un truc,\nça donne encore plus envie...",
     "review": "manual",
     "locations": [
       [

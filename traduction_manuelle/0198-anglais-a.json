@@ -13,7 +13,7 @@
   },
   {
     "source": "[味方全員/みかたぜんいん]の[物理/ぶつり]・[妖術/ようじゅつ]まもりアップ",
-    "french": "Défense et Déf. magique ↑ pour tous les alliés.",
+    "french": "Défense et Déf. magique\n↑ pour tous les alliés.",
     "review": "manual",
     "locations": [
       [
@@ -25,7 +25,7 @@
   },
   {
     "source": "[味方/みかた][全員/ぜんいん]のＨＰじわじわ[回復/かいふく]",
-    "french": "Soin progressif des PV de tous les alliés",
+    "french": "Soin progressif des\nPV de tous les alliés",
     "review": "manual",
     "locations": [
       [
@@ -73,7 +73,7 @@
   },
   {
     "source": "ピンチで[物理/ぶつり]・[妖術/ようじゅつ]まもりアップ",
-    "french": "Défense et Déf. magique ↑ en cas de danger.",
+    "french": "Défense et Déf. magique\n↑ en cas de danger.",
     "review": "manual",
     "locations": [
       [
@@ -109,7 +109,7 @@
   },
   {
     "source": "ピンチでＨＰじわじわ[回復/かいふく]",
-    "french": "Soin progressif des PV en cas de danger",
+    "french": "Soin progressif des\nPV en cas de danger",
     "review": "manual",
     "locations": [
       [
@@ -121,7 +121,7 @@
   },
   {
     "source": "ＨＰ[満/まん]タンですばやさアップ",
-    "french": "Vitesse ↑ quand les PV sont au max.",
+    "french": "Vitesse ↑ quand les\nPV sont au max.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "ＹＰ[満/まん]タンで[全/ぜん]ステータスアップ",
-    "french": "Toutes les stats ↑ quand les PM sont au max.",
+    "french": "Toutes les stats ↑ quand\nles PM sont au max.",
     "review": "manual",
     "locations": [
       [
@@ -145,7 +145,7 @@
   },
   {
     "source": "ねらわれてない[間/あいだ]ＨＰじわじわ[回復/かいふく]",
-    "french": "Soin progressif des PV quand on n'est pas ciblé.",
+    "french": "Soin progressif des PV\nquand on n'est pas ciblé.",
     "review": "manual",
     "locations": [
       [
@@ -157,7 +157,7 @@
   },
   {
     "source": "[悪/わる]いとりつきで[全/ぜん]ステータスアップ",
-    "french": "Toutes les stats ↑ sous un mauvais envoûtement !",
+    "french": "Toutes les stats ↑ sous\nun mauvais envoûtement !",
     "review": "manual",
     "locations": [
       [
@@ -181,7 +181,7 @@
   },
   {
     "source": "[悪/わる]いとりつきでＨＰじわじわ[回復/かいふく]",
-    "french": "Soin progressif des PV sous un mauvais envoûtement",
+    "french": "Soin progressif des PV sous\nun mauvais envoûtement",
     "review": "manual",
     "locations": [
       [
@@ -193,7 +193,7 @@
   },
   {
     "source": "[悪/わる]いとりつきで[物理/ぶつり]まもり[大/だい]アップ",
-    "french": "Défense ↑↑ sous un mauvais envoûtement.",
+    "french": "Défense ↑↑ sous un\nmauvais envoûtement.",
     "review": "manual",
     "locations": [
       [
@@ -217,7 +217,7 @@
   },
   {
     "source": "[自分/じぶん]の[悪/わる]いとりつき[時間短縮/じかんたんしゅく]",
-    "french": "Raccourcit vos mauvais envoûtements",
+    "french": "Raccourcit vos\nmauvais envoûtements",
     "review": "manual",
     "locations": [
       [
@@ -253,7 +253,7 @@
   },
   {
     "source": "[味方全員/みかたぜんいん]のクリティカル[率/りつ]アップ",
-    "french": "Taux de critiques ↑ pour tous les alliés",
+    "french": "Taux de critiques ↑\npour tous les alliés",
     "review": "manual",
     "locations": [
       [
@@ -301,7 +301,7 @@
   },
   {
     "source": "[遠距離/えんきょり]でクリティカル[率/りつ]アップ",
-    "french": "Taux de critiques ↑ à longue distance",
+    "french": "Taux de critiques ↑\nà longue distance",
     "review": "manual",
     "locations": [
       [
@@ -349,7 +349,7 @@
   },
   {
     "source": "[攻撃/こうげき]を[受/う]けるとＹＰ[回復/かいふく]",
-    "french": "Récupère des PM quand on est attaqué",
+    "french": "Récupère des PM\nquand on est attaqué",
     "review": "manual",
     "locations": [
       [
@@ -361,7 +361,7 @@
   },
   {
     "source": "[味方全員/みかたぜんいん]のＹＰ[回復量/かいふくりょう]アップ",
-    "french": "Récupération de PM ↑ pour tous les alliés",
+    "french": "Récupération de PM\n↑ pour tous les alliés",
     "review": "manual",
     "locations": [
       [
@@ -385,7 +385,7 @@
   },
   {
     "source": "[吸収/きゅうしゅう]わざ[耐性/たいせい]アップ",
-    "french": "Résistance aux techniques d'absorption ↑",
+    "french": "Résistance aux\ntechniques d'absorption ↑",
     "review": "manual",
     "locations": [
       [
@@ -505,7 +505,7 @@
   },
   {
     "source": "さすらい[玉/だま][出現率/しゅつげんりつ]アップ",
-    "french": "Taux d'apparition des orbes errants ↑",
+    "french": "Taux d'apparition\ndes orbes errants ↑",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[味方/みかた]を[蘇生/そせい]して[全/ぜん]ステータスアップ",
-    "french": "Toutes les stats ↑ en ranimant un allié",
+    "french": "Toutes les stats ↑\nen ranimant un allié",
     "review": "manual",
     "locations": [
       [
@@ -577,7 +577,7 @@
   },
   {
     "source": "[攻撃/こうげき]を[受/う]けてひっさつゲージアップ",
-    "french": "Jauge d'Amultime ↑ quand on est attaqué.",
+    "french": "Jauge d'Amultime ↑\nquand on est attaqué.",
     "review": "manual",
     "locations": [
       [
@@ -601,7 +601,7 @@
   },
   {
     "source": "スタミナ[回復速度/かいふくそくど]アップ",
-    "french": "Vitesse de récupération d'endurance ↑",
+    "french": "Vitesse de récupération\nd'endurance ↑",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "スイトール[中/ちゅう]ねらわれやすさアップ",
-    "french": "Risque d'être ciblé ↑ pendant l'Absorption",
+    "french": "Risque d'être ciblé ↑\npendant l'Absorption",
     "review": "manual",
     "locations": [
       [
@@ -721,7 +721,7 @@
   },
   {
     "source": "[変化系/へんげけい]ひっさつわざ[時間延長/じかんえんちょう]",
-    "french": "Prolonge les Amultimes de transformation",
+    "french": "Prolonge les Amultimes\nde transformation",
     "review": "manual",
     "locations": [
       [
@@ -781,7 +781,7 @@
   },
   {
     "source": "[不動明王/ふどうみょうおう]・[天/てん]の[憑依召喚/ひょういしょうかん]",
-    "french": "Conversprit avec Fudo-Myou céleste",
+    "french": "Conversprit avec\nFudo-Myou céleste",
     "review": "manual",
     "locations": [
       [
@@ -841,7 +841,7 @@
   },
   {
     "source": "ピンチでクリティカル[率/りつ]アップ",
-    "french": "Taux de critiques ↑ en cas de danger",
+    "french": "Taux de critiques ↑\nen cas de danger",
     "review": "manual",
     "locations": [
       [
@@ -865,7 +865,7 @@
   },
   {
     "source": "バトル[開始/かいし]１[分後/ぷんご][全/ぜん]ステータスアップ",
-    "french": "Toutes les stats ↑ après 1 minute de combat.",
+    "french": "Toutes les stats ↑ après\n1 minute de combat.",
     "review": "manual",
     "locations": [
       [
@@ -901,7 +901,7 @@
   },
   {
     "source": "プチ[魂/こん]の[入手率/にゅうしゅりつ]アップ",
-    "french": "Taux d'obtention d'âmes de rang E ↑.",
+    "french": "Taux d'obtention\nd'âmes de rang E ↑.",
     "review": "manual",
     "locations": [
       [
@@ -937,7 +937,7 @@
   },
   {
     "source": "[大相撲/おおずもう]バトルで[腕力/わんりょく]・[妖力/ようりょく]アップ",
-    "french": "Force et Esprit ↑ aux Tournois Sumo",
+    "french": "Force et Esprit ↑\naux Tournois Sumo",
     "review": "manual",
     "locations": [
       [
@@ -949,7 +949,7 @@
   },
   {
     "source": "[近距離/きんきょり]でクリティカル[率/りつ]アップ",
-    "french": "Taux de critiques ↑ à courte distance",
+    "french": "Taux de critiques ↑\nà courte distance",
     "review": "manual",
     "locations": [
       [
@@ -1069,7 +1069,7 @@
   },
   {
     "source": "[味方/みかた]の[良/よ]いとりつき[時間/じかん]アップⅢ",
-    "french": "Bons envoûtements des alliés prolongés III",
+    "french": "Bons envoûtements\ndes alliés prolongés III",
     "review": "manual",
     "locations": [
       [
@@ -1081,7 +1081,7 @@
   },
   {
     "source": "[味方/みかた]の[悪/わる]いとりつき[時間/じかん]ダウンⅡ",
-    "french": "Mauvais envoûtements des alliés raccourcis II",
+    "french": "Mauvais envoûtements\ndes alliés raccourcis II",
     "review": "manual",
     "locations": [
       [
@@ -1093,7 +1093,7 @@
   },
   {
     "source": "[味方/みかた]の[悪/わる]いとりつき[時間/じかん]ダウンⅢ",
-    "french": "Mauvais envoûtements des alliés raccourcis III",
+    "french": "Mauvais envoûtements\ndes alliés raccourcis III",
     "review": "manual",
     "locations": [
       [
@@ -1105,7 +1105,7 @@
   },
   {
     "source": "[自分/じぶん]の[悪/わる]いとりつき[時間/じかん]ダウンⅠ",
-    "french": "Vos mauvais envoûtements raccourcis I",
+    "french": "Vos mauvais envoûtements\nraccourcis I",
     "review": "manual",
     "locations": [
       [
@@ -1117,7 +1117,7 @@
   },
   {
     "source": "[自分/じぶん]の[悪/わる]いとりつき[時間/じかん]ダウンⅢ",
-    "french": "Vos mauvais envoûtements raccourcis III",
+    "french": "Vos mauvais envoûtements\nraccourcis III",
     "review": "manual",
     "locations": [
       [
@@ -1165,7 +1165,7 @@
   },
   {
     "source": "ダメージでＹＰ[回復/かいふく]Ⅰ",
-    "french": "Récupère des PM en subissant des dégâts I",
+    "french": "Récupère des PM en\nsubissant des dégâts I",
     "review": "manual",
     "locations": [
       [
@@ -1177,7 +1177,7 @@
   },
   {
     "source": "ダメージでＹＰ[回復/かいふく]Ⅱ",
-    "french": "Récupère des PM en subissant des dégâts II",
+    "french": "Récupère des PM en\nsubissant des dégâts II",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "[常/つね]に[全員/ぜんいん]のＹＰ[回復量/かいふくりょう]アップⅠ",
-    "french": "Récupération de PM de tous toujours ↑ I",
+    "french": "Récupération de PM\nde tous toujours ↑ I",
     "review": "manual",
     "locations": [
       [
@@ -1201,7 +1201,7 @@
   },
   {
     "source": "[常/つね]に[全員/ぜんいん]のＹＰ[回復量/かいふくりょう]アップⅡ",
-    "french": "Récupération de PM de tous toujours ↑ II",
+    "french": "Récupération de PM\nde tous toujours ↑ II",
     "review": "manual",
     "locations": [
       [
@@ -1213,7 +1213,7 @@
   },
   {
     "source": "[常/つね]に[全員/ぜんいん]のＹＰ[回復量/かいふくりょう]アップⅢ",
-    "french": "Récupération de PM de tous toujours ↑ III",
+    "french": "Récupération de PM\nde tous toujours ↑ III",
     "review": "manual",
     "locations": [
       [
@@ -1573,7 +1573,7 @@
   },
   {
     "source": "[変身系必殺時間延長/へんしんけいひっさつじかんえんちょう]Ⅰ",
-    "french": "Amultimes de transformation prolongés I",
+    "french": "Amultimes de\ntransformation prolongés I",
     "review": "manual",
     "locations": [
       [
@@ -1585,7 +1585,7 @@
   },
   {
     "source": "[変身系必殺時間延長/へんしんけいひっさつじかんえんちょう]Ⅱ",
-    "french": "Amultimes de transformation prolongés II",
+    "french": "Amultimes de\ntransformation prolongés II",
     "review": "manual",
     "locations": [
       [
@@ -1597,7 +1597,7 @@
   },
   {
     "source": "[変身系必殺時間延長/へんしんけいひっさつじかんえんちょう]Ⅲ",
-    "french": "Amultimes de transformation prolongés III",
+    "french": "Amultimes de\ntransformation prolongés III",
     "review": "manual",
     "locations": [
       [
@@ -1705,7 +1705,7 @@
   },
   {
     "source": "わざ[待/ま]ち[時間短縮/じかんたんしゅく]Ⅰ",
-    "french": "Temps de recharge des techniques ↓ I",
+    "french": "Temps de recharge\ndes techniques ↓ I",
     "review": "manual",
     "locations": [
       [
@@ -1717,7 +1717,7 @@
   },
   {
     "source": "わざ[待/ま]ち[時間短縮/じかんたんしゅく]Ⅲ",
-    "french": "Temps de recharge des techniques ↓ III",
+    "french": "Temps de recharge\ndes techniques ↓ III",
     "review": "manual",
     "locations": [
       [
@@ -1741,7 +1741,7 @@
   },
   {
     "source": "[魂/たましい]を[食/く]らう[妖狐/ようこ]へと[変化/へんげ]し\nパワーアップする。",
-    "french": "Se transforme en renard dévoreur d'âmes\net augmente la puissance.",
+    "french": "Se transforme en renard dévoreur\nd'âmes et augmente la puissance.",
     "review": "manual",
     "locations": [
       [
@@ -1753,7 +1753,7 @@
   },
   {
     "source": "スイトール[中/ちゅう]の　[敵/てき]が[受/う]ける[攻撃/こうげき]を\n[吸収/きゅうしゅう]し　ＨＰをそこそこ[回復/かいふく]する。",
-    "french": "Absorbe les attaques subies par l'ennemi\npendant l'Absorption et soigne un peu les PV.",
+    "french": "Absorbe les coups subis par\nl'ennemi : soigne un peu.",
     "review": "manual",
     "locations": [
       [
@@ -1837,7 +1837,7 @@
   },
   {
     "source": "[悪夢/あくむ]の[砂嵐/すなあらし]",
-    "french": "Tempête de sable cauchemardesque",
+    "french": "Tempête de sable\ncauchemardesque",
     "review": "manual",
     "locations": [
       [

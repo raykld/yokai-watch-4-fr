@@ -23,7 +23,7 @@
   },
   {
     "source": "えっ　[宝剣殿/ほうけんでん]が…？\nそうだったの？",
-    "french": "Hein, le pavillon de l'épée… ?\nC'est vrai ?",
+    "french": "Hein, le pavillon de l'épée... ?\nC'est vrai ?",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "えっ　[宝剣殿/ほうけんでん]が…？\nそうだったんですか？",
-    "french": "Hein, le pavillon de l'épée… ?\nC'est vrai ?",
+    "french": "Hein, le pavillon de l'épée... ?\nC'est vrai ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "えっ　[宝剣殿/ほうけんでん]が…？\nそうだったのか？",
-    "french": "Hein, le pavillon de l'épée… ?\nC'est vrai ?",
+    "french": "Hein, le pavillon de l'épée... ?\nC'est vrai ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "む？　[鬼/おに]を[見/み]ても[逃/に]げださんとは…\nいいだろう。　[教/おし]えてやろう。",
-    "french": "Hm ? Tu ne t'enfuis pas en voyant un oni…\nSoit. Je vais te l'apprendre.",
+    "french": "Hm ? Tu ne t'enfuis pas en voyant un oni...\nSoit. Je vais te l'apprendre.",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "ここには　かつて[朱夏様/しゅかさま]を[守護/しゅご]せし[近衛騎士/このえきし]\n『[玄冬様/げんとうさま]の[像/ぞう]』が[祀/まつ]ってあるのだ。",
-    "french": "Ici, on honore la « statue du seigneur Cyanta »,\nle chevalier de la garde qui protégeait autrefois dame Kaïa.",
+    "french": "Ici, on honore la « statue du seigneur Cyanta »,\nchevalier de la garde de dame Kaïa.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[玄冬様/げんとうさま]はな　[騎士/きし]の[身/み]でありながら\n[多/おお]くの[研究成果/けんきゅうせいか]を[遺/のこ]した　[鬼族/おにぞく]の[偉人/いじん]なのだ。",
-    "french": "Le seigneur Cyanta était un grand homme du clan des onis,\nqui, tout chevalier qu'il était, a laissé de nombreux travaux de recherche.",
+    "french": "Le seigneur Cyanta, grand homme du clan oni,\nétait chevalier et aussi grand chercheur.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "すごい！　[見/み]てみたいなぁ…！",
-    "french": "Trop fort ! J'aimerais bien la voir… !",
+    "french": "Trop fort ! J'aimerais bien la voir... !",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "へぇ。　[玄冬/げんとう]の[像/ぞう]か…。\n[見/み]てみたいな。",
-    "french": "Ah bon. La statue de Cyanta…\nJ'aimerais bien la voir.",
+    "french": "Ah bon. La statue de Cyanta...\nJ'aimerais bien la voir.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[像/ぞう]は　[心/こころ]なき[者/もの]から[守/まも]るため\n[鬼族/おにぞく]にしか[見/み]えぬ　[仕掛/しか]けになっておるが…",
-    "french": "Pour la protéger des malveillants, la statue\nest faite pour n'être visible que des onis, mais…",
+    "french": "Pour la protéger des malveillants, la statue\nest faite pour n'être visible que des onis, mais...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[僕/ぼく]なら　[玄冬/げんとう]の[像/ぞう]から\n[何/なに]かを[感/かん]じ[取/と]れるかもしない…。",
-    "french": "Moi, je pourrais peut-être ressentir\nquelque chose venant de la statue de Cyanta…",
+    "french": "Moi, je pourrais peut-être ressentir\nquelque chose venant de la statue de Cyanta...",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[何/なに]かが　[訴/うった]えかけてくるような\n[感/かん]じがする…。",
-    "french": "J'ai l'impression que quelque chose\ns'adresse à moi…",
+    "french": "J'ai l'impression que quelque chose\ns'adresse à moi...",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "<NAME_TOUMA_888>だったら\n[何/なに]か[感/かん]じるはず…。",
-    "french": "<NAME_TOUMA_888> devrait\nressentir quelque chose…",
+    "french": "<NAME_TOUMA_888> devrait\nressentir quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "[間違/まちが]いない。\nさがしてたのは　この[像/ぞう]だ…！",
-    "french": "Pas de doute.\nC'est bien la statue que je cherchais… !",
+    "french": "Pas de doute.\nC'est bien la statue que je cherchais... !",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "<NAME_TOUMA_888>だったら\n[何/なに]か[感/かん]じるはずだ…。",
-    "french": "<NAME_TOUMA_888> devrait\nressentir quelque chose…",
+    "french": "<NAME_TOUMA_888> devrait\nressentir quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "[妖魔界/ようまかい]の[学/まな]びの[父/ちち]…。\nそんなすごい[人/ひと]だったのか…。",
-    "french": "Le père du savoir du monde des Yo-kai…\nC'était quelqu'un d'aussi incroyable…",
+    "french": "Le père du savoir du monde des Yo-kai...\nC'était quelqu'un d'aussi incroyable...",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "ものすごい[気迫/きはく]だ…。\nこれが　[鬼族/おにぞく]の[近衛騎士/このえきし]の[力/ちから]…。",
-    "french": "Quelle énergie impressionnante…\nVoilà la force d'un chevalier de la garde du clan des onis…",
+    "french": "Quelle énergie impressionnante... Voilà la force\nd'un chevalier de la garde du clan des onis...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "ハァ　ハァ…\n[勝負/しょうぶ]あり…　だね…。",
-    "french": "Haa, haa…\nC'est fini… on dirait…",
+    "french": "Haa, haa...\nC'est fini... on dirait...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "ふむ…　これが[絆/きずな]の[力/ちから]か…！\n[見事/みごと]だったぞ　<NAME_TOUMA_888>。",
-    "french": "Hmm… voilà donc la force du lien… !\nC'était remarquable, <NAME_TOUMA_888>.",
+    "french": "Hmm... voilà donc la force du lien... !\nC'était remarquable, <NAME_TOUMA_888>.",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "あらためて…　[前世/ぜんせ]が[鬼/おに]って\nカッコいいなって…。",
-    "french": "Je me dis encore une fois… qu'avoir un oni\ncomme vie antérieure, c'est la classe…",
+    "french": "Je me dis encore une fois... qu'avoir un oni\ncomme vie antérieure, c'est la classe...",
     "review": "manual",
     "locations": [
       [

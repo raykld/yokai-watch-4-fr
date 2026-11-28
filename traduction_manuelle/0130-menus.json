@@ -188,7 +188,7 @@
   },
   {
     "source": "さくら[元/もと][町/まち]　[大判/おおばん][焼/や]き[屋/や]",
-    "french": "Granval du Passé – Ōbanyaki",
+    "french": "Granval du Passé – Ôbanyaki",
     "review": "manual",
     "locations": [
       [
@@ -508,7 +508,7 @@
   },
   {
     "source": "『[紫炎/しえん]』について\n[話/はなし]を[聞/き]きたい…！",
-    "french": "Je veux qu'on me parle\nde « Lux »… !",
+    "french": "Je veux qu'on me parle\nde « Lux »... !",
     "review": "manual",
     "locations": [
       [
@@ -520,7 +520,7 @@
   },
   {
     "source": "[CR2]『[閻魔/えんま]の[子/こ]』[C]の\n[秘密/ひみつ]が[知/し]りたい…",
-    "french": "Je veux connaître le secret\ndu [CR2]« fils d'Enma »[C]…",
+    "french": "Je veux connaître le secret\ndu [CR2]« fils d'Enma »[C]...",
     "review": "manual",
     "locations": [
       [
@@ -532,7 +532,7 @@
   },
   {
     "source": "『[閻魔/えんま]の[子/こ]』の\n[秘密/ひみつ]が[知/し]りたい…",
-    "french": "Je veux connaître le secret\ndu « fils d'Enma »…",
+    "french": "Je veux connaître le secret\ndu « fils d'Enma »...",
     "review": "manual",
     "locations": [
       [
@@ -700,7 +700,7 @@
   },
   {
     "source": "この[先/さき]は　[酒呑童子/しゅてんどうじ]に[任/まか]せた[方/ほう]がよさそうだ…。\n[CG2][酒呑童子/しゅてんどうじ][C]を[CR2]メインメンバー[C]に[入/い]れてトビラを[調/しら]べよう。",
-    "french": "Il vaut mieux laisser Sodartha s'occuper de la suite…\nMets [CG2]Sodartha[C] dans l'[CR2]équipe principale[C] et examine la porte.",
+    "french": "Il vaut mieux laisser Sodartha s'occuper de la suite...\nMets [CG2]Sodartha[C] dans l'[CR2]équipe principale[C] et examine la porte.",
     "review": "manual",
     "locations": [
       [
@@ -880,7 +880,7 @@
   },
   {
     "source": "[同/おな]じ[色/いろ]のアークを　もっとかざせば\n[何/なに]かが[起/お]こりそうだ…。",
-    "french": "En présentant plus de Sésames de la même couleur,\nil pourrait se passer quelque chose…",
+    "french": "En présentant plus de Sésames de la même couleur,\nil pourrait se passer quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -916,7 +916,7 @@
   },
   {
     "source": "これは　トレジャーではないみたいだ…。",
-    "french": "Ça n'a pas l'air d'être un trésor…",
+    "french": "Ça n'a pas l'air d'être un trésor...",
     "review": "manual",
     "locations": [
       [
@@ -1214,7 +1214,7 @@
   },
   {
     "source": "これぐらいの[普通/ふつう]なスピードになるでうぃす",
-    "french": "Ce sera à peu près à cette vitesse normale, ouiss",
+    "french": "Ce sera à peu près à cette\nvitesse normale, ouiss",
     "review": "manual",
     "locations": [
       [
@@ -1236,7 +1236,7 @@
   },
   {
     "source": "………[生命体/せいめいたい]　ヲ　[認識/にんしき]。",
-    "french": "……… Forme de vie… détectée.",
+    "french": "... Forme de vie... détectée.",
     "review": "manual",
     "locations": [
       [
@@ -1269,7 +1269,7 @@
   },
   {
     "source": "……オマエサマ　コノ[星/ほし]ノ　[生命体/せいめいたい]　ダナ？\n[CR2]『[妖/よう]グルサロン』[C]ヘ　ヨウコソ。",
-    "french": "…… Vous êtes une forme de vie de cette planète, n'est-ce pas ?\nBienvenue au [CR2]« Salon Yo-ourt »[C].",
+    "french": "... Vous êtes une forme de vie d'ici, n'est-ce\npas ? Bienvenue au [CR2]« Salon Yo-ourt »[C].",
     "review": "manual",
     "locations": [
       [
@@ -1313,7 +1313,7 @@
   },
   {
     "source": "ソシテ　オマエサマニ　[頼/たの]ミ　アル。\nコノ[星/ほし]デトレル　[CG2][妖/よう]グルト[C]　アレガ[欲/ほ]シイ。",
-    "french": "Et nous avons une requête pour vous.\nNous voulons du [CG2]Yo-ourt[C], qu'on trouve sur cette planète.",
+    "french": "Et nous avons une requête :\nnous voulons du [CG2]Yo-ourt[C] de cette planète.",
     "review": "manual",
     "locations": [
       [
@@ -1324,7 +1324,7 @@
   },
   {
     "source": "アレハ…　ワレワレニトッテ　トテモ　[大切/たいせつ]。",
-    "french": "C'est… très important pour nous.",
+    "french": "C'est... très important pour nous.",
     "review": "manual",
     "locations": [
       [
@@ -1357,7 +1357,7 @@
   },
   {
     "source": "[謎/なぞ]のトビラから　ふしぎな[妖気/ようき]を[感/かん]じる…。\nトビラを[開/ひら]いて　その[先/さき]に[進/すす]みますか？<SEL0001/0/1>",
-    "french": "Une étrange énergie Yo-kai émane de la porte mystérieuse…\nOuvrir la porte et continuer ?<SEL0001/0/1>",
+    "french": "Une étrange énergie Yo-kai émane de\nla porte... Ouvrir la porte et continuer ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1368,7 +1368,7 @@
   },
   {
     "source": "[姫/ひめ]…　トビラの[先/さき]では　[何/なに]が[起/お]こるかわかりません…。\nこの[CG2][酒呑童子/しゅてんどうじ][C]を　[CR2]バトルメンバー[C]にお[加/くわ]えください。",
-    "french": "Princesse… on ne sait pas ce qui peut arriver derrière cette porte…\nAjoutez-moi, [CG2]Sodartha[C], à l'[CR2]équipe de combat[C].",
+    "french": "Princesse... derrière, tout peut arriver...\nAjoutez [CG2]Sodartha[C] à l'[CR2]équipe de combat[C].",
     "review": "manual",
     "locations": [
       [
@@ -1379,7 +1379,7 @@
   },
   {
     "source": "トビラの[先/さき]では　[何/なに]が[起/お]こるかわからない。\nこのオレ　[CG2][酒呑童子/しゅてんどうじ][C]を[CR2]バトルメンバー[C]に[加/くわ]えてくれ。",
-    "french": "On ne sait pas ce qui peut arriver derrière cette porte.\nAjoute-moi, [CG2]Sodartha[C], à l'[CR2]équipe de combat[C].",
+    "french": "Derrière cette porte, tout peut arriver.\nAjoute [CG2]Sodartha[C] à l'[CR2]équipe de combat[C].",
     "review": "manual",
     "locations": [
       [
@@ -1390,7 +1390,7 @@
   },
   {
     "source": "[謎/なぞ]のトビラの[先/さき]では　[CG2][酒呑童子/しゅてんどうじ][C]が[同行/どうこう]するようだ。\nトビラを[開/ひら]いて　その[先/さき]に[進/すす]みますか？<SEL0001/0/1>",
-    "french": "Derrière la porte mystérieuse, [CG2]Sodartha[C] semble t'accompagner.\nOuvrir la porte et continuer ?<SEL0001/0/1>",
+    "french": "[CG2]Sodartha[C] semble t'accompagner.\nOuvrir la porte et continuer ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1401,7 +1401,7 @@
   },
   {
     "source": "[謎/なぞ]のトビラは　[元/もと]の[世界/せかい]につながっているようだ。\nトビラを[開/ひら]いて　[宝剣殿/ほうけんでん]に[戻/もど]りますか？<SEL0001/0/1>",
-    "french": "La porte mystérieuse semble mener au monde d'origine.\nOuvrir la porte et retourner au pavillon de l'épée ?<SEL0001/0/1>",
+    "french": "Cette porte semble mener au monde\nd'origine. Retourner au pavillon de l'épée ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1412,7 +1412,7 @@
   },
   {
     "source": "[謎/なぞ]のトビラは　もと[来/き]た[場所/ばしょ]につながっているようだ。\nトビラを[開/ひら]いて　[戻/もど]りますか？<SEL0001/0/1>",
-    "french": "La porte mystérieuse semble mener à l'endroit d'où tu viens.\nOuvrir la porte et revenir ?<SEL0001/0/1>",
+    "french": "Cette porte semble mener d'où tu viens.\nOuvrir la porte et revenir ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1423,7 +1423,7 @@
   },
   {
     "source": "[謎/なぞ]のトビラから　すさまじい[妖気/ようき]を[感/かん]じる…。\nトビラを[開/ひら]いて　その[先/さき]に[進/すす]みますか？<SEL0001/0/1>",
-    "french": "Une énergie Yo-kai effroyable émane de la porte mystérieuse…\nOuvrir la porte et continuer ?<SEL0001/0/1>",
+    "french": "Une énergie Yo-kai effroyable émane de\nla porte... Ouvrir la porte et continuer ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1500,7 +1500,7 @@
   },
   {
     "source": "[紹介/しょうかい]できるお[相手/あいて]は　この[方々/かたがた]です。\nじ～っくり　お[考/かんが]えください。",
-    "french": "Voici les personnes que je peux vous présenter.\nPrenez bien le temps de réfléchir.",
+    "french": "Voici les personnes que je peux vous\nprésenter. Prenez bien le temps de réfléchir.",
     "review": "manual",
     "locations": [
       [
@@ -1511,7 +1511,7 @@
   },
   {
     "source": "そ…そのお[方/かた]を[選/えら]ぶとはお[目/め]が[高/たか]い！",
-    "french": "C… choisir cette personne, vous avez l'œil !",
+    "french": "C... choisir cette personne, vous avez l'œil !",
     "review": "manual",
     "locations": [
       [
@@ -1522,7 +1522,7 @@
   },
   {
     "source": "お[客様/きゃくさま]！　[紹介/しょうかい]がまだですよ！",
-    "french": "Mais voyons ! Je n'ai pas encore fait les présentations !",
+    "french": "Mais voyons ! Je n'ai pas\nencore fait les présentations !",
     "review": "manual",
     "locations": [
       [
@@ -1533,7 +1533,7 @@
   },
   {
     "source": "さきほどの[CG][魂/こん][C]を[使/つか]い　ご[紹介/しょうかい]いたします。\n[今回/こんかい]は[特別/とくべつ]に　[CR][無料/むりょう][C]でございます！",
-    "french": "Je fais les présentations avec l'[CG]âme[C] de tout à l'heure.\nExceptionnellement, c'est [CR]gratuit[C] !",
+    "french": "Je fais les présentations avec l'[CG]âme[C] de tout\nà l'heure. Exceptionnellement, c'est [CR]gratuit[C] !",
     "review": "manual",
     "locations": [
       [
@@ -1555,7 +1555,7 @@
   },
   {
     "source": "お[客様/きゃくさま]の　[魂一覧/こんいちらん]でございます。\n[別/べつ]の[魂/こん]に[変/か]えることも　できますよ。",
-    "french": "Voici la liste de vos âmes.\nVous pouvez aussi les changer pour une autre.",
+    "french": "Voici la liste de vos âmes. Vous pouvez\naussi les changer pour une autre.",
     "review": "manual",
     "locations": [
       [
@@ -1599,7 +1599,7 @@
   },
   {
     "source": "[魂/こん]や[素材/そざい]を　ご[用意/ようい]いただければ\nそうびを[作成/さくせい]いたします。",
-    "french": "Si vous m'apportez des âmes et des matériaux,\nje fabrique des équipements.",
+    "french": "Si vous m'apportez des âmes et des\nmatériaux, je fabrique des équipements.",
     "review": "manual",
     "locations": [
       [
@@ -1665,7 +1665,7 @@
   },
   {
     "source": "[出場条件/しゅつじょうじょうけん]を[満/み]たしていないようです…。",
-    "french": "Vous ne semblez pas remplir les conditions de participation…",
+    "french": "Vous ne semblez pas remplir\nles conditions de participation...",
     "review": "manual",
     "locations": [
       [

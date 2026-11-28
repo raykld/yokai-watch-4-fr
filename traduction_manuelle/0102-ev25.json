@@ -45,7 +45,7 @@
   },
   {
     "source": "ずっと[見守/みまも]っててくれたんだ…。\nありがとう　ヤマンバア。",
-    "french": "Tu as toujours veillé sur moi…\nMerci, Babouchka.",
+    "french": "Tu as toujours veillé sur moi...\nMerci, Babouchka.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "あはは…　そうなんだ。",
-    "french": "Haha… ah bon.",
+    "french": "Haha... ah bon.",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "ニャーン…　ホントに\nオレっちたちだけで[出場/しゅつじょう]するニャン？",
-    "french": "Nyaaan… On va vraiment\nparticiper juste entre nous, nyan ?",
+    "french": "Nyaaan... On va vraiment\nparticiper juste entre nous, nyan ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "…そういえば　ヒキコウモリ\nどこいっちゃったニャン…？",
-    "french": "… D'ailleurs, Chauvekipeut,\nil est passé où, nyan… ?",
+    "french": "... D'ailleurs, Chauvekipeut,\nil est passé où, nyan... ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "ム…　ム～リ～…。",
-    "french": "Im… impossiiible…",
+    "french": "Im... impossiiible...",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "ヒキッ…！　[見/み]つかっちゃいました…？",
-    "french": "Hiik… ! Vous m'avez trouvé… ?",
+    "french": "Hiik... ! Vous m'avez trouvé... ?",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "このメンバーで[相撲/すもう]に[出/で]るなんて\n[無理/むり]ですよ～…。",
-    "french": "Participer au sumo avec cette équipe,\nc'est impossible~…",
+    "french": "Participer au sumo avec cette équipe,\nc'est impossible~...",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "これあげるので　ここにかくれていることは\nナイショにしておいてください…！",
-    "french": "Je vous donne ça, alors ne dites à personne\nque je me cache ici… !",
+    "french": "Je vous donne ça, alors ne dites à personne\nque je me cache ici... !",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "こういう[広/ひろ]い[場所/ばしょ]は　やっぱり[落/お]ち[着/つ]かないです…。",
-    "french": "Ce genre d'endroit immense, ça ne me rassure vraiment pas…",
+    "french": "Ce genre d'endroit immense,\nça ne me rassure vraiment pas...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "なつかしいヤツらがいたな。\n…[会/あ]えてよかったよ。",
-    "french": "Il y avait de vieilles connaissances.\n… Je suis content de les avoir revues.",
+    "french": "Il y avait de vieilles connaissances.\n... Je suis content de les avoir revues.",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "<NAME_NATSUME_8>さん！\nうん　[今日/きょう]はみんなで[遊/あそ]びにきたんだ。",
-    "french": "<NAME_NATSUME_8> !\nOui, aujourd'hui, on est venus se promener tous ensemble.",
+    "french": "<NAME_NATSUME_8> ! Oui, aujourd'hui,\non est venus se promener tous ensemble.",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "エンマ[様/さま]もいっしょなんだ…\nすごいメンバーだね…。",
-    "french": "Le seigneur Enma est là aussi…\nquelle équipe…",
+    "french": "Le seigneur Enma est là aussi...\nquelle équipe...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "ううん　[今日/きょう]は[探偵団/たんていだん]はお[休/やす]み。\n[怪奇案件/かいきあんけん]が[見/み]つかるまで　[夏休/なつやす]みを[満喫/まんきつ]してるの！",
-    "french": "Non, aujourd'hui, les détectives sont en congé.\nEn attendant une affaire mystérieuse, on profite des vacances !",
+    "french": "Non, aujourd'hui, les détectives sont en congé.\nEn attendant une affaire, on profite des vacances !",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "…みんなって　[普段/ふだん]は[調査/ちょうさ]ばっかり\nしてる[気/き]がするけど　[大変/たいへん]じゃないの？",
-    "french": "… J'ai l'impression que d'habitude, vous ne faites\nqu'enquêter, ce n'est pas dur ?",
+    "french": "... J'ai l'impression que d'habitude, vous ne faites\nqu'enquêter, ce n'est pas dur ?",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "え？　どうだろ…\n[大変/たいへん]って[思/おも]うこともあるけど…",
-    "french": "Hein ? Je ne sais pas…\nÇa m'arrive de trouver ça dur, mais…",
+    "french": "Hein ? Je ne sais pas...\nÇa m'arrive de trouver ça dur, mais...",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "へぇ～……　なんかスゴイなぁ…。",
-    "french": "Ah bon…… c'est vraiment admirable…",
+    "french": "Ah bon... c'est vraiment admirable...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "やあ　<NAME_SHIN_8888>。\n[今日/きょう]はみんなで　アイスを[食/た]べにきたんだ。",
-    "french": "Salut, <NAME_SHIN_8888>.\nAujourd'hui, on est venus manger des glaces tous ensemble.",
+    "french": "Salut, <NAME_SHIN_8888>. Aujourd'hui,\non est venus manger des glaces tous ensemble.",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "はは…　なんだか[他人事/ひとごと]とは[思/おも]えない…。",
-    "french": "Haha… ça me rappelle quelque chose…",
+    "french": "Haha... ça me rappelle quelque chose...",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "そういえば[空亡/そらなき]の[一件以降/いっけんいこう]　[大/おお]きな[事件/じけん]もないし\n[妖怪/ようかい]たちの[悪/わる]さも　[減/へ]ってるみたいだね。",
-    "french": "D'ailleurs, depuis l'affaire Mavrilyos, il n'y a pas eu de grosse affaire,\net les Yo-kai font moins de bêtises, on dirait.",
+    "french": "Depuis l'affaire Mavrilyos, pas de grosse affaire,\net les Yo-kai font moins de bêtises.",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "そうなんだ…　よかった～。",
-    "french": "Ah bon… tant mieux~.",
+    "french": "Ah bon... tant mieux~.",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "これも　みんなで\nがんばってきたからかも…　なんてね。",
-    "french": "C'est peut-être parce qu'on s'est tous\nbien démenés… enfin, je dis ça.",
+    "french": "C'est peut-être parce qu'on s'est tous\nbien démenés... enfin, je dis ça.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "ええ…　なに…\nいきなりどうしたの？",
-    "french": "Hein… quoi…\nqu'est-ce qui te prend d'un coup ?",
+    "french": "Hein... quoi...\nqu'est-ce qui te prend d'un coup ?",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "ふふ…　[今/いま]までオレの[背中/せなか]を[見/み]てきたろ？\n[言/い]わずとも　オレの[思/おも]いが[伝/つた]わってこないか？",
-    "french": "Hé hé… tu as toujours regardé mon dos, non ?\nSans un mot, tu ne sens pas ce que je veux te dire ?",
+    "french": "Hé hé... tu as toujours regardé mon dos, non ?\nSans un mot, tu ne sens pas ce que je veux te dire ?",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "え～～……\n……あっ！！",
-    "french": "Euh~~……\n…… Ah !!",
+    "french": "Euh~~...\n... Ah !!",
     "review": "manual",
     "locations": [
       [

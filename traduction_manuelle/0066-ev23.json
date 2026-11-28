@@ -1,7 +1,7 @@
 [
   {
     "source": "[CR2]カンパーイ！[C]\n…あれ　お[前/まえ]　どこかで[会/あ]ったモチ～？",
-    "french": "[CR2]Santé ![C]\n… Tiens, on ne se serait pas déjà vus, mochi ?",
+    "french": "[CR2]Santé ![C]\n... Tiens, on ne se serait pas déjà vus, mochi ?",
     "review": "manual",
     "locations": [
       [
@@ -12,7 +12,7 @@
   },
   {
     "source": "う～ん　[妖魔界/ようまかい]で　[会/あ]ったような\n[会/あ]ったことないような…。",
-    "french": "Hmm, il me semble qu'on s'est vus dans le monde des Yo-kai,\nou alors jamais…",
+    "french": "Hmm, il me semble qu'on s'est vus dans\nle monde des Yo-kai, ou alors jamais...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "<NAME_KETA_8888>は[優/やさ]しすぎモチ！\nもらってばっかじゃ[悪/わる]いから　これと[交換/こうかん]するモチ！",
-    "french": "<NAME_KETA_8888>, tu es trop gentil, mochi !\nJe ne peux pas que recevoir, alors on échange contre ça, mochi !",
+    "french": "<NAME_KETA_8888>, tu es trop gentil, mochi ! Je ne peux pas\nque recevoir, alors on échange contre ça, mochi !",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "（あれっ　[CG2]『[大玉/おおだま]バクダンおにぎり』[C]を\n[持/も]ってないなぁ…）",
-    "french": "(Hein, je n'ai pas\nde [CG2]Riz gourmand[C]…)",
+    "french": "(Hein, je n'ai pas\nde [CG2]Riz gourmand[C]...)",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "…くれないモチ？\n[思/おも]い[出/だ]してほしくないモチ？",
-    "french": "… Tu ne m'en donnes pas, mochi ?\nTu ne veux pas que je me souvienne, mochi ?",
+    "french": "... Tu ne m'en donnes pas, mochi ?\nTu ne veux pas que je me souvienne, mochi ?",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "…よし　[前/まえ]みたいに\nバトルで　[思/おも]い[出/だ]させてあげるよ！",
-    "french": "… Bon, comme la dernière fois,\nje vais te rafraîchir la mémoire en combat !",
+    "french": "... Bon, comme la dernière fois,\nje vais te rafraîchir la mémoire en combat !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "えええー！　ちょっと[待/ま]つモチ！\nこの[間/あいだ]より　[決断/けつだん]が[早/はや]いモチーッ！",
-    "french": "Quoiii ! Attends, mochi !\nTu te décides encore plus vite que la dernière fois, mochi !",
+    "french": "Quoiii ! Attends, mochi ! Tu te décides\nencore plus vite que la dernière fois, mochi !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "う～ん　[別/べつ]にいいかな…。",
-    "french": "Hmm, pas besoin…",
+    "french": "Hmm, pas besoin...",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "[妖怪/ようかい]のパーティーに[飛/と]び[入/い]り[参加/さんか]するなんて\nあなた　いよいよ[人間離/にんげんばな]れしてきたわね。",
-    "french": "Débarquer dans une fête de Yo-kai…\nTu deviens de moins en moins humain.",
+    "french": "Débarquer dans une fête de Yo-kai...\nTu deviens de moins en moins humain.",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "このからまれ[方/かた]は…\nバトルに[発展/はってん]する[予感/よかん]…！",
-    "french": "Cette façon de m'aborder…\nJe sens que ça va finir en combat… !",
+    "french": "Cette façon de m'aborder...\nJe sens que ça va finir en combat... !",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "それは　[褒/ほ]められてるのかな…。",
-    "french": "C'est un compliment, ça… ?",
+    "french": "C'est un compliment, ça... ?",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "もう　しかたがないなぁ～…！",
-    "french": "Bon, d'accord…!",
+    "french": "Bon, d'accord...!",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "でも…　やっぱりせっかくだし…\n<NAME_KETA_8888>さんのあいさつがほしい…！",
-    "french": "Mais… quand même, puisque t'es là…\nj'aimerais bien un discours de <NAME_KETA_8888>… !",
+    "french": "Mais... quand même, puisque t'es là...\nj'aimerais bien un discours de <NAME_KETA_8888>... !",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "さて　[役者/やくしゃ]はそろったよ。\nこれから　きみの[秘/ひ]めた[力/ちから]を　[解/と]き[放/はな]つ[修行/しゅぎょう]を[始/はじ]める。",
-    "french": "Bien, tous les acteurs sont là.\nNous allons commencer l'entraînement qui libérera ton pouvoir caché.",
+    "french": "Bien, tous les acteurs sont là. Nous allons commencer\nl'entraînement qui libérera ton pouvoir caché.",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[秘/ひ]めた[力/ちから]…　それっていったい！？",
-    "french": "Mon pouvoir caché… C'est quoi ?!",
+    "french": "Mon pouvoir caché... C'est quoi ?!",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "それは…。",
-    "french": "C'est…",
+    "french": "C'est...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "キュン…？",
-    "french": "Chavirer… ?",
+    "french": "Chavirer... ?",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "ボクたち　キュウビ[一族/いちぞく]は\n[相手/あいて]の[心/こころ]をひきつけ　[夢中/むちゅう]にさせることで[力/ちから]を[得/え]る。",
-    "french": "Nous, la famille Kyubi, tirons notre pouvoir\nde notre capacité à attirer le cœur des autres et à les fasciner.",
+    "french": "Nous, la famille Kyubi, tirons notre pouvoir de notre\ncapacité à attirer le cœur des autres et à les fasciner.",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "だからこそ　ボクにはわかる。\nきみにも　[同/おな]じ[才能/さいのう]が[眠/ねむ]っていることが…。",
-    "french": "C'est pour ça que je le sais :\ntu as le même talent endormi en toi…",
+    "french": "C'est pour ça que je le sais :\ntu as le même talent endormi en toi...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "その[才能/さいのう]を　[開花/かいか]させることができれば\n『[破邪/はじゃ]の[力/ちから]』だって　[生/う]みだせるかもしれない。",
-    "french": "Si tu fais éclore ce talent,\ntu pourras peut-être même faire naître le « pouvoir de purification ».",
+    "french": "Si tu fais éclore ce talent, tu pourras peut-être\nmême faire naître le « pouvoir de purification ».",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "つまり　これは\n[妖怪/ようかい]たちを「キュン！」とさせる[修行/しゅぎょう]…。",
-    "french": "Autrement dit, c'est un entraînement\npour faire chavirer le cœur des Yo-kai…",
+    "french": "Autrement dit, c'est un entraînement\npour faire chavirer le cœur des Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "キュンキュン！？\nそ　そんなの　はずかしいよ…！",
-    "french": "Coup de cœur ?!\nMais c'est trop gênant… !",
+    "french": "Coup de cœur ?!\nMais c'est trop gênant... !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "だから[言/い]ったでしょ　ボクの[修行/しゅぎょう]は[厳/きび]しいと…。\nでも　[妖魔界/ようまかい]を[救/すく]うためには[必要/ひつよう]なことだ。",
-    "french": "Je t'avais dit que mon entraînement serait dur…\nMais pour sauver le monde des Yo-kai, c'est nécessaire.",
+    "french": "Je t'avais dit que mon entraînement serait dur... Mais\npour sauver le monde des Yo-kai, c'est nécessaire.",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "もし　この[修行/しゅぎょう]が[成功/せいこう]したら\nみんなのこと…。",
-    "french": "Si cet entraînement réussit,\nje vous…",
+    "french": "Si cet entraînement réussit,\nje vous...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "みんなのこと…。",
-    "french": "Je vous…",
+    "french": "Je vous...",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "ふむ…　もうすぐつく　[頃合/ころあ]いか…。",
-    "french": "Hmm… Il devrait bientôt arriver…",
+    "french": "Hmm... Il devrait bientôt arriver...",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "ちょっと　[効果/こうか]が[強/つよ]すぎない…？",
-    "french": "L'effet n'est pas un peu trop fort… ?",
+    "french": "L'effet n'est pas un peu trop fort... ?",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "[温度/おんど]センサーに[異常/いじょう]を[感知/かんち]！　なんという[熱量/ねつりょう]だ！",
-    "french": "Anomalie détectée par le capteur de température ! Quelle énergie !",
+    "french": "Anomalie détectée par le capteur de température !\nQuelle énergie !",
     "review": "manual",
     "locations": [
       [

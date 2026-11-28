@@ -3,46 +3,46 @@
 # 大玉バクダンおにぎり = Riz gourmand ; バーガーおにぎり = Galette de riz ; いくらおにぎり = Riz aux œufs
 
 @ev22_7100
-0 Ngh… ! C'est qui, vous ?!\nVous débarquez comme ça, vous voulez quoi ?!
+0 Ngh... ! C'est qui, vous ?!\nVous débarquez comme ça, vous voulez quoi ?!
 1 C'est toi qui nous as attaqués d'un coup.
-2 … Tch !\nQu'est-ce qu'elle fabrique, la grande Scolo-pendre ?
+2 ... Tch !\nQu'est-ce qu'elle fabrique, la grande Scolo-pendre ?
 3 Il a dit « Scolo-pendre » !
-4 Hé… On dirait qu'on a vu juste.
+4 Hé... On dirait qu'on a vu juste.
 5 Tu es un complice de Scolo-pendre ?!\nOù est-elle, maintenant ?!
 6 Hein ? Vous êtes qui, vous ?\nVous connaissez la grande Scolo-pendre ?
 7 Où elle est, j'aimerais bien le savoir.\nMoi, je ne fais que l'aider.
-8 L'aider… ?\nVous récoltiez des âmes humaines à deux ?!
-9 Q… Quoi… ! On ne fait\nqu'obéir aux ordres de « Lui » !
-10 Je vois…\nIl y a donc quelqu'un d'encore plus important derrière Scolo-pendre.
+8 L'aider... ?\nVous récoltiez des âmes humaines à deux ?!
+9 Q... Quoi... ! On ne fait\nqu'obéir aux ordres de « Lui » !
+10 Je vois...\nIl y a donc quelqu'un d'encore plus important derrière Scolo-pendre.
 11 « Il » cherche la puissance.\nLes âmes humaines sont parfaites pour l'obtenir.
-12 Les âmes humaines… pour la puissance… !
-13 (Ne me dites pas que les âmes de ma sœur et des autres\nsont entre les mains de ce type… ?)
-14 (… J'espère que l'âme de Colette est encore intacte…)
+12 Les âmes humaines... pour la puissance... !
+13 (Ne me dites pas que les âmes de ma sœur et des autres\nsont entre les mains de ce type... ?)
+14 (... J'espère que l'âme de Colette est encore intacte...)
 15 Ce « Lui », c'est qui ?
 16 Pfff ! Ça, je ne le dirai pas !\nBon, moi, je file !
-17 Il s'est enfui…
-18 Mais on a obtenu de nouvelles infos.\nQuelqu'un qui manipule Scolo-pendre dans l'ombre…
+17 Il s'est enfui...
+18 Mais on a obtenu de nouvelles infos.\nQuelqu'un qui manipule Scolo-pendre dans l'ombre...
 19 Je ne laisserai pas Colette à un type pareil !\nOn va la sauver, quoi qu'il arrive !
-20 Hé… Oui !
+20 Hé... Oui !
 21 Bon, cette affaire est réglée.\nAllons faire notre rapport à Insomnelle, qui nous a renseignés.
 
 @ev22_7610
-0 Je m'ennuie…\nSi seulement il se passait quelque chose d'amusant…
+0 Je m'ennuie...\nSi seulement il se passait quelque chose d'amusant...
 1 Oh ? Tu me veux quelque chose ?
-2 Oui, j'ai une question…\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?
+2 Oui, j'ai une question...\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?
 3 Oui, j'ai une question.\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?
-4 Scolo-pendre… hmm…
-5 Mmh, désolée.\nJe n'en ai jamais entendu parler…
-6 Hmm, d'accord…
-7 D'accord… Tant pis.
-8 Ah ! Mais j'ai vu un truc louche.\nUne sorte de boule d'énergie Yo-kai…
+4 Scolo-pendre... hmm...
+5 Mmh, désolée.\nJe n'en ai jamais entendu parler...
+6 Hmm, d'accord...
+7 D'accord... Tant pis.
+8 Ah ! Mais j'ai vu un truc louche.\nUne sorte de boule d'énergie Yo-kai...
 9 Hein, c'est vrai ?!
-10 … ! C'est vrai… ?!
+10 ... ! C'est vrai... ?!
 11 Hein, c'est vrai ?!
-12 (Une boule d'énergie Yo-kai, ce serait une Yo-krasse…\nScolo-pendre s'y est peut-être réfugiée… !)
-13 (Une boule d'énergie Yo-kai, ce serait une Yo-krasse…\nElle s'y est peut-être réfugiée… !)
-14 (Une boule d'énergie Yo-kai, c'est une Yo-krasse…\nElle s'y serait réfugiée… !)
-15 (Une boule d'énergie Yo-kai, ce serait une Yo-krasse ?\nElle s'y est peut-être réfugiée… !)
+12 (Une boule d'énergie Yo-kai, ce serait une Yo-krasse...\nScolo-pendre s'y est peut-être réfugiée... !)
+13 (Une boule d'énergie Yo-kai, ce serait une Yo-krasse...\nElle s'y est peut-être réfugiée... !)
+14 (Une boule d'énergie Yo-kai, c'est une Yo-krasse...\nElle s'y serait réfugiée... !)
+15 (Une boule d'énergie Yo-kai, ce serait une Yo-krasse ?\nElle s'y est peut-être réfugiée... !)
 16 Dis, ça m'intrigue aussi, tu veux bien aller voir ?\nSi tu acceptes, je te dis où c'est ♪
 17 Oui ! Je vais aller voir !
 18 Oui ! Je vais aller voir !
@@ -51,10 +51,10 @@
 21 Ouais ! Je vais aller voir !
 22 Hi hi ♪ Je savais que tu dirais ça.\nAlors je te dis où c'est ♥
 23 Cette boule d'énergie Yo-kai, je l'ai vue\nprès d'un restaurant qui s'appelle [CR2]Yo-nouilles[C].
-24 [CR2]Yo-nouilles[C]…\nMerci, je vais voir !
-25 [CR2]Yo-nouilles[C]…\nMerci, je vais voir !
-26 [CR2]Yo-nouilles[C]…\nMerci, je vais voir !
-27 [CR2]Yo-nouilles[C]…\nMerci, je vais voir !
+24 [CR2]Yo-nouilles[C]...\nMerci, je vais voir !
+25 [CR2]Yo-nouilles[C]...\nMerci, je vais voir !
+26 [CR2]Yo-nouilles[C]...\nMerci, je vais voir !
+27 [CR2]Yo-nouilles[C]...\nMerci, je vais voir !
 28 D'accord, fais attention !
 29 Quoi ? Ce n'est rien ?\nBon, comme tu veux.
 
@@ -66,10 +66,10 @@
 4 Ouais ! Dans cette boule d'énergie Yo-kai,\nil y avait un Loubarbare caché.
 5 Oh, il préparait un mauvais coup ?\nÇa n'a pas l'air rassurant.
 6 Ah, ou alors il est grand fan des Yo-nouilles\net il a emménagé à côté du restaurant ?
-7 Il se cachait pour qu'on ne sache pas ce qu'il aime…\nOh, comme c'est mignon ♪
-8 Euh…\nCe n'était pas aussi mignon que ça…
-9 Hmm…\nCe n'était pas aussi mignon que ça…
-10 Hmm…\nCe n'était pas aussi mignon que ça…
+7 Il se cachait pour qu'on ne sache pas ce qu'il aime...\nOh, comme c'est mignon ♪
+8 Euh...\nCe n'était pas aussi mignon que ça...
+9 Hmm...\nCe n'était pas aussi mignon que ça...
+10 Hmm...\nCe n'était pas aussi mignon que ça...
 11 Mais grâce à toi, on a eu une bonne info !\nMerci !
 12 Mais grâce à toi, on a eu une bonne info.\nMerci.
 13 Mais grâce à toi, on a eu une bonne info !\nMerci !
@@ -81,55 +81,55 @@
 
 @ev22_7815
 0 Hein ?! C'est qui, vous ?!\nVous fouinez sur moi ?!
-1 Ce n'est pas… Scolo-pendre ?!
-2 Il cache quelque chose…\nOn va le faire parler !
+1 Ce n'est pas... Scolo-pendre ?!
+2 Il cache quelque chose...\nOn va le faire parler !
 
 @ev22_8100
-1 Qu'est-ce qu'il y a ? Ne me dis pas que…
+1 Qu'est-ce qu'il y a ? Ne me dis pas que...
 2 Hmm, je n'arrive vraiment pas à m'en souvenir, mochi !
-3 Ah, voilà, mochi !\nIl y a aussi autre chose que je voudrais…
-4 … Non, pardon.\nIl y a quelque chose qui m'aiderait sûrement à me souvenir, mochi !
-5 … Vous savez ? Quand on a des trous de mémoire,\nil paraît qu'une bonne claque aide à se souvenir.
-6 Hein… ? Une bonne claque… ?
-7 … Ah, j'en ai déjà entendu parler.\nPour les trous de mémoire, rien de tel qu'un bon coup sur la tête.
-8 Hein… ? Un coup sur la tête… ?
+3 Ah, voilà, mochi !\nIl y a aussi autre chose que je voudrais...
+4 ... Non, pardon.\nIl y a quelque chose qui m'aiderait sûrement à me souvenir, mochi !
+5 ... Vous savez ? Quand on a des trous de mémoire,\nil paraît qu'une bonne claque aide à se souvenir.
+6 Hein... ? Une bonne claque... ?
+7 ... Ah, j'en ai déjà entendu parler.\nPour les trous de mémoire, rien de tel qu'un bon coup sur la tête.
+8 Hein... ? Un coup sur la tête... ?
 9 On essaie ?
 10 Hein ?! Attendez !\nQu'est-ce que vous allez faire, mochi ?!
 11 Rien du tout ! Juste un petit combat\npour se rentrer dedans !
 12 Quoiiiii ?!
 
 @ev22_8200
-0 Aïe aïe aïe……
+0 Aïe aïe aïe......
 1 Hé ! Qu'est-ce qui vous prend ! C'est cruel, mochi !
 2 Oh, vous ne vous souvenez toujours pas ?\nOn refait un combat ?
-3 Aaah !! J… Je me souviens, mochi… !\nPlus besoin de se battre, mochi !
-4 Vraiment… ?
-5 V… Vraiment, mochi !
+3 Aaah !! J... Je me souviens, mochi... !\nPlus besoin de se battre, mochi !
+4 Vraiment... ?
+5 V... Vraiment, mochi !
 6 Scolo-pendre m'a demandé de l'aider\nà transporter des âmes humaines, mochi !
 7 Transporter des âmes humaines ?!
 8 C'était il y a peu, mochi. Scolo-pendre\na remarqué ma force et elle est venue me parler, mochi.
 9 Elle voulait que je l'aide à transporter\nune grande quantité d'âmes humaines.
 10 Et alors, vous avez aidé Scolo-pendre ?
-11 Non, j'ai demandé ce que je voulais… enfin, je veux dire,\nune récompense, et elle s'est fâchée et elle est partie…
-12 Tu as réclamé des boulettes de riz à Scolo-pendre aussi ?!\nC'est un miracle que tu sois encore entier…
+11 Non, j'ai demandé ce que je voulais... enfin, je veux dire,\nune récompense, et elle s'est fâchée et elle est partie...
+12 Tu as réclamé des boulettes de riz à Scolo-pendre aussi ?!\nC'est un miracle que tu sois encore entier...
 13 Si elle s'est fâchée et qu'elle est partie,\nalors tu n'as finalement pas aidé Scolo-pendre ?
 14 Exactement, mochi.\nAlors je n'en sais pas plus, mochi.
-15 Du coup, je me demande où Scolo-pendre\nvoulait transporter les âmes humaines…
-16 Hmmm…
-17 Ah ! Je le sais peut-être, mochi !\nAvec un riz aux œufs, ça me reviendrait peut-être…
+15 Du coup, je me demande où Scolo-pendre\nvoulait transporter les âmes humaines...
+16 Hmmm...
+17 Ah ! Je le sais peut-être, mochi !\nAvec un riz aux œufs, ça me reviendrait peut-être...
 18 Ça suffit, maintenant !!
 
 @ev22_8300
-0 … Hmm, je pensais m'en souvenir,\nmais la galette de riz n'a pas suffi, mochi.
-1 Quoi, non…
-2 Hein… Non…
-3 Non…
-4 Quoi, sérieux…
+0 ... Hmm, je pensais m'en souvenir,\nmais la galette de riz n'a pas suffi, mochi.
+1 Quoi, non...
+2 Hein... Non...
+3 Non...
+4 Quoi, sérieux...
 5 Ah, avec un [CG2]Riz gourmand[C],\nje suis sûr que je m'en souviendrais, mochi !
 6 Alors il fallait le dire tout de suite !
-7 Alors il aurait fallu le dire tout de suite…
+7 Alors il aurait fallu le dire tout de suite...
 8 Alors il fallait le dire tout de suite !
-9 Alors si on t'apporte un [CG2]Riz gourmand[C],\ntu t'en souviendras, c'est sûr… ?
+9 Alors si on t'apporte un [CG2]Riz gourmand[C],\ntu t'en souviendras, c'est sûr... ?
 10 Alors si on t'apporte un [CG2]Riz gourmand[C],\ntu t'en souviendras, c'est sûr ?!
 11 Bien sûr, mochi ! Je m'en souviendrai, c'est sûr, mochi !
 12 Alors ! Je compte sur vous, mochi ♪

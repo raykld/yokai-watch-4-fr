@@ -100,7 +100,7 @@
   },
   {
     "source": "ふうん　<NAME_KETA_8888>っていうんだ……\nって　お[父/とう]さんと[同/おな]じ[名前/なまえ]じゃん！",
-    "french": "Ah, tu t'appelles <NAME_KETA_8888>……\nMais c'est le même nom que papa !",
+    "french": "Ah, tu t'appelles <NAME_KETA_8888>...\nMais c'est le même nom que papa !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "なんかすごい[偶然/ぐうぜん]だなぁ…。\nオレはケースケだよ　よろしくね！",
-    "french": "Quelle coïncidence…\nMoi, c'est Nolan, enchanté !",
+    "french": "Quelle coïncidence...\nMoi, c'est Nolan, enchanté !",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "いいな～　ブリザードウルフのカード。\nでも[持/も]ってたら　バーニングドラゴンにおそわれる…？",
-    "french": "Elle fait envie, la carte du Loup du Blizzard.\nMais si je l'avais, Junyogre m'attaquerait… ?",
+    "french": "Elle fait envie, la carte du Loup du Blizzard.\nMais si je l'avais, Junyogre m'attaquerait... ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "…あはは。\nおっかないから　やっぱり　いいや。",
-    "french": "… Ha ha.\nÇa fait trop peur, finalement, non merci.",
+    "french": "... Ha ha.\nÇa fait trop peur, finalement, non merci.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "それは　[虫取/むしと]り[当日/とうじつ]のお[楽/たの]しみだぜ！\nへへ…　カブトムシがだ～いすきなアレだよ　アレ！",
-    "french": "Surprise le jour de la chasse aux insectes !\nHé hé… C'est le truc que les scarabées adorent !",
+    "french": "Surprise le jour de la chasse aux insectes !\nHé hé... C'est le truc que les scarabées adorent !",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "マグロの[目/め]は[栄養豊富/えいようほうふ]で　[目/め]の[疲/つか]れにいいってこと\nあんまり　[知/し]られてないんだが…",
-    "french": "Les yeux de thon sont très nourrissants et bons pour les yeux fatigués,\nmais peu de gens le savent…",
+    "french": "Les yeux de thon sont très nourrissants et bons\npour les yeux fatigués, mais peu de gens le savent...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "[足跡/あしあと]はあったけど…\nここには　もういないみたいなの。",
-    "french": "Il y avait des empreintes…\nmais il n'est plus ici, on dirait.",
+    "french": "Il y avait des empreintes...\nmais il n'est plus ici, on dirait.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "う～ん…\nこのへんで　[目撃/もくげき]されたはずなの…。",
-    "french": "Hmm…\nOn l'aurait vu par ici…",
+    "french": "Hmm...\nOn l'aurait vu par ici...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "ママのカレー　おいしいから[食/た]べちゃうけど…\nお[鍋/なべ]は　しばらく[見/み]たくないなぁ…。",
-    "french": "Le curry de maman est trop bon, alors je l'ai mangé…\nmais je ne veux plus voir de marmite pendant un moment…",
+    "french": "Le curry de maman est trop bon, je l'ai mangé...\nmais plus de marmite pour un bon moment...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "この[付近/ふきん]で　「[決闘/けっとう]しろ…！」って\n[怪/あや]しい[声/こえ]が[聞/き]こえてきたんだ！",
-    "french": "Par ici, on a entendu une voix suspecte\nqui disait : « Bats-toi en duel… ! »",
+    "french": "Par ici, on a entendu une voix suspecte\nqui disait : « Bats-toi en duel... ! »",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[妖怪/ようかい]のしわざに[違/ちが]いない…。\n[近/ちか]くを　[CR2]サーチ[C]してみよう！",
-    "french": "C'est forcément un coup de Yo-kai…\nFaisons une [CR2]recherche[C] dans le coin !",
+    "french": "C'est forcément un coup de Yo-kai...\nFaisons une [CR2]recherche[C] dans le coin !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "あら　お[菓子/かし]を[取/と]っていく[子/こ]たち…\n「[妖精/ようせい]さん」って[呼/よ]ばれているのねぇ。",
-    "french": "Oh, ces enfants qui prennent des bonbons…\nOn les appelle les « fées », alors.",
+    "french": "Oh, ces enfants qui prennent des bonbons...\nOn les appelle les « fées », alors.",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "ふふ　つい[話/はな]し[込/こ]んじゃうわね…。",
-    "french": "Hi hi, je me laisse emporter par la conversation…",
+    "french": "Hi hi, je me laisse emporter par la conversation...",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "お[菓子/かし]を[持/も]っていかれちゃうのは[困/こま]るけど\n[買/か]いにきてくれるなら　いつでも[歓迎/かんげい]よ。",
-    "french": "C'est embêtant qu'ils prennent mes bonbons,\nmais s'ils viennent en acheter, ils sont toujours les bienvenus.",
+    "french": "C'est embêtant qu'ils prennent mes bonbons,\nmais s'ils viennent en acheter, ils sont bienvenus.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "うちの[息子/むすこ]も　あんたぐらい[素直/すなお]で\n[言/ゆ]うこと[聞/き]いてくれたら　ええねんけどな～…。",
-    "french": "Si seulement mon fils était aussi docile que toi\net m'écoutait un peu…",
+    "french": "Si seulement mon fils était aussi docile que toi\net m'écoutait un peu...",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "よっしゃ！\nほなこっからは　おばちゃんも[本気/ほんき][出/だ]すで！",
-    "french": "Allez !\nÀ partir de maintenant, tata va donner tout ce qu'elle a !",
+    "french": "Allez ! À partir de maintenant,\ntata va donner tout ce qu'elle a !",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[今/いま]までみたいに　しょっちゅうアメちゃんは\nあげられへんけど　もうちょいええもんあげるわ。",
-    "french": "Je ne pourrai plus te donner des bonbons aussi souvent,\nmais je vais te donner un truc un peu mieux.",
+    "french": "Je ne pourrai plus te donner des bonbons aussi\nsouvent, mais je vais te donner un truc un peu mieux.",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "おばちゃんも[若/わか]い[時/とき]は　お[母/かあ]ちゃんに\nいっぱい　ほめられたもんや…。",
-    "french": "Moi aussi, quand j'étais jeune,\nma mère me félicitait souvent…",
+    "french": "Moi aussi, quand j'étais jeune,\nma mère me félicitait souvent...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "…あんた　エグいわ～。\nエグいぐらい　ひっぺがしとるわ～。",
-    "french": "… Toi, t'es incroyable.\nT'en as nettoyé une quantité incroyable.",
+    "french": "... Toi, t'es incroyable.\nT'en as nettoyé une quantité incroyable.",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "なんや[知/し]らんけど　[宝探/たからさが]しに[夢中/むちゅう]やねんて。\nロマンとか　[今/いま]そういうのが[流行/はや]っとんのかいな？",
-    "french": "Je sais pas pourquoi, mais il ne pense qu'à la chasse au trésor.\nL'aventure, c'est à la mode en ce moment ?",
+    "french": "Je sais pas pourquoi, mais il ne pense qu'à la chasse\nau trésor. L'aventure, c'est à la mode en ce moment ?",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "まあ　[一生懸命/いっしょうけんめい]になれるもんがあるいうんは\n[幸/しあわ]せなことやと[思/おも]うわ～…。",
-    "french": "Enfin, avoir quelque chose qui nous passionne,\nc'est une forme de bonheur, je trouve…",
+    "french": "Enfin, avoir quelque chose qui nous passionne,\nc'est une forme de bonheur, je trouve...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "この[調子/ちょうし]で　これからも[CR2][妖気汚染/ようきおせん][C]を[見/み]つけたら\nバンバンひっぺがしたってや！　[頼/たの]むで！",
-    "french": "Continue comme ça : dès que tu trouves de la [CR2]Yo-krasse[C],\nnettoie-la à tour de bras ! Je compte sur toi !",
+    "french": "Continue : dès que tu vois de la [CR2]Yo-krasse[C],\nnettoie-la à tour de bras ! Je compte sur toi !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "くんくん……\nこの[学校/がっこう]　におうぞい。",
-    "french": "Snif snif……\nCette école sent quelque chose.",
+    "french": "Snif snif...\nCette école sent quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "[持/も]ち[主/ぬし]に[忘/わす]れられた\nくっさぁ～い　[上履/うわば]きのニオイがのう…！",
-    "french": "L'odeur de chaussons d'intérieur bien puants,\noubliés par leur propriétaire… !",
+    "french": "L'odeur de chaussons d'intérieur bien puants,\noubliés par leur propriétaire... !",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "えーっと…　たしか２０５[号室/ごうしつ]で[最後/さいご]だな。\nアイサツが[肝心/かんじん]だから　しっかりしないと！",
-    "french": "Euh… Le dernier, c'était la chambre 205.\nLa politesse, c'est essentiel, il faut bien faire !",
+    "french": "Euh... Le dernier, c'était la chambre 205.\nLa politesse, c'est essentiel, il faut bien faire !",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "……うっ。\n[緊張/きんちょう]して　おなか[痛/いた]くなってきた…。",
-    "french": "…… Ugh.\nJe stresse tellement que j'ai mal au ventre…",
+    "french": "... Ugh.\nJe stresse tellement que j'ai mal au ventre...",
     "review": "manual",
     "locations": [
       [

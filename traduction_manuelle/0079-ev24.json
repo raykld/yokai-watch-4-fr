@@ -23,7 +23,7 @@
   },
   {
     "source": "よっ　あれから[未来/みらい]の[妖怪/ようかい]とも[仲良/なかよ]くやってるぜ！\nなんだ　みやげはないのか？",
-    "french": "Salut ! Depuis, on s'entend bien avec les Yo-kai du futur !\nQuoi, t'as pas apporté de souvenir ?",
+    "french": "Salut ! Depuis, on s'entend bien avec les Yo-kai\ndu futur ! Quoi, t'as pas apporté de souvenir ?",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "ひさしぶりだね！\nえっと　おみやげは[持/も]ってきてないんだけど…",
-    "french": "Ça fait longtemps !\nEuh, je n'ai pas apporté de souvenir, mais…",
+    "french": "Ça fait longtemps !\nEuh, je n'ai pas apporté de souvenir, mais...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "ひさしぶりね！\nえっと　おみやげは[持/も]ってきてないんだけど…",
-    "french": "Ça fait longtemps !\nEuh, je n'ai pas apporté de souvenir, mais…",
+    "french": "Ça fait longtemps !\nEuh, je n'ai pas apporté de souvenir, mais...",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "ひさしぶりだね。\nごめんね　おみやげは[持/も]ってきていないんだけど…",
-    "french": "Ça fait longtemps.\nDésolé, je n'ai pas apporté de souvenir, mais…",
+    "french": "Ça fait longtemps.\nDésolé, je n'ai pas apporté de souvenir, mais...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "ひさしぶりだな！\nえ～っと　おみやげは[持/も]ってきてないんだけど…",
-    "french": "Ça fait longtemps !\nEuuuh, j'ai pas apporté de souvenir, mais…",
+    "french": "Ça fait longtemps !\nEuuuh, j'ai pas apporté de souvenir, mais...",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "みんな　[本当/ほんとう]にあちこちで[活躍/かつやく]してたんだなぁ。\nえっと　おみやげは[持/も]ってきてないんだけど…",
-    "french": "Vous vous êtes vraiment illustrés un peu partout.\nEuh, je n'ai pas apporté de souvenir, mais…",
+    "french": "Vous vous êtes vraiment illustrés un peu partout.\nEuh, je n'ai pas apporté de souvenir, mais...",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "む…　もしや　また[事件/じけん]でもあったのか？",
-    "french": "Hmm… Y aurait-il encore eu une affaire ?",
+    "french": "Hmm... Y aurait-il encore eu une affaire ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "ふふ…　なるほどな。\n[未来/みらい]の[王/おう]も　[面白/おもしろ]いことを[考/かんが]える。",
-    "french": "Hé hé… Je vois.\nLe roi du futur a de drôles d'idées.",
+    "french": "Hé hé... Je vois.\nLe roi du futur a de drôles d'idées.",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "わざわざ[時/とき]を[超/こ]えての[手紙/てがみ]…\nいったい[何事/なにごと]でしょうか。",
-    "french": "Une lettre qui a traversé le temps…\nDe quoi peut-il bien s'agir ?",
+    "french": "Une lettre qui a traversé le temps...\nDe quoi peut-il bien s'agir ?",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "[急/きゅう]を[要/よう]するものかもしれんな。\nその[手紙/てがみ]…　[見/み]せてみよ。",
-    "french": "C'est peut-être urgent.\nCette lettre… montrez-la-moi.",
+    "french": "C'est peut-être urgent.\nCette lettre... montrez-la-moi.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "ふむ…　なるほどな。",
-    "french": "Hmm… Je vois.",
+    "french": "Hmm... Je vois.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "あ…　はい　わかりました。",
-    "french": "Ah… Oui, d'accord.",
+    "french": "Ah... Oui, d'accord.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "…かつて[妖魔界/ようまかい]では　[次代/じだい]の[閻魔大王/えんまだいおう]を[選/えら]ぶため\n[最強/さいきょう]の[妖怪/ようかい]を[決/き]める　[武闘会/ぶとうかい]があった…。",
-    "french": "… Autrefois, dans le monde des Yo-kai, pour choisir le prochain roi Enma,\non organisait un tournoi pour désigner le Yo-kai le plus fort…",
+    "french": "... Autrefois, pour choisir le roi Enma,\nun tournoi désignait le Yo-kai le plus fort...",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "その[名/な]も　[CR2][閻魔武闘会/えんまぶとうかい][C]。\nお[前/まえ]たちも　[過去/かこ]の[妖魔界/ようまかい]で[出場/しゅつじょう]したのだろう？",
-    "french": "Il s'appelait le [CR2]tournoi d'Enma[C].\nVous y avez participé, vous aussi, dans le monde des Yo-kai du passé, non ?",
+    "french": "Il s'appelait le [CR2]tournoi d'Enma[C]. Vous y avez participé,\nvous aussi, dans le monde des Yo-kai du passé, non ?",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "だが　[私/わたし]は[直接/ちょくせつ]エンマから[大王/だいおう]の[座/ざ]をまかされた。\n[妖魔界/ようまかい]の[者/もの]たちから　[力/ちから]を[認/みと]められたわけではない…。",
-    "french": "Mais moi, c'est Enma en personne qui m'a confié le trône.\nMa force n'a pas été reconnue par les habitants du monde des Yo-kai…",
+    "french": "Mais moi, Enma m'a confié le trône en personne.\nMa force n'a pas été reconnue par le peuple...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "だからこそ　[私/わたし]も[試/ため]してみたいのだ。\n[私/わたし]に　[本当/ほんとう]に[王/おう]としての[資格/しかく]があるのかをな。",
-    "french": "C'est justement pour ça que je veux me mettre à l'épreuve.\nVoir si j'ai vraiment l'étoffe d'un roi.",
+    "french": "C'est justement pour ça que je veux me mettre\nà l'épreuve. Voir si j'ai vraiment l'étoffe d'un roi.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[王/おう]としての[資格/しかく]…。",
-    "french": "L'étoffe d'un roi…",
+    "french": "L'étoffe d'un roi...",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[妖魔界中/ようまかいじゅう]の…　いや　[時/とき]を[超/こ]えたすべての[世界/せかい]から\n[強/つよ]き[者/もの]を[集/あつ]め　[力/ちから]を[競/きそ]い[合/あ]う[武闘会/ぶとうかい]…",
-    "french": "Un tournoi où s'affronteraient les plus forts de tout le monde des Yo-kai…\nnon, de tous les mondes, à travers le temps…",
+    "french": "Un tournoi des plus forts du monde des Yo-kai...\nnon, de tous les mondes et de toutes les époques...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "カ　カイラ[武闘会/ぶとうかい]～！？",
-    "french": "Le t… tournoi d'Ananta ?!",
+    "french": "Le t... tournoi d'Ananta ?!",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "[武闘会/ぶとうかい]において　[最強/さいきょう]の[力/ちから]を[示/しめ]し\n[優勝/ゆうしょう]した[者/もの]こそが　[真/しん]の[王/おう]として[認/みと]められる。",
-    "french": "Celui qui montrera la plus grande force dans le tournoi\net le remportera sera reconnu comme le vrai roi.",
+    "french": "Celui qui montrera la plus grande force\net gagnera le tournoi sera le vrai roi.",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "[私/わたし]は　この[妖魔界/ようまかい]の[王/おう]として　[絶対/ぜったい]に[負/ま]けん。",
-    "french": "En tant que roi de ce monde des Yo-kai, je ne perdrai jamais.",
+    "french": "En tant que roi de ce monde des Yo-kai,\nje ne perdrai jamais.",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "カイラ[武闘会/ぶとうかい]の[会場/かいじょう]は　[過去/かこ]の[妖魔界/ようまかい]の[CR2][鬼闘技場/おにとうぎじょう][C]だ。\nこの[時代/じだい]では　すでに[取/と]り[壊/こわ]されてしまったのでな。",
-    "french": "Le tournoi d'Ananta aura lieu au [CR2]Vélodrome Oni[C] du monde des Yo-kai du passé.\nÀ notre époque, il a déjà été démoli.",
+    "french": "Le tournoi aura lieu au [CR2]Vélodrome Oni[C] du passé.\nÀ notre époque, il a été démoli.",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "それで　[閻魔大王様/えんまだいおうさま]に[書簡/しょかん]を…。",
-    "french": "C'est pour ça que vous avez écrit au roi Enma…",
+    "french": "C'est pour ça que vous avez écrit au roi Enma...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "さあ[始/はじ]まりました！　[未来/みらい]の[大王主催/だいおうしゅさい]のカイラ[武闘会/ぶとうかい]！\n[第/だい]１[回戦/かいせん]は　こちらの[組/く]み[合/あ]わせです！",
-    "french": "C'est parti ! Voici le tournoi d'Ananta, organisé par le roi du futur !\nLe premier tour oppose les équipes suivantes !",
+    "french": "C'est parti pour le tournoi d'Ananta, roi du futur !\nLe premier tour oppose les équipes suivantes !",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "[閻魔武闘会/えんまぶとうかい]でも　[決勝/けっしょう]まで[進出/しんしゅつ]！　\nレジェンド[級/きゅう]の[魔導鏡使/まどうきょうつか]いたち　『[妖怪探偵団/ようかいたんていだん]』と…",
-    "french": "Finalistes du tournoi d'Enma !\nDes porteurs de miroir de légende, les « Détectives Yo-kai »…",
+    "french": "Finalistes du tournoi d'Enma ! Des porteurs\nde miroir de légende, les « Détectives Yo-kai »...",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "この[雰囲気/ふんいき]　かつての[閻魔武闘会/えんまぶとうかい]を[思/おも]い[出/だ]すな！\nこんなデッカいバトル　ひさしぶりだぜ…！",
-    "french": "Cette ambiance me rappelle le tournoi d'Enma !\nÇa fait longtemps que j'ai pas vu un combat aussi énorme… !",
+    "french": "Cette ambiance me rappelle le tournoi d'Enma ! Ça fait\nlongtemps que j'ai pas vu un combat aussi énorme... !",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "[過去/かこ]の[妖怪/ようかい]と[共闘/きょうとう]できる[機会/きかい]…　[感謝/かんしゃ]する。\n[私/わたし]も　[全力/ぜんりょく]でいかせてもらおう…！",
-    "french": "L'occasion de combattre aux côtés de Yo-kai du passé… je vous en remercie.\nJe vais moi aussi donner tout ce que j'ai… !",
+    "french": "Combattre aux côtés de Yo-kai du passé... merci.\nJe vais donner tout ce que j'ai... !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "ウォッチ[使/つか]いの[皆/みな]には　[世話/せわ]になったが…\nこの[戦/たたか]い　[決/けっ]して[容赦/ようしゃ]はせんぞ…！",
-    "french": "Vous, porteurs de Watch, m'avez bien aidé…\nmais dans ce combat, je ne ferai aucun cadeau… !",
+    "french": "Vous, porteurs de Watch, m'avez bien aidé...\nmais dans ce combat, je ne ferai aucun cadeau... !",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "では[参/まい]りましょう！　カイラ[武闘会/ぶとうかい]　[第/だい]１[回/かい][戦/せん]…\nいざ　[尋常/じんじょう]に…　[勝負/しょうぶ]！！",
-    "french": "Allons-y ! Tournoi d'Ananta, premier tour…\nQue le meilleur… gagne !!",
+    "french": "Allons-y ! Tournoi d'Ananta, premier tour...\nQue le meilleur... gagne !!",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "おおっと～～～！\n[第/だい]１[回戦/かいせん]は　『[妖怪探偵団/ようかいたんていだん]』の[勝利/しょうり]です！！",
-    "french": "Oh lààà !\nLe premier tour est remporté par les « Détectives Yo-kai » !!",
+    "french": "Oh lààà ! Le premier tour est remporté\npar les « Détectives Yo-kai » !!",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "お[次/つぎ]は　[第/だい]２[回戦/かいせん]！　『[妖怪探偵団/ようかいたんていだん]』と[同/おな]じく\n[第/だい]１[回戦/かいせん]を[勝/か]ち[上/あ]がったチームは…",
-    "french": "Place au deuxième tour ! Comme les « Détectives Yo-kai »,\nl'équipe qui a remporté son premier tour est…",
+    "french": "Place au deuxième tour ! Comme les « Détectives\nYo-kai », l'équipe victorieuse au premier tour est...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[孤高/ここう]の[妖怪/ようかい]ヒーローが　ついにチームを[結成/けっせい]！？\nワルノリン[率/ひき]いる　[新/しん]ヒーローチームの[名前/なまえ]は…",
-    "french": "Le héros Yo-kai solitaire forme enfin une équipe ?!\nLa nouvelle équipe de héros menée par Deadcool s'appelle…",
+    "french": "Le héros solitaire forme enfin une équipe ?!\nLa nouvelle équipe de Deadcool s'appelle...",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "おいおいおい！　チーム[名/めい]くらい[名乗/なの]らせろって！！\nボクちゃんが[結成/けっせい]した[鬼/おに]やば[最強/さいきょう]チーム！　その[名/な]も…",
-    "french": "Hé, hé, hé ! Laissez-nous au moins dire notre nom !!\nL'équipe ultra-méga-forte que j'ai fondée ! Son nom…",
+    "french": "Hé, hé, hé ! Laissez-nous au moins dire notre nom !!\nL'équipe ultra-méga-forte que j'ai fondée ! Son nom...",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "[Ｙ/ワイ]フォース…！！",
-    "french": "Y-Force… !!",
+    "french": "Y-Force... !!",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "ワルノリンのやつ　ホントにしつこくてねぇ…。\nま　[大会/たいかい]は[面白/おもしろ]そうだし　[思/おも]いっきりやるよ！",
-    "french": "Deadcool est vraiment pénible…\nBon, le tournoi a l'air sympa, alors je vais tout donner !",
+    "french": "Deadcool est vraiment pénible...\nBon, le tournoi a l'air sympa, alors je vais tout donner !",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "[期待/きたい]の[新人/しんじん]　アメイジング・ミッチー！！\n[最強/さいきょう]チームに[採用/さいよう]されたからには　[必/かなら]ず[勝/か]ぁ～つ！！",
-    "french": "La recrue prometteuse, l'Incroyable Typ !!\nMaintenant que je suis dans l'équipe la plus forte, je vais forcément gagneeer !!",
+    "french": "La recrue prometteuse, l'Incroyable Typ !!\nDans l'équipe la plus forte, je vais gagneeer !!",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "では[参/まい]りましょう　[第/だい]２[回/かい][戦/せん]…\nバトル！　スタートゥ！！",
-    "french": "Allons-y, deuxième tour…\nCombat ! Commencez !!",
+    "french": "Allons-y, deuxième tour...\nCombat ! Commencez !!",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "あやしい[新/しん]ヒーローチームなんぞ　[何/なん]のその！\n[第/だい]２[回戦/かいせん]を[制/せい]したのは　『[妖怪探偵団/ようかいたんていだん]』だ！！",
-    "french": "Une louche équipe de héros ? Aucun problème !\nLe deuxième tour est remporté par les « Détectives Yo-kai » !!",
+    "french": "Une louche équipe de héros ? Aucun problème !\nLe 2e tour va aux « Détectives Yo-kai » !!",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "さあ！　[次/つぎ]は[準々決勝/じゅんじゅんけっしょう]だ！\n[本大会/ほんたいかい]も[絶好調/ぜっこうちょう]の『[妖怪探偵団/ようかいたんていだん]』の[相手/あいて]は…",
-    "french": "Et maintenant ! Place aux quarts de finale !\nLes « Détectives Yo-kai », en pleine forme dans ce tournoi, affrontent…",
+    "french": "Place aux quarts de finale ! Les « Détectives Yo-kai »,\nen pleine forme, affrontent...",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "[伝説/でんせつ]の[剣武魔神/けんぶまじん]が　レジェンド[妖怪/ようかい]を[率/ひき]いて[殴/なぐ]りこみ！\n『スーパーレジェンド[伝説/でんせつ]ボーイズ』だ！！\n",
-    "french": "Le légendaire dieu guerrier débarque à la tête des Yo-kai légendaires !\nLes « Super Legend Boys » !!\n",
+    "french": "Le légendaire dieu guerrier débarque à la tête\ndes Yo-kai légendaires ! Les « Super Legend Boys » !!\n",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "あこがれの[剣武魔神/けんぶまじん]どのと　[共/とも]に[戦/たたか]えるとは…\nそれがし　[光栄/こうえい]の[極/きわ]みでござる！",
-    "french": "Me battre aux côtés du dieu guerrier que j'admire…\nC'est pour moi le plus grand des honneurs !",
+    "french": "Me battre aux côtés du dieu guerrier que j'admire...\nC'est pour moi le plus grand des honneurs !",
     "review": "manual",
     "locations": [
       [

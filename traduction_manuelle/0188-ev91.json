@@ -12,7 +12,7 @@
   },
   {
     "source": "えぇ～　[外/そと]は[暑/あつ]いからイヤだよ～。",
-    "french": "Ohhh, il fait trop chaud dehors, j'ai pas envie…",
+    "french": "Ohhh, il fait trop chaud dehors, j'ai pas envie...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "ニャ～ン…　オレっちもこのまま\nすずしい[部屋/へや]の[中/なか]で　ゴロゴロしてたいニャン～。",
-    "french": "Nyan… Moi aussi, je veux rester\nà paresser dans la chambre fraîche, nyan…",
+    "french": "Nyan... Moi aussi, je veux rester\nà paresser dans la chambre fraîche, nyan...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "うわっ！　なんかいる！\nい…[犬/いぬ]だよね？　[光/ひか]ってない？",
-    "french": "Ouah ! Il y a un truc !\nC'est… un chien, non ? Il brille, non ?",
+    "french": "Ouah ! Il y a un truc !\nC'est... un chien, non ? Il brille, non ?",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "なっ　なんニャンこいつ！\nあっち[行/い]けニャン！！",
-    "french": "Qu… c'est quoi, ce truc, nyan !\nVa-t'en, nyan !!",
+    "french": "Qu... c'est quoi, ce truc, nyan !\nVa-t'en, nyan !!",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "あの[雰囲気/ふんいき]…　まさかユーレイ！？\n[追/お]いかけてみましょう！",
-    "french": "Cette allure… ce serait un fantôme ?!\nSuivons-le !",
+    "french": "Cette allure... ce serait un fantôme ?!\nSuivons-le !",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "うわっ！　この[人/ひと]　なんかおかしいよ！\nでも　ひさしぶりのこの[感/かん]じ…　もしかして…！",
-    "french": "Ouah ! Ce gars est bizarre !\nMais cette sensation, ça faisait longtemps… se pourrait-il… !",
+    "french": "Ouah ! Ce gars est bizarre ! Mais cette sensation,\nça faisait longtemps... se pourrait-il... !",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "もしかして　この[犬/いぬ]…\nこのお[兄/にい]さんのコトを　[教/おし]えにきてくれたのかな？",
-    "french": "Ce chien… serait venu\nnous prévenir pour ce jeune homme ?",
+    "french": "Ce chien... serait venu\nnous prévenir pour ce jeune homme ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "サーチは　[$btn_l06_s00]ですよ！\n[$btn_l06_s00]を[CR2][長押/ながお]し[C]して　まわりを[見回/みまわ]すのです！",
-    "french": "La recherche, c'est avec [$btn_l06_s00] !\n[CR2]Maintenez[C] [$btn_l06_s00] et regardez autour de vous !",
+    "french": "La recherche, c'est avec [$btn_l06_s00] ! [CR2]Maintenez[C]\n[$btn_l06_s00] et regardez autour de vous !",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "ひもじぃ～！　おなかすいたのぅ～。",
-    "french": "J'ai faiiim ! J'ai le ventre vide…",
+    "french": "J'ai faiiim ! J'ai le ventre vide...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "ひもじぃ～…。",
-    "french": "J'ai faim…",
+    "french": "J'ai faim...",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "ちょっとちょっと　ケータくん！\nあのワンちゃん　あんなところに…！",
-    "french": "Hé, hé, Nathan !\nCe petit chien est là-bas… !",
+    "french": "Hé, hé, Nathan !\nCe petit chien est là-bas... !",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "ニャ～ン…　あっちが[気/き]になるのかニャン？",
-    "french": "Nyan… C'est par là que ça l'intrigue, nyan ?",
+    "french": "Nyan... C'est par là que ça l'intrigue, nyan ?",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "おおもり[山/やま]のほうかぁ。\nよし　[行/い]ってみよう！",
-    "french": "Du côté du Mont Sylvestre…\nBon, allons voir !",
+    "french": "Du côté du Mont Sylvestre...\nBon, allons voir !",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "おさいせん[箱/ばこ]に　お[金/かね]を[入/い]れてほしいのかな？\nでもオレ　[今/いま]お[金/かね][持/も]ってないしな～。",
-    "french": "Il veut qu'on mette de l'argent dans le tronc des offrandes ?\nMais j'ai pas d'argent sur moi…",
+    "french": "Il veut qu'on mette de l'argent dans le tronc\ndes offrandes ? Mais j'ai pas d'argent sur moi...",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "えっ！　ウィスパー…！？",
-    "french": "Hein ! Whisper… ?!",
+    "french": "Hein ! Whisper... ?!",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "あっ　ご[神木/しんぼく]のほうに[行/い]っちゃった…。\nもしかして　まだ　[何/なに]かいるのかな？",
-    "french": "Ah, il est parti vers l'arbre sacré…\nIl y a encore quelque chose, peut-être ?",
+    "french": "Ah, il est parti vers l'arbre sacré...\nIl y a encore quelque chose, peut-être ?",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "おや…？　[何/なに]かありますねぇ。",
-    "french": "Oh… ? Il y a quelque chose.",
+    "french": "Oh... ? Il y a quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "トビラ…　なのかな？\nなんだかフシギな[感/かん]じがする…。",
-    "french": "Une porte… peut-être ?\nÇa fait une sensation étrange…",
+    "french": "Une porte... peut-être ?\nÇa fait une sensation étrange...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "もしかして…\nこれが　ウワサの「[砂漠/さばく]」ってやつズラ？",
-    "french": "Ce serait…\nle fameux « désert » ?",
+    "french": "Ce serait...\nle fameux « désert » ?",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[兄/にい]ちゃん…\nここは　[小学校/しょうがっこう]の[校庭/こうてい]ってやつズラ。",
-    "french": "Frangin…\nici, c'est la cour d'une école primaire.",
+    "french": "Frangin...\nici, c'est la cour d'une école primaire.",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "オ　オラだって[知/し]ってたズラよ！\n[今/いま]のは　コマじろうをテストしただけズラ…！",
-    "french": "J… je le savais, moi aussi !\nC'était juste pour tester Komajiro… !",
+    "french": "J... je le savais, moi aussi !\nC'était juste pour tester Komajiro... !",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "あれっ！？　オレの[自転車/じてんしゃ]だ！\nそういえば　[置/お]きっぱなしにしてたんだっけ…。",
-    "french": "Hein ?! Mon vélo !\nC'est vrai, je l'avais laissé là…",
+    "french": "Hein ?! Mon vélo !\nC'est vrai, je l'avais laissé là...",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[$btn_l02_s00][$btn_l03_s00]を[押/お]せば　[他/ほか]の[妖怪/ようかい]に\n[CR]チェンジ[C]して[戦/たたか]えますよ！",
-    "french": "Appuyez sur [$btn_l02_s00][$btn_l03_s00] pour [CR]changer[C]\net combattre avec d'autres Yo-kai !",
+    "french": "Appuyez sur [$btn_l02_s00][$btn_l03_s00]\npour [CR]changer[C] et combattre avec d'autres Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "あの[光/ひか]る[犬/いぬ]　なんなんだろ…。",
-    "french": "Ce chien lumineux, qu'est-ce que c'est…",
+    "french": "Ce chien lumineux, qu'est-ce que c'est...",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "ミツマタノヅチのようでしたが\nなんか…[違/ちが]いましたよねぇ…？",
-    "french": "On aurait dit Triptyk,\nmais… c'était différent, non… ?",
+    "french": "On aurait dit Triptyk,\nmais... c'était différent, non... ?",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "えっ…！　ご[神木/しんぼく]のガシャ\nなんか[光/ひか]ってますけど！？",
-    "french": "Hein… ! Le Bingo-kai de l'arbre sacré\nest en train de briller ?!",
+    "french": "Hein... ! Le Bingo-kai de l'arbre sacré\nest en train de briller ?!",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "むむっ…！　どうやらこれは…\n[世界/せかい]の[危機/きき]に[呼応/こおう]して…",
-    "french": "Hmm… ! On dirait que…\nen réponse au péril du monde…",
+    "french": "Hmm... ! On dirait que...\nen réponse au péril du monde...",
     "review": "manual",
     "locations": [
       [
@@ -859,7 +859,7 @@
   },
   {
     "source": "お[主/ぬし]ら　[困/こま]っておるようじゃの？\nまったく　しょうがないのう…",
-    "french": "Vous avez l'air en difficulté ?\nFranchement, quels enfants…",
+    "french": "Vous avez l'air en difficulté ?\nFranchement, quels enfants...",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "どうせ[私/わたし]はハズレですよ…\nそれでも[私/わたし]だって…チクショー！",
-    "french": "De toute façon, je suis le mauvais tirage…\nMais moi aussi… Bon sang !",
+    "french": "De toute façon, je suis le mauvais tirage...\nMais moi aussi... Bon sang !",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "[CR][妖怪/ようかい]ウォッチ[C]がすごい[光/ひか]ってるよ！\nこれってもしかして…！",
-    "french": "La [CR]Yo-kai Watch[C] brille énormément !\nSe pourrait-il que… !",
+    "french": "La [CR]Yo-kai Watch[C] brille énormément !\nSe pourrait-il que... !",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "もしかするともしかするでウィス！\nこのパワーが[集/あつ]まってくる[感/かん]じ…",
-    "french": "Il se pourrait bien, yo !\nCette impression que la force se rassemble…",
+    "french": "Il se pourrait bien, yo !\nCette impression que la force se rassemble...",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "[CR][妖気/ようき]スイトール[C]が\nどえらくパワーアップして…",
-    "french": "L'[CR]Absorption magique[C]\na été incroyablement renforcée…",
+    "french": "L'[CR]Absorption magique[C]\na été incroyablement renforcée...",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "どんどん[光/ひかり]が[集/あつ]まってくる…！\nこれが[友情/ゆうじょう]の[光/ひかり]なの！？",
-    "french": "La lumière se rassemble de plus en plus… !\nC'est ça, la lumière de l'amitié ?!",
+    "french": "La lumière se rassemble de plus en plus... !\nC'est ça, la lumière de l'amitié ?!",
     "review": "manual",
     "locations": [
       [
@@ -1013,7 +1013,7 @@
   },
   {
     "source": "すごい…！　これが[友情/ゆうじょう]の[力/ちから]…\n[今/いま]ならなんでもできる[気/き]がする！",
-    "french": "Incroyable… ! C'est ça, la force de l'amitié…\nJ'ai l'impression de pouvoir tout faire !",
+    "french": "Incroyable... ! C'est ça, la force de l'amitié...\nJ'ai l'impression de pouvoir tout faire !",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "[時代/じだい]や[場所/ばしょ]なんて[関係/かんけい]ない…\n[俺/おれ]たちは…　トモダチだから！",
-    "french": "Peu importe l'époque ou le lieu…\nNous sommes… amis !",
+    "french": "Peu importe l'époque ou le lieu...\nNous sommes... amis !",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "[脆弱/ぜいじゃく]な[者/もの]どもよ…\n[我/わ]が[力/ちから]の[前/まえ]にひれ[伏/ふ]すがいい！",
-    "french": "Créatures fragiles…\nprosternez-vous devant ma puissance !",
+    "french": "Créatures fragiles...\nprosternez-vous devant ma puissance !",
     "review": "manual",
     "locations": [
       [

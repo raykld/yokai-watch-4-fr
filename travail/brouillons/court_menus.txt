@@ -1,0 +1,184 @@
+# Menus raccourcis pour tenir dans leur cadre (largeur mesurée avec la police du jeu)
+# --- surnoms (~15 caractères)
+f7fcd24a33d4b7ef01ec5046|Majordome 2.0
+448572c8b53f761c34f55d2e|Majordome top
+65adb6df9d7b3433ae285204|Majordome chic
+24d20e3c73ebb6121cb5de57|Éternel valet
+ae7cbeac3c1e181c26c48fed|Valet suprême
+dd110895d4830b29ed96300b|Valet parfait
+ad1b6aadfca5cc7e1b617d1a|Valet de luxe
+fc26e2e34845439aca0ab9ed|Sœur Neige
+aef42fdbc24ccc186ef112b6|Frère Orochi
+577b61cd73eaaf98d69979f6|Renard neigeux
+ceba1774ff004c500b47ea43|Frère Bouilloire
+6284a4639c215851994071b2|Robonyan 2.0
+ea588fce166483c2725b2c12|Roi gratouille
+cef91ef8acaa32cacb311935|Frère Araignée
+aacf5157157232bf9f68fa90|Frère Crapaud
+2325706c8702d1890a28692b|Valet génial
+765878c4ee380605df1a3baf|Majordome doué
+3e0980782cae31783ac4c8d8|Valet douillet
+a38b5c48348ce1b0fb3ac5f0|Valet canon
+2b017fc347a77802f498332f|Valet efficace
+b2970fe038fb7c22b8aa6a22|Valet d'élite
+92c0fc7010cd9d573613e2c1|Majordome neuf
+e4f1ae811fe4e19a2a12f61d|Valet original
+554d85f005cf5d6c0f042bb7|S. Meshiyama
+96dd5cb88389bf3921f951a3|H. Marutake
+4b6da01b94c7829977eb1b73|Chaperon bleu
+9b796592b412e711b0d9930e|Princesse neige
+800cde15ab039d55733dca99|Princesse noire
+6f3bc27f892e8b376fc130d0|Tonton Nama
+a3f238557574eb7a4f230ec8|Vent-Feu-Mont
+bd9bd40f9409fc4a34e421f7|Étoile brillante
+b74b895f376ae83f5ed73f71|Sommelier rêve
+940fb9800a1812e10886dcec|Renard lointain
+e7ad3aebb2a4366b2d62bde6|Messager noir
+56a3dd76bb2eedf5bd050db0|Tas de sable
+ef788ba485dfb526aef50a7d|Noriô le vilain
+945cc34b71c735478124e90d|Frère Rouge
+f20d0ebfccaf4e9c969419ae|Mme Marais
+01907dab066f3914a5ed4a34|Serviette moite
+857499834504adbfdc7f8ec0|Roi des cornes
+10061170bc447b4e411f6bc3|Cerisier en fleur
+9f43f72477a63a88efa0b29e|Sire cerisier
+15e5e4edd92e673b1d1cbc8f|Kappa des pics
+3044b48ae34592cd3d85bb77|Prince berges
+b10e913072298d3879238791|Moine sombre
+542b040539944b3ec7952d52|Homme brûlé
+11543f22a71db343bceb6765|Princesse fumée
+fa5c052d55849bc2f5c33466|Sœur Fumée
+e2c5466421210736bc327131|T. Tsukikage
+699241473fcdc90fad4d4c09|Sœur Tama
+a29860da0a52efaf345f7662|Prince rose
+bac6d84ffaa972c3c1e25328|Haricot errant
+# --- noms des personnages (~22 caractères)
+67f16e01cff1d84dcb6b6c2c|Sœur de Daniel
+d68448dda770cfb3f9495141|Horloger Chôshi
+1216a49f04cd150a6a532cb7|Bonze du temple
+63622f85e55830bd6231d733|Vieux des bains
+b24d9f5b0824b2a1224adfb7|Patron du resto d'udon
+40bf5283a771d3007f074100|Serveur du resto
+fd2f782f64f18068e4195242|Employé de pharmacie
+0d0fa73d6fe63cd8da4c1d30|Patron du resto ramen
+1bf2c19ccc9dc315be75538e|Patronne du bar
+2021c09e9dbbfabc38b6ce6c|Gérant suppléant
+af7bd3aaa8daac18c38c10cf|Boutique des âmes
+0dfd71ccea049b9d03b28389|Commentateur
+8511392a94236d700d2b6681|Loubarbare cantinier
+9df5d43e784d7527cd2530a3|Garçon amoureux
+360acc1c3aa1ae572d901461|Fille embarrassée
+1eb75eda5bfa5a825312a2ef|Garçon du club de base
+d84bc234ae957dbab4591a91|Fille qui aime les bêtes
+835248671a993dfd56499303|Homme à rumeurs
+f2fc566b34e193c3a17ab247|Homme anti-shiruko
+846c17732cb44546a48f0e57|Fils du vendeur de vélos
+# --- répliques communes
+0ca3e86552a00f4645b33c4c|... Vous êtes une forme de vie d'ici, n'est-ce pas ?\nBienvenue au [CR2]« Salon Yo-ourt »[C].
+b9f172c17a4720790fd341d7|Et nous avons une requête :\nnous voulons du [CG2]Yo-ourt[C] de cette planète.
+20eccfe18db3bf53c339336b|Une étrange énergie Yo-kai émane de la porte...\nOuvrir la porte et continuer ?<SEL0001/0/1>
+101d477c333983b63d2d06cd|Princesse... derrière, tout peut arriver...\nAjoutez [CG2]Sodartha[C] à l'[CR2]équipe de combat[C].
+dbf5b160c3041a3c934297e5|Derrière cette porte, tout peut arriver.\nAjoute [CG2]Sodartha[C] à l'[CR2]équipe de combat[C].
+632cdfca04e9592b1579f7e3|[CG2]Sodartha[C] semble t'accompagner.\nOuvrir la porte et continuer ?<SEL0001/0/1>
+aef7981903f68752e7a0bd06|Cette porte semble mener au monde d'origine.\nRetourner au pavillon de l'épée ?<SEL0001/0/1>
+ffb778d15930172f56000954|Cette porte semble mener d'où tu viens.\nOuvrir la porte et revenir ?<SEL0001/0/1>
+35c2b71c851ca71a067ae065|Une énergie Yo-kai effroyable émane de la porte...\nOuvrir la porte et continuer ?<SEL0001/0/1>
+# --- Encyclo-kai (5 lignes ~32 car.)
+267a7784c22f4d2398efb265|Dieu guerrier qui donne sa force au porteur de la « Hache abîmale ». Doyen des dieux guerriers, il juge sévèrement qui veut les épées sacrées.
+d77a0572dce85c6d3a7910dc|Dieu guerrier fougueux de la « Lame flamboyante ». Seul gardien dont l'épée est tombée aux mains des oni, il veillait sur le combat.
+be8f8ce01c345373f92e9027|Dieu guerrier rapide qui protège la « Lame raphia ». Le plus jeune, un peu bagarreur, souvent grondé par Genbu.
+989769cce0d5eae91ee8538d|Bête mythique sauvage qui garde la Lame raphia dans la forêt des épées. Elle fonce avec instinct et un corps robuste.
+87be418ae0ea552cb7faee5d|Porteuse de la Yo-kai Watch Ancestrale. Elle aide toujours qui est en difficulté. Joyeuse et attentionnée, la grande sœur du groupe.
+b82fa111a808382208f3038a|Porteur de la Yo-kai Watch Anima. Né chez les Arihoshi, famille de magiciens, il connaît bien les Yo-kai. Toujours joyeux, il met l'ambiance.
+ecd0738f3117d0917693663d|La grand-mère de <NAME_AKINORI_8>, chef des Arihoshi et magicienne douée. Elle a fabriqué le Détecteur Yo-kai et aide les détectives.
+b592718be74af4666c1d349c|Prof principal de la 2e B au collège n° 2, prof de sport adoré. Le faux visage de Yoros, qui cherche la « princesse ».
+18d0cc4b83cf343ed23e0620|Forme humaine de Sodartha, qui cherche la « princesse ». Il cache un pouvoir terrible et s'amuse de Yoros en prof.
+5e4800ac1678006c337263c8|Majordome du manoir de Daniel. Un mystère complet : même Daniel ignore depuis quand il est là. Il ressemble à quelqu'un...
+4ff675fb13ddfbb86ab69c3a|La mère de <NAME_SHIN_8888>. Son âme volée par Scolo-pendre a été récupérée. Elle vend des gâteaux fourrés à Granval.
+8d03d7828f84f5989ca9c62c|Camarade de Nolan, déléguée et élève modèle. Elle trouve le mannequin anatomique mignon : drôle de caractère.
+d7592f9d81ac3d27b35ec1d3|Vendeuse de gâteaux à Granval du Passé, en fait Scolo-pendre, la voleuse d'âmes. Son âme prise par Lux, elle fut sauvée.
+# --- aide (2 lignes)
+bea69a5f778b36719d040f5f|L'étourdissement vient vite avec un [CR2]élément faible[C],\net toujours si ses [CR2]PV tombent à zéro[C] !
+f9e056384b82b832f746f8a2|De la Porte des Blasters des Enfers, on part en mission\nd'un monde à l'autre : les [CR2]Blasters Baladeurs[C] !!
+86dce48fb7bf7f1e3e4256f3|Tu [CR2]ne peux pas partir avec les Watcheurs[C] humains !\nIls auront un « autre rôle » en mission !
+72326b11c2f516f70f531ea5|En attendant, [CR2]pas de présentation de Yo-kai ni\nd'équipement via l'appli des âmes[C] ! Patience !
+8ab06a4076ce51eaa56e781e|Choisis [CR2]jusqu'à 4 Yo-kai[C] pour la mission, bono.\nMais [CR2]pas de Watcheurs dans l'équipe[C], bono !
+0fbd30b14adf83ca5ed5e387|Pour monter ton [CR2]niveau Blasters[C] et faire progresser\ntes Yo-kai, le [CG2]coach Vito[C] les entraîne !
+1f01c6c6c6169032f1568e50|Choisis un Yo-kai et <CMD_ENTER> : les Orboss lui font\n[CR2]gagner de l'expérience[C] et monter de niveau !!
+f4e17181497737a8e00f59b6|Ma discrète [CR2]« Boutique de Marcognito »[C], tenue par\n[CG2]Marcognito[C], s'est installée dans cette base...
+ee3bd2bd7a99c926e9ef8521|En recrutant des joueurs éloignés, les [CR2]conditions\nde recrutement[C] limitent aux amis ou à un rang.
+8c6f0d8196595979b8090e29|Les Yo-kai des Enfers vaincus laissent des [CR2]Orboss[C] !\nIls servent partout, ramasse-les !
+6d82c251e7088d3ef8837231|En mission, grâce à l'association des Blasters,\nhumains et Yo-kai inoffensifs ont disparu !
+36b61ab799556cdb071fa52b|En mission, grâce à l'association des Blasters,\nseuls nous et les ennemis devraient rester, mais...
+888a6c18efae8950de2648c8|C'est la [CR2]« possession »[C] des Blasters !! Un humain\nou Yo-kai spécial ? Possède-le avec <CMD_GHOST_NPC> !
+658526c669e23d7b8c510a8b|Mais la possession [CR2]finit au bout d'un moment[C] !\nSurveille la [CR2]jauge du visage[C], en bas à gauche !
+2dc460672f6a0344d9eb2b55|Même les Watcheurs, absents des missions,\nprêtent leur force par la « possession » !
+83324a7a15c56c6c5e7eb8d1|Avec les Watcheurs, tu en vaux cent ! Un humain ou\nYo-kai spécial ? Possède-le sans hésiter !
+d2ec72c594d6d9f7fe96941b|Tant qu'il n'est pas monté au ciel, on peut le sauver !!\nApproche et [CR2]ranime-le[C] avec <CMD_HELP> !
+5c4ad5a3745250cd83fcbcfb|Si tous tombent ou montent au ciel, [CR2]échec[C] !\nRanimez-vous et [CR2]réussissez ensemble[C] !!
+a291e1a439d0f9ab6fc23977|En Chien baladeur, sans combattre, tu peux te balader\nen ville et ramasser [CR2]des Orboss, par exemple[C].
+a57111d202959e8208a19bc0|En Normal et Super, il y a une [CR2]limite de niveau[C] !\nUn niveau Blasters trop haut est ramené à ce seuil !
+a442fff2fb2127338fcc5aed|Et si vous battez aussi le mode Super, les missions\ndu [CR2]« mode Ultra »[C], les pires, seront débloquées !
+20c42dc6f1baae11d24dbae4|Il faut un [CG2]« Orbe Ultra B »[C] pour les défier...\nUn vrai duel au sommet, sans aucune limite !!
+df31a3d1413e44c32b69a089|Les [CR2]matériaux des boss[C] renforcent énormément\nles armes efficaces contre certaines tribus !
+18008f53e0cfd36c157015ff|Monter son niveau Blasters, c'est bien, mais battre\ndes Big Boss pour forger des armes aussi !
+# --- objectifs de chapitre (~38 car.)
+ec547d45291bc558ff1eefce|Lance l'enquête via l'appli Quêtes !
+6495dbb66ee70ef51a0fd352|Va au pavillon de l'épée par la porte !
+a8092c419004ffb88dc9cc25|Monte en haut du pavillon de l'épée !
+75175413c4ebe74ed233ede5|Conseil de guerre au manoir Bouchka !
+ee832724d90c9a221e85deeb|Retourne dans le futur par la Porte !
+b637be1bf74f2b8c54190758|Va au monde des Yo-kai par la Porte !
+642abb599a4cfbef85c59a5f|Va là où se cache Scolo-pendre !
+28c61de073d6ddc07b163031|Montre le parchemin à Mamie !
+d301686262abcc60b37d4cd1|Va à la forêt Raphiakko par la porte !
+115a1302c5dcb972c8ef80f9|Sors du manoir et cherche Antony
+c8050442e43d5b361aaf7145|Aux qualifications du tournoi d'Enma !
+05cf0b830f0bb9ba628769a9|Passe les 5 épreuves de purification !
+cfd0b975de5e01be5a3ac45b|Parle à tous avant la bataille finale !
+f77fc0ee8b4dff50f7069953|Monte en haut du palais d'Enma futur !
+97be409f9486b0e08b4bf191|Trouve la source de la barrière !
+6b7a7438729db0f81982fd56|Retourne à la porte de la barrière !
+a72439c74145d3b661209e38|Bats les Milyos pour lever la barrière !
+fab043a2de510091d6e949c6|Va voir le monde des Yo-kai !
+8b8a7bfa103bfd02b464cb20|Trouve la porte du stade de sumo !
+e6859836e35b95c6e97de418|Deviens yokozuna aux Tournois Sumo !
+094f568a81d67a2f1d9691d3|Défie Bossumo aux Tournois Sumo !
+5074c8a952b9a1483c12b2eb|Va à l'école de Granval du Passé !
+# --- titres de quêtes (~28 car.)
+eb1563f5adbe2c8d5f943831|Piquant × fondant ! Duel !
+34641b649a4aa1191d799ab0|Terreur ! Un Monge~ surgit !
+ec4617176bffd7eb22fb28c0|Le miroir qui avale tout !
+b8d9dd20959b432ce1a84a1f|Le fan-club de Blizzaria !
+2dc911cc9f6bad070bb432ac|Un membre pour l'Agence ?!
+10a296f07c79803b3f37125a|Le Grand Prix H-1 !
+4c42b91d6ed960da7ebb8635|Un nouveau héros est né ?!
+c83a4f29e1c4dc664baaf658|Tourisme chez les Yo-kai
+5650073c3931e9cddb3b1c86|Traque ~ Insomnelle ~
+a987992e3807c2875d492c36|Traque ~ Sumochi ~
+7291e0d1ecd15080cf4c57dd|Traque ~ Blizzaria ~
+27a389150809a281f47bea66|Le défi de Wictotum
+9bfad4f7cc988aaa10857027|Combat pour le rang A !
+6b76b25b6d4333d18024d858|Traque du Yo-kai recherché !
+3296a7041abc4e2c71ddbade|Les super épreuves ♪
+1a033962b6df894b4e8658b9|Dieu déchaîné, cœur pur
+70450c34ae3a50f9eaa03c1b|L'éveil du Tuyau !
+fce70d68aec2fa231f98f4a1|Une apprentie sorcière
+127fc7f4579dcccb8a82054e|Vers le rang S !
+8265b3d10c080a12ffbea8a7|Sous les flammes noires
+4e519cde3bf454ab7e668bf8|Le secret de Wictotum
+839cdcb5fa7d485ba9e3b2b7|L'épreuve de Démoni et Onirick
+d796a0728c0567e1cb128f91|Sumo ~ Vers le stade ! ~
+2df0b13d7269bf286928998b|Sumo ~ Tournoi d'été ! ~
+0326d24bb5e1b1d2ba23848a|Sumo ~ Retour du yokozuna ~
+0999dd48dd9589b4afcd7338|Des Enfers, GO GO GO !
+a50a6bf04433a01eefa16b5d|Le Seigneur des limites
+3ecfb2cedc27be1382de6ebc|Cerisiers au crépuscule
+2b12fe890a9e4ab248cf1144|Le bouclier de la garde
+1310a97bb1a39832720b52c2|Coup de cœur ♥ en masse ?!
+0a99cef5c8ead29a3db2f92c|Gare à l'homme-marmite !
+ba44d33c8ab7102b08aef930|Le dieu de l'eau et les sushis
+a3a856d998d67acfee93ffee|L'homme-grenouille de l'étang
+ec7815243ed66277cc2b2bb0|La question du mannequin
+54f7ee999bd4072584a7a718|Glouglou, ça mijote
+276b274e41856d61d2d8343f|La lumière du sanctuaire Inari

@@ -12,7 +12,7 @@
   },
   {
     "source": "<NAME_KETA_8888>　デレデレしてるニャン…。",
-    "french": "<NAME_KETA_8888> est complètement sous le charme, miaou…",
+    "french": "<NAME_KETA_8888> est complètement sous le charme, miaou...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "フクロウの[件/けん]も　[無事/ぶじ]に[解決/かいけつ]したし…\nあのときの<NAME_FUMI_8888>ちゃん　[頼/たの]もしかったね。",
-    "french": "L'affaire Owl s'est bien terminée…\n<NAME_FUMI_8888> a vraiment assuré, ce jour-là.",
+    "french": "L'affaire Owl s'est bien terminée...\n<NAME_FUMI_8888> a vraiment assuré, ce jour-là.",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "でも[惜/お]しいよなぁ～！\nあの[子/こ]　[夏休/なつやす]みの[旅行/りょこう]とかで　[来/こ]れないんだろ？",
-    "french": "Mais c'est dommage !\nElle ne peut pas venir à cause d'un voyage pendant les vacances, c'est ça ?",
+    "french": "Mais c'est dommage ! Elle ne peut pas venir à cause\nd'un voyage pendant les vacances, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "いっしょに　[探偵団/たんていだん]やりたかったなぁ～…。",
-    "french": "J'aurais aimé qu'elle rejoigne les détectives…",
+    "french": "J'aurais aimé qu'elle rejoigne les détectives...",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "え…　え？",
-    "french": "Hein… Quoi ?",
+    "french": "Hein... Quoi ?",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "えっ！　ええっ　え！　ど…　どうしてここに！？\nりょ…　[旅行/りょこう]はどうしたの！？",
-    "french": "Hein ?! Mais… Qu'est-ce que tu fais ici ?!\nEt… Et ton voyage ?!",
+    "french": "Hein ?! Mais... Qu'est-ce que tu fais ici ?!\nEt... Et ton voyage ?!",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[妖怪/ようかい]ウォッチの[使/つか]い[手/て]として\nわたしにも　[手伝/てつだ]えることがあると[思/おも]うから…！",
-    "french": "Maintenant que je porte une Yo-kai Watch,\nje suis sûre que je peux vous aider… !",
+    "french": "Maintenant que je porte une Yo-kai Watch,\nje suis sûre que je peux vous aider... !",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "んん？？　つまりこれって…\n[私/わたし]は　[自分/じぶん]のお[父/とう]さんとお[母/かあ]さんと……？",
-    "french": "Hmm ? Alors ça veut dire…\nQue je vais faire équipe avec mon père et ma mère… ?",
+    "french": "Hmm ? Alors ça veut dire...\nQue je vais faire équipe avec mon père et ma mère... ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "あぶない！　また[透明/とうめい]になっちゃう…！",
-    "french": "Attention ! Je vais encore devenir transparente… !",
+    "french": "Attention ! Je vais encore devenir transparente... !",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "またウォッチ[使/つか]いが　[妖怪探偵団/ようかいたんていだん]に\n[入/はい]ってくれるなんてな！　[心強/こころづよ]いぜ！！",
-    "french": "Une porteuse de Watch de plus chez les détectives Yo-kai !\nC'est du renfort de choix !",
+    "french": "Une porteuse de Watch de plus chez\nles détectives Yo-kai ! C'est du renfort de choix !",
     "review": "manual",
     "locations": [
       [
@@ -232,7 +232,7 @@
   },
   {
     "source": "やれやれですねぇ。",
-    "french": "Ah là là…",
+    "french": "Ah là là...",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "（お[父/とう]さんとお[母/かあ]さん　[仲良/なかい]いな～。\nちょっと　くすぐったい[気持/きも]ちだけど）",
-    "french": "(Papa et maman s'entendent si bien…\nÇa me fait tout drôle de les voir comme ça.)",
+    "french": "(Papa et maman s'entendent si bien...\nÇa me fait tout drôle de les voir comme ça.)",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "あっ　そういえば…。",
-    "french": "Ah, au fait…",
+    "french": "Ah, au fait...",
     "review": "manual",
     "locations": [
       [
@@ -281,7 +281,7 @@
   },
   {
     "source": "イナホちゃん　[ＵＳＡ/うさ]ピョンを[見/み]つけられたかな？\n[１人/ひとり]でさがすって[言/い]ってたけど…。",
-    "french": "Ariane a fini par retrouver Usapyon ?\nElle avait dit qu'elle le chercherait seule…",
+    "french": "Ariane a fini par retrouver Usapyon ?\nElle avait dit qu'elle le chercherait seule...",
     "review": "manual",
     "locations": [
       [
@@ -292,7 +292,7 @@
   },
   {
     "source": "ああっ！\nそういえば　あれから[見/み]てないや…！",
-    "french": "Ah !\nC'est vrai qu'on ne l'a pas revue depuis… !",
+    "french": "Ah !\nC'est vrai qu'on ne l'a pas revue depuis... !",
     "review": "manual",
     "locations": [
       [
@@ -314,7 +314,7 @@
   },
   {
     "source": "もうお[昼/ひる]ダニ～…！\nだれも[助/たす]けに[来/こ]ないなんて　ひどいダニ～！！",
-    "french": "Il est déjà midi… !\nPersonne vient me sauver, c'est vraiment pas gentil !",
+    "french": "Il est déjà midi... !\nPersonne vient me sauver, c'est vraiment pas gentil !",
     "review": "manual",
     "locations": [
       [
@@ -325,7 +325,7 @@
   },
   {
     "source": "イナホォ～……。",
-    "french": "Ariane…",
+    "french": "Ariane...",
     "review": "manual",
     "locations": [
       [
@@ -347,7 +347,7 @@
   },
   {
     "source": "イ…　イナホ！？",
-    "french": "A… Ariane ?!",
+    "french": "A... Ariane ?!",
     "review": "manual",
     "locations": [
       [
@@ -369,7 +369,7 @@
   },
   {
     "source": "いや～　ぜんぜん[見/み]つかんなくってさぁ…\nあははは。",
-    "french": "Eh oui… Je n'arrivais vraiment pas à te trouver…\nAh ah ah.",
+    "french": "Eh oui... Je n'arrivais vraiment pas à te trouver...\nAh ah ah.",
     "review": "manual",
     "locations": [
       [
@@ -391,7 +391,7 @@
   },
   {
     "source": "（ちょっとコンビニとか[寄/よ]ってたけど　だまっとこ…）",
-    "french": "(Je me suis aussi arrêtée à la supérette, mais mieux vaut ne rien dire…)",
+    "french": "(Je me suis aussi arrêtée à la supérette,\nmais mieux vaut ne rien dire...)",
     "review": "manual",
     "locations": [
       [
@@ -413,7 +413,7 @@
   },
   {
     "source": "でも…　でも…",
-    "french": "Mais… Mais…",
+    "french": "Mais... Mais...",
     "review": "manual",
     "locations": [
       [
@@ -457,7 +457,7 @@
   },
   {
     "source": "ニャ～…　まったく\n[世話/せわ]がやけるニャン！",
-    "french": "Miaou… Vraiment,\nils nous en donnent, du travail !",
+    "french": "Miaou... Vraiment,\nils nous en donnent, du travail !",
     "review": "manual",
     "locations": [
       [
@@ -490,7 +490,7 @@
   },
   {
     "source": "[未来/みらい]の[妖怪/ようかい]たちのトラブル…\n[一体/いったい]　[何/なに]が[起/お]きてるんだろ。",
-    "french": "Ces troubles causés par les Yo-kai du futur…\nQu'est-ce qui peut bien se passer ?",
+    "french": "Ces troubles causés par les Yo-kai du futur...\nQu'est-ce qui peut bien se passer ?",
     "review": "manual",
     "locations": [
       [
@@ -523,7 +523,7 @@
   },
   {
     "source": "ねえ　[本当/ほんとう]にイナホさんの\nニオイが[分/わ]かるの…？",
-    "french": "Dis, tu reconnais vraiment\nl'odeur d'Ariane… ?",
+    "french": "Dis, tu reconnais vraiment\nl'odeur d'Ariane... ?",
     "review": "manual",
     "locations": [
       [
@@ -567,7 +567,7 @@
   },
   {
     "source": "あっちって…　[中学校/ちゅうがっこう]？",
-    "french": "Par là… Au collège ?",
+    "french": "Par là... Au collège ?",
     "review": "manual",
     "locations": [
       [
@@ -578,7 +578,7 @@
   },
   {
     "source": "<NAME_KETA_8888>の\n[世界/せかい]に[戻/もど]らないと…。",
-    "french": "Il faut retourner\ndans le monde de <NAME_KETA_8888>…",
+    "french": "Il faut retourner\ndans le monde de <NAME_KETA_8888>...",
     "review": "manual",
     "locations": [
       [
@@ -600,7 +600,7 @@
   },
   {
     "source": "やっぱり　イナホさんと\n[ＵＳＡ/うさ]ピョンが[心配/しんぱい]だね…。",
-    "french": "Je m'inquiète quand même\npour Ariane et Usapyon…",
+    "french": "Je m'inquiète quand même\npour Ariane et Usapyon...",
     "review": "manual",
     "locations": [
       [
@@ -611,7 +611,7 @@
   },
   {
     "source": "うん…　でも[私/わたし]たちは\n[妖怪/ようかい]の[集会/しゅうかい]に[行/い]ってみましょ！",
-    "french": "Oui… Mais de notre côté,\nallons voir cette assemblée des Yo-kai !",
+    "french": "Oui... Mais de notre côté,\nallons voir cette assemblée des Yo-kai !",
     "review": "manual",
     "locations": [
       [
@@ -633,7 +633,7 @@
   },
   {
     "source": "あの[光/ひか]るワンちゃん…\nなんなんだろう？",
-    "french": "Ce petit chien lumineux…\nQu'est-ce que c'est ?",
+    "french": "Ce petit chien lumineux...\nQu'est-ce que c'est ?",
     "review": "manual",
     "locations": [
       [
@@ -666,7 +666,7 @@
   },
   {
     "source": "わたしに　[何/なに]ができるか\nまだ[分/わ]からないけれど…",
-    "french": "Je ne sais pas encore\nce que je peux faire…",
+    "french": "Je ne sais pas encore\nce que je peux faire...",
     "review": "manual",
     "locations": [
       [
@@ -677,7 +677,7 @@
   },
   {
     "source": "ジーたんがいっしょなら\n[大丈夫/だいじょうぶ]な[気/き]がする…！",
-    "french": "Mais avec Junyor,\nje me sens capable d'y arriver… !",
+    "french": "Mais avec Junyor,\nje me sens capable d'y arriver... !",
     "review": "manual",
     "locations": [
       [
@@ -699,7 +699,7 @@
   },
   {
     "source": "フフフ　[頼/たよ]られるのは\n[悪/わる]い[気/き]はしないねぇ。",
-    "french": "Hé hé… Ce n'est pas désagréable\nde se sentir indispensable.",
+    "french": "Hé hé... Ce n'est pas désagréable\nde se sentir indispensable.",
     "review": "manual",
     "locations": [
       [
@@ -710,7 +710,7 @@
   },
   {
     "source": "…[早/はや]く[行/い]くぞ。",
-    "french": "… Dépêchons-nous.",
+    "french": "... Dépêchons-nous.",
     "review": "manual",
     "locations": [
       [
@@ -721,7 +721,7 @@
   },
   {
     "source": "はじまっちゃった…！\nみんなと[一緒/いっしょ]に[戦/たたか]うんだよね！",
-    "french": "Ça commence… !\nOn va se battre tous ensemble, c'est ça ?",
+    "french": "Ça commence... !\nOn va se battre tous ensemble, c'est ça ?",
     "review": "manual",
     "locations": [
       [
@@ -754,7 +754,7 @@
   },
   {
     "source": "う…　うん！\nがんばってみるね！",
-    "french": "O… Oui !\nJe vais faire de mon mieux !",
+    "french": "O... Oui !\nJe vais faire de mon mieux !",
     "review": "manual",
     "locations": [
       [
@@ -776,7 +776,7 @@
   },
   {
     "source": "あのお[兄/にい]さん…\nフクロウっていうんだね。",
-    "french": "Ce jeune homme…\nIl s'appelle donc Owl.",
+    "french": "Ce jeune homme...\nIl s'appelle donc Owl.",
     "review": "manual",
     "locations": [
       [
@@ -787,7 +787,7 @@
   },
   {
     "source": "…フクロウさんのこと\nぜったいに[助/たす]けなきゃ…！",
-    "french": "… Il faut absolument\nque nous sauvions Owl… !",
+    "french": "... Il faut absolument\nque nous sauvions Owl... !",
     "review": "manual",
     "locations": [
       [

@@ -24,7 +24,8 @@ for name in sorted(os.listdir(D)):
             if rel in ent:
                 if not ent[rel][0]:
                     libres += 1
-                struct.pack_into('<II', b, ent[rel][1], VIDE, len(d))
+                for at in ent[rel][1]:
+                    struct.pack_into('<II', b, at, VIDE, len(d))
     tmp = zp + '.tmp'
     with zipfile.ZipFile(tmp, 'w', zipfile.ZIP_DEFLATED) as zout:
         for i, d in items:

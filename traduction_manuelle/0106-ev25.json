@@ -12,7 +12,7 @@
   },
   {
     "source": "ワイを[見/み]てビビる[顔/かお]が　おもろいからな！\n[普段/ふだん]は　ムリカベに[立/た]ってもらってるんや！",
-    "french": "Vos têtes quand vous avez peur de moi, c'est trop drôle !\nD'habitude, je laisse Nanpart monter la garde !",
+    "french": "Vos têtes quand vous avez peur de moi, c'est trop\ndrôle ! D'habitude, je laisse Nanpart monter la garde !",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "やった…！！",
-    "french": "Ouais… !!",
+    "french": "Ouais... !!",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "じ…　[地獄/じごく]はカンベンしてほしいなぁ…。",
-    "french": "L… les Enfers, je m'en passerais bien…",
+    "french": "L... les Enfers, je m'en passerais bien...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[鬼食/おにく]いみたいな[強/つよ]い[妖怪/ようかい]が\nたくさんいるのかな…？",
-    "french": "Il y a plein de Yo-kai puissants\ncomme Démophage… ?",
+    "french": "Il y a plein de Yo-kai puissants\ncomme Démophage... ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "[名前/なまえ]だけ[聞/き]くと[怖/こわ]いけど…\nちょっとだけ　ドキドキするかも…！",
-    "french": "Rien que le nom fait peur, mais…\nça me fait un peu frissonner d'excitation… !",
+    "french": "Rien que le nom fait peur, mais...\nça me fait un peu frissonner d'excitation... !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "おお！\nこの[先/さき]に[通/とお]れるようになったのか…！",
-    "french": "Oh !\nOn peut enfin passer… !",
+    "french": "Oh !\nOn peut enfin passer... !",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "ああ！　[最近/さいきん]…　[地獄/じごく]にいる[無法者妖怪/むほうものようかい]たちが\n[各地/かくち]で[事件/じけん]を[起/お]こしているってウワサでな。",
-    "french": "Oui ! Ces derniers temps… on raconte que des Yo-kai hors-la-loi des Enfers\nprovoquent des incidents un peu partout.",
+    "french": "Oui ! On raconte que des hors-la-loi des Enfers\nprovoquent des incidents un peu partout.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "パトロールしたいと[思/おも]ってたんだが…\n[入/はい]ろうとしても[止/と]められて　[困/こま]っていたんだ。",
-    "french": "Je voulais patrouiller…\nmais on m'arrêtait chaque fois que j'essayais d'entrer.",
+    "french": "Je voulais patrouiller...\nmais on m'arrêtait chaque fois que j'essayais d'entrer.",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "え！　それって\n[大変/たいへん]なことなんじゃないの…！？",
-    "french": "Hein ! Mais c'est grave,\nça… !?",
+    "french": "Hein ! Mais c'est grave,\nça... !?",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "ちょっ…！　フユニャン！？",
-    "french": "Hé… ! Hovernyan ?!",
+    "french": "Hé... ! Hovernyan ?!",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "なんか…　いつの[間/ま]にか\n[手伝/てつだ]うことになってる…？",
-    "french": "On dirait… qu'on va l'aider\nsans s'en rendre compte… ?",
+    "french": "On dirait... qu'on va l'aider\nsans s'en rendre compte... ?",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "えぇ～…。\nやっぱり　[行/い]かなきゃダメ～？",
-    "french": "Quoiii~…\nOn est vraiment obligés d'y aller~ ?",
+    "french": "Quoiii~...\nOn est vraiment obligés d'y aller~ ?",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "どの[妖怪/ようかい]の[話/はなし]にも『[地獄/じごく]の[釜/かま]』が[出/で]てきたけど…。\nそれって…　ここの[事/こと]だよね？",
-    "french": "Tous les Yo-kai ont parlé de la « marmite des Enfers »…\nC'est ici, non ?",
+    "french": "Tous les Yo-kai ont parlé de la « marmite\ndes Enfers »... C'est ici, non ?",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "[妖怪/ようかい]が[集/あつ]まってて…　[悪/わる]だくみをしてて…\nそれから…。",
-    "french": "Des Yo-kai se rassemblent… ils manigancent quelque chose…\net puis…",
+    "french": "Des Yo-kai se rassemblent...\nils manigancent quelque chose... et puis...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "「いろんな[世界/せかい]に[行/い]けるようになった」\nと[言/い]っていたらしいね…。",
-    "french": "Ils auraient dit : « On peut maintenant\naller dans plein de mondes »…",
+    "french": "Ils auraient dit : « On peut maintenant\naller dans plein de mondes »...",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "ふつうに[考/かんが]えたら　[世界/せかい]のトビラが\n[悪用/あくよう]されてる　ってことになるけど…。",
-    "french": "Logiquement, ça voudrait dire\nqu'on se sert de la Porte des mondes pour faire le mal…",
+    "french": "Logiquement, ça voudrait dire qu'on se sert\nde la Porte des mondes pour faire le mal...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "い　[今/いま]の[見/み]た！？",
-    "french": "V… vous avez vu ça ?!",
+    "french": "V... vous avez vu ça ?!",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "そして　それに[気/き]づいた[無法者妖怪/むほうものようかい]たちが\n[悪/わる]さをしようと[企/たくら]んでるってことか…。",
-    "french": "Et les Yo-kai hors-la-loi qui s'en sont aperçus\ncomplotent pour faire des mauvais coups…",
+    "french": "Et les Yo-kai hors-la-loi qui s'en sont aperçus\ncomplotent pour faire des mauvais coups...",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "そんな…！　このままじゃ\nみんなの[世界/せかい]が　[大変/たいへん]なことになっちゃう！",
-    "french": "Non… ! À ce rythme,\nles mondes de tout le monde vont être en danger !",
+    "french": "Non... ! À ce rythme,\nles mondes de tout le monde vont être en danger !",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "も　もも　もちろんだよ！\n<NAME_FUMI_8888>ちゃん！！",
-    "french": "B… b… bien sûr !\n<NAME_FUMI_8888> !!",
+    "french": "B... b... bien sûr !\n<NAME_FUMI_8888> !!",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "[山/やま]を[一飲/ひとの]みしたり　[街/まち]を[地面/じめん]ごとひっくり[返/かえ]したり…！\nそんなやつがいたら　どうするんですかー！！",
-    "french": "Ils avalent des montagnes d'une bouchée, retournent des villes avec le sol… !\nEt s'il y en avait un comme ça, hein ?!",
+    "french": "Ils avalent des montagnes, retournent des villes... !\nEt s'il y en avait un comme ça, hein ?!",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "そこまで　すごかったら\nちょっと[会/あ]ってみたいかな…。",
-    "french": "S'ils sont aussi incroyables,\nj'aimerais bien en rencontrer un…",
+    "french": "S'ils sont aussi incroyables,\nj'aimerais bien en rencontrer un...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "こ　こんなときだからこそ\n[妖怪探偵団/ようかいたんていだん]の　[出番/でばん]でしょ！？",
-    "french": "C… c'est justement dans ces moments-là\nque les détectives Yo-kai entrent en scène, non ?!",
+    "french": "C... c'est justement dans ces moments-là\nque les détectives Yo-kai entrent en scène, non ?!",
     "review": "manual",
     "locations": [
       [
@@ -507,7 +507,7 @@
   },
   {
     "source": "<NAME_FUMI_8888>ちゃんの[前/まえ]だからって\nカッコつけすぎニャン…。",
-    "french": "Tu frimes trop parce que\n<NAME_FUMI_8888> est là, nyan…",
+    "french": "Tu frimes trop parce que\n<NAME_FUMI_8888> est là, nyan...",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "でも　いろんな[世界/せかい]に[飛/と]んでった[無法者妖怪/むほうものようかい]を\nどうやって　オレっちたちで　さがすニャン？",
-    "french": "Mais comment on va trouver, nous,\nles Yo-kai hors-la-loi partis dans tous ces mondes, nyan ?",
+    "french": "Mais comment on va trouver, nous, les Yo-kai\nhors-la-loi partis dans tous ces mondes, nyan ?",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "[地獄/じごく]の[妖怪/ようかい]たちを　[探/さが]し[出/だ]して[撃退/げきたい]する…。\nなかなか　[困難/こんなん]なミッションだね。",
-    "french": "Trouver les Yo-kai des Enfers et les repousser…\nC'est une mission difficile.",
+    "french": "Trouver les Yo-kai des Enfers et les repousser...\nC'est une mission difficile.",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "[鬼時間/おにじかん]に[現/あらわ]れる　[巨大/きょだい]な[悪/あく]を[倒/たお]すため\n[日夜/にちや]　[人々/ひとびと]のために[戦/たたか]った[正義/せいぎ]の[組織/そしき]…。",
-    "french": "L'organisation de justice qui se battait jour et nuit pour les gens,\npour vaincre les grands maux apparus pendant l'Heure des Onis…",
+    "french": "L'organisation qui combattait jour et nuit\nles grands maux de l'Heure des Oni...",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "バスターズ…？\nそんな　すごい[組織/そしき]があるの？",
-    "french": "Les Blasters… ?\nIl existe une organisation aussi incroyable ?",
+    "french": "Les Blasters... ?\nIl existe une organisation aussi incroyable ?",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "たしかに　バスターズ[協会/きょうかい]に[頼/たの]めば\n[無法者妖怪/むほうものようかい]の[情報/じょうほう]が　[集/あつ]まるかもしれないな…。",
-    "french": "C'est vrai, si on demande à l'association des Blasters,\non pourrait réunir des infos sur les Yo-kai hors-la-loi…",
+    "french": "C'est vrai, si on demande à l'association des Blasters,\non pourrait réunir des infos sur les Yo-kai hors-la-loi...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "お[前/まえ]たちの[世界/せかい]のバスターズ[協会/きょうかい]に\n[力/ちから]を[借/か]りることができれば…！",
-    "french": "Si on peut obtenir l'aide de l'association des Blasters\nde votre monde… !",
+    "french": "Si on peut obtenir l'aide de l'association des Blasters\nde votre monde... !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "では　ここは[協会本部/きょうかいほんぶ]にも[顔/かお]が[利/き]く　[優秀/ゆうしゅう]な[私/わたくし]が\nブリー[隊長/たいちょう]に[連絡/れんらく]を[取/と]ってみましょう！",
-    "french": "Alors, moi, l'excellent Whisper, qui ai mes entrées au siège de l'association,\nje vais contacter le Coach Antonic !",
+    "french": "Alors moi, l'excellent Whisper, introduit à l'association,\nje vais contacter le Coach Antonic !",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "[優秀/ゆうしゅう]って…。\nまた[自分/じぶん]で[言/い]ってるし…。",
-    "french": "Excellent…\nIl se le dit encore tout seul…",
+    "french": "Excellent...\nIl se le dit encore tout seul...",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "[今/いま]から[CR2][団々坂/だんだんざか][C]で　２４[時間耐久訓練/じかんたいきゅうくんれん]をはじめるから\nお[前/まえ]らも[来/こ]い　ビクトリア～ン……ですって。",
-    "french": "« Je commence un entraînement d'endurance de 24 heures au [CR2]Coteau Fleuri[C],\nvenez aussi, victoriaaan… » qu'il dit.",
+    "french": "« Entraînement d'endurance de 24 h au [CR2]Coteau Fleuri[C],\nvenez aussi, victoriaaan... » qu'il dit.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "ですって…　じゃないニャン！\nなにトチ[狂/くる]ったこと[言/い]ってるニャン！？",
-    "french": "« Qu'il dit »… n'importe quoi, nyan !\nQu'est-ce qu'il raconte comme folie, nyan ?!",
+    "french": "« Qu'il dit »... n'importe quoi, nyan !\nQu'est-ce qu'il raconte comme folie, nyan ?!",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "あ　[今度/こんど]は[受付/うけつけ]の\nふぶきちゃんからですね　え～っと…",
-    "french": "Ah, cette fois, c'est Blizzie\nde l'accueil, voyons…",
+    "french": "Ah, cette fois, c'est Blizzie\nde l'accueil, voyons...",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "じゃあ　４０[秒以内/びょういない]に\nこひなた[駅前/えきまえ]に[集合/しゅうごう]ね　はーと…。",
-    "french": "« Alors, rendez-vous à la Station du soleil\ndans les 40 secondes, cœur… »",
+    "french": "« Alors, rendez-vous à la Station du soleil\ndans les 40 secondes, cœur... »",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "え～っと　[団々坂/だんだんざか]は<NAME_KETA_8888>くんの[世界/せかい]の\n[CR2]さくらニュータウンから[行/い]ける[C]んですが　その～…",
-    "french": "Euh~, le Coteau Fleuri, dans le monde de <NAME_KETA_8888>,\n[CR2]on peut y aller depuis les Hauts de Granval[C], mais euh~…",
+    "french": "Euh~, le Coteau Fleuri, dans le monde de <NAME_KETA_8888>, [CR2]on\npeut y aller depuis les Hauts de Granval[C], mais euh~...",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "[説明/せつめい]はあとでいいニャン！　もう　やけくそニャン！\nこうなったら[CR2][団々坂/だんだんさか][C]に　レッツ[ＧＯ/ゴー]ニャン！",
-    "french": "Les explications, ce sera plus tard, nyan ! Tant pis, nyan !\nPuisque c'est comme ça, direction le [CR2]Coteau Fleuri[C], let's go, nyan !",
+    "french": "Les explications, plus tard, nyan ! Tant pis, nyan !\nDirection le [CR2]Coteau Fleuri[C], let's go, nyan !",
     "review": "manual",
     "locations": [
       [
@@ -793,7 +793,7 @@
   },
   {
     "source": "だ　だいじょうぶかな…？",
-    "french": "Ç… ça va aller… ?",
+    "french": "Ç... ça va aller... ?",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "あ　あはは…。",
-    "french": "Ha… haha…",
+    "french": "Ha... haha...",
     "review": "manual",
     "locations": [
       [

@@ -12,7 +12,7 @@
   },
   {
     "source": "スイーツ[好/す]きとして　いろいろ[食/た]べ[歩/ある]いたけれど\n[結局/けっきょく]　コンビニで[売/う]ってるアイスに[落/お]ち[着/つ]くのよね…。",
-    "french": "En tant que fan de desserts, j'ai tout goûté,\nmais au final, je reviens toujours aux glaces de la supérette…",
+    "french": "En fan de desserts, j'ai tout goûté,\nmais je reviens toujours aux glaces de la supérette...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "[新元町商店街/しんもとまちしょうてんがい]は「スイーツ[好/す]きの[聖地/せいち]」さ。\n…[僕/ぼく]らが[勝手/かって]に　そう[呼/よ]んでいるだけだけどね。",
-    "french": "Le Quartier d'Excellence, c'est « la terre sainte des fans de desserts ».\n… Enfin, c'est nous qui l'appelons comme ça.",
+    "french": "Le Quartier d'Excellence, « terre sainte\ndes desserts ». ... Enfin, c'est nous qui l'appelons ainsi.",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "[夏休/なつやす]み[中/ちゅう]も[塾/じゅく]に[行/い]くって　[大変/たいへん]だよなぁ…。\nでもがんばって　[周/まわ]りと[差/さ]をつけないとな！",
-    "french": "Aller aux cours du soir même en vacances, c'est dur…\nMais il faut s'accrocher pour se démarquer !",
+    "french": "Aller aux cours du soir même en vacances, c'est dur...\nMais il faut s'accrocher pour se démarquer !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "[勉強/べんきょう]につかれたら　やっぱり[甘/あま]いものよね。\n[商店街/しょうてんがい]は　ゆうわくが[多/おお]くて[迷/まよ]っちゃう。",
-    "french": "Quand on est fatigué de réviser, rien ne vaut le sucré.\nLe quartier commerçant regorge de tentations, je ne sais pas quoi choisir.",
+    "french": "Fatigué de réviser ? Rien ne vaut le sucré.\nLe quartier regorge de tentations, que choisir ?",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[受験勉強/じゅけんべんきょう]もだいじだけど\nずっとこうして　おしゃべりしていたいよ～…。",
-    "french": "Les révisions pour l'examen, c'est important,\nmais je voudrais papoter comme ça pour toujours…",
+    "french": "Les révisions pour l'examen, c'est important,\nmais je voudrais papoter comme ça pour toujours...",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[夜/よる]の[商店街/しょうてんがい]も　おもむきがあるけれど…\nそろそろ　おうちに[帰/かえ]った[方/ほう]がいいんじゃないか？",
-    "french": "Le quartier commerçant la nuit a du charme…\nmais tu ferais mieux de rentrer chez toi, non ?",
+    "french": "Le quartier commerçant la nuit a du charme...\nmais tu ferais mieux de rentrer chez toi, non ?",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "ここのドーナツ　ほんとヤミツキになっちゃうよ。\n[毎日/まいにち]　[食/た]べちゃうから　[体重/たいじゅう]が[心配/しんぱい]だな…。",
-    "french": "Les donuts d'ici, on devient vite accro.\nJ'en mange tous les jours, mon poids m'inquiète…",
+    "french": "Les donuts d'ici, on devient vite accro.\nJ'en mange tous les jours, mon poids m'inquiète...",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "クレーンゲームって　うまく[取/と]れたら\nお[店/みせ]で[買/か]うより　[安/やす]くつくよなぁ…？",
-    "french": "Les jeux de grue, si on réussit à attraper le lot,\nça revient moins cher qu'en magasin, non… ?",
+    "french": "Les jeux de grue, si on réussit à attraper le lot,\nça revient moins cher qu'en magasin, non... ?",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "この[店/みせ]の[CG2]エンジェルリング[C]に[夢中/むちゅう]なんだ。\nおかげで　[体重/たいじゅう]が[増/ふ]えちゃったよ…。",
-    "french": "Je suis fou des [CG2]Anges beignets[C] de cette boutique.\nDu coup, j'ai pris du poids…",
+    "french": "Je suis fou des [CG2]Anges beignets[C] de cette boutique.\nDu coup, j'ai pris du poids...",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "[昼間/ひるま]はちびっこ[達/たち]が　クレーンゲームを[遊/あそ]ぶからね。\n[大人/おとな]はこうして　[夜/よる]にチャレンジするのさ。",
-    "french": "La journée, ce sont les petits qui jouent aux jeux de grue.\nLes adultes, eux, tentent leur chance la nuit.",
+    "french": "La journée, ce sont les petits qui jouent aux jeux\nde grue. Les adultes, eux, tentent leur chance la nuit.",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[新作/しんさく]シューティングゲーム　やっとクリアできたよ。\n[学校/がっこう]がはじまったら　みんなに[自慢/じまん]するんだ。",
-    "french": "J'ai enfin fini le nouveau jeu de tir.\nÀ la rentrée, je vais m'en vanter devant tout le monde.",
+    "french": "J'ai enfin fini le nouveau jeu de tir. À la rentrée,\nje vais m'en vanter devant tout le monde.",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "なかなかゲームで　ハイスコアが[出/で]ないんだよな…\nいっつもギリギリのクリアになっちまう。",
-    "french": "J'arrive pas à faire un record au jeu…\nJe finis toujours de justesse.",
+    "french": "J'arrive pas à faire un record au jeu...\nJe finis toujours de justesse.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "どれにするか　お[店/みせ]の[中/なか]で[決/き]めたいわ。\nほら　[外/そと]は[暑/あつ]いし…。",
-    "french": "Je veux choisir à l'intérieur de la boutique.\nTu vois, il fait chaud dehors…",
+    "french": "Je veux choisir à l'intérieur de la boutique.\nTu vois, il fait chaud dehors...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "いや～　[取/と]れる[気/き]しないわ～\nでも　あのぬいぐるみが[欲/ほ]しいんだよね～。",
-    "french": "Pff, je sens que je ne vais jamais l'attraper…\nMais je veux trop cette peluche.",
+    "french": "Pff, je sens que je ne vais jamais l'attraper...\nMais je veux trop cette peluche.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "あのすみっこを[狙/ねら]えば　[絶対/ぜったい]に[取/と]れる！\n[僕/ぼく]の[計算/けいさん]が　[正/ただ]しければね…！",
-    "french": "Si je vise ce coin-là, je l'aurai à coup sûr !\nSi mes calculs sont justes… !",
+    "french": "Si je vise ce coin-là, je l'aurai à coup sûr !\nSi mes calculs sont justes... !",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "ボーリングで　[思/おも]いっきりボールを[投/な]げるか\nカラオケで　[思/おも]いっきり[声/こえ]を[出/だ]すか…　[迷/まよ]うな。",
-    "french": "Lancer la boule à fond au bowling\nou chanter à fond au karaoké… J'hésite.",
+    "french": "Lancer la boule à fond au bowling\nou chanter à fond au karaoké... J'hésite.",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[昼/ひる]はボーリングで　[夜/よる]はカラオケ。\n[涼/すず]しい[室内/しつない]で[遊/あそ]びまくる…　[我/われ]ながら[最高/さいこう]のプランだ。",
-    "french": "Bowling le jour, karaoké le soir.\nS'amuser à fond au frais… quel plan génial.",
+    "french": "Bowling le jour, karaoké le soir.\nS'amuser à fond au frais... quel plan génial.",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[商店街/しょうてんがい]は　いつ[来/き]てもピカピカしてていいわねぇ。\nおばあちゃん　[気分/きぶん]があがっちゃうわ。",
-    "french": "Le quartier commerçant brille toujours, c'est agréable.\nMamie se sent toute guillerette.",
+    "french": "Le quartier commerçant brille toujours,\nc'est agréable. Mamie se sent toute guillerette.",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "そこのヨロズマートで[売/う]ってる　[CG2]バーガーおにぎり[C]…\n[寝/ね]る[前/まえ]にも　つい[食/た]べちゃうのよね…。",
-    "french": "Les [CG2]onigiri burger[C] de Tout pour Tous, juste là…\nj'en mange même avant de dormir…",
+    "french": "Les [CG2]onigiri burger[C] de Tout pour Tous, juste là...\nj'en mange même avant de dormir...",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "オレ…　[決/き]めた！！\n[姫乃/ひめの]アヤメちゃんを　[応援/おうえん]する！",
-    "french": "J'ai… décidé !!\nJe soutiens Iris Hime !",
+    "french": "J'ai... décidé !!\nJe soutiens Iris Hime !",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[商店街/しょうてんがい]に　[買/か]い[物/もの]に[来/き]ただけだったんだけど…\nプリ★コンってやつが　[気/き]になっちゃってさ～。",
-    "french": "Je venais juste faire des courses dans le quartier…\nmais ce Pri★Con m'intrigue.",
+    "french": "Je venais juste faire des courses dans le quartier...\nmais ce Pri★Con m'intrigue.",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "[自己/じこ]アピールで　いいこと[言/い]ってくれてたしさ\n[優勝/ゆうしょう]して　よろこんでくれるといいな…！",
-    "french": "Elle a dit de belles choses pour se présenter,\nj'espère qu'elle gagnera et qu'elle sera contente… !",
+    "french": "Elle a dit de belles choses pour se présenter,\nj'espère qu'elle gagnera et qu'elle sera contente... !",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "[先輩/せんぱい]が[参加/さんか]してたなんて　おどろきましたね…！\nもちろん　ボクは[先輩/せんぱい]に[投票/とうひょう]しますよ！",
-    "french": "Je n'en reviens pas que ma senpai participe… !\nBien sûr, je vote pour elle !",
+    "french": "Je n'en reviens pas que ma senpai participe... !\nBien sûr, je vote pour elle !",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "いや～　[仕事仲間/しごとなかま]が[参加/さんか]していたとは…！\nまったく[知/し]らなかったね！　やるなぁ…！",
-    "french": "Ça alors, une collègue participait… !\nJe n'en savais rien ! Bravo à elle… !",
+    "french": "Ça alors, une collègue participait... !\nJe n'en savais rien ! Bravo à elle... !",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "ふふ…　やっぱりオレの[彼女/かのじょ]はかわいい！\n[優勝/ゆうしょう]したら　リゾートでプロポーズするんだ…！",
-    "french": "Hé hé… Ma copine est trop mignonne !\nSi elle gagne, je la demande en mariage là-bas… !",
+    "french": "Hé hé... Ma copine est trop mignonne !\nSi elle gagne, je la demande en mariage là-bas... !",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "わしの[娘/むすめ]が　このイベントに[出/で]るみたいでな…\n[娘/むすめ]にはナイショで　[応援/おうえん]しにきたんじゃ…！",
-    "french": "Ma fille participe à cet événement…\nJe suis venu l'encourager en cachette… !",
+    "french": "Ma fille participe à cet événement...\nJe suis venu l'encourager en cachette... !",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "どの[子/こ]も[良/よ]かったが…　ワシの[娘/むすめ]が[一番/いちばん]じゃ！\n[一票/いっぴょう]しか[入/い]れられないのが　もどかしい…っ！",
-    "french": "Elles étaient toutes bien… mais ma fille est la meilleure !\nQuel dommage de ne pouvoir voter qu'une fois… !",
+    "french": "Elles étaient toutes bien... mais ma fille est\nla meilleure ! Dommage de ne voter qu'une fois... !",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "わたし　かわいいものが[大好/だいす]きなのよ…っ！\nプリンセス★コンテスト…　[楽/たの]しみすぎるっ！",
-    "french": "J'adore tout ce qui est mignon… !\nLe Concours Princesse… j'ai trop hâte !",
+    "french": "J'adore tout ce qui est mignon... !\nLe Concours Princesse... j'ai trop hâte !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "ああ…っ　キラキラしていて[最高/さいこう]だったわ…！\nわたしにとっては　みんながプリンセスよ…！",
-    "french": "Ahhh… C'était si brillant, c'était génial… !\nPour moi, elles sont toutes des princesses… !",
+    "french": "Ahhh... C'était si brillant, c'était génial... !\nPour moi, elles sont toutes des princesses... !",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "ボクの[好/す]きな[人/ひと]が　エントリーしてるんだ…。\nあの[人/ひと]の[良/よ]さに　みんな[気付/きづ]いちゃうね…！",
-    "french": "La personne que j'aime est inscrite…\nTout le monde va voir à quel point elle est formidable… !",
+    "french": "La personne que j'aime est inscrite... Tout\nle monde va voir à quel point elle est formidable... !",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "ボクの[好/す]きな[人/ひと]は　[笑顔/えがお]がステキなんだ…！\n[投票/とうひょう]するからね…　ドーナツ[屋/や]のお[姉/ねえ]さん…！",
-    "french": "La personne que j'aime a un sourire magnifique… !\nJe vote pour toi… la vendeuse de donuts… !",
+    "french": "La personne que j'aime a un sourire magnifique... !\nJe vote pour toi... la vendeuse de donuts... !",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "プリンセス★コンテストか…　ボクには[関係/かんけい]ないね。\nだって　アニメのキャラ[以外/いがい]キョーミないし。",
-    "french": "Le Concours Princesse… ça ne me concerne pas.\nÀ part les personnages d'anime, rien ne m'intéresse.",
+    "french": "Le Concours Princesse... ça ne me concerne pas.\nÀ part les personnages d'anime, rien ne m'intéresse.",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "まあでも…　ちょっとだけ[見/み]ていくよ…。\nべつに　[気/き]になってるわけじゃないけどね…！",
-    "french": "Bon, mais… je vais regarder un tout petit peu…\nC'est pas que ça m'intrigue, hein… !",
+    "french": "Bon, mais... je vais regarder un tout petit peu...\nC'est pas que ça m'intrigue, hein... !",
     "review": "manual",
     "locations": [
       [
@@ -749,7 +749,7 @@
   },
   {
     "source": "アニメのキャラ[以外/いがい]　キョーミなかったけど…\n[現実/げんじつ]の[子/こ]も　けっこうステキかも…！！",
-    "french": "À part les personnages d'anime, rien ne m'intéressait…\nmais les vraies filles, c'est pas mal non plus… !!",
+    "french": "À part les héroïnes d'anime, rien ne m'intéressait...\nmais les vraies filles, c'est pas mal non plus... !!",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "プリンセス★コンテスト　きてよかった…！\n[本命/ほんめい]は　やっぱりアニメのキャラだけど…！",
-    "french": "J'ai bien fait de venir au Concours Princesse… !\nMais ma préférée reste un personnage d'anime… !",
+    "french": "J'ai bien fait de venir au Concours Princesse... !\nMais ma préférée reste un personnage d'anime... !",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "そういえば　モグモグバーガーって\n[商店街/しょうてんがい]のお[店/みせ]じゃないんだよね…。",
-    "french": "Au fait, Miam Burger,\nce n'est pas une boutique du quartier commerçant…",
+    "french": "Au fait, Miam Burger,\nce n'est pas une boutique du quartier commerçant...",
     "review": "manual",
     "locations": [
       [
@@ -782,7 +782,7 @@
   },
   {
     "source": "もしかして　[商店街/しょうてんがい]への[進出/しんしゅつ]を[計画/けいかく]してるのかな？\n…[考/かんが]えすぎかもだけど。",
-    "french": "Ils prévoient peut-être de s'installer dans le quartier ?\n… Je me fais peut-être des idées.",
+    "french": "Ils prévoient peut-être de s'installer dans le quartier ?\n... Je me fais peut-être des idées.",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "[新元町商店街/しんもとまちしょうてんがい]か…。\nでも　[洞潔先生/どうけつせんせい][以外/いがい]に[誰/だれ]もいないみたいだ。",
-    "french": "Le Quartier d'Excellence…\nMais il n'y a personne d'autre que M. Yoros.",
+    "french": "Le Quartier d'Excellence...\nMais il n'y a personne d'autre que M. Yoros.",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "<NAME_KETA_8888>くんと　<NAME_AKINORI_8>は\nなんか　デレデレしてたわね…。",
-    "french": "<NAME_KETA_8888> et <NAME_AKINORI_8>\navaient l'air complètement gagas…",
+    "french": "<NAME_KETA_8888> et <NAME_AKINORI_8>\navaient l'air complètement gagas...",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "ちょっとはずかしかったけど　[意外/いがい]と[楽/たの]しかったかな。\n…ミッチーに[感謝/かんしゃ]とか　しないけど。",
-    "french": "C'était un peu gênant, mais finalement assez amusant.\n… Ça ne veut pas dire que je remercie Typ.",
+    "french": "C'était un peu gênant, mais finalement assez\namusant. ... Ça ne veut pas dire que je remercie Typ.",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "[投票/とうひょう]してくれたお[礼/れい]に　いいものあげちゃう！\nありがとね　<NAME_KETA_8888>くん。",
-    "french": "Pour te remercier d'avoir voté, je te donne un truc sympa !\nMerci, <NAME_KETA_8888>.",
+    "french": "Pour te remercier d'avoir voté,\nje te donne un truc sympa ! Merci, <NAME_KETA_8888>.",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "あれは　プリ★コンのステージ…。\nトビラを[通/とお]って　[過去/かこ]に[戻/もど]ったの…？",
-    "french": "C'est la scène du Pri★Con…\nOn est revenus dans le passé en passant la Porte… ?",
+    "french": "C'est la scène du Pri★Con...\nOn est revenus dans le passé en passant la Porte... ?",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "ヒメアヤさん　やっぱりプリンセスになったぜ。\n<NAME_KETA_8888>　お[前/まえ]が[投票/とうひょう]しなくても　な…！",
-    "french": "Hime-Iris est devenue princesse, comme prévu.\n<NAME_KETA_8888>, même sans ton vote… !",
+    "french": "Hime-Iris est devenue princesse, comme prévu.\n<NAME_KETA_8888>, même sans ton vote... !",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "そんな　キリッと[言/い]われても…。",
-    "french": "Me dire ça d'un air aussi sérieux…",
+    "french": "Me dire ça d'un air aussi sérieux...",
     "review": "manual",
     "locations": [
       [
@@ -1013,7 +1013,7 @@
   },
   {
     "source": "でも　みんなの[応援/おうえん]が[聞/き]こえて　うれしかったな。\n<NAME_KETA_8888>くんも　ありがとうね！",
-    "french": "Mais j'étais contente d'entendre vos encouragements.\nMerci à toi aussi, <NAME_KETA_8888> !",
+    "french": "Mais j'étais contente d'entendre vos\nencouragements. Merci à toi aussi, <NAME_KETA_8888> !",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "えへへ…　だ　[誰/だれ]かな～？\n（オレ　<NAME_FUMI_8888>ちゃんに[投票/とうひょう]してないや…）",
-    "french": "Hé hé… Euh… qui, déjà ?\n(Je n'ai pas voté pour <NAME_FUMI_8888>…)",
+    "french": "Hé hé... Euh... qui, déjà ?\n(Je n'ai pas voté pour <NAME_FUMI_8888>...)",
     "review": "manual",
     "locations": [
       [
@@ -1101,7 +1101,7 @@
   },
   {
     "source": "もうすぐ　プリンセス★コンテストが[始/はじ]まる。\n[商店街/しょうてんがい]に[姫/ひめ]が[舞/ま]い[降/お]りる　[記念/きねん]すべき[日/ひ]さ。",
-    "french": "Le Concours Princesse va bientôt commencer.\nLe jour mémorable où une princesse descend sur le quartier.",
+    "french": "Le Concours Princesse va bientôt commencer.\nLe jour où une princesse descend sur le quartier.",
     "review": "manual",
     "locations": [
       [
@@ -1112,7 +1112,7 @@
   },
   {
     "source": "[天野/あまの]さんも　プリ★コンを[見/み]にきたのかい？\nフフ　[楽/たの]しみだね…。",
-    "french": "Mademoiselle Adams, vous venez aussi voir le Pri★Con ?\nHé hé, j'ai hâte…",
+    "french": "Mademoiselle Adams,\nvous venez aussi voir le Pri★Con ? Hé hé, j'ai hâte...",
     "review": "manual",
     "locations": [
       [
@@ -1134,7 +1134,7 @@
   },
   {
     "source": "フフ　[商店街/しょうてんがい]の[姫/ひめ]は[決/き]まった…。",
-    "french": "Hé hé, la princesse du quartier est désignée…",
+    "french": "Hé hé, la princesse du quartier est désignée...",
     "review": "manual",
     "locations": [
       [
@@ -1178,7 +1178,7 @@
   },
   {
     "source": "…しかしまさか　プリンセス★コンテストに\n[興味/きょうみ]を[持/も]つとは　[思/おも]わなかったよ。",
-    "french": "… Mais je ne pensais pas qu'il s'intéresserait\nau Concours Princesse.",
+    "french": "... Mais je ne pensais pas qu'il s'intéresserait\nau Concours Princesse.",
     "review": "manual",
     "locations": [
       [
@@ -1189,7 +1189,7 @@
   },
   {
     "source": "…なかなか　[興味深/きょうみぶか]いコンテストだったね。\n[君/きみ]は　[天野/あまの]たちに[投票/とうひょう]するのかな？",
-    "french": "… C'était un concours intéressant.\nTu votes pour Adams et les autres ?",
+    "french": "... C'était un concours intéressant.\nTu votes pour Adams et les autres ?",
     "review": "manual",
     "locations": [
       [
@@ -1222,7 +1222,7 @@
   },
   {
     "source": "プリンセス★コンテスト…。",
-    "french": "Le Concours Princesse…",
+    "french": "Le Concours Princesse...",
     "review": "manual",
     "locations": [
       [
@@ -1233,7 +1233,7 @@
   },
   {
     "source": "このような[見世物/みせもの]に…　[本当/ほんとう]に[姫/ひめ]が…？",
-    "french": "Dans un tel spectacle… la princesse, vraiment… ?",
+    "french": "Dans un tel spectacle... la princesse, vraiment... ?",
     "review": "manual",
     "locations": [
       [
@@ -1244,7 +1244,7 @@
   },
   {
     "source": "モグモグバーガー[割引/わりびき]か……。",
-    "french": "Une réduction au Miam Burger…",
+    "french": "Une réduction au Miam Burger...",
     "review": "manual",
     "locations": [
       [
@@ -1255,7 +1255,7 @@
   },
   {
     "source": "いや…　このような[催/もよお]しなどに[興味/きょうみ]はない…。",
-    "french": "Non… Ce genre de manifestation ne m'intéresse pas…",
+    "french": "Non... Ce genre de manifestation ne m'intéresse pas...",
     "review": "manual",
     "locations": [
       [
@@ -1266,7 +1266,7 @@
   },
   {
     "source": "[新/しん][元町/もとまち]　さくらプリンセス★コンテスト[受付/うけつけ]よ！\n[飛/と]び[入/い]り[参加/さんか]も　[大歓迎/だいかんげい]！",
-    "french": "Inscriptions au Concours Princesse Sakura du Quartier d'Excellence !\nLes participations de dernière minute sont les bienvenues !",
+    "french": "Inscriptions au Concours Princesse Sakura !\nLes inscriptions de dernière minute sont bienvenues !",
     "review": "manual",
     "locations": [
       [
@@ -1332,7 +1332,7 @@
   },
   {
     "source": "ふんふん…　<NAME_FUMI_8888>ちゃんと\n<NAME_NATSUME_8>ちゃんが　いっしょに[出場/しゅつじょう]するのね？<SEL0001/0/1>",
-    "french": "Voyons… <NAME_FUMI_8888> et <NAME_NATSUME_8>\nparticipent ensemble, c'est ça ?<SEL0001/0/1>",
+    "french": "Voyons... <NAME_FUMI_8888> et <NAME_NATSUME_8>\nparticipent ensemble, c'est ça ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1387,7 +1387,7 @@
   },
   {
     "source": "あら　もしかして[考/かんが]え[中/ちゅう]？\nもうすぐ[始/はじ]まるから　[急/いそ]いだほうがいいわよ！",
-    "french": "Oh, tu réfléchis encore ?\nÇa va bientôt commencer, tu ferais mieux de te dépêcher !",
+    "french": "Oh, tu réfléchis encore ? Ça va bientôt commencer,\ntu ferais mieux de te dépêcher !",
     "review": "manual",
     "locations": [
       [
@@ -1398,7 +1398,7 @@
   },
   {
     "source": "どのプリンセス[候補/こうほ]も　とってもステキだったわね！\nさあ　だれに[投票/とうひょう]するか　もう[決/き]まった？<SEL0001/0/1>",
-    "french": "Toutes les candidates princesses étaient magnifiques !\nAlors, tu as décidé pour qui tu votes ?<SEL0001/0/1>",
+    "french": "Toutes les candidates princesses étaient\nmagnifiques ! Alors, tu as décidé pour qui tu votes ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1475,7 +1475,7 @@
   },
   {
     "source": "はぁ～　まさか[私/わたし]が[優勝/ゆうしょう]できないなんて！\n[店長/てんちょう]　がっかりするかな…。",
-    "french": "Pff, je n'arrive pas à croire que je n'ai pas gagné !\nLe gérant va être déçu…",
+    "french": "Pff, je n'arrive pas à croire que je n'ai pas gagné !\nLe gérant va être déçu...",
     "review": "manual",
     "locations": [
       [
@@ -1486,7 +1486,7 @@
   },
   {
     "source": "キミもしかして　[私/わたし]に[投票/とうひょう]してくれたの？\nありがとっ　お[礼/れい]にウチの[人気/にんき][商品/しょうひん]をあげちゃおう♪",
-    "french": "Tu as peut-être voté pour moi ?\nMerci ! Pour te remercier, je te donne notre produit phare ♪",
+    "french": "Tu as peut-être voté pour moi ? Merci !\nPour te remercier, je te donne notre produit phare ♪",
     "review": "manual",
     "locations": [
       [
@@ -1508,7 +1508,7 @@
   },
   {
     "source": "プリ★コンもおわったし…\nもうちょっと　このへんで[遊/あそ]んでいこうかな？",
-    "french": "Le Pri★Con est terminé…\nJe vais encore m'amuser un peu par ici ?",
+    "french": "Le Pri★Con est terminé...\nJe vais encore m'amuser un peu par ici ?",
     "review": "manual",
     "locations": [
       [
@@ -1541,7 +1541,7 @@
   },
   {
     "source": "まだ[投票結果/とうひょうけっか]　[出/で]てないけどね…。\nそれじゃ　よろしく[頼/たの]んだよ。",
-    "french": "Les résultats du vote ne sont pas encore connus…\nBon, je compte sur toi.",
+    "french": "Les résultats du vote ne sont pas encore connus...\nBon, je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -1563,7 +1563,7 @@
   },
   {
     "source": "こんな[天使/てんし]のような[彼女/かのじょ]がいるなんて\nオレは　[世界一/せかいいち]の[幸/しあわ]せ[者/もの]だよ…　はあ…。",
-    "french": "Avoir une copine aussi angélique…\nje suis l'homme le plus heureux du monde… haa…",
+    "french": "Avoir une copine aussi angélique...\nje suis l'homme le plus heureux du monde... haa...",
     "review": "manual",
     "locations": [
       [
@@ -1574,7 +1574,7 @@
   },
   {
     "source": "うっ　[胸/むね]がキュンとして[苦/くる]しい……。",
-    "french": "Ugh, mon cœur s'emballe, j'ai mal……",
+    "french": "Ugh, mon cœur s'emballe, j'ai mal...",
     "review": "manual",
     "locations": [
       [
@@ -1585,7 +1585,7 @@
   },
   {
     "source": "ほめてくれるのは　うれしいけど\nいつもなら　[絶対/ぜったい]こんなこと[言/い]わないのに…。",
-    "french": "Ça me fait plaisir que tu me complimentes,\nmais d'habitude, tu ne dis jamais ça…",
+    "french": "Ça me fait plaisir que tu me complimentes,\nmais d'habitude, tu ne dis jamais ça...",
     "review": "manual",
     "locations": [
       [
@@ -1596,7 +1596,7 @@
   },
   {
     "source": "[苦/くる]しそうにしてるし…\nなんか　[変/へん]な[物/もの]でも[食/た]べたのかな……。",
-    "french": "Il a l'air de souffrir…\nIl a mangé un truc bizarre ou quoi……",
+    "french": "Il a l'air de souffrir...\nIl a mangé un truc bizarre ou quoi...",
     "review": "manual",
     "locations": [
       [
@@ -1618,7 +1618,7 @@
   },
   {
     "source": "もう～　[突然苦/とつぜんくる]しみだすし　[変/へん]なこと[言/い]うし\nびっくりしちゃったじゃない！",
-    "french": "Franchement, tu te mets à souffrir d'un coup et tu dis des trucs bizarres,\ntu m'as fait peur !",
+    "french": "Franchement, tu te mets à souffrir d'un coup\net tu dis des trucs bizarres, tu m'as fait peur !",
     "review": "manual",
     "locations": [
       [
@@ -1629,7 +1629,7 @@
   },
   {
     "source": "ええ～　オレ　[何言/なにい]ったんだよ！？\nなんか　すご～く[胸/むね]がキュンとしたような…。",
-    "french": "Quoi, j'ai dit quoi, moi ?!\nJ'ai eu comme un énorme coup de cœur…",
+    "french": "Quoi, j'ai dit quoi, moi ?!\nJ'ai eu comme un énorme coup de cœur...",
     "review": "manual",
     "locations": [
       [
@@ -1640,7 +1640,7 @@
   },
   {
     "source": "[千手様/せんじゅさま]って　やっぱり[神様/かみさま]なのかな…！\nもしかしたら　[祟/たた]り[神/がみ]なのかもしれないぜ…！",
-    "french": "Le seigneur Senju, c'est un dieu, finalement… !\nC'est peut-être même un dieu maudit… !",
+    "french": "Le seigneur Senju, c'est un dieu, finalement... !\nC'est peut-être même un dieu maudit... !",
     "review": "manual",
     "locations": [
       [
@@ -1651,7 +1651,7 @@
   },
   {
     "source": "[有名/ゆうめい]な[Ｙ/ワイ]チューバーになりたいって\n[願/ねが]うのは　いいんだけど…",
-    "french": "Vouloir devenir un Y-Tubeur célèbre,\nc'est très bien, mais…",
+    "french": "Vouloir devenir un Y-Tubeur célèbre,\nc'est très bien, mais...",
     "review": "manual",
     "locations": [
       [
@@ -1948,7 +1948,7 @@
   },
   {
     "source": "あら　[見/み]つかっちゃったわ。\nえっと…　これでもいかが？",
-    "french": "Oh, tu m'as trouvée.\nEuh… ça te dirait ?",
+    "french": "Oh, tu m'as trouvée.\nEuh... ça te dirait ?",
     "review": "manual",
     "locations": [
       [

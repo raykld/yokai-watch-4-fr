@@ -1,7 +1,7 @@
 [
   {
     "source": "はぁい　どれになさいますかっ？",
-    "french": "Bonjouuur, qu'est-ce qui vous ferait plaisir ?",
+    "french": "Bonjouuur, qu'est-ce\nqui vous ferait plaisir ?",
     "review": "manual",
     "locations": [
       [
@@ -13,7 +13,7 @@
   },
   {
     "source": "お[金/かね]　[足/た]りないみたいですね…？",
-    "french": "On dirait qu'il vous manque de l'argent… ?",
+    "french": "On dirait qu'il vous\nmanque de l'argent... ?",
     "review": "manual",
     "locations": [
       [
@@ -25,7 +25,7 @@
   },
   {
     "source": "お[客様/きゃくさま]っ　[持/も]ち[切/き]れないですよぉ！",
-    "french": "Vous ne pourrez pas tout porter !",
+    "french": "Vous ne pourrez\npas tout porter !",
     "review": "manual",
     "locations": [
       [
@@ -49,7 +49,7 @@
   },
   {
     "source": "ちょっと　お[代/だい]が[足/た]りませんね…。",
-    "french": "Il vous manque un peu d'argent…",
+    "french": "Il vous manque un peu d'argent...",
     "review": "manual",
     "locations": [
       [
@@ -61,7 +61,7 @@
   },
   {
     "source": "そんなに　[持/も]ち[切/き]れませんよね…？",
-    "french": "Vous ne pourrez pas en porter autant… ?",
+    "french": "Vous ne pourrez pas\nen porter autant... ?",
     "review": "manual",
     "locations": [
       [
@@ -97,7 +97,7 @@
   },
   {
     "source": "お[金/かね]をためて　また[来/き]てくれよ。",
-    "french": "Mets de l'argent de côté et reviens me voir.",
+    "french": "Mets de l'argent de côté\net reviens me voir.",
     "review": "manual",
     "locations": [
       [
@@ -109,7 +109,7 @@
   },
   {
     "source": "そんなに[持/も]ってるなら　[売/う]れないよ。",
-    "french": "Si tu en as déjà autant, je ne peux pas t'en vendre.",
+    "french": "Si tu en as déjà autant, je\nne peux pas t'en vendre.",
     "review": "manual",
     "locations": [
       [
@@ -145,7 +145,7 @@
   },
   {
     "source": "そんなに[持/も]ってちゃ　[売/う]れないよ。",
-    "french": "Avec tout ce que tu as déjà, je ne peux pas t'en vendre.",
+    "french": "Avec tout ce que tu as déjà,\nje ne peux pas t'en vendre.",
     "review": "manual",
     "locations": [
       [
@@ -181,7 +181,7 @@
   },
   {
     "source": "ちょっとは[食/く]ってから[買/か]ってくれよぉ。",
-    "french": "Mange un peu avant d'en racheter, quand même.",
+    "french": "Mange un peu avant d'en\nracheter, quand même.",
     "review": "manual",
     "locations": [
       [
@@ -205,7 +205,7 @@
   },
   {
     "source": "いくつ　お[引/ひ]き[取/と]りしましょう？",
-    "french": "Combien dois-je vous en reprendre ?",
+    "french": "Combien dois-je\nvous en reprendre ?",
     "review": "manual",
     "locations": [
       [
@@ -217,7 +217,7 @@
   },
   {
     "source": "[最高/さいこう]の[味/あじ]…　そろっているぜぇ！",
-    "french": "Le meilleur goût… tout est là !",
+    "french": "Le meilleur goût... tout est là !",
     "review": "manual",
     "locations": [
       [
@@ -229,7 +229,7 @@
   },
   {
     "source": "…[金/かね]がなきゃあ　[売/う]れねぇなあ。",
-    "french": "… Pas d'argent, pas de vente.",
+    "french": "... Pas d'argent, pas de vente.",
     "review": "manual",
     "locations": [
       [
@@ -241,7 +241,7 @@
   },
   {
     "source": "[伸/の]びちまうだろ！　[食/く]ってから[買/か]えよ！",
-    "french": "Ça va ramollir ! Mange avant d'en racheter !",
+    "french": "Ça va ramollir ! Mange\navant d'en racheter !",
     "review": "manual",
     "locations": [
       [
@@ -277,7 +277,7 @@
   },
   {
     "source": "[買取/かいと]りっすか？　いいっすよ！",
-    "french": "Vous voulez vendre ? Pas de problème !",
+    "french": "Vous voulez vendre ?\nPas de problème !",
     "review": "manual",
     "locations": [
       [
@@ -301,7 +301,7 @@
   },
   {
     "source": "これはちょっと　[引/ひ]き[取/と]れないっすね！",
-    "french": "Ça, je ne peux pas vous le reprendre !",
+    "french": "Ça, je ne peux pas\nvous le reprendre !",
     "review": "manual",
     "locations": [
       [
@@ -325,7 +325,7 @@
   },
   {
     "source": "これですねっ　おいくつですか？",
-    "french": "Celui-ci ? Combien vous en voulez ?",
+    "french": "Celui-ci ? Combien\nvous en voulez ?",
     "review": "manual",
     "locations": [
       [
@@ -337,7 +337,7 @@
   },
   {
     "source": "お[金/かね]　ジミーに[足/た]りてませんね…。",
-    "french": "Il vous manque discrètement de l'argent…",
+    "french": "Il vous manque\ndiscrètement de l'argent...",
     "review": "manual",
     "locations": [
       [
@@ -349,7 +349,7 @@
   },
   {
     "source": "そんなにあるなら　[買/か]わなくてもぉ…。",
-    "french": "Avec tout ce que vous avez, pas besoin d'en acheter…",
+    "french": "Avec tout ce que vous avez,\npas besoin d'en acheter...",
     "review": "manual",
     "locations": [
       [
@@ -385,7 +385,7 @@
   },
   {
     "source": "ババァ～ン…。\n（アンタ　お[金/かね][持/も]ってないだろ…）",
-    "french": "Babaaan…\n(T'as pas d'argent, toi…)",
+    "french": "Babaaan...\n(T'as pas d'argent, toi...)",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "ババッ…　ババァ～ン！\n（[持/も]ちすぎじゃないか　[売/う]らないよ！）",
-    "french": "Baba… Babaaan !\n(T'en as trop, je vends pas !)",
+    "french": "Baba... Babaaan !\n(T'en as trop, je vends pas !)",
     "review": "manual",
     "locations": [
       [
@@ -421,7 +421,7 @@
   },
   {
     "source": "メラァ～…。\n（そんなに[持/も]ってるなら　[売/う]らないぞ）",
-    "french": "Flambooo…\n(Avec tout ça, je vends pas)",
+    "french": "Flambooo...\n(Avec tout ça, je vends pas)",
     "review": "manual",
     "locations": [
       [
@@ -457,7 +457,7 @@
   },
   {
     "source": "マネェ？　そんなに[持/も]てないっしょ～？",
-    "french": "Nan ? Tu pourras pas en porter autant~ ?",
+    "french": "Nan ? Tu pourras pas\nen porter autant~ ?",
     "review": "manual",
     "locations": [
       [
@@ -493,7 +493,7 @@
   },
   {
     "source": "そう…　おいくつ？",
-    "french": "Ah… combien ?",
+    "french": "Ah... combien ?",
     "review": "manual",
     "locations": [
       [
@@ -505,7 +505,7 @@
   },
   {
     "source": "こんなに[持/も]ってるなら　[売/う]らないわよ？",
-    "french": "Avec tout ce que tu as, je ne vends pas, d'accord ?",
+    "french": "Avec tout ce que tu as,\nje ne vends pas, d'accord ?",
     "review": "manual",
     "locations": [
       [
@@ -541,7 +541,7 @@
   },
   {
     "source": "それは　[今/いま]ないの～。　ごめんね？",
-    "french": "Je n'en ai plus en ce moment~. Désolée ?",
+    "french": "Je n'en ai plus en ce\nmoment~. Désolée ?",
     "review": "manual",
     "locations": [
       [
@@ -601,7 +601,7 @@
   },
   {
     "source": "それ[以上/いじょう]は　[持/も]てないジュヴァーン。",
-    "french": "Tu ne peux pas en porter plus, juvan.",
+    "french": "Tu ne peux pas en\nporter plus, juvan.",
     "review": "manual",
     "locations": [
       [
@@ -625,7 +625,7 @@
   },
   {
     "source": "それは　[今/いま]ないの～。\nまた[今度/こんど]　お[薬/くすり]つくっておくの！",
-    "french": "Je n'en ai plus en ce moment~.\nJe préparerai des remèdes la prochaine fois-nou !",
+    "french": "Plus de stock pour l'instant~.\nJe referai des remèdes-nou !",
     "review": "manual",
     "locations": [
       [
@@ -637,7 +637,7 @@
   },
   {
     "source": "これ[以上/いじょう]は　[持/も]てないみたいなの。\n[用法/ようほう]と[用量/ようりょう]は　ちゃんと[守/まも]ってねなの！",
-    "french": "On dirait que tu ne peux pas en porter plus-nou.\nRespecte bien la posologie-nou !",
+    "french": "Tu ne peux plus en porter-nou.\nRespecte la posologie-nou !",
     "review": "manual",
     "locations": [
       [
@@ -649,7 +649,7 @@
   },
   {
     "source": "ありがとなの！\nお[薬/くすり]スイーツ　おいしく[食/た]べてなの！",
-    "french": "Merci-nou !\nRégale-toi avec les douceurs-remèdes-nou !",
+    "french": "Merci-nou ! Régale-toi avec\nles douceurs-remèdes-nou !",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "もう　[持/も]てないみたいよぉ。",
-    "french": "Tu ne peux plus en porter, on dirait~.",
+    "french": "Tu ne peux plus en\nporter, on dirait~.",
     "review": "manual",
     "locations": [
       [
@@ -685,7 +685,7 @@
   },
   {
     "source": "さぁ　[見/み]ていくといい。\nとっておきの　[甘味/かんみ]もあるぞ。",
-    "french": "Allez, regarde donc.\nJ'ai aussi des douceurs exceptionnelles.",
+    "french": "Allez, regarde donc. J'ai aussi\ndes douceurs exceptionnelles.",
     "review": "manual",
     "locations": [
       [
@@ -733,7 +733,7 @@
   },
   {
     "source": "ええ～　それは[買/か]い[取/と]れないって！",
-    "french": "Hein~, ça, je ne peux pas te le racheter !",
+    "french": "Hein~, ça, je ne peux\npas te le racheter !",
     "review": "manual",
     "locations": [
       [

@@ -1,7 +1,7 @@
 [
   {
     "source": "モブNPC[会話/かいわ]テスト（１[章/しょう]　[昼/ひる]　[晴/はれ]）10010～0",
-    "french": "Test de dialogue de PNJ (chap. 1, jour, beau) 10010~0",
+    "french": "Test de dialogue de PNJ (chap.\n1, jour, beau) 10010~0",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "モブNPC[会話/かいわ]テスト（１[章/しょう]　[夜/よる]　[晴/はれ]）10010～10020",
-    "french": "Test de dialogue de PNJ (chap. 1, nuit, beau) 10010~10020",
+    "french": "Test de dialogue de PNJ (chap.\n1, nuit, beau) 10010~10020",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "モブNPC[会話/かいわ]テスト（１[章/しょう]　[夜/よる]　[雨/あめ]）10010～20010",
-    "french": "Test de dialogue de PNJ (chap. 1, nuit, pluie) 10010~20010",
+    "french": "Test de dialogue de PNJ (chap.\n1, nuit, pluie) 10010~20010",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "モブNPC会話テスト（１[章/しょう]　[夜/よる]　[晴/はれ]）10030～20020",
-    "french": "Test de dialogue de PNJ (chap. 1, nuit, beau) 10030~20020",
+    "french": "Test de dialogue de PNJ (chap.\n1, nuit, beau) 10030~20020",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "モブNPC会話テスト（２[章/しょう]　[夜/よる]　[雨/あめ]）20010～30010",
-    "french": "Test de dialogue de PNJ (chap. 2, nuit, pluie) 20010~30010",
+    "french": "Test de dialogue de PNJ (chap.\n2, nuit, pluie) 20010~30010",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "モブNPC会話テスト（２[章/しょう]　[夜/よる]　[晴/はれ]）20020～30010",
-    "french": "Test de dialogue de PNJ (chap. 2, nuit, beau) 20020~30010",
+    "french": "Test de dialogue de PNJ (chap.\n2, nuit, beau) 20020~30010",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "モブNPC会話テスト（３[章/しょう]　[昼/ひる]　[雨/あめ]）30010～0",
-    "french": "Test de dialogue de PNJ (chap. 3, jour, pluie) 30010~0",
+    "french": "Test de dialogue de PNJ (chap.\n3, jour, pluie) 30010~0",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "モブNPC会話テスト（３[章/しょう]　[夜/よる]　[晴/はれ]）30010～0",
-    "french": "Test de dialogue de PNJ (chap. 3, nuit, beau) 30010~0",
+    "french": "Test de dialogue de PNJ (chap.\n3, nuit, beau) 30010~0",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "モブNPC会話テスト（３[章/しょう]　[夜/よる]　[雨/あめ]）30010～0",
-    "french": "Test de dialogue de PNJ (chap. 3, nuit, pluie) 30010~0",
+    "french": "Test de dialogue de PNJ (chap.\n3, nuit, pluie) 30010~0",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "[会話/かいわ][選択肢/せんたくし]のテストです。[条件/じょうけん]によって[会話/かいわ]が[切/き]り[替/か]わります。テスト[用/よう]にクエストの[選択肢/せんたくし]を[使用/しよう]。<SEL0201/0/3>",
-    "french": "Test des choix de dialogue. Le dialogue change selon les conditions. Utilise les choix de quête pour le test.<SEL0201/0/3>",
+    "french": "Test des choix de dialogue. Le dialogue change selon\nles conditions. Utilise les choix de quête pour le test.<SEL0201/0/3>",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "【[道具/どうぐ][屋/や]テストの[固有/こゆう]テキスト】ほい、いらっしゃいー\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test de boutique) Bienvenue !\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test de boutique) Bienvenue !\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "【[道具/どうぐ][屋/や]テストの[固有/こゆう]テキスト】また[何/なに]かようですかー？\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test de boutique) Vous voulez autre chose ?\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test de boutique) Autre chose ?\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "【[道具/どうぐ][屋/や]テストの[固有/こゆう]テキスト】まいどありー\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test de boutique) Merci bien !\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test de boutique) Merci bien !\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "【[宿/やど][屋/や]テストの[固有/こゆう]テキスト】また[何/なに]かようですかー？\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test d'auberge) Vous voulez autre chose ?\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test d'auberge) Autre chose ?\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "【[宿屋/やどや]テストの[固有/こゆう]テキスト】またのお[越/こ]しをお[待/ま]ちしております\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test d'auberge) Au plaisir de vous revoir.\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test d'auberge) Au plaisir.\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "【[宿/やど][屋/や]テストの[固有/こゆう]テキスト】[所持金/しょじきん]が[足/た]りないようです\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test d'auberge) Vous n'avez pas assez d'argent.\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test d'auberge) Pas assez d'argent.\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "【[宿/やど][屋/や]テストの[固有/こゆう]テキスト】どうぞ、ごゆっくり。\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test d'auberge) Reposez-vous bien.\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test d'auberge) Reposez-vous bien.\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "【[宿/やど][屋/や]テストの[固有/こゆう]テキスト】[体力/たいりょく][満/まん]タンですが、[泊/と]まりますか？\n※マップごとのNPCTextに[指定/してい]された[固有/こゆう]のテキストが[出/で]ています。",
-    "french": "(Texte propre au test d'auberge) Vos PV sont au maximum, vous dormez quand même ?\n* Le texte propre défini dans le NPCText de chaque carte s'affiche.",
+    "french": "(Test d'auberge) PV au max, dormir quand même ?\n* Texte propre défini dans le NPCText de la carte.",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "([仮/かり])[妖怪/ようかい]のせいなのニャ。\n[妖怪/ようかい]のせいなのニャ。[二行目/にぎょうめ]テストなのニャ。",
-    "french": "(Provisoire) C'est la faute des Yo-kai, nyan.\nC'est la faute des Yo-kai, nyan. Test de deuxième ligne, nyan.",
+    "french": "(Provisoire) C'est la faute des Yo-kai, nyan.\nTest de deuxième ligne, nyan.",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "（[仮/かり]）[話/はな]しかけたら[戦闘/せんとう]はじまるテスト",
-    "french": "(Provisoire) Test : le combat commence quand on parle",
+    "french": "(Provisoire) Test :\nle combat commence quand on parle",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "【テスト[会話/かいわ]】お[呼/よ]び[頂/いただ]き　ありがとうございます。\nさて…　どんな[演奏/えんそう]がお[好/この]みで？<SEL0013/0/2>",
-    "french": "(Dialogue de test) Merci de m'avoir appelé.\nAlors… quelle musique préférez-vous ?<SEL0013/0/2>",
+    "french": "(Dialogue de test) Merci de m'avoir appelé.\nAlors... quelle musique préférez-vous ?<SEL0013/0/2>",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "【テスト[会話/かいわ]([説明/せつめい])】[音楽/おんがく]メニューの[説明/せつめい][文/ぶん]",
-    "french": "(Dialogue de test, explication) Texte d'explication du menu musique",
+    "french": "(Dialogue de test,\nexplication) Texte d'explication du menu musique",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "[要求/ようきゅう]アイテムテスト。ハーブを[持/も]ってきてくれ。たのんだよ。",
-    "french": "Test d'objet demandé. Apporte-moi une herbe. Je compte sur toi.",
+    "french": "Test d'objet demandé.\nApporte-moi une herbe. Je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -815,7 +815,7 @@
   },
   {
     "source": "[要求/ようきゅう]アイテムテスト。ヒールハーブを[持/も]ってきてくれ。たのんだよ。",
-    "french": "Test d'objet demandé. Apporte-moi une herbe de soin. Je compte sur toi.",
+    "french": "Test d'objet demandé.\nApporte-moi une herbe de soin. Je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -826,7 +826,7 @@
   },
   {
     "source": "[要求/ようきゅう][失敗/しっぱい]　ヒールハーブを[頼/たの]んだよ。",
-    "french": "Demande échouée. Je compte sur toi pour l'herbe de soin.",
+    "french": "Demande échouée.\nJe compte sur toi pour l'herbe de soin.",
     "review": "manual",
     "locations": [
       [
@@ -837,7 +837,7 @@
   },
   {
     "source": "[要求/ようきゅう] [品質/ひんしつ]テスト。ちょっとボロめの[装備品/そうびひん]を[持/も]ってきてくれるかい？<SEL0001/0/1>",
-    "french": "Test de qualité demandée. Tu peux m'apporter un équipement un peu usé ?<SEL0001/0/1>",
+    "french": "Test de qualité demandée.\nTu peux m'apporter un équipement un peu usé ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -848,7 +848,7 @@
   },
   {
     "source": "[要求/ようきゅう]アイテムテスト。ボロい[装備/そうび]だ。[頼/たの]んだよ。",
-    "french": "Test d'objet demandé. Un équipement usé. Je compte sur toi.",
+    "french": "Test d'objet demandé.\nUn équipement usé. Je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -870,7 +870,7 @@
   },
   {
     "source": "[要求/ようきゅう] [装備/そうび]テスト。ガンガン[叩/たた]ける[槌/つち]なんだけど　アレを[持/も]ってきてくれるかい？<SEL0001/0/1>",
-    "french": "Test d'équipement demandé. Un marteau pour taper fort, tu peux me l'apporter ?<SEL0001/0/1>",
+    "french": "Test d'équipement demandé.\nUn marteau pour taper fort, tu peux me l'apporter ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -881,7 +881,7 @@
   },
   {
     "source": "[要求/ようきゅう]アイテムテスト。ガンガン[叩/たた]ける[槌/つち]さ。[頼/たの]んだよ。",
-    "french": "Test d'objet demandé. Un marteau pour taper fort. Je compte sur toi.",
+    "french": "Test d'objet demandé.\nUn marteau pour taper fort. Je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -892,7 +892,7 @@
   },
   {
     "source": "[要求/ようきゅう][失敗/しっぱい]　ガンガン[叩/たた]ける[槌/つち]　[持/も]ってきてくれよ。",
-    "french": "Demande échouée. Apporte-moi un marteau pour taper fort.",
+    "french": "Demande échouée.\nApporte-moi un marteau pour taper fort.",
     "review": "manual",
     "locations": [
       [
@@ -903,7 +903,7 @@
   },
   {
     "source": "[要求/ようきゅう] スキルテスト。ちょっとスタミナがつく[装備/そうび]を[探/さが]してるんだ。　[見/み]せてくれるかい？<SEL0001/0/1>",
-    "french": "Test de compétence demandée. Je cherche un équipement qui donne un peu d'endurance. Tu me montres ?<SEL0001/0/1>",
+    "french": "Test de compétence. Je cherche\nun équipement d'endurance. Tu me montres ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -914,7 +914,7 @@
   },
   {
     "source": "[要求/ようきゅう]アイテムテスト。ちょっとスタミナがつく[装備/そうび]だ。[頼/たの]んだよ。",
-    "french": "Test d'objet demandé. Un équipement qui donne un peu d'endurance. Je compte sur toi.",
+    "french": "Test d'objet demandé. Un équipement qui\ndonne un peu d'endurance. Je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -925,7 +925,7 @@
   },
   {
     "source": "[要求/ようきゅう][失敗/しっぱい]　スタミナがつく[装備/そうび]だ。　[頼/たの]んだよ。",
-    "french": "Demande échouée. Un équipement qui donne de l'endurance. Je compte sur toi.",
+    "french": "Demande échouée. Un équipement qui\ndonne de l'endurance. Je compte sur toi.",
     "review": "manual",
     "locations": [
       [
@@ -947,7 +947,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト①[僕/ぼく]は[男/おとこ]",
-    "french": "Test de dialogue du personnage contrôlé ① Je suis un garçon",
+    "french": "Test de dialogue du personnage\ncontrôlé ① Je suis un garçon",
     "review": "manual",
     "locations": [
       [
@@ -958,7 +958,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト①[私/わたし]は[女/おんな]",
-    "french": "Test de dialogue du personnage contrôlé ① Je suis une fille",
+    "french": "Test de dialogue du personnage\ncontrôlé ① Je suis une fille",
     "review": "manual",
     "locations": [
       [
@@ -969,7 +969,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト②[僕/ぼく]はケータ",
-    "french": "Test de dialogue du personnage contrôlé ② Je suis Nathan",
+    "french": "Test de dialogue du personnage\ncontrôlé ② Je suis Nathan",
     "review": "manual",
     "locations": [
       [
@@ -980,7 +980,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト②[私/わたし]はフミ",
-    "french": "Test de dialogue du personnage contrôlé ② Je suis Fumi",
+    "french": "Test de dialogue du personnage\ncontrôlé ② Je suis Fumi",
     "review": "manual",
     "locations": [
       [
@@ -991,7 +991,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト②[私/わたし]はナツメ",
-    "french": "Test de dialogue du personnage contrôlé ② Je suis Alizée",
+    "french": "Test de dialogue du personnage\ncontrôlé ② Je suis Alizée",
     "review": "manual",
     "locations": [
       [
@@ -1002,7 +1002,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト②[僕/ぼく]はトウマ",
-    "french": "Test de dialogue du personnage contrôlé ② Je suis Thomas",
+    "french": "Test de dialogue du personnage\ncontrôlé ② Je suis Thomas",
     "review": "manual",
     "locations": [
       [
@@ -1013,7 +1013,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト②[俺/おれ]はアキノリ",
-    "french": "Test de dialogue du personnage contrôlé ② Je suis Bruno",
+    "french": "Test de dialogue du personnage\ncontrôlé ② Je suis Bruno",
     "review": "manual",
     "locations": [
       [
@@ -1024,7 +1024,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト②[僕/ぼく]はシン",
-    "french": "Test de dialogue du personnage contrôlé ② Je suis Shin",
+    "french": "Test de dialogue du personnage\ncontrôlé ② Je suis Shin",
     "review": "manual",
     "locations": [
       [
@@ -1035,7 +1035,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト③[自分/じぶん]はシンではない",
-    "french": "Test de dialogue du personnage contrôlé ③ Je ne suis pas Shin",
+    "french": "Test de dialogue du personnage\ncontrôlé ③ Je ne suis pas Shin",
     "review": "manual",
     "locations": [
       [
@@ -1046,7 +1046,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト③[僕/ぼく]はシンではない",
-    "french": "Test de dialogue du personnage contrôlé ③ Je ne suis pas Shin (garçon)",
+    "french": "Test de dialogue du personnage\ncontrôlé ③ Je ne suis pas Shin (garçon)",
     "review": "manual",
     "locations": [
       [
@@ -1057,7 +1057,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト③[私/わたし]はシンではない",
-    "french": "Test de dialogue du personnage contrôlé ③ Je ne suis pas Shin (fille)",
+    "french": "Test de dialogue du personnage\ncontrôlé ③ Je ne suis pas Shin (fille)",
     "review": "manual",
     "locations": [
       [
@@ -1068,7 +1068,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト③[僕/ぼく]こそがシン",
-    "french": "Test de dialogue du personnage contrôlé ③ C'est moi, Shin",
+    "french": "Test de dialogue du personnage contrôlé ③ C'est moi,\nShin",
     "review": "manual",
     "locations": [
       [
@@ -1079,7 +1079,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト④シン[以外/いがい]の[人物/じんぶつ]だ",
-    "french": "Test de dialogue du personnage contrôlé ④ Une personne autre que Shin",
+    "french": "Test de dialogue du personnage\ncontrôlé ④ Une personne autre que Shin",
     "review": "manual",
     "locations": [
       [
@@ -1090,7 +1090,7 @@
   },
   {
     "source": "[操作/そうさ]キャラ[会話/かいわ]テスト④それ[以外/いがい]の[何物/なにもの]でもない",
-    "french": "Test de dialogue du personnage contrôlé ④ Rien d'autre que ça",
+    "french": "Test de dialogue du personnage\ncontrôlé ④ Rien d'autre que ça",
     "review": "manual",
     "locations": [
       [
@@ -1101,7 +1101,7 @@
   },
   {
     "source": "【メッセージイベント[予約/よやく]】コマンドのテストだニャン。\nトリガーによる[分岐/ぶんき][対応/たいおう]テストも[兼/か]ねてるニャン。<SEL0001/0/1>",
-    "french": "(Réservation d'événement message) C'est un test de commande, nyan.\nC'est aussi un test d'embranchement par déclencheur, nyan.<SEL0001/0/1>",
+    "french": "(Test d'événement) Test de commande, nyan.\nTest d'embranchement, nyan.<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1288,7 +1288,7 @@
   },
   {
     "source": "[選択肢/せんたくし]４を[選/えら]ぶ…とは…",
-    "french": "Choisir le choix 4… vraiment…",
+    "french": "Choisir le choix 4... vraiment...",
     "review": "manual",
     "locations": [
       [
@@ -1354,7 +1354,7 @@
   },
   {
     "source": "うふふ…。　あなたいいわね！[気/き]に[入/い]ったわ\n[私/わたし]がついていってあげてもいいわよ？<SEL0001/0/1>",
-    "french": "Hi hi… Tu me plais, toi ! Je t'aime bien.\nJe veux bien te suivre, tu sais ?<SEL0001/0/1>",
+    "french": "Hi hi... Tu me plais, toi ! Je t'aime bien.\nJe veux bien te suivre, tu sais ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -1365,7 +1365,7 @@
   },
   {
     "source": "どうもありがとっ…！",
-    "french": "Merci beaucoup… !",
+    "french": "Merci beaucoup... !",
     "review": "manual",
     "locations": [
       [
@@ -1376,7 +1376,7 @@
   },
   {
     "source": "ふーん…",
-    "french": "Hmm…",
+    "french": "Hmm...",
     "review": "manual",
     "locations": [
       [
@@ -1409,7 +1409,7 @@
   },
   {
     "source": "[君/きみ]が[今/いま]までに[見/み]つけたトレジャーは…\n<TREASURE_DISCOVER_COUNT>[個/こ]か！",
-    "french": "Les trésors que tu as trouvés jusqu'ici…\n<TREASURE_DISCOVER_COUNT>, alors !",
+    "french": "Les trésors que tu as trouvés jusqu'ici...\n<TREASURE_DISCOVER_COUNT>, alors !",
     "review": "manual",
     "locations": [
       [
@@ -1475,7 +1475,7 @@
   },
   {
     "source": "[話者/わしゃ]と[同種/どうしゅ]のウィスパーオトモ[時/じ]テキスト<SEL6001/0/2>",
-    "french": "Texte quand un Whisper de même type que l'interlocuteur accompagne<SEL6001/0/2>",
+    "french": "Texte quand un Whisper de même\ntype que l'interlocuteur accompagne<SEL6001/0/2>",
     "review": "manual",
     "locations": [
       [
@@ -1497,7 +1497,7 @@
   },
   {
     "source": "[話者/わしゃ]と[別種/べっしゅ]のウィスパーオトモ[時/じ]テキスト<SEL6003/0/3>",
-    "french": "Texte quand un Whisper de type différent accompagne<SEL6003/0/3>",
+    "french": "Texte quand un Whisper\nde type différent accompagne<SEL6003/0/3>",
     "review": "manual",
     "locations": [
       [
@@ -1563,7 +1563,7 @@
   },
   {
     "source": "イベント　システムメッセージ[汎用/はんよう]SE",
-    "french": "Message système d'événement, effet sonore générique",
+    "french": "Message système d'événement,\neffet sonore générique",
     "review": "manual",
     "locations": [
       [
@@ -1662,7 +1662,7 @@
   },
   {
     "source": "…と[思/おも]たけど、[CG2]<YOUKAI_POLLUTION_REWARD_NEXT_ITEM>[C] もう[持/も]てそうにないなー\n[整理/せいり]してきいー",
-    "french": "… C'est ce que je pensais, mais tu ne peux plus porter de [CG2]<YOUKAI_POLLUTION_REWARD_NEXT_ITEM>[C]\nVa ranger tes affaires",
+    "french": "... C'est ce que je pensais,\nmais tu ne peux plus porter de [CG2]<YOUKAI_POLLUTION_REWARD_NEXT_ITEM>[C] Va ranger tes affaires",
     "review": "manual",
     "locations": [
       [
@@ -1750,7 +1750,7 @@
   },
   {
     "source": "レベル[上限解放/じょうげんかいほう]テスト！Lv120が[解放/かいほう]！",
-    "french": "Test de déblocage du niveau max ! Niv. 120 débloqué !",
+    "french": "Test de déblocage du niveau max !\nNiv. 120 débloqué !",
     "review": "manual",
     "locations": [
       [

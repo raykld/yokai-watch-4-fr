@@ -2,27 +2,27 @@
 # ヨロズマート = Tout pour Tous ; 妖怪探偵団 = détectives Yo-kai ; 香住台 = Sentier d'Encens ; 酒呑くん = Sakami
 
 @ev40_7300
-0 Ouf…\nOn dirait qu'il s'est calmé.
-1 Ouille… Aïe aïe…\nDésolé, hein.
-2 Je me souviens d'être sorti…\nmais après, c'est le flou total.
+0 Ouf...\nOn dirait qu'il s'est calmé.
+1 Ouille... Aïe aïe...\nDésolé, hein.
+2 Je me souviens d'être sorti...\nmais après, c'est le flou total.
 3 Enfin bref,\nvous m'avez tiré d'affaire, les jeunes !
 4 Oui, je suis content\nque tu sois redevenu normal.
-5 Bon… L'autre problème,\nmaintenant…
-6 Hé hé…\nPuisqu'on est grillés, tant pis.
+5 Bon... L'autre problème,\nmaintenant...
+6 Hé hé...\nPuisqu'on est grillés, tant pis.
 7 Og !
 8 Tog !
 9 Mog ! Youpi !
-10 Og et les autres ici…\nJe n'en reviens pas.
+10 Og et les autres ici...\nJe n'en reviens pas.
 11 Hein ? Tu les connais,\n<NAME_TOUMA_888> ?
 12 Oui ! Quand <NAME_TOUMA_888> a été gravement blessé,\nce sont ces Yo-kai qui lui ont sauvé la vie !
-13 … <NAME_TOUMA_888> et les autres vivent\ndes trucs pas banals non plus…
+13 ... <NAME_TOUMA_888> et les autres vivent\ndes trucs pas banals non plus...
 14 Og, pourquoi est-ce que\nvous voliez des bonbons ?
 15 Nous, on a eu des bonbons.
 16 Oui, c'est cette humaine qui nous en a donné.
 17 On en a eu, youpi !
-18 Hein ? C'est Iris… ?
+18 Hein ? C'est Iris... ?
 19 Ah, c'est vrai, un jour, il y avait un petit qui fixait\nmon chocolat, alors je lui en ai peut-être donné.
-20 Ah oui, Iris peut voir les Yo-kai…
+20 Ah oui, Iris peut voir les Yo-kai...
 21 C'était bon !\nAlors on en veut encore.
 22 Ce n'est pas une raison pour prendre\nles affaires des magasins sans permission.
 23 Si vous voulez des bonbons,\nje vous en donnerai.
@@ -32,7 +32,7 @@
 27 <NAME_TOUMA_888>, t'es un chic type.\nTiens, c'est pour toi, <NAME_TOUMA_888> !
 28 Hein, je peux le prendre ?\nMerci, j'en prendrai soin.
 29 On reste près de toi, <NAME_TOUMA_888> !\nTu peux nous appeler quand tu veux !
-30 Og, Tog, Mog…\nMerci.
+30 Og, Tog, Mog...\nMerci.
 
 @ev40_7610
 0 Bienvenue !
@@ -40,19 +40,19 @@
 2 C'est vous, les fameux détectives Yo-kai !\nÉcoutez un peu ce qui m'arrive !
 3 Ces derniers temps, dans les magasins du coin,\non ne vole que des sucreries.
 4 Notre magasin\nen a été victime aussi !
-5 C'était l'autre soir.\nJ'ai entendu des voix alors qu'il n'y avait personne…
+5 C'était l'autre soir.\nJ'ai entendu des voix alors qu'il n'y avait personne...
 6 Je suis allée voir du côté des rayons\net plusieurs paquets de bonbons avaient disparu.
-7 Mes préférés, les [CG2]daifuku moelleux à la pâte de sakura[C],\nont disparu jusqu'au dernier… !
-8 Mais personne n'apparaît sur les caméras de surveillance, c'est flippant…\nLes autres employés ont peur, eux aussi…
+7 Mes préférés, les [CG2]daifuku moelleux à la pâte de sakura[C],\nont disparu jusqu'au dernier... !
+8 Mais personne n'apparaît sur les caméras de surveillance, c'est flippant...\nLes autres employés ont peur, eux aussi...
 9 Par ici, la [CR2]boulangerie[C]\net la [CR2]confiserie[C] ont aussi été visées, paraît-il.
-10 Hmm, à qui pouvaient bien\nêtre ces voix… ?
+10 Hmm, à qui pouvaient bien\nêtre ces voix... ?
 
 @ev40_7620
 0 Bienvenue !\nUn [CG2]pain à la crème[C] tout chaud, ça vous dit ?
-1 Hein ? L'histoire des pains volés ?\nAh… On vous en a parlé chez Tout pour Tous.
-2 Le soir, pendant que je rangeais la boutique,\nj'ai entendu des gens parler…
+1 Hein ? L'histoire des pains volés ?\nAh... On vous en a parlé chez Tout pour Tous.
+2 Le soir, pendant que je rangeais la boutique,\nj'ai entendu des gens parler...
 3 Mais quand je suis allée voir, il n'y avait personne,\net tous les [CG2]pains à l'anko[C] avaient disparu !
-4 Même ceux que j'avais mis de côté\npour les goûter…
+4 Même ceux que j'avais mis de côté\npour les goûter...
 5 Bon, ça veut dire que les pains que je fais\nsont délicieux, non ?
 6 C'est arrivé plusieurs fois,\nmais depuis peu, on ne me vole plus rien.
 7 Depuis qu'on ne vole plus mes pains,\nc'est la confiserie qui trinque, on dirait.
@@ -63,8 +63,8 @@
 @ev40_7630
 0 Oh, bonjour.\nTu cherches quelque chose ?
 1 Hein ? Si on m'a volé des bonbons ?\nAh, on t'en a parlé chez Tout pour Tous.
-2 Eh oui… Quand je ferme la boutique,\nle lendemain, il manque des bonbons sur les étagères.
-3 La nuit, j'entends des voix devant la boutique…\nmais quand je vais voir, il n'y a personne.
+2 Eh oui... Quand je ferme la boutique,\nle lendemain, il manque des bonbons sur les étagères.
+3 La nuit, j'entends des voix devant la boutique...\nmais quand je vais voir, il n'y a personne.
 4 Ils viennent presque tous les soirs ces temps-ci,\nalors j'ai essayé de leur parler, mais rien à faire.
 5 C'est vraiment étrange.\nQui peut bien les emporter ?
 
@@ -74,48 +74,48 @@
 2 Hi hi, ça me donne\nencore plus envie de chercher !
 
 @ev40_7820
-0 Des voix qui viennent\nd'un endroit où il n'y a personne… hein.
+0 Des voix qui viennent\nd'un endroit où il n'y a personne... hein.
 1 En tout cas, allons interroger\nles autres magasins !
 2 Allons à la [CR]boulangerie[C]\net à la [CR]confiserie[C] !
 
 @ev40_7830
-0 Megalothon…\nqu'est-ce qui lui arrive… ?
-1 Cette brume noire…\nce n'est vraiment pas normal !
-2 Attention ! Ce n'est pas\nle Megalothon habituel… !
+0 Megalothon...\nqu'est-ce qui lui arrive... ?
+1 Cette brume noire...\nce n'est vraiment pas normal !
+2 Attention ! Ce n'est pas\nle Megalothon habituel... !
 
 @ev40_8100
 0 Hmm, le seul point commun des victimes,\nc'est qu'elles [CR2]marchaient le soir au Sentier d'Encens[C].
 1 Mais beaucoup de femmes passent par là,\net elles ne se font pas toutes attaquer.
 2 Il y a peut-être une autre raison\npour qu'elles se fassent attaquer.
-3 Les deux filles ont dit qu'on leur avait\n« fixé le visage avec insistance »…
-4 Oui, ça fait un peu peur…
-5 Hmm, le visage, hein…
+3 Les deux filles ont dit qu'on leur avait\n« fixé le visage avec insistance »...
+4 Oui, ça fait un peu peur...
+5 Hmm, le visage, hein...
 6 Bref !\nC'est une grave affaire où seules les filles sont visées !
 7 Iris aussi disait sentir des regards ces derniers temps,\nelle pourrait être la prochaine cible !
 8 Pour protéger ces charmantes demoiselles,\nchaque seconde compte !!
-9 Hm ? Ce ne serait pas\nSakami, là-bas… ?
-10 Mais… ! Je vous souhaite le bonjour,\nprincesse !
-11 Euh… Je vous l'ai dit, je ne suis pas une princesse,\nje m'appelle Iris Hime…
+9 Hm ? Ce ne serait pas\nSakami, là-bas... ?
+10 Mais... ! Je vous souhaite le bonjour,\nprincesse !
+11 Euh... Je vous l'ai dit, je ne suis pas une princesse,\nje m'appelle Iris Hime...
 12 Sakami, tu connais\nIris ?
 13 Ah, mademoiselle Adams.
 14 Cette personne est une princesse !\nN'appelez pas son nom avec tant de familiarité.
 15 Hein ??????
-16 Ah, princesse… Vous êtes splendide aujourd'hui encore.\nLa couleur de vos cheveux s'accorde si bien au cerisier Oni…
+16 Ah, princesse... Vous êtes splendide aujourd'hui encore.\nLa couleur de vos cheveux s'accorde si bien au cerisier Oni...
 17 Sur ce, princesse,\nà bientôt.
-18 Qu… qu'est-ce qui lui prend,\nà Sakami ?
-19 Ce garçon… Depuis le concours Princesse,\nil n'arrête pas de m'appeler « princesse »…
-20 Il dit que j'ai les mêmes yeux, que j'avais forcément\nles cheveux longs… Il me confond avec quelqu'un…
-21 Hmm, les cheveux… ?
-22 Mais oui ! Les deux victimes…\nelles n'avaient pas la même coiffure qu'Iris ?
-23 Ah… Maintenant que tu le dis, c'est vrai !
-24 Peut-être… que ce sont les filles\navec une coiffure comme la mienne qui sont visées… !
-25 … C'est bien possible.
+18 Qu... qu'est-ce qui lui prend,\nà Sakami ?
+19 Ce garçon... Depuis le concours Princesse,\nil n'arrête pas de m'appeler « princesse »...
+20 Il dit que j'ai les mêmes yeux, que j'avais forcément\nles cheveux longs... Il me confond avec quelqu'un...
+21 Hmm, les cheveux... ?
+22 Mais oui ! Les deux victimes...\nelles n'avaient pas la même coiffure qu'Iris ?
+23 Ah... Maintenant que tu le dis, c'est vrai !
+24 Peut-être... que ce sont les filles\navec une coiffure comme la mienne qui sont visées... !
+25 ... C'est bien possible.
 26 Dans ce cas, je vais servir d'appât !!
-28 N… non, Iris !\nEt si on t'attaquait et que tu étais blessée ?!
-29 Si je pouvais servir d'appât à ta place,\nje pourrais me défendre avec la magie…
-30 Mais oui, c'est ça… !\nJe n'ai qu'à devenir Iris !
-31 Hein… ?
-32 Ben oui, je m'habille comme Iris\net je sers d'appât…
-33 Ah… oui… Vraiment désolée, mais…\nIris, tu veux bien jouer l'appât ?
+28 N... non, Iris !\nEt si on t'attaquait et que tu étais blessée ?!
+29 Si je pouvais servir d'appât à ta place,\nje pourrais me défendre avec la magie...
+30 Mais oui, c'est ça... !\nJe n'ai qu'à devenir Iris !
+31 Hein... ?
+32 Ben oui, je m'habille comme Iris\net je sers d'appât...
+33 Ah... oui... Vraiment désolée, mais...\nIris, tu veux bien jouer l'appât ?
 34 Bien sûr ♪ S'il se passe quelque chose,\nje sais que vous viendrez m'aider !
 35 Compte sur nous !\nBon, allons au [CR2]Sentier d'Encens[C] !

@@ -12,7 +12,7 @@
   },
   {
     "source": "ちょっと[聞/き]きたいことがあって…\nタマモっていう[妖怪/ようかい]のこと　なにか[知/し]らない？",
-    "french": "J'ai une question…\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?",
+    "french": "J'ai une question... Tu sais quelque chose\nsur un Yo-kai qui s'appelle Scolo-pendre ?",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "ちょっと[聞/き]きたいことがあって…\nタマモっていう[妖怪/ようかい]のこと　なにか[知/し]らないかな？",
-    "french": "J'ai une question…\nTu saurais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?",
+    "french": "J'ai une question... Tu saurais quelque chose\nsur un Yo-kai qui s'appelle Scolo-pendre ?",
     "review": "manual",
     "locations": [
       [
@@ -34,7 +34,7 @@
   },
   {
     "source": "ちょっと[聞/き]きたいことがあってさ\nタマモっていう[妖怪/ようかい]のこと　なにか[知/し]らないか？",
-    "french": "J'ai une question.\nTu sais quelque chose sur un Yo-kai qui s'appelle Scolo-pendre ?",
+    "french": "J'ai une question. Tu sais quelque chose\nsur un Yo-kai qui s'appelle Scolo-pendre ?",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "タマモ？　う～ん…\nたしか[最近/さいきん]　タマモとかいうヤツに[会/あ]ったような…。",
-    "french": "Scolo-pendre ? Hmm…\nIl me semble que j'ai croisé une certaine Scolo-pendre récemment…",
+    "french": "Scolo-pendre ? Hmm... Il me semble que j'ai\ncroisé une certaine Scolo-pendre récemment...",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "……！！　よかったらタマモについて\n[話/はなし]を[聞/き]かせてくれないかな？",
-    "french": "…… !! Si ça ne te dérange pas,\ntu veux bien nous parler de Scolo-pendre ?",
+    "french": "... !! Si ça ne te dérange pas,\ntu veux bien nous parler de Scolo-pendre ?",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "あっ！　いや…\nなんだったっけ～…　[忘/わす]れちゃったモチ。",
-    "french": "Ah ! Non…\nC'était quoi, déjà… J'ai oublié, mochi.",
+    "french": "Ah ! Non...\nC'était quoi, déjà... J'ai oublié, mochi.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "えっ…！？　[忘/わす]れちゃった…？",
-    "french": "Hein… ?! Tu as oublié… ?",
+    "french": "Hein... ?! Tu as oublié... ?",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "え…　[忘/わす]れちゃった…？",
-    "french": "Hein… Tu as oublié… ?",
+    "french": "Hein... Tu as oublié... ?",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "タマモには　なにか[頼/たの]まれた[気/き]がしたんだけど\nなんだっけな～　[思/おも]い[出/だ]せないモチ～。",
-    "french": "Il me semble que Scolo-pendre m'a demandé quelque chose,\nmais quoi… Je ne m'en souviens plus, mochi.",
+    "french": "Il me semble que Scolo-pendre m'a demandé quelque\nchose, mais quoi... Je ne m'en souviens plus, mochi.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "そういえば　お[腹/なか]がすいたモチ！\nなにか[食/た]べれば　[思/おも]い[出/だ]すかもしれないモチ！",
-    "french": "Au fait, j'ai faim, mochi !\nSi je mange quelque chose, je m'en souviendrai peut-être, mochi !",
+    "french": "Au fait, j'ai faim, mochi ! Si je mange quelque chose,\nje m'en souviendrai peut-être, mochi !",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "ええ～…　[本当/ほんとう]にそれで[思/おも]い[出/だ]すの？",
-    "french": "Quoi… Ça va vraiment t'aider à t'en souvenir ?",
+    "french": "Quoi... Ça va vraiment t'aider à t'en souvenir ?",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "…[本当/ほんとう]にそれで[思/おも]い[出/だ]すの？",
-    "french": "… Ça va vraiment t'aider à t'en souvenir ?",
+    "french": "... Ça va vraiment t'aider à t'en souvenir ?",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "なんだそりゃ…　[本当/ほんとう]にそれで[思/おも]い[出/だ]すのか～？",
-    "french": "C'est quoi, ça… Ça va vraiment t'aider à t'en souvenir ?",
+    "french": "C'est quoi, ça...\nÇa va vraiment t'aider à t'en souvenir ?",
     "review": "manual",
     "locations": [
       [
@@ -188,7 +188,7 @@
   },
   {
     "source": "お[腹/なか]いっぱいになれば　[絶対/ぜったい]に[思/おも]い[出/だ]すモチ！\n[食/た]べ[物/もの]　[持/も]ってきてくれるモチ？",
-    "french": "Avec le ventre plein, je m'en souviendrai, c'est sûr, mochi !\nTu m'apportes à manger, mochi ?",
+    "french": "Avec le ventre plein, je m'en souviendrai, c'est sûr,\nmochi ! Tu m'apportes à manger, mochi ?",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "わかった　[食/た]べ[物/もの]をもってくるよ…\nなにか[食/た]べたいものは　ある？",
-    "french": "D'accord, je t'apporte à manger…\nTu as envie de quelque chose ?",
+    "french": "D'accord, je t'apporte à manger...\nTu as envie de quelque chose ?",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "わかった　[食/た]べ[物/もの]をもってくるわ…\nなにか[食/た]べたいものは　ある？",
-    "french": "D'accord, je t'apporte à manger…\nTu as envie de quelque chose ?",
+    "french": "D'accord, je t'apporte à manger...\nTu as envie de quelque chose ?",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "[仕方/しかた]ないな　なんか[食/た]べ[物/もの]もってくるよ…\nなにが[食/た]べたいんだ？",
-    "french": "Bon, tant pis, je t'apporte à manger…\nTu veux manger quoi ?",
+    "french": "Bon, tant pis, je t'apporte à manger...\nTu veux manger quoi ?",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "じゃあ[CG2]バーガーおにぎり[C]が[食/た]べたいモチ！\nそれを[食/た]べれば　[思/おも]い[出/だ]せる[気/き]がするモチ！",
-    "french": "Alors je veux une [CG2]Galette de riz[C], mochi !\nSi je la mange, je crois que je m'en souviendrai, mochi !",
+    "french": "Alors je veux une [CG2]Galette de riz[C], mochi ! Si je\nla mange, je crois que je m'en souviendrai, mochi !",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "[CG2]バーガーおにぎり[C]かぁ…\nすぐ[持/も]ってくるよ。",
-    "french": "Une [CG2]Galette de riz[C]…\nJe te l'apporte tout de suite.",
+    "french": "Une [CG2]Galette de riz[C]...\nJe te l'apporte tout de suite.",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "[CG2]バーガーおにぎり[C]かぁ…\nすぐ[持/も]ってくるね。",
-    "french": "Une [CG2]Galette de riz[C]…\nJe te l'apporte tout de suite.",
+    "french": "Une [CG2]Galette de riz[C]...\nJe te l'apporte tout de suite.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "[CG2]バーガーおにぎり[C]か…\nすぐ[持/も]ってくるから　[待/ま]っててくれ。",
-    "french": "Une [CG2]Galette de riz[C]…\nJe te l'apporte tout de suite, attends-moi.",
+    "french": "Une [CG2]Galette de riz[C]...\nJe te l'apporte tout de suite, attends-moi.",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "あら～　それは[残念/ざんねん]モチ～。\nこれじゃあ　[思/おも]い[出/だ]せないモチねぇ…。",
-    "french": "Oh, quel dommage, mochi.\nComme ça, je ne vais pas m'en souvenir, mochi…",
+    "french": "Oh, quel dommage, mochi.\nComme ça, je ne vais pas m'en souvenir, mochi...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[CG2]バーガーおにぎり[C]を[食/た]べれば\nタマモのことを[思/おも]い[出/だ]す[気/き]がするモチ！",
-    "french": "Si je mange une [CG2]Galette de riz[C],\nje crois que je me souviendrai de Scolo-pendre, mochi !",
+    "french": "Si je mange une [CG2]Galette de riz[C], je crois que\nje me souviendrai de Scolo-pendre, mochi !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "バーガーおにぎりは\nどこかの[CR2]コンビニ[C]で[買/か]えるんだっけ…？",
-    "french": "Les galettes de riz, ça s'achète\ndans une [CR2]supérette[C], non… ?",
+    "french": "Les galettes de riz, ça s'achète\ndans une [CR2]supérette[C], non... ?",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "バーガーおにぎりは\nどこかの[CR2]コンビニ[C]で[買/か]えたよな…？",
-    "french": "Les galettes de riz, ça s'achetait\ndans une [CR2]supérette[C], non… ?",
+    "french": "Les galettes de riz, ça s'achetait\ndans une [CR2]supérette[C], non... ?",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "[CG2]バーガーおにぎり[C]を[食/た]べないと\nタマモのことは[思/おも]い[出/だ]せそうにないモチねえ…。",
-    "french": "Si je ne mange pas de [CG2]Galette de riz[C],\nje ne vais pas me souvenir de Scolo-pendre, mochi…",
+    "french": "Si je ne mange pas de [CG2]Galette de riz[C],\nje ne vais pas me souvenir de Scolo-pendre, mochi...",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "[大玉/おおだま]バクダンおにぎりは\n[CR2][妖魔界/ようまかい][C]にあるお[店/みせ]で[買/か]えるんだっけ…？",
-    "french": "Le riz gourmand, ça s'achète\ndans une boutique du [CR2]monde des Yo-kai[C], non… ?",
+    "french": "Le riz gourmand, ça s'achète\ndans une boutique du [CR2]monde des Yo-kai[C], non... ?",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "[CG2][大玉/おおだま]バクダンおにぎり[C]を[食/た]べないと\nタマモのことは[思/おも]い[出/だ]せそうにないモチねえ…。",
-    "french": "Si je ne mange pas de [CG2]Riz gourmand[C],\nje ne vais pas me souvenir de Scolo-pendre, mochi…",
+    "french": "Si je ne mange pas de [CG2]Riz gourmand[C],\nje ne vais pas me souvenir de Scolo-pendre, mochi...",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "な～んか　[足元/あしもと]みられてる\nような[気/き]がするんですが…。",
-    "french": "J'ai un peu l'impression\nqu'il profite de nous…",
+    "french": "J'ai un peu l'impression\nqu'il profite de nous...",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "とにかく　[CG]バーガーおにぎり[C]を\n[用意/ようい]するしかないか…。",
-    "french": "En tout cas, il ne reste plus qu'à préparer\nune [CG]Galette de riz[C]…",
+    "french": "En tout cas, il ne reste plus qu'à préparer\nune [CG]Galette de riz[C]...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "…[次/つぎ]でタマモのこと\n[思/おも]い[出/だ]せれば　いいけど…。",
-    "french": "… J'espère que la prochaine fois,\nil se souviendra de Scolo-pendre…",
+    "french": "... J'espère que la prochaine fois,\nil se souviendra de Scolo-pendre...",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "……！！　[本当/ほんとう]にくれるの！？　ありがとう！",
-    "french": "…… !! Tu me le donnes vraiment ?! Merci !",
+    "french": "... !! Tu me le donnes vraiment ?! Merci !",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "あいじょうを[感/かん]じたよ…。\n[心/こころ]が[満/み]たされたから　ボクは[帰/かえ]ることにするよ。",
-    "french": "J'ai senti de l'affection…\nMon cœur est comblé, alors je rentre.",
+    "french": "J'ai senti de l'affection...\nMon cœur est comblé, alors je rentre.",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "ふぅ…　みんな[帰/かえ]ってくれたわね。\n[手伝/てつだ]ってくれて　ありがとう。",
-    "french": "Ouf… Ils sont tous partis.\nMerci de m'avoir aidée.",
+    "french": "Ouf... Ils sont tous partis.\nMerci de m'avoir aidée.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "[人/ひと]の[魂/たましい]をうばう[妖怪/ようかい]　タマモ…\n[彼女/かのじょ]…　[実/じつ]はね…",
-    "french": "Scolo-pendre, la Yo-kai qui vole les âmes…\nEn fait, elle…",
+    "french": "Scolo-pendre, la Yo-kai qui vole les âmes...\nEn fait, elle...",
     "review": "manual",
     "locations": [
       [
@@ -628,7 +628,7 @@
   },
   {
     "source": "ああ[見/み]えて[意外/いがい]と　『グルメ』なのよ。",
-    "french": "… elle est plutôt « gourmet », malgré les apparences.",
+    "french": "... elle est plutôt « gourmet », malgré les apparences.",
     "review": "manual",
     "locations": [
       [
@@ -639,7 +639,7 @@
   },
   {
     "source": "なんだって…？",
-    "french": "Comment… ?",
+    "french": "Comment... ?",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "え…　グルメって…。",
-    "french": "Hein… Gourmet… ?",
+    "french": "Hein... Gourmet... ?",
     "review": "manual",
     "locations": [
       [
@@ -661,7 +661,7 @@
   },
   {
     "source": "[聞/き]いたことない？\n『グルメ』っていうのは　[食/しょく]にうるさいって[意味/いみ]よ。",
-    "french": "Vous ne connaissez pas ?\n« Gourmet », ça veut dire qu'elle est très difficile sur la nourriture.",
+    "french": "Vous ne connaissez pas ? « Gourmet »,\nça veut dire qu'elle est très difficile sur la nourriture.",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "それって　どういう…。",
-    "french": "Comment ça…",
+    "french": "Comment ça...",
     "review": "manual",
     "locations": [
       [
@@ -716,7 +716,7 @@
   },
   {
     "source": "そういえば　ここってなんのお[店/みせ]なんですか？\nやっぱり　お[酒/さけ]とか…？",
-    "french": "Au fait, c'est quoi comme établissement, ici ?\nUn bar… avec de l'alcool… ?",
+    "french": "Au fait, c'est quoi comme établissement, ici ?\nUn bar... avec de l'alcool... ?",
     "review": "manual",
     "locations": [
       [
@@ -738,7 +738,7 @@
   },
   {
     "source": "え～っと　たしか…。",
-    "french": "Euh, c'était…",
+    "french": "Euh, c'était...",
     "review": "manual",
     "locations": [
       [
@@ -760,7 +760,7 @@
   },
   {
     "source": "スナックって　そっちのスナック！？",
-    "french": "Un bar… à chips ?!",
+    "french": "Un bar... à chips ?!",
     "review": "manual",
     "locations": [
       [
@@ -771,7 +771,7 @@
   },
   {
     "source": "じゃあ　あのお[客/きゃく]さんたち\nスナック[菓子/がし]でテンション[上/あ]がってただけなんだ…。",
-    "french": "Alors ces clients étaient juste\nsurexcités à cause des chips…",
+    "french": "Alors ces clients étaient juste\nsurexcités à cause des chips...",
     "review": "manual",
     "locations": [
       [
@@ -804,7 +804,7 @@
   },
   {
     "source": "ハハハ…　はい…。",
-    "french": "Haha… Oui…",
+    "french": "Haha... Oui...",
     "review": "manual",
     "locations": [
       [

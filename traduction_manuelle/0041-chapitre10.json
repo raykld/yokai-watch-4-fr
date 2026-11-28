@@ -1,7 +1,7 @@
 [
   {
     "source": "[楽/たの]しかった[冒険/ぼうけん]の[日々/ひび]も[終/お]わって\nいつもの[夏休/なつやす]みに[帰/かえ]ってきましたが…",
-    "french": "Les jours d'aventure si amusants sont terminés,\net les vacances d'été habituelles sont revenues…",
+    "french": "Les jours d'aventure si amusants sont terminés,\net les vacances d'été habituelles sont revenues...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "ふっふっふ…！",
-    "french": "Hé hé hé… !",
+    "french": "Hé hé hé... !",
     "review": "manual",
     "locations": [
       [
@@ -67,7 +67,7 @@
   },
   {
     "source": "まるで　デートの[約束/やくそく]でもしたかのような\nハシャぎようですね…。",
-    "french": "Il s'excite comme s'il avait\nobtenu un rendez-vous galant…",
+    "french": "Il s'excite comme s'il avait\nobtenu un rendez-vous galant...",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "<NAME_FUMI_8888>ちゃんが　オレの[部屋/へや]に[来/く]る！\nなんて[感動的/かんどうてき]な[日/ひ]なんだ…！！",
-    "french": "<NAME_FUMI_8888> vient dans ma chambre !\nQuelle journée émouvante… !!",
+    "french": "<NAME_FUMI_8888> vient dans ma chambre !\nQuelle journée émouvante... !!",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "[実/じつ]はさ…　オレ　[気/き]になってるコトがあるんだ！\nみんな　ちょっと[聞/き]いてくれる？",
-    "french": "En fait… il y a un truc qui m'intrigue !\nVous voulez bien m'écouter ?",
+    "french": "En fait... il y a un truc qui m'intrigue !\nVous voulez bien m'écouter ?",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "うむ…　その[様子/ようす]だと　お[前/まえ]たちの[求/もと]めていた\n『[次/つぎ]のエンマ』は　[無事/ぶじ]に[救/すく]えたようだな。",
-    "french": "Hmm… À vous voir, vous avez réussi\nà sauver le « prochain Enma » que vous cherchiez.",
+    "french": "Hmm... À vous voir, vous avez réussi\nà sauver le « prochain Enma » que vous cherchiez.",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "さすが　[閻魔大王様/えんまだいおうさま]…\nなんでもお[見通/みとお]しみたいだね。",
-    "french": "Le grand roi Enma est vraiment\nau courant de tout…",
+    "french": "Le grand roi Enma est vraiment\nau courant de tout...",
     "review": "manual",
     "locations": [
       [
@@ -265,7 +265,7 @@
   },
   {
     "source": "フ…　[顔/かお]を[見/み]れば　たいていのことはわかる。",
-    "french": "Hé… Il suffit de voir un visage pour comprendre la plupart des choses.",
+    "french": "Hé... Il suffit de voir un visage\npour comprendre la plupart des choses.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "たとえば　お[前/まえ]たちが\n『[別/べつ]の[世界/せかい]から[来/き]た』ということもな…。",
-    "french": "Par exemple, que vous êtes\n« venus d'un autre monde »…",
+    "french": "Par exemple, que vous êtes\n« venus d'un autre monde »...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "この[者/もの]たちが　[未来/みらい]から…！？",
-    "french": "Ces enfants… viennent du futur… ?!",
+    "french": "Ces enfants... viennent du futur... ?!",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "フフ…　やはりな。\nお[前/まえ]たちは　[不思議/ふしぎ]な[子/こ]らだと[思/おも]っていたのだ。",
-    "french": "Hé… Je m'en doutais.\nJe vous trouvais bien mystérieux.",
+    "french": "Hé... Je m'en doutais.\nJe vous trouvais bien mystérieux.",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "そうか…　[紫炎/しえん]は　[生/う]まれ[変/か]わることができたか。",
-    "french": "Je vois… Lux a donc pu renaître.",
+    "french": "Je vois... Lux a donc pu renaître.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "[人間/にんげん]と[妖怪/ようかい]を[守/まも]る\n[優/やさ]しき『エンマ』となったのだな…。",
-    "french": "Il est devenu un « Enma » bienveillant,\nqui protège humains et Yo-kai…",
+    "french": "Il est devenu un « Enma » bienveillant,\nqui protège humains et Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "それにしても　お[前/まえ]たちの[世/よ]では\nもう[大王/だいおう]の[任/にん]を[降/お]りているとは…。",
-    "french": "Et pourtant, dans votre monde,\nil a déjà quitté ses fonctions de grand roi…",
+    "french": "Et pourtant, dans votre monde,\nil a déjà quitté ses fonctions de grand roi...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "[今/いま]は　カイラ[様/さま]という　イザナ[族/ぞく]の[大王様/だいおうさま]が\nエンマ[様/さま]の[代/か]わりに　[妖魔界/ようまかい]を[治/おさ]めておられます。",
-    "french": "Aujourd'hui, c'est le roi Ananta, un grand roi de la famille Izana,\nqui gouverne le monde des Yo-kai à la place du seigneur Enma.",
+    "french": "Aujourd'hui, c'est le roi Ananta, de la famille Izana,\nqui gouverne à la place du seigneur Enma.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "なんと…　ミカド[族/ぞく]と[対立/たいりつ]していた\nイザナ[族/ぞく]が　[妖魔界/ようまかい]の[王/おう]に！？",
-    "french": "Comment… La famille Izana, rivale des Mikado,\nrègne sur le monde des Yo-kai ?!",
+    "french": "Comment... La famille Izana, rivale des Mikado,\nrègne sur le monde des Yo-kai ?!",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "そうか…　ふふ　[時代/じだい]は[変/か]わるものだな。",
-    "french": "Je vois… Hé hé, les temps changent.",
+    "french": "Je vois... Hé hé, les temps changent.",
     "review": "manual",
     "locations": [
       [

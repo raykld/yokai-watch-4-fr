@@ -1,7 +1,7 @@
 [
   {
     "source": "よくぞ　[我/われ]の[試練/しれん]に[打/う]ち[勝/か]った…。",
-    "french": "Tu as triomphé de mon épreuve…",
+    "french": "Tu as triomphé de mon épreuve...",
     "review": "manual",
     "locations": [
       [
@@ -23,7 +23,7 @@
   },
   {
     "source": "[我/わ]が[力/ちから]の[封印/ふういん]を[解/と]き[放/はな]ち　[真/しん]の[使/つか]い[手/て]に[宿/やど]さん…",
-    "french": "Je libère le sceau de mon pouvoir pour le confier à son véritable porteur…",
+    "french": "Je libère le sceau de mon pouvoir\npour le confier à son véritable porteur...",
     "review": "manual",
     "locations": [
       [
@@ -45,7 +45,7 @@
   },
   {
     "source": "フドウ[雷鳴剣/らいめいけん]…！！",
-    "french": "La Lame foudroyante… !!",
+    "french": "La Lame foudroyante... !!",
     "review": "manual",
     "locations": [
       [
@@ -56,7 +56,7 @@
   },
   {
     "source": "ありがとう　[不動明王/ふどうみょうおう]。\nそれに　[朱雀/すざく]　[玄武/げんぶ]　[白虎/びゃっこ]　[阿修羅/あしゅら]…。",
-    "french": "Merci, Fudo Myou.\nEt merci, Suzaku, Genbu, Byakko, Azura…",
+    "french": "Merci, Fudo Myou.\nEt merci, Suzaku, Genbu, Byakko, Azura...",
     "review": "manual",
     "locations": [
       [
@@ -89,7 +89,7 @@
   },
   {
     "source": "[今/いま]ここに　[全/すべ]ての[剣武魔神/けんぶまじん]が\nお[主/ぬし]を　[真/しん]の[力/ちから]の[使/つか]い[手/て]と[認/みと]めた。",
-    "french": "À présent, tous les dieux guerriers\nte reconnaissent comme le véritable porteur de leur pouvoir.",
+    "french": "À présent, tous les dieux guerriers te reconnaissent\ncomme le véritable porteur de leur pouvoir.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "[月浪/つきなみ]<NAME_TOUMA_888>よ…\n[我/われ]らは　お[主/ぬし]に[語/かた]らねばならぬことがある。",
-    "french": "<NAME_TOUMA_888> Tsukinami…\nnous devons te raconter quelque chose.",
+    "french": "<NAME_TOUMA_888> Tsukinami...\nnous devons te raconter quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "[我/われ]ら[剣武魔神/けんぶまじん]が　なぜ[妖聖剣/ようせいけん]を[守護/しゅご]していたのか\n[我/われ]らがなぜ　[空亡/そらなき]を[解放/かいほう]させたのか…。",
-    "french": "Pourquoi nous, les dieux guerriers, protégions les épées sacrées,\net pourquoi nous avons laissé Mavrilyos se libérer…",
+    "french": "Pourquoi nous, dieux guerriers, gardions les épées,\net pourquoi nous avons laissé Mavrilyos se libérer...",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "[剣武魔神/けんぶまじん]の　[真実/しんじつ]…。\n[教/おし]えてくれ　[不動明王/ふどうみょうおう]。",
-    "french": "La vérité sur les dieux guerriers…\nDis-la-moi, Fudo Myou.",
+    "french": "La vérité sur les dieux guerriers...\nDis-la-moi, Fudo Myou.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "はるか[昔/むかし]…　[五本/ごほん]の[妖聖剣/ようせいけん]は\n[空亡/そらなき]によって[呪/のろ]われた　おそろしき[魔剣/まけん]であった。",
-    "french": "Il y a très longtemps… les cinq épées sacrées\nétaient de terribles lames maudites par Mavrilyos.",
+    "french": "Il y a très longtemps... les cinq épées sacrées\nétaient de terribles lames maudites par Mavrilyos.",
     "review": "manual",
     "locations": [
       [
@@ -144,7 +144,7 @@
   },
   {
     "source": "[妖聖剣/ようせいけん]が…　[呪/のろ]われていた…？",
-    "french": "Les épées sacrées… étaient maudites… ?",
+    "french": "Les épées sacrées... étaient maudites... ?",
     "review": "manual",
     "locations": [
       [
@@ -155,7 +155,7 @@
   },
   {
     "source": "[左様/さよう]。　かつて[空亡/そらなき]の[手/て]によって　[呪/のろ]われた[妖聖剣/ようせいけん]…。\n[我/われ]らはそれに[宿/やど]り　[空亡/そらなき]を[封/ふう]じたのだ。",
-    "french": "Exactement. Ces épées maudites jadis par Mavrilyos…\nnous sommes venus les habiter pour sceller Mavrilyos.",
+    "french": "Exactement. Ces épées jadis maudites par Mavrilyos...\nnous les habitons pour le sceller.",
     "review": "manual",
     "locations": [
       [
@@ -166,7 +166,7 @@
   },
   {
     "source": "そして　[数/すう][千年/せんねん]のもの[間/あいだ]　[妖聖剣/ようせいけん]を[守護/しゅご]してきた。\nそれが[我々/われわれ]『[剣武魔神/けんぶまじん]』なのだ。",
-    "french": "Et pendant des milliers d'années, nous avons protégé les épées sacrées.\nVoilà ce que nous sommes, nous, les « dieux guerriers ».",
+    "french": "Pendant des millénaires, nous avons gardé les épées.\nVoilà ce que sont les « dieux guerriers ».",
     "review": "manual",
     "locations": [
       [
@@ -177,7 +177,7 @@
   },
   {
     "source": "でも　[妖/よう][聖/せい][剣/けん]がそろったことで\n[空亡/そらなき]が[復活/ふっかつ]してしまった…　[一体/いったい]どうして…？　　",
-    "french": "Mais quand les épées sacrées ont été réunies,\nMavrilyos est ressuscité… Pourquoi… ?",
+    "french": "Mais quand les épées sacrées ont été réunies,\nMavrilyos est ressuscité... Pourquoi... ?",
     "review": "manual",
     "locations": [
       [
@@ -199,7 +199,7 @@
   },
   {
     "source": "えっ…！\n[空亡/そらなき]を…　[復活/ふっかつ]させることが…？",
-    "french": "Hein… !\nFaire ressusciter… Mavrilyos… ?",
+    "french": "Hein... !\nFaire ressusciter... Mavrilyos... ?",
     "review": "manual",
     "locations": [
       [
@@ -210,7 +210,7 @@
   },
   {
     "source": "かつての[我々/われわれ]は　[空亡/そらなき]のおぞましい[怨念/おんねん]を\nただ　[封/ふう]じることしかできなかったが…",
-    "french": "Autrefois, nous ne pouvions que sceller\nl'abominable rancœur de Mavrilyos…",
+    "french": "Autrefois, nous ne pouvions que sceller\nl'abominable rancœur de Mavrilyos...",
     "review": "manual",
     "locations": [
       [
@@ -221,7 +221,7 @@
   },
   {
     "source": "[五本/ごほん]の[妖聖剣/ようせいけん]を[操/あやつ]る　[魔導鏡使/まどうきょうつか]いが[現/あらわ]れれば\n[奴/やつ]の[怨念/おんねん]を[打/う]ち[払/はら]うこともできたのだ。",
-    "french": "Mais si un porteur de miroir capable de manier les cinq épées sacrées apparaissait,\nil pourrait dissiper sa rancœur.",
+    "french": "Mais un porteur de miroir maniant les cinq épées\npourrait dissiper sa rancœur.",
     "review": "manual",
     "locations": [
       [
@@ -243,7 +243,7 @@
   },
   {
     "source": "[魔導鏡使/まどうきょうつか]いと[妖聖剣/ようせいけん]を[集/つど]わせ　[空亡/そらなき]を[打/う]ち[倒/たお]す…\nそれが[我/われ]らの[宿命/しゅくめい]だったのだ。",
-    "french": "Réunir le porteur de miroir et les épées sacrées, et terrasser Mavrilyos…\ntel était notre destin.",
+    "french": "Réunir le porteur de miroir et les épées sacrées,\net terrasser Mavrilyos... tel était notre destin.",
     "review": "manual",
     "locations": [
       [
@@ -254,7 +254,7 @@
   },
   {
     "source": "[僕/ぼく]が…　[空亡/そらなき]を[倒/たお]す　カギだったのか…。",
-    "french": "J'étais… la clé pour vaincre Mavrilyos…",
+    "french": "J'étais... la clé pour vaincre Mavrilyos...",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "だが…　[長/なが]き[時間/じかん]で[力/ちから]を[増/ま]した　[空亡/そらなき]の[怨念/おんねん]は\n[封印/ふういん]から[抜/ぬ]け[出/だ]す[力/ちから]を[得/え]てしまった。",
-    "french": "Mais… renforcée par le temps, la rancœur de Mavrilyos\na acquis le pouvoir de s'échapper du sceau.",
+    "french": "Mais, renforcée par le temps, sa rancœur\na pu s'échapper du sceau.",
     "review": "manual",
     "locations": [
       [
@@ -287,7 +287,7 @@
   },
   {
     "source": "そしてその[怨念/おんねん]で　[悪/あ]しき『[真/しん][魔/ま]』をあやつり…\n[自/みずか]らを[復活/ふっかつ]させる[手段/しゅだん]をも　[知/し]ることとなったのだ。",
-    "french": "Par cette rancœur, il a manipulé les maléfiques « Milyos »…\net a même découvert le moyen de se ressusciter.",
+    "french": "Par cette rancœur, il a manipulé les « Milyos »...\net trouvé comment se ressusciter.",
     "review": "manual",
     "locations": [
       [
@@ -298,7 +298,7 @@
   },
   {
     "source": "あとは　お[前/まえ]さんも[知/し]ってのとおりさ。\n[空亡/そらなき]はウソの[伝承/でんしょう]で　[妖聖剣/ようせいけん]を[鬼族/おにぞく]に[集/あつ]めさせ…",
-    "french": "La suite, tu la connais.\nAvec une fausse légende, Mavrilyos a fait réunir les épées sacrées par le clan des onis…",
+    "french": "La suite, tu la connais. Par une fausse légende,\nil a fait réunir les épées par les oni...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "[五本/ごほん]の[妖/よう][聖/せい][剣/けん]を[使/つか]って　[自/みずか]らを[解放/かいほう]するに[至/いた]った…\nってワケよ。",
-    "french": "et il s'est libéré grâce aux cinq épées sacrées…\nVoilà toute l'histoire.",
+    "french": "et il s'est libéré grâce aux cinq épées sacrées...\nVoilà toute l'histoire.",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "みんなの[封印/ふういん]は\n[空亡/そらなき]に　[利用/りよう]されてしまったんだね…。",
-    "french": "Vos sceaux ont été utilisés\npar Mavrilyos…",
+    "french": "Vos sceaux ont été utilisés\npar Mavrilyos...",
     "review": "manual",
     "locations": [
       [
@@ -331,7 +331,7 @@
   },
   {
     "source": "[汝/なんじ]の[目覚/めざ]めは[不完全/ふかんぜん]ではあったが　この[機/き]は[逃/のが]せぬ。\n[我々/われわれ]も　[空亡/そらなき]の[思惑/おもわく]に[乗/の]るしかなかったのだ。",
-    "french": "Ton éveil était incomplet, mais nous ne pouvions pas laisser passer cette occasion.\nNous n'avions pas d'autre choix que de suivre le plan de Mavrilyos.",
+    "french": "Ton éveil était incomplet, mais l'occasion était unique.\nNous devions suivre le plan de Mavrilyos.",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "しかし…　[想定/そうてい]よりも[早/はや]い　[空亡/そらなき]の[解放/かいほう]は\n[妖魔界/ようまかい]に　[大/おお]いなる[脅威/きょうい]をもたらしてしまった…。",
-    "french": "Mais… la libération plus précoce que prévu de Mavrilyos\na fait peser une grande menace sur le monde des Yo-kai…",
+    "french": "Mais la libération trop précoce de Mavrilyos\nmenace gravement le monde des Yo-kai...",
     "review": "manual",
     "locations": [
       [
@@ -353,7 +353,7 @@
   },
   {
     "source": "[今度/こんど]こそ[空亡/そらなき]をブッ[倒/たお]す！\nそれが　オレたちにできる　せめてもの[償/つぐな]いだ…。",
-    "french": "Cette fois, on va écraser Mavrilyos !\nC'est la moindre des choses qu'on puisse faire pour réparer…",
+    "french": "Cette fois, on va écraser Mavrilyos ! C'est la moindre\ndes choses qu'on puisse faire pour réparer...",
     "review": "manual",
     "locations": [
       [
@@ -364,7 +364,7 @@
   },
   {
     "source": "…わかった。　[僕/ぼく]らの[手/て]で　[必/かなら]ずみんなを[助/たす]けよう。",
-    "french": "… J'ai compris. On sauvera tout le monde de nos propres mains, c'est promis.",
+    "french": "... J'ai compris. On sauvera tout le monde\nde nos propres mains, c'est promis.",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "でも…　[剣武魔神/けんぶまじん]の[宿命/しゅくめい]…\nなぜ　[今/いま]まで[話/はな]してくれなかったの？",
-    "french": "Mais… le destin des dieux guerriers…\npourquoi ne me l'avez-vous pas dit plus tôt ?",
+    "french": "Mais... le destin des dieux guerriers...\npourquoi ne me l'avez-vous pas dit plus tôt ?",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "…[空亡/そらなき]の[怨念/おんねん]を　[世界/せかい]から[完全/かんぜん]に[消/け]し[去/さ]るには\n[奴/やつ]の[心/こころ]に[渦巻/うずま]く　[憎/にく]しみを[清/きよ]めねばならぬ。",
-    "french": "… Pour effacer complètement la rancœur de Mavrilyos du monde,\nil faut purifier la haine qui tourbillonne dans son cœur.",
+    "french": "... Pour effacer sa rancœur du monde,\nil faut purifier la haine qui tourbillonne en lui.",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "だが…　[魔導鏡使/まどうきょうつか]いの[力/ちから]で　[空亡/そらなき]を[討/う]つという\n[我/われ]らの[目的/もくてき]まで　[気付/きづ]かれるわけにはいかなかった。",
-    "french": "Mais… il ne fallait pas qu'il découvre notre but :\nl'abattre par le pouvoir d'un porteur de miroir.",
+    "french": "Mais... il ne fallait pas qu'il découvre notre but :\nl'abattre par le pouvoir d'un porteur de miroir.",
     "review": "manual",
     "locations": [
       [
@@ -408,7 +408,7 @@
   },
   {
     "source": "[空亡/そらなき]がそれを[知/し]りゃ…　どんな[手段/しゅだん]を[使/つか]っても\nお[前/まえ]さんの[命/いのち]を　[狙/ねら]いに[来/く]るからよ。",
-    "french": "Si Mavrilyos l'avait su… il aurait utilisé tous les moyens\npour s'en prendre à ta vie.",
+    "french": "Si Mavrilyos l'avait su... il aurait utilisé tous\nles moyens pour s'en prendre à ta vie.",
     "review": "manual",
     "locations": [
       [
@@ -419,7 +419,7 @@
   },
   {
     "source": "そなたは[我/われ]らの[希望/きぼう]…　どうしても[守/まも]りたかったのだ。\n[今/いま]まで[黙/だま]っていて　すまなかった。",
-    "french": "Tu es notre espoir… Nous voulions te protéger à tout prix.\nPardonne-nous de nous être tus jusqu'ici.",
+    "french": "Tu es notre espoir... Nous voulions te protéger\nà tout prix. Pardonne-nous de nous être tus jusqu'ici.",
     "review": "manual",
     "locations": [
       [
@@ -430,7 +430,7 @@
   },
   {
     "source": "[僕/ぼく]を　[守/まも]るために…。",
-    "french": "Pour me protéger…",
+    "french": "Pour me protéger...",
     "review": "manual",
     "locations": [
       [
@@ -441,7 +441,7 @@
   },
   {
     "source": "つらい[思/おも]いをさせちまったな…。\nだから[今/いま]こそ…　お[前/まえ]にすべての[力/ちから]を[捧/ささ]げるぜ。",
-    "french": "On t'a fait souffrir…\nAlors maintenant… on t'offre tout notre pouvoir.",
+    "french": "On t'a fait souffrir...\nAlors maintenant... on t'offre tout notre pouvoir.",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "わかったよ　みんな…。\n[僕/ぼく]　きっと　[空亡/そらなき]を[止/と]めてみせる。",
-    "french": "D'accord, tout le monde…\nJe vais arrêter Mavrilyos, c'est promis.",
+    "french": "D'accord, tout le monde...\nJe vais arrêter Mavrilyos, c'est promis.",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "お[主/ぬし]と[共/とも]に[剣/けん]を[振/ふ]るえば　[我/われ]も[心強/こころづよ]い。\nそれに…",
-    "french": "Manier l'épée à tes côtés me rassure aussi.\nEt puis…",
+    "french": "Manier l'épée à tes côtés me rassure aussi.\nEt puis...",
     "review": "manual",
     "locations": [
       [
@@ -496,7 +496,7 @@
   },
   {
     "source": "[腹/はら]いっぱいチョコボー[食/く]って　[強/つよ]くならなきゃな！\nなんたってオレ[様/さま]は　[最強/さいきょう]を[越/こ]えるんだからよ！！",
-    "french": "Faut que je mange plein de barres chocolat pour devenir fort !\nAprès tout, le grand moi va dépasser le plus fort !!",
+    "french": "Faut que je mange plein de barres choco pour être\nfort ! Le grand moi va dépasser le plus fort !!",
     "review": "manual",
     "locations": [
       [
@@ -518,7 +518,7 @@
   },
   {
     "source": "どうした…　[不動明王/ふどうみょうおう]は[戦/たたか]わぬのか？\n[戦/たたか]いの[準備/じゅんび]が　[出来/でき]ておらぬようだが。",
-    "french": "Qu'y a-t-il… Fudo Myou ne combat pas ?\nVous ne semblez pas prêts pour le combat.",
+    "french": "Qu'y a-t-il... Fudo Myou ne combat pas ?\nVous ne semblez pas prêts pour le combat.",
     "review": "manual",
     "locations": [
       [
@@ -529,7 +529,7 @@
   },
   {
     "source": "しまった…　[CG2][不動明王/ふどうみょうおう]ボーイ[C]を　[CR2]バトルメンバー[C]に\n[入/い]れておかなくちゃ。",
-    "french": "Zut… Il faut que je mette [CG2]Fudo-Myou Jr[C]\ndans mon [CR2]équipe de combat[C].",
+    "french": "Zut... Il faut que je mette [CG2]Fudo-Myou Jr[C]\ndans mon [CR2]équipe de combat[C].",
     "review": "manual",
     "locations": [
       [
@@ -540,7 +540,7 @@
   },
   {
     "source": "[不動明王/ふどうみょうおう]の[真/しん]の[力/ちから]を[引/ひ]き[出/だ]すため\n[我/われ]らと[戦/たたか]う　[覚悟/かくご]はできたか…？<SEL0001/0/1>",
-    "french": "Pour faire ressortir le vrai pouvoir de Fudo Myou,\nêtes-vous prêts à nous affronter… ?<SEL0001/0/1>",
+    "french": "Pour faire ressortir le vrai pouvoir de Fudo Myou,\nêtes-vous prêts à nous affronter... ?<SEL0001/0/1>",
     "review": "manual",
     "locations": [
       [
@@ -551,7 +551,7 @@
   },
   {
     "source": "ああ…　もちろん！\n[僕/ぼく]もボーイも　[本気/ほんき]で[行/い]くよ！！",
-    "french": "Oui… Bien sûr !\nJr et moi, on va y aller à fond !!",
+    "french": "Oui... Bien sûr !\nJr et moi, on va y aller à fond !!",
     "review": "manual",
     "locations": [
       [
@@ -562,7 +562,7 @@
   },
   {
     "source": "よい[目/め]だ…　ではゆくぞ\n[月浪/つきなみ]<NAME_TOUMA_888>！！",
-    "french": "Bon regard… Alors, en garde,\n<NAME_TOUMA_888> Tsukinami !!",
+    "french": "Bon regard... Alors, en garde,\n<NAME_TOUMA_888> Tsukinami !!",
     "review": "manual",
     "locations": [
       [
@@ -573,7 +573,7 @@
   },
   {
     "source": "[我/われ]らに[挑/いど]むには　まだ[力/ちから]が[足/た]りぬか？\n[急/いそ]ぐがよい　[月浪/つきなみ]<NAME_TOUMA_888>…。",
-    "french": "Tu n'as pas encore assez de force pour nous défier ?\nDépêche-toi, <NAME_TOUMA_888> Tsukinami…",
+    "french": "Tu n'as pas encore assez de force pour nous défier ?\nDépêche-toi, <NAME_TOUMA_888> Tsukinami...",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "そうか…　[CG2][不動明王/ふどうみょうおう]ボーイ[C]は\n[CR2]メインメンバー[C]から[外/はず]しておかなくちゃな。",
-    "french": "C'est vrai… Il faut que je retire\n[CG2]Fudo-Myou Jr[C] de l'[CR2]équipe principale[C].",
+    "french": "C'est vrai... Il faut que je retire\n[CG2]Fudo-Myou Jr[C] de l'[CR2]équipe principale[C].",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "おっし　じゃあ[始/はじ]めるか…！",
-    "french": "Bon, on commence… !",
+    "french": "Bon, on commence... !",
     "review": "manual",
     "locations": [
       [
@@ -650,7 +650,7 @@
   },
   {
     "source": "おう！　この[血/ち]の[騒/さわ]ぎ…\n[昔/むかし]のケンカを　[思/おも]い[出/だ]すぜ！！",
-    "french": "Ouais ! Ce sang qui bouillonne…\nça me rappelle nos vieilles bagarres !!",
+    "french": "Ouais ! Ce sang qui bouillonne...\nça me rappelle nos vieilles bagarres !!",
     "review": "manual",
     "locations": [
       [
@@ -672,7 +672,7 @@
   },
   {
     "source": "[汝/なんじ]らの[力/ちから]…　しかと[受/う]け[止/と]めた…！",
-    "french": "Votre force… nous l'avons bien reçue… !",
+    "french": "Votre force... nous l'avons bien reçue... !",
     "review": "manual",
     "locations": [
       [
@@ -683,7 +683,7 @@
   },
   {
     "source": "[見事/みごと]だ…！\n[月浪/つきなみ]<NAME_TOUMA_888>…！",
-    "french": "Superbe… !\n<NAME_TOUMA_888> Tsukinami… !",
+    "french": "Superbe... !\n<NAME_TOUMA_888> Tsukinami... !",
     "review": "manual",
     "locations": [
       [
@@ -694,7 +694,7 @@
   },
   {
     "source": "ぐあっ　マジかよ…！\nお[前/まえ]ら…　[強/つよ]すぎんだろ…！！",
-    "french": "Argh, sérieux… !\nVous êtes… beaucoup trop forts… !!",
+    "french": "Argh, sérieux... !\nVous êtes... beaucoup trop forts... !!",
     "review": "manual",
     "locations": [
       [
@@ -705,7 +705,7 @@
   },
   {
     "source": "ヘッ　また[強/つよ]くなりやがって！\nさすがだぜ　<NAME_TOUMA_888>…！",
-    "french": "Hé, t'es encore devenu plus fort !\nBien joué, <NAME_TOUMA_888>… !",
+    "french": "Hé, t'es encore devenu plus fort !\nBien joué, <NAME_TOUMA_888>... !",
     "review": "manual",
     "locations": [
       [
@@ -727,7 +727,7 @@
   },
   {
     "source": "[見事/みごと]だ　<NAME_TOUMA_888>…\nそして　[不動明王/ふどうみょうおう]…！",
-    "french": "Superbe, <NAME_TOUMA_888>…\net Fudo Myou… !",
+    "french": "Superbe, <NAME_TOUMA_888>...\net Fudo Myou... !",
     "review": "manual",
     "locations": [
       [

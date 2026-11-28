@@ -1,0 +1,530 @@
+[
+  {
+    "source": "そう　そして[私/わたし]のお[父/とう]さんの[名前/なまえ]は\n[天野/あまの]<NAME_KETA_8888>…",
+    "french": "Oui, et mon père s'appelle\n<NAME_KETA_8888> Adams...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev01_2800.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "……。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_0200.cfg.bin",
+        11
+      ],
+      [
+        "event/ev07_0220.cfg.bin",
+        12
+      ],
+      [
+        "event/ev21_6400.cfg.bin",
+        9
+      ],
+      [
+        "event/ev21_6450.cfg.bin",
+        9
+      ],
+      [
+        "event/ev22_0630.cfg.bin",
+        10
+      ],
+      [
+        "event/ev22_5620.cfg.bin",
+        32
+      ],
+      [
+        "event/ev23_6200.cfg.bin",
+        0
+      ],
+      [
+        "event/ev23_7610.cfg.bin",
+        5
+      ],
+      [
+        "event/ev23_8600.cfg.bin",
+        4
+      ],
+      [
+        "event/ev23_8640.cfg.bin",
+        4
+      ],
+      [
+        "event/ev26_1100.cfg.bin",
+        4
+      ],
+      [
+        "event/ev26_3100.cfg.bin",
+        7
+      ],
+      [
+        "event/ev26_3200.cfg.bin",
+        32
+      ],
+      [
+        "event/ev26_4200.cfg.bin",
+        18
+      ],
+      [
+        "event/ev40_4100.cfg.bin",
+        17
+      ],
+      [
+        "event/ev40_4200.cfg.bin",
+        10
+      ],
+      [
+        "event/ev40_4300.cfg.bin",
+        10
+      ],
+      [
+        "event/ev40_4640.cfg.bin",
+        10
+      ],
+      [
+        "event/ev41_2200.cfg.bin",
+        2
+      ],
+      [
+        "event/ev41_4200.cfg.bin",
+        0
+      ],
+      [
+        "event/ev41_4300.cfg.bin",
+        0
+      ],
+      [
+        "event/ev41_4400.cfg.bin",
+        0
+      ],
+      [
+        "event/ev41_4620.cfg.bin",
+        3
+      ],
+      [
+        "event/ev41_4630.cfg.bin",
+        5
+      ],
+      [
+        "event/ev41_4640.cfg.bin",
+        5
+      ],
+      [
+        "event/ev41_4650.cfg.bin",
+        6
+      ],
+      [
+        "map/t104_npc_text.cfg.bin",
+        194
+      ],
+      [
+        "map/t105_npc_text.cfg.bin",
+        44
+      ],
+      [
+        "map/t201_npc_text.cfg.bin",
+        43
+      ]
+    ]
+  },
+  {
+    "source": "…………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_0700.cfg.bin",
+        2
+      ],
+      [
+        "event/ev22_8100.cfg.bin",
+        0
+      ],
+      [
+        "map/t300i401_npc_text.cfg.bin",
+        27
+      ]
+    ]
+  },
+  {
+    "source": "………？",
+    "french": "...?",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_0800.cfg.bin",
+        9
+      ]
+    ]
+  },
+  {
+    "source": "………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_0900.cfg.bin",
+        10
+      ],
+      [
+        "event/ev07_1400.cfg.bin",
+        14
+      ],
+      [
+        "event/ev08_1550.cfg.bin",
+        6
+      ],
+      [
+        "event/ev23_1300.cfg.bin",
+        23
+      ],
+      [
+        "event/ev24_5200.cfg.bin",
+        7
+      ],
+      [
+        "event/ev24_5400.cfg.bin",
+        10
+      ],
+      [
+        "event/ev25_6600.cfg.bin",
+        17
+      ],
+      [
+        "event/ev41_2100.cfg.bin",
+        7
+      ],
+      [
+        "event/ev41_2650.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>……。",
+    "french": "<NAME_SHIN_8888>...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_0900.cfg.bin",
+        23
+      ]
+    ]
+  },
+  {
+    "source": "……………………！！！！！",
+    "french": "...!!!!!",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_1000.cfg.bin",
+        7
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…！",
+    "french": "<NAME_SHIN_8888>...!",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_1700.cfg.bin",
+        22
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_SHIN_8888>…。",
+    "french": "<NAME_SHIN_8888>...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev07_1900.cfg.bin",
+        7
+      ],
+      [
+        "event/ev41_1300.cfg.bin",
+        21
+      ]
+    ]
+  },
+  {
+    "source": "……………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev08_1800.cfg.bin",
+        22
+      ],
+      [
+        "event/ev23_2100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>…！！",
+    "french": "<NAME_AKINORI_8>...!!",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev08_2650.cfg.bin",
+        6
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>　<NAME_KETA_8888>…。",
+    "french": "<NAME_NATSUME_8> <NAME_KETA_8888>...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev09_2700.cfg.bin",
+        18
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>…。",
+    "french": "<NAME_TOUMA_888>...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        15
+      ],
+      [
+        "event/ev23_9100.cfg.bin",
+        20
+      ],
+      [
+        "event/ev26_2200.cfg.bin",
+        29
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_TOUMA_888>…！？",
+    "french": "<NAME_TOUMA_888>...!?",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev10_0800.cfg.bin",
+        20
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_AKINORI_8>…！？",
+    "french": "<NAME_AKINORI_8>...!?",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev10_0900.cfg.bin",
+        15
+      ]
+    ]
+  },
+  {
+    "source": "………………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev21_8200.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "……！！",
+    "french": "...!!",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev22_9100.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "………！！　",
+    "french": "...!!",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev22_9620.cfg.bin",
+        16
+      ]
+    ]
+  },
+  {
+    "source": "………………………………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev23_0200.cfg.bin",
+        5
+      ],
+      [
+        "event/ev30_0200.cfg.bin",
+        5
+      ]
+    ]
+  },
+  {
+    "source": "……………………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev23_0690.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "……！？",
+    "french": "...!?",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev23_8400.cfg.bin",
+        11
+      ],
+      [
+        "event/ev23_8620.cfg.bin",
+        11
+      ]
+    ]
+  },
+  {
+    "source": "………………………。",
+    "french": "...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev24_2620.cfg.bin",
+        14
+      ]
+    ]
+  },
+  {
+    "source": "………。<no_lip_sync>",
+    "french": "...<no_lip_sync>",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev25_6640.cfg.bin",
+        18
+      ],
+      [
+        "event/ev25_6660.cfg.bin",
+        12
+      ]
+    ]
+  },
+  {
+    "source": "……。<no_lip_sync>",
+    "french": "...<no_lip_sync>",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev25_7610.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "……？",
+    "french": "...?",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev26_0200.cfg.bin",
+        0
+      ]
+    ]
+  },
+  {
+    "source": "<NAME_NATSUME_8>…？",
+    "french": "<NAME_NATSUME_8>...?",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "event/ev26_4100.cfg.bin",
+        28
+      ]
+    ]
+  },
+  {
+    "source": "ふぅ…。\n[並/なら]ぶのにも　つかれてきたのぉ…。",
+    "french": "Phew...\nBaku en a marre de faire la queue...",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t202_mob_npc_text.cfg.bin",
+        24
+      ]
+    ]
+  },
+  {
+    "source": "………………。<no_lip_sync>",
+    "french": "...<no_lip_sync>",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        30
+      ]
+    ]
+  },
+  {
+    "source": "……………。<no_lip_sync>",
+    "french": "...<no_lip_sync>",
+    "review": "manual",
+    "remplacer_equipe": true,
+    "locations": [
+      [
+        "map/t300i001_npc_text.cfg.bin",
+        32
+      ]
+    ]
+  }
+]

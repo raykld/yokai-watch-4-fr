@@ -12,7 +12,7 @@
   },
   {
     "source": "この[妖魔界/ようまかい]には　[力/ちから]を[認/みと]められた[妖怪/ようかい]だけが\n[入/はい]ることを[許/ゆる]された[場所/ばしょ]があるクマ。",
-    "french": "Dans ce monde des Yo-kai, il existe un endroit où seuls\nles Yo-kai dont la force est reconnue ont le droit d'entrer, nounours.",
+    "french": "Ici, il existe un endroit réservé aux Yo-kai\ndont la force est reconnue, nounours.",
     "review": "manual",
     "locations": [
       [
@@ -78,7 +78,7 @@
   },
   {
     "source": "[何/なに][言/い]ってるクマ？\nそう[簡単/かんたん]に[入/はい]れたら　[苦労/くろう]はないクマ。",
-    "french": "Qu'est-ce que tu racontes, nounours ?\nSi c'était si facile d'y entrer, ce ne serait pas drôle, nounours.",
+    "french": "Qu'est-ce que tu racontes, nounours ? Si c'était si\nfacile d'y entrer, ce ne serait pas drôle, nounours.",
     "review": "manual",
     "locations": [
       [
@@ -100,7 +100,7 @@
   },
   {
     "source": "それに　その[場所/ばしょ]には[門番/もんばん]がいて\n[無断/むだん]で[入/はい]ろうとしても　[止/と]められるクマ。",
-    "french": "Et puis, il y a un gardien,\nqui arrête ceux qui veulent entrer sans permission, nounours.",
+    "french": "Et puis, il y a un gardien, qui arrête ceux qui\nveulent entrer sans permission, nounours.",
     "review": "manual",
     "locations": [
       [
@@ -111,7 +111,7 @@
   },
   {
     "source": "そっか…。\n[残念/ざんねん]だけど[仕方/しかた]ないね。",
-    "french": "Je vois…\nDommage, mais tant pis.",
+    "french": "Je vois...\nDommage, mais tant pis.",
     "review": "manual",
     "locations": [
       [
@@ -122,7 +122,7 @@
   },
   {
     "source": "そっか…。\n[残念/ざんねん]だけど[仕方/しかた]ないな。",
-    "french": "Je vois…\nDommage, mais tant pis.",
+    "french": "Je vois...\nDommage, mais tant pis.",
     "review": "manual",
     "locations": [
       [
@@ -133,7 +133,7 @@
   },
   {
     "source": "……まぁ　[方法/ほうほう]が\nないわけでもないクマ。",
-    "french": "…… Bon, il y aurait bien\nun moyen, nounours.",
+    "french": "... Bon, il y aurait bien\nun moyen, nounours.",
     "review": "manual",
     "locations": [
       [
@@ -276,7 +276,7 @@
   },
   {
     "source": "じゃあ[言/い]うクマ。\nその[方法/ほうほう]とは　ずばり…",
-    "french": "Alors je te le dis, nounours.\nCe moyen, c'est tout simplement…",
+    "french": "Alors je te le dis, nounours.\nCe moyen, c'est tout simplement...",
     "review": "manual",
     "locations": [
       [
@@ -309,7 +309,7 @@
   },
   {
     "source": "な　なにクマ？\nその…　[何/なん]のひねりもないじゃないか[的/てき]な[目/め]は…！",
-    "french": "Qu… quoi, nounours ?\nC'est quoi, ce regard qui dit… « c'est sans aucune originalité » … !",
+    "french": "Qu... quoi, nounours ? C'est quoi, ce regard qui dit...\n« c'est sans aucune originalité » ... !",
     "review": "manual",
     "locations": [
       [
@@ -320,7 +320,7 @@
   },
   {
     "source": "とにかく！　この[妖魔界/ようまかい]の[東/ひがし]にある[裏路地/うらろじ]\n[CR2]ウスラ[番外地/ばんがいち][C]ってとこの[奥/おく]に　[行/い]ってみるクマ！",
-    "french": "Bref ! Va au fond de la ruelle à l'est de ce monde des Yo-kai,\nun endroit qui s'appelle la [CR2]Rue Naturelle[C], nounours !",
+    "french": "Bref ! Va au fond de la ruelle à l'est,\nà la [CR2]Rue Naturelle[C], nounours !",
     "review": "manual",
     "locations": [
       [
@@ -342,7 +342,7 @@
   },
   {
     "source": "（でも…　そう[簡単/かんたん]にはいかないと[思/おも]うクマ…）<no_lip_sync>",
-    "french": "(Mais… je pense que ce ne sera pas si facile, nounours…)<no_lip_sync>",
+    "french": "(Mais...\nje pense que ce ne sera pas si facile, nounours...)<no_lip_sync>",
     "review": "manual",
     "locations": [
       [
@@ -375,7 +375,7 @@
   },
   {
     "source": "なな　なんでもないクマ！\nじゃあ　[行/い]ってらっしゃいクマ～！",
-    "french": "R… rien du tout, nounours !\nBon, bonne route, nounours~ !",
+    "french": "R... rien du tout, nounours !\nBon, bonne route, nounours~ !",
     "review": "manual",
     "locations": [
       [
@@ -386,7 +386,7 @@
   },
   {
     "source": "え…！？\n[知/し]りたくないクマ？　[本当/ほんとう]に？",
-    "french": "Hein… ?!\nTu ne veux pas savoir, nounours ? Vraiment ?",
+    "french": "Hein... ?!\nTu ne veux pas savoir, nounours ? Vraiment ?",
     "review": "manual",
     "locations": [
       [
@@ -397,7 +397,7 @@
   },
   {
     "source": "……ふん。\nおもしろくないクマ。",
-    "french": "…… Hmph.\nT'es pas drôle, nounours.",
+    "french": "... Hmph.\nT'es pas drôle, nounours.",
     "review": "manual",
     "locations": [
       [
@@ -452,7 +452,7 @@
   },
   {
     "source": "こ…　[答/こた]えるのムーリー！",
-    "french": "R… répondre, c'est impossible !",
+    "french": "R... répondre, c'est impossible !",
     "review": "manual",
     "locations": [
       [
@@ -463,7 +463,7 @@
   },
   {
     "source": "（これなら[勝/か]てそうかも）<no_lip_sync>",
-    "french": "(Je devrais pouvoir le battre…)<no_lip_sync>",
+    "french": "(Je devrais pouvoir le battre...)<no_lip_sync>",
     "review": "manual",
     "locations": [
       [
@@ -474,7 +474,7 @@
   },
   {
     "source": "（あ…　[勝/か]てそうかも）<no_lip_sync>",
-    "french": "(Ah… je devrais pouvoir le battre…)<no_lip_sync>",
+    "french": "(Ah... je devrais pouvoir le battre...)<no_lip_sync>",
     "review": "manual",
     "locations": [
       [
@@ -485,7 +485,7 @@
   },
   {
     "source": "（これなら[勝/か]てるな…）<no_lip_sync>",
-    "french": "(Je vais le battre sans problème…)<no_lip_sync>",
+    "french": "(Je vais le battre sans problème...)<no_lip_sync>",
     "review": "manual",
     "locations": [
       [
@@ -584,7 +584,7 @@
   },
   {
     "source": "ほぉ　[無法者妖怪/むほうものようかい]を[調/しら]べておるのか…。\n[若/わか]いのに　なかなか[感心/かんしん]じゃのぉ！",
-    "french": "Oh, tu enquêtes sur les Yo-kai hors-la-loi…\nC'est admirable, si jeune !",
+    "french": "Oh, tu enquêtes sur les Yo-kai hors-la-loi...\nC'est admirable, si jeune !",
     "review": "manual",
     "locations": [
       [
@@ -595,7 +595,7 @@
   },
   {
     "source": "そうだな…。\n[関係/かんけい]があるかは　わからんが…",
-    "french": "Voyons…\nJe ne sais pas si ça a un rapport, mais…",
+    "french": "Voyons...\nJe ne sais pas si ça a un rapport, mais...",
     "review": "manual",
     "locations": [
       [
@@ -606,7 +606,7 @@
   },
   {
     "source": "なにやら[CR2][地獄/じごく]の[釜/かま][C]の[近/ちか]くで　[物騒/ぶっそう]な[連中/れんちゅう]が\nこそこそと　[悪/わる]だくみをしているようだったな。",
-    "french": "près de la [CR2]marmite des Enfers[C], une bande d'individus dangereux\nsemblait manigancer quelque chose en douce.",
+    "french": "près de la [CR2]marmite des Enfers[C], des individus\ndangereux manigançaient quelque chose.",
     "review": "manual",
     "locations": [
       [
@@ -617,7 +617,7 @@
   },
   {
     "source": "まったく…。\n[面倒事/めんどうごと]が[起/お]こらなければよいがのぉ…。",
-    "french": "Franchement…\nPourvu que ça ne cause pas d'ennuis…",
+    "french": "Franchement...\nPourvu que ça ne cause pas d'ennuis...",
     "review": "manual",
     "locations": [
       [
